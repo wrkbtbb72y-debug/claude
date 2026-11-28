@@ -58,8 +58,7 @@
       Instagram / Facebook (od artystki); link przycisku Contact (`eVB1wQuPY`) — czeka na podstronę Contact; sprawdzić w podglądzie zachowanie przy przewijaniu z otwartym menu.
       Performance nie ma w menu (2026-11-20) — gdy powstanie podstrona, zdecydować, skąd będzie dostępna.
 - [ ] **Opisy prac po angielsku** — pole *Description* w CMS „Works” jest puste; źródło: `content/sources/portfolio-2026-09.md`.
-- [ ] **Okładki w CMS** — 26 z 28 prac ma okładkę z alt-tekstem (2026-11-28). Brakują **Liście** i **Płanetnik**:
-      ich zdjęcia w folderze `zdjecia_pogrupowane` (Dysk Piotra) są zapisane bokiem - trzeba je obrócić i wgrać ponownie.
+- [x] **Okładki w CMS** — wszystkie 28 prac ma okładkę z alt-tekstem (2026-11-28; Liście i Płanetnik po obróceniu zdjęć).
       Okładki z `zdjecia_pogrupowane` są małe (ok. 550-1070 px, Micro voyagers 711×400) - przy lepszych plikach podmienić.
       Sposób: folder na Dysku udostępniony przez link, Framer pobiera zdjęcie sam przez `tree.assetReference(...)`
       z adresu pobierania Dysku (z kontenera Dysk i CDN Framera są zablokowane).
