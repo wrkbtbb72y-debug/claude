@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-28 · Menu: ciemny pas na hover ma szerokość kreski — ✅
+- Problem (screen Piotra): w otwartym menu tło hover (`wipe`) było szersze od kreski pod linkiem. Przyczyna: `wipe` jest
+  Absolute z pinami L/R = 0, a elementy absolutne ignorują padding rodzica; kreska (w stacku) była wcięta o 80 px
+  z paddingu instancji w navi-top, więc pas wychodził 80 px poza kreskę z każdej strony.
+- Rozwiązanie: w `nav-primary-button` i `work` napis, kreska i `wipe` siedzą we wspólnej ramce `row`; boczne wcięcie
+  zostaje na korzeniu (zmienna „Padding navi links”, teraz tylko boki), górne 48 px przeniesione do `row` (stałe), żeby pas
+  dalej sięgał do kreski wyżej. Instancje poza menu (Home, „navi - logo center”) wyglądają jak wcześniej.
+- Framer API nie pozwolił podpiąć nowej zmiennej paddingu do ramki („Expected a variable resolving to number”), stąd
+  stałe 48 px zamiast osobnej zmiennej.
+- Do decyzji Piotra: w wariancie Active `nav-primary-button` cienka linia w `wipe` (`zAtYvoa7K`, Top 85 px) przecina napis.
+
 ### 2026-11-21 · navi-top: menu otwiera się jak „roleta” (wzór: benjamin-nespoulous.com) — 🟡 w toku
 - Wzór z nagrania Piotra: cały panel w kolorze tła **zjeżdża z góry** z treścią (stopka jedzie na krawędzi),
   ostra krawędź, bez przenikania koloru. Ruch: wolny start, mocne przyspieszenie, miękkie hamowanie

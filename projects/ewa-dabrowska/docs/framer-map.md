@@ -84,6 +84,9 @@ Na Home: instancja `OIeRrf3DF` (fixed, z-index 10, szerokość 1200 px). Wariant
 - Komponenty linków: `nav-primary-button` `pB54bUj0P` (Variant 1 `Qlf_qkVYD`, Active `w0UmIuFfn`, Hidden
   `TUbLR9wld`; maska napisu `ExbWSBbrb`, napis `IVn6CHTJH`) i `work` `GEthf1YJG` (Variant 1 `sQCK6LpXo`,
   Variant 2 `NnH0iwuu7`, Hidden `b6EX11KgP`; maska `vg8Yr6_5b`, napis `qJIiq6o_2`).
+  Od 2026-11-28 oba mają w środku ramkę **`row`** (`mxSaj3XC9` / `DHvYHLZfD`) z napisem, kreską i `wipe`;
+  zmienna „Padding navi links” (na korzeniu komponentu) trzyma tylko **boki** (w navi-top `0 80 0 80`, gdzie indziej 0),
+  a górne 48 px w `nav-primary-button` jest stałym paddingiem `row`. `wipe` jest przypięty L/R = 0 do `row`.
 - Szczegóły animacji: `decisions.md` (2026-11-21, „roleta”).
 - ⚠ W komponencie leży luźna stara ramka „Desktop Open” (`o7uYvB9DP`); jej hamburger ma akcję Set Variant do
   nieistniejącego wariantu (błąd w diagnostyce Framera) — do usunięcia razem z ramką.
