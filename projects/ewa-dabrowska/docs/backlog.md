@@ -58,8 +58,12 @@
       Instagram / Facebook (od artystki); link przycisku Contact (`eVB1wQuPY`) — czeka na podstronę Contact; sprawdzić w podglądzie zachowanie przy przewijaniu z otwartym menu.
       Performance nie ma w menu (2026-11-20) — gdy powstanie podstrona, zdecydować, skąd będzie dostępna.
 - [ ] **Opisy prac po angielsku** — pole *Description* w CMS „Works” jest puste; źródło: `content/sources/portfolio-2026-09.md`.
-- [ ] **Okładki w CMS** — 8 z 31 prac ma okładkę (zdjęcia już będące na stronie); reszta po zmniejszeniu
-      zdjęć z Dysku. Pole *Photos source (Drive)* wskazuje folder.
+- [ ] **Okładki w CMS** — 16 z 31 prac ma okładkę z alt-tekstem (2026-11-28: dodane Wszechkarmicielka, Kłos, Karmiąca,
+      Pełzacze, Kroppemaan, Głowa olmecka, Panna z kokiem, Obsesja - zdjęcia z Dysku). **Brak zdjęć na Dysku** dla 15 prac:
+      Tancerz, Żywiciało, Homo empathicus, Billboard, Płomyki, Singers from Cered, Nowy gatunek, Animal, Ślad, Liście,
+      Rekonstrukcja drzewa, Płanetnik, Głowy i popiersia, Wirowanie, Micro voyagers - do uzyskania od artystki.
+      Sposób: folder na Dysku udostępniony „każdy z linkiem”, Framer pobiera zdjęcie sam przez
+      `tree.assetReference("https://drive.usercontent.google.com/download?id=<ID>&export=download")` (z kontenera Dysk jest zablokowany).
 - [ ] **[KLIKA] Sprawdzić we Framerze** (brak danych w dokumentacji): wrappery z Max Width w sekcjach,
       hover na wszystkich przyciskach, znaczniki HTML (header / nav / main / section / footer),
       nazwy wszystkich warstw, presety na wszystkich tekstach, test 1920 → 390 px.
