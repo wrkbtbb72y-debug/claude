@@ -7,10 +7,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ### 2026-11-28 · Works: po najechaniu na zdjęcie pozostałe robią się czarno-białe (natywnie) — 🟡 do sprawdzenia w podglądzie
 - Wzór: nagranie Piotra (strona Teri Sanders). Tylko natywne funkcje Framera, bez komponentów kodowych.
-- Siatka ustawia zmienną strony „Gallery hover” (Mouse Enter / Leave); wszystkie zdjęcia mają Grayscale podpięte do
-  zmiennej; najechane zdjęcie pokazuje kolorową kopię (Hover → opacity 1), więc tylko ono zostaje w kolorze.
-- Dlaczego tak: efekt Hover we Framerze nie zmienia filtrów (grayscale), a jeden element nie może zmienić rodzeństwa;
-  zmienna strony + kopia z hoverem to najprostsze natywne obejście. Szczegóły i ID: `framer-map.md` (strona Works).
+- Wersja 1 (zmienna strony „Gallery hover” + Set Variable na Mouse Enter / Leave, Grayscale podpięte do zmiennej)
+  **nie zadziałała w podglądzie** - usunięta.
+- Wersja 2: lista CMS zamieniona w komponent **works-grid** z gestem **Hover** (Grayscale 100% na zdjęciach, przejście
+  0,4 s); najechane zdjęcie pokazuje kolorową kopię (Hover → opacity 1). Kopia jest obok zdjęcia, nie w nim, bo filtr
+  działa też na dzieci. Sprawdzone screenami: szarość działa, kopia przywraca kolor. Szczegóły: `framer-map.md`.
 
 ### 2026-11-28 · Hover w menu: napis znów dzieli się kolorem na krawędzi pasa — ✅
 - Problem (Piotr): po najechaniu tekst zmieniał kolor „cały naraz” zamiast dzielić się na krawędzi wjeżdżającego pasa.
