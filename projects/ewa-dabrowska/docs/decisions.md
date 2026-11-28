@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-28 · Works: po najechaniu na zdjęcie pozostałe robią się czarno-białe (natywnie) — 🟡 do sprawdzenia w podglądzie
+- Wzór: nagranie Piotra (strona Teri Sanders). Tylko natywne funkcje Framera, bez komponentów kodowych.
+- Siatka ustawia zmienną strony „Gallery hover” (Mouse Enter / Leave); wszystkie zdjęcia mają Grayscale podpięte do
+  zmiennej; najechane zdjęcie pokazuje kolorową kopię (Hover → opacity 1), więc tylko ono zostaje w kolorze.
+- Dlaczego tak: efekt Hover we Framerze nie zmienia filtrów (grayscale), a jeden element nie może zmienić rodzeństwa;
+  zmienna strony + kopia z hoverem to najprostsze natywne obejście. Szczegóły i ID: `framer-map.md` (strona Works).
+
 ### 2026-11-28 · Hover w menu: napis znów dzieli się kolorem na krawędzi pasa — ✅
 - Problem (Piotr): po najechaniu tekst zmieniał kolor „cały naraz” zamiast dzielić się na krawędzi wjeżdżającego pasa.
 - Przyczyna: biała kopia napisu w `wipe` nie leżała na oryginale. W `nav-primary-button` była przypięta w Variant 1 / Hidden
