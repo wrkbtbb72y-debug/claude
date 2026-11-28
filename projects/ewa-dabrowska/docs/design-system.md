@@ -39,6 +39,10 @@ Pasek „Explore projects”: wysokość 59px, padding poziomy 100px.
 
 Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste kolory (np. biel 60%) zostają w presetach.
 
+**Ręcznie rysowane kreski** (`bar-line`, `Navi-line`): ramka z kolorem tokenu + maska SVG `DbLHd9RVP9FabMlwOttH2pGtT4E.svg`
+(Alpha, cover). Maska jest w pełni kryjąca, jasność kreski ustawia **opacity warstwy** (standard: 36% dla `bar-line`,
+45% dla `Navi-line`; od 2026-11-28, wcześniej 45% siedziało w pliku maski).
+
 ## Typografia — presety tekstu
 
 | Preset | ID | Font | Rozmiar D / T / P | Interlinia | Rola |
