@@ -89,6 +89,7 @@
       wybór logotypów instytucji (kandydaci w `content/awards-press.md`), szkic znaku (bez terminu).
       Linki YouTube — 4 są w portfolio (`awards-press.md` → Filmy); zapytać o kolejne (np. „Spójnia”).
 - [x] Kolejność prac i kierunek logo ustalone (2026-11-14, decisions.md).
+- [ ] **Strona Works `/works`: brak breakpointów Tablet / Phone** (siatka 4 kolumny tylko na Desktop).
 - [ ] **Prace „Tancerz” i „Dziki”** — uzupełnić dane w `content/works.csv` (skill `/add-work`).
       Wiersz „Tancerz” i kolumna `order` już są (2026-11-14). „Dziki” = „Herd” — potwierdzone.
 - [x] Kolumny na mapę (`maps_url`, `can_visit`) dodane do `content/works.csv` (2026-11-14);
