@@ -29,7 +29,7 @@ Featured on Home `tG4628spA` · Year `q0COQSAiL` · Category `GLfRDJsQD` (enum: 
 Cover image `DxHd9Q0PN` · Gallery `NYI0ZAt_H` · Description `NM5SrvrVs` (puste) · Materials `iGwXHAKjU` ·
 Dimensions `SSPzrvI4E` · Context `c28BHMS4b` · Collaborators `ZUuWu0sXo` · Location `CkNmLthkp` ·
 Country `GYOtKiSnZ` · Can visit `bP3XnnkGZ` (puste) · Google Maps `rzQH2k1i0` · Video `Dy1n8eRUL` ·
-Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`.
+Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`).
 
 **Exhibitions** `T6szg68Z3` — 18 wystaw. Pola: Title `rqF5Iwx_r` · Slug `eiaa4zvBL` · Year (number)
 `VzrrcKmZt` · Venue `N7AuqP9nD` · City `p75Rs9FWW` · Country `qQ9KgIhrq` · Type `VtyAOyIX1` (Solo,
@@ -48,6 +48,18 @@ wszystkie zdjęcia czarno-białe, najechane zdjęcie pokazuje kolorową kopię.
 ⚠ Framer nie pozwala ustawić Fit Image na ramce podpiętej do CMS - trzeba najpierw dać zwykłe zdjęcie, ustawić
 Fit Image, a potem podpiąć Cover image.
 ⚠ Zmienne strony + Set Variable (pierwsza wersja hovera) nie zadziałały w podglądzie - usunięte.
+
+## Strona Works (2 kolumny) `/works-2` `dPD4WNbb7` (kopia `/works`, 2026-11-28; tylko Desktop `jrGG2Rt6v`)
+
+Instancja `O3YuGj8KT` komponentu **works-grid-2col** `Essz9pklj` (kopia works-grid; hover czarno-biały działa tak samo,
+wariant Hover `oLy95IXgN`). Lista `sk11g5q14`: siatka **2 kolumny**, gap 40 px (wiersze) / **8 px** (kolumny).
+Karta `gmJyFqWJF` ma dwie wersje, przełączane indeksem pozycji listy (**liczony od 1**):
+- `GAHj7KYCj` lewa kolumna (widoczna dla nieparzystych): poziomy stack [rozpórka 0 px `jZy22OKSt`] + [zdjęcie + tytuł
+  `jXns_8l3a`] - zdjęcie dosunięte do środka strony, tytuł do lewej krawędzi zdjęcia;
+- `gw8tZb5KM` prawa kolumna (parzyste): [zdjęcie + tytuł] + [rozpórka `CK2AzVzec`] - tytuł do prawej.
+Rozmiar zdjęcia: **gap** między rozpórką a zdjęciem podpięty do pola CMS **Grid size** `TGoD3Ahi_`
+(Large `rQkwhidil` = 0 px, Medium `St0OxLlKR` = 140 px, Small `drvZDHZVt` = 260 px; kolumna ok. 576 px).
+⚠ Padding nie da się podpiąć do pola CMS osobno dla jednego boku (tylko jednakowy ze wszystkich stron) - stąd rozpórka + gap.
 
 ## Nav Bar `ECLoOCCHr` — menu pełnoekranowe (2026-11-20)
 
