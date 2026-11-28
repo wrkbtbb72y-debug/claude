@@ -74,7 +74,7 @@ Komponent (bez overlay, bez custom code). Root wariantu = `<nav>`, pionowy stack
 
 ## navi-top `TResx8GqO` — nowy pasek z menu „roletą” (2026-11-21)
 
-Na Home: instancja `OIeRrf3DF` (fixed, z-index 10, szerokość 1200 px). Wysuwa się tylko na samej górze strony: appear **Scroll Target** → `navi-top-zone` (`iZp_vg0bH`), próg 0,5, replay (2026-11-28; wcześniej Scroll Direction). Warianty: **navi-open** `uSok_Ju8O`
+Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szerokość 100%, z-index 10). Wysuwa się tylko na samej górze strony: appear **In View**, próg 0,5, replay, Y −74 px, 0,4 s (2026-11-28; wcześniej fixed + Scroll Direction). Warianty: **navi-open** `uSok_Ju8O`
 (primary, wysokość z rozpórki) i **navi-closed** `lmfEqZApa` (74 px). Oba bez tła, overflow clip.
 - `kNqO7Bcte` top-bar-container (absolute, góra, 74 px, z-index 1) — hamburger, logo, Contact / EN-PL, Navi-line.
 - `rYB7_toMi` „100vh” — pusta rozpórka (relative, 100vh); bez niej otwarte menu spada do 200 px.
@@ -149,7 +149,6 @@ Z-indeksy wewnątrz Main (np. sticky pasek About `sHRNN4Tvd` = 11) działają ty
 | elementId | Węzeł | Rola |
 |---|---|---|
 | `hero` | `tkpbRnmVq` (dawniej `MbHe0i_sG`) | sekcja Hero (sticky, 100vh) |
-| `navi-top-zone` | `iZp_vg0bH` | niewidoczny znacznik 160 px na górze strony (absolute w breakpoincie); pokazuje pasek `navi-top` (2026-11-28) |
 | `work` | `RPSCNyuOK` | Scroll runway sekcji Projects |
 | `intro-drift-start`, `intro-drift-range` | `T6L4lW1Dn`, `V5E8g6o5q` | dryf tekstu intro |
 | `outro-text-start`, `subtext-switch-2`, `outro-text-range` | `ic_jEqNBV`, `inbImJfKA`, `g0NW1oRvX` | podmiana/wysuw subtextu |

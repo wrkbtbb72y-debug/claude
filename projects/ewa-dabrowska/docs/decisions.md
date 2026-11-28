@@ -7,12 +7,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ### 2026-11-28 · navi-top wysuwa się tylko na samej górze strony — ✅
 - Piotr: pasek górny wysuwał się dopiero na samej górze ekranu, a zaczął się pokazywać dużo wcześniej. Instancja
-  `OIeRrf3DF` miała appear **Scroll Direction** (pokazuje się przy każdym przewinięciu w górę, w dowolnym miejscu).
-- Zmiana: appear **Scroll Target** → nowy znacznik `navi-top-zone` (`iZp_vg0bH`: absolute, góra breakpointu, 160 px,
-  bez tła, pointer events none), próg 0,5, replay. Pasek widoczny, gdy przewinięcie < ok. 80 px; dalej chowa się
-  (ten sam ruch Y −74 px, 0,4 s). Działa na Desktop / Tablet / Phone (dziedziczone).
-- Dlaczego nie Hero (`#hero`): Hero jest sticky, więc zostaje na ekranie przez dużą część przewijania i pasek
-  pokazywałby się za długo. Zmiana szerokości strefy = wysokość znacznika `iZp_vg0bH` (lub próg).
+  `OIeRrf3DF` była **fixed** z appear **Scroll Direction** (pokazuje się przy każdym przewinięciu w górę, w dowolnym miejscu).
+- Rozwiązanie (wzór: dawny `nav-bar-scroll`): pasek **absolute** na górze strony (piny L/R/T = 0, szerokość 100%,
+  z-index 10) + appear **In View**, próg 0,5, replay, ten sam ruch Y −74 px / 0,4 s. Pasek przewija się razem ze stroną
+  i wjeżdża ponownie dopiero, gdy wrócimy na samą górę. Dziedziczone na Tablet / Phone.
+- ❌ Nie zadziałało (tego samego dnia): appear **Scroll Target** na Hero (Hero jest sticky, więc pasek byłby widoczny za
+  długo) ani na niewidocznym znaczniku 160 px u góry strony (pasek w ogóle się nie pokazywał). Znacznik usunięty.
+- Konsekwencja: otwarte menu (roleta) też jest przypięte do góry strony, nie do ekranu. Ponieważ pasek jest dostępny
+  tylko na górze, menu otwiera się zawsze z góry strony; przewijanie z otwartym menu do sprawdzenia w podglądzie.
 
 ### 2026-11-28 · Ręcznie rysowane kreski: przezroczystość w opacity warstwy, nie w masce — ✅
 - Piotr pytał, czemu kreski hamburgera są szarawe. Przyczyna: maska SVG wszystkich ręcznie rysowanych kresek
