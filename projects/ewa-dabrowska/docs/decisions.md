@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-28 · navi-top wysuwa się tylko na samej górze strony — ✅
+- Piotr: pasek górny wysuwał się dopiero na samej górze ekranu, a zaczął się pokazywać dużo wcześniej. Instancja
+  `OIeRrf3DF` miała appear **Scroll Direction** (pokazuje się przy każdym przewinięciu w górę, w dowolnym miejscu).
+- Zmiana: appear **Scroll Target** → nowy znacznik `navi-top-zone` (`iZp_vg0bH`: absolute, góra breakpointu, 160 px,
+  bez tła, pointer events none), próg 0,5, replay. Pasek widoczny, gdy przewinięcie < ok. 80 px; dalej chowa się
+  (ten sam ruch Y −74 px, 0,4 s). Działa na Desktop / Tablet / Phone (dziedziczone).
+- Dlaczego nie Hero (`#hero`): Hero jest sticky, więc zostaje na ekranie przez dużą część przewijania i pasek
+  pokazywałby się za długo. Zmiana szerokości strefy = wysokość znacznika `iZp_vg0bH` (lub próg).
+
 ### 2026-11-28 · Ręcznie rysowane kreski: przezroczystość w opacity warstwy, nie w masce — ✅
 - Piotr pytał, czemu kreski hamburgera są szarawe. Przyczyna: maska SVG wszystkich ręcznie rysowanych kresek
   (`bar-line`, `Navi-line`) miała w pliku `opacity=".45"`, a maska w trybie Alpha przepuszcza tylko 45% koloru.
