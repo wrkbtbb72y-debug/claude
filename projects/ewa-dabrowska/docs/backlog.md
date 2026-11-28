@@ -58,12 +58,13 @@
       Instagram / Facebook (od artystki); link przycisku Contact (`eVB1wQuPY`) — czeka na podstronę Contact; sprawdzić w podglądzie zachowanie przy przewijaniu z otwartym menu.
       Performance nie ma w menu (2026-11-20) — gdy powstanie podstrona, zdecydować, skąd będzie dostępna.
 - [ ] **Opisy prac po angielsku** — pole *Description* w CMS „Works” jest puste; źródło: `content/sources/portfolio-2026-09.md`.
-- [ ] **Okładki w CMS** — 16 z 31 prac ma okładkę z alt-tekstem (2026-11-28: dodane Wszechkarmicielka, Kłos, Karmiąca,
-      Pełzacze, Kroppemaan, Głowa olmecka, Panna z kokiem, Obsesja - zdjęcia z Dysku). **Brak zdjęć na Dysku** dla 15 prac:
-      Tancerz, Żywiciało, Homo empathicus, Billboard, Płomyki, Singers from Cered, Nowy gatunek, Animal, Ślad, Liście,
-      Rekonstrukcja drzewa, Płanetnik, Głowy i popiersia, Wirowanie, Micro voyagers - do uzyskania od artystki.
-      Sposób: folder na Dysku udostępniony „każdy z linkiem”, Framer pobiera zdjęcie sam przez
-      `tree.assetReference("https://drive.usercontent.google.com/download?id=<ID>&export=download")` (z kontenera Dysk jest zablokowany).
+- [ ] **Okładki w CMS** — 26 z 28 prac ma okładkę z alt-tekstem (2026-11-28). Brakują **Liście** i **Płanetnik**:
+      ich zdjęcia w folderze `zdjecia_pogrupowane` (Dysk Piotra) są zapisane bokiem - trzeba je obrócić i wgrać ponownie.
+      Okładki z `zdjecia_pogrupowane` są małe (ok. 550-1070 px, Micro voyagers 711×400) - przy lepszych plikach podmienić.
+      Sposób: folder na Dysku udostępniony przez link, Framer pobiera zdjęcie sam przez `tree.assetReference(...)`
+      z adresu pobierania Dysku (z kontenera Dysk i CDN Framera są zablokowane).
+- [ ] **CMS Works ma 28 pozycji, `content/works.csv` 31** — w CMS nie ma już Tancerza, Żywiciała i Homo empathicus
+      (usunięte ręcznie 2026-11-28?). Ustalić z Piotrem, czy usunąć je też z bazy, czy wrócą.
 - [ ] **[KLIKA] Sprawdzić we Framerze** (brak danych w dokumentacji): wrappery z Max Width w sekcjach,
       hover na wszystkich przyciskach, znaczniki HTML (header / nav / main / section / footer),
       nazwy wszystkich warstw, presety na wszystkich tekstach, test 1920 → 390 px.
