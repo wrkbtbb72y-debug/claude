@@ -11,7 +11,7 @@
 
 ## `works.csv` — baza prac
 
-Jeden wiersz = jedna praca (31 wierszy, stan 2026-11-14). Schemat odpowiada planowanej kolekcji
+Jeden wiersz = jedna praca (28 wierszy; 2026-11-28 usunięte Tancerz, Żywiciało, Homo empathicus - zgodnie z CMS). Schemat odpowiada planowanej kolekcji
 CMS „Works” we Framerze. Wypełnione wyłącznie faktami z portfolio i z nazw plików na Dysku.
 
 | Kolumna | Typ w CMS | Opis |

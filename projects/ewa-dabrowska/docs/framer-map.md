@@ -22,7 +22,7 @@ Layout Templates: **brak** (wstrzymane). Skill Framera: **`ewa-brand`** `QIgqMpn
 
 ## CMS (od 2026-11-15)
 
-**Works** `jkOY2Zimh` — 31 prac (z `content/works.csv`, fakty po angielsku). Pola (ID):
+**Works** `jkOY2Zimh` — 28 prac (do 2026-11-28: 31) (z `content/works.csv`, fakty po angielsku). Pola (ID):
 Title `WzOlAO5cq` · Slug `QoWpilZnw` · Original title `y44E_IcMd` · Order `GVnHfz3yR` ·
 Featured on Home `tG4628spA` · Year `q0COQSAiL` · Category `GLfRDJsQD` (enum: Land Art & Happenings
 `ZY2J1ZJuX`, Sculpture `OLOMNw4U6`, Drawing & stop-motion `u7n5Amtxe`, Sound `kqMwgvwz7`) ·
