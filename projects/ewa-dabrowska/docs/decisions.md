@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-28 · Ręcznie rysowane kreski: przezroczystość w opacity warstwy, nie w masce — ✅
+- Piotr pytał, czemu kreski hamburgera są szarawe. Przyczyna: maska SVG wszystkich ręcznie rysowanych kresek
+  (`bar-line`, `Navi-line`) miała w pliku `opacity=".45"`, a maska w trybie Alpha przepuszcza tylko 45% koloru.
+- Zmiana: nowa maska bez opacity (asset `DbLHd9RVP9FabMlwOttH2pGtT4E.svg`, 1169×3, ta sama linia), podmieniona we
+  wszystkich 115 kreskach; opacity każdej kreski pomnożone ×0,45, więc kolor na stronie bez zmian
+  (80% → 36%, 100% → 45%, warianty z własnym opacity: 60% → 27%, 100% → 45%; 0 zostaje 0).
+- Od teraz jasność kreski ustawia się zwykłym **opacity warstwy** kreski. Nowe kreski z tą maską bez obniżonego
+  opacity będą w pełni białe/czarne.
+
 ### 2026-11-28 · Menu: ciemny pas na hover ma szerokość kreski — ✅
 - Problem (screen Piotra): w otwartym menu tło hover (`wipe`) było szersze od kreski pod linkiem. Przyczyna: `wipe` jest
   Absolute z pinami L/R = 0, a elementy absolutne ignorują padding rodzica; kreska (w stacku) była wcięta o 80 px
