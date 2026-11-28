@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-28 · Hover w menu: napis znów dzieli się kolorem na krawędzi pasa — ✅
+- Problem (Piotr): po najechaniu tekst zmieniał kolor „cały naraz” zamiast dzielić się na krawędzi wjeżdżającego pasa.
+- Przyczyna: biała kopia napisu w `wipe` nie leżała na oryginale. W `nav-primary-button` była przypięta w Variant 1 / Hidden
+  Top −82 px, a w Active Bottom 13 px (ok. 10 px wyżej niż oryginał); w `work` w Variant 2 Bottom 13 px przy 3 px w pozostałych.
+- Poprawka: kopia przypięta zawsze od dołu, tak by pokrywała oryginał w każdym wariancie:
+  `nav-primary-button` `VW0f6LmAa` Bottom **2,5 px** (Variant 1 / Hidden, `wipe` Bottom −1 px) i **1,5 px** w Active (`wipe` Bottom 0);
+  `work` `QWpzGeI7u` Bottom **3 px** we wszystkich wariantach. Sprawdzone screenem: kopia na czerwono bez tła pokrywa
+  czarny oryginał co do piksela; stan „w połowie” (pas 50%) pokazuje podział koloru na krawędzi.
+- Zasada: kopia napisu w `wipe` musi mieć w każdym wariancie to samo położenie względem `row` co oryginał - przy zmianie
+  paddingu, kreski lub presetu tekstu sprawdzić to tym samym testem (czerwona kopia, `wipe` bez tła).
+
 ### 2026-11-28 · navi-top wysuwa się tylko na samej górze strony — ✅
 - Piotr: pasek górny wysuwał się dopiero na samej górze ekranu, a zaczął się pokazywać dużo wcześniej. Instancja
   `OIeRrf3DF` była **fixed** z appear **Scroll Direction** (pokazuje się przy każdym przewinięciu w górę, w dowolnym miejscu).
