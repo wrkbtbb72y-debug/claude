@@ -37,17 +37,17 @@ Group, International, Festival, Open-air) · Link `mM2hTlwr3`.
 
 ## Strona Works `/works` `qW27uWrNS` (tylko breakpoint Desktop `tGNBX0wX_`)
 
-Content `kDTP4qNSL` → tytuł „Works” (Heading 1 Narrow) + lista CMS `BtPgcj6_e` (Works, siatka 4 kolumny, gap 20 px,
-wiersze **Fit**) → karta `gvRJA8ewa` (stack pionowy, gap 10 px, wyrównanie do góry) → zdjęcie `Kp_g5waUn`
-(Cover image, szerokość 1fr, wysokość **Fit Image** = oryginalne proporcje) + tytuł `uUe3AhPtD` (Title).
-2026-11-28: pod zdjęciem zostaje tylko tytuł (rok, materiały itd. usunięte z karty).
-**Hover „reszta w czerni i bieli”** (2026-11-28, natywnie): zmienna strony **Gallery hover** `c3nXGeKf5` (boolean).
-Lista `BtPgcj6_e`: Mouse Enter → Set Variable true, Mouse Leave → false. Zdjęcie `Kp_g5waUn`: Grayscale podpięte do
-zmiennej (true → 100, false → 0), transition 0,4 s. W zdjęciu kopia `yF_RySbiT` „image-color (hover)” (absolute, ta sama
-okładka z CMS, kolor, opacity 0, Hover → opacity 1 w 0,4 s, aria-hidden) - najechane zdjęcie zostaje kolorowe.
-⚠ Screenshoty canvasu nie pokazują stanu zmiennych strony - efekt sprawdzać w podglądzie.
+Content `kDTP4qNSL` → tytuł „Works” (Heading 1 Narrow) + instancja `KdrgYMHql` komponentu **works-grid** `Z8nODCpnU`
+(szerokość 1fr). W komponencie: wariant **Variant 1** `TMsG9TKPQ` = lista CMS (Works, siatka 4 kolumny, gap 20 px,
+wiersze Fit) → karta `gSXJVQ9rA` (stack pionowy, gap 10 px, do góry) → **media** `O5Pla3Jmz` (zdjęcie `p5k2WywhT`:
+Cover image, szerokość 1fr, wysokość **Fit Image**; nad nim `LKfu7teaT` „image-color (hover)”: absolute, ta sama
+okładka, opacity 0, Hover → opacity 1 w 0,4 s) + tytuł `o2Upy0Xyc` (Title). 2026-11-28: pod zdjęciem tylko tytuł.
+**Hover** (gest) `P6ATF7BCQ`: zdjęcia Grayscale 100%, przejście wariantów 0,4 s. Efekt: najechanie na siatkę →
+wszystkie zdjęcia czarno-białe, najechane zdjęcie pokazuje kolorową kopię.
+⚠ Kopia musi być rodzeństwem zdjęcia (w `media`), nie dzieckiem - filtr Grayscale działa też na dzieci.
 ⚠ Framer nie pozwala ustawić Fit Image na ramce podpiętej do CMS - trzeba najpierw dać zwykłe zdjęcie, ustawić
 Fit Image, a potem podpiąć Cover image.
+⚠ Zmienne strony + Set Variable (pierwsza wersja hovera) nie zadziałały w podglądzie - usunięte.
 
 ## Nav Bar `ECLoOCCHr` — menu pełnoekranowe (2026-11-20)
 
