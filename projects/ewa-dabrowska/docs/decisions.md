@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-28 · Kopia Works w dwóch kolumnach z mieszanymi rozmiarami zdjęć (`/works-2`) — 🟡 do oceny przez Piotra
+- Prośba Piotra: dwie kolumny wyśrodkowane, lewa wyrównana do prawej krawędzi, prawa do lewej, przerwa 8 px; rozmiary
+  mieszane; tytuł w lewej kolumnie pod lewą krawędzią zdjęcia, w prawej pod prawą.
+- Rozmiar sterowany nowym polem CMS **Grid size** (Large / Medium / Small) - Piotr może go zmieniać per praca. Na start
+  rozmiary rozdane na przemian (wzór L, S, M, L, S, M, M, S, L, M, S, L).
+- Oryginalna strona `/works` i jej komponent bez zmian (osobna kopia komponentu `works-grid-2col`).
+
 ### 2026-11-28 · Works: po najechaniu na zdjęcie pozostałe robią się czarno-białe (natywnie) — 🟡 do sprawdzenia w podglądzie
 - Wzór: nagranie Piotra (strona Teri Sanders). Tylko natywne funkcje Framera, bez komponentów kodowych.
 - Wersja 1 (zmienna strony „Gallery hover” + Set Variable na Mouse Enter / Leave, Grayscale podpięte do zmiennej)
