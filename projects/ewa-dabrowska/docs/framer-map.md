@@ -74,7 +74,7 @@ Komponent (bez overlay, bez custom code). Root wariantu = `<nav>`, pionowy stack
 
 ## navi-top `TResx8GqO` — nowy pasek z menu „roletą” (2026-11-21)
 
-Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szerokość 100%, z-index 10). Wysuwa się tylko na samej górze strony: appear **In View**, próg 0,5, replay, Y −74 px, 0,4 s (2026-11-28; wcześniej fixed + Scroll Direction). Warianty: **navi-open** `uSok_Ju8O`
+Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szerokość 100%, z-index 10). Wysuwa się tylko na samej górze strony: appear **In View**, próg 0, replay, schowany = Y −40 px + opacity 0, 0,4 s (2026-11-28; wcześniej fixed + Scroll Direction). Warianty: **navi-open** `uSok_Ju8O`
 (primary, wysokość z rozpórki) i **navi-closed** `lmfEqZApa` (74 px). Oba bez tła, overflow clip.
 - `kNqO7Bcte` top-bar-container (absolute, góra, 74 px, z-index 1) — hamburger, logo, Contact / EN-PL, Navi-line.
 - `rYB7_toMi` „100vh” — pusta rozpórka (relative, 100vh); bez niej otwarte menu spada do 200 px.

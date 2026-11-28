@@ -9,7 +9,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Piotr: pasek górny wysuwał się dopiero na samej górze ekranu, a zaczął się pokazywać dużo wcześniej. Instancja
   `OIeRrf3DF` była **fixed** z appear **Scroll Direction** (pokazuje się przy każdym przewinięciu w górę, w dowolnym miejscu).
 - Rozwiązanie (wzór: dawny `nav-bar-scroll`): pasek **absolute** na górze strony (piny L/R/T = 0, szerokość 100%,
-  z-index 10) + appear **In View**, próg 0,5, replay, ten sam ruch Y −74 px / 0,4 s. Pasek przewija się razem ze stroną
+  z-index 10) + appear **In View**, próg 0, replay; stan schowany Y −40 px + opacity 0, 0,4 s.
+  ⚠ Z Y −74 px (cała wysokość paska) pasek się nie pokazywał: schowany był w całości nad ekranem, więc In View
+  nigdy nie zaskakiwał. Przesunięcie musi zostawić część paska w kadrze (jak w dawnym `nav-bar-scroll`). Pasek przewija się razem ze stroną
   i wjeżdża ponownie dopiero, gdy wrócimy na samą górę. Dziedziczone na Tablet / Phone.
 - ❌ Nie zadziałało (tego samego dnia): appear **Scroll Target** na Hero (Hero jest sticky, więc pasek byłby widoczny za
   długo) ani na niewidocznym znaczniku 160 px u góry strony (pasek w ogóle się nie pokazywał). Znacznik usunięty.
