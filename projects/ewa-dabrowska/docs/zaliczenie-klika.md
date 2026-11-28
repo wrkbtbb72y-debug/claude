@@ -45,7 +45,7 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 | # | Wymaganie (dosłownie) | Stan | Dowód / gdzie to jest | Co jeszcze zrobić |
 |---|---|---|---|---|
 | 1 | Wybierz dowolny temat projektu, który ma sens. Może to być działający biznes twój lub twoich znajomych, własne portfolio, lub wymyślony przez ciebie projekt nieistniejącej inicjatywy (jak wszystkie nasze pliki robocze). | ✅ | Prawdziwa klientka — oficjalna strona artystki (`brief.md`) | — |
-| 2 | Zgromadź content wizualny. Jeśli takowego nie posiadasz, polecamy korzystać z narzędzi AI – Midjourney bądź ChatGPT 4o. | 🟡 | Zdjęcia prac na Home (13 + portret); Google Drive artystki; CMS Works: 8 z 31 okładek | Zmniejszyć zdjęcia z Dysku i dodać do podstron/CMS (`backlog.md` P1) |
+| 2 | Zgromadź content wizualny. Jeśli takowego nie posiadasz, polecamy korzystać z narzędzi AI – Midjourney bądź ChatGPT 4o. | 🟡 | Zdjęcia prac na Home (13 + portret); Google Drive artystki; CMS Works: 28 z 28 okładek (2026-11-28) | Zmniejszyć zdjęcia z Dysku i dodać do podstron/CMS (`backlog.md` P1) |
 | 3 | Zredaguj teksty do strony. | 🟡 | Teksty Home (hero, About, Practice); fakty w CMS | Teksty podstron (np. About); opisy prac w CMS są puste |
 | 4 | Zaprojektuj minimum stronę główną i jedną dodatkową podstronę, którą zalinkuj. (Podstron może być więcej). | ⬜ | Tylko Home (`framer-map.md`); podstrony wstrzymane 2026-11-15 | Zbudować min. 1 podstronę (np. About) i podlinkować z Home i menu |
 

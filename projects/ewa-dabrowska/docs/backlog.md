@@ -62,8 +62,7 @@
       Okładki z `zdjecia_pogrupowane` są małe (ok. 550-1070 px, Micro voyagers 711×400) - przy lepszych plikach podmienić.
       Sposób: folder na Dysku udostępniony przez link, Framer pobiera zdjęcie sam przez `tree.assetReference(...)`
       z adresu pobierania Dysku (z kontenera Dysk i CDN Framera są zablokowane).
-- [ ] **CMS Works ma 28 pozycji, `content/works.csv` 31** — w CMS nie ma już Tancerza, Żywiciała i Homo empathicus
-      (usunięte ręcznie 2026-11-28?). Ustalić z Piotrem, czy usunąć je też z bazy, czy wrócą.
+- [x] **CMS Works i `content/works.csv` mają po 28 prac** — Tancerz, Żywiciało i Homo empathicus usunięte z obu (2026-11-28, decyzja Piotra).
 - [ ] **[KLIKA] Sprawdzić we Framerze** (brak danych w dokumentacji): wrappery z Max Width w sekcjach,
       hover na wszystkich przyciskach, znaczniki HTML (header / nav / main / section / footer),
       nazwy wszystkich warstw, presety na wszystkich tekstach, test 1920 → 390 px.
