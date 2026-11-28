@@ -41,6 +41,11 @@ Content `kDTP4qNSL` → tytuł „Works” (Heading 1 Narrow) + lista CMS `BtPgc
 wiersze **Fit**) → karta `gvRJA8ewa` (stack pionowy, gap 10 px, wyrównanie do góry) → zdjęcie `Kp_g5waUn`
 (Cover image, szerokość 1fr, wysokość **Fit Image** = oryginalne proporcje) + tytuł `uUe3AhPtD` (Title).
 2026-11-28: pod zdjęciem zostaje tylko tytuł (rok, materiały itd. usunięte z karty).
+**Hover „reszta w czerni i bieli”** (2026-11-28, natywnie): zmienna strony **Gallery hover** `c3nXGeKf5` (boolean).
+Lista `BtPgcj6_e`: Mouse Enter → Set Variable true, Mouse Leave → false. Zdjęcie `Kp_g5waUn`: Grayscale podpięte do
+zmiennej (true → 100, false → 0), transition 0,4 s. W zdjęciu kopia `yF_RySbiT` „image-color (hover)” (absolute, ta sama
+okładka z CMS, kolor, opacity 0, Hover → opacity 1 w 0,4 s, aria-hidden) - najechane zdjęcie zostaje kolorowe.
+⚠ Screenshoty canvasu nie pokazują stanu zmiennych strony - efekt sprawdzać w podglądzie.
 ⚠ Framer nie pozwala ustawić Fit Image na ramce podpiętej do CMS - trzeba najpierw dać zwykłe zdjęcie, ustawić
 Fit Image, a potem podpiąć Cover image.
 
