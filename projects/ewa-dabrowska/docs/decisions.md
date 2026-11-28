@@ -23,7 +23,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   dalej sięgał do kreski wyżej. Instancje poza menu (Home, „navi - logo center”) wyglądają jak wcześniej.
 - Framer API nie pozwolił podpiąć nowej zmiennej paddingu do ramki („Expected a variable resolving to number”), stąd
   stałe 48 px zamiast osobnej zmiennej.
-- Do decyzji Piotra: w wariancie Active `nav-primary-button` cienka linia w `wipe` (`zAtYvoa7K`, Top 85 px) przecina napis.
+- Cienka linia w `wipe` wariantu Active (`zAtYvoa7K`, Top 85 px, przecina napis) **zostaje bez zmian** - decyzja Piotra (2026-11-28): „nie ruszaj linii”.
 
 ### 2026-11-21 · navi-top: menu otwiera się jak „roleta” (wzór: benjamin-nespoulous.com) — 🟡 w toku
 - Wzór z nagrania Piotra: cały panel w kolorze tła **zjeżdża z góry** z treścią (stopka jedzie na krawędzi),
