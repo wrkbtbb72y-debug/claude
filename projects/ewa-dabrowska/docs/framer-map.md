@@ -35,6 +35,15 @@ Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`.
 `VzrrcKmZt` · Venue `N7AuqP9nD` · City `p75Rs9FWW` · Country `qQ9KgIhrq` · Type `VtyAOyIX1` (Solo,
 Group, International, Festival, Open-air) · Link `mM2hTlwr3`.
 
+## Strona Works `/works` `qW27uWrNS` (tylko breakpoint Desktop `tGNBX0wX_`)
+
+Content `kDTP4qNSL` → tytuł „Works” (Heading 1 Narrow) + lista CMS `BtPgcj6_e` (Works, siatka 4 kolumny, gap 20 px,
+wiersze **Fit**) → karta `gvRJA8ewa` (stack pionowy, gap 10 px, wyrównanie do góry) → zdjęcie `Kp_g5waUn`
+(Cover image, szerokość 1fr, wysokość **Fit Image** = oryginalne proporcje) + tytuł `uUe3AhPtD` (Title).
+2026-11-28: pod zdjęciem zostaje tylko tytuł (rok, materiały itd. usunięte z karty).
+⚠ Framer nie pozwala ustawić Fit Image na ramce podpiętej do CMS - trzeba najpierw dać zwykłe zdjęcie, ustawić
+Fit Image, a potem podpiąć Cover image.
+
 ## Nav Bar `ECLoOCCHr` — menu pełnoekranowe (2026-11-20)
 
 Komponent (bez overlay, bez custom code). Root wariantu = `<nav>`, pionowy stack, padding `0 16px`, overflow clip.
