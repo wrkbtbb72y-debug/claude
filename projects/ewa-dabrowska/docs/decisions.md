@@ -10,7 +10,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   mieszane; tytuł w lewej kolumnie pod lewą krawędzią zdjęcia, w prawej pod prawą.
 - Rozmiar sterowany nowym polem CMS **Grid size** (Large / Medium / Small) - Piotr może go zmieniać per praca. Na start
   rozmiary rozdane na przemian (wzór L, S, M, L, S, M, M, S, L, M, S, L).
-- Oryginalna strona `/works` i jej komponent bez zmian (osobna kopia komponentu `works-grid-2col`).
+- Oryginalna strona `/works` i jej komponent bez zmian.
+- Poprawka tego samego dnia (Piotr): zamiast rzędów - **dwie niezależne kolumny z równym odstępem w pionie** (dwie listy
+  CMS filtrowane nowym polem **Column** Left / Right), węższe (max 880 px), podpisy na razie ukryte. Komponent
+  `works-columns` z gestem Hover zastąpił `works-grid-2col`.
 
 ### 2026-11-28 · Works: po najechaniu na zdjęcie pozostałe robią się czarno-białe (natywnie) — 🟡 do sprawdzenia w podglądzie
 - Wzór: nagranie Piotra (strona Teri Sanders). Tylko natywne funkcje Framera, bez komponentów kodowych.
