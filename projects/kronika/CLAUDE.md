@@ -1330,6 +1330,13 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   bez separatora; aktywna zakładka tło rgb(51,51,51) + „Button Active” biały, nieaktywna bez tła + „Button” rgb(51,51,51),
   hover nieaktywnej tło #F3F3F3 (jak hover strzałek). **Strzałki `bsJyWg0TA` ukryte** na wszystkich breakpointach.
   Mobile: wiersz tytułu start + odstęp 16 z zawijaniem (przełącznik pod tytułem).
+  **Uszlachetnienie (prośba: „ui-owo bardzo lekki i szlachetny”)** - na Home komponent ma teraz styl **A**: ramka 1 px
+  rgba(26,26,26,0.12), padding 2, odstęp 2, aktywny segment białe tło + bardzo delikatny cień, „Button Active” #1A1A1A,
+  nieaktywny bez tła „Button Thin” #656766, hover rgba(26,26,26,0.03), przejście 0,2 s. Druga zakładka nazywa się teraz
+  **„Najnowsze”** (zmiana użytkownika). Na stronie roboczej `ofSxcexRd` blok „Przełącznik segmentowy - propozycje
+  (lekkie)” `wa3GaVby7` z 5 statycznymi propozycjami: **A** (jak na Home), **B** jasnoszara szyna 5 % bez ramki + biały
+  aktywny, **C** same obrysy (aktywny w ramce 1 px #1A1A1A), **D** cienka ramka z kreską podziału, aktywny tylko
+  pogrubionym tekstem, **E** zaokrąglona pigułka (jak A, promień 999). Czeka na wybór użytkownika.
 
 - 2026-11-29 - **Framer, Home: hero dopasowane do paska gov.pl 60 px** (użytkownik zmniejszył pasek „Pasek gov.pl”
   `Dv7HrsC6v` do 60 px; między paskiem a ciemnym hero była przerwa). Na Desktop 1024, Tablecie i Dużym desktopie
