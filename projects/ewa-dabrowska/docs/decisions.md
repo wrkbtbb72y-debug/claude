@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-29 · Works: bez szarości na hover, lista CMS z powrotem bez komponentu — ✅
+- Prośba Piotra: usunąć efekt przyciemniania (szarości) zdjęć na hover na `/works`; komponent zlikwidować, jeśli zbędny.
+- Komponent `works-grid` `Z8nODCpnU` istniał tylko dla gestu Hover, więc: instancja odłączona (Detach) → zwykła lista
+  CMS `Wh3PMAP_y` na stronie; usunięta kolorowa kopia zdjęcia i pointer events „none”; komponent usunięty.
+  Wygląd siatki bez zmian (gap 60 / 70 px przywrócony na Desktop Large, bo Detach go wyzerował).
+- `/works-2` (komponent `works-columns` z tym samym hoverem) **bez zmian** - prośba dotyczyła `/works`.
+- Wpisy z 2026-11-28 / 29 o szarości na `/works` są nieaktualne.
+
 ### 2026-11-29 · Hover w menu: napis znów dzieli się kolorem na krawędzi pasa (2. raz) — ✅
 - Problem (nagranie Piotra): po najechaniu napis zmieniał kolor płynnie cały naraz.
 - Przyczyna: przy przenoszeniu kolorów na zmienne (2026-11-29, navi-top) kopia napisu w `wipe` dostała kolor
