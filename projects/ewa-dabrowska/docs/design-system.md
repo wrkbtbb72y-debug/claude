@@ -49,6 +49,8 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 |---|---|---|---|---|---|
 | Heading 1 Narrow | `j1PLXPFTE` | Instrument Serif 400 | 132 / 100 / 56 | 80% | Hero, linia 1 („Land-Art”) |
 | Heading 1 Wide | `p91ikxZED` | Instrument Serif 400 | 132 / 92 / 56 | 110% | Hero, linia 2 („& Sculpture”) |
+| Body | `nwB15h86E` | Instrument Serif 400 | 48 (≥ 1473) / 40 (< 1473) | 120% | Zdanie intro na Works (h1) |
+| tytuły stron małe | `xWS0oOXIb` | Instrument Sans 400 | 18 | 140% | Etykieta „Projects” na Works |
 | Body 2 Instrument | `pHLTmOCkW` | Instrument Serif 400 | 18 / 16 | 140% | Podtytuł hero (biel 60%) |
 | Intro Quote | `DNPvqvyeg` | ABC Arizona Mix Condensed 300 | 34 / 30 / 24 | 120% | Intro, cytat w About |
 | Practice Title | `oiJIGsspQ` | ABC Arizona Mix Condensed 300 | 24 / 22 | 120% | Pozycje listy Practice |

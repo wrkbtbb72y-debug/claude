@@ -40,7 +40,14 @@ Group, International, Festival, Open-air) · Link `mM2hTlwr3`.
 Pasek: instancja `Cxpmcf8o_` komponentu navi-top (ciemne kolory przez zmienne; na Desktop `tGNBX0wX_` ukryta, widoczna na Desktop Large).
 
 
-Content `kDTP4qNSL` → tytuł „Works” (Heading 1 Narrow) + **lista CMS** `Wh3PMAP_y` „works-grid” (zwykła ramka na
+Content `kDTP4qNSL` → **intro** `Ygbxur3Y3` (etykieta „Projects” `Vebjbm86F`, preset „tytuły stron małe”; zdanie
+`mW2GzglC8` „My projects reflect…”, preset Body, **h1**; na obu breakpointach tak samo od 2026-11-29) →
+**featured-tiles** `SjTZdp40g` (2 kafelki w rzędzie, gap 70 px / Desktop Large 20 px - jak kolumny siatki):
+  - `T5hvTE5Mc` **tile-latest** = lista CMS Works z limitem **1** (pierwsza praca wg ręcznej kolejności = najnowsza):
+    zdjęcie `JI9BzWCwY` (Cover image, proporcje 3:2) + „Latest project” (Caption) + tytuł (Practice Title, Night, h2);
+  - `jGwVdGt6q` **tile-map**: `lK_rOjCYQ` **placeholder grafiki** (Line 30%, 3:2 - do podmiany) + „Projects map” (Caption)
+    + „Where to see my works” (Practice Title, Night, h2). Bez linku - strona/mapa jeszcze nie istnieje.
+→ **lista CMS** `Wh3PMAP_y` „works-grid” (zwykła ramka na
 stronie, nie komponent; Works, siatka 4 kolumny, gap **60 / 70 px** - także na Desktop Large, wiersze Fit, szerokość 1fr)
 → karta `lbUC0H0xC` (stack pionowy, gap 10 px) → **media** `cWtk_X3QV` (zdjęcie `a_8Jjyzl0`: Cover image, szerokość 1fr,
 wysokość **Fit Image**) + tytuł `ZISU_ZbLv` (Title).
