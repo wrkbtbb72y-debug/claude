@@ -1304,6 +1304,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   dodane** `qGdfqmYeY` - różnią się tylko aktywną zakładką (białe tło, „Button Active”, aria-selected). Każda zakładka
   ma klik → SET_VARIANT na swój wariant. **Lista kart celowo się nie zmienia** (decyzja użytkownika). Instancja na Home
   `zIRp805ZS` (domyślnie Wszystkie, na wszystkich breakpointach).
+  **Usunięta opcja „Wszystkie”** (prośba użytkownika, ten sam dzień): zostały dwie zakładki - **Polecane** (wariant
+  główny `KzMwIn43u`, domyślny na Home) i **Ostatnio dodane** `qGdfqmYeY`; stary wariant „Polecane” `IYNvUXzXf`
+  usunięty (zbędny).
 
 - 2026-11-29 - **Framer, Home: hero dopasowane do paska gov.pl 60 px** (użytkownik zmniejszył pasek „Pasek gov.pl”
   `Dv7HrsC6v` do 60 px; między paskiem a ciemnym hero była przerwa). Na Desktop 1024, Tablecie i Dużym desktopie
