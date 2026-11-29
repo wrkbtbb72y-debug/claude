@@ -5,6 +5,20 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-29 · Works: intro na obu breakpointach + dwa kafelki nad listą (najnowszy projekt, mapa) — 🟡 teksty i grafika do dopracowania
+- Prośba Piotra: sekcję intro z Desktop Large („Projects” + „My projects reflect my dedication to timelessness…”) włączyć
+  wszędzie; pod nią, nad listą prac, dwa kafelki w rzędzie na całą szerokość treści.
+- Intro: na Desktop wartości ustawione jak na Desktop Large i nadpisania Desktop Large zresetowane (jedno źródło).
+  Strona Works ma tylko 2 breakpointy (Desktop ≤ 1472 i Desktop Large) - Tablet / Phone nie istnieją.
+  Zdanie intro dostało tag **h1** (strona nie miała h1 po zmianie „Works” → „Projects”).
+- ⚠ Zmiana presetu **Body** `nwB15h86E` (używany tylko tu): poniżej 1473 px miał 106 px (przy 48 px powyżej) - ustawione
+  **40 px**, inaczej zdanie byłoby ogromne na Desktop.
+- Kafelek 1: lista CMS z limitem 1 → zawsze pierwsza praca z ręcznej kolejności (teraz „Słoneczny Stwór”), sam się
+  zaktualizuje po zmianie kolejności. Kafelek 2: szary placeholder grafiki (Piotr jeszcze nie wie jaka).
+- Teksty (propozycja, spójne z resztą: pierwsza osoba artystki, mała etykieta + szeryfowy tytuł jak w Practice):
+  „Latest project” / tytuł pracy; „Projects map” / „Where to see my works”. Do akceptacji - alternatywy w odpowiedzi.
+- Kafelki bez linków (brak strony projektu i mapy).
+
 ### 2026-11-29 · Kolejność Work: pozostałe prace od najnowszych — ✅
 - Prośba Piotra. Pierwsze trzy bez zmian (Słoneczny Stwór, Taniec deszczu, Herd), dalej wg roku z CMS malejąco;
   przy tym samym roku zachowana dotychczasowa kolejność, zakres lat liczony po roku końcowym („Głowy i popiersia”
