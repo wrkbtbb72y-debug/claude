@@ -129,6 +129,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Rozwiązanie natywne: komponent **work-image-reveal** z gestem Hover - zdjęcie jest o 9 px większe od okienka i
   przycięte; na hover okienko powiększa się o 9 px, a zdjęcie zostaje w miejscu. Przejście 0,4 s jak inne efekty.
 - Poprawka (Piotr): **górna krawędź bez przycięcia i bez odsłaniania** - okienko rośnie tylko w boki i w dół. Wielkość zmniejszona do **6 px** (Piotr).
+- Kolejna poprawka (Piotr): szybciej - **0,3 s** zamiast 0,4 s; zdjęcie na hover powiększa się o **1%** (od górnej krawędzi,
+  żeby góra dalej nie była przycinana).
 - Hovera nie da się sprawdzić screenshotem - do potwierdzenia w Preview.
 
 ### 2026-11-29 · Works (Desktop Large): nierówna siatka wg zasad z Oraiste — 🟡 do oceny przez Piotra
