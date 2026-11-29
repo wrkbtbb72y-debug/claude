@@ -1340,6 +1340,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   **Tytuły kart „Nasze Zasoby” (Duży desktop):** użytkownik zmienił na canvasie 2. kartę (tytuł „Motyle w Ogniu”, autor
   „Henry Everett Smith”); na prośbę o inny tytuł (powtarzało się „w Ogniu” z 3. kartą) → **„Portret z motylem”** (roboczy,
   `XjMbofAH4qLXqd9k2m`). Na Desktop 1024 / Tablecie / Mobile ta karta ma nadal stary tytuł „Harry Everett Smith”.
+  **Odstępy w białym polu kart ujednolicone wg Dużego desktopu** (prośba użytkownika): „card-text” padding
+  **16 / 16 / 24 / 16**, odstęp Meta row - tytuł **28 px**, tytuł - autor **4 px** - ustawione w primary (wszystkie
+  breakpointy); usunięte nadpisanie 1. karty na Mobile (było 32 px z góry i 8 px pod tytułem).
 
 - 2026-11-29 - **Framer, Home: hero dopasowane do paska gov.pl 60 px** (użytkownik zmniejszył pasek „Pasek gov.pl”
   `Dv7HrsC6v` do 60 px; między paskiem a ciemnym hero była przerwa). Na Desktop 1024, Tablecie i Dużym desktopie
