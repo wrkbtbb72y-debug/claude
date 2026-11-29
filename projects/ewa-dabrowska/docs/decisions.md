@@ -6,21 +6,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ---
 
 ### 2026-11-29 · Hero: przy scrollu napis i rzeźba lekko ciemnieją i zjeżdżają 80 px w dół — ✅
-- Prośba Piotra: tytuł „Land-Art / & Sculpture”, podtytuł i wycięte zdjęcie rzeźby po rozpoczęciu scrolla mają lekko
-  pociemnieć i obniżyć się o 80 px (podobny efekt był wcześniej, ale zniknął - prawdopodobnie razem ze starym węzłem Hero
-  `MbHe0i_sG`, zastąpionym przez `tkpbRnmVq`).
-- Tylko natywnie: **Scroll Transform** (`styleTransformEffect`, trigger Scroll Target, viewport start) na `wrapper`
-  `ORa68RRJe` (zawiera `typo` i `photo wrapper`): pierwszy krok **bez celu** = start strony (opacity 1, y 0), drugi krok
-  `depth-entry-range` `c5UF32hjk` (opacity 0,6, y +80 px). Czyli efekt trwa, dopóki sekcja Projects nie przykryje Hero.
-- 🟡 Wersja 3 (aktualna, do sprawdzenia w podglądzie): **viewport end**, krok 1 = `depth-entry-range` `c5UF32hjk`
-  (opacity 1, y 0), krok 2 = `outro-text-start` `ic_jEqNBV` (**opacity 0,4**, y +80 px) - oba znaczniki poza elementami
-  sticky, wzór jak działający podtytuł `pky5JYXw5`. Wersja 2 (krok 1 bez celu, viewport start) działała tylko na Phone,
-  a opacity 0,6 było prawie niewidoczne - stąd 0,4.
-- ❌ Pierwsza wersja (ten sam dzień) miała pierwszy krok z celem `hero` - w podglądzie nie działała. Hero jest **sticky**,
-  więc nie nadaje się na cel Scroll Target (to samo wyszło 2026-11-28 przy nawigacji). Wzór, który działa: pasek
-  Projects `a4blNq1t9` (pierwszy krok bez celu).
-- „Przyciemnienie” = opacity 0,6 na tle Night - Scroll Transform nie ma jasności/filtra. Mocniej/słabiej: zmień opacity
-  drugiego kroku. Dziedziczone na Tablet / Phone. Strzałka i ikony social nie są w `wrapper`, więc się nie ruszają.
+- Prośba Piotra: tytuł „Land-Art / & Sculpture”, podtytuł i wycięta rzeźba po rozpoczęciu scrolla lekko ciemnieją
+  i obniżają się o 80 px (efekt był wcześniej, ale zniknął - prawdopodobnie razem ze starym Hero `MbHe0i_sG`).
+- **Rozwiązanie (wzór od Piotra: projekt „Wild Slider copy”, `hero-composition` `qbeIFS7Cg`):** efekt **Appear**
+  z wyzwalaczem **Scroll Direction** na `wrapper` `ORa68RRJe` (zawiera `typo` i `photo wrapper`): opacity **0,8**,
+  y **+80 px**, tween 0,8 s (ease 0.44/0/0.56/1), replay. Przewinięcie w dół = zjazd i przyciemnienie, powrót w górę =
+  wraca. W oryginale było y +40 px. Dziedziczone na Tablet / Phone. Strzałka i ikony social stoją w miejscu.
+- ❌ Nie zadziałało (ten sam dzień), 3 podejścia ze **Scroll Transform** (`styleTransformEffect`, Scroll Target):
+  (1) start od kotwicy `hero` - Hero jest sticky, nie działa jako cel; (2) pierwszy krok bez celu + `depth-entry-range`
+  - działało tylko na Phone; (3) viewport end, `depth-entry-range` → `outro-text-start` - nie działało nigdzie.
+  Wniosek: na tym Hero używać Appear / Scroll Direction, nie Scroll Transform.
 
 ### 2026-11-29 · navi-top: kolory na zmiennych - na Works ciemny pasek i ciemne menu — ✅
 - Prośba Piotra: na `/works` (jasne tło) elementy paska w kolorze Night, a rozwinięte menu odwrotnie niż na Home
