@@ -1318,6 +1318,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   linia 1 px #999 pod spodem, odstęp 12, zakładki 32 px z paddingiem 4; aktywna „Button Active” #1A1A1A + kreska
   3 px #1A1A1A, nieaktywna „Button Thin” #656766. Oba warianty (Polecane / Ostatnio dodane) i klikanie bez zmian;
   instancja na Home `zIRp805ZS` ma wysokość auto. Tło komponentu celowo przezroczyste (stoi na tle sekcji).
+  **Zmiana: Propozycja 2 z podkreśleniem** (ten sam dzień, prośba użytkownika): bez szarej linii bazowej; między
+  zakładkami separator „/” (#999, „Button Thin”, ramka „Separator” `kYVoiwVSw` 32 px), odstęp 10; zakładki 32 px,
+  padding 4/0 (kreska na szerokość tekstu), aktywna ma kreskę 3 px #1A1A1A pod tekstem, nieaktywna przezroczystą
+  (żeby wysokości się zgadzały). Teksty jak w Propozycji 1 (aktywna „Button Active”, nieaktywna „Button Thin” #656766).
 
 - 2026-11-29 - **Framer, Home: hero dopasowane do paska gov.pl 60 px** (użytkownik zmniejszył pasek „Pasek gov.pl”
   `Dv7HrsC6v` do 60 px; między paskiem a ciemnym hero była przerwa). Na Desktop 1024, Tablecie i Dużym desktopie
