@@ -34,6 +34,7 @@ CMS „Works” we Framerze. Wypełnione wyłącznie faktami z portfolio i z naz
 | `description_pl` | richtext | `portfolio` = tekst artystki jest w `sources/portfolio-2026-09.md`; `—` = portfolio nie ma opisu; `TODO` = brak |
 | `description_en` | richtext | tłumaczenie/redakcja (strona powstaje najpierw po angielsku) |
 | `featured` | boolean | na stronie głównej |
+| _(tylko w CMS)_ Show on Works | boolean | czy praca jest na liście `/works` (domyślnie tak; pole CMS `c4VVHNZrN`, 2026-11-29) |
 | `on_site` | — | gdzie praca jest teraz użyta na stronie (pomocnicze, nie do CMS) |
 | `status` | — | `draft` / `ready` (komplet, zaakceptowane) / `live` (w CMS) |
 | `notes` | — | pytania i rozbieżności do wyjaśnienia (nie do CMS) |
