@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-29 · Works: pod tytułem lokalizacja, pod nią rok — ✅
+- Prośba Piotra. Na liście `/works` każda karta: tytuł → **Location** (pole CMS `CkNmLthkp`) → **Year** (`q0COQSAiL`),
+  oba w presecie Caption (14 px, Muted), znikają, gdy pole jest puste. Bez kraju (osobne pole Country) - do decyzji.
+- Puste dane w CMS: lokalizacji brak przy Słonecznym Stworze, Pannie z kokiem, Płaskorzeźbie, Leżącej bogini, Głowie
+  olmeckiej, Głowach i popiersiach, Wirowaniu, Śladzie, Państwie Gąbczakach, Obsesji i Kłosie; roku brak przy Słonecznym
+  Stworze i Kłosie. Nie uzupełniać z głowy - dane od artystki.
+- `/works-2` bez zmian (tytuły ukryte).
+
 ### 2026-11-29 · CMS Works: pole „Show on Works” decyduje, co jest na `/works` — ✅
 - Prośba Piotra. Nowe pole Toggle **Show on Works** `c4VVHNZrN` (za „Featured on Home”), domyślnie On, włączone
   we wszystkich 28 pracach. Filtr „Show on Works is On” na liście `works-grid` `Wh3PMAP_y` i w kafelku „Latest project”

@@ -50,7 +50,8 @@ Content `kDTP4qNSL` → **intro** `Ygbxur3Y3` (etykieta „Projects” `Vebjbm86
 → **lista CMS** `Wh3PMAP_y` „works-grid” (filtr **Show on Works = On**) (zwykła ramka na
 stronie, nie komponent; Works, siatka 4 kolumny, gap **60 / 70 px** - także na Desktop Large, wiersze Fit, szerokość 1fr)
 → karta `lbUC0H0xC` (stack pionowy, gap 10 px) → **media** `cWtk_X3QV` (zdjęcie `a_8Jjyzl0`: Cover image, szerokość 1fr,
-wysokość **Fit Image**) + tytuł `ZISU_ZbLv` (Title).
+wysokość **Fit Image**) + tekst `eAqBAl8LK` (gap 2 px): tytuł `ZISU_ZbLv` (Title), **lokalizacja** `biv0m17f_`
+(pole Location, Caption) i **rok** `QxYbxYLkT` (pole Year, Caption) - oba ukryte, gdy pole puste (2026-11-29).
 **Bez efektu hover** (2026-11-29, prośba Piotra): usunięty gest szarości i kolorowa kopia zdjęcia; komponent
 `works-grid` `Z8nODCpnU` był potrzebny tylko do tego hovera, więc instancję odłączono (Detach), a komponent usunięto.
 ⚠ Framer nie pozwala ustawić Fit Image na ramce podpiętej do CMS - trzeba najpierw dać zwykłe zdjęcie, ustawić
