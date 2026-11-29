@@ -160,8 +160,8 @@ jKwXMbO36  Desktop Large Primary (fill #000, stack vertical)
    │    B9kXdfngL scroll-arrow · QuXEKed3G socials (qJK7mwyTh Facebook, zztZovkXY Instagram)
    │    Usunięte 2026-11-21 (wyłączone na wszystkich breakpointach): heading-02 „& Sculpture”, stare
    │    „photo wrapper” z wyciętym zdjęciem rzeźby.
-   │    ⚠ Stan 2026-11-29: Hero to `tkpbRnmVq` (sticky, 100vh, Night) → `ORa68RRJe` wrapper (**Scroll Transform:
-   │    viewport end, depth-entry-range → outro-text-start: opacity 1→0,4, y 0→80 px**) → `OtWRtM33I` typo („Land-Art” `wtN8N1EmL`,
+   │    ⚠ Stan 2026-11-29: Hero to `tkpbRnmVq` (sticky, 100vh, Night) → `ORa68RRJe` wrapper (**Appear „Scroll Direction”:
+   │    opacity 0,8 + y 80 px, 0,8 s, replay**) → `OtWRtM33I` typo („Land-Art” `wtN8N1EmL`,
    │    „& Sculpture” `CgUxjs80d`, podtytuł `L_PzTDChT`) + `cijhcPGBz` photo wrapper → `an78vYS_x` wycięta rzeźba;
    │    `X8NHQKNpW` scroll-arrow, `FxENfZO11` socials. Opis wyżej dotyczy starszej wersji Hero.
    ├─ a4blNq1t9  Projects-pasek sticky (59px) — vd9XkMmi0 „Explore projects”
