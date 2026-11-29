@@ -29,7 +29,7 @@ Featured on Home `tG4628spA` · **Show on Works** `c4VVHNZrN` (Toggle, domyślni
 Cover image `DxHd9Q0PN` · Gallery `NYI0ZAt_H` · Description `NM5SrvrVs` (puste) · Materials `iGwXHAKjU` ·
 Dimensions `SSPzrvI4E` · Context `c28BHMS4b` · Collaborators `ZUuWu0sXo` · Location `CkNmLthkp` ·
 Country `GYOtKiSnZ` · Can visit `bP3XnnkGZ` (puste) · Google Maps `rzQH2k1i0` · Video `Dy1n8eRUL` ·
-Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`) · Column `CUp2nDYZa` (Left / Right - kolumna na `/works-2`).
+Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · Works offset `LJMNedZO8` (enum Top / Nudge / Middle / Bottom - przesunięcie zdjęcia w dół na `/works`, Desktop Large) · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`) · Column `CUp2nDYZa` (Left / Right - kolumna na `/works-2`).
 
 **Exhibitions** `T6szg68Z3` — 18 wystaw. Pola: Title `rqF5Iwx_r` · Slug `eiaa4zvBL` · Year (number)
 `VzrrcKmZt` · Venue `N7AuqP9nD` · City `p75Rs9FWW` · Country `qQ9KgIhrq` · Type `VtyAOyIX1` (Solo,
@@ -56,6 +56,16 @@ wysokość **Fit Image**) + tekst `eAqBAl8LK` (gap 2 px): tytuł `ZISU_ZbLv` (Ti
 `works-grid` `Z8nODCpnU` był potrzebny tylko do tego hovera, więc instancję odłączono (Detach), a komponent usunięto.
 ⚠ Framer nie pozwala ustawić Fit Image na ramce podpiętej do CMS - trzeba najpierw dać zwykłe zdjęcie, ustawić
 Fit Image, a potem podpiąć Cover image.
+
+**Stan z 2026-11-29 (odczyt):** `/works` ma dwa breakpointy - Desktop `tGNBX0wX_` (do 1472 px, primary) i **Desktop Large**
+`VtETNlscV` (od 1473 px, replika). Lista prac jest wpięta bezpośrednio na stronie: **works-grid** `Wh3PMAP_y` (CMS Works,
+filtr `c4VVHNZrN` = true, siatka 4 kolumny) → karta `lbUC0H0xC` = [**offset spacer** `RHYjAyMca` (1 px)] + [**work (image + text)**
+`FS_sdnatP`: media `cWtk_X3QV` + Text `eAqBAl8LK` (Title, Location, Year), gap 10 px].
+**Nierówna siatka (wzór Oraiste, 2026-11-29) - tylko Desktop Large:** gap siatki **80 px / 80 px**; gap karty podpięty do pola
+CMS **Works offset** `LJMNedZO8` (Top `xd9ZOVayk` = 0, Nudge `XboAWat9S` = 24 px, Middle `EorNs9Oak` = 64 px,
+Bottom `EkOZKBftu` = 152 px) - zdjęcie zjeżdża w dół komórki. Na Desktop gap karty = 0 (bez przesunięć), siatka 60 / 70 px.
+Zasada: piony u góry (Top / Nudge), poziome na zmianę góra / środek / dół, sąsiedzi w rzędzie różni. Nowa praca bez
+wartości = Top. Szczegóły zasady: `inspiracje/` (wpis „Nierówna siatka portfolio w 4 kolumnach”).
 
 ## Strona Works (2 kolumny) `/works-2` `dPD4WNbb7` (kopia `/works`, 2026-11-28; tylko Desktop `jrGG2Rt6v`)
 
