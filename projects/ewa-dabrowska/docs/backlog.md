@@ -39,6 +39,11 @@
       za paddingiem 60px. Proponowana poprawka: Z Index = 5 na `hVUwmnJJl` (powyżej stopki 4 i
       Projects 2–3).
 
+- [ ] Home Tablet/Phone: efekty scrolla zdjęć w Projects (np. `Back 2`–`Back 7`, `Middle`, `Front` w replikach) mają
+  pierwszy krok z celem `MbHe0i_sG` (stary Hero, którego już nie ma) - sprawdzić w podglądzie i podmienić na `tkpbRnmVq`
+  (wykryte 2026-11-29).
+- [x] Hero: lekkie przyciemnienie + zjazd 80 px przy scrollu przywrócone (2026-11-29, decisions.md).
+
 ## P1 — fundamenty pod rozbudowę
 
 - [x] **Przełącznik języków EN / PL w Nav Bar** — dodany wizualnie we wszystkich 4 wariantach (2026-11-15);
