@@ -12,6 +12,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Tylko natywnie: **Scroll Transform** (`styleTransformEffect`, trigger Scroll Target, viewport start) na `wrapper`
   `ORa68RRJe` (zawiera `typo` i `photo wrapper`): pierwszy krok **bez celu** = start strony (opacity 1, y 0), drugi krok
   `depth-entry-range` `c5UF32hjk` (opacity 0,6, y +80 px). Czyli efekt trwa, dopóki sekcja Projects nie przykryje Hero.
+- 🟡 Wersja 3 (aktualna, do sprawdzenia w podglądzie): **viewport end**, krok 1 = `depth-entry-range` `c5UF32hjk`
+  (opacity 1, y 0), krok 2 = `outro-text-start` `ic_jEqNBV` (**opacity 0,4**, y +80 px) - oba znaczniki poza elementami
+  sticky, wzór jak działający podtytuł `pky5JYXw5`. Wersja 2 (krok 1 bez celu, viewport start) działała tylko na Phone,
+  a opacity 0,6 było prawie niewidoczne - stąd 0,4.
 - ❌ Pierwsza wersja (ten sam dzień) miała pierwszy krok z celem `hero` - w podglądzie nie działała. Hero jest **sticky**,
   więc nie nadaje się na cel Scroll Target (to samo wyszło 2026-11-28 przy nawigacji). Wzór, który działa: pasek
   Projects `a4blNq1t9` (pierwszy krok bez celu).
