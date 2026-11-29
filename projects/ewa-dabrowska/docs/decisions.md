@@ -22,8 +22,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   (`row` paddingTop / gap w `line above + text`), więc wysokość wierszy i rozstaw kresek się nie zmieniły.
   Napis hover w `wipe` też podniesiony o 4 px (bottom 2,5 → 6,5 / 1,5 → 5,5 / 3 → 7).
 
-### 2026-11-29 · navi-top: wysokość paska 74 → 80 px — ✅
-- Prośba Piotra. Zmienione w komponencie `navi-top` `TResx8GqO`: pasek `kNqO7Bcte` (oba warianty), wariant
+### 2026-11-29 · navi-top: wysokość paska 74 → 80 → 100 px — ✅
+- Prośba Piotra (najpierw 80 px, tego samego dnia 100 px). Zmienione w komponencie `navi-top` `TResx8GqO`: pasek `kNqO7Bcte` (oba warianty), wariant
   **navi-closed** `lmfEqZApa` oraz `Bottom` panelu menu `OPG86_Pmg` w navi-closed (musi być równy wysokości paska).
   Dotyczy wszystkich instancji (Home, Works i kopie Home).
 
