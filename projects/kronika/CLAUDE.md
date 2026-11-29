@@ -1344,6 +1344,16 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   **16 / 16 / 24 / 16**, odstęp Meta row - tytuł **28 px**, tytuł - autor **4 px** - ustawione w primary (wszystkie
   breakpointy); usunięte nadpisanie 1. karty na Mobile (było 32 px z góry i 8 px pod tytułem).
 
+- 2026-11-29 - **Framer: nawigacja „skakała” przy powrocie na górę strony** (zgłoszenie użytkownika z nagraniem).
+  Przyczyna: override `NaviScrollReveal.tsx` (`withScrollReveal` na „Nawigacja sticky”, `withScrollVariant` na „Navi
+  Kronika”) przełącza komponent „Navi” `SWJhT9Gb9` między wariantem przezroczystym a „White BG”; te warianty mają
+  **różne warstwy** (np. na Dużym desktopie rozwijane „O NAS”/„ZASOBY”, inne odstępy), a przejście spring z odbiciem
+  „przelewało” jedne w drugie - napisy jechały w bok i w górę. W spoczynku oba warianty stoją identycznie (sprawdzone).
+  Poprawka w kodzie: przy zmianie przypięty / góra komponent dostaje nowy `key` - przełączenie bez animacji
+  przejścia; próg „na górze” 68 → **60 px** (Mobile < 810 px: 56) po zmniejszeniu paska gov.pl. Strona projektowa
+  „Design” (`G3pEUaHiE`, używa tego samego kodu) wyrównana do 60 px (sticky top −60, Navi i gradient hero top 60).
+  Do sprawdzenia przez użytkownika w podglądzie (przewijanie nie działa na canvasie).
+
 - 2026-11-29 - **Framer, Home: hero dopasowane do paska gov.pl 60 px** (użytkownik zmniejszył pasek „Pasek gov.pl”
   `Dv7HrsC6v` do 60 px; między paskiem a ciemnym hero była przerwa). Na Desktop 1024, Tablecie i Dużym desktopie
   68 → **60 px**: górny gradient hero `qj8QmI0tY` (top), treść hero `RH_NmA3yK` (padding góra), „Nawigacja sticky”
