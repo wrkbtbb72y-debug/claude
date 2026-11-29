@@ -1299,6 +1299,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   (jak użytkownik poprawił w wariancie D). Mobile: wiersz tytułu z zawijaniem (space-between, góra) - tytuł i strzałki
   w 1. linii, przełącznik w 2. (strzałki mają dolny padding 16). Usunięte stare nadpisania tekstu zakładek
   na breakpointach (na Dużym desktopie „Polecane” było ciemne).
+  **Przełącznik klikalny (ten sam dzień, prośba użytkownika):** ramka zamieniona w komponent **„Przełącznik
+  kategorii”** `vT0MVvJDS` z wariantami **Wszystkie** `KzMwIn43u` (główny), **Polecane** `IYNvUXzXf`, **Ostatnio
+  dodane** `qGdfqmYeY` - różnią się tylko aktywną zakładką (białe tło, „Button Active”, aria-selected). Każda zakładka
+  ma klik → SET_VARIANT na swój wariant. **Lista kart celowo się nie zmienia** (decyzja użytkownika). Instancja na Home
+  `zIRp805ZS` (domyślnie Wszystkie, na wszystkich breakpointach).
 
 - 2026-11-29 - **Framer, Home: hero dopasowane do paska gov.pl 60 px** (użytkownik zmniejszył pasek „Pasek gov.pl”
   `Dv7HrsC6v` do 60 px; między paskiem a ciemnym hero była przerwa). Na Desktop 1024, Tablecie i Dużym desktopie
