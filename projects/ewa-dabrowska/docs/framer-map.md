@@ -61,6 +61,7 @@ Fit Image, a potem podpiąć Cover image.
 Instancja `v_HaIKohs` komponentu **works-columns** `URXZrDPaX` (Variant 1 `yqSkMZvz9`, gest **Hover** `yeVZWKSGb`:
 zdjęcia Grayscale 100%, przejście 0,4 s). W środku `columns`: dwie **niezależne** kolumny (poziomy stack, gap **8 px**,
 **max 880 px**, wyśrodkowane), każda to osobna lista CMS (stack pionowy, równy odstęp **40 px**):
+- obie listy mają też filtr **Show on Works = On** (2026-11-29);
 - lewa: filtr **Column = Left**; karta = [rozpórka 0 px] + [zdjęcie (+ tytuł)] - zdjęcie dosunięte do środka;
 - prawa: filtr **Column = Right**; karta = [zdjęcie (+ tytuł)] + [rozpórka].
 Rozmiar zdjęcia: **gap** karty podpięty do pola CMS **Grid size** (Large = 0, Medium = 90 px, Small = 170 px; kolumna

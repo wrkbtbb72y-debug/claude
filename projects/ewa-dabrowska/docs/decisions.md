@@ -10,7 +10,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   we wszystkich 28 pracach. Filtr „Show on Works is On” na liście `works-grid` `Wh3PMAP_y` i w kafelku „Latest project”
   `T5hvTE5Mc` (pokazuje najnowszą z zaznaczonych). Kafelek dostał Empty State („No projects to show yet.”).
 - Sprawdzone: po wyłączeniu pola przy „Słonecznym Stworze” kafelek pokazał „Taniec deszczu”; pole przywrócone.
-- Draft nadal ukrywa pracę wszędzie; `/works-2` nie ma tego filtra (filtruje tylko po Column).
+- Draft nadal ukrywa pracę wszędzie. Tego samego dnia filtr dodany też na `/works-2` (obie listy w komponencie
+  `works-columns`: `zsMcZqnHX` lewa, `e2abxzGp4` prawa - Column AND Show on Works); sprawdzone tym samym testem.
 - Obsługa: CMS → Works → praca → przełącznik „Show on Works”.
 
 ### 2026-11-29 · Works: intro na obu breakpointach + dwa kafelki nad listą (najnowszy projekt, mapa) — 🟡 teksty i grafika do dopracowania
