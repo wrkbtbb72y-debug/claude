@@ -5,7 +5,7 @@ na kategorie, z wizualną mapą. **Nie jest projektem klienta** — można z nie
 sesji (np. „pokaż nawigacje z biblioteki, przydadzą się dla Ewy Dąbrowskiej”).
 Ścieżki w tym pliku są względem folderu `inspiracje/`.
 
-- **Mapa (Artifact, do oglądania):** _TODO — link pojawi się po pierwszej publikacji_
+- **Mapa (Artifact, do oglądania):** https://claude.ai/artifact/VXekrohMVsnEX2uaqf5L9K (opublikowana 2026-11-29)
 - **Mapa w repo:** `MAPA.md` (widoczna na GitHubie) i `mapa.html` (pełna wersja z filtrami)
 
 ## Co gdzie leży
@@ -28,7 +28,7 @@ sesji (np. „pokaż nawigacje z biblioteki, przydadzą się dla Ewy Dąbrowskie
    wrzucić screeny i zatwierdzić (*Commit changes*). Linki i komentarze podać w czacie albo w
    nazwie pliku. Potem napisać Claude’owi: „przejrzyj skrzynkę inspiracji”.
 3. **Sam link** (bez screena) — Claude robi screen sam, **o ile** sieć środowiska wpuszcza daną
-   stronę. Obecnie środowisko blokuje strony zewnętrzne (sprawdzone 2026-11-20); wtedy poproś
+   stronę. Środowisko wpuszcza tylko dopisane adresy (stan 2026-11-29); gdy strona jest zablokowana, poproś
    o screen albo zaproponuj zmianę dostępu do sieci w ustawieniach środowiska.
 
 ## Procedura dla Claude’a (każdy nowy element)
