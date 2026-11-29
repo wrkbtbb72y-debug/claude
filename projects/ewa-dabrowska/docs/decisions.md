@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-29 · Kolejność Work: „Taniec deszczu” na 2. miejscu (jako „Tancerz”) — ✅ (do potwierdzenia u artystki)
+- Ewa (7.10.2026) chciała: 1. „Słoneczny Stwór”, 2. „Tancerz”, 3. „Dziki” (= „Herd”). Pracy „Tancerz” nie ma w portfolio
+  ani na Dysku; Piotr uznał, że to **„Taniec deszczu”** (2026, Siennica Różana, postać w tanecznej pozie) - założenie,
+  nie potwierdzone przez artystkę (warto dopytać).
+- Zmiana: w CMS Works „Taniec deszczu” przesunięty na 2. pozycję (kolejność ręczna kolekcji - listy nie mają sortowania)
+  i pole Order = 2; w `content/works.csv` order = 2 i wiersz po „Słonecznym Stworze”. Kolejność: Słoneczny Stwór,
+  Taniec deszczu, Herd, dalej bez zmian. Dotyczy też `/works-2` (te same pozycje kolekcji).
+
 ### 2026-11-29 · Home: przycisk „Subtext” (Intro Subtext) nie przenosił na /works — ✅
 - Instancja `pky5JYXw5` (komponent **Intro Subtext** `dLnxv11ux`) miała poprawny link `/works` (zmienna Link
   `ZlZ4qlIVb`), ale jej rodzic `Subtext` `bbLHRjnOg` ma **pointer events: none** (żeby nie blokował zdjęć pod spodem),

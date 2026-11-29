@@ -83,7 +83,7 @@
       Od 2026-11-20 Contact jest w pasku na stałe (prawa strona); potrzebny ciemny wariant przycisku `flntBxkgE`.
 - [ ] **Pytania do artystki po lekturze portfolio** (szczegóły w kolumnie `notes` w `content/works.csv`):
       „Słoneczny Stwór”, „Kłos”, „Wszechkarmicielka” — brak w portfolio (dane?); czy „Tancerz” =
-      „Taniec deszczu”?; „Wszechkarmicielka” — część „Żywiciała”?; rok „Państwa Gąbczaków” i
+      „Taniec deszczu”? (Piotr przyjął, że tak - 2026-11-29; potwierdzić u artystki); „Wszechkarmicielka” — część „Żywiciała”?; rok „Państwa Gąbczaków” i
       „Obsesji” (portfolio 2014, pliki 2015); pisownia „Kroppemaan”; zdjęcia Ewy — które na About.
 - [ ] **Zdjęcia:** zmniejszyć pliki z aparatu (10–31 MB) przed Framerem; brakuje folderów zdjęć dla
       części prac z portfolio (lista w `works.csv` → `notes`).
