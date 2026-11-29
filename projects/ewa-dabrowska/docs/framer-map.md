@@ -40,21 +40,14 @@ Group, International, Festival, Open-air) · Link `mM2hTlwr3`.
 Pasek: instancja `Cxpmcf8o_` komponentu navi-top (ciemne kolory przez zmienne; na Desktop `tGNBX0wX_` ukryta, widoczna na Desktop Large).
 
 
-Content `kDTP4qNSL` → tytuł „Works” (Heading 1 Narrow) + instancja `KdrgYMHql` komponentu **works-grid** `Z8nODCpnU`
-(szerokość 1fr). W komponencie: wariant **Variant 1** `TMsG9TKPQ` = lista CMS (Works, siatka 4 kolumny, gap 20 px,
-wiersze Fit) → karta `gSXJVQ9rA` (stack pionowy, gap 10 px, do góry) → **media** `O5Pla3Jmz` (zdjęcie `p5k2WywhT`:
-Cover image, szerokość 1fr, wysokość **Fit Image**; nad nim `LKfu7teaT` „image-color (hover)”: absolute, ta sama
-okładka, opacity 0, Hover → opacity 1 w 0,4 s) + tytuł `o2Upy0Xyc` (Title). 2026-11-28: pod zdjęciem tylko tytuł.
-**Hover** (gest) `P6ATF7BCQ`: zdjęcia Grayscale 100%, przejście wariantów 0,4 s. Efekt: najechanie na siatkę →
-wszystkie zdjęcia czarno-białe, najechane zdjęcie pokazuje kolorową kopię.
-⚠ Kopia musi być rodzeństwem zdjęcia (w `media`), nie dzieckiem - filtr Grayscale działa też na dzieci.
-**Hover tylko nad zdjęciami (2026-11-29):** instancja `KdrgYMHql` ma **pointer events: none**, a `media` `O5Pla3Jmz`
-**auto** - szarość włącza się dopiero po najechaniu na zdjęcie, nie w przerwach ani nad podpisem.
-⚠ Framer nie pozwala ustawić pointer events na samym wariancie komponentu - dlatego „none” jest na instancji na stronie.
-Nowa instancja komponentu musi dostać to samo, inaczej hover znów obejmie całą siatkę.
+Content `kDTP4qNSL` → tytuł „Works” (Heading 1 Narrow) + **lista CMS** `Wh3PMAP_y` „works-grid” (zwykła ramka na
+stronie, nie komponent; Works, siatka 4 kolumny, gap **60 / 70 px** - także na Desktop Large, wiersze Fit, szerokość 1fr)
+→ karta `lbUC0H0xC` (stack pionowy, gap 10 px) → **media** `cWtk_X3QV` (zdjęcie `a_8Jjyzl0`: Cover image, szerokość 1fr,
+wysokość **Fit Image**) + tytuł `ZISU_ZbLv` (Title).
+**Bez efektu hover** (2026-11-29, prośba Piotra): usunięty gest szarości i kolorowa kopia zdjęcia; komponent
+`works-grid` `Z8nODCpnU` był potrzebny tylko do tego hovera, więc instancję odłączono (Detach), a komponent usunięto.
 ⚠ Framer nie pozwala ustawić Fit Image na ramce podpiętej do CMS - trzeba najpierw dać zwykłe zdjęcie, ustawić
 Fit Image, a potem podpiąć Cover image.
-⚠ Zmienne strony + Set Variable (pierwsza wersja hovera) nie zadziałały w podglądzie - usunięte.
 
 ## Strona Works (2 kolumny) `/works-2` `dPD4WNbb7` (kopia `/works`, 2026-11-28; tylko Desktop `jrGG2Rt6v`)
 
