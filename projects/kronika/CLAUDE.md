@@ -1325,6 +1325,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   **Przycisk pod listą** (zmiana użytkownika na canvasie): teraz tekst **„Pokaż więcej”** z ikoną `yNxzqfsdo`. Na prośbę
   użytkownika ikona to **plus** - w zestawie ikon „ikony buttonów” `HGfys0xyI` nie było plusa, dodana ikona **„Plus”**
   `B5_gA4TH7` (kopia „Arrow Left”: 24×24, dwie linie 14 px, obrys 1,2 px rgb(51,51,51) jak reszta zestawu).
+  **Przełącznik zamiast strzałek, w stylu strzałek** (prośba użytkownika, wzór: przełącznik segmentowy z wariantu D):
+  komponent `vT0MVvJDS` - ramka 1,14 px rgb(51,51,51) jak „Przycisk strzałki”, bez tła, padding 3, wysokość 33,
+  bez separatora; aktywna zakładka tło rgb(51,51,51) + „Button Active” biały, nieaktywna bez tła + „Button” rgb(51,51,51),
+  hover nieaktywnej tło #F3F3F3 (jak hover strzałek). **Strzałki `bsJyWg0TA` ukryte** na wszystkich breakpointach.
+  Mobile: wiersz tytułu start + odstęp 16 z zawijaniem (przełącznik pod tytułem).
 
 - 2026-11-29 - **Framer, Home: hero dopasowane do paska gov.pl 60 px** (użytkownik zmniejszył pasek „Pasek gov.pl”
   `Dv7HrsC6v` do 60 px; między paskiem a ciemnym hero była przerwa). Na Desktop 1024, Tablecie i Dużym desktopie
