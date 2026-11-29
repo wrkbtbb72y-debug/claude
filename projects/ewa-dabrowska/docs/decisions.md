@@ -128,6 +128,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   na jedną z kilku pozycji (Top 0 / Nudge 24 / Middle 64 / Bottom 152 px ≈ 0 / 8 / 22 / 55% szer. kolumny).
 - Sterowanie nowym polem CMS **Works offset** - Piotr może zmienić pozycję każdej pracy. Rozdanie startowe: piony u góry,
   poziome na zmianę góra / środek / dół. Tylko breakpoint Desktop Large; Desktop bez zmian (można przenieść z przerwą 70 px).
+- Poprawka tego samego dnia (Piotr): **pierwszy rząd ma górne krawędzie zdjęć w jednej linii** (wszystkie Top), żeby siatka
+  zaczynała się równo. Dodana też pozycja **Slight** (14 px ≈ 5%) do drobnych korekt.
 - Przesunięcie przez gap karty + rozpórkę 1 px (padding nie da się podpiąć do pola CMS), jak w `/works-2`.
 
 ### 2026-11-29 · Works: szarość tylko po najechaniu na zdjęcie, nie na całą siatkę — 🟡 do sprawdzenia w podglądzie

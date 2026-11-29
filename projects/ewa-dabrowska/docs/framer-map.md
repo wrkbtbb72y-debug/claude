@@ -62,9 +62,10 @@ Fit Image, a potem podpiąć Cover image.
 filtr `c4VVHNZrN` = true, siatka 4 kolumny) → karta `lbUC0H0xC` = [**offset spacer** `RHYjAyMca` (1 px)] + [**work (image + text)**
 `FS_sdnatP`: media `cWtk_X3QV` + Text `eAqBAl8LK` (Title, Location, Year), gap 10 px].
 **Nierówna siatka (wzór Oraiste, 2026-11-29) - tylko Desktop Large:** gap siatki **80 px / 80 px**; gap karty podpięty do pola
-CMS **Works offset** `LJMNedZO8` (Top `xd9ZOVayk` = 0, Nudge `XboAWat9S` = 24 px, Middle `EorNs9Oak` = 64 px,
+CMS **Works offset** `LJMNedZO8` (Top `xd9ZOVayk` = 0, Slight `FpjZc8cX_` = 14 px, Nudge `XboAWat9S` = 24 px, Middle `EorNs9Oak` = 64 px,
 Bottom `EkOZKBftu` = 152 px) - zdjęcie zjeżdża w dół komórki. Na Desktop gap karty = 0 (bez przesunięć), siatka 60 / 70 px.
-Zasada: piony u góry (Top / Nudge), poziome na zmianę góra / środek / dół, sąsiedzi w rzędzie różni. Nowa praca bez
+Zasada: **pierwszy rząd zawsze Top** (górne krawędzie w jednej linii - prośba Piotra), niżej piony u góry (Top / Nudge),
+poziome na zmianę góra / środek / dół, sąsiedzi w rzędzie różni. Nowa praca bez
 wartości = Top. Szczegóły zasady: `inspiracje/` (wpis „Nierówna siatka portfolio w 4 kolumnach”).
 
 ## Strona Works (2 kolumny) `/works-2` `dPD4WNbb7` (kopia `/works`, 2026-11-28; tylko Desktop `jrGG2Rt6v`)
