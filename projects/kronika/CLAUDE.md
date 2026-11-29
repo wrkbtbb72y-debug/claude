@@ -1293,6 +1293,13 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   `bsJyWg0TA` znów widoczne, wiersz tytułu `smIGcd8ph` z linią 1 px jak inne sekcje (padding dół 12). Strona robocza
   z wariantami zostaje do decyzji użytkownika o usunięciu.
 
+- 2026-11-29 - **Framer, Home: hero dopasowane do paska gov.pl 60 px** (użytkownik zmniejszył pasek „Pasek gov.pl”
+  `Dv7HrsC6v` do 60 px; między paskiem a ciemnym hero była przerwa). Na Desktop 1024, Tablecie i Dużym desktopie
+  68 → **60 px**: górny gradient hero `qj8QmI0tY` (top), treść hero `RH_NmA3yK` (padding góra), „Nawigacja sticky”
+  `AfmwaXWuF` (top / sticky top −60) i „Navi Kronika” `HvuB1ukJ_` (top). Mobile bez zmian (pasek 56 px, wartości 56).
+  Strona „Design” ma jeszcze stare 68 px (nie ruszana). Przy okazji: na Tablecie sekcja „Nasze Zasoby” `iIiDAKgru`
+  była na końcu strony - przesunięta pod „Aktualności” jak na pozostałych breakpointach.
+
 - 2026-11-24 - **Framer, Home: sekcja „Dołącz do nas” - szare tło na całą szerokość ekranu** (prośba użytkownika, ze
   szkicem). Tło (obraz z gradientem „Join us_img” `PmkHCtL7D`) było w ramce „Join_us_wrapper” `OxTlhbxd8` (na Dużym
   desktopie maks. 1720 px) i miało stałe 1440 px - na szerokich ekranach się kończyło. Przeniesione o poziom wyżej,
