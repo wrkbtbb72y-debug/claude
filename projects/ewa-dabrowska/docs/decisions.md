@@ -121,6 +121,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Przy okazji: stopka menu (Instagram, Facebook, ©) była biała na białym tle - teraz bierze Menu color (na Home ciemna).
 - ⚠ Kontrolki nowych zmiennych dało się ustawić na instancjach dopiero w kolejnym programie (w tym samym - błąd „Cannot apply”).
 
+### 2026-11-29 · Works (Desktop Large): nierówna siatka wg zasad z Oraiste — 🟡 do oceny przez Piotra
+- Prośba Piotra: zastosować na liście prac zasady z https://oraiste.qodeinteractive.com/uneven-portfolio/ (rozpisane w
+  bibliotece inspiracji).
+- Przeniesione: stałe przerwy w px (powyżej 1440 px = 80 px w poziomie i pionie) + ręczne przesunięcie zdjęcia w dół komórki
+  na jedną z kilku pozycji (Top 0 / Nudge 24 / Middle 64 / Bottom 152 px ≈ 0 / 8 / 22 / 55% szer. kolumny).
+- Sterowanie nowym polem CMS **Works offset** - Piotr może zmienić pozycję każdej pracy. Rozdanie startowe: piony u góry,
+  poziome na zmianę góra / środek / dół. Tylko breakpoint Desktop Large; Desktop bez zmian (można przenieść z przerwą 70 px).
+- Przesunięcie przez gap karty + rozpórkę 1 px (padding nie da się podpiąć do pola CMS), jak w `/works-2`.
+
 ### 2026-11-29 · Works: szarość tylko po najechaniu na zdjęcie, nie na całą siatkę — 🟡 do sprawdzenia w podglądzie
 - Problem (Piotr): zdjęcia robiły się czarno-białe, gdy kursor był gdziekolwiek nad komponentem (przerwy, podpisy),
   czyli praktycznie cały czas. Ma być: szarość tylko, gdy kursor jest nad którymś zdjęciem; ono jedno zostaje kolorowe.
