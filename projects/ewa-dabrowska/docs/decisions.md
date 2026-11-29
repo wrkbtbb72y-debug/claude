@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-29 · Home: przycisk „Subtext” (Intro Subtext) nie przenosił na /works — ✅
+- Instancja `pky5JYXw5` (komponent **Intro Subtext** `dLnxv11ux`) miała poprawny link `/works` (zmienna Link
+  `ZlZ4qlIVb`), ale jej rodzic `Subtext` `bbLHRjnOg` ma **pointer events: none** (żeby nie blokował zdjęć pod spodem),
+  a „none” dziedziczą dzieci - przycisk nie dostawał kliknięć.
+- Poprawka: na instancji `pky5JYXw5` pointer events **auto** + kursor pointer (rodzic zostaje „none”). Przy okazji
+  usunięte puste akcje Click → Set Variant (bez wariantu) z obu wariantów komponentu (`mh6qd8ke_`, `rp3HkalbK`).
+- Zasada: element klikalny wewnątrz ramki z pointer events „none” musi mieć sam ustawione „auto”.
+
 ### 2026-11-29 · Works: bez szarości na hover, lista CMS z powrotem bez komponentu — ✅
 - Prośba Piotra: usunąć efekt przyciemniania (szarości) zdjęć na hover na `/works`; komponent zlikwidować, jeśli zbędny.
 - Komponent `works-grid` `Z8nODCpnU` istniał tylko dla gestu Hover, więc: instancja odłączona (Detach) → zwykła lista
