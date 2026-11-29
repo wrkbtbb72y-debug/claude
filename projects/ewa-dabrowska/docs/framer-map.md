@@ -63,8 +63,8 @@ filtr `c4VVHNZrN` = true, siatka 4 kolumny) → karta `lbUC0H0xC` = [**offset sp
 `FS_sdnatP`: media `cWtk_X3QV` + Text `eAqBAl8LK` (Title, Location, Year), gap 10 px].
 W `media` (overflow **visible**) od 2026-11-29 instancja `RgasSrruV` komponentu **work-image-reveal** `JdB4oBX5E` (Image = Cover image)
 zamiast dawnej ramki ze zdjęciem. Komponent: wariant Rest `CrL47b_tc` = [sizer `Rxi8ot0Tq` (Fit Image, opacity 0 - nadaje
-proporcje)] + [window `wZbDNpTba` (absolute, piny 0, clip, ramka 1 px) → image `ooxklHie1` (absolute, piny −9 px)].
-Hover `IWTWSFIQt`: window piny −9 px, image piny 0, przejście 0,4 s - okienko rośnie w przerwę i odsłania przycięte
+proporcje)] + [window `wZbDNpTba` (absolute, piny 0, clip, ramka 1 px) → image `ooxklHie1` (absolute, góra 0, boki i dół −9 px)].
+Hover `IWTWSFIQt`: window góra 0, boki i dół −9 px, image piny 0 (góra nie jest przycinana ani odsłaniana), przejście 0,4 s - okienko rośnie w przerwę i odsłania przycięte
 krawędzie, zdjęcie stoi w miejscu. ⚠ Rodzice instancji nie mogą mieć overflow clip (inaczej powiększenie się utnie).
 **Nierówna siatka (wzór Oraiste, 2026-11-29) - tylko Desktop Large:** gap siatki **80 px / 80 px**; gap karty podpięty do pola
 CMS **Works offset** `LJMNedZO8` (Top `xd9ZOVayk` = 0, Slight `FpjZc8cX_` = 14 px, Nudge `XboAWat9S` = 24 px, Middle `EorNs9Oak` = 64 px,
