@@ -5,6 +5,21 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-29 · navi-top: kolory na zmiennych - na Works ciemny pasek i ciemne menu — ✅
+- Prośba Piotra: na `/works` (jasne tło) elementy paska w kolorze Night, a rozwinięte menu odwrotnie niż na Home
+  (tło Night, białe napisy i kreski). Bez nowych wariantów - przez zmienne komponentu.
+- `navi-top` ma 3 zmienne koloru: **Bar color** `IBnJLnl5N` (logo, linia i hamburger w zamkniętym pasku; domyślnie Paper),
+  **Menu background** `hrxgmkT0G` (tło `menu-panel` + kolor napisu na hover; domyślnie Paper),
+  **Menu color** `ZiFaCaRP9` (napisy, kreski, EN / PL, stopka menu, hamburger w otwartym; domyślnie Night).
+- Zagnieżdżone komponenty dostały własne zmienne, podpięte w navi-top pod powyższe: `hamburger` `iC5Uupw39` -
+  „Lines color (open)” `XADV2rb_n` (Paper) i „Lines color (closed)” `hlPacFUPv` (Night), osobno dla jego wariantów;
+  `nav-primary-button` - „Text color” `FxCbXoZnI` (Night) i „Hover text color” `KQrW0LFJK` (Paper);
+  `work` - „Text color” `xovFTNj4n` i „Hover text color” `lvOOiQAf6`. Wartości domyślne = dotychczasowy wygląd,
+  więc Home i inne instancje się nie zmieniły.
+- Instancja na Works `Cxpmcf8o_`: Bar color = Night, Menu background = Night, Menu color = Paper.
+- Przy okazji: stopka menu (Instagram, Facebook, ©) była biała na białym tle - teraz bierze Menu color (na Home ciemna).
+- ⚠ Kontrolki nowych zmiennych dało się ustawić na instancjach dopiero w kolejnym programie (w tym samym - błąd „Cannot apply”).
+
 ### 2026-11-29 · Works: szarość tylko po najechaniu na zdjęcie, nie na całą siatkę — 🟡 do sprawdzenia w podglądzie
 - Problem (Piotr): zdjęcia robiły się czarno-białe, gdy kursor był gdziekolwiek nad komponentem (przerwy, podpisy),
   czyli praktycznie cały czas. Ma być: szarość tylko, gdy kursor jest nad którymś zdjęciem; ono jedno zostaje kolorowe.
