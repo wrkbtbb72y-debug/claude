@@ -29,7 +29,7 @@ Featured on Home `tG4628spA` · **Show on Works** `c4VVHNZrN` (Toggle, domyślni
 Cover image `DxHd9Q0PN` · Gallery `NYI0ZAt_H` · Description `NM5SrvrVs` (puste) · Materials `iGwXHAKjU` ·
 Dimensions `SSPzrvI4E` · Context `c28BHMS4b` · Collaborators `ZUuWu0sXo` · Location `CkNmLthkp` ·
 Country `GYOtKiSnZ` · Can visit `bP3XnnkGZ` (puste) · Google Maps `rzQH2k1i0` · Video `Dy1n8eRUL` ·
-Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · Works offset `LJMNedZO8` (enum Top / Nudge / Middle / Bottom - przesunięcie zdjęcia w dół na `/works`, Desktop Large) · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`) · Column `CUp2nDYZa` (Left / Right - kolumna na `/works-2`).
+Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · Works column `a4BoxkOG2` (enum 1-4 - kolumna na `/works`, Desktop Large) · Works offset `LJMNedZO8` (enum Top / Nudge / Middle / Bottom - przesunięcie zdjęcia w dół na `/works`, Desktop Large) · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`) · Column `CUp2nDYZa` (Left / Right - kolumna na `/works-2`).
 
 **Exhibitions** `T6szg68Z3` — 18 wystaw. Pola: Title `rqF5Iwx_r` · Slug `eiaa4zvBL` · Year (number)
 `VzrrcKmZt` · Venue `N7AuqP9nD` · City `p75Rs9FWW` · Country `qQ9KgIhrq` · Type `VtyAOyIX1` (Solo,
@@ -79,6 +79,14 @@ Bottom `EkOZKBftu` = 152 px) - zdjęcie zjeżdża w dół komórki. Na Desktop g
 Zasada: **pierwszy rząd zawsze Top** (górne krawędzie w jednej linii - prośba Piotra), niżej piony u góry (Top / Nudge),
 poziome na zmianę góra / środek / dół, sąsiedzi w rzędzie różni. Nowa praca bez
 wartości = Top. Szczegóły zasady: `inspiracje/` (wpis „Nierówna siatka portfolio w 4 kolumnach”).
+
+**Paralaksa kolumn (2026-11-29) - tylko Desktop Large:** w Content `kDTP4qNSL` nowa ramka **works-columns (parallax)**
+`AxDnxynVv` (poziomy stack, gap 80 px, max 1400 px; ukryta na Desktop, widoczna na Desktop Large). Stara siatka
+`Wh3PMAP_y` na Desktop Large **ukryta** (zostaje na Desktop). 4 kolumny = 4 listy CMS (filtr Show on Works = true i
+**Works column** `a4BoxkOG2` = 1 / 2 / 3 / 4; gap 80 px): column 1 `tdU_27kcq` (bez paralaksy), column 2 `DrLJqv6FE`
+(Parallax speed **85**), column 3 `KL9HmwrH1` (**110**), column 4 `MHA7jRRrH` (**92**). Karta = instancja work-image-reveal
+(gap podpisu 24, Location opacity 0, bez roku). Rozdanie startowe: kolejność z siatki, po kolei 1-2-3-4.
+Pole Works offset na Desktop Large już nie działa (nie ma rzędów) - zostaje dla starej siatki.
 
 ## Strona Works (2 kolumny) `/works-2` `dPD4WNbb7` (kopia `/works`, 2026-11-28; tylko Desktop `jrGG2Rt6v`)
 

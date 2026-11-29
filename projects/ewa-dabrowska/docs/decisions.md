@@ -121,6 +121,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Przy okazji: stopka menu (Instagram, Facebook, ©) była biała na białym tle - teraz bierze Menu color (na Home ciemna).
 - ⚠ Kontrolki nowych zmiennych dało się ustawić na instancjach dopiero w kolejnym programie (w tym samym - błąd „Cannot apply”).
 
+### 2026-11-29 · Works (Desktop Large): paralaksa - 4 kolumny przesuwają się względem siebie — 🟡 do oceny w Preview
+- Prośba Piotra: ciekawa paralaksa kolumn listy projektów. Z 3 propozycji wybrał **wariant 1**: cztery niezależne listy CMS
+  (pole **Works column**) z natywnym efektem Parallax o różnych prędkościach: 100 / 85 / 110 / 92%.
+- Odrzucone: przesuwanie pojedynczych kafli (to nie kolumny) i CSS z animacją sterowaną scrollem (kod poza canvasem,
+  brak efektu w Firefoksie).
+- Koszt: na Desktop Large nie ma już rzędów, więc Works offset i „pierwszy rząd równo” tam nie działają.
+  Stara siatka zostaje ukryta na Desktop Large (do porównania / powrotu) i bez zmian na Desktop.
+
 ### 2026-11-29 · Works: odsłanianie przyciętych krawędzi zdjęcia na hover — 🟡 do sprawdzenia w podglądzie
 - Wzór: nagranie Piotra (okienko zdjęcia rośnie, zdjęcie się nie powiększa - widać więcej kadru). Ruch w bok i napis z
   nagrania pominięte (prośba Piotra).
