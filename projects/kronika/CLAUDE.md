@@ -1322,6 +1322,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   zakładkami separator „/” (#999, „Button Thin”, ramka „Separator” `kYVoiwVSw` 32 px), odstęp 10; zakładki 32 px,
   padding 4/0 (kreska na szerokość tekstu), aktywna ma kreskę 3 px #1A1A1A pod tekstem, nieaktywna przezroczystą
   (żeby wysokości się zgadzały). Teksty jak w Propozycji 1 (aktywna „Button Active”, nieaktywna „Button Thin” #656766).
+  **Przycisk pod listą** (zmiana użytkownika na canvasie): teraz tekst **„Pokaż więcej”** z ikoną `yNxzqfsdo`. Na prośbę
+  użytkownika ikona to **plus** - w zestawie ikon „ikony buttonów” `HGfys0xyI` nie było plusa, dodana ikona **„Plus”**
+  `B5_gA4TH7` (kopia „Arrow Left”: 24×24, dwie linie 14 px, obrys 1,2 px rgb(51,51,51) jak reszta zestawu).
 
 - 2026-11-29 - **Framer, Home: hero dopasowane do paska gov.pl 60 px** (użytkownik zmniejszył pasek „Pasek gov.pl”
   `Dv7HrsC6v` do 60 px; między paskiem a ciemnym hero była przerwa). Na Desktop 1024, Tablecie i Dużym desktopie
