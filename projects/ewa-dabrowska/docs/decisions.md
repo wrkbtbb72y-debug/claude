@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-29 · Hover w menu: napis znów dzieli się kolorem na krawędzi pasa (2. raz) — ✅
+- Problem (nagranie Piotra): po najechaniu napis zmieniał kolor płynnie cały naraz.
+- Przyczyna: przy przenoszeniu kolorów na zmienne (2026-11-29, navi-top) kopia napisu w `wipe` dostała kolor
+  **Text color** w stanie spoczynku i **Hover text color** tylko w stanie hover, więc przy zmianie wariantu Framer
+  animował jej kolor (ciemny → jasny) na całej wysokości naraz.
+- Poprawka: kopia ma **Hover text color we wszystkich wariantach** - `nav-primary-button` `VW0f6LmAa` (zmienna
+  `KQrW0LFJK`) i `work` `QWpzGeI7u` (zmienna `lvOOiQAf6`, też w TextBlock/TextRun). Kopia jest widoczna tylko przez
+  przycięty `wipe`, więc w spoczynku jej nie widać. Test: czerwona kopia bez tła pokrywa oryginał co do piksela
+  (także po podniesieniu napisów o 4 px), pas 50% pokazuje podział koloru na krawędzi.
+- Zasada: **kolor kopii w `wipe` nie może się zmieniać między wariantami** - zmienia się tylko wysokość `wipe`.
+
 ### 2026-11-29 · Otwarte menu: napisy linków 4 px wyżej nad kreską — ✅
 - Prośba Piotra (screen menu: Work / Exhibitions / About / Contact). W `nav-primary-button` `pB54bUj0P` i `work`
   `GEthf1YJG`, we wszystkich wariantach: `text-mask` padding dolny 0 → 4 px, a odstęp nad napisem 48 → 44 px
