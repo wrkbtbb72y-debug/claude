@@ -16,7 +16,7 @@ CMS „Works” we Framerze. Wypełnione wyłącznie faktami z portfolio i z naz
 
 | Kolumna | Typ w CMS | Opis |
 |---|---|---|
-| `order` | number | ręczna kolejność na Work (1 = pierwsza). Ustalone: 1 „Słoneczny Stwór”, 2 „Taniec deszczu” (= „Tancerz” z listy artystki, założenie - do potwierdzenia), 3 „Herd” (Dziki); reszta wg wyczucia projektanta |
+| `order` | number | ręczna kolejność na Work (1 = pierwsza). Ustalone: 1 „Słoneczny Stwór”, 2 „Taniec deszczu” (= „Tancerz” z listy artystki, założenie - do potwierdzenia), 3 „Herd” (Dziki); reszta od najnowszych wg roku (2026-11-29), „Kłos” bez roku na końcu |
 | `slug` | slug | z tytułu oryginalnego, bez polskich znaków, kebab-case |
 | `title_pl` / `title_en` | string | tytuł oryginalny (nadrzędny) / angielski |
 | `year` | string | rok lub zakres `2020–2023` |

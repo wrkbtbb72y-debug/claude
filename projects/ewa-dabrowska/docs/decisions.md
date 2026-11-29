@@ -5,6 +5,18 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-29 · Kolejność Work: pozostałe prace od najnowszych — ✅
+- Prośba Piotra. Pierwsze trzy bez zmian (Słoneczny Stwór, Taniec deszczu, Herd), dalej wg roku z CMS malejąco;
+  przy tym samym roku zachowana dotychczasowa kolejność, zakres lat liczony po roku końcowym („Głowy i popiersia”
+  2020–2023 → 2023). **„Kłos” nie ma roku - na końcu** (TODO: rok od artystki, wtedy przestawić).
+- Kolejność: 4 Panna z kokiem, 5 Płaskorzeźba, 6 Leżąca bogini (2025) · 7 Wszechkarmicielka, 8 Głowa olmecka (2024) ·
+  9 Płanetnik, 10 Głowy i popiersia (2023) · 11 Płomyki, 12 Animal, 13 Liście (2022) · 14 Pełzacze, 15 Rekonstrukcja drzewa
+  (2021) · 16 Homo empathicus / Karmiąca, 17 Wirowanie, 18 Micro voyagers (2020) · 19 Singers from Cered, 20 Ślad,
+  21 Owl Spirit, 22 Kroppemaan (2019) · 23 Do siebie, 24 Nowy gatunek (2018) · 25 Państwo Gąbczakowie, 26 Billboard,
+  27 Obsesja (2014) · 28 Kłos (?).
+- Framer: ręczna kolejność kolekcji Works + pole Order 1–28; `content/works.csv`: kolumna order i kolejność wierszy.
+- Uwaga: w CMS „Wszechkarmicielka” ma rok 2024, a w `works.csv` TODO - rok wzięty z CMS.
+
 ### 2026-11-29 · Kolejność Work: „Taniec deszczu” na 2. miejscu (jako „Tancerz”) — ✅ (do potwierdzenia u artystki)
 - Ewa (7.10.2026) chciała: 1. „Słoneczny Stwór”, 2. „Tancerz”, 3. „Dziki” (= „Herd”). Pracy „Tancerz” nie ma w portfolio
   ani na Dysku; Piotr uznał, że to **„Taniec deszczu”** (2026, Siennica Różana, postać w tanecznej pozie) - założenie,
