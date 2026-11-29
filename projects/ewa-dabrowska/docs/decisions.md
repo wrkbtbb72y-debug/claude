@@ -121,6 +121,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Przy okazji: stopka menu (Instagram, Facebook, ©) była biała na białym tle - teraz bierze Menu color (na Home ciemna).
 - ⚠ Kontrolki nowych zmiennych dało się ustawić na instancjach dopiero w kolejnym programie (w tym samym - błąd „Cannot apply”).
 
+### 2026-11-29 · Works: odsłanianie przyciętych krawędzi zdjęcia na hover — 🟡 do sprawdzenia w podglądzie
+- Wzór: nagranie Piotra (okienko zdjęcia rośnie, zdjęcie się nie powiększa - widać więcej kadru). Ruch w bok i napis z
+  nagrania pominięte (prośba Piotra).
+- Odpowiedzi Piotra: `/works`, oba breakpointy; okienko rośnie **w przerwę** (siatka i sąsiedzi stoją); ok. 3% = **9 px**
+  z każdej strony; **bez** efektu czarno-białego.
+- Rozwiązanie natywne: komponent **work-image-reveal** z gestem Hover - zdjęcie jest o 9 px większe od okienka i
+  przycięte; na hover okienko powiększa się o 9 px, a zdjęcie zostaje w miejscu. Przejście 0,4 s jak inne efekty.
+- Hovera nie da się sprawdzić screenshotem - do potwierdzenia w Preview.
+
 ### 2026-11-29 · Works (Desktop Large): nierówna siatka wg zasad z Oraiste — 🟡 do oceny przez Piotra
 - Prośba Piotra: zastosować na liście prac zasady z https://oraiste.qodeinteractive.com/uneven-portfolio/ (rozpisane w
   bibliotece inspiracji).
