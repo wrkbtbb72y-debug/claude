@@ -1,16 +1,78 @@
 {
   "kategorie": [
-    { "slug": "nawigacja", "nazwa": "Nawigacja i menu", "opis": "Paski nawigacji, menu mobilne, nagłówki, breadcrumbs." },
-    { "slug": "hero", "nazwa": "Hero i otwarcia", "opis": "Pierwsze ekrany, intro, wielkie nagłówki, ekrany ładowania." },
-    { "slug": "typografia", "nazwa": "Typografia", "opis": "Kroje i ich zestawienia, duże napisy, detale składu." },
-    { "slug": "uklad", "nazwa": "Układ i siatka", "opis": "Kompozycje stron, asymetria, siatki, rytm sekcji." },
-    { "slug": "galerie", "nazwa": "Galerie i portfolio", "opis": "Siatki prac, karuzele, listy projektów, strony pojedynczej pracy." },
-    { "slug": "obraz-i-wideo", "nazwa": "Zdjęcia i wideo", "opis": "Kadrowanie, maski, wideo w tle, łączenie obrazu z tekstem." },
-    { "slug": "kolor", "nazwa": "Kolor i tekstury", "opis": "Palety, tła, gradienty, ziarno, faktury." },
-    { "slug": "interakcje", "nazwa": "Animacje i interakcje", "opis": "Hover, efekty przy przewijaniu, kursor, przejścia między stronami." },
-    { "slug": "komponenty", "nazwa": "Komponenty UI", "opis": "Przyciski, karty, formularze, zakładki, akordeony, ikony." },
-    { "slug": "stopki", "nazwa": "Stopki i kontakt", "opis": "Stopki, sekcje kontaktowe, końcowe wezwania do działania." },
-    { "slug": "inne", "nazwa": "Inne", "opis": "Wszystko, co nie pasuje gdzie indziej — do przejrzenia przy porządkach." }
+    {
+      "slug": "nawigacja",
+      "nazwa": "Nawigacja i menu",
+      "opis": "Paski nawigacji, menu mobilne, nagłówki, breadcrumbs."
+    },
+    {
+      "slug": "hero",
+      "nazwa": "Hero i otwarcia",
+      "opis": "Pierwsze ekrany, intro, wielkie nagłówki, ekrany ładowania."
+    },
+    {
+      "slug": "typografia",
+      "nazwa": "Typografia",
+      "opis": "Kroje i ich zestawienia, duże napisy, detale składu."
+    },
+    {
+      "slug": "uklad",
+      "nazwa": "Układ i siatka",
+      "opis": "Kompozycje stron, asymetria, siatki, rytm sekcji."
+    },
+    {
+      "slug": "galerie",
+      "nazwa": "Galerie i portfolio",
+      "opis": "Siatki prac, karuzele, listy projektów, strony pojedynczej pracy."
+    },
+    {
+      "slug": "obraz-i-wideo",
+      "nazwa": "Zdjęcia i wideo",
+      "opis": "Kadrowanie, maski, wideo w tle, łączenie obrazu z tekstem."
+    },
+    {
+      "slug": "kolor",
+      "nazwa": "Kolor i tekstury",
+      "opis": "Palety, tła, gradienty, ziarno, faktury."
+    },
+    {
+      "slug": "interakcje",
+      "nazwa": "Animacje i interakcje",
+      "opis": "Hover, efekty przy przewijaniu, kursor, przejścia między stronami."
+    },
+    {
+      "slug": "komponenty",
+      "nazwa": "Komponenty UI",
+      "opis": "Przyciski, karty, formularze, zakładki, akordeony, ikony."
+    },
+    {
+      "slug": "stopki",
+      "nazwa": "Stopki i kontakt",
+      "opis": "Stopki, sekcje kontaktowe, końcowe wezwania do działania."
+    },
+    {
+      "slug": "inne",
+      "nazwa": "Inne",
+      "opis": "Wszystko, co nie pasuje gdzie indziej — do przejrzenia przy porządkach."
+    }
   ],
-  "wpisy": []
+  "wpisy": [
+    {
+      "id": "20261129-oraiste-qodeinteractive-nierowna-siatka-portfolio-w-4",
+      "dodano": "2026-11-29",
+      "kategoria": "galerie",
+      "tytul": "Nierówna siatka portfolio w 4 kolumnach",
+      "strona": "Oraiste (Qode Interactive)",
+      "url": "https://oraiste.qodeinteractive.com/uneven-portfolio/",
+      "obraz": "obrazy/galerie/20261129-oraiste-qodeinteractive-nierowna-siatka-portfolio-w-4.jpg",
+      "tagi": [
+        "portfolio",
+        "siatka",
+        "asymetria",
+        "minimalizm"
+      ],
+      "notatka": "Zasada odstępów (zmierzone 2026-11-28). Rzędy po 4, każda komórka ma wysokość ok. 1,35-1,45 szer. kolumny (slot na zdjęcie pionowe 3:4). Zdjęcia pionowe wypełniają slot, poziome są ręcznie przesunięte marginesem w % szerokości kolumny: do góry (0-5%), na środek (~22%) albo do dołu (48-63%, wyrównanie z dołem sąsiednich pionów); plus drobne korekty 5-8%. Przerwy stałe w px: >1440 px 80 px między kolumnami i rzędami, ≤1440 px 70 px. Kolumny płynne w %: 4 (>1024), 3 (769-1024), 2 (681-768), 1 (≤680). Przesunięcia w % maleją razem z kolumną. Framer: gap w px per breakpoint, kolumny 1fr, przesunięcia zdjęć w %.",
+      "projekty": []
+    }
+  ]
 }
