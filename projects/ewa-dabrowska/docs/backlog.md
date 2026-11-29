@@ -44,6 +44,14 @@
   (wykryte 2026-11-29).
 - [x] Hero: lekkie przyciemnienie + zjazd 80 px przy scrollu przywrócone (2026-11-29, decisions.md).
 
+- [ ] **ODŁOŻONE przez Piotra (2026-11-29) - przypomnieć na starcie kolejnej sesji:** blokada scrolla strony, gdy otwarte
+  jest menu navi-top (roleta). Framer nie ma natywnej blokady scrolla dla komponentu z wariantami (menu = wariant
+  navi-open komponentu `TResx8GqO`); natywnie scroll blokuje tylko **Overlay** (Fixed Overlay → Backdrop → Scroll: Block).
+  Opcje: (a) mały **code override** (nie komponent kodowy) na warstwie widocznej tylko w navi-open - po otwarciu blokuje
+  przewijanie (`overflow: hidden` na `html`/`body` + zatrzymanie Lenis), po zamknięciu odblokowuje; menu i roleta bez zmian;
+  (b) przebudowa menu na Fixed Overlay z Scroll: Block - tylko natywnie, ale duża zmiana i łamie zasadę „menu jako
+  komponent”. Czeka na decyzję Piotra.
+
 ## P1 — fundamenty pod rozbudowę
 
 - [x] **Przełącznik języków EN / PL w Nav Bar** — dodany wizualnie we wszystkich 4 wariantach (2026-11-15);
