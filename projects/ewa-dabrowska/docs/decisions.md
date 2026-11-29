@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-29 · Otwarte menu: napisy linków 4 px wyżej nad kreską — ✅
+- Prośba Piotra (screen menu: Work / Exhibitions / About / Contact). W `nav-primary-button` `pB54bUj0P` i `work`
+  `GEthf1YJG`, we wszystkich wariantach: `text-mask` padding dolny 0 → 4 px, a odstęp nad napisem 48 → 44 px
+  (`row` paddingTop / gap w `line above + text`), więc wysokość wierszy i rozstaw kresek się nie zmieniły.
+  Napis hover w `wipe` też podniesiony o 4 px (bottom 2,5 → 6,5 / 1,5 → 5,5 / 3 → 7).
+
 ### 2026-11-29 · navi-top: wysokość paska 74 → 80 px — ✅
 - Prośba Piotra. Zmienione w komponencie `navi-top` `TResx8GqO`: pasek `kNqO7Bcte` (oba warianty), wariant
   **navi-closed** `lmfEqZApa` oraz `Bottom` panelu menu `OPG86_Pmg` w navi-closed (musi być równy wysokości paska).

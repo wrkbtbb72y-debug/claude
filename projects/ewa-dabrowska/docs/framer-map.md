@@ -122,7 +122,9 @@ Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szer
   Variant 2 `NnH0iwuu7`, Hidden `b6EX11KgP`; maska `vg8Yr6_5b`, napis `qJIiq6o_2`).
   Od 2026-11-28 oba mają w środku ramkę **`row`** (`mxSaj3XC9` / `DHvYHLZfD`) z napisem, kreską i `wipe`;
   zmienna „Padding navi links” (na korzeniu komponentu) trzyma tylko **boki** (w navi-top `0 80 0 80`, gdzie indziej 0),
-  a górne 48 px w `nav-primary-button` jest stałym paddingiem `row`. `wipe` jest przypięty L/R = 0 do `row`.
+  a górne **44 px** w `nav-primary-button` jest stałym paddingiem `row` (w `work`: gap 44 px w `line above + text`).
+  Od 2026-11-29 `text-mask` ma padding dolny **4 px** (napis 4 px wyżej nad kreską, odstępy między kreskami bez zmian;
+  napis w `wipe` podniesiony o tyle samo). `wipe` jest przypięty L/R = 0 do `row`.
 - **Kolory na zmiennych (2026-11-29):** Bar color `IBnJLnl5N`, Menu background `hrxgmkT0G`, Menu color `ZiFaCaRP9`
   (domyślnie wygląd Home). Na `/works` instancja `Cxpmcf8o_` ma Night / Night / Paper. Szczegóły i ID zmiennych
   w zagnieżdżonych komponentach: `decisions.md` 2026-11-29.
