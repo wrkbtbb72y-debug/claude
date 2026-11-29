@@ -1307,6 +1307,13 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   **Usunięta opcja „Wszystkie”** (prośba użytkownika, ten sam dzień): zostały dwie zakładki - **Polecane** (wariant
   główny `KzMwIn43u`, domyślny na Home) i **Ostatnio dodane** `qGdfqmYeY`; stary wariant „Polecane” `IYNvUXzXf`
   usunięty (zbędny).
+  **Propozycje innego stylu przełącznika** (użytkownikowi nie pasuje szary segmentowy obok strzałek) - na stronie
+  roboczej `ofSxcexRd`, blok „Przełącznik - propozycje stylu” `K_y1E4bgc` (pod opisem strony, nad wariantami A-D),
+  każda jako kopia wiersza tytułu z Home ze statycznym przełącznikiem: **1** `nP4npWTV3` - podkreślenie jak
+  „Przełącznik Obiekty / Kolekcje” z Figmy `8967:7107` (zakładki 32 px, padding 4, odstęp 12, aktywna „Button Active”
+  + kreska 3 px #1A1A1A na linii 1 px #999, nieaktywna „Button Thin” #656766); **2** `lV8vFODmN` - tekst z ukośnikiem
+  („Polecane / Ostatnio dodane”, separator #999); **3** `IzxHMSk27` - przyciski z obramowaniem 1 px #333 i wysokością
+  33 px jak strzałki, aktywny wypełniony #1A1A1A z białym tekstem. Na Home nadal segmentowy - czeka na wybór.
 
 - 2026-11-29 - **Framer, Home: hero dopasowane do paska gov.pl 60 px** (użytkownik zmniejszył pasek „Pasek gov.pl”
   `Dv7HrsC6v` do 60 px; między paskiem a ciemnym hero była przerwa). Na Desktop 1024, Tablecie i Dużym desktopie
