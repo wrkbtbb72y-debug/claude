@@ -1292,6 +1292,13 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   (aktywny tło #1A1A1A + biały tekst, nieaktywne białe z ramką 1 px #E5E5E5, padding 9/16, odstęp 8), strzałki
   `bsJyWg0TA` znów widoczne, wiersz tytułu `smIGcd8ph` z linią 1 px jak inne sekcje (padding dół 12). Strona robocza
   z wariantami zostaje do decyzji użytkownika o usunięciu.
+  **Zmiana decyzji (ten sam dzień): na Home przełącznik z Wariantu D** - przełącznik segmentowy `LIkTWb9VC` przeniesiony
+  do wiersza tytułu (`rFsk5lGX7`: tytuł 1fr, przełącznik, strzałki; start, odstęp 24, wyrównanie do dołu). Szyna
+  #E5E5E5, padding 3, **wysokość 33 px = wysokość przycisków strzałek**; aktywna zakładka białe tło + „Button Active”
+  #1A1A1A, nieaktywne bez tła + „Button” #656766, padding boków 14. Etykieta „Polecane przez nas” → **„Polecane”**
+  (jak użytkownik poprawił w wariancie D). Mobile: wiersz tytułu z zawijaniem (space-between, góra) - tytuł i strzałki
+  w 1. linii, przełącznik w 2. (strzałki mają dolny padding 16). Usunięte stare nadpisania tekstu zakładek
+  na breakpointach (na Dużym desktopie „Polecane” było ciemne).
 
 - 2026-11-29 - **Framer, Home: hero dopasowane do paska gov.pl 60 px** (użytkownik zmniejszył pasek „Pasek gov.pl”
   `Dv7HrsC6v` do 60 px; między paskiem a ciemnym hero była przerwa). Na Desktop 1024, Tablecie i Dużym desktopie
