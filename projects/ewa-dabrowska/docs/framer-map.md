@@ -24,7 +24,7 @@ Layout Templates: **brak** (wstrzymane). Skill Framera: **`ewa-brand`** `QIgqMpn
 
 **Works** `jkOY2Zimh` — 28 prac (do 2026-11-28: 31) (z `content/works.csv`, fakty po angielsku). Pola (ID):
 Title `WzOlAO5cq` · Slug `QoWpilZnw` · Original title `y44E_IcMd` · Order `GVnHfz3yR` ·
-Featured on Home `tG4628spA` · Year `q0COQSAiL` · Category `GLfRDJsQD` (enum: Land Art & Happenings
+Featured on Home `tG4628spA` · **Show on Works** `c4VVHNZrN` (Toggle, domyślnie On; filtr list na `/works`) · Year `q0COQSAiL` · Category `GLfRDJsQD` (enum: Land Art & Happenings
 `ZY2J1ZJuX`, Sculpture `OLOMNw4U6`, Drawing & stop-motion `u7n5Amtxe`, Sound `kqMwgvwz7`) ·
 Cover image `DxHd9Q0PN` · Gallery `NYI0ZAt_H` · Description `NM5SrvrVs` (puste) · Materials `iGwXHAKjU` ·
 Dimensions `SSPzrvI4E` · Context `c28BHMS4b` · Collaborators `ZUuWu0sXo` · Location `CkNmLthkp` ·
@@ -43,11 +43,11 @@ Pasek: instancja `Cxpmcf8o_` komponentu navi-top (ciemne kolory przez zmienne; n
 Content `kDTP4qNSL` → **intro** `Ygbxur3Y3` (etykieta „Projects” `Vebjbm86F`, preset „tytuły stron małe”; zdanie
 `mW2GzglC8` „My projects reflect…”, preset Body, **h1**; na obu breakpointach tak samo od 2026-11-29) →
 **featured-tiles** `SjTZdp40g` (2 kafelki w rzędzie, gap 70 px / Desktop Large 20 px - jak kolumny siatki):
-  - `T5hvTE5Mc` **tile-latest** = lista CMS Works z limitem **1** (pierwsza praca wg ręcznej kolejności = najnowsza):
+  - `T5hvTE5Mc` **tile-latest** = lista CMS Works z filtrem Show on Works = On i limitem **1** (pierwsza praca wg ręcznej kolejności = najnowsza):
     zdjęcie `JI9BzWCwY` (Cover image, proporcje 3:2) + „Latest project” (Caption) + tytuł (Practice Title, Night, h2);
   - `jGwVdGt6q` **tile-map**: `lK_rOjCYQ` **placeholder grafiki** (Line 30%, 3:2 - do podmiany) + „Projects map” (Caption)
     + „Where to see my works” (Practice Title, Night, h2). Bez linku - strona/mapa jeszcze nie istnieje.
-→ **lista CMS** `Wh3PMAP_y` „works-grid” (zwykła ramka na
+→ **lista CMS** `Wh3PMAP_y` „works-grid” (filtr **Show on Works = On**) (zwykła ramka na
 stronie, nie komponent; Works, siatka 4 kolumny, gap **60 / 70 px** - także na Desktop Large, wiersze Fit, szerokość 1fr)
 → karta `lbUC0H0xC` (stack pionowy, gap 10 px) → **media** `cWtk_X3QV` (zdjęcie `a_8Jjyzl0`: Cover image, szerokość 1fr,
 wysokość **Fit Image**) + tytuł `ZISU_ZbLv` (Title).

@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-29 · CMS Works: pole „Show on Works” decyduje, co jest na `/works` — ✅
+- Prośba Piotra. Nowe pole Toggle **Show on Works** `c4VVHNZrN` (za „Featured on Home”), domyślnie On, włączone
+  we wszystkich 28 pracach. Filtr „Show on Works is On” na liście `works-grid` `Wh3PMAP_y` i w kafelku „Latest project”
+  `T5hvTE5Mc` (pokazuje najnowszą z zaznaczonych). Kafelek dostał Empty State („No projects to show yet.”).
+- Sprawdzone: po wyłączeniu pola przy „Słonecznym Stworze” kafelek pokazał „Taniec deszczu”; pole przywrócone.
+- Draft nadal ukrywa pracę wszędzie; `/works-2` nie ma tego filtra (filtruje tylko po Column).
+- Obsługa: CMS → Works → praca → przełącznik „Show on Works”.
+
 ### 2026-11-29 · Works: intro na obu breakpointach + dwa kafelki nad listą (najnowszy projekt, mapa) — 🟡 teksty i grafika do dopracowania
 - Prośba Piotra: sekcję intro z Desktop Large („Projects” + „My projects reflect my dedication to timelessness…”) włączyć
   wszędzie; pod nią, nad listą prac, dwa kafelki w rzędzie na całą szerokość treści.
