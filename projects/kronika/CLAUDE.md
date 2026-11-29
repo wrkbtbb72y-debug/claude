@@ -1314,6 +1314,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   + kreska 3 px #1A1A1A na linii 1 px #999, nieaktywna „Button Thin” #656766); **2** `lV8vFODmN` - tekst z ukośnikiem
   („Polecane / Ostatnio dodane”, separator #999); **3** `IzxHMSk27` - przyciski z obramowaniem 1 px #333 i wysokością
   33 px jak strzałki, aktywny wypełniony #1A1A1A z białym tekstem. Na Home nadal segmentowy - czeka na wybór.
+  **Wybrana Propozycja 1** (ten sam dzień): komponent „Przełącznik kategorii” `vT0MVvJDS` przestylowany - bez tła,
+  linia 1 px #999 pod spodem, odstęp 12, zakładki 32 px z paddingiem 4; aktywna „Button Active” #1A1A1A + kreska
+  3 px #1A1A1A, nieaktywna „Button Thin” #656766. Oba warianty (Polecane / Ostatnio dodane) i klikanie bez zmian;
+  instancja na Home `zIRp805ZS` ma wysokość auto. Tło komponentu celowo przezroczyste (stoi na tle sekcji).
 
 - 2026-11-29 - **Framer, Home: hero dopasowane do paska gov.pl 60 px** (użytkownik zmniejszył pasek „Pasek gov.pl”
   `Dv7HrsC6v` do 60 px; między paskiem a ciemnym hero była przerwa). Na Desktop 1024, Tablecie i Dużym desktopie
