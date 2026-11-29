@@ -1262,6 +1262,33 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   proporcja 1,78 (16:9) → **1,5** na wszystkich breakpointach; szerokość = szerokość karty, wysokość wynika z proporcji
   (np. 429 × 286 px na Dużym desktopie, 358 × 239 px na Mobile). Zmiana od razu w `main`, nieopublikowana.
 
+- 2026-11-29 - **Framer, Home: zdjęcia w sekcji Polecane z powrotem w proporcji 16:9** (prośba użytkownika; zastępuje
+  wpis o 3:2 powyżej) - te same ramki zdjęć (`GkISoYpGq`, `Pj9fpvgGP`, `vnbLbbCks`, `Jj_ckQFsI`): proporcja **16/9** na
+  wszystkich breakpointach (Duży desktop miał własne nadpisanie 1,5 - usunięte przez ustawienie 16/9), `overflow: clip`.
+  Metoda: sama ramka z wypełnieniem obrazem działa jak kadr (obraz w trybie „cover”, wyśrodkowany) - zdjęcie nigdy nie
+  jest ściskane, tylko przycinane; dodatkowe ramki-maski niepotrzebne. Wymiary: 304 × 171 (Desktop 1024), 373 × 209
+  (Tablet), 427 × 240 (Duży desktop), 358 × 201 (Mobile). Pliki zdjęć są już ok. 16:9, więc przycięcie jest minimalne.
+  Zmiana od razu w `main`, nieopublikowana.
+
+- 2026-11-29 - **Framer, Home: nowa sekcja „Nasze Zasoby” zamiast „Polecane”** (prośba użytkownika). „Polecane-section”
+  `HeiDxdDYL` **ukryta** (nie usunięta) na wszystkich breakpointach; tuż pod nią kopia **„Nasze Zasoby-section”**
+  `iIiDAKgru`. Zmiany w kopii: tytuł „Nasze Zasoby”; karty - pole pod zdjęciem („card-text”, dawniej „museums-text”)
+  ma **białe tło i padding 16 px**, nad tytułem **„Meta row”** (badge kategorii + przycisk „Dodaj do kolekcji”, wg
+  karty „Object tile” z Figmy `8670:6115`), odstęp meta-tytuł 20 px. Kategorie kart to **robocze przypisania do
+  potwierdzenia**: Model domu Erdley = MUZEALIA, Harry Everett Smith = SZTUKI WIZUALNE, Król Tańca w Ogniu = FILM
+  (kolory badge jak w sekcji Kategorie). Tytuł i zakładki w ramce „Nagłówek sekcji” `fV4ydJxX3`; przełącznik
+  kategorii „Przełącznik kategorii” `LIkTWb9VC` (Wszystkie / Polecane przez nas / Ostatnio dodane, **tylko wizualny**,
+  aktywna #173EA3 z kreską 3 px, linia bazowa jak linia tytułów sekcji); strzałki ukryte. Pod listą wycentrowany
+  przycisk **„Zobacz wszystkie”** `TZOMN9jAb` (obrys 1 px #1A1A1A, 40 px, jak „Jak zarejestrować instytucję”),
+  link tymczasowo `/kolekcje` (do potwierdzenia). Mobile: zakładki przewijane poziomo.
+  Nowy komponent **„Przycisk Dodaj do kolekcji”** `l7zOX8ZyX` (36×36, białe tło, ramka #193680 / 40 %, ikona
+  lucide/folder-plus 18 px jako SVG #193680, hover tło #193680 / 6 %) - jak w Figmie.
+  **Strona robocza z wariantami:** „Robocze - Nasze Zasoby warianty” `ofSxcexRd` (`/robocze-nasze-zasoby`, draft,
+  jeden breakpoint 1440): Wariant A `OvnuThBOA` (jak na Home - zakładki na całą szerokość pod tytułem, bez strzałek),
+  B `jO51jW9H5` (zakładki w wierszu tytułu po prawej, bez strzałek), C `UNmTLBUIj` (kategorie jako przyciski pod
+  tytułem, aktywny czarny, strzałki zostają), D `g0eqf7gEG` (przełącznik segmentowy szary w wierszu tytułu obok
+  strzałek). Czeka na wybór użytkownika. Zmiana od razu w `main`, nieopublikowana.
+
 - 2026-11-24 - **Framer, Home: sekcja „Dołącz do nas” - szare tło na całą szerokość ekranu** (prośba użytkownika, ze
   szkicem). Tło (obraz z gradientem „Join us_img” `PmkHCtL7D`) było w ramce „Join_us_wrapper” `OxTlhbxd8` (na Dużym
   desktopie maks. 1720 px) i miało stałe 1440 px - na szerokich ekranach się kończyło. Przeniesione o poziom wyżej,
@@ -1410,6 +1437,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
       9) etykiety kategorii w źródle różną wielkością liter („tekst”, „Muzealia”, „film”) - na stronie wielkie przez preset.
 
 - [x] Framer: „O portalu” i „Kolekcje” ujednolicone do maks. 1720 px jak Home i stopka (2026-11-24).
+- [ ] Framer Home „Nasze Zasoby”: wybrać wariant przełącznika (A-D na stronie roboczej `ofSxcexRd`), potwierdzić kategorie kart i cel linku „Zobacz wszystkie”; po wyborze usunąć stronę roboczą (2026-11-29).
 
 - [x] „NAWIGACJA II”: 31 instancji „Przycisk - …” przepięte z usuniętego zestawu `9915:378` na
       „Przycisk paska Subnav” `9891:51708` (2026-11-24).
