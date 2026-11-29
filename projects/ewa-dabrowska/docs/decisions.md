@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-29 · Works: szarość tylko po najechaniu na zdjęcie, nie na całą siatkę — 🟡 do sprawdzenia w podglądzie
+- Problem (Piotr): zdjęcia robiły się czarno-białe, gdy kursor był gdziekolwiek nad komponentem (przerwy, podpisy),
+  czyli praktycznie cały czas. Ma być: szarość tylko, gdy kursor jest nad którymś zdjęciem; ono jedno zostaje kolorowe.
+- Przyczyna: gest Hover obejmuje cały obszar komponentu.
+- Rozwiązanie (natywne): instancje `works-grid` (`/works`) i `works-columns` (`/works-2`) mają **pointer events: none**,
+  a ramki `media` ze zdjęciami **auto**. Hover komponentu włącza się więc tylko, gdy kursor wejdzie na zdjęcie.
+  Na samym wariancie komponentu Framer nie pozwala tego ustawić, stąd ustawienie na instancji.
+- Nie da się sprawdzić hovera screenshotem - do potwierdzenia w podglądzie (Preview).
+
 ### 2026-11-28 · Kopia Works w dwóch kolumnach z mieszanymi rozmiarami zdjęć (`/works-2`) — 🟡 do oceny przez Piotra
 - Prośba Piotra: dwie kolumny wyśrodkowane, lewa wyrównana do prawej krawędzi, prawa do lewej, przerwa 8 px; rozmiary
   mieszane; tytuł w lewej kolumnie pod lewą krawędzią zdjęcia, w prawej pod prawą.
