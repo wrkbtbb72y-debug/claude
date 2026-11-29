@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-29 · navi-top: wysokość paska 74 → 80 px — ✅
+- Prośba Piotra. Zmienione w komponencie `navi-top` `TResx8GqO`: pasek `kNqO7Bcte` (oba warianty), wariant
+  **navi-closed** `lmfEqZApa` oraz `Bottom` panelu menu `OPG86_Pmg` w navi-closed (musi być równy wysokości paska).
+  Dotyczy wszystkich instancji (Home, Works i kopie Home).
+
 ### 2026-11-29 · Hero: przy scrollu napis i rzeźba lekko ciemnieją i zjeżdżają 40 px w dół — ✅
 - Prośba Piotra: tytuł „Land-Art / & Sculpture”, podtytuł i wycięta rzeźba po rozpoczęciu scrolla lekko ciemnieją
   i obniżają się o 80 px (efekt był wcześniej, ale zniknął - prawdopodobnie razem ze starym Hero `MbHe0i_sG`).
