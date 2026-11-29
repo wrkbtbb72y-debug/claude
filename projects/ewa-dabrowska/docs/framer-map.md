@@ -45,6 +45,10 @@ okładka, opacity 0, Hover → opacity 1 w 0,4 s) + tytuł `o2Upy0Xyc` (Title). 
 **Hover** (gest) `P6ATF7BCQ`: zdjęcia Grayscale 100%, przejście wariantów 0,4 s. Efekt: najechanie na siatkę →
 wszystkie zdjęcia czarno-białe, najechane zdjęcie pokazuje kolorową kopię.
 ⚠ Kopia musi być rodzeństwem zdjęcia (w `media`), nie dzieckiem - filtr Grayscale działa też na dzieci.
+**Hover tylko nad zdjęciami (2026-11-29):** instancja `KdrgYMHql` ma **pointer events: none**, a `media` `O5Pla3Jmz`
+**auto** - szarość włącza się dopiero po najechaniu na zdjęcie, nie w przerwach ani nad podpisem.
+⚠ Framer nie pozwala ustawić pointer events na samym wariancie komponentu - dlatego „none” jest na instancji na stronie.
+Nowa instancja komponentu musi dostać to samo, inaczej hover znów obejmie całą siatkę.
 ⚠ Framer nie pozwala ustawić Fit Image na ramce podpiętej do CMS - trzeba najpierw dać zwykłe zdjęcie, ustawić
 Fit Image, a potem podpiąć Cover image.
 ⚠ Zmienne strony + Set Variable (pierwsza wersja hovera) nie zadziałały w podglądzie - usunięte.
@@ -58,6 +62,7 @@ zdjęcia Grayscale 100%, przejście 0,4 s). W środku `columns`: dwie **niezale�
 - prawa: filtr **Column = Right**; karta = [zdjęcie (+ tytuł)] + [rozpórka].
 Rozmiar zdjęcia: **gap** karty podpięty do pola CMS **Grid size** (Large = 0, Medium = 90 px, Small = 170 px; kolumna
 ok. 436 px). Zdjęcie: Fit Image + kolorowa kopia „image-color (hover)” obok (Hover → opacity 1).
+Hover tylko nad zdjęciami (2026-11-29): instancja `v_HaIKohs` pointer events **none**, `media` `LYUVJTrE_` i `Ws7Tdewc9` **auto**.
 Tytuły są w kartach, ale **ukryte** (2026-11-28, prośba Piotra: „na razie ukryj podpisy”); lewa: do lewej, prawa: do prawej.
 Pola CMS: **Column** `CUp2nDYZa` (Left `JE6iC0PnS`, Right `OYQoam6NM`; na start na przemian), **Grid size** `TGoD3Ahi_`.
 ⚠ Padding nie da się podpiąć do pola CMS osobno dla jednego boku - stąd rozpórka + gap.
