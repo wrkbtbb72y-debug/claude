@@ -1337,6 +1337,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   (lekkie)” `wa3GaVby7` z 5 statycznymi propozycjami: **A** (jak na Home), **B** jasnoszara szyna 5 % bez ramki + biały
   aktywny, **C** same obrysy (aktywny w ramce 1 px #1A1A1A), **D** cienka ramka z kreską podziału, aktywny tylko
   pogrubionym tekstem, **E** zaokrąglona pigułka (jak A, promień 999). Czeka na wybór użytkownika.
+  **Tytuły kart „Nasze Zasoby” (Duży desktop):** użytkownik zmienił na canvasie 2. kartę (tytuł „Motyle w Ogniu”, autor
+  „Henry Everett Smith”); na prośbę o inny tytuł (powtarzało się „w Ogniu” z 3. kartą) → **„Portret z motylem”** (roboczy,
+  `XjMbofAH4qLXqd9k2m`). Na Desktop 1024 / Tablecie / Mobile ta karta ma nadal stary tytuł „Harry Everett Smith”.
 
 - 2026-11-29 - **Framer, Home: hero dopasowane do paska gov.pl 60 px** (użytkownik zmniejszył pasek „Pasek gov.pl”
   `Dv7HrsC6v` do 60 px; między paskiem a ciemnym hero była przerwa). Na Desktop 1024, Tablecie i Dużym desktopie
