@@ -111,10 +111,10 @@ Komponent (bez overlay, bez custom code). Root wariantu = `<nav>`, pionowy stack
 ## navi-top `TResx8GqO` — nowy pasek z menu „roletą” (2026-11-21)
 
 Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szerokość 100%, z-index 10). Wysuwa się tylko na samej górze strony: appear **In View**, próg 0, replay, schowany = Y −40 px + opacity 0, 0,4 s (2026-11-28; wcześniej fixed + Scroll Direction). Warianty: **navi-open** `uSok_Ju8O`
-(primary, wysokość z rozpórki) i **navi-closed** `lmfEqZApa` (74 px). Oba bez tła, overflow clip.
-- `kNqO7Bcte` top-bar-container (absolute, góra, 74 px, z-index 1) — hamburger, logo, Contact / EN-PL, Navi-line.
+(primary, wysokość z rozpórki) i **navi-closed** `lmfEqZApa` (80 px; do 2026-11-29: 74). Oba bez tła, overflow clip.
+- `kNqO7Bcte` top-bar-container (absolute, góra, 80 px, z-index 1) — hamburger, logo, Contact / EN-PL, Navi-line.
 - `rYB7_toMi` „100vh” — pusta rozpórka (relative, 100vh); bez niej otwarte menu spada do 200 px.
-- `OPG86_Pmg` menu-panel (absolute L/R/B, 100vh, Night, z-index 0; navi-closed: Bottom 74 px) →
+- `OPG86_Pmg` menu-panel (absolute L/R/B, 100vh, Night, z-index 0; navi-closed: Bottom 80 px) →
   `CWJfR8V2e` links-100vh → linki (work `OtV__FjxS`, nav-primary-button `irKeFJFBu`, `HjwH49EAE`, `N8wcphCcb`;
   w navi-closed wariant **Hidden**) + `NHjiomG5_` footer (absolute, dół).
 - Komponenty linków: `nav-primary-button` `pB54bUj0P` (Variant 1 `Qlf_qkVYD`, Active `w0UmIuFfn`, Hidden
