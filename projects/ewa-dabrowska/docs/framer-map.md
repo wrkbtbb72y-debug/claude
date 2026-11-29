@@ -66,6 +66,13 @@ zamiast dawnej ramki ze zdjęciem. Komponent: wariant Rest `CrL47b_tc` = [sizer 
 proporcje)] + [window `wZbDNpTba` (absolute, piny 0, clip, ramka 1 px) → image `ooxklHie1` (absolute, góra 0, boki i dół −6 px)].
 Hover `IWTWSFIQt`: window góra 0, boki i dół −6 px, image piny 0 i **scale 1.01** (punkt odniesienia: środek góry, więc góra się nie przycina), przejście **0,3 s** - okienko rośnie w przerwę i odsłania przycięte
 krawędzie, zdjęcie stoi w miejscu. ⚠ Rodzice instancji nie mogą mieć overflow clip (inaczej powiększenie się utnie).
+**Podpisy w komponencie (2026-11-29):** stara ramka Text `eAqBAl8LK` usunięta; tytuł, miejsce i rok są teraz w
+work-image-reveal: Rest = [media `OeDuFoBfQ` (sizer + window)] + [caption `Q2xrulhUm`: Title / Location / Year], gap = zmienna
+**Caption gap** `hjfT9U03e`. Hover: caption **translateX −6 px** (razem z lewą krawędzią ramki). Zmienne: Title `OnUeAxlvU`,
+Location `fFlV3KcZp`, Year `xxlernLLV`, Show location `HwtHYc8wU`, Location opacity `CFm_VXso2`, Show year `UKXgXnja2`.
+Instancja: Desktop - pola z CMS, Show location/year = isSet, gap 10; Desktop Large - gap 24, Location opacity 0, Show year off.
+⚠ Kontrolki nowych zmiennych dają się ustawić na instancji dopiero w kolejnym programie - nie usuwaj starych podpisów,
+dopóki nowe nie są podpięte.
 **Nierówna siatka (wzór Oraiste, 2026-11-29) - tylko Desktop Large:** gap siatki **80 px / 80 px**; gap karty podpięty do pola
 CMS **Works offset** `LJMNedZO8` (Top `xd9ZOVayk` = 0, Slight `FpjZc8cX_` = 14 px, Nudge `XboAWat9S` = 24 px, Middle `EorNs9Oak` = 64 px,
 Bottom `EkOZKBftu` = 152 px) - zdjęcie zjeżdża w dół komórki. Na Desktop gap karty = 0 (bez przesunięć), siatka 60 / 70 px.
