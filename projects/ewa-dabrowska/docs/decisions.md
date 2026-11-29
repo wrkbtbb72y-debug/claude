@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-29 · Hero: przy scrollu napis i rzeźba lekko ciemnieją i zjeżdżają 80 px w dół — ✅
+- Prośba Piotra: tytuł „Land-Art / & Sculpture”, podtytuł i wycięte zdjęcie rzeźby po rozpoczęciu scrolla mają lekko
+  pociemnieć i obniżyć się o 80 px (podobny efekt był wcześniej, ale zniknął - prawdopodobnie razem ze starym węzłem Hero
+  `MbHe0i_sG`, zastąpionym przez `tkpbRnmVq`).
+- Tylko natywnie: **Scroll Transform** (`styleTransformEffect`, trigger Scroll Target, viewport start) na `wrapper`
+  `ORa68RRJe` (zawiera `typo` i `photo wrapper`): od kotwicy `hero` (opacity 1, y 0) do `depth-entry-range`
+  `c5UF32hjk` (opacity 0,6, y +80 px). Czyli efekt trwa, dopóki sekcja Projects nie przykryje Hero.
+- „Przyciemnienie” = opacity 0,6 na tle Night - Scroll Transform nie ma jasności/filtra. Mocniej/słabiej: zmień opacity
+  drugiego kroku. Dziedziczone na Tablet / Phone. Strzałka i ikony social nie są w `wrapper`, więc się nie ruszają.
+
 ### 2026-11-29 · navi-top: kolory na zmiennych - na Works ciemny pasek i ciemne menu — ✅
 - Prośba Piotra: na `/works` (jasne tło) elementy paska w kolorze Night, a rozwinięte menu odwrotnie niż na Home
   (tło Night, białe napisy i kreski). Bez nowych wariantów - przez zmienne komponentu.
