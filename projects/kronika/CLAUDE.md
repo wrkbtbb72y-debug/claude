@@ -1288,6 +1288,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   B `jO51jW9H5` (zakładki w wierszu tytułu po prawej, bez strzałek), C `UNmTLBUIj` (kategorie jako przyciski pod
   tytułem, aktywny czarny, strzałki zostają), D `g0eqf7gEG` (przełącznik segmentowy szary w wierszu tytułu obok
   strzałek). Czeka na wybór użytkownika. Zmiana od razu w `main`, nieopublikowana.
+  **Tego samego dnia: użytkownik wybrał Wariant C** - na Home przełącznik `LIkTWb9VC` to teraz przyciski pod tytułem
+  (aktywny tło #1A1A1A + biały tekst, nieaktywne białe z ramką 1 px #E5E5E5, padding 9/16, odstęp 8), strzałki
+  `bsJyWg0TA` znów widoczne, wiersz tytułu `smIGcd8ph` z linią 1 px jak inne sekcje (padding dół 12). Strona robocza
+  z wariantami zostaje do decyzji użytkownika o usunięciu.
 
 - 2026-11-24 - **Framer, Home: sekcja „Dołącz do nas” - szare tło na całą szerokość ekranu** (prośba użytkownika, ze
   szkicem). Tło (obraz z gradientem „Join us_img” `PmkHCtL7D`) było w ramce „Join_us_wrapper” `OxTlhbxd8` (na Dużym
@@ -1437,7 +1441,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
       9) etykiety kategorii w źródle różną wielkością liter („tekst”, „Muzealia”, „film”) - na stronie wielkie przez preset.
 
 - [x] Framer: „O portalu” i „Kolekcje” ujednolicone do maks. 1720 px jak Home i stopka (2026-11-24).
-- [ ] Framer Home „Nasze Zasoby”: wybrać wariant przełącznika (A-D na stronie roboczej `ofSxcexRd`), potwierdzić kategorie kart i cel linku „Zobacz wszystkie”; po wyborze usunąć stronę roboczą (2026-11-29).
+- [ ] Framer Home „Nasze Zasoby”: ~~wybrać wariant przełącznika~~ (wybrany C, 2026-11-29), potwierdzić kategorie kart i cel linku „Zobacz wszystkie”; usunąć stronę roboczą `ofSxcexRd`, gdy użytkownik zgodzi się (2026-11-29).
 
 - [x] „NAWIGACJA II”: 31 instancji „Przycisk - …” przepięte z usuniętego zestawu `9915:378` na
       „Przycisk paska Subnav” `9891:51708` (2026-11-24).
