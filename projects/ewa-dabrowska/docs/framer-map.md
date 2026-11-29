@@ -84,7 +84,7 @@ wartości = Top. Szczegóły zasady: `inspiracje/` (wpis „Nierówna siatka por
 `AxDnxynVv` (poziomy stack, gap 80 px, max 1400 px; ukryta na Desktop, widoczna na Desktop Large). Stara siatka
 `Wh3PMAP_y` na Desktop Large **ukryta** (zostaje na Desktop). 4 kolumny = 4 listy CMS (filtr Show on Works = true i
 **Works column** `a4BoxkOG2` = 1 / 2 / 3 / 4; gap 80 px): column 1 `tdU_27kcq` (bez paralaksy), column 2 `DrLJqv6FE`
-(Parallax speed **85**), column 3 `KL9HmwrH1` (**110**), column 4 `MHA7jRRrH` (**92**). Karta = instancja work-image-reveal
+(Parallax speed **93**), column 3 `KL9HmwrH1` (**105**), column 4 `MHA7jRRrH` (**96**) - złagodzone 2026-11-29 (było 85 / 110 / 92). Karta = instancja work-image-reveal
 (gap podpisu 24, Location opacity 0, bez roku). Rozdanie startowe: kolejność z siatki, po kolei 1-2-3-4.
 Pole Works offset na Desktop Large już nie działa (nie ma rzędów) - zostaje dla starej siatki.
 

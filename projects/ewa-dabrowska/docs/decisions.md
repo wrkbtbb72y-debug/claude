@@ -128,6 +128,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   brak efektu w Firefoksie).
 - Koszt: na Desktop Large nie ma już rzędów, więc Works offset i „pierwszy rząd równo” tam nie działają.
   Stara siatka zostaje ukryta na Desktop Large (do porównania / powrotu) i bez zmian na Desktop.
+- Poprawka (Piotr: „za mocno się ruszają”): różnice prędkości o połowę mniejsze - **100 / 93 / 105 / 96**.
 
 ### 2026-11-29 · Works: odsłanianie przyciętych krawędzi zdjęcia na hover — 🟡 do sprawdzenia w podglądzie
 - Wzór: nagranie Piotra (okienko zdjęcia rośnie, zdjęcie się nie powiększa - widać więcej kadru). Ruch w bok i napis z
