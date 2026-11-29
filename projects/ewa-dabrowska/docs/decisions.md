@@ -10,8 +10,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   pociemnieć i obniżyć się o 80 px (podobny efekt był wcześniej, ale zniknął - prawdopodobnie razem ze starym węzłem Hero
   `MbHe0i_sG`, zastąpionym przez `tkpbRnmVq`).
 - Tylko natywnie: **Scroll Transform** (`styleTransformEffect`, trigger Scroll Target, viewport start) na `wrapper`
-  `ORa68RRJe` (zawiera `typo` i `photo wrapper`): od kotwicy `hero` (opacity 1, y 0) do `depth-entry-range`
-  `c5UF32hjk` (opacity 0,6, y +80 px). Czyli efekt trwa, dopóki sekcja Projects nie przykryje Hero.
+  `ORa68RRJe` (zawiera `typo` i `photo wrapper`): pierwszy krok **bez celu** = start strony (opacity 1, y 0), drugi krok
+  `depth-entry-range` `c5UF32hjk` (opacity 0,6, y +80 px). Czyli efekt trwa, dopóki sekcja Projects nie przykryje Hero.
+- ❌ Pierwsza wersja (ten sam dzień) miała pierwszy krok z celem `hero` - w podglądzie nie działała. Hero jest **sticky**,
+  więc nie nadaje się na cel Scroll Target (to samo wyszło 2026-11-28 przy nawigacji). Wzór, który działa: pasek
+  Projects `a4blNq1t9` (pierwszy krok bez celu).
 - „Przyciemnienie” = opacity 0,6 na tle Night - Scroll Transform nie ma jasności/filtra. Mocniej/słabiej: zmień opacity
   drugiego kroku. Dziedziczone na Tablet / Phone. Strzałka i ikony social nie są w `wrapper`, więc się nie ruszają.
 
