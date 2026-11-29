@@ -9,7 +9,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Prośba Piotra: tytuł „Land-Art / & Sculpture”, podtytuł i wycięta rzeźba po rozpoczęciu scrolla lekko ciemnieją
   i obniżają się o 80 px (efekt był wcześniej, ale zniknął - prawdopodobnie razem ze starym Hero `MbHe0i_sG`).
 - **Rozwiązanie (wzór od Piotra: projekt „Wild Slider copy”, `hero-composition` `qbeIFS7Cg`):** efekt **Appear**
-  z wyzwalaczem **Scroll Direction** na `wrapper` `ORa68RRJe` (zawiera `typo` i `photo wrapper`): opacity **0,8**,
+  z wyzwalaczem **Scroll Direction** na `wrapper` `ORa68RRJe` (zawiera `typo` i `photo wrapper`): opacity **0,6** (najpierw 0,8 - Piotr chciał mocniej),
   y **+40 px** (najpierw 80, Piotr zmniejszył do 40 tego samego dnia), tween 0,8 s (ease 0.44/0/0.56/1), replay.
   Przewinięcie w dół = zjazd i przyciemnienie, powrót w górę = wraca. Dziedziczone na Tablet / Phone. Strzałka i ikony social stoją w miejscu.
 - ❌ Nie zadziałało (ten sam dzień), 3 podejścia ze **Scroll Transform** (`styleTransformEffect`, Scroll Target):
