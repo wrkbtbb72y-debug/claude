@@ -1262,6 +1262,14 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   proporcja 1,78 (16:9) → **1,5** na wszystkich breakpointach; szerokość = szerokość karty, wysokość wynika z proporcji
   (np. 429 × 286 px na Dużym desktopie, 358 × 239 px na Mobile). Zmiana od razu w `main`, nieopublikowana.
 
+- 2026-11-29 - **Framer, Home: zdjęcia w sekcji Polecane z powrotem w proporcji 16:9** (prośba użytkownika; zastępuje
+  wpis o 3:2 powyżej) - te same ramki zdjęć (`GkISoYpGq`, `Pj9fpvgGP`, `vnbLbbCks`, `Jj_ckQFsI`): proporcja **16/9** na
+  wszystkich breakpointach (Duży desktop miał własne nadpisanie 1,5 - usunięte przez ustawienie 16/9), `overflow: clip`.
+  Metoda: sama ramka z wypełnieniem obrazem działa jak kadr (obraz w trybie „cover”, wyśrodkowany) - zdjęcie nigdy nie
+  jest ściskane, tylko przycinane; dodatkowe ramki-maski niepotrzebne. Wymiary: 304 × 171 (Desktop 1024), 373 × 209
+  (Tablet), 427 × 240 (Duży desktop), 358 × 201 (Mobile). Pliki zdjęć są już ok. 16:9, więc przycięcie jest minimalne.
+  Zmiana od razu w `main`, nieopublikowana.
+
 - 2026-11-24 - **Framer, Home: sekcja „Dołącz do nas” - szare tło na całą szerokość ekranu** (prośba użytkownika, ze
   szkicem). Tło (obraz z gradientem „Join us_img” `PmkHCtL7D`) było w ramce „Join_us_wrapper” `OxTlhbxd8` (na Dużym
   desktopie maks. 1720 px) i miało stałe 1440 px - na szerokich ekranach się kończyło. Przeniesione o poziom wyżej,
