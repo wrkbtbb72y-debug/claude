@@ -35,7 +35,10 @@ Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · Grid size `TGo
 `VzrrcKmZt` · Venue `N7AuqP9nD` · City `p75Rs9FWW` · Country `qQ9KgIhrq` · Type `VtyAOyIX1` (Solo,
 Group, International, Festival, Open-air) · Link `mM2hTlwr3`.
 
-## Strona Works `/works` `qW27uWrNS` (tylko breakpoint Desktop `tGNBX0wX_`)
+## Strona Works `/works` `qW27uWrNS` (breakpointy Desktop `tGNBX0wX_` i Desktop Large `VtETNlscV`)
+
+Pasek: instancja `Cxpmcf8o_` komponentu navi-top (ciemne kolory przez zmienne; na Desktop `tGNBX0wX_` ukryta, widoczna na Desktop Large).
+
 
 Content `kDTP4qNSL` → tytuł „Works” (Heading 1 Narrow) + instancja `KdrgYMHql` komponentu **works-grid** `Z8nODCpnU`
 (szerokość 1fr). W komponencie: wariant **Variant 1** `TMsG9TKPQ` = lista CMS (Works, siatka 4 kolumny, gap 20 px,
@@ -120,6 +123,9 @@ Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szer
   Od 2026-11-28 oba mają w środku ramkę **`row`** (`mxSaj3XC9` / `DHvYHLZfD`) z napisem, kreską i `wipe`;
   zmienna „Padding navi links” (na korzeniu komponentu) trzyma tylko **boki** (w navi-top `0 80 0 80`, gdzie indziej 0),
   a górne 48 px w `nav-primary-button` jest stałym paddingiem `row`. `wipe` jest przypięty L/R = 0 do `row`.
+- **Kolory na zmiennych (2026-11-29):** Bar color `IBnJLnl5N`, Menu background `hrxgmkT0G`, Menu color `ZiFaCaRP9`
+  (domyślnie wygląd Home). Na `/works` instancja `Cxpmcf8o_` ma Night / Night / Paper. Szczegóły i ID zmiennych
+  w zagnieżdżonych komponentach: `decisions.md` 2026-11-29.
 - Szczegóły animacji: `decisions.md` (2026-11-21, „roleta”).
 - ⚠ W komponencie leży luźna stara ramka „Desktop Open” (`o7uYvB9DP`); jej hamburger ma akcję Set Variant do
   nieistniejącego wariantu (błąd w diagnostyce Framera) — do usunięcia razem z ramką.
