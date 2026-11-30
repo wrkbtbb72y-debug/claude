@@ -111,9 +111,10 @@ schody odwrócone z krokiem 8: 76 / 84 / 92 / 100. Testowane wcześniej: łuk 10
 Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 instancje):
 - `ooxklHie1` image (większe o 6 px) - pozycja jak przed 2026-11-30 (Rest góra 0 / boki i dół −6, Hover piny 0 + scale 1.01),
   **bez** Scroll Speed (głębia w kadrze usunięta 2026-11-30, zob. decisions.md), bez wypełnienia - zdjęcie jest w dziecku:
-- w nim **photo** `KVkKJJlzH` (Cover image, piny 0) - wejście: zoom **1,08 → 1**, 1,6 s, ease [0.16, 1, 0.3, 1];
-- window `wZbDNpTba` - wejście: opacity 0 + y 48 px → 0, 1,4 s, ta sama krzywa;
-- caption `Q2xrulhUm` - wejście: opacity 0 + y 16 px, 1,2 s, opóźnienie 0,25 s. Wszystkie In View, próg 0,15, bez powtórki.
+- w nim **photo** `KVkKJJlzH` (Cover image, piny 0), bez efektów;
+- **wejście (od 2026-11-30, uproszczone):** jeden efekt Appear na każdej instancji karty w listach CMS (`K87YNJqCM`,
+  `WLuSVnfpO`, `Dlokg21XK`, `eOdmRjeZ7`): opacity 0 + y 24 px → 0, 0,8 s, ease [0.16, 1, 0.3, 1], In View, próg 0,1, bez powtórki.
+  W komponencie (window, photo, caption) nie ma już żadnych Appear.
 ⚠ **Nie dawać Scroll Speed na zdjęcie wewnątrz okienka** - Framer liczy przesunięcie od góry strony, więc niżej położone
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
