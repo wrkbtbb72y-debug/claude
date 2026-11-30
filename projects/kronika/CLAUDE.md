@@ -1486,7 +1486,30 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   kolumny jedna pod drugą (odstęp 40, linia pozioma 1 px, treść → przycisk 32). Przyciski logowania Fill
   szerokości kolumny; „Zarejestruj się” 240 px, na Mobile na całą szerokość. Makieta DL bez zmian.
 
+- 2026-11-30 - **Figma, strona „formularz rejestracyjny” (`10327:55568`): makieta Desktop Large** (prośba
+  użytkownika; treść ze zrzutu formularza gov.pl - zrzuty „image 1-4” na tej stronie). W ramce **„Desktop Large”**
+  `10327:59459` (nawigacja i stopka użytkownika bez zmian, stopka przesunięta pod sekcję, ramka 1440 × 2493) nowa
+  sekcja **„Section / Rejestracja”** `10349:956` (tło #F6F6F6, padding 20/60/140/60, odstęp 60 - jak panel logowania):
+  okruszki „Strona główna / Rejestracja” + „Section heading” (Desktop Large) „Zarejestruj się” (odstęp 80); pod nimi
+  rząd „Treść” (odstęp 80): **po lewej kolumna „Kroki rejestracji”** `10349:970` (320 px): „KROK 1 Z 3” (Uppercase S
+  #656766), pionowy stepper - kwadraty 32 px z numerem (aktywny czarny, pozostałe białe z ramką 20 %), łączniki 1 px,
+  etykiety Body 4 Bold / Thin; kreska; „Masz już konto?” + link „Zaloguj się” (#173EA3, podkreślony - dodany przez
+  Claude, do akceptacji). **Po prawej karta „Formularz”** `10349:993` (biała, ramka 1 px #1A1A1A 20 %, padding 64,
+  odstęp 56): grupy „Dane osobowe” i „Dane kontaktowe” (tytuł H3 + kreska 1 px 20 % + „* Pole obowiązkowe”
+  Body 6 Footer), pola w 2 kolumnach (odstęp 24): etykieta Table Bold 14/500 + czerwona gwiazdka, pole 48 px (ramka
+  1 px 20 %, placeholder Body 3 #656766); hasła z ikoną lucide/eye-off; przy „Nazwa użytkownika” lucide/info; pod
+  hasłami szara ramka z wymaganiami hasła (treść z makiety „Zmiana hasła” w „7. Moje konto”); „Adres e-mail”
+  nieaktywny (tło #EFEFEF). Zgody - 3 checkboksy 20 px (linki Regulamin / zasady RODO #173EA3), przyciski „Przycisk
+  CTA 46 px” Secondary „Anuluj” + Primary „Dalej” (200 px), zgody i przyciski oddzielone kreskami. Gwiazdka #9A1C31
+  (czerwień KRONIK@ - do potwierdzenia). Pola i checkboksy to zwykłe ramki (w projekcie nie ma komponentu pola
+  formularza). Tylko Desktop Large; pozostałe breakpointy po akceptacji.
+
 ## Do zrobienia
+
+- [ ] Formularz rejestracyjny (`10327:59459`): akceptacja makiety Desktop Large; potem Desktop Small /
+      Tablet / Mobile. Do decyzji: kolor gwiazdki pola wymaganego, link „Masz już konto? Zaloguj się”, treść dymku
+      przy „Nazwa użytkownika”, czy „Adres e-mail” w danych kontaktowych ma się wypełniać sam; czy zrobić komponenty
+      „Pole formularza” i „Checkbox”.
 
 - [ ] Panel logowania (propozycja `10092:4517`, wersja użytkownika 2 kolumny + belka `10116:85095`): akceptacja; (Desktop Small / Tablet / Mobile dla wersji `10116:86529` - zrobione 2026-11-26),
       stan Focus dla „Przycisk CTA 46 px”, treść dymku pod ikoną info (Login.gov.pl) i widok formularza
