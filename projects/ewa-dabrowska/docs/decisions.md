@@ -15,6 +15,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Wybory Piotra: **łuk asymetryczny**, **wyraźny, ale wolny** (100 / 86 / 78 / 94), **głębia w kadrze** + **wejście
   (odsłonięcie + zoom)**, **Lenis na obu breakpointach**. Bez kaskadowego opóźnienia kolumn.
 - Głębia w kadrze kosztuje lekkie przycięcie boków zdjęć; zapas zmniejszony z 40 do 24 px, Scroll Speed zdjęcia 97.
+- **Głębia w kadrze usunięta (2026-11-30)** - Piotr zauważył duże puste pole nad zdjęciami niżej na liście. Przyczyna:
+  natywny Scroll Speed liczy przesunięcie od góry strony, nie od pozycji na ekranie, więc im niżej praca, tym dalej
+  zdjęcie ucieka z okienka. Framer nie ma natywnego ruchu „w kadrze” względem ekranu. Zdjęcie wróciło do
+  pierwotnych pinów; wejście (odsłonięcie + zoom 1,08 → 1) i paralaksa kolumn zostają.
 - Ruchu przy przewijaniu nie widać na screenshotach - wymaga sprawdzenia w podglądzie (zwłaszcza czy przy brzegach
   ekranu nie pojawia się pusty pasek w kadrze i czy kolumny przy stopce nie kończą się zbyt nierówno).
 
