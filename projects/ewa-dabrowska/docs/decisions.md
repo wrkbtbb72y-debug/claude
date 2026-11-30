@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-30 · Górny pasek (navi-top) wyrównany do pasków sekcji — ✅
+- Prośba Piotra: logo „Ewa Dąbrowska” i hamburger w tej samej linii (lewej i prawej) co napis i ikona w paskach sekcji.
+- Wcześniej pasek miał 24 / 24 / 20 px od krawędzi, paski sekcji 60 / 24 / 16 px. Teraz zgodne na Desktop, Tablet i Phone
+  (zmienna Navi-main-padding na instancjach + maxWidth 1408 px wiersza w komponencie, żeby na szerokich ekranach
+  pasek centrował się jak sekcje z maxWidth 1520).
+- Uwaga: na `/prace` treść nie ma maxWidth 1520, więc na ekranach szerszych niż ok. 1520 px logo będzie bardziej
+  wcięte niż napis „Projects” (np. przy 1920 px: 260 px vs 60 px). Do decyzji, czy `/prace` też ma się zwężać.
+
 ### 2026-11-30 · `/prace`: jedno wejście całej listy zamiast każdej karty osobno — 🟡 do sprawdzenia w podglądzie
 - Prośba Piotra: bez pojawiania się każdej pracy z osobna przy scrollu; zostaje jedno wejście listy po załadowaniu
   strony - górny rząd zdjęć wjeżdża od dołu i pojawia się jednocześnie.
