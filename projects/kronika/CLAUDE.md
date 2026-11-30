@@ -1504,7 +1504,29 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   (czerwień KRONIK@ - do potwierdzenia). Pola i checkboksy to zwykłe ramki (w projekcie nie ma komponentu pola
   formularza). Tylko Desktop Large; pozostałe breakpointy po akceptacji.
 
+- 2026-11-30 - **Figma, wzornik „Pole formularza” (komponent input)** (prośba użytkownika: design system stanów pola).
+  Strona „formularz rejestracyjny”, ramka dokumentacji **„Pole formularza - wzornik”** `10366:1527` (x 2916, y -5168,
+  na prawo od makiet; użytkownik w międzyczasie przesunął „Desktop Large” `10327:59459` na x 1276 i dodał drugą ramkę
+  „Desktop Large” `10327:77662` - nie ruszana). W niej **zestaw komponentów „Pole formularza”** `10365:1726`:
+  **Typ** = Tekst / Hasło × **Stan** = Domyślny / Hover / Focus / Wypełnione / Błąd / Poprawne / Tylko do odczytu /
+  Nieaktywne (16 wariantów, szer. 384, w makietach Fill). Właściwości: Etykieta, Wymagane (gwiazdka), Ikona info,
+  Placeholder, Wartość, Podpowiedź + Treść podpowiedzi, Komunikat błędu. Konwencje wzięte z istniejących pól
+  (wyszukiwarka „Pasek wyszukiwarki”, „Sortowanie”, „Wybierz jednostkę”, „Zmiana hasła”): pole 48 px, padding 0/16,
+  ramka 1 px **#E5E5E5**, bez zaokrągleń; Hover = nakładka #1A1A1A 6 %; Focus = pierścień 2 px #1A1A1A 2 px od pola
+  (prostokąt „Focus ring” -4/-4 jak w „Sortowaniu”) + kursor; Błąd = ramka + komunikat ze zmiennej **„Kronika Red”**
+  + lucide/circle-alert; Poprawne = ramka ze zmiennej **„OK”** + lucide/check; Tylko do odczytu = tło #F6F6F6, tekst
+  #656766; Nieaktywne = krycie 50 %. **Style tekstu:** etykieta i gwiazdka Table Bold, tekst w polu Button Thin
+  (placeholder #656766, wartość #1A1A1A), podpowiedź i błąd Table Thin. Pod zestawem tabela „Stany i zachowanie”
+  (opis + instancje obu typów) i „Zasady” (wymiary, style, kolory, hasło, właściwości, dostępność).
+  **Makieta rejestracji przepięta:** 9 pól w karcie „Formularz” to teraz instancje (`Pole formularza / <etykieta>`);
+  „Adres e-mail” = Tylko do odczytu. Przez to placeholdery zmieniły się z Body 3 16 px na Button Thin 15 px, a ramki
+  z #1A1A1A 20 % na #E5E5E5. Do decyzji: Hover (#F0F0F0) jest bardzo podobny do Tylko do odczytu (#F6F6F6);
+  gdzie ma docelowo leżeć komponent (teraz obok makiety, nie na „Buttons” - to nie przycisk).
+
 ## Do zrobienia
+
+- [ ] Wzornik „Pole formularza” (`10365:1726`): akceptacja stanów; rozróżnienie Hover vs Tylko do odczytu; miejsce
+      komponentu w pliku; ewentualnie warianty Mobile / Select / Textarea i komponent „Checkbox”.
 
 - [ ] Formularz rejestracyjny (`10327:59459`): akceptacja makiety Desktop Large; potem Desktop Small /
       Tablet / Mobile. Do decyzji: kolor gwiazdki pola wymaganego, link „Masz już konto? Zaloguj się”, treść dymku
