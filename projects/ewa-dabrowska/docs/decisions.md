@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-30 · `/prace`: paralaksa v2 - łuk prędkości, głębia w kadrze, spokojne wejście — 🟡 do oceny w podglądzie
+- Prośba Piotra: efekt „bardziej wysmakowany, elegancki, monumentalny i luksusowy”, tylko natywne funkcje Framera.
+  Wcześniej 100 / 93 / 105 / 96 - oko widziało dwie pary prędkości (1 = 3, 2 = 4).
+- Wybory Piotra: **łuk asymetryczny**, **wyraźny, ale wolny** (100 / 86 / 78 / 94), **głębia w kadrze** + **wejście
+  (odsłonięcie + zoom)**, **Lenis na obu breakpointach**. Bez kaskadowego opóźnienia kolumn.
+- Głębia w kadrze kosztuje lekkie przycięcie boków zdjęć; zapas zmniejszony z 40 do 24 px, Scroll Speed zdjęcia 97.
+- Ruchu przy przewijaniu nie widać na screenshotach - wymaga sprawdzenia w podglądzie (zwłaszcza czy przy brzegach
+  ekranu nie pojawia się pusty pasek w kadrze i czy kolumny przy stopce nie kończą się zbyt nierówno).
+
 ### 2026-11-30 · `/prace`: usunięte featured-tiles i works-grid, kolumny z paralaksą wszędzie — ✅
 - Prośba Piotra: usunąć sekcje **featured-tiles** (kafelki „Latest project” i „Projects map”) i **works-grid** (siatka 4 kolumny).
 - Siatka była jedyną listą prac na Desktop (do 1472 px), więc na wybór Piotra **works-columns (parallax)** `AxDnxynVv`
