@@ -53,6 +53,10 @@ Pasek: instancja `Cxpmcf8o_` komponentu navi-top (ciemne kolory przez zmienne; n
 
 Od 2026-11-30 padding i tło przeszły z breakpointu do ramki **works-main** `W2sobAmNN` (Desktop 160/120 px,
 Desktop Large 260/60/160 px, gap 40, Paper, z-index 5), bo przy szablonie breakpoint nie ma własnego paddingu.
+**Stan od 2026-11-30:** Content = **intro** `Ygbxur3Y3` + **works-columns (parallax)** `AxDnxynVv`, widoczne na **obu**
+breakpointach. Sekcje **featured-tiles** `SjTZdp40g` (kafelki „Latest project” i „Projects map”) oraz **works-grid**
+`Wh3PMAP_y` zostały **usunięte** (prośba Piotra) - opis niżej jest historyczny. Pole CMS Works offset nie jest już nigdzie używane.
+
 works-main → Content `kDTP4qNSL` → **intro** `Ygbxur3Y3` (etykieta „Projects” `Vebjbm86F`, preset „tytuły stron małe”; zdanie
 `mW2GzglC8` „My projects reflect…”, preset Body, **h1**; na obu breakpointach tak samo od 2026-11-29) →
 **featured-tiles** `SjTZdp40g` (2 kafelki w rzędzie, gap 70 px / Desktop Large 20 px - jak kolumny siatki):

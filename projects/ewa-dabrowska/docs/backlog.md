@@ -52,7 +52,7 @@
   (b) przebudowa menu na Fixed Overlay z Scroll: Block - tylko natywnie, ale duża zmiana i łamie zasadę „menu jako
   komponent”. Czeka na decyzję Piotra.
 
-- [ ] Works, kafelek „Projects map”: wybrać grafikę zamiast placeholdera `lK_rOjCYQ`, zatwierdzić teksty, podpiąć link,
+- [x] ~~Works, kafelek „Projects map”~~ (kafelek usunięty 2026-11-30): wybrać grafikę zamiast placeholdera `lK_rOjCYQ`, zatwierdzić teksty, podpiąć link,
   gdy powstanie mapa / Exhibitions (2026-11-29).
 
 ## P1 — fundamenty pod rozbudowę
