@@ -109,12 +109,13 @@ Pole Works offset na Desktop Large już nie działa (nie ma rzędów) - zostaje 
 column 2 **92** · column 3 **96** · column 4 **100** (krok 4 pkt; Scroll Speed ustawiony jawnie). Testowane też: schody 100 / 92 / 84 / 76,
 schody odwrócone z krokiem 8: 76 / 84 / 92 / 100. Testowane wcześniej: łuk 100 / 86 / 78 / 94, fala 100 / 82 / 94 / 76. Lenis `z2yv6jO9T` włączony także na Desktop.
 Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 instancje):
-- `ooxklHie1` → **image-depth** (bez wypełnienia, Scroll Speed **97**, zapas w kadrze: Rest góra −24 / dół −30 / boki −6,
-  Hover góra −24 / dół −24 / boki 0) - zdjęcie płynie w okienku wolniej niż ramka;
+- `ooxklHie1` image (większe o 6 px) - pozycja jak przed 2026-11-30 (Rest góra 0 / boki i dół −6, Hover piny 0 + scale 1.01),
+  **bez** Scroll Speed (głębia w kadrze usunięta 2026-11-30, zob. decisions.md), bez wypełnienia - zdjęcie jest w dziecku:
 - w nim **photo** `KVkKJJlzH` (Cover image, piny 0) - wejście: zoom **1,08 → 1**, 1,6 s, ease [0.16, 1, 0.3, 1];
 - window `wZbDNpTba` - wejście: opacity 0 + y 48 px → 0, 1,4 s, ta sama krzywa;
 - caption `Q2xrulhUm` - wejście: opacity 0 + y 16 px, 1,2 s, opóźnienie 0,25 s. Wszystkie In View, próg 0,15, bez powtórki.
-⚠ Większy zapas w kadrze mocniej przycina boki szerokich zdjęć (przy 40 px „Ślad” dotykał krawędzi) - nie zwiększać bez sprawdzenia.
+⚠ **Nie dawać Scroll Speed na zdjęcie wewnątrz okienka** - Framer liczy przesunięcie od góry strony, więc niżej położone
+prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 ## Strona Works (2 kolumny) `/works-2` `dPD4WNbb7` (kopia `/works`, 2026-11-28; tylko Desktop `jrGG2Rt6v`)
 
