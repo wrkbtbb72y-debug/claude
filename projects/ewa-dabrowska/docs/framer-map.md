@@ -189,8 +189,9 @@ Komponent (bez overlay, bez custom code). Root wariantu = `<nav>`, pionowy stack
 ## navi-top `TResx8GqO` — nowy pasek z menu „roletą” (2026-11-21)
 
 Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szerokość 100%, z-index 10). Wysuwa się tylko na samej górze strony: appear **In View**, próg 0, replay, schowany = Y −40 px + opacity 0, 0,4 s (2026-11-28; wcześniej fixed + Scroll Direction). Warianty: **navi-open** `uSok_Ju8O`
-(primary, wysokość z rozpórki) i **navi-closed** `lmfEqZApa` (100 px; 2026-11-29: 74 → 80 → 100). Oba bez tła, overflow clip.
-- `kNqO7Bcte` top-bar-container (absolute, góra, 100 px, z-index 1) — hamburger, logo, Contact / EN-PL, Navi-line.
+(primary, wysokość z rozpórki) i **navi-closed** `lmfEqZApa` (**80 px** od 2026-11-30; wcześniej 74 → 80 → 100). Oba bez tła, overflow clip.
+- `kNqO7Bcte` top-bar-container (absolute, góra, **80 px**, z-index 1) — hamburger, logo, Contact / EN-PL, Navi-line.
+  Logo `ue2xEXXLt` **128 × 30,4 px** (od 2026-11-30, skala 0,8 razem z paskiem; było 160,5 × 38). menu-panel w navi-closed: Bottom **80 px**.
 - **Wyrównanie do pasków sekcji (2026-11-30):** logo i prawa krawędź kresek hamburgera leżą w tej samej linii co napis
   i ikona w paskach sekcji Home („Explore projects”, „My Journey”). Odstęp = zmienna instancji **Navi-main-padding**
   `iPVVI4H7j` + 4 px paddingu `navi-row` `SEi4l600t`: Home Desktop `OIeRrf3DF` **56** (→ 60 px), Tablet **20** (→ 24),

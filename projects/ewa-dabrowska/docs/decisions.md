@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-30 · Górny pasek 80 px zamiast 100 px, logo proporcjonalnie mniejsze — ✅
+- Prośba Piotra. Wysokość paska (wariant navi-closed i ramka navi) 100 → 80 px, panel menu schowany 80 px nad dołem,
+  logo 160,5 × 38 → 128 × 30,4 px (ta sama skala 0,8). Logo i hamburger mają wspólny środek w pionie (39,5 px),
+  kreska leży na dole paska. Odstępy od krawędzi bez zmian (60 / 24 / 16 px).
+
 ### 2026-11-30 · Górny pasek (navi-top) wyrównany do pasków sekcji — ✅
 - Prośba Piotra: logo „Ewa Dąbrowska” i hamburger w tej samej linii (lewej i prawej) co napis i ikona w paskach sekcji.
 - Wcześniej pasek miał 24 / 24 / 20 px od krawędzi, paski sekcji 60 / 24 / 16 px. Teraz zgodne na Desktop, Tablet i Phone
