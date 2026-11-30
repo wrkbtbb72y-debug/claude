@@ -105,6 +105,16 @@ wartości = Top. Szczegóły zasady: `inspiracje/` (wpis „Nierówna siatka por
 (gap podpisu 24, Location opacity 0, bez roku). Rozdanie startowe: kolejność z siatki, po kolei 1-2-3-4.
 Pole Works offset na Desktop Large już nie działa (nie ma rzędów) - zostaje dla starej siatki.
 
+**Paralaksa v2 (2026-11-30, oba breakpointy):** prędkości kolumn w **łuku asymetrycznym**: column 1 brak (100) ·
+column 2 **86** · column 3 **78** · column 4 **94**. Lenis `z2yv6jO9T` włączony także na Desktop.
+Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 instancje):
+- `ooxklHie1` → **image-depth** (bez wypełnienia, Scroll Speed **97**, zapas w kadrze: Rest góra −24 / dół −30 / boki −6,
+  Hover góra −24 / dół −24 / boki 0) - zdjęcie płynie w okienku wolniej niż ramka;
+- w nim **photo** `KVkKJJlzH` (Cover image, piny 0) - wejście: zoom **1,08 → 1**, 1,6 s, ease [0.16, 1, 0.3, 1];
+- window `wZbDNpTba` - wejście: opacity 0 + y 48 px → 0, 1,4 s, ta sama krzywa;
+- caption `Q2xrulhUm` - wejście: opacity 0 + y 16 px, 1,2 s, opóźnienie 0,25 s. Wszystkie In View, próg 0,15, bez powtórki.
+⚠ Większy zapas w kadrze mocniej przycina boki szerokich zdjęć (przy 40 px „Ślad” dotykał krawędzi) - nie zwiększać bez sprawdzenia.
+
 ## Strona Works (2 kolumny) `/works-2` `dPD4WNbb7` (kopia `/works`, 2026-11-28; tylko Desktop `jrGG2Rt6v`)
 
 Instancja `v_HaIKohs` komponentu **works-columns** `URXZrDPaX` (Variant 1 `yqSkMZvz9`, gest **Hover** `yeVZWKSGb`:
