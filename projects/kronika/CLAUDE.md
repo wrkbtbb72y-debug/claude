@@ -1354,6 +1354,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „Design” (`G3pEUaHiE`, używa tego samego kodu) wyrównana do 60 px (sticky top −60, Navi i gradient hero top 60).
   Do sprawdzenia przez użytkownika w podglądzie (przewijanie nie działa na canvasie).
 
+- 2026-11-30 - **Framer, Home, „Nasze Zasoby” (`iIiDAKgru`): zdjęcia kart w proporcji 3:2** (prośba użytkownika,
+  jak okładki „Object tile” w Figmie) - ramki zdjęć `bjRNydswh`, `HDMtE3W0b`, `er4x3RKjL`, `XdDM18AG_`: proporcja
+  1,78 (16:9) → **1,5** na wszystkich 4 breakpointach (szerokość = karta, kadr „cover”, overflow clip). Wymiary ze
+  screenshotów: ok. 304 × 203 (Desktop 1024), 373 × 249 (Tablet), 315 × 210 (Duży desktop), 358 × 239 (Mobile).
+  Ukryta sekcja „Polecane” bez zmian (16:9). Bezpośrednio w `main`, nieopublikowane.
+
 - 2026-11-30 - **Framer, Home, „Polskie Zasoby Cyfrowe” (`XQ6Ofe1Rp`): tekst „Opis portalu” (`TrlUpls2C`) odpięty od
   stylu „Body 1 - tekst długi L”** (decyzja użytkownika), żeby fragment „19 milionów obiektów” miał grubość **600**
   zamiast domyślnego pogrubienia (700). Przy przypisanym stylu Framer nie pozwala ustawić grubości fragmentu (ani
