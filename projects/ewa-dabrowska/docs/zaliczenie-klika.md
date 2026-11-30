@@ -59,7 +59,7 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 | 8 | Strona zawiera conajmniej 3 breakpointy. | ✅ | Desktop 1200 · Tablet 810 · Phone 390 (`framer-map.md`) | Nowe podstrony też z 3 breakpointami |
 | 9 | Utworzone są responsywne style tekstowe, pod które podpięte są warstwy tekstowe. | 🟡 | 13 presetów z rozmiarami D / T / P (`design-system.md`) | Sprawdzić, czy **wszystkie** teksty mają preset (żadnych „luźnych” stylów) |
 | 10 | Utworzone są style kolorystyczne, pod które podpięte są warstwy wykorzystujące kolor. | ✅ | Tokeny Ink / Paper / Line / Muted podpięte w 24 miejscach (2026-11-15) | Pilnować tokenów na nowych podstronach |
-| 11 | Projekt musi zawierać komponenty – top-bar i footer, ujęte w Layout template. Więcej komponentów jest mile widziane. | ⬜ | Komponenty Nav Bar i Footer Bar są; **Layout Template brak** | Zrobić Layout Template z Nav Bar i stopką (`backlog.md` P1) |
+| 11 | Projekt musi zawierać komponenty – top-bar i footer, ujęte w Layout template. Więcej komponentów jest mile widziane. | 🟡 | Komponenty Nav Bar i Footer Bar są; Layout Template **Strona ze stopką** (2026-11-30, `/prace`) ma stopkę i Footer Bar | Stopkę zamienić w komponent i dodać top-bar do szablonu (`backlog.md` P1) |
 
 ### Efekty i animacje
 
