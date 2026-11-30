@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-30 · `/prace`: jedno wejście całej listy zamiast każdej karty osobno — 🟡 do sprawdzenia w podglądzie
+- Prośba Piotra: bez pojawiania się każdej pracy z osobna przy scrollu; zostaje jedno wejście listy po załadowaniu
+  strony - górny rząd zdjęć wjeżdża od dołu i pojawia się jednocześnie.
+- Usunięte Appear (In View) z 4 kart w listach CMS; ten sam ruch (opacity + 24 px w górę, 0,8 s) dany raz na ramkę
+  works-columns z wyzwalaczem On Mount. Niżej położone prace są widoczne od razu, bez animacji.
+
 ### 2026-11-30 · `/prace`: przełącznik Gallery / List - kreska i podkreślenie aktywnego widoku — 🟡 do sprawdzenia w podglądzie
 - Prośba Piotra: pod dodanym przez niego przełącznikiem „Gallery / List” kreska na całą szerokość kolumny jak na Home,
   znikająca od prawej do lewej przy rozpoczęciu scrolla (natywnie), oraz podkreślenie pod „Gallery” jako znak wybranego widoku.

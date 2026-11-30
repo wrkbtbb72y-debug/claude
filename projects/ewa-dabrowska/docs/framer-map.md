@@ -122,9 +122,10 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 - `ooxklHie1` image (większe o 6 px) - pozycja jak przed 2026-11-30 (Rest góra 0 / boki i dół −6, Hover piny 0 + scale 1.01),
   **bez** Scroll Speed (głębia w kadrze usunięta 2026-11-30, zob. decisions.md), bez wypełnienia - zdjęcie jest w dziecku:
 - w nim **photo** `KVkKJJlzH` (Cover image, piny 0), bez efektów;
-- **wejście (od 2026-11-30, uproszczone):** jeden efekt Appear na każdej instancji karty w listach CMS (`K87YNJqCM`,
-  `WLuSVnfpO`, `Dlokg21XK`, `eOdmRjeZ7`): opacity 0 + y 24 px → 0, 0,8 s, ease [0.16, 1, 0.3, 1], In View, próg 0,1, bez powtórki.
-  W komponencie (window, photo, caption) nie ma już żadnych Appear.
+- **wejście (od 2026-11-30, wspólne):** karty w listach CMS (`K87YNJqCM`, `WLuSVnfpO`, `Dlokg21XK`, `eOdmRjeZ7`) **nie mają**
+  Appear. Jeden Appear jest na całej ramce **works-columns (parallax)** `AxDnxynVv`: po załadowaniu strony (On Mount)
+  opacity 0 + y 24 px → 0, 0,8 s, ease [0.16, 1, 0.3, 1] - cała lista (w tym górny rząd) wjeżdża od dołu jednocześnie.
+  W komponencie (window, photo, caption) nie ma żadnych Appear.
 ⚠ **Nie dawać Scroll Speed na zdjęcie wewnątrz okienka** - Framer liczy przesunięcie od góry strony, więc niżej położone
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
