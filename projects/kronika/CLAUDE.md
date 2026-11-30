@@ -1371,7 +1371,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
     odstęp 24).
   - Dołącz do Nas: „Udostępnij swoje zbiory i buduj z nami największe repozytorium nauki i kultury.”
   - „Wybrane kategorie” → **„Kategorie”**; DL **5 kolumn** po 251 px (dodana Muzyka, kolejność jak we Framerze, kolumny
-    przycinają zawartość); Mobile 3 wiersze (Film ukryty).
+    przycinają zawartość, zdjęcia na całą wysokość pod etykietą 251 × 520, „Fill”; zdjęcie statku powiększone
+    335 × 565, żeby ukryć ciemny element przy prawej krawędzi); Mobile 3 wiersze (Film ukryty). Poprawka tego dnia:
+    nowe ramki w „Nasze Zasoby” (Lista, Meta row, Title block, Pokaż więcej) miały domyślne białe tło - usunięte.
   - „Otwarte zasoby nauki i kultury” → **„Polskie Zasoby Cyfrowe”**, tekst „Dostęp do ponad **19 milionów obiektów**
     cyfrowego dziedzictwa narodowego.” (fragment Aspekta 600).
   - Instytucje: Mobile tytuł „Instytucje”, siatka **2 × 2** kafelków 173 × 173 (dodany UWr, logotypy max 136 px).
