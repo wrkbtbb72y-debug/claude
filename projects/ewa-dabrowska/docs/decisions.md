@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-30 · `/prace`: uproszczone wejście kart — ✅
+- Prośba Piotra: wejście „zacina stronę i wprowadza przesycenie”. Było: 3 efekty na kartę (ramka y 48 px 1,4 s,
+  zoom zdjęcia 1,08 → 1 1,6 s, podpis z opóźnieniem 0,25 s). Najbardziej obciążał zoom dużych zdjęć.
+- Jest: jeden Appear na całą kartę - opacity + 24 px w górę, 0,8 s, bez skalowania. Paralaksa kolumn i hover bez zmian.
+
 ### 2026-11-30 · `/prace`: paralaksa v2 - łuk prędkości, głębia w kadrze, spokojne wejście — 🟡 do oceny w podglądzie
 - Prośba Piotra: efekt „bardziej wysmakowany, elegancki, monumentalny i luksusowy”, tylko natywne funkcje Framera.
   Wcześniej 100 / 93 / 105 / 96 - oko widziało dwie pary prędkości (1 = 3, 2 = 4).
