@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-30 · `/prace`: stopka z Home przez Layout Template, z odsłanianiem i Footer Barem — ✅
+- Prośba Piotra: na stronie prac taka sama stopka jak na Home. Wybory Piotra: **Layout Template** (nie komponent ani
+  kopia na stronie), **efekt odsłaniania jak na Home**, **razem z Footer Barem**.
+- Szablon **Strona ze stopką** `S7IqzysRp` podpięty tylko pod `/prace` (Home nie, bo ma triggery scrolla i własną stopkę).
+  Szczegóły i ID w `framer-map.md`.
+- Treść `/prace` owinięta w ramkę **works-main** `W2sobAmNN` (Paper, z-index 5) - przejęła padding breakpointu,
+  który przy szablonie należy do szablonu; dzięki niej stopka chowa się pod treścią i wyłania na końcu.
+- „Back to top” w kopii stopki prowadził na Home (`/`) - zmieniony na `/prace#footer-bar-hide`.
+- Stopka w szablonie to kopia ramki z Home, nie komponent: zmiany (np. prawdziwy e-mail) trzeba robić w dwóch miejscach,
+  dopóki stopka nie zostanie komponentem (KLIKA #11 i tak tego wymaga).
+
 ### 2026-11-29 · Works: pod tytułem lokalizacja, pod nią rok — ✅
 - Prośba Piotra. Na liście `/works` każda karta: tytuł → **Location** (pole CMS `CkNmLthkp`) → **Year** (`q0COQSAiL`),
   oba w presecie Caption (14 px, Muted), znikają, gdy pole jest puste. Bez kraju (osobne pole Country) - do decyzji.

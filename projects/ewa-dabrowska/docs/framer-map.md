@@ -8,6 +8,7 @@
 | Strona | ID | Ścieżka | Status | Layout Template |
 |---|---|---|---|---|
 | Home | `OQp6lSols` | `/` | opublikowana w projekcie | brak |
+| Works | `qW27uWrNS` | `/prace` | w projekcie | **Strona ze stopką** `S7IqzysRp` (od 2026-11-30) |
 
 Design page (brudnopis): **Robocze** `juyxNVARq` — wersje robocze stopki, About,
 „work-grid — B Index”, sticky-icon, read-more.
@@ -18,7 +19,17 @@ Na „Robocze” są też ramki z próbkami fontów do logo (2026-11-20): **Logo
 
 Design page: **Fonty — propozycje zamienników** `IC_Z5ffzI` — próbki darmowych fontów (2026-11-15).
 
-Layout Templates: **brak** (wstrzymane). Skill Framera: **`ewa-brand`** `QIgqMpnwt` (on-demand).
+Layout Templates: **Strona ze stopką** `S7IqzysRp` (2026-11-30, na razie tylko `/prace`) - breakpoint Desktop `s0jbmt45R`
+(tło Paper, stack pionowy, overflow clip). Kolejność: Footer Bar `fHNtYtFs6` (fixed, z-index 9, pointer events none;
+Scroll Target: `footer-bar-hide` → Desktop Hidden, `footer-revealed` → Desktop Visible) → znacznik **footer-bar-hide**
+`ZtGPXlvOI` (1 px) → treść strony (Placeholder `jZ_XwmrH4`) → znacznik **footer-revealed** `l75qHsNQe` (1 px, Paper,
+z-index 5) → **Footer** `QSxr6FIow` = kopia stopki z Home (sticky dół, 100vh, min 670 px, z-index 4).
+Odsłanianie jak na Home: treść strony musi mieć własne nieprzezroczyste tło i z-index > 4 (na `/prace`: ramka
+**works-main** `W2sobAmNN`, `<main>`, Paper, z-index 5). „Back to top” `d0rsFhg6Z` → `/prace#footer-bar-hide`.
+⚠ Stopka w szablonie to **kopia** (zwykła ramka), nie komponent - zmiany w stopce Home (`NMyUr1YCD`) trzeba
+powtórzyć tutaj. Linter pokazuje ostrzeżenie o nachodzeniu footer-top / footer-bottom (-358 px) - to pomiar canvasu
+szablonu, screenshot stopki jest poprawny.
+Na screenshocie strony stopki nie widać (siedzi przyklejona pod treścią) - to normalne. Skill Framera: **`ewa-brand`** `QIgqMpnwt` (on-demand).
 
 ## CMS (od 2026-11-15)
 
@@ -35,12 +46,14 @@ Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · Works column `
 `VzrrcKmZt` · Venue `N7AuqP9nD` · City `p75Rs9FWW` · Country `qQ9KgIhrq` · Type `VtyAOyIX1` (Solo,
 Group, International, Festival, Open-air) · Link `mM2hTlwr3`.
 
-## Strona Works `/works` `qW27uWrNS` (breakpointy Desktop `tGNBX0wX_` i Desktop Large `VtETNlscV`)
+## Strona Works `/prace` `qW27uWrNS` (dawniej `/works`; Layout Template „Strona ze stopką” od 2026-11-30) (breakpointy Desktop `tGNBX0wX_` i Desktop Large `VtETNlscV`)
 
 Pasek: instancja `Cxpmcf8o_` komponentu navi-top (ciemne kolory przez zmienne; na Desktop `tGNBX0wX_` ukryta, widoczna na Desktop Large).
 
 
-Content `kDTP4qNSL` → **intro** `Ygbxur3Y3` (etykieta „Projects” `Vebjbm86F`, preset „tytuły stron małe”; zdanie
+Od 2026-11-30 padding i tło przeszły z breakpointu do ramki **works-main** `W2sobAmNN` (Desktop 160/120 px,
+Desktop Large 260/60/160 px, gap 40, Paper, z-index 5), bo przy szablonie breakpoint nie ma własnego paddingu.
+works-main → Content `kDTP4qNSL` → **intro** `Ygbxur3Y3` (etykieta „Projects” `Vebjbm86F`, preset „tytuły stron małe”; zdanie
 `mW2GzglC8` „My projects reflect…”, preset Body, **h1**; na obu breakpointach tak samo od 2026-11-29) →
 **featured-tiles** `SjTZdp40g` (2 kafelki w rzędzie, gap 70 px / Desktop Large 20 px - jak kolumny siatki):
   - `T5hvTE5Mc` **tile-latest** = lista CMS Works z filtrem Show on Works = On i limitem **1** (pierwsza praca wg ręcznej kolejności = najnowsza):
