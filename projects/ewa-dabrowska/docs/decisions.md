@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-30 · `/prace`: usunięte featured-tiles i works-grid, kolumny z paralaksą wszędzie — ✅
+- Prośba Piotra: usunąć sekcje **featured-tiles** (kafelki „Latest project” i „Projects map”) i **works-grid** (siatka 4 kolumny).
+- Siatka była jedyną listą prac na Desktop (do 1472 px), więc na wybór Piotra **works-columns (parallax)** `AxDnxynVv`
+  jest teraz widoczne także na Desktop (wcześniej tylko Desktop Large). Na Desktop odstęp intro → kolumny = 40 px
+  (na Desktop Large 180 px).
+- Cofnięcie: historia wersji Framera.
+
 ### 2026-11-30 · `/prace`: stopka z Home przez Layout Template, z odsłanianiem i Footer Barem — ✅
 - Prośba Piotra: na stronie prac taka sama stopka jak na Home. Wybory Piotra: **Layout Template** (nie komponent ani
   kopia na stronie), **efekt odsłaniania jak na Home**, **razem z Footer Barem**.
