@@ -1354,6 +1354,13 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „Design” (`G3pEUaHiE`, używa tego samego kodu) wyrównana do 60 px (sticky top −60, Navi i gradient hero top 60).
   Do sprawdzenia przez użytkownika w podglądzie (przewijanie nie działa na canvasie).
 
+- 2026-11-30 - **Framer, Home, „Polskie Zasoby Cyfrowe” (`XQ6Ofe1Rp`): tekst „Opis portalu” (`TrlUpls2C`) odpięty od
+  stylu „Body 1 - tekst długi L”** (decyzja użytkownika), żeby fragment „19 milionów obiektów” miał grubość **600**
+  zamiast domyślnego pogrubienia (700). Przy przypisanym stylu Framer nie pozwala ustawić grubości fragmentu (ani
+  w panelu, ani przez API - zmiana się nie zapisuje). Wartości wpisane ręcznie jak w stylu: Aspekta 300, interlinia 150 %,
+  kolor #1A1A1A, rozmiar per breakpoint: Duży desktop 22, Desktop Primary 20, Tablet 18, Mobile 18 px. Uwaga: zmiany
+  stylu „Body 1 - tekst długi L” nie obejmą już tego tekstu.
+
 - 2026-11-30 - **Framer, Home, Tablet (`hzEqmNBoY`): pionowe paddingi sekcji 160 → 140 px** (prośba użytkownika).
   Zmienione tylko nadpisania Tabletu (górny i dolny padding, boczne bez zmian): Aktualności `K4Yhx9QyY` (góra i dół),
   dół w: Nasze Zasoby `iIiDAKgru`, Dołącz do nas `mcLYc56hW`, Kategorie `OWTaE_RTm`, O Portalu-section 4 `XQ6Ofe1Rp`,
