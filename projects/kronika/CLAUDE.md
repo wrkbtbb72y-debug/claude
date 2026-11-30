@@ -1362,6 +1362,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Tego samego dnia to samo na **Desktop Primary** (`d0VxK3QJN`, primary): te same 7 sekcji 160 → 140 px. Żeby Duży
   desktop i Mobile nie przejęły zmiany przez dziedziczenie, `B3g1ctEiU` dostała na nich jawne nadpisanie dołu 160 px
   (pozostałe sekcje miały tam już własne wartości). Na obu desktopach i Tablecie pionowe paddingi sekcji Home = 140 px.
+  **Zaraz potem (2026-11-30) decyzja użytkownika: na wszystkich 4 breakpointach 120 px.** W tych 7 sekcjach każdy
+  niezerowy górny / dolny padding = **120 px** (Desktop Primary, Tablet, Duży desktop, Mobile). Duży desktop miał
+  wcześniej różne wartości (Aktualności 180/160, Nasze Zasoby i O Portalu-section 2 dół 200, Dołącz do nas 200,
+  Kategorie i O Portalu-section 4 180), Mobile już miał 120. Zerowe paddingi górne bez zmian. Odbiega to od zasady
+  z Figmy „odstęp ostatniej sekcji od stopki” (140 / 140 / 120 / 100) - na Home we Framerze teraz wszędzie 120.
 
 - 2026-11-30 - **Framer, Home: hero mieści się w całości na ekranie iPhone/iPad** (prośba użytkownika - dół hero
   z „Wyszukiwanie zaawansowane” chował się pod paskami Safari). Przyczyna: hero `D6q0P436A` ma wysokość **100vh**, a Safari
