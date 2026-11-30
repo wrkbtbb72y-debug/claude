@@ -129,6 +129,16 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 ⚠ **Nie dawać Scroll Speed na zdjęcie wewnątrz okienka** - Framer liczy przesunięcie od góry strony, więc niżej położone
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
+**Sekcja Locations (2026-11-30, widoczna tylko na Desktop Large):** ramka **locations** `zkj25_yK3` (elementId `locations`,
+scroll target; na Desktop ukryta) = view-switch-bar „LOCATIONS” `ctJt45Zkj` (dodany przez Piotra) → **locations-columns**
+`jP7D6wUMo` (poziomy stack, max 1400 px, gap 60 / Desktop Large **40** - jak `AxDnxynVv`, więc kolumny mają tę samą
+szerokość co kolumny CMS) → **locations-end** `OxncaDKdR` (znacznik 1 px, elementId `locations-end`).
+Kolumny `CrzTyzEu9`, `FX7rSSeIz`, `Yx8DBBHl1`, `UQJXjLThp` - w każdej na razie **placeholder** (Line, opacity 30%, 3:4, TODO
+treść lokalizacji). Efekt: Scroll Transform „onScrollTarget”, viewport **end** (dół ekranu): od startu strony kolumny są
+przesunięte w dół o **220 / 180 / 145 / 0 px** (schodek jak ostatnie zdjęcia kolumn CMS, wg makiety Piotra), trzymają to aż
+`locations` wejdzie od dołu ekranu, potem podjeżdżają i są w **równym rzędzie**, gdy `locations-end` pojawi się na dole ekranu
+(cała sekcja odsłonięta). Wygładzenie tween 0,3 s [0.22, 1, 0.36, 1] jak w bar-line.
+
 **Ruch zdjęć w kadrze przez Scroll Section - wycofany (2026-11-30).** Próba: 10 wspólnych triggerów na stronie
 (40 px × 80vh) + pola Scroll Section w komponencie. ⚠ API Framera nie potrafi ustawić pól typu Scroll Section na instancjach,
 więc wymagałoby to 40 ręcznych wyborów - Piotr zrezygnował. Triggery, pola i warstwa photo-motion usunięte; karta jak przed próbą.
