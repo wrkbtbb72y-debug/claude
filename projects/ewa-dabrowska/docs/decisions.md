@@ -5,6 +5,22 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-30 · `/prace`: poziome zdjęcia przycięte do jednych proporcji (1,362 : 1) — ✅
+- Prośba Piotra: poziome okładki (CMS Works, pole Cover image) mają mieć te same proporcje co ręcznie wykadrowane
+  przez niego „Słoneczny Stwór” i „Leżąca bogini” (5743 × 4216 px = 1,362 : 1), z zachowaniem kompozycji.
+- Przycięto 11 okładek (pliki przycięte poza Framerem i wgrane jako nowe obrazy, alt-teksty bez zmian). Zwykle obcięte
+  boki; Kroppemaan (był 4:3, węższy od wzorca) - 23 px z dołu. Kadr przesunięty tam, gdzie środek ucinał obiekt:
+  Wszechkarmicielka (w lewo, postać przy stołku), Płomyki (w prawo, ku formom), Animal (łeb konia w kadrze, tył małego
+  zwierzęcia przy prawej krawędzi lekko ucięty - całości się nie da zmieścić), Pełzacze (osoba z lewej i prawa fala
+  w kadrze, oba blisko krawędzi), Rekonstrukcja drzewa (lekko w lewo), Kłos (lekko w prawo).
+- Pominięte: zdjęcia pionowe oraz „Wirowanie” (769 × 800, prawie kwadrat, pionowe). Prace z Show on Works = Off bez zmian.
+- Cofnięcie: oryginały zostały w zasobach Framera (`framerusercontent.com/images/<hash>.jpg`): Wszechkarmicielka
+  `cB9wBAXRJJhTFWXY8qU0w4YL0g`, Płomyki `Sclq36ytAuTTv1b4sV5Cf6N58w`, Animal `5yQt88jfHswbJIrtHBi9jyRXi0`,
+  Pełzacze `QUfausdkl7SwFbJCBKdNQm12YM`, Rekonstrukcja drzewa `2yqJoqj7Kn68MfQFLZb0U6rhO8Q`, Singers from Cered
+  `C3s2HFgK1mF1mt46URPrJsgRWok`, Ślad `JGSdDc5P8K6s9cuwRsq11ndqSpY`, Kroppemaan `2GGiEOZSuWCGnQSF79pITAiqFKk`,
+  Nowy gatunek `c6l7QkBpWoYFxq9zegNNQ9r6Kw`, Billboard `k3RFKUbAQdzrrvKOnh7aiQUM4k`, Kłos `YypXHaaGhwOwC9cGbXOQhT54jJk`.
+- Nowe poziome okładki: kadruj do 1,362 : 1 (np. 1471 × 1080), żeby lista na `/prace` trzymała rytm.
+
 ### 2026-11-30 · `/prace`: uproszczone wejście kart — ✅
 - Prośba Piotra: wejście „zacina stronę i wprowadza przesycenie”. Było: 3 efekty na kartę (ramka y 48 px 1,4 s,
   zoom zdjęcia 1,08 → 1 1,6 s, podpis z opóźnieniem 0,25 s). Najbardziej obciążał zoom dużych zdjęć.
