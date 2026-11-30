@@ -1354,6 +1354,17 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „Design” (`G3pEUaHiE`, używa tego samego kodu) wyrównana do 60 px (sticky top −60, Navi i gradient hero top 60).
   Do sprawdzenia przez użytkownika w podglądzie (przewijanie nie działa na canvasie).
 
+- 2026-11-30 - **Framer, Home: hero mieści się w całości na ekranie iPhone/iPad** (prośba użytkownika - dół hero
+  z „Wyszukiwanie zaawansowane” chował się pod paskami Safari). Przyczyna: hero `D6q0P436A` ma wysokość **100vh**, a Safari
+  na iOS/iPadOS liczy 100vh tak, jakby paski przeglądarki były schowane. Framer w polu wysokości przyjmuje tylko `vh`,
+  więc dodany override w kodzie **`WysokoscEkranu.tsx` → `withVisibleViewportHeight`** (ustawia `height: 100svh` -
+  wysokość ekranu przy widocznych paskach; przeglądarki bez obsługi `svh` zostają przy 100vh z canvasu), podpięty na
+  hero (override działa na wszystkich breakpointach; na komputerze svh = vh, bez zmian). Na **Mobile** treść hero
+  `YLBtCSeLhRH_NmA3yK` miała osobno 100vh → **100%** (jak na Tablecie), żeby dolne przyciski szły za hero.
+  Na canvasie bez zmian (override działa tylko w podglądzie / na stronie). Zmiana od razu w `main`, nieopublikowana.
+  Do sprawdzenia przez użytkownika na telefonie/tablecie w podglądzie. Gdy paski Safari schowają się przy przewijaniu,
+  pod hero może być widoczny pasek następnej sekcji - to celowe (alternatywa `100dvh` skakałaby przy przewijaniu).
+
 - 2026-11-29 - **Framer, Home: hero dopasowane do paska gov.pl 60 px** (użytkownik zmniejszył pasek „Pasek gov.pl”
   `Dv7HrsC6v` do 60 px; między paskiem a ciemnym hero była przerwa). Na Desktop 1024, Tablecie i Dużym desktopie
   68 → **60 px**: górny gradient hero `qj8QmI0tY` (top), treść hero `RH_NmA3yK` (padding góra), „Nawigacja sticky”
