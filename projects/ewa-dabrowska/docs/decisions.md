@@ -10,7 +10,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Wcześniej 100 / 93 / 105 / 96 - oko widziało dwie pary prędkości (1 = 3, 2 = 4).
 - 2026-11-30, później: na prośbę Piotra **do porównania podmieniony rytm na falę** 100 / 82 / 94 / 76
   (łuk: 100 / 86 / 78 / 94 - powrót = te wartości), potem na **schody** 100 / 92 / 84 / 76, potem **schody odwrócone** 76 / 84 / 92 / 100
-  (prędkość maleje od prawej do lewej - stan obecny).
+  (prędkość maleje od prawej do lewej), potem krok zmniejszony z 8 do 4: **88 / 92 / 96 / 100** (stan obecny).
   Decyzja, który zostaje, czeka na Piotra.
 - Wybory Piotra: **łuk asymetryczny**, **wyraźny, ale wolny** (100 / 86 / 78 / 94), **głębia w kadrze** + **wejście
   (odsłonięcie + zoom)**, **Lenis na obu breakpointach**. Bez kaskadowego opóźnienia kolumn.
