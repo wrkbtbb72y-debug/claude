@@ -192,6 +192,9 @@ Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szer
 (primary, wysokość z rozpórki) i **navi-closed** `lmfEqZApa` (**80 px** od 2026-11-30; wcześniej 74 → 80 → 100). Oba bez tła, overflow clip.
 - `kNqO7Bcte` top-bar-container (absolute, góra, **80 px**, z-index 1) — hamburger, logo, Contact / EN-PL, Navi-line.
   Logo `ue2xEXXLt` **128 × 30,4 px** (od 2026-11-30, skala 0,8 razem z paskiem; było 160,5 × 38). menu-panel w navi-closed: Bottom **80 px**.
+  Od 2026-11-30 maska logo = **`Ewa Dabrowska (stroke).svg`** (74 × 14, podpis z linii ze stroke z Figmy „E.D. Web”,
+  zob. decisions.md), proporcja ramki 74/14; wcześniej `logo2ed.svg` (79 × 16, obrysowane kontury). Kolor nadal ze zmiennej
+  wypełnienia `IBnJLnl5N`. Na canvasie komponentu leżą luzem: źródłowa ramka z nową maską `mN6LokBep` i stara kopia `kH4KoLxXD`.
 - **Wyrównanie do pasków sekcji (2026-11-30):** logo i prawa krawędź kresek hamburgera leżą w tej samej linii co napis
   i ikona w paskach sekcji Home („Explore projects”, „My Journey”). Odstęp = zmienna instancji **Navi-main-padding**
   `iPVVI4H7j` + 4 px paddingu `navi-row` `SEi4l600t`: Home Desktop `OIeRrf3DF` **56** (→ 60 px), Tablet **20** (→ 24),

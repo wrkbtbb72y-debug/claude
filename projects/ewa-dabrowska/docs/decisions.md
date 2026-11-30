@@ -14,6 +14,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   wygładzone do krzywych Béziera; grubość 0,5 zmierzona z oryginału (zgodna z elementem
   wzorcowym „Vector 4” `530:60`, który skopiowano bez zmian).
 - **Powód:** prośba Piotra - stroke pozwala zmieniać grubość linii i animować rysowanie podpisu.
+- **Framer (2026-11-30):** eksport tej wersji (`Ewa Dabrowska (stroke).svg`) jest maską logo w pasku `navi-top`
+  (`ue2xEXXLt`), zamiast `logo2ed.svg`.
 - **Do decyzji:** czy usunąć stary `Union` (`530:49`) po akceptacji.
 
 ### 2026-11-30 · Górny pasek 80 px zamiast 100 px, logo proporcjonalnie mniejsze — ✅
