@@ -117,18 +117,9 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 ⚠ **Nie dawać Scroll Speed na zdjęcie wewnątrz okienka** - Framer liczy przesunięcie od góry strony, więc niżej położone
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
-**Ruch zdjęć w kadrze przez Scroll Section (2026-11-30, w toku):**
-- Strona: w works-main `W2sobAmNN` ramka **scroll triggers (zdjęcia w kadrze)** `mOSiFJnd1` (absolute, lewa krawędź, szer. 40 px,
-  stack pionowy, pointer events none) z 10 ramkami **trigger 1…10** (40 px × **80vh**, `elementId` `photo-trigger-1…10`):
-  `Iz04j3z97`, `I_VlwHuNo`, `JCR9gwQlF`, `qnFsp1feP`, `NdUauolWj`, `aLCvfrR5i`, `v_q9xJZ_3`, `KQmkCJuaB`, `TnbaNbSn4`, `Kq_90zFZ7`.
-  Triggery są wspólne dla wszystkich kart (listy CMS zostają - decyzja Piotra).
-- Komponent work-image-reveal: 10 zmiennych typu Scroll Section **Trigger 1…10** (`fV6Zz_uPj`, `JG1PHRyeK`, `sbctYx4n7`,
-  `Gu39WFoN2`, `xtey5E6Qn`, `HgNy4nVjQ`, `ccWnr6rss`, `H9Osrapbq`, `RCuJ_TQ57`, `YDPkZ35VO`). W image `ooxklHie1` nowa warstwa
-  **photo-motion (ruch w kadrze)** `mCsUTT5zR` (piny 0) ze Scroll Transforms → Scroll Section, viewport Start: start y −15 px,
-  potem trigger 1 → +15, trigger 2 → −15… (na przemian), scale 1,12 stale; w niej photo `KVkKJJlzH` (wejście z zoomem bez zmian).
-- ⚠ API Framera nie umie ustawić pól Scroll Section na instancjach - Piotr wybiera je ręcznie na 4 instancjach kart
-  (`K87YNJqCM` kolumna 1, `WLuSVnfpO` 2, `Dlokg21XK` 3, `eOdmRjeZ7` 4): Trigger N → „trigger N”. Dopóki nie są ustawione,
-  zdjęcia stoją (powiększone 1,12, przesunięte −15 px).
+**Ruch zdjęć w kadrze przez Scroll Section - wycofany (2026-11-30).** Próba: 10 wspólnych triggerów na stronie
+(40 px × 80vh) + pola Scroll Section w komponencie. ⚠ API Framera nie potrafi ustawić pól typu Scroll Section na instancjach,
+więc wymagałoby to 40 ręcznych wyborów - Piotr zrezygnował. Triggery, pola i warstwa photo-motion usunięte; karta jak przed próbą.
 
 ## Strona Works (2 kolumny) `/works-2` `dPD4WNbb7` (kopia `/works`, 2026-11-28; tylko Desktop `jrGG2Rt6v`)
 
