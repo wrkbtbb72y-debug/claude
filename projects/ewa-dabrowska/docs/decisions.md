@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-30 · Sygnet-podpis „Ewa Dabrowska” w Figmie przerobiony na stroke - ✅
+- **Decyzja:** W pliku Figma „E.D. Web” (strona `logo`) podpis „Ewa Dabrowska” odtworzono z samych
+  otwartych ścieżek ze stroke (biały, 0,5, zaokrąglone końce i łączenia) zamiast obrysowanych
+  (wypełnionych) konturów. Nowa wersja: ramka `Ewa Dabrowska (stroke)` (`533:2`, 23 wektory),
+  30 px pod oryginałem; oryginał `Union` (`530:49`) zostawiony bez zmian do porównania.
+- **Jak:** linie środkowe wyznaczone automatycznie ze szkieletu wyrenderowanych konturów,
+  wygładzone do krzywych Béziera; grubość 0,5 zmierzona z oryginału (zgodna z elementem
+  wzorcowym „Vector 4” `530:60`, który skopiowano bez zmian).
+- **Powód:** prośba Piotra - stroke pozwala zmieniać grubość linii i animować rysowanie podpisu.
+- **Do decyzji:** czy usunąć stary `Union` (`530:49`) po akceptacji.
+
 ### 2026-11-30 · Górny pasek 80 px zamiast 100 px, logo proporcjonalnie mniejsze — ✅
 - Prośba Piotra. Wysokość paska (wariant navi-closed i ramka navi) 100 → 80 px, panel menu schowany 80 px nad dołem,
   logo 160,5 × 38 → 128 × 30,4 px (ta sama skala 0,8). Logo i hamburger mają wspólny środek w pionie (39,5 px),
