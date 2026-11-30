@@ -1354,6 +1354,13 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „Design” (`G3pEUaHiE`, używa tego samego kodu) wyrównana do 60 px (sticky top −60, Navi i gradient hero top 60).
   Do sprawdzenia przez użytkownika w podglądzie (przewijanie nie działa na canvasie).
 
+- 2026-11-30 - **Framer, Home, Mobile: równe kafelki „Instytucje Partnerskie”** (sekcja `U1Fxkv3fn`, siatka
+  „Institutions” `pmIjgKUxG`, 2 kolumny, odstęp 12; prośba użytkownika - kafelki miały różne rozmiary). Tylko nadpisania
+  Mobile: karty `qdoBYkjY8`, `zlYcqXTUV`, `LyUwj2TLz`, `WZXP_qV01` (i ukryta `zofBIhnJU`) - szerokość 1fr, proporcja
+  **1:1**, padding 0, logo wyśrodkowane (karta 1 dostała układ stack, wcześniej logo było przypięte). Wszystkie ok.
+  173 × 173 px. Logotypy zmniejszone, żeby nie wychodziły poza kafelek: BN 136 × 42, Archiwa 136 × 28, UWr 130 × 42
+  (MNK bez zmian). Inne breakpointy bez zmian.
+
 - 2026-11-30 - **Framer, Home, „Nasze Zasoby” (`iIiDAKgru`): zdjęcia kart w proporcji 3:2** (prośba użytkownika,
   jak okładki „Object tile” w Figmie) - ramki zdjęć `bjRNydswh`, `HDMtE3W0b`, `er4x3RKjL`, `XdDM18AG_`: proporcja
   1,78 (16:9) → **1,5** na wszystkich 4 breakpointach (szerokość = karta, kadr „cover”, overflow clip). Wymiary ze
