@@ -9,7 +9,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Prośba Piotra: efekt „bardziej wysmakowany, elegancki, monumentalny i luksusowy”, tylko natywne funkcje Framera.
   Wcześniej 100 / 93 / 105 / 96 - oko widziało dwie pary prędkości (1 = 3, 2 = 4).
 - 2026-11-30, później: na prośbę Piotra **do porównania podmieniony rytm na falę** 100 / 82 / 94 / 76
-  (łuk: 100 / 86 / 78 / 94 - powrót = te wartości). Decyzja, który zostaje, czeka na Piotra.
+  (łuk: 100 / 86 / 78 / 94 - powrót = te wartości), potem na **schody** 100 / 92 / 84 / 76 (stan obecny).
+  Decyzja, który zostaje, czeka na Piotra.
 - Wybory Piotra: **łuk asymetryczny**, **wyraźny, ale wolny** (100 / 86 / 78 / 94), **głębia w kadrze** + **wejście
   (odsłonięcie + zoom)**, **Lenis na obu breakpointach**. Bez kaskadowego opóźnienia kolumn.
 - Głębia w kadrze kosztuje lekkie przycięcie boków zdjęć; zapas zmniejszony z 40 do 24 px, Scroll Speed zdjęcia 97.
