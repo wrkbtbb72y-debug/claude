@@ -1357,8 +1357,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - 2026-11-30 - **Framer, Home, Tablet (`hzEqmNBoY`): pionowe paddingi sekcji 160 → 140 px** (prośba użytkownika).
   Zmienione tylko nadpisania Tabletu (górny i dolny padding, boczne bez zmian): Aktualności `K4Yhx9QyY` (góra i dół),
   dół w: Nasze Zasoby `iIiDAKgru`, Dołącz do nas `mcLYc56hW`, Kategorie `OWTaE_RTm`, O Portalu-section 4 `XQ6Ofe1Rp`,
-  O Portalu-section 4 `B3g1ctEiU` (ukryta na Tablecie), O Portalu-section 2 `U1Fxkv3fn`. Desktop Primary (160),
-  Duży desktop i Mobile bez zmian. Bezpośrednio w `main`, nieopublikowane.
+  O Portalu-section 4 `B3g1ctEiU` (ukryta na Tablecie), O Portalu-section 2 `U1Fxkv3fn`. Duży desktop i Mobile
+  bez zmian. Bezpośrednio w `main`, nieopublikowane.
+  Tego samego dnia to samo na **Desktop Primary** (`d0VxK3QJN`, primary): te same 7 sekcji 160 → 140 px. Żeby Duży
+  desktop i Mobile nie przejęły zmiany przez dziedziczenie, `B3g1ctEiU` dostała na nich jawne nadpisanie dołu 160 px
+  (pozostałe sekcje miały tam już własne wartości). Na obu desktopach i Tablecie pionowe paddingi sekcji Home = 140 px.
 
 - 2026-11-30 - **Framer, Home: hero mieści się w całości na ekranie iPhone/iPad** (prośba użytkownika - dół hero
   z „Wyszukiwanie zaawansowane” chował się pod paskami Safari). Przyczyna: hero `D6q0P436A` ma wysokość **100vh**, a Safari
