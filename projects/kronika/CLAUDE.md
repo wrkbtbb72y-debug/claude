@@ -1354,6 +1354,32 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „Design” (`G3pEUaHiE`, używa tego samego kodu) wyrównana do 60 px (sticky top −60, Navi i gradient hero top 60).
   Do sprawdzenia przez użytkownika w podglądzie (przewijanie nie działa na canvasie).
 
+- 2026-11-30 - **Figma: makiety Home zsynchronizowane z Framerem** (prośba użytkownika) - strona „1. Główna 2.0”,
+  ramka `10388:87095` z 4 makietami: Desktop Large `7373:100781`, Desktop Small `7399:252`, Tablet `7373:101588`,
+  Mobile `7373:102357`. **Kopia zapasowa sprzed zmian:** `10393:4962` („Home - kopia zapasowa sprzed synchronizacji
+  z Framerem (2026-11-30)”, ta sama strona, x 14942 / y 18134). Zmiany:
+  - Hero: tytuł „Otwarte Zasoby / Polskiej Nauki i Kultury” (na DL/DS/T z łamaniem po „Zasoby”, Mobile bez).
+  - Aktualności: tekst jak we Framerze (DL „…i udostępniania swoich zbiorów szerokiemu gronu odbiorców.”, reszta
+    „…oraz dzielenia się swoim dorobkiem.”); „Czytaj więcej” #173EA3 (też w „Polskie Zasoby Cyfrowe”).
+  - „Polecane” → **„Nasze Zasoby”** (Mobile „Zasoby”): strzałki wyłączone w „Section heading”, w wierszu tytułu
+    (absolutnie, prawy górny róg) nowy komponent **„Przełącznik Polecane / Najnowsze”** `10394:7520` (stoi obok ramki
+    z makietami, x ≈ 19104; styl A z Framera: ramka 1 px #1A1A1A 12 %, padding 2, aktywny biały z cieniem „Button
+    Active”, nieaktywny „Button Thin” #656766). Karty: białe pole treści (padding 16/16/24/16, odstęp 28), „Meta row”
+    z „Category label” + „Przycisk Dodaj do kolekcji” (W ramce, Domyślny), „Title block” (tytuł + autor, odstęp 4),
+    kropka i rok ukryte (autor „Charles Ross, 1994”). DL: **4 karty** po 318 px (4. = kopia 2., „Harry Everett Smith /
+    Charles Ross”, 2. „Portret z motylem / Henry Everett Smith”). Pod kartami „Pokaż więcej” + plus (ramka „Lista”,
+    odstęp 24).
+  - Dołącz do Nas: „Udostępnij swoje zbiory i buduj z nami największe repozytorium nauki i kultury.”
+  - „Wybrane kategorie” → **„Kategorie”**; DL **5 kolumn** po 251 px (dodana Muzyka, kolejność jak we Framerze, kolumny
+    przycinają zawartość); Mobile 3 wiersze (Film ukryty).
+  - „Otwarte zasoby nauki i kultury” → **„Polskie Zasoby Cyfrowe”**, tekst „Dostęp do ponad **19 milionów obiektów**
+    cyfrowego dziedzictwa narodowego.” (fragment Aspekta 600).
+  - Instytucje: Mobile tytuł „Instytucje”, siatka **2 × 2** kafelków 173 × 173 (dodany UWr, logotypy max 136 px).
+  - Odstępy między sekcjami **120 px** na wszystkich makietach (ramki „main”, „3”, „O Portalu + Instytucje”;
+    stopka 120 px pod treścią na Tablet/Mobile).
+  Nie ruszano: komponentu „Section heading” („Zobacz wszystkie” zostaje w kolorze z komponentu), nawigacji, stopki,
+  hero (poza tytułem).
+
 - 2026-11-30 - **Framer, Home, Mobile: równe kafelki „Instytucje Partnerskie”** (sekcja `U1Fxkv3fn`, siatka
   „Institutions” `pmIjgKUxG`, 2 kolumny, odstęp 12; prośba użytkownika - kafelki miały różne rozmiary). Tylko nadpisania
   Mobile: karty `qdoBYkjY8`, `zlYcqXTUV`, `LyUwj2TLz`, `WZXP_qV01` (i ukryta `zofBIhnJU`) - szerokość 1fr, proporcja
