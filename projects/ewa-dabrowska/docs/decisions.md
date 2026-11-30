@@ -19,6 +19,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   natywny Scroll Speed liczy przesunięcie od góry strony, nie od pozycji na ekranie, więc im niżej praca, tym dalej
   zdjęcie ucieka z okienka. Framer nie ma natywnego ruchu „w kadrze” względem ekranu. Zdjęcie wróciło do
   pierwotnych pinów; wejście (odsłonięcie + zoom 1,08 → 1) i paralaksa kolumn zostają.
+- Druga próba tego samego dnia: Scroll Transforms → Scroll Section z 10 wspólnymi triggerami (CMS zostaje). Wycofana -
+  API Framera nie ustawia pól Scroll Section na instancjach, a Piotr nie chce wybierać ich ręcznie. Ruchu w kadrze nie ma.
 - Ruchu przy przewijaniu nie widać na screenshotach - wymaga sprawdzenia w podglądzie (zwłaszcza czy przy brzegach
   ekranu nie pojawia się pusty pasek w kadrze i czy kolumny przy stopce nie kończą się zbyt nierówno).
 
