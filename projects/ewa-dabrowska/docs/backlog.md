@@ -98,6 +98,10 @@
       (Works / Info / Awards / Contact) do zmiany.
 - [ ] **Mapa prac (na podstronie Exhibitions, dawne „Where to see”):** mapa + lista miejsc — po decyzji artystki, co z pracami
       efemerycznymi i prywatnymi (pola w `works.csv` już są).
+      **Szkic (2026-11-30):** `content/mapa-prac.kml` - 17 znaczników do importu w Google My Maps (2 dokładne z linków Google:
+      Herd, Kłos; 5 adresów instytucji; 10 przybliżonych - środek miejscowości, współrzędne z OpenStreetMap). Pominięte bez
+      miejsca: Ślad (prawdop. Podlaski Przełom Bugu - potwierdzić), Wirowanie (tylko „Polska”) i prace bez danych.
+      Do potwierdzenia z Ewą: dokładne punkty, które prace nadal stoją (`can_visit`), Galeria Promocyjna (adres).
 - [ ] **Home:** dodać sekcję logotypów instytucji + przyciski „Zobacz realizacje” / „Kontakt” /
       „Gdzie zobaczyć moje prace” (ten trzeci — do ustalenia, czy zostaje; prowadziłby do Exhibitions).
 - [ ] **Contact:** podstrona z widocznym e-mailem + formularzem (formularz ⇒ Privacy Policy).
