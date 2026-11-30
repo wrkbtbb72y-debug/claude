@@ -105,8 +105,8 @@ wartości = Top. Szczegóły zasady: `inspiracje/` (wpis „Nierówna siatka por
 (gap podpisu 24, Location opacity 0, bez roku). Rozdanie startowe: kolejność z siatki, po kolei 1-2-3-4.
 Pole Works offset na Desktop Large już nie działa (nie ma rzędów) - zostaje dla starej siatki.
 
-**Paralaksa v2 (2026-11-30, oba breakpointy):** prędkości kolumn: od 2026-11-30 (porównanie) **schody**: column 1 brak (100) ·
-column 2 **92** · column 3 **84** · column 4 **76**. Testowane wcześniej: łuk 100 / 86 / 78 / 94, fala 100 / 82 / 94 / 76. Lenis `z2yv6jO9T` włączony także na Desktop.
+**Paralaksa v2 (2026-11-30, oba breakpointy):** prędkości kolumn: od 2026-11-30 (porównanie) **schody odwrócone** (prędkość maleje od prawej do lewej): column 1 **76** ·
+column 2 **84** · column 3 **92** · column 4 **100** (Scroll Speed ustawiony jawnie). Testowane też: schody 100 / 92 / 84 / 76. Testowane wcześniej: łuk 100 / 86 / 78 / 94, fala 100 / 82 / 94 / 76. Lenis `z2yv6jO9T` włączony także na Desktop.
 Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 instancje):
 - `ooxklHie1` → **image-depth** (bez wypełnienia, Scroll Speed **97**, zapas w kadrze: Rest góra −24 / dół −30 / boki −6,
   Hover góra −24 / dół −24 / boki 0) - zdjęcie płynie w okienku wolniej niż ramka;
