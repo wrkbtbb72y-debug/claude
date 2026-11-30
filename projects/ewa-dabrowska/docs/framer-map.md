@@ -191,6 +191,13 @@ Komponent (bez overlay, bez custom code). Root wariantu = `<nav>`, pionowy stack
 Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szerokość 100%, z-index 10). Wysuwa się tylko na samej górze strony: appear **In View**, próg 0, replay, schowany = Y −40 px + opacity 0, 0,4 s (2026-11-28; wcześniej fixed + Scroll Direction). Warianty: **navi-open** `uSok_Ju8O`
 (primary, wysokość z rozpórki) i **navi-closed** `lmfEqZApa` (100 px; 2026-11-29: 74 → 80 → 100). Oba bez tła, overflow clip.
 - `kNqO7Bcte` top-bar-container (absolute, góra, 100 px, z-index 1) — hamburger, logo, Contact / EN-PL, Navi-line.
+- **Wyrównanie do pasków sekcji (2026-11-30):** logo i prawa krawędź kresek hamburgera leżą w tej samej linii co napis
+  i ikona w paskach sekcji Home („Explore projects”, „My Journey”). Odstęp = zmienna instancji **Navi-main-padding**
+  `iPVVI4H7j` + 4 px paddingu `navi-row` `SEi4l600t`: Home Desktop `OIeRrf3DF` **56** (→ 60 px), Tablet **20** (→ 24),
+  Phone **12** (→ 16); `/prace` `Cxpmcf8o_` / Desktop Large **56**. `navi-row` ma **maxWidth 1408 px**, więc powyżej
+  1520 px pasek zwęża się i centruje dokładnie jak `Content-wrapper` sekcji (maxWidth 1520, padding 60).
+  Zmierzone na screenshotach: 60/60, 24/24, 16/16 px - zgodne z paskami sekcji. Kreski hamburgera w wariancie
+  zamkniętym leżą przy prawym brzegu pola 44 px (bez dodatkowego przesunięcia).
 - `rYB7_toMi` „100vh” — pusta rozpórka (relative, 100vh); bez niej otwarte menu spada do 200 px.
 - `OPG86_Pmg` menu-panel (absolute L/R/B, 100vh, Night, z-index 0; navi-closed: Bottom 100 px) →
   `CWJfR8V2e` links-100vh → linki (work `OtV__FjxS`, nav-primary-button `irKeFJFBu`, `HjwH49EAE`, `N8wcphCcb`;
