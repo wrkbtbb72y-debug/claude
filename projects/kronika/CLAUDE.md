@@ -1354,6 +1354,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „Design” (`G3pEUaHiE`, używa tego samego kodu) wyrównana do 60 px (sticky top −60, Navi i gradient hero top 60).
   Do sprawdzenia przez użytkownika w podglądzie (przewijanie nie działa na canvasie).
 
+- 2026-11-30 - **Framer, Home, Tablet (`hzEqmNBoY`): pionowe paddingi sekcji 160 → 140 px** (prośba użytkownika).
+  Zmienione tylko nadpisania Tabletu (górny i dolny padding, boczne bez zmian): Aktualności `K4Yhx9QyY` (góra i dół),
+  dół w: Nasze Zasoby `iIiDAKgru`, Dołącz do nas `mcLYc56hW`, Kategorie `OWTaE_RTm`, O Portalu-section 4 `XQ6Ofe1Rp`,
+  O Portalu-section 4 `B3g1ctEiU` (ukryta na Tablecie), O Portalu-section 2 `U1Fxkv3fn`. Desktop Primary (160),
+  Duży desktop i Mobile bez zmian. Bezpośrednio w `main`, nieopublikowane.
+
 - 2026-11-30 - **Framer, Home: hero mieści się w całości na ekranie iPhone/iPad** (prośba użytkownika - dół hero
   z „Wyszukiwanie zaawansowane” chował się pod paskami Safari). Przyczyna: hero `D6q0P436A` ma wysokość **100vh**, a Safari
   na iOS/iPadOS liczy 100vh tak, jakby paski przeglądarki były schowane. Framer w polu wysokości przyjmuje tylko `vh`,
