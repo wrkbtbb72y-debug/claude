@@ -57,6 +57,16 @@ Desktop Large 260/60/160 px, gap 40, Paper, z-index 5), bo przy szablonie breakp
 breakpointach. Sekcje **featured-tiles** `SjTZdp40g` (kafelki „Latest project” i „Projects map”) oraz **works-grid**
 `Wh3PMAP_y` zostały **usunięte** (prośba Piotra) - opis niżej jest historyczny. Pole CMS Works offset nie jest już nigdzie używane.
 
+**Przełącznik widoku (2026-11-30, na razie bez funkcji):** Content → ramka `US1iUm93C` (gap 10 / Desktop Large 40) →
+**view-switch-bar** `judKNvuP2` (stack pionowy, gap 12) = [**switch** `V28VRzDSy` (dodany przez Piotra; wyrównanie do góry):
+**gallery-tab (active)** `dF3USK9XW` (padding dolny 6 px) → „Gallery” `aquSvwxTG` + **active-underline** `leMVWhn0t`
+(SVG, absolute, piny lewo/prawo/dół 0, wys. 6 px - ten sam ręczny kształt co Read More Underline, kreska Night 1 px) ·
+„/” `eZHrZjQwj` · „List” `BvaIEMU6H`] + [**bar-line** `CYo_7I1Th` (jak `bar-line` na Home: 3 px, Night, maska SVG, opacity 36%,
+szerokość 100%)] → works-columns. Kreska znika od prawej do lewej przy starcie scrolla: Scroll Transform „onScrollTarget”,
+start strony scale 1 → gdy **intro** `Ygbxur3Y3` (elementId `works-intro`) dojdzie do góry ekranu scale 0; punkt
+odniesienia transformacji: lewa krawędź (0% / 50%). Docelowo przełącznik ma zmieniać widok Gallery ↔ List (lista prac jedna pod drugą).
+⚠ Na Desktop Large po wstawieniu view-switch-bar trafił na koniec rodzica - przesunięty ręcznie (`tree.move` repliki) na górę.
+
 works-main → Content `kDTP4qNSL` → **intro** `Ygbxur3Y3` (etykieta „Projects” `Vebjbm86F`, preset „tytuły stron małe”; zdanie
 `mW2GzglC8` „My projects reflect…”, preset Body, **h1**; na obu breakpointach tak samo od 2026-11-29) →
 **featured-tiles** `SjTZdp40g` (2 kafelki w rzędzie, gap 70 px / Desktop Large 20 px - jak kolumny siatki):

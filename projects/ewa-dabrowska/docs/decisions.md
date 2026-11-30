@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-11-30 · `/prace`: przełącznik Gallery / List - kreska i podkreślenie aktywnego widoku — 🟡 do sprawdzenia w podglądzie
+- Prośba Piotra: pod dodanym przez niego przełącznikiem „Gallery / List” kreska na całą szerokość kolumny jak na Home,
+  znikająca od prawej do lewej przy rozpoczęciu scrolla (natywnie), oraz podkreślenie pod „Gallery” jako znak wybranego widoku.
+  Przełącznik na razie nic nie robi; docelowo ma przełączać widok galerii na listę prac jedna pod drugą.
+- Kreska: kopia `bar-line` z Home (3 px, Night, maska SVG, 36%). Znikanie: Scroll Transform (ten sam typ co na Home,
+  „Scroll Section”) - skala 1 → 0 z punktem odniesienia na lewej krawędzi, od góry strony do chwili, gdy intro dojedzie
+  do góry ekranu (ok. 160 px scrolla na Desktop). Skala zmniejsza też wysokość kreski, ale przy 3 px tego nie widać.
+- Podkreślenie: kształt z „Read more” (Home), ale jako własny węzeł SVG w kolorze Night - wektor z zestawu Read More
+  Underline ma białą kreskę (pod ciemne tło Home) i ikonie nie da się zmienić koloru.
+
 ### 2026-11-30 · `/prace`: poziome zdjęcia przycięte do jednych proporcji (1,362 : 1) — ✅
 - Prośba Piotra: poziome okładki (CMS Works, pole Cover image) mają mieć te same proporcje co ręcznie wykadrowane
   przez niego „Słoneczny Stwór” i „Leżąca bogini” (5743 × 4216 px = 1,362 : 1), z zachowaniem kompozycji.
