@@ -1563,6 +1563,16 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   z #1A1A1A 20 % na #E5E5E5. Do decyzji: Hover (#F0F0F0) jest bardzo podobny do Tylko do odczytu (#F6F6F6);
   gdzie ma docelowo leżeć komponent (teraz obok makiety, nie na „Buttons” - to nie przycisk).
 
+- 2026-11-30 - **Opis zmian strony głównej dla programistów** (prośba użytkownika): tekst użytkownika uporządkowany
+  (zmiany ogólne, potem sekcje od Hero do Instytucji Partnerskich) i uzupełniony z Framera - plik
+  `docs/zmiany-strona-glowna-dla-programistow.md`. Implementacja `kronika-dev.itl.waw.pl` jest niedostępna z sesji
+  Claude (serwer poza publicznym internetem, adres dodany do sieci środowiska, ale proxy go nie osiąga) - porównanie
+  z implementacją robi użytkownik. **Zmiana zasady nagłówków:** tytuły sekcji Home teraz **każdy wyraz z wielkiej
+  litery** („Nasze Zasoby”, „Dołącz do Nas”, „Instytucje Partnerskie”) - zastępuje zasadę „jak zdanie” z 2026-11-24.
+  Zauważone we Framerze (bez zmian): turkusowy prostokąt `E5YdT_NZS` (125 × 43, absolutny) w sekcji Instytucji
+  widoczny na wszystkich breakpointach; na Tablecie „Polskie Zasoby Cyfrowe” ma paddingi boczne 36 px, pozostałe
+  sekcje 24 px.
+
 ## Do zrobienia
 
 - [ ] Wzornik „Pole formularza” (`10365:1726`): akceptacja stanów; rozróżnienie Hover vs Tylko do odczytu; miejsce
