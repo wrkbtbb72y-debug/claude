@@ -194,8 +194,10 @@ Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szer
 - **Wyrównanie do pasków sekcji (2026-11-30):** logo i prawa krawędź kresek hamburgera leżą w tej samej linii co napis
   i ikona w paskach sekcji Home („Explore projects”, „My Journey”). Odstęp = zmienna instancji **Navi-main-padding**
   `iPVVI4H7j` + 4 px paddingu `navi-row` `SEi4l600t`: Home Desktop `OIeRrf3DF` **56** (→ 60 px), Tablet **20** (→ 24),
-  Phone **12** (→ 16); `/prace` `Cxpmcf8o_` / Desktop Large **56**. `navi-row` ma **maxWidth 1408 px**, więc powyżej
-  1520 px pasek zwęża się i centruje dokładnie jak `Content-wrapper` sekcji (maxWidth 1520, padding 60).
+  Phone **12** (→ 16); `/prace` `Cxpmcf8o_` / Desktop Large **56**. `navi-row` ma **maxWidth 1600 px** (zmiana Piotra 2026-11-30;
+  wcześniej 1408 = dokładne zrównanie z sekcjami także powyżej 1520 px). **Navi-line** `OmrYt6QwD` jest **absolute**, piny
+  lewo/prawo **24 px** i dół 0 (we wszystkich wariantach), więc zawsze ma szerokość ekranu minus 24 px z każdej strony,
+  niezależnie od paddingu paska.
   Zmierzone na screenshotach: 60/60, 24/24, 16/16 px - zgodne z paskami sekcji. Kreski hamburgera w wariancie
   zamkniętym leżą przy prawym brzegu pola 44 px (bez dodatkowego przesunięcia).
 - `rYB7_toMi` „100vh” — pusta rozpórka (relative, 100vh); bez niej otwarte menu spada do 200 px.

@@ -10,6 +10,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Wcześniej pasek miał 24 / 24 / 20 px od krawędzi, paski sekcji 60 / 24 / 16 px. Teraz zgodne na Desktop, Tablet i Phone
   (zmienna Navi-main-padding na instancjach + maxWidth 1408 px wiersza w komponencie, żeby na szerokich ekranach
   pasek centrował się jak sekcje z maxWidth 1520).
+- Poprawka Piotra (tego samego dnia): wiersz paska **maxWidth 1600 px**; kreska pod paskiem zawsze na całą szerokość
+  ekranu z odstępem **24 px** z obu stron (przypięta absolutnie, niezależna od paddingu paska) - na każdym breakpoincie.
 - Uwaga: na `/prace` treść nie ma maxWidth 1520, więc na ekranach szerszych niż ok. 1520 px logo będzie bardziej
   wcięte niż napis „Projects” (np. przy 1920 px: 260 px vs 60 px). Do decyzji, czy `/prace` też ma się zwężać.
 
