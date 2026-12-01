@@ -17,6 +17,71 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Year / Practice / Material / Place (puste pola ukryte), 1-2 zdania opisu z portfolio artystki.
 - **Tytuły angielskie:** brakujące to **propozycje tłumaczeń** (prośba Piotra) - do akceptacji artystki, lista w backlogu.
 - Najechanie myszą wstrzymuje pokaz; przy `prefers-reduced-motion` prace zmieniają się bez animacji.
+### 2026-12-01 · Ikony kreskowe dla wszystkich prac z listy CMS na `/prace` - 🟡 do akceptacji
+- Prośba Piotra: grafika w stylu ikony „Słonecznego Stwora” (ikona paska „Explore projects” na Home, `KctcvVuYe`)
+  dla każdej pracy pokazywanej na liście CMS strony Prace (filtr „Show on Works” = 22 prace).
+- Pliki: `content/ikony/<slug>.svg` (tusz #1f1f1f, zaokrąglone końce, kontur 1,89, detale i falki z opacity jak w oryginale)
+  + `podglad.png` (wszystkie 22). Rysowane na podstawie okładek z CMS (sylwetka pracy, bez tła zdjęcia).
+- Kłos poprawiony: to wysokie wrzeciono z wikliny na tyczce (wg okładki), a nie kłos zboża jak w pierwszej wersji.
+- Prace ukryte na `/prace` (Panna z kokiem, Płaskorzeźba, Głowa olmecka, Głowy i popiersia, Micro voyagers) - bez ikon.
+- Jeszcze nie we Framerze - do wstawienia po akceptacji (np. jako pole CMS „Icon”).
+- Wgrane do Figmy „E.D. Web” (plik `vsT7YlvsonKK7PozxBOnsw`), strona „grafiki” (`549:220`), ramka „Ikony prac (SVG)” `551:2`
+  - 22 warstwy wektorowe nazwane tytułami prac (zaimportowane z SVG 1:1).
+
+### 2026-12-01 · `/prace`: pasek „IN SITU” w stylu paska „MY JOURNEY” z Home - ✅
+- Prośba Piotra: nagłówek sekcji kart ma wyglądać jak pasek „MY JOURNEY”. Wybory Piotra: **jasna, odwrócona wersja**
+  (ciemny napis, ikona i kreska na białym tle) i **ta sama ikona** ścieżki z flagą.
+- Napis „IN SITU” przeszedł z Intro Quote (duży szeryf, środek) na Heading 3 (mały grotesk, wersaliki, z lewej), ikona z prawej.
+- Kreska pod paskiem była na Desktop Large ukryta (ręcznie) - włączona, bo jest częścią wzoru. Sticky i wysokość paska bez zmian.
+- Ten sam dzień (prośba Piotra): pasek tej samej wysokości co na Home - **59 px** (było 106), kreska absolute tuż pod paskiem.
+  Sticky top kart przesunięte o −44 px: **92 / 124 / 156 / 188** (odstęp kreska → karta 1 nadal ok. 30 px; spychanie bez zmian,
+  bo zależy tylko od różnic między kartami).
+- Ten sam dzień (prośba Piotra): na końcu sekcji karty mają odjeżdżać **razem z paskiem**, a nie wjeżdżać pod niego.
+  Pasek i stos w ramce o stałej wysokości kończącej się 669 px przed końcem stosu (sticky paska kończy się z ramką) +
+  pusty odstęp pod nią, żeby nie zmienić długości strony. Liczby i wzór w framer-map.md.
+- Ten sam dzień (Piotr: karty nie muszą być tak szerokie i wysokie): szerokości 74 / 76 / 80 / 82%, mapy 280 px,
+  padding 44 i gapy 40; wysokości 536 / 504 / 528 / 520 (te same zależności spychania), ramka sticky 2218 px, spacer 449 px.
+- Ten sam dzień (prośba Piotra): kreska pojawia się stopniowo od lewej do prawej podczas scrolla (Scroll Transform,
+  skala 0 → 1 od wejścia sekcji na ekran do wejścia kart, ok. 300 px scrolla). 🟡 do sprawdzenia w Preview - wcześniej
+  „onScrollTarget” w sekcji lokalizacji przeskakiwał zamiast płynąć; kreska Gallery z tym samym ustawieniem działa.
+
+### 2026-12-01 · Strona błędu 404 (`/404`): pasek bez kreski + zdjęcie na cały ekran - ✅
+- Prośba Piotra: osobna strona 404, bez przewijania, na wysokość ekranu; u góry pasek nawigacji bez kreski,
+  pod nim na całą szerokość i wysokość ekranu zdjęcie od Piotra (słomiana figura konia na łące).
+- Strona bez Layout Template (bez stopki, żeby nie było czego przewijać): sekcja 100vh + `overflow clip` na breakpoincie.
+- Kreska: do `navi-top` dodana zmienna **Line opacity** `GtlTTBMmi` (liczba, domyślnie **0,1** = dotychczasowa
+  przezroczystość kreski w wariancie menu-closed), więc Home i `/prace` wyglądają jak wcześniej. Na `/404` = 0.
+- Bez tekstu „Page not found” - Piotr o niego nie prosił. TODO: zapytać, czy dodać komunikat i link „Back to home”.
+- Nie wiemy, czy zdjęcie przedstawia pracę Ewy - alt-text opisuje tylko to, co widać (bez tytułu pracy).
+
+### 2026-12-01 · `/prace` IN SITU: kafelki lokalizacji nachodzące na siebie przy scrollu (sticky stack) - 🟡 do oceny w Preview
+- Prośba Piotra (wzór: nagranie strony studia - karty przyklejają się jedna na drugiej, każda kolejna trochę niżej
+  i szersza). Docelowo 4 lokalizacje, na razie 2: **Herd** i **Słoneczny Stwór** (wybór Piotra).
+- Układ karty jak na screenie wzoru: tytuł pracy (Intro Quote) | opis; mapa | fakty (Place, Year, Context, Material) + See more.
+- Wybory Piotra: karty **białe z ramką 1 px Line** (zasady marki: bez kolorów, cieni, zaokrągleń); mapa w drugiej karcie
+  **tymczasowo ta sama co Herd**; stary rząd Herd **zastąpiony** kartami (cofnięcie: historia wersji Framera).
+- Ruch natywnie: karty `position: sticky` w jednym kontenerze (top 136 / 160 px), druga szersza (90% / 94%).
+- Ten sam dzień (prośba Piotra): nagłówek „IN SITU” z kreską też sticky (top 32 px, nad kartami). Kreska była
+  niewidoczna - miała skopiowany z paska Gallery efekt zwijania do zera przy scrollu; efekt usunięty. Karty przesunięte
+  ze 120 / 144 na 136 / 160 px, żeby zostało ok. 30 px między kreską a kartą.
+  Sekcja `locations` dostała overflow visible (clip mógłby blokować sticky).
+- Ten sam dzień: **4 karty** - dodane **Kłos** (3.) i **Pełzacze** (4.) (wybór Piotra). Rytm: sticky top 136 / 168 / 200 / 232 px
+  (krok 32 px wg screena Piotra), szerokość 88 / 92 / 96 / 100%. Kłos: w CMS tylko link do mapy - reszta TODO. Pełzacze:
+  opis przetłumaczony z portfolio (słowa artystki), fakty z CMS. Mapy kart 2-4 tymczasowo rycina Herd.
+  ⚠ Czwarta karta kończy się ok. 880 px od góry ekranu - na niskich ekranach (< 900 px) jej dół może być ucięty.
+- Ten sam dzień (prośba Piotra, drugie nagranie wzoru): karta 1 też podjeżdża do kreski (odstęp nagłówek → karty 60 → 200 px);
+  karta 4 na chwilę staje (ramka z pustym odstępem 160 px), potem jedzie w górę i przykrywa karty 1-3, które stoją
+  jeszcze chwilę, a potem wszystko odjeżdża razem (usunięty dolny padding stosu, bo sticky i tak liczy się do treści rodzica).
+- Poprawka (Piotr: karta 4 wjeżdżała na pozostałe zamiast je spychać jak na nagraniu): stałe wysokości kart
+  644 / 636 / 628 / 620 px - przy kroku sticky 32 px każda karta odkleja się, gdy następna dojedzie na 8 px pod nią,
+  więc karta 4 pcha stos w górę (odstępy ściskają się z 32 do 8 px, jak na nagraniu). Mapy 400 → 360 px, żeby stos
+  mieścił się na ekranie ok. 900 px.
+- Ten sam dzień (prośba Piotra): przy spychaniu **pominąć kartę 2** - karty 3-4 ją zasłaniają, spychają kartę 1.
+  Wysokości: karta 1 644 → 636, karta 2 636 → 604 (odkleja się razem z kartą 1, już schowana).
+- Ten sam dzień (prośba Piotra): karty nachodzą nieregularnie - 1 środek, 2 w lewo (−56 px), 3 środek, 4 w prawo
+  (+48 px, translateX); szerokości 88 / 90 / 94 / 96% (karta 4 zwężona ze 100%, żeby miała miejsce na przesunięcie).
+- Słoneczny Stwór: w CMS tylko „Warsaw” i 2026 - opis, kontekst, materiał, mapa i link = TODO (dane od artystki).
+- ⚠ Sticky nie widać na screenshotach - sprawdzić w Preview (Desktop Large; na Desktop sekcja jest ukryta).
 
 ### 2026-12-01 · `/prace`: nagłówek sekcji lokalizacji „LOCATIONS” → „IN SITU” - ✅
 - Prośba Piotra: nagłówek w duchu „zobacz na własne oczy”. Z propozycji (See them in person, In situ, Where they stand…)

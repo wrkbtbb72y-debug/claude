@@ -65,6 +65,8 @@
       New Species (Nowy gatunek). Braki danych: **Kłos** (rok, materiał, miejsce, opis), **Słoneczny Stwór** (praktyka,
       materiał, opis), **Wszechkarmicielka** (praktyka, opis). Po akceptacji poprawić `CAPTIONS` w kodzie i tytuły w CMS.
 - [ ] Strona `/404-2` (`HPrdZ1W2H`) - stara wersja 404? Do usunięcia albo wyjaśnienia (pytanie do Piotra).
+- [x] **Strona 404** (2026-12-01): `/404` - pasek `navi-top` bez kreski + zdjęcie na cały ekran, bez przewijania.
+- [x] **Strona 404 - komunikat** (2026-12-01): dodany napis „Page not found”; zdjęcie zastąpione pokazem rysunków prac (ArtworkMorph404). Link „Back to home” - Piotr nie wybrał (powrót przez logo w pasku).
 - [x] **Przełącznik języków EN / PL w Nav Bar** — dodany wizualnie we wszystkich 4 wariantach (2026-11-15);
       **aktywować** (podpiąć pod lokalizację Framera) na etapie wersji PL.
 - [ ] **[KLIKA]** **Podstrony + szablon (Layout Template) z nawigacją i stopką** — Work, Exhibitions (z mapą prac),
@@ -113,6 +115,8 @@
 - [ ] **Home:** dodać sekcję logotypów instytucji + przyciski „Zobacz realizacje” / „Kontakt” /
       „Gdzie zobaczyć moje prace” (ten trzeci — do ustalenia, czy zostaje; prowadziłby do Exhibitions).
 - [ ] **Contact:** podstrona z widocznym e-mailem + formularzem (formularz ⇒ Privacy Policy).
+- [ ] `/prace` IN SITU: dane od artystki - „Słoneczny Stwór” (opis, kontekst, materiał, link) i „Kłos” (wszystko poza linkiem);
+      mapy dla Słonecznego Stwora, Kłosa i Pełzaczy (zrzut widoku 3D Google Maps → `tools/map-engrave.py`).
 - [ ] **Czekamy na artystkę:** inspiracje, lokalizacje prac do mapy, prawdziwy e-mail,
       wybór logotypów instytucji (kandydaci w `content/awards-press.md`), szkic znaku (bez terminu).
       Linki YouTube — 4 są w portfolio (`awards-press.md` → Filmy); zapytać o kolejne (np. „Spójnia”).

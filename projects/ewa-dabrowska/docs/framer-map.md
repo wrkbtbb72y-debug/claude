@@ -9,7 +9,7 @@
 |---|---|---|---|---|
 | Home | `OQp6lSols` | `/` | opublikowana w projekcie | brak |
 | Works | `qW27uWrNS` | `/prace` | w projekcie | **Strona ze stopką** `S7IqzysRp` (od 2026-11-30) |
-| 404 | `nmeRmMMOt` | `/404` | w projekcie | brak |
+| 404 | `nmeRmMMOt` | `/404` | w projekcie (2026-12-01) | brak (bez stopki) |
 
 Design page (brudnopis): **Robocze** `juyxNVARq` — wersje robocze stopki, About,
 „work-grid — B Index”, sticky-icon, read-more.
@@ -31,18 +31,6 @@ Odsłanianie jak na Home: treść strony musi mieć własne nieprzezroczyste tł
 powtórzyć tutaj. Linter pokazuje ostrzeżenie o nachodzeniu footer-top / footer-bottom (-358 px) - to pomiar canvasu
 szablonu, screenshot stopki jest poprawny.
 Na screenshocie strony stopki nie widać (siedzi przyklejona pod treścią) - to normalne. Skill Framera: **`ewa-brand`** `QIgqMpnwt` (on-demand).
-
-## Strona 404 `/404` `nmeRmMMOt` (2026-12-01)
-
-Breakpointy: Desktop `dh24mHek9` · Tablet `AUNa1UIAj` · Phone `RO5gjRpuH`. Tło Ink.
-- **404-main** `ixUD3GWNC` (`<main>`, stack pionowy, 100vh, maxWidth 1600; padding D 136/56/56, T 120/20/40, P 104/12/40,
-  na telefonie wysokość auto) → **404-header** `EHMnd_QIe` (h1 „Page not found” `BYXNOBbQM` preset Hero Eyebrow,
-  podtytuł `mv9uwEbsw` preset Body 2 Instrument) → **ArtworkMorph404** `ETfweo75w` (komponent kodowy, wysokość 1fr;
-  telefon 760 px).
-- Pasek: instancja navi-top `kOddSwree` (absolute, jasne kolory).
-- Plik kodu: `ArtworkMorph404.tsx` - rysunki (`DRAWINGS`) i podpisy (`CAPTIONS`) są w kodzie. Kontrolki: Color, Muted,
-  Line, Hold (s), Morph (s), Frames/s, Wobble, Line boil, Random, Hover pause. Na canvasie widać statyczny pierwszy
-  rysunek - animacja działa tylko w podglądzie / na stronie.
 
 ## CMS (od 2026-11-15)
 
@@ -160,6 +148,52 @@ Od 2026-12-01 trigger kolumn 1-3 = **„onScroll”** zamiast „onScrollTarget�
 znacznikami. ⚠ Do potwierdzenia w Preview, czy ruch jest rzeczywiście płynny (API nie pozwala tego sprawdzić na screenshocie).
 ⚠ Linter pokazuje tu „siblings too close” z ujemnym odstępem - to artefakt pomiaru (getRect zwraca 200 × 200), na screenach nic nie zachodzi.
 
+**Kafelki IN SITU (2026-12-01, wieczór - obecny stan):** stary rząd `jP7D6wUMo` (opis niżej, historyczny) **usunięty**.
+W **locations** `zkj25_yK3` (overflow zmieniony z clip na **visible**, żeby sticky działało) pod nagłówkiem nowa ramka
+**Od 2026-12-01: pasek i stos są w ramce in-situ sticky scope** `ArwMxZLqo` (stała wys. **2218 px**, gap 120, overflow visible),
+a pod nią w `locations` pusty **tail spacer** `GpP_Qlrwr` (**449 px**). Ramka kończy się 569 px przed końcem stosu, więc pasek
+odkleja się dokładnie wtedy, gdy rusza ściśnięty stos (karta 1 odkleja się przy dole stosu = 92 + 536 = 628 px; 628 − 59 = 569),
+i karty odjeżdżają razem z paskiem. Wzór: wys. ramki = 59 + gap + wys. stosu (2608) − 569; spacer = 569 − gap `locations` (120 na DL).
+**Po zmianie wysokości kart, sticky top karty 1, gapów lub paska - przeliczyć obie wartości.**
+nagłówek **view-switch-bar** `ctJt45Zkj` - **sticky** top 0 (Paper, z-index 3), **wys. 59 px jak pasek na Home** (od 2026-12-01;
+wcześniej 106 px z paddingiem 35), Content-wrapper 59 px, kreska absolute pod paskiem (bottom −3, jak `UzlQu0ycc` na Home) -
+od 2026-12-01 **wygląda jak pasek „MY JOURNEY” z Home** (`euq1Rn0pR`), w jasnej wersji: **Content-wrapper** `Tjhotn2YM`
+(poziomy, space-between) = napis `dKDr2rrDx` „IN SITU” (preset **Heading 3**, Night, h2) + ikona `alMSlMBP0`
+(30 × 30, ta sama ścieżka z flagą, przekolorowana na Night: `RBuj2QD4DMs5fCe0b482oTdlOJI.svg`, aria-hidden) → kreska
+`lCdx85ZNZ` (na Desktop Large była ręcznie ukryta - włączona, bo jest częścią wzoru). Kreska **rośnie od lewej przy scrollu**:
+Scroll Transform „onScrollTarget”, viewport **end**, punkt odniesienia 0% / 50%, skala 0 → 0 do `locations` (sekcja
+wchodzi od dołu ekranu) → 1, gdy stos kart **in-situ-stack** (elementId `in-situ-cards`, scroll target) dojdzie do
+dołu ekranu; tween 0,3 s [0.22, 1, 0.36, 1] jak w kresce Gallery. Dawny przełącznik `VdLYKOnJj` usunięty;
+kreska `lCdx85ZNZ` bez Scroll Transform (efekt zwijania skopiowany z paska Gallery chował ją do zera - usunięty); **in-situ-stack (sticky cards)** `fUkEsZbKM` (stack pionowy, wyśrodkowany, gap 120, **bez paddingu**, max 1400);
+odstęp nagłówek → stos w `locations` = **200 px** (karta 1 wyraźnie podjeżdża do kreski). Karta 4 siedzi w ramce
+**card 4 wrapper** `J1cU3rqfj` (z-index 2) razem z pustym **pause spacer** `CG3Tub1F0` (160 px): karta 4 stoi ok. 160 px
+scrolla, potem jedzie w górę i **spycha** karty 1-3 (koniec stosu = koniec ramki karty 4). Mechanizm: stałe wysokości kart
+**636 / 604 / 628 / 620 px** przy kroku sticky 32 px. Karta odkleja się, gdy dół stosu (= dół ramki karty 4) dojdzie
+do jej dolnej krawędzi (top + wysokość): karta 3 przy 828 (karta 4 jest wtedy 8 px pod nią), karty 1 i 2 razem przy 772
+(karty 3-4 są wtedy 8 px pod kartą 1). Od 2026-12-01 (prośba Piotra) **karta 2 jest pomijana** - nie jest spychana,
+karty 3-4 przejeżdżają nad nią i ją zasłaniają, a spychają dopiero kartę 1. Wcześniej 644 / 636 / 628 / 620 (spychanie po kolei). **Zmieniając treść karty, nie
+zmieniaj tych wysokości bez przeliczenia** (różnica wysokości = krok sticky − docelowy odstęp). Mapy w kartach 360 px.
+Sticky ogranicza się do treści rodzica - do przedłużania postoju używać pustych ramek, nie paddingu. Karty = `<article>`, Paper, ramka 1 px Line, padding 56, gap 56, **position sticky**:
+- **Herd** `Cny0zu05V` - szer. **88%**, sticky top **92 px**; tytuł `MEv5cWrKM` (Intro Quote, h3), opis `Vto8m_v4A`
+  (Body 2 Instrument); mapa `m3W_JQ2cD` (ramka z ryciną Herd, 1fr × 360 px, kadr 53% / 45%, role img + aria-label);
+  info `wyWH6oJGO` = lista faktów `F9A3ax7A6` (wiersze: etykieta Caption Muted 96 px + wartość Caption Night, kreska
+  dół 1 px Line: Place / Year / Context / Material) + See more `zLdZ7RqGF` (link do Google Maps, nowa karta).
+- **Słoneczny Stwór** `XU9fZaiXY` - **92%**, top **124 px**; mapa `BaecrXQGJ` tymczasowo Herd; opis, Context, Material = TODO;
+  See more `FNQFc9fOS` **bez linku** (TODO).
+- **Kłos** `yqtxV9FOv` - **96%**, top **156 px**; mapa `oav_BLdWE` tymczasowo Herd; wszystko poza linkiem = TODO;
+  See more `a9qBiNgtV` → maps.app.goo.gl/eXRniHEhnmW9D6Xd7.
+- **Pełzacze** `Ol8XhqbWk` - **100%**, top **188 px**; mapa `gQd6B6T90` tymczasowo Herd; opis = tłumaczenie z portfolio;
+  fakty: Zawoja, Poland / 2021 / Land Art Festival in Zawoja / Sawmill offcut sticks; See more `lqXei_Jjn` → goo.gl/maps/b5okjDdMF94xfB3w5.
+**Od 2026-12-01 (prośba Piotra) karty nieregularnie:** szerokości 88 / 90 / 94 / 96%, przesunięcie translateX:
+karta 1 środek, karta 2 **−56 px** (w lewo), karta 3 środek, karta 4 **+48 px** (w prawo; wchodzi ok. 22 px w boczny
+padding 60 px works-main). Szerokości w opisach kart wyżej są nieaktualne.
+**Od 2026-12-01 (Piotr: „karty nie muszą być tak szerokie i wysokie”):** szerokości **74 / 76 / 80 / 82%**, padding karty 44,
+gapy w karcie i w rzędach 40, mapy **280 px**, wysokości kart **536 / 504 / 528 / 520 px** (zasady jak niżej: h3 = h4 + 8,
+h1 = h3 + 8, h2 = h1 − 32). Starsze liczby wyżej (szerokości, 360 px, 636 / 604…) są nieaktualne.
+Rytm: sticky top +32 px na kartę (Piotr wskazał odstęp ze screena). Duplikat karty ląduje zaraz za
+oryginałem - po duplikowaniu sprawdzić kolejność. Canvas źle rysuje sticky (karty nachodzą na screenshocie) - oceniać w Preview.
+Komponent `location-map-tile` `rV26SIrIn` nie jest już używany (ma sizer 600 px - za wysoki do karty).
+
 **Rząd lokalizacji „Herd” (2026-12-01, stan po przebudowie):** **locations-columns** `jP7D6wUMo` to **siatka 4 kolumny**
 (gap 60 / Desktop Large 40 - te same kolumny co prace powyżej; wiersze Fit). Wcześniej Piotr ręcznie usunął kolumnę 2
 i dał mapie 2fr - zamienione na siatkę, bo stack z 2fr przesuwał tekst o 20 px względem kolumn prac.
@@ -243,6 +277,20 @@ Komponent (bez overlay, bez custom code). Root wariantu = `<nav>`, pionowy stack
 - W komponencie leży też ramka `GkUviYHV8` „OLD — stara wersja paska (nieużywana)” — kopia Piotra; Framer nie
   pozwala przenieść jej poza komponent. Można ją usunąć, gdy nie będzie potrzebna.
 
+## Strona 404 `/404` `nmeRmMMOt` (2026-12-01)
+
+Breakpointy: Desktop `dh24mHek9` (1200, primary, tło Ink, overflow clip) · Tablet `AUNa1UIAj` (810) · Phone `RO5gjRpuH` (390).
+- **404-main** `ixUD3GWNC` (`<main>`, stack pionowy, 100vh, maxWidth 1600; padding D 136/56/56, T 120/20/40, P 104/12/40,
+  na telefonie wysokość auto) → **404-header** `EHMnd_QIe` (h1 „Page not found” `BYXNOBbQM` preset Hero Eyebrow,
+  podtytuł `mv9uwEbsw` preset Body 2 Instrument) → **ArtworkMorph404** `ETfweo75w` (komponent kodowy, wysokość 1fr;
+  telefon 760 px).
+- Plik kodu: `ArtworkMorph404.tsx` - rysunki (`DRAWINGS`) i podpisy (`CAPTIONS`) są w kodzie. Kontrolki: Color, Muted,
+  Line, Hold (s), Morph (s), Frames/s, Wobble, Line boil, Random, Hover pause. Na canvasie widać statyczny pierwszy
+  rysunek - animacja działa tylko w podglądzie / na stronie.
+  Do 2026-12-01 było tu zdjęcie na 100vh (asset `upB90nOTMYwzTQaqelwSzyhyfzc.jpg`) - usunięte na prośbę Piotra.
+- **navi - bez kreski** `kOddSwree` - instancja `navi-top` (absolute, góra, 100%, z-index 10, wariant menu-closed,
+  kolory domyślne jak na Home), **Line opacity = 0**; Navi-main-padding 56 / 20 / 12 (Desktop / Tablet / Phone).
+
 ## navi-top `TResx8GqO` — nowy pasek z menu „roletą” (2026-11-21)
 
 Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szerokość 100%, z-index 10). Wysuwa się tylko na samej górze strony: appear **In View**, próg 0, replay, schowany = Y −40 px + opacity 0, 0,4 s (2026-11-28; wcześniej fixed + Scroll Direction). Warianty: **navi-open** `uSok_Ju8O`
@@ -250,6 +298,7 @@ Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szer
 - `kNqO7Bcte` top-bar-container (absolute, góra, **80 px**, z-index 1) — hamburger, logo, Contact / EN-PL, Navi-line.
   Logo `ue2xEXXLt` **151 × 27,5 px**, proporcja 5,5 (od 2026-12-01; wcześniej 128 px szerokości przy proporcji 5,29).
   menu-panel w navi-closed: Bottom **80 px**.
+  Zmienna **Line opacity** `GtlTTBMmi` (2026-12-01) steruje przezroczystością Navi-line w menu-closed (domyślnie 0,1; na `/404` = 0 - pasek bez kreski).
   Od 2026-12-01 maska logo = **`Ewa Dabrowska (stroke) v2.2.svg`** (asset `5r9O4FjRm503l5MEon5W96m3tY.svg`, 87,24 × 15,87,
   podpis v2.2 „dopracowany” z Figmy „E.D. Web” `545:2`, plik w repo `content/logo/podpis-v2-1-dopracowany.svg`; zob. decisions.md).
   Skala jak przy poprzedniej wersji (ok. 1,73 px na jednostkę), więc „E” i „D” mają tę samą wielkość, a logo jest szersze
