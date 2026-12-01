@@ -10,6 +10,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   (ciemny napis, ikona i kreska na białym tle) i **ta sama ikona** ścieżki z flagą.
 - Napis „IN SITU” przeszedł z Intro Quote (duży szeryf, środek) na Heading 3 (mały grotesk, wersaliki, z lewej), ikona z prawej.
 - Kreska pod paskiem była na Desktop Large ukryta (ręcznie) - włączona, bo jest częścią wzoru. Sticky i wysokość paska bez zmian.
+- Ten sam dzień (prośba Piotra): pasek tej samej wysokości co na Home - **59 px** (było 106), kreska absolute tuż pod paskiem.
+  Sticky top kart przesunięte o −44 px: **92 / 124 / 156 / 188** (odstęp kreska → karta 1 nadal ok. 30 px; spychanie bez zmian,
+  bo zależy tylko od różnic między kartami).
 - Ten sam dzień (prośba Piotra): kreska pojawia się stopniowo od lewej do prawej podczas scrolla (Scroll Transform,
   skala 0 → 1 od wejścia sekcji na ekran do wejścia kart, ok. 300 px scrolla). 🟡 do sprawdzenia w Preview - wcześniej
   „onScrollTarget” w sekcji lokalizacji przeskakiwał zamiast płynąć; kreska Gallery z tym samym ustawieniem działa.

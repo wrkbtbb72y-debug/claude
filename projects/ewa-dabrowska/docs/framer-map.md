@@ -150,9 +150,10 @@ znacznikami. ⚠ Do potwierdzenia w Preview, czy ruch jest rzeczywiście płynny
 
 **Kafelki IN SITU (2026-12-01, wieczór - obecny stan):** stary rząd `jP7D6wUMo` (opis niżej, historyczny) **usunięty**.
 W **locations** `zkj25_yK3` (overflow zmieniony z clip na **visible**, żeby sticky działało) pod nagłówkiem nowa ramka
-nagłówek **view-switch-bar** `ctJt45Zkj` - **sticky** (Paper, z-index 3; Piotr ręcznie: top 0, wys. 106 px, padding góra 35) -
+nagłówek **view-switch-bar** `ctJt45Zkj` - **sticky** top 0 (Paper, z-index 3), **wys. 59 px jak pasek na Home** (od 2026-12-01;
+wcześniej 106 px z paddingiem 35), Content-wrapper 59 px, kreska absolute pod paskiem (bottom −3, jak `UzlQu0ycc` na Home) -
 od 2026-12-01 **wygląda jak pasek „MY JOURNEY” z Home** (`euq1Rn0pR`), w jasnej wersji: **Content-wrapper** `Tjhotn2YM`
-(poziomy, space-between, wys. 68) = napis `dKDr2rrDx` „IN SITU” (preset **Heading 3**, Night, h2) + ikona `alMSlMBP0`
+(poziomy, space-between) = napis `dKDr2rrDx` „IN SITU” (preset **Heading 3**, Night, h2) + ikona `alMSlMBP0`
 (30 × 30, ta sama ścieżka z flagą, przekolorowana na Night: `RBuj2QD4DMs5fCe0b482oTdlOJI.svg`, aria-hidden) → kreska
 `lCdx85ZNZ` (na Desktop Large była ręcznie ukryta - włączona, bo jest częścią wzoru). Kreska **rośnie od lewej przy scrollu**:
 Scroll Transform „onScrollTarget”, viewport **end**, punkt odniesienia 0% / 50%, skala 0 → 0 do `locations` (sekcja
@@ -168,15 +169,15 @@ do jej dolnej krawędzi (top + wysokość): karta 3 przy 828 (karta 4 jest wtedy
 karty 3-4 przejeżdżają nad nią i ją zasłaniają, a spychają dopiero kartę 1. Wcześniej 644 / 636 / 628 / 620 (spychanie po kolei). **Zmieniając treść karty, nie
 zmieniaj tych wysokości bez przeliczenia** (różnica wysokości = krok sticky − docelowy odstęp). Mapy w kartach 360 px.
 Sticky ogranicza się do treści rodzica - do przedłużania postoju używać pustych ramek, nie paddingu. Karty = `<article>`, Paper, ramka 1 px Line, padding 56, gap 56, **position sticky**:
-- **Herd** `Cny0zu05V` - szer. **88%**, sticky top **136 px**; tytuł `MEv5cWrKM` (Intro Quote, h3), opis `Vto8m_v4A`
+- **Herd** `Cny0zu05V` - szer. **88%**, sticky top **92 px**; tytuł `MEv5cWrKM` (Intro Quote, h3), opis `Vto8m_v4A`
   (Body 2 Instrument); mapa `m3W_JQ2cD` (ramka z ryciną Herd, 1fr × 360 px, kadr 53% / 45%, role img + aria-label);
   info `wyWH6oJGO` = lista faktów `F9A3ax7A6` (wiersze: etykieta Caption Muted 96 px + wartość Caption Night, kreska
   dół 1 px Line: Place / Year / Context / Material) + See more `zLdZ7RqGF` (link do Google Maps, nowa karta).
-- **Słoneczny Stwór** `XU9fZaiXY` - **92%**, top **168 px**; mapa `BaecrXQGJ` tymczasowo Herd; opis, Context, Material = TODO;
+- **Słoneczny Stwór** `XU9fZaiXY` - **92%**, top **124 px**; mapa `BaecrXQGJ` tymczasowo Herd; opis, Context, Material = TODO;
   See more `FNQFc9fOS` **bez linku** (TODO).
-- **Kłos** `yqtxV9FOv` - **96%**, top **200 px**; mapa `oav_BLdWE` tymczasowo Herd; wszystko poza linkiem = TODO;
+- **Kłos** `yqtxV9FOv` - **96%**, top **156 px**; mapa `oav_BLdWE` tymczasowo Herd; wszystko poza linkiem = TODO;
   See more `a9qBiNgtV` → maps.app.goo.gl/eXRniHEhnmW9D6Xd7.
-- **Pełzacze** `Ol8XhqbWk` - **100%**, top **232 px**; mapa `gQd6B6T90` tymczasowo Herd; opis = tłumaczenie z portfolio;
+- **Pełzacze** `Ol8XhqbWk` - **100%**, top **188 px**; mapa `gQd6B6T90` tymczasowo Herd; opis = tłumaczenie z portfolio;
   fakty: Zawoja, Poland / 2021 / Land Art Festival in Zawoja / Sawmill offcut sticks; See more `lqXei_Jjn` → goo.gl/maps/b5okjDdMF94xfB3w5.
 **Od 2026-12-01 (prośba Piotra) karty nieregularnie:** szerokości 88 / 90 / 94 / 96%, przesunięcie translateX:
 karta 1 środek, karta 2 **−56 px** (w lewo), karta 3 środek, karta 4 **+48 px** (w prawo; wchodzi ok. 22 px w boczny
