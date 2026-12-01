@@ -9,6 +9,7 @@
 |---|---|---|---|---|
 | Home | `OQp6lSols` | `/` | opublikowana w projekcie | brak |
 | Works | `qW27uWrNS` | `/prace` | w projekcie | **Strona ze stopką** `S7IqzysRp` (od 2026-11-30) |
+| 404 | `nmeRmMMOt` | `/404` | w projekcie (2026-12-01) | brak (bez stopki) |
 
 Design page (brudnopis): **Robocze** `juyxNVARq` — wersje robocze stopki, About,
 „work-grid — B Index”, sticky-icon, read-more.
@@ -260,6 +261,14 @@ Komponent (bez overlay, bez custom code). Root wariantu = `<nav>`, pionowy stack
 - W komponencie leży też ramka `GkUviYHV8` „OLD — stara wersja paska (nieużywana)” — kopia Piotra; Framer nie
   pozwala przenieść jej poza komponent. Można ją usunąć, gdy nie będzie potrzebna.
 
+## Strona 404 `/404` `nmeRmMMOt` (2026-12-01)
+
+Breakpointy: Desktop `dh24mHek9` (1200, primary, tło Ink, overflow clip) · Tablet `AUNa1UIAj` (810) · Phone `RO5gjRpuH` (390).
+- **404-hero (zdjęcie 100vh)** `ixUD3GWNC` - `<main>`, 100% × **100vh**, wypełnienie zdjęciem (asset
+  `upB90nOTMYwzTQaqelwSzyhyfzc.jpg`, kadr środek), role img + aria-label. Strona się nie przewija (treść = wysokość ekranu).
+- **navi - bez kreski** `kOddSwree` - instancja `navi-top` (absolute, góra, 100%, z-index 10, wariant menu-closed,
+  kolory domyślne jak na Home), **Line opacity = 0**; Navi-main-padding 56 / 20 / 12 (Desktop / Tablet / Phone).
+
 ## navi-top `TResx8GqO` — nowy pasek z menu „roletą” (2026-11-21)
 
 Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szerokość 100%, z-index 10). Wysuwa się tylko na samej górze strony: appear **In View**, próg 0, replay, schowany = Y −40 px + opacity 0, 0,4 s (2026-11-28; wcześniej fixed + Scroll Direction). Warianty: **navi-open** `uSok_Ju8O`
@@ -267,6 +276,7 @@ Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szer
 - `kNqO7Bcte` top-bar-container (absolute, góra, **80 px**, z-index 1) — hamburger, logo, Contact / EN-PL, Navi-line.
   Logo `ue2xEXXLt` **151 × 27,5 px**, proporcja 5,5 (od 2026-12-01; wcześniej 128 px szerokości przy proporcji 5,29).
   menu-panel w navi-closed: Bottom **80 px**.
+  Zmienna **Line opacity** `GtlTTBMmi` (2026-12-01) steruje przezroczystością Navi-line w menu-closed (domyślnie 0,1; na `/404` = 0 - pasek bez kreski).
   Od 2026-12-01 maska logo = **`Ewa Dabrowska (stroke) v2.2.svg`** (asset `5r9O4FjRm503l5MEon5W96m3tY.svg`, 87,24 × 15,87,
   podpis v2.2 „dopracowany” z Figmy „E.D. Web” `545:2`, plik w repo `content/logo/podpis-v2-1-dopracowany.svg`; zob. decisions.md).
   Skala jak przy poprzedniej wersji (ok. 1,73 px na jednostkę), więc „E” i „D” mają tę samą wielkość, a logo jest szersze
