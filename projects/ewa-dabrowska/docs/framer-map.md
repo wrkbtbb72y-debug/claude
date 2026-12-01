@@ -150,18 +150,14 @@ znacznikami. ⚠ Do potwierdzenia w Preview, czy ruch jest rzeczywiście płynny
 
 **Kafelki IN SITU (2026-12-01, wieczór - obecny stan):** stary rząd `jP7D6wUMo` (opis niżej, historyczny) **usunięty**.
 W **locations** `zkj25_yK3` (overflow zmieniony z clip na **visible**, żeby sticky działało) pod nagłówkiem nowa ramka
-**Karty na całą szerokość ekranu (2026-12-01, późno - OBECNY STAN, zastępuje wariant A i opisy niżej):**
-- Boczne marginesy strony przeniesione z **works-main** `W2sobAmNN` (teraz padding tylko pion: Desktop 160 / 0, DL 0) do
-  **Content** `kDTP4qNSL` (Desktop padding 0 120, max 100%; Desktop Large padding 0 60, **max 1640** = 1520 + 2 × 60) -
-  galeria wygląda jak wcześniej. Linter ostrzega o braku maxWidth na works-main - świadomie, treść ogranicza Content.
-- **locations** `zkj25_yK3` przeniesione z Content do works-main (po znaczniku `kOSJ_20T5`, który jest celem kreski Gallery) -
-  ma pełną szerokość ekranu. Pasek `ctJt45Zkj` ma własny padding (Desktop 0 120; DL 0 60, max 1640), kreska `lCdx85ZNZ`
-  absolute z pinami lewo / prawo 120 (DL 60).
-- Stos `fUkEsZbKM` znów **pionowy** (gap 120, bez max): karty 1-4 po kolei + pauza `CG3Tub1F0` 160 px. Stosy lewy / prawy usunięte.
-- Karta: szer. 100% (= ekran), **wys. 420 px**, padding 40 / 120 (DL 40 / 60), kreski tylko góra i dół, sticky top 92 / 124 / 156 / 188.
-  W środku **inner** (poziomy, gap 60 / DL 40 jak kolumny listy; max DL 1520): **tekst** (kolumny 1-2: tytuł, opis, fakty w
-  siatce 2 × 2, See more) | **mapa** (kolumny 3-4, wys. 100%, dziecko z ryciną scale 1,35). Inner: Herd `D6jm6W_Sx`,
-  Słoneczny Stwór `AeNYvGZI1`, Kłos `gyDhNMFiz`, Pełzacze `BkGxofzvf`.
+**Karty na szerokość treści (2026-12-01, późno - OBECNY STAN, zastępuje wariant A i opisy niżej):**
+- Struktura strony jak pierwotnie: boczne marginesy w **works-main** (Desktop 120, DL 60), **locations** w **Content**
+  (max DL 1520). (Na chwilę była wersja „na całą szerokość ekranu” z przeniesionymi marginesami - cofnięta na prośbę Piotra:
+  „na całą szerokość minus paddingi boczne strony”.)
+- Stos `fUkEsZbKM` **pionowy** (gap 120, bez max): karty 1-4 po kolei + pauza `CG3Tub1F0` 160 px.
+- Karta: szer. 100% treści, **wys. 420 px**, padding 40, ramka 1 px Line ze wszystkich stron, sticky top 92 / 124 / 156 / 188.
+  W środku **inner** (poziomy, gap 60 / DL 40): **tekst** (tytuł, opis, fakty w siatce 2 × 2, See more) | **mapa** (wys. 100%,
+  dziecko z ryciną scale 1,35). Inner: Herd `D6jm6W_Sx`, Słoneczny Stwór `AeNYvGZI1`, Kłos `gyDhNMFiz`, Pełzacze `BkGxofzvf`.
 - Koniec: pauza karty 4, potem odklejają się 4 → 3 → 2 → 1 co 32 px (równe wysokości), pasek odjeżdża z kartą 1.
   Ramka sticky scope **1926 px**, tail spacer **333 px** (stos 2200 = 4 × 420 + 3 × 120 + 160; przewieszenie 92 + 420 − 59 = 453).
 
