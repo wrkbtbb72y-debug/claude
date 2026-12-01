@@ -55,6 +55,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Ten sam dzień, później (Piotr zmienił zdanie po wariancie A): karty **na szerokość treści strony (cała szerokość minus
   boczne paddingi), niskie (420 px), tekst z lewej, mapa z prawej**, fakty w 2 × 2. Krótko była wersja od krawędzi do
   krawędzi ekranu (z przeniesieniem marginesów strony) - cofnięta, struktura strony jak pierwotnie.
+- Ten sam dzień (prośba Piotra): karty bez ramek, z delikatnym tłem - karta 1 szarość ze stopki (Line #C4C4C4), dla 2-4 Piotr
+  wybrał z 3 propozycji **zestaw B - ciepłe szarości z materiałów prac**: słoma #D3CDC2, porost #C9CDC3, glina #D2C9C3 (nowe
+  tokeny Card Straw / Lichen / Clay; dopisane też do skilla ewa-brand). Kreski faktów Night 20%, bo Line znikał na tle Line.
+  Do decyzji: etykiety faktów (Muted) mają na tych tłach kontrast ok. 2,5 : 1 - propozycja Night 60%.
 - Ten sam dzień (prośba Piotra): kreska pojawia się stopniowo od lewej do prawej podczas scrolla (Scroll Transform,
   skala 0 → 1 od wejścia sekcji na ekran do wejścia kart, ok. 300 px scrolla). 🟡 do sprawdzenia w Preview - wcześniej
   „onScrollTarget” w sekcji lokalizacji przeskakiwał zamiast płynąć; kreska Gallery z tym samym ustawieniem działa.
