@@ -80,8 +80,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   ręczne 12 px - Framer: nadpisania w Nasze Zasoby; Figma kopia: instancje „Category label” zresetowane).
   2026-12-01: **interlinie nagłówków ujednolicone na 1.2 (120 %)** (prośba użytkownika): Figma (oryginał i kopia) style
   H1 - Nagłówek stron, H3 - Wypoczynek, H4 - Nagłówki we wszystkich 4 grupach (H2 już 1.2); Framer presety „Nagłówek
-  stron”, „Wypoczynek”, „Nagłówki”, „Nagłówki podkreślone” (wszystkie sloty breakpointów). Tabela styli - do zmiany po
-  zgodzie użytkownika (wiersze H1, H3, H4).
+  stron”, „Wypoczynek”, „Nagłówki”, „Nagłówki podkreślone” (wszystkie sloty breakpointów). Tabela styli zaktualizowana
+  (wiersze H1, H3, H4: interlinia 1.2).
   **Otwarte z audytu (do decyzji):** granica breakpointów tekstu 768 px vs strony Framera 810 px; Body 1 22 px > H4 20 px; interlinia 1 w Badge/Uppercase/Pagination; za dużo
   grubości (300-600 co 50); nieregularna skala rozmiarów; zdublowane style; nazewnictwo; brak styli formularzy, kolorów
   tekstu jako tokenów, zasad akapitu i polskich zasad łamania w dokumentacji.
