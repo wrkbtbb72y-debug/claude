@@ -1406,6 +1406,36 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Nie ruszano: komponentu „Section heading” („Zobacz wszystkie” zostaje w kolorze z komponentu), nawigacji, stopki,
   hero (poza tytułem).
 
+- 2026-12-01 - **Figma (KOPIA ROBOCZA): makiety Home zsynchronizowane z Framerem** (prośba użytkownika: szczegóły -
+  paddingi, odstępy, style tekstu, grubości, różnice między breakpointami). Ramka `10388:87095` na „1. Główna 2.0”
+  w kopii; do przeniesienia (`docs/przeniesienia.md`). Stan Framera 2026-12-01 i zmiany w makietach:
+  - Hero: odstęp tytuł - wyszukiwarka 60 (Mobile 48); pole wyszukiwania 680 / 620 / 600 / 358 px, tło #F6F6F6 (DL)
+    lub #EDEDED, bez ramki (nadpisanie instancji „Toolbar”); placeholder DS i Mobile grubość 450, DL i Tablet 400;
+    Mobile tytuł łamie się po „Zasoby” (szer. 309 jak maxWidth we Framerze).
+  - Odstęp tytuł sekcji - treść: DL i DS **40**, Tablet **36**, Mobile **32**. Kolumny / karty: DL i DS odstęp **20**,
+    Tablet i Mobile **16**.
+  - Aktualności: zdjęcie 650×366 (DL) / 466×262 (DS); tekst z paddingiem 2/24/0/4 (Tablet 2/40/0/4), tekst-link 20
+    (DL, Tablet) / 16 (DS, Mobile); Mobile zdjęcie - tekst 32 + 2.
+  - **Nasze Zasoby:** w nagłówku „Zobacz wszystkie” (właściwość „Link tekstowy”), przełącznik „Polecane / Najnowsze”
+    **ukryty** (we Framerze go nie ma); Mobile tytuł „Nasze Zasoby” (było „Zasoby”); karty 315 (DL, 4 szt.) / 304 (DS) px,
+    zdjęcia 16:9; etykieta kategorii na Tablecie i Mobile 12 px; **odstęp do „Dołącz do Nas” 100 px** (w ramce „3”
+    odstęp 0, „Recommended” dół 100, „Categories_wrapper” góra 120).
+  - Dołącz do Nas: tytuł 80 px od góry sekcji, karta 20 px pod tytułem, sekcja kończy się 60 px pod kartą; karta:
+    DL 710 px, padding 52/40/44/60, tło **#F6F6F6** (jak we Framerze), tekst maks. 496 px, tekst - przycisk 28;
+    DS 484 px, 52/40/44/36, odstęp 24; Tablet 397 px, 40/40/36/24; Mobile 374 px, 40/40/36/16 (karty to teraz auto layout).
+  - Kategorie: kolumny DL 248, DS 223 px, zdjęcia **520 px** (DS było 419), Tablet zdjęcia **440 px** (było 380),
+    Mobile wiersze **140 px** z odstępem 16 (było 112 / 12); etykiety: tekst 12 px od lewej.
+  - **„Polskie Zasoby Cyfrowe” → „Polskie Zbiory Cyfrowe”** (tak jest teraz we Framerze); ilustracja 650×371 / 466×267 /
+    359×205; tekst z paddingiem 0/24/0/4, DS szer. 394; Tablet odstęp tytuł - treść 36, Mobile tekst - link 16.
+  - **„Instytucje Partnerskie” → „Instytucje”** (wszystkie breakpointy); kafelki 315×279 (DL), 223×197 (DS),
+    Mobile 171×171 z odstępem 16.
+  - Kolory tekstów jak we Framerze: treść #1A1A1A (było #333333), tytuły kart i etykiety kategorii #1A1A1A (było #000),
+    autor #656766 (było #6C6C6C).
+  **Nie zmieniono (do decyzji):** styl Figmy „H4 - Nagłówki” (tytuły kart) ma grubość **500**, a preset Framera
+  „Nagłówki” **550**; pasek gov.pl w Figmie 76 px, we Framerze 60 px (komponent); we Framerze sekcja „Polskie Zbiory
+  Cyfrowe” ma krycie 90 % na DL, Tablecie i Mobile (chyba przypadkiem); Tablet we Framerze ma paddingi boczne 24
+  („Polskie Zbiory Cyfrowe” 36), a stała zasada Figmy mówi 16 - makiety zostały przy 24 / 36 jak Framer.
+
 - 2026-11-30 - **Framer, Home, Mobile: równe kafelki „Instytucje Partnerskie”** (sekcja `U1Fxkv3fn`, siatka
   „Institutions” `pmIjgKUxG`, 2 kolumny, odstęp 12; prośba użytkownika - kafelki miały różne rozmiary). Tylko nadpisania
   Mobile: karty `qdoBYkjY8`, `zlYcqXTUV`, `LyUwj2TLz`, `WZXP_qV01` (i ukryta `zofBIhnJU`) - szerokość 1fr, proporcja
