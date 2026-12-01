@@ -17,6 +17,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Year / Material / Place (puste pola ukryte; wiersz Practice usunięty 2026-12-01 na prośbę Piotra), 1-2 zdania opisu z portfolio artystki.
 - **Tytuły angielskie:** brakujące to **propozycje tłumaczeń** (prośba Piotra) - do akceptacji artystki, lista w backlogu.
 - Najechanie myszą wstrzymuje pokaz; przy `prefers-reduced-motion` prace zmieniają się bez animacji.
+- **Ręczne przełączanie (2026-12-01, prośba Piotra):** kliknięcie rysunku = następna praca; strzałki ← → przy liczniku
+  (przyciski z aria-label „Previous work” / „Next work”); klawisze ← → na klawiaturze. Przejście startuje od kształtu,
+  który jest akurat na ekranie (także w połowie animacji), a potem pokaz dalej przewija się sam.
 ### 2026-12-01 · Ikony kreskowe dla wszystkich prac z listy CMS na `/prace` - 🟡 do akceptacji
 - Prośba Piotra: grafika w stylu ikony „Słonecznego Stwora” (ikona paska „Explore projects” na Home, `KctcvVuYe`)
   dla każdej pracy pokazywanej na liście CMS strony Prace (filtr „Show on Works” = 22 prace).
