@@ -24,6 +24,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Ten sam dzień (prośba Piotra): pasek tej samej wysokości co na Home - **59 px** (było 106), kreska absolute tuż pod paskiem.
   Sticky top kart przesunięte o −44 px: **92 / 124 / 156 / 188** (odstęp kreska → karta 1 nadal ok. 30 px; spychanie bez zmian,
   bo zależy tylko od różnic między kartami).
+- Ten sam dzień (prośba Piotra): na końcu sekcji karty mają odjeżdżać **razem z paskiem**, a nie wjeżdżać pod niego.
+  Pasek i stos w ramce o stałej wysokości kończącej się 669 px przed końcem stosu (sticky paska kończy się z ramką) +
+  pusty odstęp pod nią, żeby nie zmienić długości strony. Liczby i wzór w framer-map.md.
 - Ten sam dzień (prośba Piotra): kreska pojawia się stopniowo od lewej do prawej podczas scrolla (Scroll Transform,
   skala 0 → 1 od wejścia sekcji na ekran do wejścia kart, ok. 300 px scrolla). 🟡 do sprawdzenia w Preview - wcześniej
   „onScrollTarget” w sekcji lokalizacji przeskakiwał zamiast płynąć; kreska Gallery z tym samym ustawieniem działa.
