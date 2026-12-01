@@ -98,6 +98,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   („Regulamin”, „Zasady RODO” na „Buttons”, „Strona instytucji” w ukrytej starej tabeli) przepięte na Table Thin (te same
   parametry 400/14/1.4), styl usunięty; kopia - 2 teksty przepięte, styl usunięty; Framer - „Regulamin” i „Zasady RODO”
   w /moje-konto (Mobile) przepięte na preset „Table Thin” + kolor #173EA3, preset `EXzGGhY4d` usunięty.
+  2026-12-01: tabela - wiersz Body 4 Bold: nowy opis zastosowań wg rzeczywistych użyć w Figmie (podpowiedzi
+  wyszukiwania, liczba obiektów na kartach kolekcji, stepper, stany pól formularza, „Czego szukasz?”), podgląd
+  „Czy chodziło Ci o?”.
   **Otwarte z audytu (do decyzji):** granica breakpointów tekstu 768 px vs strony Framera 810 px; Body 1 22 px > H4 20 px; interlinia 1 w Badge/Uppercase/Pagination; za dużo
   grubości (300-600 co 50); nieregularna skala rozmiarów; zdublowane style; nazewnictwo; brak styli formularzy, kolorów
   tekstu jako tokenów, zasad akapitu i polskich zasad łamania w dokumentacji.
