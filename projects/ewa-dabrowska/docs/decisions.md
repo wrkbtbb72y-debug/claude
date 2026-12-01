@@ -63,6 +63,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Card Lichen #D8DBD3, Card Clay #DFD8D3; karta 1 dostała nowy token **Card Stone** #D4D4D3 (Line zostaje bez zmian dla stopki).
 - Ten sam dzień (prośba Piotra): kreska zaczyna znikać **dopiero po dojechaniu karty 1** - dwa niewidoczne znaczniki w stosie
   (start = moment przyklejenia karty 1, koniec +300 px scrolla, przed wjazdem karty 2), viewport start.
+  Poprawka (Piotr: znikała nagle): znaczniki przeniesione do ramki scope z dodatnim top (87 / 387 px; wcześniej top −92 w stosie,
+  prawdopodobna przyczyna skoku), wygładzenie 0,3 → 0,6 s. 🟡 do sprawdzenia w Preview.
 - Ten sam dzień, później (prośba Piotra): animacja kreski **odwrócona** - na początku cała, przy scrollu znika od lewej do
   prawej (punkt odniesienia prawa krawędź, skala 1 → 0, ten sam odcinek scrolla).
 - Ten sam dzień (prośba Piotra): kreska pojawia się stopniowo od lewej do prawej podczas scrolla (Scroll Transform,
