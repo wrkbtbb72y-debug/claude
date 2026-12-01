@@ -29,6 +29,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   mieścił się na ekranie ok. 900 px.
 - Ten sam dzień (prośba Piotra): przy spychaniu **pominąć kartę 2** - karty 3-4 ją zasłaniają, spychają kartę 1.
   Wysokości: karta 1 644 → 636, karta 2 636 → 604 (odkleja się razem z kartą 1, już schowana).
+- Ten sam dzień (prośba Piotra): karty nachodzą nieregularnie - 1 środek, 2 w lewo (−56 px), 3 środek, 4 w prawo
+  (+48 px, translateX); szerokości 88 / 90 / 94 / 96% (karta 4 zwężona ze 100%, żeby miała miejsce na przesunięcie).
 - Słoneczny Stwór: w CMS tylko „Warsaw” i 2026 - opis, kontekst, materiał, mapa i link = TODO (dane od artystki).
 - ⚠ Sticky nie widać na screenshotach - sprawdzić w Preview (Desktop Large; na Desktop sekcja jest ukryta).
 

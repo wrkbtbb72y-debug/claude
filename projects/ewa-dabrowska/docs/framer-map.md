@@ -170,7 +170,10 @@ Sticky ogranicza się do treści rodzica - do przedłużania postoju używać pu
   See more `a9qBiNgtV` → maps.app.goo.gl/eXRniHEhnmW9D6Xd7.
 - **Pełzacze** `Ol8XhqbWk` - **100%**, top **232 px**; mapa `gQd6B6T90` tymczasowo Herd; opis = tłumaczenie z portfolio;
   fakty: Zawoja, Poland / 2021 / Land Art Festival in Zawoja / Sawmill offcut sticks; See more `lqXei_Jjn` → goo.gl/maps/b5okjDdMF94xfB3w5.
-Rytm: szerokość +4%, sticky top +32 px na kartę (Piotr wskazał odstęp ze screena). Duplikat karty ląduje zaraz za
+**Od 2026-12-01 (prośba Piotra) karty nieregularnie:** szerokości 88 / 90 / 94 / 96%, przesunięcie translateX:
+karta 1 środek, karta 2 **−56 px** (w lewo), karta 3 środek, karta 4 **+48 px** (w prawo; wchodzi ok. 22 px w boczny
+padding 60 px works-main). Szerokości w opisach kart wyżej są nieaktualne.
+Rytm: sticky top +32 px na kartę (Piotr wskazał odstęp ze screena). Duplikat karty ląduje zaraz za
 oryginałem - po duplikowaniu sprawdzić kolejność. Canvas źle rysuje sticky (karty nachodzą na screenshocie) - oceniać w Preview.
 Komponent `location-map-tile` `rV26SIrIn` nie jest już używany (ma sizer 600 px - za wysoki do karty).
 
