@@ -17,7 +17,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Ten sam dzień: na próbę prędkości 89 / 93 / 95 / 100 - **Piotrowi bardziej pasowały poprzednie, wrócono do 88 / 92 / 96 / 100**.
 - **Zamiast tego delikatne przycięcie 8 niższych okładek** (pliki przycięte poza Framerem, wgrane jako nowe, alt-teksty
   bez zmian; proporcje wys./szer.): kolumna 1 krócej - Kroppemaan i Billboard 0,734 → 0,66 (cięcie góra/dół);
-  kolumna 2 krócej - Singers from Cered 0,734 → 0,66 (głównie z dołu, trawa), Do siebie 1,778 → 1,67; kolumna 3
+  kolumna 2 krócej - Singers from Cered 0,734 → 0,66 (głównie z dołu, trawa), Do siebie 1,778 → 1,67 (**cofnięte tego samego dnia** - ucinało stopy postaci, a kolumna 2 i tak kończyła się
+  odrobinę wyżej; przywrócony oryginał 1080 × 1920, kolumna 2 dłuższa o ok. 22 px na Desktop / 33 px na Desktop Large); kolumna 3
   wyżej - Kłos 1,343 → 1,42, Państwo Gąbczakowie 1,494 → 1,58 (cięcie boków); kolumna 4 wyżej - Owl Spirit 1,5 → 1,58,
   Nowy gatunek 0,734 → 0,82. Cięcia 5-10%, rzeźby całe.
 - ⚠ Pomiar na screenshocie canvasu po zmianie: kolumna 3 wyszła krótsza, niż zakładał model (podpisy z lokalizacją
