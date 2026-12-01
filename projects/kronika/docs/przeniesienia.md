@@ -4,7 +4,7 @@ Zasada opisana w `../CLAUDE.md` (sekcja „Figma - praca na KOPII ROBOCZEJ”). 
 zrobioną w kopii roboczej. Użytkownik przenosi ją do oryginału (kopiuj / wklej) i mówi „przeniesione”, wtedy
 pozycja dostaje `[x]`.
 
-- **Kopia robocza:** _TODO - link_ (utworzona: _TODO data_)
+- **Kopia robocza:** https://www.figma.com/design/Ny00AAfscH6AZAkTyKeqMM/KRONIKA--Copy- (utworzona: 2026-12-01)
 - **Oryginał:** https://www.figma.com/design/XvZvAuEpnnShbbxSqZoseo/KRONIKA
 
 ## Do przeniesienia
