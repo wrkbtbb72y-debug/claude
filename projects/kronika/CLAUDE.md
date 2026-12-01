@@ -1492,6 +1492,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   odstęp 6. Framer - komponent „Footer desktop”: ramka „Link / Show on map row” `dPdlH7OyT` (poziomo, odstęp 6, środek)
   z tekstem `LXUfex6XQ` (szerokość auto) i ikoną Lucide „External Link” `H06k6xY6p` (16 px, #0052A5, grubość 1,25);
   zestaw ikon „Lucide” `Y7SpbVH16cWqMhj75z1M` zainstalowany w projekcie. Zrzuty 4 wariantów sprawdzone.
+  Framer: „zobacz na mapie” **podkreślony** (prośba użytkownika) - preset blokuje `textDecoration` na całym tekście, więc
+  podkreślenie ustawione na fragmencie tekstu (TextRun) w każdym wariancie (Primary Large, Desktop 1024, Tablet, Mobile).
 
 - 2026-11-30 - **Framer, Home, Mobile: równe kafelki „Instytucje Partnerskie”** (sekcja `U1Fxkv3fn`, siatka
   „Institutions” `pmIjgKUxG`, 2 kolumny, odstęp 12; prośba użytkownika - kafelki miały różne rozmiary). Tylko nadpisania
