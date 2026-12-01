@@ -155,7 +155,8 @@ W **locations** `zkj25_yK3` (overflow zmieniony z clip na **visible**, żeby sti
   (max DL 1520). (Na chwilę była wersja „na całą szerokość ekranu” z przeniesionymi marginesami - cofnięta na prośbę Piotra:
   „na całą szerokość minus paddingi boczne strony”.)
 - Stos `fUkEsZbKM` **pionowy** (gap 120, bez max): karty 1-4 po kolei + pauza `CG3Tub1F0` 160 px.
-- Karta: szer. 100% treści, **wys. 420 px**, padding 40, ramka 1 px Line ze wszystkich stron, sticky top 92 / 124 / 156 / 188.
+- Karta: szer. 100% treści, **wys. 420 px**, padding 40, **bez ramki, tło**: Herd Line, Słoneczny Stwór Card Straw, Kłos Card Lichen,
+  Pełzacze Card Clay (tokeny w design-system.md); kreski faktów Night 20%; sticky top 92 / 124 / 156 / 188.
   W środku **inner** (poziomy, gap 60 / DL 40): **tekst** (tytuł, opis, fakty w siatce 2 × 2, See more) | **mapa** (wys. 100%,
   dziecko z ryciną scale 1,35). Inner: Herd `D6jm6W_Sx`, Słoneczny Stwór `AeNYvGZI1`, Kłos `gyDhNMFiz`, Pełzacze `BkGxofzvf`.
 - Koniec: pauza karty 4, potem odklejają się 4 → 3 → 2 → 1 co 32 px (równe wysokości), pasek odjeżdża z kartą 1.
