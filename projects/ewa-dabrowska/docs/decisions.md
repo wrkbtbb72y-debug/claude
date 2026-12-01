@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-01 · `/prace`: pasek „IN SITU” w stylu paska „MY JOURNEY” z Home - ✅
+- Prośba Piotra: nagłówek sekcji kart ma wyglądać jak pasek „MY JOURNEY”. Wybory Piotra: **jasna, odwrócona wersja**
+  (ciemny napis, ikona i kreska na białym tle) i **ta sama ikona** ścieżki z flagą.
+- Napis „IN SITU” przeszedł z Intro Quote (duży szeryf, środek) na Heading 3 (mały grotesk, wersaliki, z lewej), ikona z prawej.
+- Kreska pod paskiem była na Desktop Large ukryta (ręcznie) - włączona, bo jest częścią wzoru. Sticky i wysokość paska bez zmian.
+
 ### 2026-12-01 · Strona błędu 404 (`/404`): pasek bez kreski + zdjęcie na cały ekran - ✅
 - Prośba Piotra: osobna strona 404, bez przewijania, na wysokość ekranu; u góry pasek nawigacji bez kreski,
   pod nim na całą szerokość i wysokość ekranu zdjęcie od Piotra (słomiana figura konia na łące).
