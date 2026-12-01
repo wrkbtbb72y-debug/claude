@@ -5,6 +5,19 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-01 · Strona 404: pokaz rysunków prac z przejściem „Splot” - ✅
+- **Decyzja:** `/404` (`nmeRmMMOt`) bez zdjęcia w tle. Na czarnym tle: nagłówek „Page not found” (h1) +
+  „This page doesn’t exist. These works did.” oraz komponent kodowy **ArtworkMorph404** - 22 liniowe rysunki prac
+  (źródło: Figma „E.D. Web”, ramka „Ikony prac (SVG)”, node `551:2`) pokazywane jeden po drugim.
+- **Przejście „Splot”:** kreski jednej pracy przeplatają się w kreski następnej (pary kresek dobierane po położeniu
+  i długości, nadmiarowe wsiąkają w ziemię, brakujące z niej wyrastają). Animacja w rytmie stop-motion
+  (10 klatek/s, drżenie linii), nawiązanie do „Drawing & stop-motion”. Inspiracja: species-in-pieces.com
+  (tamtego przejścia nie da się użyć, bo grafiki są z kresek, nie z trójkątów).
+- **Podpis jak na species-in-pieces:** numer „07 / 22”, duży tytuł EN, oryginalny tytuł PL kursywą, wiersze
+  Year / Practice / Material / Place (puste pola ukryte), 1-2 zdania opisu z portfolio artystki.
+- **Tytuły angielskie:** brakujące to **propozycje tłumaczeń** (prośba Piotra) - do akceptacji artystki, lista w backlogu.
+- Najechanie myszą wstrzymuje pokaz; przy `prefers-reduced-motion` prace zmieniają się bez animacji.
+
 ### 2026-12-01 · `/prace`: nagłówek sekcji lokalizacji „LOCATIONS” → „IN SITU” - ✅
 - Prośba Piotra: nagłówek w duchu „zobacz na własne oczy”. Z propozycji (See them in person, In situ, Where they stand…)
   wybrał **IN SITU** - termin z land artu (praca w miejscu, dla którego powstała), krótki i galeryjny.

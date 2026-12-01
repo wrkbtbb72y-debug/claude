@@ -9,6 +9,7 @@
 |---|---|---|---|---|
 | Home | `OQp6lSols` | `/` | opublikowana w projekcie | brak |
 | Works | `qW27uWrNS` | `/prace` | w projekcie | **Strona ze stopką** `S7IqzysRp` (od 2026-11-30) |
+| 404 | `nmeRmMMOt` | `/404` | w projekcie | brak |
 
 Design page (brudnopis): **Robocze** `juyxNVARq` — wersje robocze stopki, About,
 „work-grid — B Index”, sticky-icon, read-more.
@@ -30,6 +31,18 @@ Odsłanianie jak na Home: treść strony musi mieć własne nieprzezroczyste tł
 powtórzyć tutaj. Linter pokazuje ostrzeżenie o nachodzeniu footer-top / footer-bottom (-358 px) - to pomiar canvasu
 szablonu, screenshot stopki jest poprawny.
 Na screenshocie strony stopki nie widać (siedzi przyklejona pod treścią) - to normalne. Skill Framera: **`ewa-brand`** `QIgqMpnwt` (on-demand).
+
+## Strona 404 `/404` `nmeRmMMOt` (2026-12-01)
+
+Breakpointy: Desktop `dh24mHek9` · Tablet `AUNa1UIAj` · Phone `RO5gjRpuH`. Tło Ink.
+- **404-main** `ixUD3GWNC` (`<main>`, stack pionowy, 100vh, maxWidth 1600; padding D 136/56/56, T 120/20/40, P 104/12/40,
+  na telefonie wysokość auto) → **404-header** `EHMnd_QIe` (h1 „Page not found” `BYXNOBbQM` preset Hero Eyebrow,
+  podtytuł `mv9uwEbsw` preset Body 2 Instrument) → **ArtworkMorph404** `ETfweo75w` (komponent kodowy, wysokość 1fr;
+  telefon 760 px).
+- Pasek: instancja navi-top `kOddSwree` (absolute, jasne kolory).
+- Plik kodu: `ArtworkMorph404.tsx` - rysunki (`DRAWINGS`) i podpisy (`CAPTIONS`) są w kodzie. Kontrolki: Color, Muted,
+  Line, Hold (s), Morph (s), Frames/s, Wobble, Line boil, Random, Hover pause. Na canvasie widać statyczny pierwszy
+  rysunek - animacja działa tylko w podglądzie / na stronie.
 
 ## CMS (od 2026-11-15)
 
