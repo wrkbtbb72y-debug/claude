@@ -5,6 +5,18 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-01 · Strona 404: podpis i pasek z natywnych warstw Framera + CMS - ✅
+- **Prośba Piotra:** pasek i część opisowa mają być natywne (edytowalne na canvasie), nie w kodzie.
+- **Jak:** zmienna strony **Current work** (string, start `sloneczny-stwor`) → lista CMS Works (limit 1, filtr Key = Current work)
+  z natywnym podpisem (tytuł EN, oryginał, Year / Material / Place, opis) i paskiem (poprzednia · licznik · następna).
+  Kliknięcia w pasku to natywna akcja **Set Variable** (Key poprzedniej / następnej pracy z referencji CMS).
+- Komponent kodowy **ArtworkMorph404** rysuje już tylko rysunek wskazanej pracy (kontrolka Work slug = pole Key) i zgłasza
+  zdarzenia **Next** / **Previous** (autoplay, kliknięcie rysunku, klawisze ← →), podpięte do tej samej akcji Set Variable.
+  Ostatni kształt trzyma w pamięci modułu, więc nowa praca nadal „splata się” z poprzedniej mimo wymiany elementu listy.
+- Pole **Slug** nie działa w filtrach ani w Set Variable (typ slug) - dlatego dodane zwykłe pole tekstowe **Key** (= slug).
+- Treści podpisów są teraz w CMS (nowe pola), nie w kodzie. Materiały i miejsca biorą się z istniejących pól CMS (małe litery
+  w materiałach jak w CMS).
+
 ### 2026-12-01 · Strona 404: pokaz rysunków prac z przejściem „Splot” - ✅
 - **Decyzja:** `/404` (`nmeRmMMOt`) bez zdjęcia w tle. Na czarnym tle: nagłówek „Page not found” (h1) +
   „This page doesn’t exist. These works did.” oraz komponent kodowy **ArtworkMorph404** - 22 liniowe rysunki prac

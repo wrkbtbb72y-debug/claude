@@ -41,7 +41,7 @@ Featured on Home `tG4628spA` · **Show on Works** `c4VVHNZrN` (Toggle, domyślni
 Cover image `DxHd9Q0PN` · Gallery `NYI0ZAt_H` · Description `NM5SrvrVs` (puste) · Materials `iGwXHAKjU` ·
 Dimensions `SSPzrvI4E` · Context `c28BHMS4b` · Collaborators `ZUuWu0sXo` · Location `CkNmLthkp` ·
 Country `GYOtKiSnZ` · Can visit `bP3XnnkGZ` (puste) · Google Maps `rzQH2k1i0` · Video `Dy1n8eRUL` ·
-Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · Works column `a4BoxkOG2` (enum 1-4 - kolumna na `/works`, Desktop Large) · Works offset `LJMNedZO8` (enum Top / Nudge / Middle / Bottom - przesunięcie zdjęcia w dół na `/works`, Desktop Large) · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`) · Column `CUp2nDYZa` (Left / Right - kolumna na `/works-2`).
+Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · **Strona 404 (2026-12-01):** Title (EN) `zjoWU01jl` · Short text `KKaauZv8E` · Previous work `qxkq52G0f` / Next work `qXdUyc1fB` (referencje, kolejność rysunków, w kółko) · 404 no. `QxpxN6Wd9` · Key `GDF5fMUOd` (string = slug; do filtrów i Set Variable). · Works column `a4BoxkOG2` (enum 1-4 - kolumna na `/works`, Desktop Large) · Works offset `LJMNedZO8` (enum Top / Nudge / Middle / Bottom - przesunięcie zdjęcia w dół na `/works`, Desktop Large) · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`) · Column `CUp2nDYZa` (Left / Right - kolumna na `/works-2`).
 
 **Exhibitions** `T6szg68Z3` — 18 wystaw. Pola: Title `rqF5Iwx_r` · Slug `eiaa4zvBL` · Year (number)
 `VzrrcKmZt` · Venue `N7AuqP9nD` · City `p75Rs9FWW` · Country `qQ9KgIhrq` · Type `VtyAOyIX1` (Solo,
@@ -312,14 +312,20 @@ Komponent (bez overlay, bez custom code). Root wariantu = `<nav>`, pionowy stack
 
 Breakpointy: Desktop `dh24mHek9` (1200, primary, tło Ink, overflow clip) · Tablet `AUNa1UIAj` (810) · Phone `RO5gjRpuH` (390).
 - **404-main** `ixUD3GWNC` (`<main>`, stack pionowy, 100vh, maxWidth 1600; padding D 136/56/56, T 120/20/40, P 104/12/40,
-  na telefonie wysokość auto) → **404-header** `EHMnd_QIe` (h1 „Page not found” `BYXNOBbQM` preset Hero Eyebrow,
-  podtytuł `mv9uwEbsw` preset Body 2 Instrument) → **ArtworkMorph404** `ETfweo75w` (komponent kodowy, wysokość 1fr;
-  telefon 760 px).
-- Plik kodu: `ArtworkMorph404.tsx` - rysunki (`DRAWINGS`) i podpisy (`CAPTIONS`) są w kodzie. Kontrolki: Color, Muted,
-  Line, Hold (s), Morph (s), Frames/s, Wobble, Line boil, Random, Hover pause. Na canvasie widać statyczny pierwszy
-  rysunek - animacja działa tylko w podglądzie / na stronie.
-  Sterowanie: kliknięcie rysunku (następna), pasek na dole z tytułami sąsiednich prac i licznikiem (pełna szerokość;
-  telefon: pod rysunkiem), klawisze ← →.
+  na telefonie wysokość auto) → **404-header** `EHMnd_QIe` (h1 „Page not found” `BYXNOBbQM` preset Hero Eyebrow, podtytuł
+  `mv9uwEbsw` preset Body 2 Instrument) → **404-work-list** `hQWV05psn` (lista CMS Works, limit 1, filtr **Key = Current work**;
+  Empty State `wE4yuHrJU`).
+- Zmienna strony **Current work** `BtnIJJvjR` (string, start `sloneczny-stwor`).
+- Element listy **404-work** `MA26rQnMR` → **404-row** `NTGWJqkqk` (poziomo, gap 64; telefon: pionowo, kolejność rysunek → pasek →
+  podpis) z **404-caption** `FvUhrn7xO` (360 px, tablet 300, telefon 100%: titles `JKKbjbhgU` - Title (EN) `hKHBsK5PL`, Original
+  `WrFOOPE53` ukryty, gdy = tytuł EN; meta `Jf0ochENj` - wiersze Year `klfn5CH4E` / Material `THxnC2DFT` / Place `GncPR94at`
+  (Location + „, Country”), ukryte, gdy pole puste; Short text `KuejlkPPz`), **ArtworkMorph404 (drawing)** `uSspJhrOV` (kod,
+  telefon 420 px) i **404-bar (phone)** `avtdRDcov` (widoczny tylko na telefonie). Pod rzędem **404-bar** `hdD2tkFNP` (ukryty na
+  telefonie). Pasek: prev (`yyRRJJ6LV` / tel. `ksmyYQ9p8`, opacity 0,55) · counter („404 no.” + „ / 22”) · next (`j8Lq4KEXz` /
+  tel. `GGpyaQG73`); onTap = Set Variable Current work ← Key poprzedniej / następnej pracy.
+- Plik kodu `ArtworkMorph404.tsx`: tylko rysunki (`DRAWINGS`) i animacja. Kontrolki: Work slug (= Key z CMS), Color, Line, Hold,
+  Morph, Frames/s, Wobble, Line boil, Autoplay, Hover pause, zdarzenia Next / Previous. Na canvasie statyczny rysunek.
+- Linter zgłasza „meta may collapse” - fałszywy alarm (wiersze mają widoczność zależną od CMS).
   Do 2026-12-01 było tu zdjęcie na 100vh (asset `upB90nOTMYwzTQaqelwSzyhyfzc.jpg`) - usunięte na prośbę Piotra.
 - **navi - bez kreski** `kOddSwree` - instancja `navi-top` (absolute, góra, 100%, z-index 10, wariant menu-closed,
   kolory domyślne jak na Home), **Line opacity = 0**; Navi-main-padding 56 / 20 / 12 (Desktop / Tablet / Phone).
