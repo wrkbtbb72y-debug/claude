@@ -65,7 +65,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   (`10497:592`, kopia nagłówka „Uppercase”) z wierszami (kopie wiersza „Body 4 Thin”): Button `10497:595`, Button Thin
   `10497:618`, Button Active `10497:641`, Pagination Bold `10497:664`, Pagination Thin `10497:687`, Links `10497:710`,
   Breadcrumbs `10497:733` - wartości ze styli Figmy, podgląd w danym stylu; opisy w kolumnie „Zastosowanie” napisane
-  przez Claude (do sprawdzenia przez użytkownika).
+  przez Claude (do sprawdzenia przez użytkownika); pod nazwą stylu nic nie dopisujemy (decyzja użytkownika).
+  2026-12-01: styl Figmy **„Pagination Bold” 600 → 550** (oryginał i kopia) + wiersz w tabeli. We Framerze preset
+  „Pagination Bold” (`e8mFWkna3`) nadal 600 - do decyzji użytkownika.
 - **Przyciski w Figmie — zasada (użytkownik, 2026-11-16):** strona „BUTTONS” to oficjalny
   zbiór wszystkich przycisków serwisu. **Każdy nowy przycisk** powstały podczas pracy: jego
   **komponent główny (wzorzec)** umieść w tabeli **„Nowe przyciski”** (`8988:324`, w ramce
