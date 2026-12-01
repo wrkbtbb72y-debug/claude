@@ -1431,10 +1431,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
     Mobile 171×171 z odstępem 16.
   - Kolory tekstów jak we Framerze: treść #1A1A1A (było #333333), tytuły kart i etykiety kategorii #1A1A1A (było #000),
     autor #656766 (było #6C6C6C).
-  **Styl Figmy „H4 - Nagłówki”** (tytuły kart) - na prośbę użytkownika (2026-12-01) zmieniony z grubości 500 na
-  **550** we wszystkich 4 grupach breakpointów (Duży desktop, Desktop 1024–1439, Tablet, Mobile), **w oryginale i w kopii**
-  (wyjątek od pracy tylko na kopii, polecenie użytkownika) - jak preset Framera „Nagłówki”. Zmiana obejmuje wszystkie
-  miejsca w pliku, gdzie styl jest użyty.
+  **Grubość tytułów kart = 500 wszędzie (decyzja użytkownika, 2026-12-01):** najpierw styl Figmy „H4 - Nagłówki”
+  zmieniono na 550 (jak Framer), potem użytkownik zdecydował **500 wszędzie**: styl Figmy „H4 - Nagłówki” (4 grupy
+  breakpointów) z powrotem **500** w oryginale i w kopii, a we Framerze preset **„Nagłówki”** (`fhuCpM_06`) 550 → **500**
+  (zmiana presetu obejmuje cały projekt Framera; od razu w `main`, nieopublikowane). Zrzuty „Nasze Zasoby” na 4
+  breakpointach sprawdzone.
   **Nie zmieniono (do decyzji):** pasek gov.pl w Figmie 76 px, we Framerze 60 px (komponent); we Framerze sekcja „Polskie Zbiory
   Cyfrowe” ma krycie 90 % na DL, Tablecie i Mobile (chyba przypadkiem); Tablet we Framerze ma paddingi boczne 24
   („Polskie Zbiory Cyfrowe” 36), a stała zasada Figmy mówi 16 - makiety zostały przy 24 / 36 jak Framer.
