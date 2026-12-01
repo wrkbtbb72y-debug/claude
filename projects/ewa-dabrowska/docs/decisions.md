@@ -14,7 +14,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   - rozrzut dolnych krawędzi ok. 450 px (Desktop) / 620 px (Desktop Large), wg modelu zgodnego ze screenem Piotra.
 - Zmiana (pole **Works column**, wariant 1 z 4 propozycji): Rekonstrukcja drzewa 3 → **1**, Wirowanie 1 → **3**,
   Ślad 3 → **4**. Pierwsze dwa rzędy i prędkości bez zmian. Szacowany rozrzut: ok. 100 px (Desktop) / 130 px (Desktop Large).
-- Gdyby było za mało: prędkości 89 / 93 / 95 / 100 albo lekkie przycięcie ostatniego zdjęcia w kolumnie.
+- **Ten sam dzień (prośba Piotra): prędkości zmienione na 89 / 93 / 95 / 100** (było 88 / 92 / 96 / 100) - schodek
+  zostaje, kroki 4 / 2 / 5 pkt; szacowany rozrzut spada do kilkudziesięciu px. Dalsza korekta: lekkie przycięcie ostatniego zdjęcia w kolumnie.
   Idealne zrównanie jest możliwe tylko dla jednej wysokości okna (zależy od długości scrolla) - zostaje ±30-60 px.
 - Zasada na przyszłość: kolumna 4 ma mieć najwięcej wysokich zdjęć, kolumna 1 najwięcej poziomych. Pionowe zamiast
   poziomego = ok. +130-160 px (Desktop), praca więcej = ok. +260 / +390 px, 1 pkt prędkości = ok. 23 px.

@@ -115,8 +115,8 @@ wartości = Top. Szczegóły zasady: `inspiracje/` (wpis „Nierówna siatka por
 (gap podpisu 24, Location opacity 0, bez roku). Rozdanie startowe: kolejność z siatki, po kolei 1-2-3-4. Od 2026-12-01 przestawione: Rekonstrukcja drzewa → 1, Wirowanie → 3, Ślad → 4 (zrównanie dołów kolumn na końcu scrolla, zob. decisions.md).
 Pole Works offset na Desktop Large już nie działa (nie ma rzędów) - zostaje dla starej siatki.
 
-**Paralaksa v2 (2026-11-30, oba breakpointy):** prędkości kolumn: od 2026-11-30 (porównanie) **schody odwrócone** (prędkość maleje od prawej do lewej): column 1 **88** ·
-column 2 **92** · column 3 **96** · column 4 **100** (krok 4 pkt; Scroll Speed ustawiony jawnie). Testowane też: schody 100 / 92 / 84 / 76,
+**Paralaksa v2 (2026-11-30, oba breakpointy):** prędkości kolumn: **schody odwrócone** (prędkość maleje od prawej do lewej): od 2026-12-01 column 1 **89** ·
+column 2 **93** · column 3 **95** · column 4 **100** (Scroll Speed ustawiony jawnie, na obu breakpointach; dobrane razem z przetasowaniem prac, żeby doły kolumn zrównały się na końcu scrolla). Wcześniej (2026-11-30): 88 / 92 / 96 / 100. Testowane też: schody 100 / 92 / 84 / 76,
 schody odwrócone z krokiem 8: 76 / 84 / 92 / 100. Testowane wcześniej: łuk 100 / 86 / 78 / 94, fala 100 / 82 / 94 / 76. Lenis `z2yv6jO9T` włączony także na Desktop.
 Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 instancje):
 - `ooxklHie1` image (większe o 6 px) - pozycja jak przed 2026-11-30 (Rest góra 0 / boki i dół −6, Hover piny 0 + scale 1.01),
