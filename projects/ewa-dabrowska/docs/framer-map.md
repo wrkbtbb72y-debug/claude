@@ -316,13 +316,15 @@ Breakpointy: Desktop `dh24mHek9` (1200, primary, tło Ink, overflow clip) · Tab
   `mv9uwEbsw` preset Body 2 Instrument) → **404-work-list** `hQWV05psn` (lista CMS Works, limit 1, filtr **Key = Current work**;
   Empty State `wE4yuHrJU`).
 - Zmienna strony **Current work** `BtnIJJvjR` (string, start `sloneczny-stwor`).
+- Zmienna strony **Leaving work** `S4CIRADNf` (string, start `none`) - poprzednia praca do przenikania.
 - Element listy **404-work** `MA26rQnMR` → **404-row** `NTGWJqkqk` (poziomo, gap 64; telefon: pionowo, kolejność rysunek → pasek →
-  podpis) z **404-caption** `FvUhrn7xO` (360 px, tablet 300, telefon 100%: titles `JKKbjbhgU` - Title (EN) `hKHBsK5PL`, Original
-  `WrFOOPE53` ukryty, gdy = tytuł EN; meta `Jf0ochENj` - wiersze Year `klfn5CH4E` / Material `THxnC2DFT` / Place `GncPR94at`
-  (Location + „, Country”), ukryte, gdy pole puste; Short text `KuejlkPPz`), **ArtworkMorph404 (drawing)** `uSspJhrOV` (kod,
+  podpis) z **404-caption** `FvUhrn7xO` (szerokość 1fr, padding góra 120; w środku **content** `R11PtPCV8`: titles - Title (EN) `BWaiaMyJv`,
+  Original `odzygfCQZ` ukryty, gdy = tytuł EN; Short text `ZiwMf93Ej`; meta `g7Y5LUrYy` - wiersze Year / Material / Place, ukryte, gdy
+  pole puste; Appear on mount opacity 0 → 1, 0,7 s; oraz nakładka **404-caption (previous, fades out)** `G2QGDxOlO` - lista CMS z filtrem
+  Key = Leaving work, absolute, bez kliknięć, opacity 1 → 0, 0,7 s), **ArtworkMorph404 (drawing)** `uSspJhrOV` (kod,
   telefon 420 px) i **404-bar (phone)** `avtdRDcov` (widoczny tylko na telefonie). Pod rzędem **404-bar** `hdD2tkFNP` (ukryty na
   telefonie). Pasek: prev (`yyRRJJ6LV` / tel. `ksmyYQ9p8`, opacity 0,55) · counter („404 no.” + „ / 22”) · next (`j8Lq4KEXz` /
-  tel. `GGpyaQG73`); onTap = Set Variable Current work ← Key poprzedniej / następnej pracy.
+  tel. `GGpyaQG73`); onTap = Set Variable Leaving work ← Key bieżącej pracy, Current work ← Key poprzedniej / następnej.
 - Plik kodu `ArtworkMorph404.tsx`: tylko rysunki (`DRAWINGS`) i animacja. Kontrolki: Work slug (= Key z CMS), Color, Line, Hold,
   Morph, Frames/s, Wobble, Line boil, Autoplay, Hover pause, zdarzenia Next / Previous. Na canvasie statyczny rysunek.
 - Linter zgłasza „meta may collapse” - fałszywy alarm (wiersze mają widoczność zależną od CMS).
