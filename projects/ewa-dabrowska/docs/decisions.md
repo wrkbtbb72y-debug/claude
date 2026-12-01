@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-01 · `/prace` IN SITU: kafelki lokalizacji nachodzące na siebie przy scrollu (sticky stack) - 🟡 do oceny w Preview
+- Prośba Piotra (wzór: nagranie strony studia - karty przyklejają się jedna na drugiej, każda kolejna trochę niżej
+  i szersza). Docelowo 4 lokalizacje, na razie 2: **Herd** i **Słoneczny Stwór** (wybór Piotra).
+- Układ karty jak na screenie wzoru: tytuł pracy (Intro Quote) | opis; mapa | fakty (Place, Year, Context, Material) + See more.
+- Wybory Piotra: karty **białe z ramką 1 px Line** (zasady marki: bez kolorów, cieni, zaokrągleń); mapa w drugiej karcie
+  **tymczasowo ta sama co Herd**; stary rząd Herd **zastąpiony** kartami (cofnięcie: historia wersji Framera).
+- Ruch natywnie: karty `position: sticky` w jednym kontenerze (top 120 / 144 px), druga szersza (90% / 94%).
+  Sekcja `locations` dostała overflow visible (clip mógłby blokować sticky).
+- Słoneczny Stwór: w CMS tylko „Warsaw” i 2026 - opis, kontekst, materiał, mapa i link = TODO (dane od artystki).
+- ⚠ Sticky nie widać na screenshotach - sprawdzić w Preview (Desktop Large; na Desktop sekcja jest ukryta).
+
 ### 2026-12-01 · `/prace`: nagłówek sekcji lokalizacji „LOCATIONS” → „IN SITU” - ✅
 - Prośba Piotra: nagłówek w duchu „zobacz na własne oczy”. Z propozycji (See them in person, In situ, Where they stand…)
   wybrał **IN SITU** - termin z land artu (praca w miejscu, dla którego powstała), krótki i galeryjny.
