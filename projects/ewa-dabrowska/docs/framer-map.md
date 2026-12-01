@@ -154,8 +154,10 @@ kreska `lCdx85ZNZ` bez Scroll Transform (efekt zwijania skopiowany z paska Galle
 odstęp nagłówek → stos w `locations` = **200 px** (karta 1 wyraźnie podjeżdża do kreski). Karta 4 siedzi w ramce
 **card 4 wrapper** `J1cU3rqfj` (z-index 2) razem z pustym **pause spacer** `CG3Tub1F0` (160 px): karta 4 stoi ok. 160 px
 scrolla, potem jedzie w górę i **spycha** karty 1-3 (koniec stosu = koniec ramki karty 4). Mechanizm: stałe wysokości kart
-**644 / 636 / 628 / 620 px** (każda wcześniejsza +8 px) przy kroku sticky 32 px - karta odkleja się, gdy następna
-dojedzie na 8 px pod nią, więc stos ściska się do odstępów 8 px i wyjeżdża razem. **Zmieniając treść karty, nie
+**636 / 604 / 628 / 620 px** przy kroku sticky 32 px. Karta odkleja się, gdy dół stosu (= dół ramki karty 4) dojdzie
+do jej dolnej krawędzi (top + wysokość): karta 3 przy 828 (karta 4 jest wtedy 8 px pod nią), karty 1 i 2 razem przy 772
+(karty 3-4 są wtedy 8 px pod kartą 1). Od 2026-12-01 (prośba Piotra) **karta 2 jest pomijana** - nie jest spychana,
+karty 3-4 przejeżdżają nad nią i ją zasłaniają, a spychają dopiero kartę 1. Wcześniej 644 / 636 / 628 / 620 (spychanie po kolei). **Zmieniając treść karty, nie
 zmieniaj tych wysokości bez przeliczenia** (różnica wysokości = krok sticky − docelowy odstęp). Mapy w kartach 360 px.
 Sticky ogranicza się do treści rodzica - do przedłużania postoju używać pustych ramek, nie paddingu. Karty = `<article>`, Paper, ramka 1 px Line, padding 56, gap 56, **position sticky**:
 - **Herd** `Cny0zu05V` - szer. **88%**, sticky top **136 px**; tytuł `MEv5cWrKM` (Intro Quote, h3), opis `Vto8m_v4A`

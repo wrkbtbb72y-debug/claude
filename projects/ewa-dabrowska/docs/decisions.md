@@ -27,6 +27,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   644 / 636 / 628 / 620 px - przy kroku sticky 32 px każda karta odkleja się, gdy następna dojedzie na 8 px pod nią,
   więc karta 4 pcha stos w górę (odstępy ściskają się z 32 do 8 px, jak na nagraniu). Mapy 400 → 360 px, żeby stos
   mieścił się na ekranie ok. 900 px.
+- Ten sam dzień (prośba Piotra): przy spychaniu **pominąć kartę 2** - karty 3-4 ją zasłaniają, spychają kartę 1.
+  Wysokości: karta 1 644 → 636, karta 2 636 → 604 (odkleja się razem z kartą 1, już schowana).
 - Słoneczny Stwór: w CMS tylko „Warsaw” i 2026 - opis, kontekst, materiał, mapa i link = TODO (dane od artystki).
 - ⚠ Sticky nie widać na screenshotach - sprawdzić w Preview (Desktop Large; na Desktop sekcja jest ukryta).
 
