@@ -142,6 +142,9 @@ przesunięte w dół o **220 / 180 / 145 / 0 px** (schodek jak ostatnie zdjęcia
 w swoim odcinku scrolla. Odcinki wyznaczają niewidoczne znaczniki 1 × 1 px (absolute, w kolumnie 4, która się nie rusza):
 `SKSyqm156` (top 60), `vbmhS9G5G` (150), `gBylDIQYO` (240), `ioJP1yRMi` (330). Kolumna 3: od `locations` do `gBylDIQYO`;
 kolumna 2: od `SKSyqm156` do `ioJP1yRMi`; kolumna 1: od `vbmhS9G5G` do `locations-end` (wszystko viewport end).
+Od 2026-12-01 trigger kolumn 1-3 = **„onScroll”** zamiast „onScrollTarget”: z „onScrollTarget” kolumny **wskakiwały**
+(Piotr: „mają wjechać podczas scrolla, a nie wskoczyć”), „onScroll” ma przesuwać je płynnie razem ze scrollem między tymi samymi
+znacznikami. ⚠ Do potwierdzenia w Preview, czy ruch jest rzeczywiście płynny (API nie pozwala tego sprawdzić na screenshocie).
 ⚠ Linter pokazuje tu „siblings too close” z ujemnym odstępem - to artefakt pomiaru (getRect zwraca 200 × 200), na screenach nic nie zachodzi.
 
 **Ruch zdjęć w kadrze przez Scroll Section - wycofany (2026-11-30).** Próba: 10 wspólnych triggerów na stronie
