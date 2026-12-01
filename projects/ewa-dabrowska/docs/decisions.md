@@ -14,7 +14,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   (10 klatek/s, drżenie linii), nawiązanie do „Drawing & stop-motion”. Inspiracja: species-in-pieces.com
   (tamtego przejścia nie da się użyć, bo grafiki są z kresek, nie z trójkątów).
 - **Podpis jak na species-in-pieces:** numer „07 / 22”, duży tytuł EN, oryginalny tytuł PL kursywą, wiersze
-  Year / Practice / Material / Place (puste pola ukryte), 1-2 zdania opisu z portfolio artystki.
+  Year / Material / Place (puste pola ukryte; wiersz Practice usunięty 2026-12-01 na prośbę Piotra), 1-2 zdania opisu z portfolio artystki.
 - **Tytuły angielskie:** brakujące to **propozycje tłumaczeń** (prośba Piotra) - do akceptacji artystki, lista w backlogu.
 - Najechanie myszą wstrzymuje pokaz; przy `prefers-reduced-motion` prace zmieniają się bez animacji.
 ### 2026-12-01 · Ikony kreskowe dla wszystkich prac z listy CMS na `/prace` - 🟡 do akceptacji
