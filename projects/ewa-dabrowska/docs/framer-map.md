@@ -152,15 +152,19 @@ W **locations** `zkj25_yK3` (overflow zmieniony z clip na **visible**, żeby sti
 nagłówek **view-switch-bar** `ctJt45Zkj` („IN SITU” + kreska) też **sticky, top 32 px** (Paper, z-index 3, od 2026-12-01);
 kreska `lCdx85ZNZ` bez Scroll Transform (efekt zwijania skopiowany z paska Gallery chował ją do zera - usunięty); **in-situ-stack (sticky cards)** `fUkEsZbKM` (stack pionowy, wyśrodkowany, gap 120, padding dół 240 px - tyle stos stoi
 złożony, max 1400). Karty = `<article>`, Paper, ramka 1 px Line, padding 56, gap 56, **position sticky**:
-- **Herd** `Cny0zu05V` - szer. **90%**, sticky top **136 px**; tytuł `MEv5cWrKM` (Intro Quote, h3), opis `Vto8m_v4A`
+- **Herd** `Cny0zu05V` - szer. **88%**, sticky top **136 px**; tytuł `MEv5cWrKM` (Intro Quote, h3), opis `Vto8m_v4A`
   (Body 2 Instrument); mapa `m3W_JQ2cD` (ramka z ryciną Herd, 1fr × 400 px, kadr 53% / 45%, role img + aria-label);
   info `wyWH6oJGO` = lista faktów `F9A3ax7A6` (wiersze: etykieta Caption Muted 96 px + wartość Caption Night, kreska
   dół 1 px Line: Place / Year / Context / Material) + See more `zLdZ7RqGF` (link do Google Maps, nowa karta).
-- **Słoneczny Stwór** `XU9fZaiXY` - szer. **94%** (odrobinę większa), sticky top **160 px** (wystaje 24 px spod Herd);
-  mapa `BaecrXQGJ` = **tymczasowo rycina Herd** (TODO: mapa pracy); opis, Context, Material = TODO; See more
-  `FNQFc9fOS` **bez linku** (TODO: link do mapy - kandydat w works.csv do potwierdzenia).
-Kolejne kafelki: zduplikować kartę, szerokość +4% i sticky top +24 px. Komponent `location-map-tile` `rV26SIrIn`
-nie jest już używany (ma sizer 600 px - za wysoki do karty).
+- **Słoneczny Stwór** `XU9fZaiXY` - **92%**, top **168 px**; mapa `BaecrXQGJ` tymczasowo Herd; opis, Context, Material = TODO;
+  See more `FNQFc9fOS` **bez linku** (TODO).
+- **Kłos** `yqtxV9FOv` - **96%**, top **200 px**; mapa `oav_BLdWE` tymczasowo Herd; wszystko poza linkiem = TODO;
+  See more `a9qBiNgtV` → maps.app.goo.gl/eXRniHEhnmW9D6Xd7.
+- **Pełzacze** `Ol8XhqbWk` - **100%**, top **232 px**; mapa `gQd6B6T90` tymczasowo Herd; opis = tłumaczenie z portfolio;
+  fakty: Zawoja, Poland / 2021 / Land Art Festival in Zawoja / Sawmill offcut sticks; See more `lqXei_Jjn` → goo.gl/maps/b5okjDdMF94xfB3w5.
+Rytm: szerokość +4%, sticky top +32 px na kartę (Piotr wskazał odstęp ze screena). Duplikat karty ląduje zaraz za
+oryginałem - po duplikowaniu sprawdzić kolejność. Canvas źle rysuje sticky (karty nachodzą na screenshocie) - oceniać w Preview.
+Komponent `location-map-tile` `rV26SIrIn` nie jest już używany (ma sizer 600 px - za wysoki do karty).
 
 **Rząd lokalizacji „Herd” (2026-12-01, stan po przebudowie):** **locations-columns** `jP7D6wUMo` to **siatka 4 kolumny**
 (gap 60 / Desktop Large 40 - te same kolumny co prace powyżej; wiersze Fit). Wcześniej Piotr ręcznie usunął kolumnę 2
