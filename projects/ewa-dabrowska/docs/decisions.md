@@ -16,6 +16,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   niewidoczna - miała skopiowany z paska Gallery efekt zwijania do zera przy scrollu; efekt usunięty. Karty przesunięte
   ze 120 / 144 na 136 / 160 px, żeby zostało ok. 30 px między kreską a kartą.
   Sekcja `locations` dostała overflow visible (clip mógłby blokować sticky).
+- Ten sam dzień: **4 karty** - dodane **Kłos** (3.) i **Pełzacze** (4.) (wybór Piotra). Rytm: sticky top 136 / 168 / 200 / 232 px
+  (krok 32 px wg screena Piotra), szerokość 88 / 92 / 96 / 100%. Kłos: w CMS tylko link do mapy - reszta TODO. Pełzacze:
+  opis przetłumaczony z portfolio (słowa artystki), fakty z CMS. Mapy kart 2-4 tymczasowo rycina Herd.
+  ⚠ Czwarta karta kończy się ok. 880 px od góry ekranu - na niskich ekranach (< 900 px) jej dół może być ucięty.
 - Słoneczny Stwór: w CMS tylko „Warsaw” i 2026 - opis, kontekst, materiał, mapa i link = TODO (dane od artystki).
 - ⚠ Sticky nie widać na screenshotach - sprawdzić w Preview (Desktop Large; na Desktop sekcja jest ukryta).
 

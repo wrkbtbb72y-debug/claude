@@ -105,7 +105,8 @@
 - [ ] **Home:** dodać sekcję logotypów instytucji + przyciski „Zobacz realizacje” / „Kontakt” /
       „Gdzie zobaczyć moje prace” (ten trzeci — do ustalenia, czy zostaje; prowadziłby do Exhibitions).
 - [ ] **Contact:** podstrona z widocznym e-mailem + formularzem (formularz ⇒ Privacy Policy).
-- [ ] `/prace` IN SITU: kafelek „Słoneczny Stwór” - opis, kontekst, materiał, mapa (zrzut Google Maps → `tools/map-engrave.py`) i link See more; kolejne 2 kafelki (docelowo 4 lokalizacje).
+- [ ] `/prace` IN SITU: dane od artystki - „Słoneczny Stwór” (opis, kontekst, materiał, link) i „Kłos” (wszystko poza linkiem);
+      mapy dla Słonecznego Stwora, Kłosa i Pełzaczy (zrzut widoku 3D Google Maps → `tools/map-engrave.py`).
 - [ ] **Czekamy na artystkę:** inspiracje, lokalizacje prac do mapy, prawdziwy e-mail,
       wybór logotypów instytucji (kandydaci w `content/awards-press.md`), szkic znaku (bez terminu).
       Linki YouTube — 4 są w portfolio (`awards-press.md` → Filmy); zapytać o kolejne (np. „Spójnia”).
