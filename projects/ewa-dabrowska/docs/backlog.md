@@ -114,8 +114,8 @@
       Wiersz „Tancerz” i kolumna `order` już są (2026-11-14). „Dziki” = „Herd” — potwierdzone.
 - [x] Kolumny na mapę (`maps_url`, `can_visit`) dodane do `content/works.csv` (2026-11-14);
       współrzędne niepotrzebne, jeśli są linki z Map Google.
-- [ ] **Podpis-logo v2** (2026-12-01): wybrać jedną z 5 wersji (Figma `542:2`, pliki `content/logo/podpis-v2-*.svg`)
-      i podmienić maskę logo w `navi-top` we Framerze; sprawdzić Desktop / Tablet / Phone.
+- [x] **Podpis-logo v2** (2026-12-01): wybrana wersja „dopracowany” (Figma `545:2`) podmieniona jako maska logo w `navi-top`;
+      sprawdzone Desktop / Tablet / Phone.
 - [x] **Logotyp:** font **Rock Salt** (Google Fonts, Apache 2.0) — 2026-11-20; do akceptacji artystki.
 
 - [x] **CMS „Works”** (31 prac, 2026-11-15; strony listy i detail — jeszcze nie) wg schematu `content/works.csv` + strona listy `/work` i detail `/work/:slug` (zgodnie z brief.md).
