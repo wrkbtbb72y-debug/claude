@@ -154,7 +154,8 @@ W **locations** `zkj25_yK3` (overflow zmieniony z clip na **visible**, żeby sti
 - Struktura strony jak pierwotnie: boczne marginesy w **works-main** (Desktop 120, DL 60), **locations** w **Content**
   (max DL 1520). (Na chwilę była wersja „na całą szerokość ekranu” z przeniesionymi marginesami - cofnięta na prośbę Piotra:
   „na całą szerokość minus paddingi boczne strony”.)
-- Stos `fUkEsZbKM` **pionowy** (gap 120, bez max): karty 1-4 po kolei + pauza `CG3Tub1F0` 160 px.
+- Stos `fUkEsZbKM` **pionowy** (gap 120, bez max, **padding boczny 60** - karty węższe od treści o 60 px z każdej strony,
+  od 2026-12-01): karty 1-4 po kolei + pauza `CG3Tub1F0` 160 px.
 - Karta: szer. 100% treści, **wys. 420 px**, padding 40, **bez ramki, tło**: Herd Card Stone, Słoneczny Stwór Card Straw, Kłos Card Lichen,
   Pełzacze Card Clay (tokeny w design-system.md); kreski faktów Night 20%; sticky top 92 / 124 / 156 / 188.
   W środku **inner** (poziomy, gap 60 / DL 40): **tekst** (tytuł, opis, fakty w siatce 2 × 2, See more) | **mapa** (wys. 100%,
