@@ -62,7 +62,8 @@
       Reclining Goddess (Leżąca bogini), The All-Nourisher (Wszechkarmicielka), Little Flames (Płomyki), Leaves (Liście),
       Crawlers (Pełzacze), Reconstruction of a Tree (Rekonstrukcja drzewa), The Nursing Mother (Homo empathicus / Karmiąca),
       Whirling (Wirowanie), Trace (Ślad), To Myself (Do siebie), Ear of Grain (Kłos), Mr and Mrs Sponge (Państwo Gąbczakowie),
-      New Species (Nowy gatunek). Braki danych: **Kłos** (rok, materiał, miejsce, opis), **Słoneczny Stwór** (praktyka,
+      New Species (Nowy gatunek); prace ukryte na `/prace`: Girl with a Bun (Panna z kokiem), Relief (Płaskorzeźba),
+      Olmec Head (Głowa olmecka), Heads and Busts (Głowy i popiersia); Micro voyagers bez zmian (oficjalny tytuł). Braki danych: **Kłos** (rok, materiał, miejsce, opis), **Słoneczny Stwór** (praktyka,
       materiał, opis), **Wszechkarmicielka** (praktyka, opis). Po akceptacji poprawić pola w CMS.
 - [ ] Strona `/404-2` (`HPrdZ1W2H`) - stara wersja 404? Do usunięcia albo wyjaśnienia (pytanie do Piotra).
 - [x] **Strona 404** (2026-12-01): `/404` - pasek `navi-top` bez kreski + zdjęcie na cały ekran, bez przewijania.
