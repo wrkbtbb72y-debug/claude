@@ -57,6 +57,8 @@
 
 ## P1 — fundamenty pod rozbudowę
 
+- [x] **Strona 404** (2026-12-01): `/404` - pasek `navi-top` bez kreski + zdjęcie na cały ekran, bez przewijania.
+- [ ] **Strona 404 - komunikat:** zapytać Piotra, czy dodać napis „Page not found” i link „Back to home” (teraz tylko zdjęcie i pasek).
 - [x] **Przełącznik języków EN / PL w Nav Bar** — dodany wizualnie we wszystkich 4 wariantach (2026-11-15);
       **aktywować** (podpiąć pod lokalizację Framera) na etapie wersji PL.
 - [ ] **[KLIKA]** **Podstrony + szablon (Layout Template) z nawigacją i stopką** — Work, Exhibitions (z mapą prac),
