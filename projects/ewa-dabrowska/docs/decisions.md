@@ -13,6 +13,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Kłos poprawiony: to wysokie wrzeciono z wikliny na tyczce (wg okładki), a nie kłos zboża jak w pierwszej wersji.
 - Prace ukryte na `/prace` (Panna z kokiem, Płaskorzeźba, Głowa olmecka, Głowy i popiersia, Micro voyagers) - bez ikon.
 - Jeszcze nie we Framerze - do wstawienia po akceptacji (np. jako pole CMS „Icon”).
+- Wgrane do Figmy „E.D. Web” (plik `vsT7YlvsonKK7PozxBOnsw`), strona „grafiki” (`549:220`), ramka „Ikony prac (SVG)” `551:2`
+  - 22 warstwy wektorowe nazwane tytułami prac (zaimportowane z SVG 1:1).
 
 ### 2026-12-01 · `/prace`: pasek „IN SITU” w stylu paska „MY JOURNEY” z Home - ✅
 - Prośba Piotra: nagłówek sekcji kart ma wyglądać jak pasek „MY JOURNEY”. Wybory Piotra: **jasna, odwrócona wersja**
