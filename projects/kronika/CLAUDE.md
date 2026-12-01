@@ -12,7 +12,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Dlatego:
   - **Wszystkie edycje Claude robi w kopii roboczej** w prywatnych Draftach użytkownika:
     **https://www.figma.com/design/Ny00AAfscH6AZAkTyKeqMM/KRONIKA--Copy-** (file key `Ny00AAfscH6AZAkTyKeqMM`,
-    utworzona 2026-12-01; ID stron i węzłów takie jak w oryginale w dniu duplikacji). Oryginał (link niżej) tylko czytamy (np. do sprawdzenia przeniesień).
+    utworzona 2026-12-01; ID stron i węzłów takie jak w oryginale w dniu duplikacji).
+    Kopia leży poza prywatnymi Draftami (decyzja użytkownika 2026-12-01: „na razie niech będzie tutaj”) - nie
+    przypominaj o przenoszeniu, chyba że użytkownik zapyta. Oryginał (link niżej) tylko czytamy (np. do sprawdzenia przeniesień).
   - Wyjątek tylko na wyraźną prośbę użytkownika w danej sesji (np. krótka zmiana komponentu na „Buttons”
     w oryginale, gdy przeniesienie komponentów z kopii psuje powiązania instancji).
   - **Każda zmiana w kopii → wpis w `docs/przeniesienia.md`** (data, opis, gdzie w kopii, dokąd w oryginale,
