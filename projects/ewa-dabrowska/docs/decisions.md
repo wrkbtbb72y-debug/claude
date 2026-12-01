@@ -11,7 +11,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Układ karty jak na screenie wzoru: tytuł pracy (Intro Quote) | opis; mapa | fakty (Place, Year, Context, Material) + See more.
 - Wybory Piotra: karty **białe z ramką 1 px Line** (zasady marki: bez kolorów, cieni, zaokrągleń); mapa w drugiej karcie
   **tymczasowo ta sama co Herd**; stary rząd Herd **zastąpiony** kartami (cofnięcie: historia wersji Framera).
-- Ruch natywnie: karty `position: sticky` w jednym kontenerze (top 120 / 144 px), druga szersza (90% / 94%).
+- Ruch natywnie: karty `position: sticky` w jednym kontenerze (top 136 / 160 px), druga szersza (90% / 94%).
+- Ten sam dzień (prośba Piotra): nagłówek „IN SITU” z kreską też sticky (top 32 px, nad kartami). Kreska była
+  niewidoczna - miała skopiowany z paska Gallery efekt zwijania do zera przy scrollu; efekt usunięty. Karty przesunięte
+  ze 120 / 144 na 136 / 160 px, żeby zostało ok. 30 px między kreską a kartą.
   Sekcja `locations` dostała overflow visible (clip mógłby blokować sticky).
 - Słoneczny Stwór: w CMS tylko „Warsaw” i 2026 - opis, kontekst, materiał, mapa i link = TODO (dane od artystki).
 - ⚠ Sticky nie widać na screenshotach - sprawdzić w Preview (Desktop Large; na Desktop sekcja jest ukryta).
