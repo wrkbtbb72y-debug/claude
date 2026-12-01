@@ -20,6 +20,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   (krok 32 px wg screena Piotra), szerokość 88 / 92 / 96 / 100%. Kłos: w CMS tylko link do mapy - reszta TODO. Pełzacze:
   opis przetłumaczony z portfolio (słowa artystki), fakty z CMS. Mapy kart 2-4 tymczasowo rycina Herd.
   ⚠ Czwarta karta kończy się ok. 880 px od góry ekranu - na niskich ekranach (< 900 px) jej dół może być ucięty.
+- Ten sam dzień (prośba Piotra, drugie nagranie wzoru): karta 1 też podjeżdża do kreski (odstęp nagłówek → karty 60 → 200 px);
+  karta 4 na chwilę staje (ramka z pustym odstępem 160 px), potem jedzie w górę i przykrywa karty 1-3, które stoją
+  jeszcze chwilę, a potem wszystko odjeżdża razem (usunięty dolny padding stosu, bo sticky i tak liczy się do treści rodzica).
 - Słoneczny Stwór: w CMS tylko „Warsaw” i 2026 - opis, kontekst, materiał, mapa i link = TODO (dane od artystki).
 - ⚠ Sticky nie widać na screenshotach - sprawdzić w Preview (Desktop Large; na Desktop sekcja jest ukryta).
 
