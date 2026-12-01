@@ -5,7 +5,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-01 · Podpis „Ewa Dabrowska” v2 - większe małe litery + 4 alternatywy - 🟡
+### 2026-12-01 · Podpis „Ewa Dabrowska” v2.2 - większe małe litery + 4 alternatywy - 🟡
 - **Problem (Piotr):** w pasku podpis wygląda dobrze, ale małe litery są nieproporcjonalne (ok. 3 z 15 jednostek
   wysokości, czyli 20% wysokości wielkich liter) i przy stroke 0,5 (ok. 0,8 px w pasku) za słabo widoczne.
 - **Jak:** ścieżki z ramki `533:2` przekształcone płynnym „wypaczeniem” płaszczyzny - tylko w strefach małych
@@ -15,12 +15,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   które zostały bez zmian. Przesunięte były głównie „b”, „r”, „k” i końcowe „a” (wisiały wyżej) oraz „s” (wystawało
   w dół). Górna krawędź liter została, dół dociągnięty do linii, więc „ka” ma teraz pełną wysokość. Odchyłka dołów
   liter: ok. 0,3 jednostki (wcześniej do 2,5).
-- **Figma (plik E.D. Web, strona `logo`):** ramka „Podpis - warianty v2.1 (2026-12-01, wyrównana linia)” (`542:2`, czarne tło) z 5 wersjami:
-  1. **dopracowany** (`543:2`, stroke 0,65) - propozycja główna,
-  2. **mocniejszy** (`543:27`, stroke 0,8) - najlepiej czytelny w pasku 30 px,
-  3. **z ogonkiem** (`543:52`) - poprawna pisownia „Dąbrowska”,
-  4. **z podkreśleniem** (`543:78`) - swash pod nazwiskiem,
-  5. **E. Dąbrowska** (`543:104`) - skrót imienia, krótszy (72 × 16).
+- **v2.2 (ten sam dzień, prośba Piotra):** małe litery wyrównane także do górnej krawędzi - między dwiema
+  prowadnicami, które Piotr narysował na ramce `542:2` (w układzie podpisu: góra y = 6,4, dół y = 10,9; wysokość
+  małych liter 4,5 z ok. 15 wysokości wielkich). Każda mała litera jest rozciągnięta lub ściśnięta w pionie do tych
+  linii; laseczki „b” i „k” (do góry) oraz dolne końcówki zostały na swoich wysokościach. „E” i „D” bez zmian.
+- **Figma (plik E.D. Web, strona `logo`):** ramka „Podpis - warianty v2.2 (2026-12-01, małe litery między prowadnicami)” (`542:2`, czarne tło) z 5 wersjami:
+  1. **dopracowany** (`545:2`, stroke 0,65) - propozycja główna,
+  2. **mocniejszy** (`545:27`, stroke 0,8) - najlepiej czytelny w pasku 30 px,
+  3. **z ogonkiem** (`545:52`) - poprawna pisownia „Dąbrowska”,
+  4. **z podkreśleniem** (`545:78`) - swash pod nazwiskiem,
+  5. **E. Dąbrowska** (`545:104`) - skrót imienia, krótszy (72 × 16).
   Oryginały (`533:2`, `530:49`) bez zmian.
 - **Pliki:** `content/logo/podpis-v2-*.svg` (białe, stroke) + podgląd `content/logo/podpis-v2-podglad.png`.
 - **Framer:** jeszcze nie podmienione - maska logo w `navi-top` (`ue2xEXXLt`) nadal z `533:2`. Czeka na wybór wersji.
