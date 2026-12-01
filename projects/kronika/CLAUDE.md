@@ -67,7 +67,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Breadcrumbs `10497:733` - wartości ze styli Figmy, podgląd w danym stylu; opisy w kolumnie „Zastosowanie” napisane
   przez Claude (do sprawdzenia przez użytkownika); pod nazwą stylu nic nie dopisujemy (decyzja użytkownika).
   2026-12-01: styl Figmy **„Pagination Bold” 600 → 550** (oryginał i kopia) + wiersz w tabeli. We Framerze preset
-  „Pagination Bold” (`e8mFWkna3`) nadal 600 - do decyzji użytkownika.
+  „Pagination Bold” (`e8mFWkna3`) też 550 (zmienił użytkownik).
 - **Przyciski w Figmie — zasada (użytkownik, 2026-11-16):** strona „BUTTONS” to oficjalny
   zbiór wszystkich przycisków serwisu. **Każdy nowy przycisk** powstały podczas pracy: jego
   **komponent główny (wzorzec)** umieść w tabeli **„Nowe przyciski”** (`8988:324`, w ramce
