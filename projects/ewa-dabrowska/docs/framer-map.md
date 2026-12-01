@@ -219,10 +219,14 @@ Komponent (bez overlay, bez custom code). Root wariantu = `<nav>`, pionowy stack
 Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szerokość 100%, z-index 10). Wysuwa się tylko na samej górze strony: appear **In View**, próg 0, replay, schowany = Y −40 px + opacity 0, 0,4 s (2026-11-28; wcześniej fixed + Scroll Direction). Warianty: **navi-open** `uSok_Ju8O`
 (primary, wysokość z rozpórki) i **navi-closed** `lmfEqZApa` (**80 px** od 2026-11-30; wcześniej 74 → 80 → 100). Oba bez tła, overflow clip.
 - `kNqO7Bcte` top-bar-container (absolute, góra, **80 px**, z-index 1) — hamburger, logo, Contact / EN-PL, Navi-line.
-  Logo `ue2xEXXLt` **128 × 30,4 px** (od 2026-11-30, skala 0,8 razem z paskiem; było 160,5 × 38). menu-panel w navi-closed: Bottom **80 px**.
-  Od 2026-11-30 maska logo = **`Ewa Dabrowska (stroke).svg`** (74 × 14, podpis z linii ze stroke z Figmy „E.D. Web”,
-  zob. decisions.md), proporcja ramki 74/14; wcześniej `logo2ed.svg` (79 × 16, obrysowane kontury). Kolor nadal ze zmiennej
-  wypełnienia `IBnJLnl5N`. Na canvasie komponentu leżą luzem: źródłowa ramka z nową maską `mN6LokBep` i stara kopia `kH4KoLxXD`.
+  Logo `ue2xEXXLt` **151 × 27,5 px**, proporcja 5,5 (od 2026-12-01; wcześniej 128 px szerokości przy proporcji 5,29).
+  menu-panel w navi-closed: Bottom **80 px**.
+  Od 2026-12-01 maska logo = **`Ewa Dabrowska (stroke) v2.2.svg`** (asset `5r9O4FjRm503l5MEon5W96m3tY.svg`, 87,24 × 15,87,
+  podpis v2.2 „dopracowany” z Figmy „E.D. Web” `545:2`, plik w repo `content/logo/podpis-v2-1-dopracowany.svg`; zob. decisions.md).
+  Skala jak przy poprzedniej wersji (ok. 1,73 px na jednostkę), więc „E” i „D” mają tę samą wielkość, a logo jest szersze
+  przez większe małe litery. Maska ustawiona w obu wariantach (`ue2xEXXLt`, `lmfEqZApaue2xEXXLt`). Kolor nadal ze zmiennej
+  wypełnienia `IBnJLnl5N`. Na canvasie komponentu leżą luzem: źródłowa ramka z aktualną maską `mN6LokBep` i stara kopia `kH4KoLxXD`.
+  Wcześniejsze maski: `Ewa Dabrowska (stroke).svg` (74 × 14, do 2026-12-01), `logo2ed.svg` (79 × 16, kontury, do 2026-11-30).
 - **Wyrównanie do pasków sekcji (2026-11-30):** logo i prawa krawędź kresek hamburgera leżą w tej samej linii co napis
   i ikona w paskach sekcji Home („Explore projects”, „My Journey”). Odstęp = zmienna instancji **Navi-main-padding**
   `iPVVI4H7j` + 4 px paddingu `navi-row` `SEi4l600t`: Home Desktop `OIeRrf3DF` **56** (→ 60 px), Tablet **20** (→ 24),

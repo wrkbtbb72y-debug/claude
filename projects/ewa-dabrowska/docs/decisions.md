@@ -5,7 +5,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-01 · Podpis „Ewa Dabrowska” v2.2 - większe małe litery + 4 alternatywy - 🟡
+### 2026-12-01 · Podpis „Ewa Dabrowska” v2.2 - większe małe litery + 4 alternatywy - ✅
 - **Problem (Piotr):** w pasku podpis wygląda dobrze, ale małe litery są nieproporcjonalne (ok. 3 z 15 jednostek
   wysokości, czyli 20% wysokości wielkich liter) i przy stroke 0,5 (ok. 0,8 px w pasku) za słabo widoczne.
 - **Jak:** ścieżki z ramki `533:2` przekształcone płynnym „wypaczeniem” płaszczyzny - tylko w strefach małych
@@ -27,7 +27,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   5. **E. Dąbrowska** (`545:104`) - skrót imienia, krótszy (72 × 16).
   Oryginały (`533:2`, `530:49`) bez zmian.
 - **Pliki:** `content/logo/podpis-v2-*.svg` (białe, stroke) + podgląd `content/logo/podpis-v2-podglad.png`.
-- **Framer:** jeszcze nie podmienione - maska logo w `navi-top` (`ue2xEXXLt`) nadal z `533:2`. Czeka na wybór wersji.
+- **Framer (2026-12-01, wybór Piotra):** wersja **dopracowany** (`545:2`) jest maską logo w `navi-top` (`ue2xEXXLt`, oba
+  warianty), logo 151 × 27,5 px - ta sama skala co wcześniej, więc wielkie litery bez zmian, a całość ok. 23 px szersza.
+  Sprawdzone na Home: Desktop, Tablet, Phone.
 
 ### 2026-12-01 · Mapa lokalizacji jako rycina wygenerowana ze zrzutu Google Maps - 🟡
 - **Decyzja:** podgląd miejsca pracy w sekcji Locations to grafika w stylu ryciny (papier, szare kreskowanie, korony drzew,
