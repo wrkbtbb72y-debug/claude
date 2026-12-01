@@ -23,6 +23,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Ten sam dzień (prośba Piotra, drugie nagranie wzoru): karta 1 też podjeżdża do kreski (odstęp nagłówek → karty 60 → 200 px);
   karta 4 na chwilę staje (ramka z pustym odstępem 160 px), potem jedzie w górę i przykrywa karty 1-3, które stoją
   jeszcze chwilę, a potem wszystko odjeżdża razem (usunięty dolny padding stosu, bo sticky i tak liczy się do treści rodzica).
+- Poprawka (Piotr: karta 4 wjeżdżała na pozostałe zamiast je spychać jak na nagraniu): stałe wysokości kart
+  644 / 636 / 628 / 620 px - przy kroku sticky 32 px każda karta odkleja się, gdy następna dojedzie na 8 px pod nią,
+  więc karta 4 pcha stos w górę (odstępy ściskają się z 32 do 8 px, jak na nagraniu). Mapy 400 → 360 px, żeby stos
+  mieścił się na ekranie ok. 900 px.
 - Słoneczny Stwór: w CMS tylko „Warsaw” i 2026 - opis, kontekst, materiał, mapa i link = TODO (dane od artystki).
 - ⚠ Sticky nie widać na screenshotach - sprawdzić w Preview (Desktop Large; na Desktop sekcja jest ukryta).
 

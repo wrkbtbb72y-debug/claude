@@ -153,10 +153,13 @@ nagłówek **view-switch-bar** `ctJt45Zkj` („IN SITU” + kreska) też **stick
 kreska `lCdx85ZNZ` bez Scroll Transform (efekt zwijania skopiowany z paska Gallery chował ją do zera - usunięty); **in-situ-stack (sticky cards)** `fUkEsZbKM` (stack pionowy, wyśrodkowany, gap 120, **bez paddingu**, max 1400);
 odstęp nagłówek → stos w `locations` = **200 px** (karta 1 wyraźnie podjeżdża do kreski). Karta 4 siedzi w ramce
 **card 4 wrapper** `J1cU3rqfj` (z-index 2) razem z pustym **pause spacer** `CG3Tub1F0` (160 px): karta 4 stoi ok. 160 px
-scrolla, potem jedzie w górę i przykrywa karty 1-3, które zwalniają się dopiero ok. 50-120 px później (koniec stosu =
-koniec ramki karty 4). Sticky ogranicza się do treści rodzica - do przedłużania postoju używać pustych ramek, nie paddingu. Karty = `<article>`, Paper, ramka 1 px Line, padding 56, gap 56, **position sticky**:
+scrolla, potem jedzie w górę i **spycha** karty 1-3 (koniec stosu = koniec ramki karty 4). Mechanizm: stałe wysokości kart
+**644 / 636 / 628 / 620 px** (każda wcześniejsza +8 px) przy kroku sticky 32 px - karta odkleja się, gdy następna
+dojedzie na 8 px pod nią, więc stos ściska się do odstępów 8 px i wyjeżdża razem. **Zmieniając treść karty, nie
+zmieniaj tych wysokości bez przeliczenia** (różnica wysokości = krok sticky − docelowy odstęp). Mapy w kartach 360 px.
+Sticky ogranicza się do treści rodzica - do przedłużania postoju używać pustych ramek, nie paddingu. Karty = `<article>`, Paper, ramka 1 px Line, padding 56, gap 56, **position sticky**:
 - **Herd** `Cny0zu05V` - szer. **88%**, sticky top **136 px**; tytuł `MEv5cWrKM` (Intro Quote, h3), opis `Vto8m_v4A`
-  (Body 2 Instrument); mapa `m3W_JQ2cD` (ramka z ryciną Herd, 1fr × 400 px, kadr 53% / 45%, role img + aria-label);
+  (Body 2 Instrument); mapa `m3W_JQ2cD` (ramka z ryciną Herd, 1fr × 360 px, kadr 53% / 45%, role img + aria-label);
   info `wyWH6oJGO` = lista faktów `F9A3ax7A6` (wiersze: etykieta Caption Muted 96 px + wartość Caption Night, kreska
   dół 1 px Line: Place / Year / Context / Material) + See more `zLdZ7RqGF` (link do Google Maps, nowa karta).
 - **Słoneczny Stwór** `XU9fZaiXY` - **92%**, top **168 px**; mapa `BaecrXQGJ` tymczasowo Herd; opis, Context, Material = TODO;
