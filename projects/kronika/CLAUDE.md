@@ -91,6 +91,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   `HxlIJh1ij` był już 400 (zmienił użytkownik). Tabela zaktualizowana (400).
   2026-12-01: **H4 - Nagłówki grubość 500 → 450** (decyzja użytkownika): Figma oryginał i kopia (4 grupy); Framer preset
   „Nagłówki” był już 450 (zmienił użytkownik), „Nagłówki podkreślone” 500 → 450 dla spójności. Tabela zaktualizowana (450).
+  2026-12-01: **Body 1 i Body 2 grubość 300 → 350** (decyzja użytkownika): Figma oryginał i kopia (4 grupy); Framer
+  presety już 350 (zmienił użytkownik); tekst „Opis portalu” `TrlUpls2C` (odpięty od Body 1, wartości ręczne) 300 → 350
+  na 4 breakpointach; w kopii Figmy teksty „Opis” w „Polskie Zbiory Cyfrowe” (bez stylu) 300 → 350. Tabela - po zgodzie.
   **Otwarte z audytu (do decyzji):** granica breakpointów tekstu 768 px vs strony Framera 810 px; Body 1 22 px > H4 20 px; interlinia 1 w Badge/Uppercase/Pagination; za dużo
   grubości (300-600 co 50); nieregularna skala rozmiarów; zdublowane style; nazewnictwo; brak styli formularzy, kolorów
   tekstu jako tokenów, zasad akapitu i polskich zasad łamania w dokumentacji.

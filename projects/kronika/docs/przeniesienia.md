@@ -45,6 +45,9 @@ pozycja dostaje `[x]`.
 - [ ] 2026-12-01 - **Makiety Home: etykiety kategorii na kartach na Tablecie i Mobile 13 px** (zresetowane nadpisanie
       12 px w instancjach „Category label” `10394:7610`, `10394:7617`, `10394:7635`). Przenosi się z całą ramką `10388:87095`.
 
+- [ ] 2026-12-01 - **Makiety Home: tekst „Dostęp do ponad 19 milionów obiektów…” (bez stylu) grubość 300 → 350**
+      (jak Body 1). Teksty `7652:1608` / `1613` / `1618` / `1623`. Przenosi się z całą ramką `10388:87095`.
+
 ## Przeniesione
 
 _(pusto)_
