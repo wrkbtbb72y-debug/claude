@@ -32,6 +32,10 @@ pozycja dostaje `[x]`.
       Uwagi: ikona w kopii jest kopią komponentu z biblioteki (w kopii nie ma lokalnych wzorców Lucide) - w oryginale
       podmienić na lokalny `lucide/filter-x`.
 
+- [ ] 2026-12-01 - **Makiety Home: „Zobacz wszystkie” w nagłówkach sekcji #173EA3** (12 tekstów w instancjach
+      „Section heading”, były #1A1A1A z komponentu). Kopia: ramka `10388:87095`. Oryginał: ta sama ramka - przenosi się
+      razem z pierwszym wpisem (zastąpienie całej ramki). „Czytaj więcej” i „zobacz na mapie” już były #173EA3.
+
 ## Przeniesione
 
 _(pusto)_
