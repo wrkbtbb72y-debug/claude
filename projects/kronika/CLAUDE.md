@@ -1475,6 +1475,15 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   strona „Design”: `KcJMS6TMx`, `HJaXVXwG1`, `pOnEWTafU`, `LbhKbII0t`, `CcuoM4cog`). Wygląd strony bez zmian
   (zrzuty „Polskie Zbiory Cyfrowe” na 4 breakpointach). Od razu w `main`, nieopublikowane.
 
+- 2026-12-01 - **Stopka: teksty adresu, kontaktu i linków mają styl „Body 3”** (decyzja użytkownika; wcześniej bez
+  stylu: Aspekta 400, 16 / 15 px, interlinia 152 %). Teksty: „Ministerstwo Cyfryzacji”, „ul. Królewska 27”,
+  „00-060 Warszawa”, „zobacz na mapie” (kolor #0052A5 + w Figmie podkreślenie zostają), „Infolinia…”, „e-mail…”,
+  „Mapa strony”, „Regulamin”, „Polityka prywatności”, „Deklaracja dostępności”. Figma (oryginał): komponent „Footer desktop”
+  `3380:47610` („- KOMPONENTY - nowe (robocze)”), 4 warianty, styl Body 3 z grupy danego breakpointu. Framer: komponent
+  „Footer desktop” `C2z0HEoS0`, preset „Body 3 - typowy 16\15” (`dorR1v_qF`); w wariantach Mobile i Tablet (i dla
+  „zobacz na mapie” w Desktop 1024) zresetowane nadpisania typografii (Mobile zachowuje „Zobacz na mapie”). Grubość
+  stopki 400 → 350. **Do decyzji:** „Czynna w dni robocze…” - Figma bez stylu (400, 15 px), Framer „Body 4 Thin 2”.
+
 - 2026-11-30 - **Framer, Home, Mobile: równe kafelki „Instytucje Partnerskie”** (sekcja `U1Fxkv3fn`, siatka
   „Institutions” `pmIjgKUxG`, 2 kolumny, odstęp 12; prośba użytkownika - kafelki miały różne rozmiary). Tylko nadpisania
   Mobile: karty `qdoBYkjY8`, `zlYcqXTUV`, `LyUwj2TLz`, `WZXP_qV01` (i ukryta `zofBIhnJU`) - szerokość 1fr, proporcja
