@@ -316,6 +316,8 @@ Breakpointy: Desktop `dh24mHek9` (1200, primary, tło Ink, overflow clip) · Tab
   `mv9uwEbsw` preset Body 2 Instrument) → **404-work-list** `hQWV05psn` (lista CMS Works, limit 1, filtr **Key = Current work**;
   Empty State `wE4yuHrJU`).
 - Zmienna strony **Current work** `BtnIJJvjR` (string, start `sloneczny-stwor`).
+- Zmienne strony **Next tick** `Ogm4ffLS_` / **Prev tick** `DQCMg7Sas` (boolean, przełączane przez pasek; komponent rysunku
+  z nich startuje sekwencję i zdarzeniami Text out / Swap next / Swap prev / Text in ustawia Caption phase i Current work).
 - Zmienna strony **Caption phase** `hus4pc22T` (in / out / below) steruje wariantem instancji **404 Caption** `eD7X1tCyV`
   w `404-caption` (komponent `PAzMoN4Mt`, warianty In / Out / Below; timing w decisions.md).
 - Element listy **404-work** `MA26rQnMR` → **404-row** `NTGWJqkqk` (poziomo, gap 64; telefon: pionowo, kolejność rysunek → pasek →

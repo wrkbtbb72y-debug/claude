@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-01 · Strona 404: zegar sekwencji tekstów w komponencie rysunku - ✅ (poprawka)
+- Piotr: tekst zmieniał się bez animacji. Przyczyna: opóźnienia (`delay`) w natywnych akcjach Set Variable nie działały -
+  out / below / in wykonywały się naraz.
+- **Teraz:** przyciski paska natywnie przełączają zmienne strony **Next tick** / **Prev tick** (negacja). Komponent
+  ArtworkMorph404 widzi zmianę (kontrolki Next tick / Prev tick) i odmierza czas: zdarzenie **Text out** (od razu) →
+  **Swap next / Swap prev** po „Text out (s)” = 0,8 s (Current work ← Key sąsiedniej pracy + Caption phase = below) →
+  **Text in** po „Text in delay” = 0,08 s od pojawienia się nowej pracy (Caption phase = in). Te same zdarzenia dla autoplay,
+  kliknięcia rysunku i klawiszy ← →. Czas postoju pracy podniesiony do 4,5 s (sekwencja jest dłuższa).
+- Animacje wariantów 404 Caption (In / Out / Below) bez zmian - nadal natywne.
+
 ### 2026-12-01 · Strona 404: animacja tekstów przebudowana na komponent z wariantami - ✅ (zastępuje wpis o nakładce „Leaving work”)
 - Nagranie Piotra pokazało, że wersja z nakładką (stare i nowe teksty animowane jednocześnie) nachodziła na siebie
   przy różnym układzie wierszy i trwała ok. 0,5 s - za szybko.
