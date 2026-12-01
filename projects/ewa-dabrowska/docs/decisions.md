@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-01 · Strona błędu 404 (`/404`): pasek bez kreski + zdjęcie na cały ekran - ✅
+- Prośba Piotra: osobna strona 404, bez przewijania, na wysokość ekranu; u góry pasek nawigacji bez kreski,
+  pod nim na całą szerokość i wysokość ekranu zdjęcie od Piotra (słomiana figura konia na łące).
+- Strona bez Layout Template (bez stopki, żeby nie było czego przewijać): sekcja 100vh + `overflow clip` na breakpoincie.
+- Kreska: do `navi-top` dodana zmienna **Line opacity** `GtlTTBMmi` (liczba, domyślnie **0,1** = dotychczasowa
+  przezroczystość kreski w wariancie menu-closed), więc Home i `/prace` wyglądają jak wcześniej. Na `/404` = 0.
+- Bez tekstu „Page not found” - Piotr o niego nie prosił. TODO: zapytać, czy dodać komunikat i link „Back to home”.
+- Nie wiemy, czy zdjęcie przedstawia pracę Ewy - alt-text opisuje tylko to, co widać (bez tytułu pracy).
+
 ### 2026-12-01 · `/prace` IN SITU: kafelki lokalizacji nachodzące na siebie przy scrollu (sticky stack) - 🟡 do oceny w Preview
 - Prośba Piotra (wzór: nagranie strony studia - karty przyklejają się jedna na drugiej, każda kolejna trochę niżej
   i szersza). Docelowo 4 lokalizacje, na razie 2: **Herd** i **Słoneczny Stwór** (wybór Piotra).
