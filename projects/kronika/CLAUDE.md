@@ -78,8 +78,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „charles ross - 1994” / „Charles Ross - 1994” → „Charles Ross, 1994”; preset Framera „Body 3 - typowy 16\15” →
   „Body 3 - typowy 16/15”; etykiety kategorii na kartach („Badge”) na Tablecie i Mobile z powrotem **13 px** (usunięte
   ręczne 12 px - Framer: nadpisania w Nasze Zasoby; Figma kopia: instancje „Category label” zresetowane).
-  **Otwarte z audytu (do decyzji):** granica breakpointów tekstu 768 px vs strony Framera 810 px; interlinie nagłówków
-  (H1 1.4, H2 1.2, H3 1.4, H4 1.3); Body 1 22 px > H4 20 px; interlinia 1 w Badge/Uppercase/Pagination; za dużo
+  2026-12-01: **interlinie nagłówków ujednolicone na 1.2 (120 %)** (prośba użytkownika): Figma (oryginał i kopia) style
+  H1 - Nagłówek stron, H3 - Wypoczynek, H4 - Nagłówki we wszystkich 4 grupach (H2 już 1.2); Framer presety „Nagłówek
+  stron”, „Wypoczynek”, „Nagłówki”, „Nagłówki podkreślone” (wszystkie sloty breakpointów). Tabela styli - do zmiany po
+  zgodzie użytkownika (wiersze H1, H3, H4).
+  **Otwarte z audytu (do decyzji):** granica breakpointów tekstu 768 px vs strony Framera 810 px; Body 1 22 px > H4 20 px; interlinia 1 w Badge/Uppercase/Pagination; za dużo
   grubości (300-600 co 50); nieregularna skala rozmiarów; zdublowane style; nazewnictwo; brak styli formularzy, kolorów
   tekstu jako tokenów, zasad akapitu i polskich zasad łamania w dokumentacji.
   2026-12-01: letter spacing w tabeli jako szary znacznik „Letter spacing −0.02em” (tło #EEF1F6, promień 4, 14 px)
