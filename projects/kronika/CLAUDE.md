@@ -1440,6 +1440,13 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Cyfrowe” ma krycie 90 % na DL, Tablecie i Mobile (chyba przypadkiem); Tablet we Framerze ma paddingi boczne 24
   („Polskie Zbiory Cyfrowe” 36), a stała zasada Figmy mówi 16 - makiety zostały przy 24 / 36 jak Framer.
 
+- 2026-12-01 - **Usunięty styl „Metric” wszędzie** (decyzja użytkownika - nieużywany): Figma - 4 style
+  „Text Styles/<breakpoint>/Metric” usunięte w oryginale i w kopii (nie miały użyć); Framer - preset „Metric”
+  (`WXp32JtBx`) usunięty razem z 8 ukrytymi licznikami „19mln / zgromadzonych obiektów” (Home: ramki `OMSbHUf8r`,
+  `gaOok1TzY`, `fhcR7YFNv` w ukrytych starych sekcjach i teksty `uXWoz4CPW`, `B22SY_ZNm` w „O Portalu-section 4”;
+  strona „Design”: `KcJMS6TMx`, `HJaXVXwG1`, `pOnEWTafU`, `LbhKbII0t`, `CcuoM4cog`). Wygląd strony bez zmian
+  (zrzuty „Polskie Zbiory Cyfrowe” na 4 breakpointach). Od razu w `main`, nieopublikowane.
+
 - 2026-11-30 - **Framer, Home, Mobile: równe kafelki „Instytucje Partnerskie”** (sekcja `U1Fxkv3fn`, siatka
   „Institutions” `pmIjgKUxG`, 2 kolumny, odstęp 12; prośba użytkownika - kafelki miały różne rozmiary). Tylko nadpisania
   Mobile: karty `qdoBYkjY8`, `zlYcqXTUV`, `LyUwj2TLz`, `WZXP_qV01` (i ukryta `zofBIhnJU`) - szerokość 1fr, proporcja
