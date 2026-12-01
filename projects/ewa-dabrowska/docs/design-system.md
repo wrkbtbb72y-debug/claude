@@ -77,6 +77,11 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 | Logo Script Dark | `Tz0N5j_mX` | jak wyżej, kolor i kontur Ink (warianty Black) | 29 (wszędzie) | 1.3em | Logo „Ewa Dąbrowska” w pasku (Ink w wariantach Black) |
 | Nav Primary 2 | `iESRe_5Uf` | Instrument Serif 400, wersaliki | 80 / 72 / 52 | 100% | Linki w otwartym menu (Work … Publications) — styl Piotra ze szkicu |
 
+**Style strony 404 (2026-12-01):** 404 Work Title `eeYiKUZRH` (Instrument Serif 60 / tel. 40, 100%, h2) · 404 Work Original
+`ndSqTSDEw` (Instrument Serif kursywa 22 / 18, biel 55%) · 404 Label `PSX0Fnr0a` (Diatype 12, wersaliki, 0,12em, biel 55%) ·
+404 Value `EF_mU3lzs` (Diatype 14, Paper) · 404 Text `hv3Bt4R7b` (Instrument Serif 19 / 17, 135%, biel 80%) · 404 Nav `bUQ1zlL1w`
+(Instrument Serif kursywa 18 / 16). Próg telefonu w tych stylach: 810 px.
+
 Link style: `Contact Email Link` (`JrZOvXHMr`).
 
 **Fonty w użyciu:** Instrument Serif (Google, OK), ABC Diatype **Trial**,
@@ -94,7 +99,7 @@ ABC Arizona Mix Condensed **Unlicensed Trial**, Syne, Inter.
 | Intro Subtext | `dLnxv11ux` | 1, 2 | Podmieniany tekst w intro (blend „difference”) |
 | Read More Underline | `WMRFPcODi` | Hidden, Drawn | Animowane podkreślenie „Read more” |
 | nav-primary-button | `pB54bUj0P` | Variant 1, Active (Mouse Enter / Leave), Hidden (napis schowany pod kreską — zamknięte menu) | Link w otwartym menu; hover: tło `wipe` wjeżdża od dołu, tekst zmienia kolor na krawędzi (zob. decisions.md 2026-11-21). Zmienne: Text color, Hover text color (2026-11-29) |
-| ArtworkMorph404 (kod) | `ArtworkMorph404.tsx` | - | Strona 404: liniowe rysunki prac (biała kreska) zmieniające się przejściem „Splot” w rytmie stop-motion + podpis (numer, tytuł Instrument Serif 60/40, oryginał kursywą, wiersze Year/Material/Place w ABC Diatype; Practice usunięte 2026-12-01) (2026-12-01) |
+| ArtworkMorph404 (kod) | `ArtworkMorph404.tsx` | - | Strona 404: liniowy rysunek pracy (biała kreska), przejście „Splot” w rytmie stop-motion. Podpis i pasek są natywne (lista CMS na stronie 404) (2026-12-01) |
 | work-image-reveal | `JdB4oBX5E` | Rest, Hover | Zdjęcie pracy w liście Works: na hover okienko rośnie o 6 px (boki i dół) i odsłania przycięte krawędzie (2026-11-29) |
 
 Zewnętrzne: **Lenis** (smooth scroll), **Video** (np. „wszechkarmicielka-video”),
