@@ -5,6 +5,22 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-01 · Podpis „Ewa Dabrowska” v2 - większe małe litery + 4 alternatywy - 🟡
+- **Problem (Piotr):** w pasku podpis wygląda dobrze, ale małe litery są nieproporcjonalne (ok. 3 z 15 jednostek
+  wysokości, czyli 20% wysokości wielkich liter) i przy stroke 0,5 (ok. 0,8 px w pasku) za słabo widoczne.
+- **Jak:** ścieżki z ramki `533:2` przekształcone płynnym „wypaczeniem” płaszczyzny - tylko w strefach małych
+  liter: wysokość x 1,7× (ok. 33-38% wysokości wielkich), szerokość 1,15×, +0,9 odstępu między „D” a „a”. Wielkie
+  „E” i „D” oraz wysokość laseczek „b” i „k” bez zmian; połączenia kresek zostają, bo przekształcenie jest ciągłe.
+- **Figma (plik E.D. Web, strona `logo`):** ramka „Podpis - warianty v2 (2026-12-01)” (`542:2`, czarne tło) z 5 wersjami:
+  1. **dopracowany** (`542:5`, stroke 0,65) - propozycja główna,
+  2. **mocniejszy** (`542:32`, stroke 0,8) - najlepiej czytelny w pasku 30 px,
+  3. **z ogonkiem** (`542:59`) - poprawna pisownia „Dąbrowska”,
+  4. **z podkreśleniem** (`542:87`) - swash pod nazwiskiem,
+  5. **E. Dąbrowska** (`542:115`) - skrót imienia, krótszy (72 × 16).
+  Oryginały (`533:2`, `530:49`) bez zmian.
+- **Pliki:** `content/logo/podpis-v2-*.svg` (białe, stroke) + podgląd `content/logo/podpis-v2-podglad.png`.
+- **Framer:** jeszcze nie podmienione - maska logo w `navi-top` (`ue2xEXXLt`) nadal z `533:2`. Czeka na wybór wersji.
+
 ### 2026-12-01 · Mapa lokalizacji jako rycina wygenerowana ze zrzutu Google Maps - 🟡
 - **Decyzja:** podgląd miejsca pracy w sekcji Locations to grafika w stylu ryciny (papier, szare kreskowanie, korony drzew,
   tarcza-znacznik), przerobiona automatycznie ze zrzutu widoku 3D Google Maps (`tools/map-engrave.py`).
