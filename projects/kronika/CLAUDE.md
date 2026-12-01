@@ -94,6 +94,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   2026-12-01: **Body 1 i Body 2 grubość 300 → 350** (decyzja użytkownika): Figma oryginał i kopia (4 grupy); Framer
   presety już 350 (zmienił użytkownik); tekst „Opis portalu” `TrlUpls2C` (odpięty od Body 1, wartości ręczne) 300 → 350
   na 4 breakpointach; w kopii Figmy teksty „Opis” w „Polskie Zbiory Cyfrowe” (bez stylu) 300 → 350. Tabela zaktualizowana (350).
+  2026-12-01: z tabeli usunięty wiersz **„Links”** (prośba użytkownika). Sam styl jeszcze istnieje: Figma - 2 teksty na
+  „Buttons” („Regulamin”, „Zasady RODO”) + 1 w ukrytej starej tabeli; Framer - preset `EXzGGhY4d` bez użyć.
   **Otwarte z audytu (do decyzji):** granica breakpointów tekstu 768 px vs strony Framera 810 px; Body 1 22 px > H4 20 px; interlinia 1 w Badge/Uppercase/Pagination; za dużo
   grubości (300-600 co 50); nieregularna skala rozmiarów; zdublowane style; nazewnictwo; brak styli formularzy, kolorów
   tekstu jako tokenów, zasad akapitu i polskich zasad łamania w dokumentacji.
