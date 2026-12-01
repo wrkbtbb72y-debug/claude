@@ -24,6 +24,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - ⚠ Pomiar na screenshocie canvasu po zmianie: kolumna 3 wyszła krótsza, niż zakładał model (podpisy z lokalizacją
   mają dodatkową linię, więc liczba prac waży więcej). Szacunek: kolumna 3 kończy się na końcu scrolla ok. 100 px
   wyżej niż pozostałe - **do sprawdzenia w Preview** i ewentualnej dalszej korekty.
+- **Ten sam dzień (prośba Piotra): Płomyki wyższe** - kolumna 3 na końcu scrolla była nadal za wysoko. Nowy kadr
+  z szerokiego oryginału (1067 × 629) → 740 × 629 (proporcje 0,734 → 0,85), cięcie z lewej, trzy formy blisko środka.
+  Kolumna 3 dłuższa o ok. 22 px na Desktop / 35 px na Desktop Large. Poprzedni kadr: `zULBertGo1ehqxiEkT0dNdDBqHM`.
 - Oryginały okładek (cofnięcie, `framerusercontent.com/images/<hash>.jpg`): Kroppemaan `c4tOOvyOhkxBzNZ8rqrerTDWuo`,
   Billboard `1V2i5Y0xQxAiLC08pjlBUKxGtyQ`, Singers from Cered `kjI5KK8SaGVU8Fi9y27LoPgk`, Do siebie
   `h8wFmBAhbHpJNEkjD5OLTL71Go`, Kłos `rGJokKHCurodTGk30aSK64Owsc`, Państwo Gąbczakowie `EdMCWGAZIQll8mOMRLY9gzfyvo`,
