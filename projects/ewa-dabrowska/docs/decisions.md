@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-01 · Strona 404: poprawka mignięcia rysunku przy zmianie pracy - ✅
+- Nagranie Piotra: po kliknięciu „następna” rysunek na chwilę znikał / pokazywał inny kształt i dopiero potem się przekształcał.
+- Przyczyna: element listy CMS tworzy się od nowa, a nowa kopia komponentu przez pierwszą klatkę brała nieaktualny kształt
+  (zapamiętywany dopiero przy usuwaniu starej kopii, czyli za późno) albo gotowy rysunek docelowy.
+- Poprawka w `ArtworkMorph404.tsx`: kształt na ekranie zapisywany w każdej klatce; przy pierwszym wejściu na stronę rysunek
+  od razu stoi (bez wyrastania z ziemi).
+
 ### 2026-12-01 · Strona 404: zwykłe przenikanie podpisu zamiast animacji wysuwania - ✅ (zastępuje 3 poprzednie wpisy o animacji tekstów)
 - Piotr: animacja wysuwania (maski, komponent 404 Caption z wariantami, zegar w kodzie) „wszystko popsuła” - usunięta w całości
   (komponent 404 Caption, zmienne Caption phase / Next tick / Prev tick, zdarzenia Text out / Swap / Text in).
