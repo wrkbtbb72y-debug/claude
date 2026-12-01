@@ -1484,6 +1484,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „zobacz na mapie” w Desktop 1024) zresetowane nadpisania typografii (Mobile zachowuje „Zobacz na mapie”). Grubość
   stopki 400 → 350. **Do decyzji:** „Czynna w dni robocze…” - Figma bez stylu (400, 15 px), Framer „Body 4 Thin 2”.
 
+- 2026-12-01 - **Figma „Buttons”, sekcja „Linki”** (`10193:29998` w „Sekcja – Przyciski secondary”): „Zobacz na mapie”
+  dostał po prawej ikonę **lucide/external-link** (instancja `1:71`, 16×16, obrys #173EA3 1,25 px, odstęp 6 px) - obie
+  w nowej ramce auto layout „Link / Show on map” `10538:2869` (prośba użytkownika, wzór ze zrzutu). Tylko w oryginale.
+
 - 2026-11-30 - **Framer, Home, Mobile: równe kafelki „Instytucje Partnerskie”** (sekcja `U1Fxkv3fn`, siatka
   „Institutions” `pmIjgKUxG`, 2 kolumny, odstęp 12; prośba użytkownika - kafelki miały różne rozmiary). Tylko nadpisania
   Mobile: karty `qdoBYkjY8`, `zlYcqXTUV`, `LyUwj2TLz`, `WZXP_qV01` (i ukryta `zofBIhnJU`) - szerokość 1fr, proporcja
