@@ -36,7 +36,9 @@ pozycja dostaje `[x]`.
       „Section heading”, były #1A1A1A z komponentu). Kopia: ramka `10388:87095`. Oryginał: ta sama ramka - przenosi się
       razem z pierwszym wpisem (zastąpienie całej ramki). „Czytaj więcej” i „zobacz na mapie” już były #173EA3.
 
-- [ ] 2026-12-01 - **Makiety Home, Desktop Small: uporządkowane warstwy kolumn „Kategorie”** (`7399:974`): każda
+- [ ] 2026-12-01 - **Makiety Home, wszystkie 4 breakpointy: uporządkowane warstwy kolumn „Kategorie”** (DS `7399:974`,
+      DL `7373:101469`, Tablet `7373:102239`, Mobile `7373:102703`; na DL poprawiona 3 px szczelina między paskiem
+      a zdjęciem, na Mobile zdjęcia przesunięte o 14 px w dół i wiersze nazwane wg kategorii): każda
       kolumna = ramka (przycinanie) > [ramka zdjęcia (przycinanie, Stretch/Center) > prostokąt ze zdjęciem] + „top bar” >
       jeden tekst (nazwa = treść); usunięte ukryte stare teksty „Heading 3 …”. Przenosi się z całą ramką `10388:87095`.
 
