@@ -52,6 +52,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   karta 1 kolumny 1-2, karta 2 obok w kolumnach 3-4 (prawy stos zaczyna 350 px niżej), karta 3 na karcie 1, karta 4 na
   karcie 2. Karty węższe (2 kolumny), równe 580 px, mapa w węższej ramce 240 × 300 i powiększona 1,35×. Szczegóły w framer-map.md.
   Odrzucone na razie: B (krzyżowo), C (karta 3 na środku), D (karty na 3 kolumny przesunięte o jedną).
+- Ten sam dzień, później (Piotr zmienił zdanie po wariancie A): karty **na całą szerokość ekranu, niskie (420 px), tekst
+  z lewej, mapa z prawej** - wewnątrz trzymają siatkę listy (tekst kolumny 1-2, mapa 3-4). Framer nie przyjmuje szerokości
+  w vw, więc boczne marginesy strony przeniesiono z works-main do Content, a sekcję locations wyjęto z Content. Fakty w 2 × 2.
 - Ten sam dzień (prośba Piotra): kreska pojawia się stopniowo od lewej do prawej podczas scrolla (Scroll Transform,
   skala 0 → 1 od wejścia sekcji na ekran do wejścia kart, ok. 300 px scrolla). 🟡 do sprawdzenia w Preview - wcześniej
   „onScrollTarget” w sekcji lokalizacji przeskakiwał zamiast płynąć; kreska Gallery z tym samym ustawieniem działa.
