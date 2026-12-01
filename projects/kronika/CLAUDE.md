@@ -65,6 +65,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   styli tekstowych w Figmie**. Każda zmiana stylu tekstowego w Figmie (rozmiar, grubość, interlinia, odstęp liter, nowy
   lub usunięty styl) → odpowiednia zmiana w tabeli. **Przed każdą zmianą w tabeli zapytaj użytkownika** (powiedz, co i
   w którym wierszu chcesz zmienić). Tabelę zmieniaj w oryginale (to wyjątek od pracy na kopii).
+  2026-12-01: **3 propozycje nowego wyglądu tabeli** (prośba użytkownika; na „- Typography” w oryginale, na prawo od
+  tabeli, zbudowane od nowa z danych tabeli - sama tabela bez zmian): A „czysta z separatorami” `10576:1142`,
+  B „kompaktowa zebra” `10577:1137`, C „grupy jako karty” `10577:1934`. Czeka na wybór użytkownika; po wyborze
+  przebudować tabelę `10479:95423` i usunąć pozostałe propozycje.
   2026-12-01: letter spacing w tabeli jako szary znacznik „Letter spacing −0.02em” (tło #EEF1F6, promień 4, 14 px)
   w wierszu nazwy tokenu, zamiast różowych prostokątów (prośba użytkownika; H1, Body 6 Footer, 3× Uppercase).
   2026-12-01: usunięty wiersz „Metric” (`7198:1523`, styl usunięty); usunięta kolumna „#” (prośba użytkownika;
