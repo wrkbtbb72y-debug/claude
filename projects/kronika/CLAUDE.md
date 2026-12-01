@@ -160,6 +160,17 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - **Kolory tekstu (Framer, od 2026-11-24, decyzja użytkownika):** tylko dwa neutralne kolory tekstu na jasnym tle -
   **ciemny #1A1A1A** (`rgb(26, 26, 26)`) i **szary #656766** (`rgb(101, 103, 102)`). Nowe teksty i presety tylko
   w tych kolorach (plus biały na ciemnym tle i kolory akcentów: niebieskie linki, czerwony / zielony w akcjach).
+- **Niebieskie przyciski tekstowe = #173EA3 (decyzja użytkownika, 2026-12-01):** wszystkie przyciski i linki
+  złożone tylko z tekstu i ikony (bez tła i bez ramki), które są niebieskie, mają tekst i ikonę **#173EA3** - w Figmie
+  i we Framerze. Zmienione 2026-12-01: Framer - teksty i ikony w odcieniach #0052A5, #064F99, #2248A5, #234FBF → #173EA3
+  (m.in. stopka „zobacz na mapie” + ikona, „Przycisk tekstowy” / „Strona instytucji”, „In-body link z strzałką v2”,
+  „Zaloguj się lub zarejestruj”, „Strona obiektu”, „Regulamin / Zasady RODO”, „40 / 60” w paginacji), preset tekstu
+  „Links” (`EXzGGhY4d`) i styl linku „In-body Link” → #173EA3. Figma (oryginał): komponenty „Link” `7110:79296`,
+  „Przycisk Dodaj do kolekcji / Styl=Bez ramki” `8975:7830`, „Footer desktop” (link + ikona) oraz nadpisania w kopiach
+  na stronach Buttons, Panel logowania, O Portalu, Instytucje, Kolekcje, Moje konto, Zarządzanie obiektami, linki
+  i tertiary, KOMPONENTY, NAWIGACJA I (ok. 130 tekstów, 15 ikon); kopia robocza - teksty linków na „1. Główna 2.0”
+  i „Buttons”. **Nie zmieniano:** elementy z tłem lub ramką (paginacja #193680, „Dodaj do kolekcji” w ramce, przyciski
+  Secondary), stany hover (np. „Tabela - domyślny i hover / Hover” #1B3B8A), logotypy i ikony gov.pl.
 - **Linki „Czytaj więcej” / „Zobacz wszystkie” (od 2026-11-24, decyzja użytkownika): kolor #173EA3**
   (`rgb(23, 62, 163)`; najpierw było #234FBF, użytkownik zmienił na #173EA3). Komponent „Przycisk tekstowy” (`n3Zd34m52`) ma kolor tekstu podpięty pod właściwość
   „Color 3” (`dppKln7gC`, domyślnie #1A1A1A) - w instancjach ustawiamy kolor: „Czytaj więcej” / „Zobacz
