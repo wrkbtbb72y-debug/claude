@@ -147,15 +147,25 @@ Od 2026-12-01 trigger kolumn 1-3 = **„onScroll”** zamiast „onScrollTarget�
 znacznikami. ⚠ Do potwierdzenia w Preview, czy ruch jest rzeczywiście płynny (API nie pozwala tego sprawdzić na screenshocie).
 ⚠ Linter pokazuje tu „siblings too close” z ujemnym odstępem - to artefakt pomiaru (getRect zwraca 200 × 200), na screenach nic nie zachodzi.
 
-**Kafelek mapy lokalizacji (2026-12-01):** komponent **location-map-tile** `rV26SIrIn` - wariant Rest `P0jcpbq01` (300 px,
-stack pionowy) = **sizer** `luXxJFX0c` (100% × **600 px**, jak placeholdery po zmianie Piotra) + **map window** `SZFhTXsJT`
-(absolute: lewo/góra/dół 0, szerokość 100%, clip; wypełnienie = zmienna obrazu **Map** `cpwEsMUg1`, kadr środek).
-Gest **Hover** `xImNUljqj`: okno ma szerokość **213%** (= 2 kolumny + odstęp 40 px przy kolumnie ~300 px), przejście tween
-0,6 s [0.22, 1, 0.36, 1] - kafelek rozszerza się w prawo na sąsiednią kolumnę i odsłania więcej mapy (kadr cover, więc mapa
-lekko się przesuwa). Instancja `FUE25KNmu` w kolumnie 1 (`CrzTyzEu9`, **z-index 2**, żeby przykryła kolumnę 2); placeholder
-`OSyFfDJ4p` usunięty. Grafika: `location-herd-map@2x.jpg` (3000 × 1874), zrobiona skryptem `tools/map-engrave.py` ze zrzutu
-Google Maps miejsca pracy „Herd” (49°31'54.4"N 1°02'17.1"E), w stylu ryciny jak mapa chartogne-taillet.com; alt: „Illustrated
-map of the location of the work Herd”. Brak podpisu pod kafelkiem (do decyzji). Hover nie działa na dotyku (sekcja jest i tak tylko na Desktop Large).
+**Rząd lokalizacji „Herd” (2026-12-01, stan po przebudowie):** **locations-columns** `jP7D6wUMo` to **siatka 4 kolumny**
+(gap 60 / Desktop Large 40 - te same kolumny co prace powyżej; wiersze Fit). Wcześniej Piotr ręcznie usunął kolumnę 2
+i dał mapie 2fr - zamienione na siatkę, bo stack z 2fr przesuwał tekst o 20 px względem kolumn prac.
+- **Mapa** = kolumna `CrzTyzEu9` (span **2**, z-index 2) → instancja `FUE25KNmu` komponentu **location-map-tile** `rV26SIrIn`:
+  Rest `P0jcpbq01` = sizer `luXxJFX0c` (100% × 600 px) + map window `SZFhTXsJT` (absolute, piny 0, clip) → **map image**
+  `AZk7xCoL3` (piny 0, obraz ze zmiennej **Map** `cpwEsMUg1`, **scale 1.12**, punkt odniesienia 53% / 45% = znacznik).
+  Hover `xImNUljqj`: map image **scale 1** (oddalenie - widać większy obszar mapy), tween 0,6 s [0.22, 1, 0.36, 1].
+  Dawne rozszerzanie na 2 kolumny wycofane: mapa ma już 2 kolumny, dalsze poszerzenie zakryłoby tekst.
+  Grafika: `location-herd-map-mono@2x.jpg` (3000 × 1874; papier #F4F4F3, tusz Night - paleta strony), skrypt `tools/map-engrave.py`.
+- **Wjazd mapy:** Scroll Transform „onScroll”, viewport end: y 240 px + opacity 0, trzyma do znacznika `gBylDIQYO` (240 px od góry
+  rzędu, czyli gdy tekst jest już widoczny), potem jedzie do y 0 / opacity 1, gdy `locations-end` `OxncaDKdR` wejdzie od dołu
+  ekranu - wtedy górna krawędź mapy jest równo z tytułem.
+- **Tekst** (pojawia się wcześniej, Appear „In View”, próg 0,3, opacity 0 + y 16 → 0, 1,1 s, ease jak Read more na Home):
+  kolumna `Yx8DBBHl1` = tytuł `iK0s9q1ub` „Herd” (Practice Title, Night, h3) + podpis `WiB3BebsD` (Body 2 Instrument, Night):
+  „A herd of wild boars – four adults and five young – twisted from branches for the La Forêt Monumentale festival.”
+  (fakty z portfolio); kolumna `UQJXjLThp` (opóźnienie 0,15 s) = miejsce + rok `kRNgTRRBA` („Rouen, France”, „2024”, Caption)
+  + **See more** `E88i7jBk7` (napis `V0vRQwIyy`, preset links, Night; kreska `tA0F9td5y` = kopia ręcznej kreski z
+  gallery-tab) → link do mapy pracy https://maps.app.goo.gl/Hge4oNXQEpN2Xp3t6 (nowa karta, aria-label). Do zmiany na stronę
+  pracy, gdy powstaną podstrony prac. Znaczniki `loc-step-*` zostały w kolumnie `UQJXjLThp` (absolute).
 
 **Ruch zdjęć w kadrze przez Scroll Section - wycofany (2026-11-30).** Próba: 10 wspólnych triggerów na stronie
 (40 px × 80vh) + pola Scroll Section w komponencie. ⚠ API Framera nie potrafi ustawić pól typu Scroll Section na instancjach,

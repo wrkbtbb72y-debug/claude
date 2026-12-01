@@ -24,6 +24,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-01 · Mapa lokalizacji jako rycina wygenerowana ze zrzutu Google Maps - 🟡
 - **Decyzja:** podgląd miejsca pracy w sekcji Locations to grafika w stylu ryciny (papier, szare kreskowanie, korony drzew,
   tarcza-znacznik), przerobiona automatycznie ze zrzutu widoku 3D Google Maps (`tools/map-engrave.py`).
+  Od 2026-12-01 w palecie strony (prawie biały papier, tusz Night) zamiast sepii - prośba Piotra, żeby pasowała do czerni i bieli.
 - **Powód:** prośba Piotra - styl jak mapa na chartogne-taillet.com, ale z prawdziwym układem dróg i lasu w miejscu pracy.
 - **Do sprawdzenia:** zrzut pochodzi z Google Maps, a grafika jest jego przeróbką - warunki Google mogą wymagać atrybucji
   lub nie pozwalać na publikację. Przed publikacją rozważyć podpis „Map data: Google” albo grafikę z otwartych danych (OpenStreetMap).

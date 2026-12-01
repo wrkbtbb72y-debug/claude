@@ -104,8 +104,8 @@ for py,px,r in pts:
     sub[m]=local[m]
 # atmospheric fade top
 fade=np.clip(yy/h*1.3+0.2,0,1)**0.8; ink*=fade
-paper=np.array([240,234,219])/255; inkc=np.array([104,99,90])/255
-noise=ndi.gaussian_filter(np.random.RandomState(2).randn(h,w),1.0)*0.015
+paper=np.array([244,244,243])/255; inkc=np.array([27,27,27])/255; ink=ink*0.62  # paleta strony: prawie biały papier, tusz Night
+noise=ndi.gaussian_filter(np.random.RandomState(2).randn(h,w),1.0)*0.008
 base=paper+noise[...,None]
 out=base*(1-ink[...,None])+inkc*ink[...,None]
 
@@ -117,10 +117,10 @@ inbox=(np.abs(lx-mx)<=sw/2)&(ly>=my-sh_)&(ly<=my)
 tip=(ly>my-sh_*0.35)&(np.abs(lx-mx)>(sw/2)*((my-ly)/(sh_*0.35)))
 shield=inbox&~tip
 sedge=shield&~ndi.binary_erosion(shield,iterations=3)
-shcol=np.array([92,87,79])/255
+shcol=np.array([27,27,27])/255
 out[shield]=shcol*0.9+out[shield]*0.1
 sh2=shield&(hatch(70,5,1.5)>0.5)&(lx>mx)
 out[sh2]=out[sh2]*0.75
-out[sedge]=np.array([60,57,52])/255
+out[sedge]=np.array([27,27,27])/255
 o=np.clip(out,0,1)
 Image.fromarray((o*255).astype(np.uint8)).save(sys.argv[2],quality=92)
