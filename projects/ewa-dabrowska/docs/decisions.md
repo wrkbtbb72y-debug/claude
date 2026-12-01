@@ -59,6 +59,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   wybrał z 3 propozycji **zestaw B - ciepłe szarości z materiałów prac**: słoma #D3CDC2, porost #C9CDC3, glina #D2C9C3 (nowe
   tokeny Card Straw / Lichen / Clay; dopisane też do skilla ewa-brand). Kreski faktów Night 20%, bo Line znikał na tle Line.
   Do decyzji: etykiety faktów (Muted) mają na tych tłach kontrast ok. 2,5 : 1 - propozycja Night 60%.
+- Ten sam dzień (Piotr: kolory ładne, ale odrobinę jaśniejsze): rozjaśnione o ok. 12-16 jednostek - Card Straw #E0DBD2,
+  Card Lichen #D8DBD3, Card Clay #DFD8D3; karta 1 dostała nowy token **Card Stone** #D4D4D3 (Line zostaje bez zmian dla stopki).
 - Ten sam dzień, później (prośba Piotra): animacja kreski **odwrócona** - na początku cała, przy scrollu znika od lewej do
   prawej (punkt odniesienia prawa krawędź, skala 1 → 0, ten sam odcinek scrolla).
 - Ten sam dzień (prośba Piotra): kreska pojawia się stopniowo od lewej do prawej podczas scrolla (Scroll Transform,

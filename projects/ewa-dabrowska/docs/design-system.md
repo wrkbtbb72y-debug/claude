@@ -36,11 +36,12 @@ Pasek „Explore projects”: wysokość 59px, padding poziomy 100px.
 | **Muted** `NidFX33fI` — `rgb(122,121,121)` | podpisy (preset Caption) | token |
 | `rgba(255,255,255,0.6)` | podtytuł hero | w presecie |
 | **Night** `y6um7al0w` — `#1B1B1B` | tło otwartego menu (Nav Bar Open) | token (2026-11-20) |
-| **Card Straw** `KfYmvQBEz` - `#D3CDC2` | tło karty 2 IN SITU na `/prace` | token (2026-12-01); słoma / piasek |
-| **Card Lichen** `rTRAQlZzz` - `#C9CDC3` | tło karty 3 IN SITU | token (2026-12-01); porost / szałwia |
-| **Card Clay** `TACQiqhiP` - `#D2C9C3` | tło karty 4 IN SITU | token (2026-12-01); glina / kamień |
+| **Card Stone** `YJckj_u8L` - `#D4D4D3` | tło karty 1 IN SITU na `/prace` | token (2026-12-01); jaśniejsza szarość stopki |
+| **Card Straw** `KfYmvQBEz` - `#E0DBD2` | tło karty 2 IN SITU na `/prace` | token (2026-12-01); słoma / piasek |
+| **Card Lichen** `rTRAQlZzz` - `#D8DBD3` | tło karty 3 IN SITU | token (2026-12-01); porost / szałwia |
+| **Card Clay** `TACQiqhiP` - `#DFD8D3` | tło karty 4 IN SITU | token (2026-12-01); glina / kamień |
 
-Karty IN SITU: karta 1 = **Line** (szarość stopki), karty 2-4 = tokeny Card *. To przygaszone powierzchnie z materiałów prac,
+Karty IN SITU: karta 1 = **Card Stone** (jaśniejsza szarość stopki; Line zostaje dla stopki), karty 2-4 = tokeny Card *. To przygaszone powierzchnie z materiałów prac,
 nie kolory akcentowe - nie używać do tekstu ani przycisków. Kreski między faktami na kartach: Night 20% (`rgba(27,27,27,0.2)`).
 
 Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste kolory (np. biel 60%) zostają w presetach.
