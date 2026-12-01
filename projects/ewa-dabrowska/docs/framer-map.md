@@ -316,9 +316,8 @@ Breakpointy: Desktop `dh24mHek9` (1200, primary, tło Ink, overflow clip) · Tab
   `mv9uwEbsw` preset Body 2 Instrument) → **404-work-list** `hQWV05psn` (lista CMS Works, limit 1, filtr **Key = Current work**;
   Empty State `wE4yuHrJU`).
 - Zmienna strony **Current work** `BtnIJJvjR` (string, start `sloneczny-stwor`).
-- Zmienna strony **Leaving work** `jNNL2asN1` (string, start `none`) + nakładka **404-caption (leaving)** `xCOwiy9UI` w 404-caption
-  (lista CMS, filtr Key = Leaving work, absolute, pointer events none). Teksty podpisu są w ramkach „mask …” (overflow clip)
-  z Appear on mount - szczegóły i timing w decisions.md (2026-12-01).
+- Zmienna strony **Caption phase** `hus4pc22T` (in / out / below) steruje wariantem instancji **404 Caption** `eD7X1tCyV`
+  w `404-caption` (komponent `PAzMoN4Mt`, warianty In / Out / Below; timing w decisions.md).
 - Element listy **404-work** `MA26rQnMR` → **404-row** `NTGWJqkqk` (poziomo, gap 64; telefon: pionowo, kolejność rysunek → pasek →
   podpis) z **404-caption** `FvUhrn7xO` (360 px, tablet 300, telefon 100%: titles `JKKbjbhgU` - Title (EN) `hKHBsK5PL`, Original
   `WrFOOPE53` ukryty, gdy = tytuł EN; meta `Jf0ochENj` - wiersze Year `klfn5CH4E` / Material `THxnC2DFT` / Place `GncPR94at`

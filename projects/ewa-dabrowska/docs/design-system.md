@@ -99,6 +99,7 @@ ABC Arizona Mix Condensed **Unlicensed Trial**, Syne, Inter.
 | Intro Subtext | `dLnxv11ux` | 1, 2 | Podmieniany tekst w intro (blend „difference”) |
 | Read More Underline | `WMRFPcODi` | Hidden, Drawn | Animowane podkreślenie „Read more” |
 | nav-primary-button | `pB54bUj0P` | Variant 1, Active (Mouse Enter / Leave), Hidden (napis schowany pod kreską — zamknięte menu) | Link w otwartym menu; hover: tło `wipe` wjeżdża od dołu, tekst zmienia kolor na krawędzi (zob. decisions.md 2026-11-21). Zmienne: Text color, Hover text color (2026-11-29) |
+| 404 Caption | `PAzMoN4Mt` | In, Out, Below | Podpis pracy na stronie 404 (tytuł, oryginał, opis, Year / Material / Place) w maskach; Out = teksty do góry, Below = pod maską; dane z CMS przez zmienne (2026-12-01) |
 | ArtworkMorph404 (kod) | `ArtworkMorph404.tsx` | - | Strona 404: liniowy rysunek pracy (biała kreska), przejście „Splot” w rytmie stop-motion. Podpis i pasek są natywne (lista CMS na stronie 404) (2026-12-01) |
 | work-image-reveal | `JdB4oBX5E` | Rest, Hover | Zdjęcie pracy w liście Works: na hover okienko rośnie o 6 px (boki i dół) i odsłania przycięte krawędzie (2026-11-29) |
 
