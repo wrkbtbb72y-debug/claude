@@ -156,9 +156,11 @@ i dał mapie 2fr - zamienione na siatkę, bo stack z 2fr przesuwał tekst o 20 p
   Hover `xImNUljqj`: map image **scale 1** (oddalenie - widać większy obszar mapy), tween 0,6 s [0.22, 1, 0.36, 1].
   Dawne rozszerzanie na 2 kolumny wycofane: mapa ma już 2 kolumny, dalsze poszerzenie zakryłoby tekst.
   Grafika: `location-herd-map-mono@2x.jpg` (3000 × 1874; papier #F4F4F3, tusz Night - paleta strony), skrypt `tools/map-engrave.py`.
-- **Wjazd mapy:** Scroll Transform „onScroll”, viewport end: y 240 px + opacity 0, trzyma do znacznika `gBylDIQYO` (240 px od góry
-  rzędu, czyli gdy tekst jest już widoczny), potem jedzie do y 0 / opacity 1, gdy `locations-end` `OxncaDKdR` wejdzie od dołu
-  ekranu - wtedy górna krawędź mapy jest równo z tytułem.
+- **Wjazd mapy (poprawka 2026-12-01):** Scroll Transform „onScroll”, viewport **start**: y 240 px + opacity 0 → y 0 / opacity 1
+  między znacznikami **map-reveal-start** `ZZv7REoUf` (top **−550 px**) i **map-reveal-end** `zYZnaMFtD` (top **−200 px**) -
+  oba absolute w ramce `locations`, czyli **nad** sekcją. ⚠ „onScroll” liczy punkty od **góry ekranu** (z viewport end i znacznikami
+  w rzędzie mapa zostawała niewidoczna - zgłoszenie Piotra): znacznik −550 dochodzi do góry ekranu, gdy rząd jest ok. 400 px
+  od góry ekranu 950 px (tekst już widać), −200 - gdy cały rząd mieści się na ekranie. Przy innej wysokości okna momenty się przesuwają.
 - **Tekst** (pojawia się wcześniej, Appear „In View”, próg 0,3, opacity 0 + y 16 → 0, 1,1 s, ease jak Read more na Home):
   kolumna `Yx8DBBHl1` = tytuł `iK0s9q1ub` „Herd” (Practice Title, Night, h3) + podpis `WiB3BebsD` (Body 2 Instrument, Night):
   „A herd of wild boars – four adults and five young – twisted from branches for the La Forêt Monumentale festival.”
