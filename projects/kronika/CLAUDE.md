@@ -61,8 +61,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   2026-12-01: usunięty wiersz „Metric” (`7198:1523`, styl usunięty); usunięta kolumna „#” (prośba użytkownika;
   komórki przesunięte w lewo, tabela węższa o 90 px - 3367 px). Porównanie tabeli ze stylami Figmy (2026-12-01) -
   różnice: H1 (interlinia 1.4) i Body 1 (grubość 300) - tabelę poprawił użytkownik; zdublowany styl „Body 6 Footer”
-  poza grupami usunięty w oryginale i w kopii (nie miał użyć). Do decyzji: w tabeli brak styli Button, Button Thin,
-  Button Active, Pagination Bold, Pagination Thin, Links, Breadcrumbs (4 breakpointy).
+  poza grupami usunięty w oryginale i w kopii (nie miał użyć). Na dole tabeli dopisana sekcja **„Przyciski”**
+  (`10497:592`, kopia nagłówka „Uppercase”) z wierszami (kopie wiersza „Body 4 Thin”): Button `10497:595`, Button Thin
+  `10497:618`, Button Active `10497:641`, Pagination Bold `10497:664`, Pagination Thin `10497:687`, Links `10497:710`,
+  Breadcrumbs `10497:733` - wartości ze styli Figmy, podgląd w danym stylu; opisy w kolumnie „Zastosowanie” napisane
+  przez Claude (do sprawdzenia przez użytkownika).
 - **Przyciski w Figmie — zasada (użytkownik, 2026-11-16):** strona „BUTTONS” to oficjalny
   zbiór wszystkich przycisków serwisu. **Każdy nowy przycisk** powstały podczas pracy: jego
   **komponent główny (wzorzec)** umieść w tabeli **„Nowe przyciski”** (`8988:324`, w ramce
