@@ -187,9 +187,11 @@ od 2026-12-01 **wygląda jak pasek „MY JOURNEY” z Home** (`euq1Rn0pR`), w ja
 (30 × 30, ta sama ścieżka z flagą, przekolorowana na Night: `RBuj2QD4DMs5fCe0b482oTdlOJI.svg`, aria-hidden) → kreska
 `lCdx85ZNZ` (na Desktop Large była ręcznie ukryta - włączona, bo jest częścią wzoru). Kreska **znika od lewej do prawej przy scrollu, dopiero po dojechaniu karty 1** (od 2026-12-01): Scroll Transform
 „onScrollTarget”, viewport **start** (góra ekranu), punkt odniesienia **100%** / 50%, skala 1 → 1 do znacznika
-`DYeZytFwM` (elementId `in-situ-line-start`, absolute w stosie, top **−92 px** = sticky top karty 1, więc dochodzi do góry
-ekranu dokładnie, gdy karta 1 się przykleja) → **0** przy znaczniku `OvSqe4sL1` (`in-situ-line-end`, top 208 px, +300 px
-scrolla); tween 0,3 s [0.22, 1, 0.36, 1]. Po zmianie sticky top karty 1 przesunąć oba znaczniki.
+`DYeZytFwM` (elementId `in-situ-line-start`, absolute w ramce **sticky scope** `ArwMxZLqo`, top **87 px** = 59 pasek +
+120 gap − 92 sticky top karty 1, więc dochodzi do góry ekranu dokładnie, gdy karta 1 się przykleja) → **0** przy znaczniku
+`OvSqe4sL1` (`in-situ-line-end`, top 387 px, +300 px scrolla); tween **0,6 s** [0.22, 1, 0.36, 1].
+Znaczniki były najpierw w stosie z ujemnym top (−92) - kreska znikała skokiem; dodatnie położenie w ramce scope.
+Po zmianie paska, gapu lub sticky top karty 1 przeliczyć top znaczników.
 kreska `lCdx85ZNZ` bez Scroll Transform (efekt zwijania skopiowany z paska Gallery chował ją do zera - usunięty); **in-situ-stack (sticky cards)** `fUkEsZbKM` (stack pionowy, wyśrodkowany, gap 120, **bez paddingu**, max 1400);
 odstęp nagłówek → stos w `locations` = **200 px** (karta 1 wyraźnie podjeżdża do kreski). Karta 4 siedzi w ramce
 **card 4 wrapper** `J1cU3rqfj` (z-index 2) razem z pustym **pause spacer** `CG3Tub1F0` (160 px): karta 4 stoi ok. 160 px
