@@ -87,6 +87,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   usunięte; kopia: 1 tekst, style usunięte. Framer: 38 węzłów (z wariantami) przepiętych na preset „Body 4 Thin”
   (`HxlIJh1ij`), preset `nVkmt_N4u` usunięty (m.in. stopka „Czynna w dni robocze…” - na Mobile teraz 3 linie, Moje konto,
   Pomoc). Tabela: wiersz usunięty, zastosowania dopisane w wierszu Body 4 Thin.
+  2026-12-01: **Body 4 Thin grubość 450 → 400** (decyzja użytkownika): Figma oryginał i kopia; Framer preset
+  `HxlIJh1ij` był już 400 (zmienił użytkownik). Tabela - po zgodzie użytkownika.
   **Otwarte z audytu (do decyzji):** granica breakpointów tekstu 768 px vs strony Framera 810 px; Body 1 22 px > H4 20 px; interlinia 1 w Badge/Uppercase/Pagination; za dużo
   grubości (300-600 co 50); nieregularna skala rozmiarów; zdublowane style; nazewnictwo; brak styli formularzy, kolorów
   tekstu jako tokenów, zasad akapitu i polskich zasad łamania w dokumentacji.
