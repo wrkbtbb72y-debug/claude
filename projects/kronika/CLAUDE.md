@@ -65,10 +65,15 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   styli tekstowych w Figmie**. Każda zmiana stylu tekstowego w Figmie (rozmiar, grubość, interlinia, odstęp liter, nowy
   lub usunięty styl) → odpowiednia zmiana w tabeli. **Przed każdą zmianą w tabeli zapytaj użytkownika** (powiedz, co i
   w którym wierszu chcesz zmienić). Tabelę zmieniaj w oryginale (to wyjątek od pracy na kopii).
-  2026-12-01: **3 propozycje nowego wyglądu tabeli** (prośba użytkownika; na „- Typography” w oryginale, na prawo od
-  tabeli, zbudowane od nowa z danych tabeli - sama tabela bez zmian): A „czysta z separatorami” `10576:1142`,
-  B „kompaktowa zebra” `10577:1137`, C „grupy jako karty” `10577:1934`. Czeka na wybór użytkownika; po wyborze
-  przebudować tabelę `10479:95423` i usunąć pozostałe propozycje.
+  2026-12-01: **tabela przebudowana w stylu „B - kompaktowa zebra”** (wybór użytkownika z 3 propozycji; propozycje
+  usunięte). W komponencie `10479:95423`: nagłówek „Tabela fontów” `7192:86332` + nowa ramka **„Tabela”** `10579:596`
+  (auto layout): ciemny nagłówek kolumn #1E2340 (Token 300, Zastosowanie 380, Grubość 96, Interlinia 96, DL/DS/T/M po 96
+  z zakresem szerokości, Podgląd 800), wiersze grup #3A3F4B (Nagłówki, Tekst, Tabele i etykiety, Uppercase, Przyciski),
+  wiersze na przemian #FFFFFF / #F7F8FA, pionowe linie #E3E6EC przed Grubością, DL i Podglądem. Rozmiary zawsze liczbami:
+  pogrubione #1A1A1A = ustawione, szare #B0B5BF 400 = odziedziczone; LS jako znacznik przy nazwie; podgląd ma przypisany
+  styl Figmy; na dole legenda. Teksty opisów i podglądów jak w starej tabeli. Stara tabela (z ukrytymi wierszami
+  „Zlikwidowany”) zostaje **ukryta** w komponencie jako „Poprzednia wersja tabeli (ukryta)” `7192:86335`.
+  **Nowe / zmienione wiersze** dodawać, klonując wiersz z tej samej grupy w ramce „Tabela”.
   2026-12-01: letter spacing w tabeli jako szary znacznik „Letter spacing −0.02em” (tło #EEF1F6, promień 4, 14 px)
   w wierszu nazwy tokenu, zamiast różowych prostokątów (prośba użytkownika; H1, Body 6 Footer, 3× Uppercase).
   2026-12-01: usunięty wiersz „Metric” (`7198:1523`, styl usunięty); usunięta kolumna „#” (prośba użytkownika;
