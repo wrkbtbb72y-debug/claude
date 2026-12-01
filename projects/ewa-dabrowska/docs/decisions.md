@@ -59,6 +59,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   wybrał z 3 propozycji **zestaw B - ciepłe szarości z materiałów prac**: słoma #D3CDC2, porost #C9CDC3, glina #D2C9C3 (nowe
   tokeny Card Straw / Lichen / Clay; dopisane też do skilla ewa-brand). Kreski faktów Night 20%, bo Line znikał na tle Line.
   Do decyzji: etykiety faktów (Muted) mają na tych tłach kontrast ok. 2,5 : 1 - propozycja Night 60%.
+- Ten sam dzień, później (prośba Piotra): animacja kreski **odwrócona** - na początku cała, przy scrollu znika od lewej do
+  prawej (punkt odniesienia prawa krawędź, skala 1 → 0, ten sam odcinek scrolla).
 - Ten sam dzień (prośba Piotra): kreska pojawia się stopniowo od lewej do prawej podczas scrolla (Scroll Transform,
   skala 0 → 1 od wejścia sekcji na ekran do wejścia kart, ok. 300 px scrolla). 🟡 do sprawdzenia w Preview - wcześniej
   „onScrollTarget” w sekcji lokalizacji przeskakiwał zamiast płynąć; kreska Gallery z tym samym ustawieniem działa.
