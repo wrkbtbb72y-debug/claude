@@ -74,6 +74,14 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   styl Figmy; na dole legenda. Teksty opisów i podglądów jak w starej tabeli. Stara tabela (z ukrytymi wierszami
   „Zlikwidowany”) zostaje **ukryta** w komponencie jako „Poprzednia wersja tabeli (ukryta)” `7192:86335`.
   **Nowe / zmienione wiersze** dodawać, klonując wiersz z tej samej grupy w ramce „Tabela”.
+  2026-12-01 (audyt typografii, punkty 5-7 zatwierdzone): w tabeli długie myślniki → „-”, „08:15-16:15” → „08:15–16:15”,
+  „charles ross - 1994” / „Charles Ross - 1994” → „Charles Ross, 1994”; preset Framera „Body 3 - typowy 16\15” →
+  „Body 3 - typowy 16/15”; etykiety kategorii na kartach („Badge”) na Tablecie i Mobile z powrotem **13 px** (usunięte
+  ręczne 12 px - Framer: nadpisania w Nasze Zasoby; Figma kopia: instancje „Category label” zresetowane).
+  **Otwarte z audytu (do decyzji):** granica breakpointów tekstu 768 px vs strony Framera 810 px; interlinie nagłówków
+  (H1 1.4, H2 1.2, H3 1.4, H4 1.3); Body 1 22 px > H4 20 px; interlinia 1 w Badge/Uppercase/Pagination; za dużo
+  grubości (300-600 co 50); nieregularna skala rozmiarów; zdublowane style; nazewnictwo; brak styli formularzy, kolorów
+  tekstu jako tokenów, zasad akapitu i polskich zasad łamania w dokumentacji.
   2026-12-01: letter spacing w tabeli jako szary znacznik „Letter spacing −0.02em” (tło #EEF1F6, promień 4, 14 px)
   w wierszu nazwy tokenu, zamiast różowych prostokątów (prośba użytkownika; H1, Body 6 Footer, 3× Uppercase).
   2026-12-01: usunięty wiersz „Metric” (`7198:1523`, styl usunięty); usunięta kolumna „#” (prośba użytkownika;
