@@ -154,7 +154,10 @@ nagłówek **view-switch-bar** `ctJt45Zkj` - **sticky** (Paper, z-index 3; Piotr
 od 2026-12-01 **wygląda jak pasek „MY JOURNEY” z Home** (`euq1Rn0pR`), w jasnej wersji: **Content-wrapper** `Tjhotn2YM`
 (poziomy, space-between, wys. 68) = napis `dKDr2rrDx` „IN SITU” (preset **Heading 3**, Night, h2) + ikona `alMSlMBP0`
 (30 × 30, ta sama ścieżka z flagą, przekolorowana na Night: `RBuj2QD4DMs5fCe0b482oTdlOJI.svg`, aria-hidden) → kreska
-`lCdx85ZNZ` (na Desktop Large była ręcznie ukryta - włączona, bo jest częścią wzoru). Dawny przełącznik `VdLYKOnJj` usunięty;
+`lCdx85ZNZ` (na Desktop Large była ręcznie ukryta - włączona, bo jest częścią wzoru). Kreska **rośnie od lewej przy scrollu**:
+Scroll Transform „onScrollTarget”, viewport **end**, punkt odniesienia 0% / 50%, skala 0 → 0 do `locations` (sekcja
+wchodzi od dołu ekranu) → 1, gdy stos kart **in-situ-stack** (elementId `in-situ-cards`, scroll target) dojdzie do
+dołu ekranu; tween 0,3 s [0.22, 1, 0.36, 1] jak w kresce Gallery. Dawny przełącznik `VdLYKOnJj` usunięty;
 kreska `lCdx85ZNZ` bez Scroll Transform (efekt zwijania skopiowany z paska Gallery chował ją do zera - usunięty); **in-situ-stack (sticky cards)** `fUkEsZbKM` (stack pionowy, wyśrodkowany, gap 120, **bez paddingu**, max 1400);
 odstęp nagłówek → stos w `locations` = **200 px** (karta 1 wyraźnie podjeżdża do kreski). Karta 4 siedzi w ramce
 **card 4 wrapper** `J1cU3rqfj` (z-index 2) razem z pustym **pause spacer** `CG3Tub1F0` (160 px): karta 4 stoi ok. 160 px
