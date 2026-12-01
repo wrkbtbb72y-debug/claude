@@ -7,7 +7,25 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 - **Framer:** https://framer.com/projects/Kronika--0h5pA6cwUCiyjVB0qFni-1oD05
   (project ID `0h5pA6cwUCiyjVB0qFni`)
-- **Figma (projekt graficzny):** https://www.figma.com/design/XvZvAuEpnnShbbxSqZoseo/KRONIKA
+- **Figma - praca na KOPII ROBOCZEJ (stała zasada użytkownika, 2026-12-01):** inni użytkownicy pliku
+  KRONIKA widzą, gdy Claude w nim pracuje, a użytkownik tego nie chce. Plan Figmy (Starter/Pro) nie ma branchy.
+  Dlatego:
+  - **Wszystkie edycje Claude robi w kopii roboczej** w prywatnych Draftach użytkownika:
+    _TODO - link do kopii (użytkownik ją tworzy, 2026-12-01)_. Dopóki linku nie ma, **nie edytuj Figmy** - zapytaj
+    o link. Oryginał (link niżej) tylko czytamy (np. do sprawdzenia przeniesień).
+  - Wyjątek tylko na wyraźną prośbę użytkownika w danej sesji (np. krótka zmiana komponentu na „Buttons”
+    w oryginale, gdy przeniesienie komponentów z kopii psuje powiązania instancji).
+  - **Każda zmiana w kopii → wpis w `docs/przeniesienia.md`** (data, opis, gdzie w kopii, dokąd w oryginale,
+    status) i znacznik w kopii: zmienione ramki w sekcji „🟡 DO PRZENIESIENIA” (po przeniesieniu sekcję usuwamy).
+  - **Na początku każdej sesji o Kronice** pokaż użytkownikowi listę pozycji „do przeniesienia”. Gdy użytkownik
+    powie „przeniesione” (albo sprawdzisz odczytem oryginału, że jest), odhacz pozycję.
+  - **Nową kopię robimy tylko, gdy lista jest pusta** (oryginał zmieniają inni, kopia się starzeje). Po
+    zrobieniu nowej kopii podmień link wyżej i ID węzłów (kopia ma te same ID co oryginał w chwili duplikacji;
+    różnice zapisuj w `docs/przeniesienia.md`).
+  - Do sprawdzenia przy pierwszym przeniesieniu: czy wklejone do oryginału instancje zostają podpięte pod
+    komponenty z kopii zamiast z oryginalnej strony „Buttons” (wynik zapisz tutaj).
+  - ID węzłów w notatkach niżej dotyczą oryginału (i kopii w chwili duplikacji).
+- **Figma (projekt graficzny, ORYGINAŁ - tylko odczyt):** https://www.figma.com/design/XvZvAuEpnnShbbxSqZoseo/KRONIKA
   — komponenty robocze na stronie „- KOMPONENTY - nowe (robocze)”, przyciski na stronie „BUTTONS”.
 - **Figma (makiety):** https://www.figma.com/design/XvZvAuEpnnShbbxSqZoseo/KRONIKA — strona
   „1. Główna 2.0”, ramka `8867:13877` z 4 makietami Home: 1440 `7373:100781`, Desktop Primary
