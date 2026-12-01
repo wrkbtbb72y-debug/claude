@@ -186,13 +186,13 @@ wcześniej 106 px z paddingiem 35), Content-wrapper 59 px, kreska absolute pod p
 od 2026-12-01 **wygląda jak pasek „MY JOURNEY” z Home** (`euq1Rn0pR`), w jasnej wersji: **Content-wrapper** `Tjhotn2YM`
 (poziomy, space-between) = napis `dKDr2rrDx` „IN SITU” (preset **Heading 3**, Night, h2) + ikona `alMSlMBP0`
 (30 × 30, ta sama ścieżka z flagą, przekolorowana na Night: `RBuj2QD4DMs5fCe0b482oTdlOJI.svg`, aria-hidden) → kreska
-`lCdx85ZNZ` (na Desktop Large była ręcznie ukryta - włączona, bo jest częścią wzoru). Kreska **znika od lewej do prawej przy scrollu, dopiero po dojechaniu karty 1** (od 2026-12-01): Scroll Transform
-„onScrollTarget”, viewport **start** (góra ekranu), punkt odniesienia **100%** / 50%, skala 1 → 1 do znacznika
-`DYeZytFwM` (elementId `in-situ-line-start`, absolute w ramce **sticky scope** `ArwMxZLqo`, top **87 px** = 59 pasek +
-120 gap − 92 sticky top karty 1, więc dochodzi do góry ekranu dokładnie, gdy karta 1 się przykleja) → **0** przy znaczniku
-`OvSqe4sL1` (`in-situ-line-end`, top 387 px, +300 px scrolla); tween **0,6 s** [0.22, 1, 0.36, 1].
-Znaczniki były najpierw w stosie z ujemnym top (−92) - kreska znikała skokiem; dodatnie położenie w ramce scope.
-Po zmianie paska, gapu lub sticky top karty 1 przeliczyć top znaczników.
+`lCdx85ZNZ` (na Desktop Large była ręcznie ukryta - włączona, bo jest częścią wzoru). Kreska **znika od lewej do prawej przy scrollu, od przyklejenia karty 1 do przyklejenia karty 2** (od 2026-12-01):
+Scroll Transform „onScrollTarget”, viewport **start**, punkt odniesienia **100%** / 50%, **6 kroków** po 1/6 skali przy
+znacznikach (absolute w ramce scope `ArwMxZLqo`, co 85 px): `DYeZytFwM` 87 px (skala 1; = 59 pasek + 120 gap − 92 sticky
+top karty 1) → `nMKGwwTJa` 172 (0,83) → `OdLGVpGKS` 257 (0,67) → `Aq3ahgfQR` 342 (0,5) → `CGqHm_5Dp` 427 (0,33) →
+`fXeJ4OjRR` 512 (0,17) → `OvSqe4sL1` 597 (0; ok. moment przyklejenia karty 2). Tween 0,6 s [0.25, 0.1, 0.25, 1].
+⚠ W tym projekcie „onScrollTarget” przeskakuje między stanami zamiast płynąć ze scrollem - stąd wiele małych kroków
+(jeden krok 1 → 0 dawał nagłe zniknięcie, zgłoszone dwa razy). Po zmianie paska, gapu lub sticky top kart przeliczyć znaczniki.
 kreska `lCdx85ZNZ` bez Scroll Transform (efekt zwijania skopiowany z paska Gallery chował ją do zera - usunięty); **in-situ-stack (sticky cards)** `fUkEsZbKM` (stack pionowy, wyśrodkowany, gap 120, **bez paddingu**, max 1400);
 odstęp nagłówek → stos w `locations` = **200 px** (karta 1 wyraźnie podjeżdża do kreski). Karta 4 siedzi w ramce
 **card 4 wrapper** `J1cU3rqfj` (z-index 2) razem z pustym **pause spacer** `CG3Tub1F0` (160 px): karta 4 stoi ok. 160 px

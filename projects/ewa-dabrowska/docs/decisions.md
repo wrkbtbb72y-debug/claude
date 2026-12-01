@@ -66,6 +66,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   (start = moment przyklejenia karty 1, koniec +300 px scrolla, przed wjazdem karty 2), viewport start.
   Poprawka (Piotr: znikała nagle): znaczniki przeniesione do ramki scope z dodatnim top (87 / 387 px; wcześniej top −92 w stosie,
   prawdopodobna przyczyna skoku), wygładzenie 0,3 → 0,6 s. 🟡 do sprawdzenia w Preview.
+  Druga poprawka (Piotr: nadal nagle): „onScrollTarget” przeskakuje między stanami, więc znikanie rozbite na **6 kroków**
+  (znaczniki co 85 px, od przyklejenia karty 1 do przyklejenia karty 2, ok. 510 px), wygładzenie 0,6 s łączy kroki.
 - Ten sam dzień, później (prośba Piotra): animacja kreski **odwrócona** - na początku cała, przy scrollu znika od lewej do
   prawej (punkt odniesienia prawa krawędź, skala 1 → 0, ten sam odcinek scrolla).
 - Ten sam dzień (prośba Piotra): kreska pojawia się stopniowo od lewej do prawej podczas scrolla (Scroll Transform,
