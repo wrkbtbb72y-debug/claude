@@ -287,6 +287,7 @@ Breakpointy: Desktop `dh24mHek9` (1200, primary, tło Ink, overflow clip) · Tab
 - Plik kodu: `ArtworkMorph404.tsx` - rysunki (`DRAWINGS`) i podpisy (`CAPTIONS`) są w kodzie. Kontrolki: Color, Muted,
   Line, Hold (s), Morph (s), Frames/s, Wobble, Line boil, Random, Hover pause. Na canvasie widać statyczny pierwszy
   rysunek - animacja działa tylko w podglądzie / na stronie.
+  Sterowanie: kliknięcie rysunku (następna), strzałki przy liczniku, klawisze ← →.
   Do 2026-12-01 było tu zdjęcie na 100vh (asset `upB90nOTMYwzTQaqelwSzyhyfzc.jpg`) - usunięte na prośbę Piotra.
 - **navi - bez kreski** `kOddSwree` - instancja `navi-top` (absolute, góra, 100%, z-index 10, wariant menu-closed,
   kolory domyślne jak na Home), **Line opacity = 0**; Navi-main-padding 56 / 20 / 12 (Desktop / Tablet / Phone).
