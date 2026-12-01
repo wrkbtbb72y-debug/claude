@@ -68,6 +68,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   przez Claude (do sprawdzenia przez użytkownika); pod nazwą stylu nic nie dopisujemy (decyzja użytkownika).
   2026-12-01: styl Figmy **„Pagination Bold” 600 → 550** (oryginał i kopia) + wiersz w tabeli. We Framerze preset
   „Pagination Bold” (`e8mFWkna3`) też 550 (zmienił użytkownik).
+  2026-12-01: **porównanie styli Figma ↔ Framer** i decyzje użytkownika: „Button Active” **500 wszędzie** (Figma oryginał
+  i kopia 550 → 500, tabela 500; Framer już 500); „Table Bold” interlinia **1.4 wszędzie** (Framer `UO7WQte4E` 150 % →
+  140 %; Figma i tabela już 1.4); preset Framera „Bredcrumbs” → **„Breadcrumbs”** (`FGfuPgB_w`); preset Framera
+  **„Nagłówki podkreślone”** (`bvuaUfzng`) zostaje **tylko we Framerze** (bez odpowiednika w Figmie i w tabeli).
+  Pozostałe style zgodne.
 - **Przyciski w Figmie — zasada (użytkownik, 2026-11-16):** strona „BUTTONS” to oficjalny
   zbiór wszystkich przycisków serwisu. **Każdy nowy przycisk** powstały podczas pracy: jego
   **komponent główny (wzorzec)** umieść w tabeli **„Nowe przyciski”** (`8988:324`, w ramce
