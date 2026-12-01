@@ -5,6 +5,21 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-01 · `/prace`: przetasowanie prac w kolumnach, żeby dolne krawędzie zrównały się na końcu scrolla - 🟡 do oceny w Preview
+- Prośba Piotra: pod koniec listy dolne krawędzie 4 kolumn mają wypaść w jednej linii, bez zmiany stanu początkowego
+  i (najlepiej) bez zmiany prędkości paralaksy.
+- Mechanizm: paralaksa przesuwa kolumnę w dół o (100 − prędkość)% przewiniętej drogi, więc przy 88 / 92 / 96 / 100
+  i ok. 2300 px scrolla (Desktop) kolumny zjeżdżają o ok. 276 / 184 / 92 / 0 px. Każda kolumna musi być o ok. 4%
+  drogi scrolla (ok. 90 px na Desktop) dłuższa od kolumny po lewej. Było odwrotnie: kolumna 4 najkrótsza, 3 najdłuższa
+  - rozrzut dolnych krawędzi ok. 450 px (Desktop) / 620 px (Desktop Large), wg modelu zgodnego ze screenem Piotra.
+- Zmiana (pole **Works column**, wariant 1 z 4 propozycji): Rekonstrukcja drzewa 3 → **1**, Wirowanie 1 → **3**,
+  Ślad 3 → **4**. Pierwsze dwa rzędy i prędkości bez zmian. Szacowany rozrzut: ok. 100 px (Desktop) / 130 px (Desktop Large).
+- Gdyby było za mało: prędkości 89 / 93 / 95 / 100 albo lekkie przycięcie ostatniego zdjęcia w kolumnie.
+  Idealne zrównanie jest możliwe tylko dla jednej wysokości okna (zależy od długości scrolla) - zostaje ±30-60 px.
+- Zasada na przyszłość: kolumna 4 ma mieć najwięcej wysokich zdjęć, kolumna 1 najwięcej poziomych. Pionowe zamiast
+  poziomego = ok. +130-160 px (Desktop), praca więcej = ok. +260 / +390 px, 1 pkt prędkości = ok. 23 px.
+- Cofnięcie: przywrócić poprzednie kolumny tych 3 prac (3 / 1 / 3) albo historia wersji Framera.
+
 ### 2026-12-01 · Podpis „Ewa Dabrowska” v2.2 - większe małe litery + 4 alternatywy - ✅
 - **Problem (Piotr):** w pasku podpis wygląda dobrze, ale małe litery są nieproporcjonalne (ok. 3 z 15 jednostek
   wysokości, czyli 20% wysokości wielkich liter) i przy stroke 0,5 (ok. 0,8 px w pasku) za słabo widoczne.
