@@ -150,6 +150,11 @@ znacznikami. ⚠ Do potwierdzenia w Preview, czy ruch jest rzeczywiście płynny
 
 **Kafelki IN SITU (2026-12-01, wieczór - obecny stan):** stary rząd `jP7D6wUMo` (opis niżej, historyczny) **usunięty**.
 W **locations** `zkj25_yK3` (overflow zmieniony z clip na **visible**, żeby sticky działało) pod nagłówkiem nowa ramka
+**Od 2026-12-01: pasek i stos są w ramce in-situ sticky scope** `ArwMxZLqo` (stała wys. **2518 px**, gap 120, overflow visible),
+a pod nią w `locations` pusty **tail spacer** `GpP_Qlrwr` (**549 px**). Ramka kończy się 669 px przed końcem stosu, więc pasek
+odkleja się dokładnie wtedy, gdy rusza ściśnięty stos (karta 1 odkleja się przy dole stosu = 92 + 636 = 728 px; 728 − 59 = 669),
+i karty odjeżdżają razem z paskiem. Wzór: wys. ramki = 59 + gap + wys. stosu (3008) − 669; spacer = 669 − gap `locations` (120 na DL).
+**Po zmianie wysokości kart, sticky top karty 1, gapów lub paska - przeliczyć obie wartości.**
 nagłówek **view-switch-bar** `ctJt45Zkj` - **sticky** top 0 (Paper, z-index 3), **wys. 59 px jak pasek na Home** (od 2026-12-01;
 wcześniej 106 px z paddingiem 35), Content-wrapper 59 px, kreska absolute pod paskiem (bottom −3, jak `UzlQu0ycc` na Home) -
 od 2026-12-01 **wygląda jak pasek „MY JOURNEY” z Home** (`euq1Rn0pR`), w jasnej wersji: **Content-wrapper** `Tjhotn2YM`
