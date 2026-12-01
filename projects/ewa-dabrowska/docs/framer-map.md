@@ -156,6 +156,9 @@ i dał mapie 2fr - zamienione na siatkę, bo stack z 2fr przesuwał tekst o 20 p
   Hover `xImNUljqj`: map image **scale 1** (oddalenie - widać większy obszar mapy), tween 0,6 s [0.22, 1, 0.36, 1].
   Dawne rozszerzanie na 2 kolumny wycofane: mapa ma już 2 kolumny, dalsze poszerzenie zakryłoby tekst.
   Grafika: `location-herd-map-mono@2x.jpg` (3000 × 1874; papier #F4F4F3, tusz Night - paleta strony), skrypt `tools/map-engrave.py`.
+- **Układ od 2026-12-01 (prośba Piotra): mapa na środku.** Kolejność w siatce: tekst `Yx8DBBHl1` (kolumna 1, wyrównany
+  **do prawej**, w stronę mapy) → mapa `CrzTyzEu9` „location map” (kolumny 2-3) → tekst `UQJXjLThp` (kolumna 4, do lewej).
+  Wjazd: lewy tekst 0 s, prawy 0,1 s, mapa 0,35 s (reszta parametrów jak niżej).
 - **Wjazd mapy (wersja prosta, 2026-12-01):** Scroll Transform usunięty (z „onScroll” mapa w ogóle się nie pokazywała w Preview).
   Teraz tylko **Appear „In View”** (próg 0,2, bez powtórki): tekst `Yx8DBBHl1` y 24 → 0, 1,1 s, bez opóźnienia;
   `UQJXjLThp` y 24, opóźnienie 0,12 s; **mapa** `CrzTyzEu9` y **56** → 0 + opacity, **1,2 s, opóźnienie 0,35 s** - wjeżdża
