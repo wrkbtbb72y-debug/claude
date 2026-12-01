@@ -5,12 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-01 · Ikony kreskowe prac z listy IN SITU (Herd, Kłos, Pełzacze) - 🟡 do akceptacji
-- Prośba Piotra: grafiki do pozostałych prac w stylu ikony „Słonecznego Stwora” (ikona paska „Explore projects” na Home, `KctcvVuYe`).
-- Pliki w `content/ikony/` (SVG, tusz #1f1f1f, zaokrąglone końce, falki i kreski z opacity jak w oryginale) + `podglad.png`.
-- Herd = dzik z falkami (skręcane gałęzie) i szczeciną; Kłos = kłos zboża z ości (rysowany z tytułu - zdjęć pracy nie oglądałem);
-  Pełzacze = trzy pełzające formy z patyków na stoku, w tle pasmo Babiej Góry (wg opisu z portfolio).
-- Jeszcze nie we Framerze - do wstawienia po akceptacji (np. w karty IN SITU).
+### 2026-12-01 · Ikony kreskowe dla wszystkich prac z listy CMS na `/prace` - 🟡 do akceptacji
+- Prośba Piotra: grafika w stylu ikony „Słonecznego Stwora” (ikona paska „Explore projects” na Home, `KctcvVuYe`)
+  dla każdej pracy pokazywanej na liście CMS strony Prace (filtr „Show on Works” = 22 prace).
+- Pliki: `content/ikony/<slug>.svg` (tusz #1f1f1f, zaokrąglone końce, kontur 1,89, detale i falki z opacity jak w oryginale)
+  + `podglad.png` (wszystkie 22). Rysowane na podstawie okładek z CMS (sylwetka pracy, bez tła zdjęcia).
+- Kłos poprawiony: to wysokie wrzeciono z wikliny na tyczce (wg okładki), a nie kłos zboża jak w pierwszej wersji.
+- Prace ukryte na `/prace` (Panna z kokiem, Płaskorzeźba, Głowa olmecka, Głowy i popiersia, Micro voyagers) - bez ikon.
+- Jeszcze nie we Framerze - do wstawienia po akceptacji (np. jako pole CMS „Icon”).
 
 ### 2026-12-01 · `/prace`: pasek „IN SITU” w stylu paska „MY JOURNEY” z Home - ✅
 - Prośba Piotra: nagłówek sekcji kart ma wyglądać jak pasek „MY JOURNEY”. Wybory Piotra: **jasna, odwrócona wersja**
