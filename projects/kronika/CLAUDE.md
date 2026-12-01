@@ -58,7 +58,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   styli tekstowych w Figmie**. Każda zmiana stylu tekstowego w Figmie (rozmiar, grubość, interlinia, odstęp liter, nowy
   lub usunięty styl) → odpowiednia zmiana w tabeli. **Przed każdą zmianą w tabeli zapytaj użytkownika** (powiedz, co i
   w którym wierszu chcesz zmienić). Tabelę zmieniaj w oryginale (to wyjątek od pracy na kopii).
-  2026-12-01: usunięty wiersz „Metric” (`7198:1523`, styl usunięty). Porównanie tabeli ze stylami Figmy (2026-12-01) -
+  2026-12-01: usunięty wiersz „Metric” (`7198:1523`, styl usunięty); usunięta kolumna „#” (prośba użytkownika;
+  komórki przesunięte w lewo, tabela węższa o 90 px - 3367 px). Porównanie tabeli ze stylami Figmy (2026-12-01) -
   różnice: H1 (interlinia 1.4) i Body 1 (grubość 300) - tabelę poprawił użytkownik; zdublowany styl „Body 6 Footer”
   poza grupami usunięty w oryginale i w kopii (nie miał użyć). Do decyzji: w tabeli brak styli Button, Button Thin,
   Button Active, Pagination Bold, Pagination Thin, Links, Breadcrumbs (4 breakpointy).
