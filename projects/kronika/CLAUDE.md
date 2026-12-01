@@ -52,6 +52,13 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   i „Category label” (te zostały na swoich miejscach). Wcześniej podane pozycje x/y tych
   komponentów są nieaktualne. Stara wersja przełącznika widoku („– kwadraty (poprzednia
   wersja)” `8951:7085`) nie jest używana i została obok makiety kart.
+- **Figma - archiwum (2026-12-01):** https://www.figma.com/design/hlUex4ZQTC5EI87Kqw3L4L/KRONIKA-Archiwum - tylko
+  14 nieaktualnych stron (od „👇 NIEAKTUALNE👇” do „6. Pomoc - TBC”, w tym „NAWIGACJA II 2”, „4. Zasoby/Kolekcje 2”,
+  „3. Zasoby/Obiekty - OLD” i strony „❌ 🚫 …”), ID węzłów jak w oryginale. W oryginale te strony **usunięte**. Przed
+  usunięciem wzorce komponentów używane na aktualnych stronach przeniesione na „- KOMPONENTY - nowe (robocze)” (po prawej
+  od dotychczasowej zawartości): **„Category label”** `8675:4398`, **„Badge / Status”** `4927:6298`, „Frame”
+  `4963:102306`, „Navi FAQ” `2329:64` - instancje bez zmian. W archiwum instancje komponentów z usuniętych tam stron
+  wyświetlają się normalnie, ale nie mają wzorców.
 - **Tabela styli tekstowych (stała zasada użytkownika, 2026-12-01):** komponent „Tabela fontów — tokeny KRONIKA2”
   `10479:95423` na stronie „- Typography” (oryginał: https://www.figma.com/design/XvZvAuEpnnShbbxSqZoseo/KRONIKA?node-id=10479-95423 ;
   w kopii roboczej jej nie ma - tabela jest tylko w oryginale) opisuje style tekstowe Figmy i trafi do programistów - **ma być zawsze zgodna z ustawieniami
