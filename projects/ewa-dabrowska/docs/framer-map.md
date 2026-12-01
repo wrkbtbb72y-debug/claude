@@ -280,8 +280,14 @@ Komponent (bez overlay, bez custom code). Root wariantu = `<nav>`, pionowy stack
 ## Strona 404 `/404` `nmeRmMMOt` (2026-12-01)
 
 Breakpointy: Desktop `dh24mHek9` (1200, primary, tło Ink, overflow clip) · Tablet `AUNa1UIAj` (810) · Phone `RO5gjRpuH` (390).
-- **404-hero (zdjęcie 100vh)** `ixUD3GWNC` - `<main>`, 100% × **100vh**, wypełnienie zdjęciem (asset
-  `upB90nOTMYwzTQaqelwSzyhyfzc.jpg`, kadr środek), role img + aria-label. Strona się nie przewija (treść = wysokość ekranu).
+- **404-main** `ixUD3GWNC` (`<main>`, stack pionowy, 100vh, maxWidth 1600; padding D 136/56/56, T 120/20/40, P 104/12/40,
+  na telefonie wysokość auto) → **404-header** `EHMnd_QIe` (h1 „Page not found” `BYXNOBbQM` preset Hero Eyebrow,
+  podtytuł `mv9uwEbsw` preset Body 2 Instrument) → **ArtworkMorph404** `ETfweo75w` (komponent kodowy, wysokość 1fr;
+  telefon 760 px).
+- Plik kodu: `ArtworkMorph404.tsx` - rysunki (`DRAWINGS`) i podpisy (`CAPTIONS`) są w kodzie. Kontrolki: Color, Muted,
+  Line, Hold (s), Morph (s), Frames/s, Wobble, Line boil, Random, Hover pause. Na canvasie widać statyczny pierwszy
+  rysunek - animacja działa tylko w podglądzie / na stronie.
+  Do 2026-12-01 było tu zdjęcie na 100vh (asset `upB90nOTMYwzTQaqelwSzyhyfzc.jpg`) - usunięte na prośbę Piotra.
 - **navi - bez kreski** `kOddSwree` - instancja `navi-top` (absolute, góra, 100%, z-index 10, wariant menu-closed,
   kolory domyślne jak na Home), **Line opacity = 0**; Navi-main-padding 56 / 20 / 12 (Desktop / Tablet / Phone).
 
