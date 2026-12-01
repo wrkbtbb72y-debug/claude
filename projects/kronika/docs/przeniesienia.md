@@ -36,6 +36,10 @@ pozycja dostaje `[x]`.
       „Section heading”, były #1A1A1A z komponentu). Kopia: ramka `10388:87095`. Oryginał: ta sama ramka - przenosi się
       razem z pierwszym wpisem (zastąpienie całej ramki). „Czytaj więcej” i „zobacz na mapie” już były #173EA3.
 
+- [ ] 2026-12-01 - **Makiety Home, Desktop Small: uporządkowane warstwy kolumn „Kategorie”** (`7399:974`): każda
+      kolumna = ramka (przycinanie) > [ramka zdjęcia (przycinanie, Stretch/Center) > prostokąt ze zdjęciem] + „top bar” >
+      jeden tekst (nazwa = treść); usunięte ukryte stare teksty „Heading 3 …”. Przenosi się z całą ramką `10388:87095`.
+
 ## Przeniesione
 
 _(pusto)_
