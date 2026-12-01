@@ -150,8 +150,11 @@ znacznikami. ⚠ Do potwierdzenia w Preview, czy ruch jest rzeczywiście płynny
 **Kafelki IN SITU (2026-12-01, wieczór - obecny stan):** stary rząd `jP7D6wUMo` (opis niżej, historyczny) **usunięty**.
 W **locations** `zkj25_yK3` (overflow zmieniony z clip na **visible**, żeby sticky działało) pod nagłówkiem nowa ramka
 nagłówek **view-switch-bar** `ctJt45Zkj` („IN SITU” + kreska) też **sticky, top 32 px** (Paper, z-index 3, od 2026-12-01);
-kreska `lCdx85ZNZ` bez Scroll Transform (efekt zwijania skopiowany z paska Gallery chował ją do zera - usunięty); **in-situ-stack (sticky cards)** `fUkEsZbKM` (stack pionowy, wyśrodkowany, gap 120, padding dół 240 px - tyle stos stoi
-złożony, max 1400). Karty = `<article>`, Paper, ramka 1 px Line, padding 56, gap 56, **position sticky**:
+kreska `lCdx85ZNZ` bez Scroll Transform (efekt zwijania skopiowany z paska Gallery chował ją do zera - usunięty); **in-situ-stack (sticky cards)** `fUkEsZbKM` (stack pionowy, wyśrodkowany, gap 120, **bez paddingu**, max 1400);
+odstęp nagłówek → stos w `locations` = **200 px** (karta 1 wyraźnie podjeżdża do kreski). Karta 4 siedzi w ramce
+**card 4 wrapper** `J1cU3rqfj` (z-index 2) razem z pustym **pause spacer** `CG3Tub1F0` (160 px): karta 4 stoi ok. 160 px
+scrolla, potem jedzie w górę i przykrywa karty 1-3, które zwalniają się dopiero ok. 50-120 px później (koniec stosu =
+koniec ramki karty 4). Sticky ogranicza się do treści rodzica - do przedłużania postoju używać pustych ramek, nie paddingu. Karty = `<article>`, Paper, ramka 1 px Line, padding 56, gap 56, **position sticky**:
 - **Herd** `Cny0zu05V` - szer. **88%**, sticky top **136 px**; tytuł `MEv5cWrKM` (Intro Quote, h3), opis `Vto8m_v4A`
   (Body 2 Instrument); mapa `m3W_JQ2cD` (ramka z ryciną Herd, 1fr × 400 px, kadr 53% / 45%, role img + aria-label);
   info `wyWH6oJGO` = lista faktów `F9A3ax7A6` (wiersze: etykieta Caption Muted 96 px + wartość Caption Night, kreska
