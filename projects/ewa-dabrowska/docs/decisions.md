@@ -48,6 +48,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   pusty odstęp pod nią, żeby nie zmienić długości strony. Liczby i wzór w framer-map.md.
 - Ten sam dzień (Piotr: karty nie muszą być tak szerokie i wysokie): szerokości 74 / 76 / 80 / 82%, mapy 280 px,
   padding 44 i gapy 40; wysokości 536 / 504 / 528 / 520 (te same zależności spychania), ramka sticky 2218 px, spacer 449 px.
+- Ten sam dzień: **układ kart pod siatkę listy prac (wariant A z 4 propozycji, wybór Piotra)** - dwa stosy po 2 kolumny:
+  karta 1 kolumny 1-2, karta 2 obok w kolumnach 3-4 (prawy stos zaczyna 350 px niżej), karta 3 na karcie 1, karta 4 na
+  karcie 2. Karty węższe (2 kolumny), równe 580 px, mapa w węższej ramce 240 × 300 i powiększona 1,35×. Szczegóły w framer-map.md.
+  Odrzucone na razie: B (krzyżowo), C (karta 3 na środku), D (karty na 3 kolumny przesunięte o jedną).
 - Ten sam dzień (prośba Piotra): kreska pojawia się stopniowo od lewej do prawej podczas scrolla (Scroll Transform,
   skala 0 → 1 od wejścia sekcji na ekran do wejścia kart, ok. 300 px scrolla). 🟡 do sprawdzenia w Preview - wcześniej
   „onScrollTarget” w sekcji lokalizacji przeskakiwał zamiast płynąć; kreska Gallery z tym samym ustawieniem działa.

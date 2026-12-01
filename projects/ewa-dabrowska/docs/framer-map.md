@@ -150,6 +150,19 @@ znacznikami. ⚠ Do potwierdzenia w Preview, czy ruch jest rzeczywiście płynny
 
 **Kafelki IN SITU (2026-12-01, wieczór - obecny stan):** stary rząd `jP7D6wUMo` (opis niżej, historyczny) **usunięty**.
 W **locations** `zkj25_yK3` (overflow zmieniony z clip na **visible**, żeby sticky działało) pod nagłówkiem nowa ramka
+**Układ kart „wariant A” (2026-12-01, obecny - zastępuje opisy szerokości, przesunięć i wysokości niżej):**
+stos `fUkEsZbKM` jest **poziomy** jak kolumny listy prac (Desktop: max 1400, gap 60; Desktop Large: bez max, gap 40 - tak samo
+jak `AxDnxynVv`) i ma dwa **stosy** po 2 kolumny siatki:
+- **pile left** `rpNrslAqA` (kolumny 1-2, gap 120): karta 1 Herd → karta 3 Kłos → tail `nTXi39qWl` (390 px);
+- **pile right** `YNaa8I6N9` (kolumny 3-4, gap 0): offset `BoO6rh5Ji` (**350 px** - prawy stos zaczyna niżej) → karta 2
+  Słoneczny Stwór → odstęp `PmOAPcTa7` (120) → karta 4 Pełzacze → pauza `CG3Tub1F0` (160). Ramka karty 4 `J1cU3rqfj` usunięta.
+Karty: szer. 100% stosu, bez translateX, **wys. 580 px wszystkie**, sticky top **92 / 124 / 156 / 188**; wnętrze: tytuł i opis pod
+sobą (gap 16), niżej mapa **240 × 300** (ramka clip + dziecko z ryciną, **scale 1,35**, punkt 53% / 45%) obok faktów (etykieta 80 px).
+Wjazd co ok. 318 px scrolla: 1 → 2 (obok) → 3 (na 1) → 4 (na 2). Koniec: pauza karty 4, potem odklejają się 4 → 3 → 2 → 1
+co 32 px (każda wjeżdża na kartę pod sobą w swoim stosie), pasek odjeżdża z kartą 1. Oba stosy muszą mieć równą wysokość
+(1790 px = 350 + 580 + 120 + 580 + 160; lewy tail = 350 + 160 − 120). Ramka sticky scope **1356 px**, tail spacer **493 px**
+(wzór jak niżej: przewieszenie = 92 + 580 − 59 = 613).
+
 **Od 2026-12-01: pasek i stos są w ramce in-situ sticky scope** `ArwMxZLqo` (stała wys. **2218 px**, gap 120, overflow visible),
 a pod nią w `locations` pusty **tail spacer** `GpP_Qlrwr` (**449 px**). Ramka kończy się 569 px przed końcem stosu, więc pasek
 odkleja się dokładnie wtedy, gdy rusza ściśnięty stos (karta 1 odkleja się przy dole stosu = 92 + 536 = 628 px; 628 − 59 = 569),
