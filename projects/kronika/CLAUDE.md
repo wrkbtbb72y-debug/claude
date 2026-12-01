@@ -82,6 +82,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   H1 - Nagłówek stron, H3 - Wypoczynek, H4 - Nagłówki we wszystkich 4 grupach (H2 już 1.2); Framer presety „Nagłówek
   stron”, „Wypoczynek”, „Nagłówki”, „Nagłówki podkreślone” (wszystkie sloty breakpointów). Tabela styli zaktualizowana
   (wiersze H1, H3, H4: interlinia 1.2).
+  2026-12-01: **styl Body 4 Thin 2 usunięty, zastąpiony Body 4 Thin** (decyzja użytkownika; różnica była tylko 14 px na
+  Tablecie i Mobile - teraz 15 px). Figma oryginał: 32 teksty przepięte na „Wszystkie breakpointy/Body 4 Thin”, 4 style
+  usunięte; kopia: 1 tekst, style usunięte. Framer: 38 węzłów (z wariantami) przepiętych na preset „Body 4 Thin”
+  (`HxlIJh1ij`), preset `nVkmt_N4u` usunięty (m.in. stopka „Czynna w dni robocze…” - na Mobile teraz 3 linie, Moje konto,
+  Pomoc). Tabela: wiersz usunięty, zastosowania dopisane w wierszu Body 4 Thin.
   **Otwarte z audytu (do decyzji):** granica breakpointów tekstu 768 px vs strony Framera 810 px; Body 1 22 px > H4 20 px; interlinia 1 w Badge/Uppercase/Pagination; za dużo
   grubości (300-600 co 50); nieregularna skala rozmiarów; zdublowane style; nazewnictwo; brak styli formularzy, kolorów
   tekstu jako tokenów, zasad akapitu i polskich zasad łamania w dokumentacji.
