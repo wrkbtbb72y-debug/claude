@@ -11,6 +11,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Teraz:** standardowe przenikanie. Podpis bieżącej pracy (`content` `R11PtPCV8`) ma Appear on mount: opacity 0 → 1.
   Nad nim nakładka **404-caption (previous, fades out)** `G2QGDxOlO` (lista CMS, filtr Key = **Leaving work**) z podpisem
   poprzedniej pracy: opacity 1 → 0. Oba: tween 0,7 s, krzywa [0.4, 0, 0.2, 1], bez przesuwania.
+  Aktualizacja (prośba Piotra): pojawianie się podpisu wydłużone do 1,1 s. Nakładkę z poprzednim podpisem Piotr usunął ręcznie
+  we Framerze - zostaje samo płynne pojawianie się nowego podpisu (zmienna Leaving work jest nadal ustawiana, ale nieużywana).
 - Kliknięcia w pasku i zdarzenia rysunku (Next / Previous) od razu: Leaving work ← Key bieżącej pracy, Current work ← Key sąsiedniej.
 - Komponent rysunku wrócił do prostej wersji (zdarzenia Next / Previous, postój 4 s).
 
