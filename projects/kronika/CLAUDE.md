@@ -1487,6 +1487,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - 2026-12-01 - **Figma „Buttons”, sekcja „Linki”** (`10193:29998` w „Sekcja – Przyciski secondary”): „Zobacz na mapie”
   dostał po prawej ikonę **lucide/external-link** (instancja `1:71`, 16×16, obrys #173EA3 1,25 px, odstęp 6 px) - obie
   w nowej ramce auto layout „Link / Show on map” `10538:2869` (prośba użytkownika, wzór ze zrzutu). Tylko w oryginale.
+  **Ta sama ikona w stopce** przy „zobacz na mapie”: Figma (oryginał) - komponent „Footer desktop” `3380:47610`, 4 warianty,
+  ramki „Link / Show on map” (`10539:4254` / `4257` / `4260` / `4263`), ikona 16 px w kolorze linku #0052A5, obrys 1,25,
+  odstęp 6. Framer - komponent „Footer desktop”: ramka „Link / Show on map row” `dPdlH7OyT` (poziomo, odstęp 6, środek)
+  z tekstem `LXUfex6XQ` (szerokość auto) i ikoną Lucide „External Link” `H06k6xY6p` (16 px, #0052A5, grubość 1,25);
+  zestaw ikon „Lucide” `Y7SpbVH16cWqMhj75z1M` zainstalowany w projekcie. Zrzuty 4 wariantów sprawdzone.
 
 - 2026-11-30 - **Framer, Home, Mobile: równe kafelki „Instytucje Partnerskie”** (sekcja `U1Fxkv3fn`, siatka
   „Institutions” `pmIjgKUxG`, 2 kolumny, odstęp 12; prośba użytkownika - kafelki miały różne rozmiary). Tylko nadpisania
