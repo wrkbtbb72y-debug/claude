@@ -5,6 +5,19 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-01 · Strona 404: animacja tekstów podpisu przy zmianie pracy (natywnie) - ✅
+- Prośba Piotra: stare teksty chowają się do góry w swojej ramce, nowe wysuwają się od dołu z tej samej ramki; ruch spokojny,
+  bez spring, tylko natywne funkcje Framera.
+- **Wejście:** każdy tekst (tytuł, oryginał, opis, wartości Year / Material / Place) siedzi w ramce-masce (overflow clip) i ma
+  Appear „on mount”: z dołu o wysokość linii (64 / 28 / 30 / 22 px) + przenikanie, tween 0,9 s, krzywa [0.16, 1, 0.3, 1]
+  (łagodne wyhamowanie), opóźnienia 0,30-0,66 s co ok. 0,07 s (najpierw tytuł, potem kolejne wiersze).
+- **Wyjście:** druga zmienna strony **Leaving work** + nakładka `404-caption (leaving)` (lista CMS z poprzednią pracą, absolutnie
+  nad podpisem, bez kliknięć, aria-hidden). Jej teksty mają stan bazowy „u góry, niewidoczne”, a Appear startuje z miejsca:
+  odjeżdżają do góry maski i gasną, tween 0,55 s, krzywa [0.65, 0, 0.35, 1], opóźnienia 0-0,18 s.
+- Akcje w pasku i zdarzenia rysunku: najpierw Leaving work ← Key bieżącej pracy, potem Current work ← Key następnej / poprzedniej.
+- Etykiety i linie tabeli stoją w miejscu (animują się tylko treści). Linter zgłasza niski kontrast tekstów nakładki - to celowe
+  (opacity 0 w spoczynku).
+
 ### 2026-12-01 · Strona 404: podpis i pasek z natywnych warstw Framera + CMS - ✅
 - **Prośba Piotra:** pasek i część opisowa mają być natywne (edytowalne na canvasie), nie w kodzie.
 - **Jak:** zmienna strony **Current work** (string, start `sloneczny-stwor`) → lista CMS Works (limit 1, filtr Key = Current work)
