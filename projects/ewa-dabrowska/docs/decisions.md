@@ -5,6 +5,18 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-01 · Strona 404: animacja tekstów przebudowana na komponent z wariantami - ✅ (zastępuje wpis o nakładce „Leaving work”)
+- Nagranie Piotra pokazało, że wersja z nakładką (stare i nowe teksty animowane jednocześnie) nachodziła na siebie
+  przy różnym układzie wierszy i trwała ok. 0,5 s - za szybko.
+- **Teraz:** komponent **404 Caption** `PAzMoN4Mt` (warianty **In** `EzW0jXRfs`, **Out** `BRQxni2gZ`, **Below** `rVYMYVEqk`;
+  dane z CMS przez zmienne komponentu). Wariant zależy od zmiennej strony **Caption phase** (in / out / below).
+- **Sekwencja akcji** (pasek prev/next i zdarzenia rysunku): Caption phase = out → po 0,75 s Current work = następna/poprzednia
+  praca + Caption phase = below (bez animacji, teksty schowane) → po 0,82 s Caption phase = in.
+- **Ruch:** Out = tween 0,7 s, [0.65, 0, 0.35, 1], opóźnienia 0-0,20 s; In = tween 1,2 s, [0.22, 1, 0.36, 1], opóźnienia
+  0,10-0,48 s; Below = natychmiast. Przesunięcia w maskach: tytuł 72 px, oryginał 32, opis 96, wartości 48.
+- Zmienna „Leaving work” i nakładka usunięte. Linter: „brak tła wariantu” i „rodzeństwo za blisko (-400)” to fałszywe alarmy
+  (tło celowo przezroczyste, pomiar wierszy z widocznością zależną od zmiennych).
+
 ### 2026-12-01 · Strona 404: animacja tekstów podpisu przy zmianie pracy (natywnie) - ✅
 - Prośba Piotra: stare teksty chowają się do góry w swojej ramce, nowe wysuwają się od dołu z tej samej ramki; ruch spokojny,
   bez spring, tylko natywne funkcje Framera.
