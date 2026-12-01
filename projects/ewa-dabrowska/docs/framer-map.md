@@ -161,7 +161,9 @@ W **locations** `zkj25_yK3` (overflow zmieniony z clip na **visible**, żeby sti
   W środku **inner** (poziomy, gap 60 / DL 40): **tekst** (tytuł, opis, fakty w siatce 2 × 2, See more) | **mapa** (wys. 100%,
   dziecko z ryciną scale 1,35). Inner: Herd `D6jm6W_Sx`, Słoneczny Stwór `AeNYvGZI1`, Kłos `gyDhNMFiz`, Pełzacze `BkGxofzvf`.
 - Koniec: pauza karty 4, potem odklejają się 4 → 3 → 2 → 1 co 32 px (równe wysokości), pasek odjeżdża z kartą 1.
-  Ramka sticky scope **1926 px**, tail spacer **333 px** (stos 2200 = 4 × 420 + 3 × 120 + 160; przewieszenie 92 + 420 − 59 = 453).
+  Ramka sticky scope **1926 px**, tail spacer **361 px** (od 2026-12-01; było 333 - przy spychaniu karta 4 dochodziła
+  do samej krawędzi sekcji / stopki, wg screena Piotra; teraz stały odstęp ok. **28 px** karta 4 → dół sekcji. Teoretyczny wzór
+  dawał 120 px zamiast 0 - mierzyć na Preview, nie liczyć) (stos 2200 = 4 × 420 + 3 × 120 + 160; przewieszenie 92 + 420 − 59 = 453).
 
 **Układ kart „wariant A” (2026-12-01, obecny - zastępuje opisy szerokości, przesunięć i wysokości niżej):**
 stos `fUkEsZbKM` jest **poziomy** jak kolumny listy prac (Desktop: max 1400, gap 60; Desktop Large: bez max, gap 40 - tak samo
