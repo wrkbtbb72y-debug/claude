@@ -27,6 +27,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Ten sam dzień (prośba Piotra): na końcu sekcji karty mają odjeżdżać **razem z paskiem**, a nie wjeżdżać pod niego.
   Pasek i stos w ramce o stałej wysokości kończącej się 669 px przed końcem stosu (sticky paska kończy się z ramką) +
   pusty odstęp pod nią, żeby nie zmienić długości strony. Liczby i wzór w framer-map.md.
+- Ten sam dzień (Piotr: karty nie muszą być tak szerokie i wysokie): szerokości 74 / 76 / 80 / 82%, mapy 280 px,
+  padding 44 i gapy 40; wysokości 536 / 504 / 528 / 520 (te same zależności spychania), ramka sticky 2218 px, spacer 449 px.
 - Ten sam dzień (prośba Piotra): kreska pojawia się stopniowo od lewej do prawej podczas scrolla (Scroll Transform,
   skala 0 → 1 od wejścia sekcji na ekran do wejścia kart, ok. 300 px scrolla). 🟡 do sprawdzenia w Preview - wcześniej
   „onScrollTarget” w sekcji lokalizacji przeskakiwał zamiast płynąć; kreska Gallery z tym samym ustawieniem działa.

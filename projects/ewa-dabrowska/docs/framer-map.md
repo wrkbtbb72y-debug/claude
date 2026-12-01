@@ -150,10 +150,10 @@ znacznikami. ⚠ Do potwierdzenia w Preview, czy ruch jest rzeczywiście płynny
 
 **Kafelki IN SITU (2026-12-01, wieczór - obecny stan):** stary rząd `jP7D6wUMo` (opis niżej, historyczny) **usunięty**.
 W **locations** `zkj25_yK3` (overflow zmieniony z clip na **visible**, żeby sticky działało) pod nagłówkiem nowa ramka
-**Od 2026-12-01: pasek i stos są w ramce in-situ sticky scope** `ArwMxZLqo` (stała wys. **2518 px**, gap 120, overflow visible),
-a pod nią w `locations` pusty **tail spacer** `GpP_Qlrwr` (**549 px**). Ramka kończy się 669 px przed końcem stosu, więc pasek
-odkleja się dokładnie wtedy, gdy rusza ściśnięty stos (karta 1 odkleja się przy dole stosu = 92 + 636 = 728 px; 728 − 59 = 669),
-i karty odjeżdżają razem z paskiem. Wzór: wys. ramki = 59 + gap + wys. stosu (3008) − 669; spacer = 669 − gap `locations` (120 na DL).
+**Od 2026-12-01: pasek i stos są w ramce in-situ sticky scope** `ArwMxZLqo` (stała wys. **2218 px**, gap 120, overflow visible),
+a pod nią w `locations` pusty **tail spacer** `GpP_Qlrwr` (**449 px**). Ramka kończy się 569 px przed końcem stosu, więc pasek
+odkleja się dokładnie wtedy, gdy rusza ściśnięty stos (karta 1 odkleja się przy dole stosu = 92 + 536 = 628 px; 628 − 59 = 569),
+i karty odjeżdżają razem z paskiem. Wzór: wys. ramki = 59 + gap + wys. stosu (2608) − 569; spacer = 569 − gap `locations` (120 na DL).
 **Po zmianie wysokości kart, sticky top karty 1, gapów lub paska - przeliczyć obie wartości.**
 nagłówek **view-switch-bar** `ctJt45Zkj` - **sticky** top 0 (Paper, z-index 3), **wys. 59 px jak pasek na Home** (od 2026-12-01;
 wcześniej 106 px z paddingiem 35), Content-wrapper 59 px, kreska absolute pod paskiem (bottom −3, jak `UzlQu0ycc` na Home) -
@@ -187,6 +187,9 @@ Sticky ogranicza się do treści rodzica - do przedłużania postoju używać pu
 **Od 2026-12-01 (prośba Piotra) karty nieregularnie:** szerokości 88 / 90 / 94 / 96%, przesunięcie translateX:
 karta 1 środek, karta 2 **−56 px** (w lewo), karta 3 środek, karta 4 **+48 px** (w prawo; wchodzi ok. 22 px w boczny
 padding 60 px works-main). Szerokości w opisach kart wyżej są nieaktualne.
+**Od 2026-12-01 (Piotr: „karty nie muszą być tak szerokie i wysokie”):** szerokości **74 / 76 / 80 / 82%**, padding karty 44,
+gapy w karcie i w rzędach 40, mapy **280 px**, wysokości kart **536 / 504 / 528 / 520 px** (zasady jak niżej: h3 = h4 + 8,
+h1 = h3 + 8, h2 = h1 − 32). Starsze liczby wyżej (szerokości, 360 px, 636 / 604…) są nieaktualne.
 Rytm: sticky top +32 px na kartę (Piotr wskazał odstęp ze screena). Duplikat karty ląduje zaraz za
 oryginałem - po duplikowaniu sprawdzić kolejność. Canvas źle rysuje sticky (karty nachodzą na screenshocie) - oceniać w Preview.
 Komponent `location-map-tile` `rV26SIrIn` nie jest już używany (ma sizer 600 px - za wysoki do karty).
