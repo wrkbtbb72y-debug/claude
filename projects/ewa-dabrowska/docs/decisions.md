@@ -11,12 +11,22 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Mechanizm: paralaksa przesuwa kolumnę w dół o (100 − prędkość)% przewiniętej drogi, więc przy 88 / 92 / 96 / 100
   i ok. 2300 px scrolla (Desktop) kolumny zjeżdżają o ok. 276 / 184 / 92 / 0 px. Każda kolumna musi być o ok. 4%
   drogi scrolla (ok. 90 px na Desktop) dłuższa od kolumny po lewej. Było odwrotnie: kolumna 4 najkrótsza, 3 najdłuższa
-  - rozrzut dolnych krawędzi ok. 450 px (Desktop) / 620 px (Desktop Large), wg modelu zgodnego ze screenem Piotra.
+  - rozrzut dolnych krawędzi ok. 450 px (Desktop) / 620 px (Desktop Large), wg modelu (przybliżonego) zgodnego ze screenem Piotra.
 - Zmiana (pole **Works column**, wariant 1 z 4 propozycji): Rekonstrukcja drzewa 3 → **1**, Wirowanie 1 → **3**,
   Ślad 3 → **4**. Pierwsze dwa rzędy i prędkości bez zmian. Szacowany rozrzut: ok. 100 px (Desktop) / 130 px (Desktop Large).
-- **Ten sam dzień (prośba Piotra): prędkości zmienione na 89 / 93 / 95 / 100** (było 88 / 92 / 96 / 100) - schodek
-  zostaje, kroki 4 / 2 / 5 pkt; szacowany rozrzut spada do kilkudziesięciu px. Dalsza korekta: lekkie przycięcie ostatniego zdjęcia w kolumnie.
-  Idealne zrównanie jest możliwe tylko dla jednej wysokości okna (zależy od długości scrolla) - zostaje ±30-60 px.
+- Ten sam dzień: na próbę prędkości 89 / 93 / 95 / 100 - **Piotrowi bardziej pasowały poprzednie, wrócono do 88 / 92 / 96 / 100**.
+- **Zamiast tego delikatne przycięcie 8 niższych okładek** (pliki przycięte poza Framerem, wgrane jako nowe, alt-teksty
+  bez zmian; proporcje wys./szer.): kolumna 1 krócej - Kroppemaan i Billboard 0,734 → 0,66 (cięcie góra/dół);
+  kolumna 2 krócej - Singers from Cered 0,734 → 0,66 (głównie z dołu, trawa), Do siebie 1,778 → 1,67; kolumna 3
+  wyżej - Kłos 1,343 → 1,42, Państwo Gąbczakowie 1,494 → 1,58 (cięcie boków); kolumna 4 wyżej - Owl Spirit 1,5 → 1,58,
+  Nowy gatunek 0,734 → 0,82. Cięcia 5-10%, rzeźby całe.
+- ⚠ Pomiar na screenshocie canvasu po zmianie: kolumna 3 wyszła krótsza, niż zakładał model (podpisy z lokalizacją
+  mają dodatkową linię, więc liczba prac waży więcej). Szacunek: kolumna 3 kończy się na końcu scrolla ok. 100 px
+  wyżej niż pozostałe - **do sprawdzenia w Preview** i ewentualnej dalszej korekty.
+- Oryginały okładek (cofnięcie, `framerusercontent.com/images/<hash>.jpg`): Kroppemaan `c4tOOvyOhkxBzNZ8rqrerTDWuo`,
+  Billboard `1V2i5Y0xQxAiLC08pjlBUKxGtyQ`, Singers from Cered `kjI5KK8SaGVU8Fi9y27LoPgk`, Do siebie
+  `h8wFmBAhbHpJNEkjD5OLTL71Go`, Kłos `rGJokKHCurodTGk30aSK64Owsc`, Państwo Gąbczakowie `EdMCWGAZIQll8mOMRLY9gzfyvo`,
+  Owl Spirit `vFRxUG1HBZShAEXoNfMXIHGeaNs`, Nowy gatunek `VZdnrGSOnkl3H8hU0tyL6x8uE`.
 - Zasada na przyszłość: kolumna 4 ma mieć najwięcej wysokich zdjęć, kolumna 1 najwięcej poziomych. Pionowe zamiast
   poziomego = ok. +130-160 px (Desktop), praca więcej = ok. +260 / +390 px, 1 pkt prędkości = ok. 23 px.
 - Cofnięcie: przywrócić poprzednie kolumny tych 3 prac (3 / 1 / 3) albo historia wersji Framera.
