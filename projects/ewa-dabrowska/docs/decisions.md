@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-01 · Strona 404: zwykłe przenikanie podpisu zamiast animacji wysuwania - ✅ (zastępuje 3 poprzednie wpisy o animacji tekstów)
+- Piotr: animacja wysuwania (maski, komponent 404 Caption z wariantami, zegar w kodzie) „wszystko popsuła” - usunięta w całości
+  (komponent 404 Caption, zmienne Caption phase / Next tick / Prev tick, zdarzenia Text out / Swap / Text in).
+- **Teraz:** standardowe przenikanie. Podpis bieżącej pracy (`content` `R11PtPCV8`) ma Appear on mount: opacity 0 → 1.
+  Nad nim nakładka **404-caption (previous, fades out)** `G2QGDxOlO` (lista CMS, filtr Key = **Leaving work**) z podpisem
+  poprzedniej pracy: opacity 1 → 0. Oba: tween 0,7 s, krzywa [0.4, 0, 0.2, 1], bez przesuwania.
+- Kliknięcia w pasku i zdarzenia rysunku (Next / Previous) od razu: Leaving work ← Key bieżącej pracy, Current work ← Key sąsiedniej.
+- Komponent rysunku wrócił do prostej wersji (zdarzenia Next / Previous, postój 4 s).
+
 ### 2026-12-01 · Strona 404: zegar sekwencji tekstów w komponencie rysunku - ✅ (poprawka)
 - Piotr: tekst zmieniał się bez animacji. Przyczyna: opóźnienia (`delay`) w natywnych akcjach Set Variable nie działały -
   out / below / in wykonywały się naraz.
