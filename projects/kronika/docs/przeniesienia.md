@@ -24,6 +24,14 @@ pozycja dostaje `[x]`.
       Navi, stopka). Po wklejeniu sprawdzić, czy wskazują na komponenty oryginału (pierwsze przeniesienie - test
       z `../CLAUDE.md`). Ukryte (nie usunięte) instancje „Przełącznik Polecane / Najnowsze” w 4 makietach.
 
+- [ ] 2026-12-01 - **Propozycja przycisku „Wyczyść filtry”** (do akceptacji przez użytkownika, potem przenieść).
+      Kopia: strona „Buttons”, ramka „Propozycja - Wyczyść filtry” `12017:2882` z zestawem komponentów
+      „Przycisk Wyczyść filtry” `12017:2881` (Stan=Domyślny / Hover / Nieaktywny): ikona lucide/filter-x 18 px
+      (obrys 1,5) + tekst styl Button, #173EA3, odstęp 6. Oryginał: strona „Buttons”, tabela „Nowe przyciski” (`8988:324`),
+      sekcja strony, na której przycisk się pojawi (zasada „Przyciski w Figmie”).
+      Uwagi: ikona w kopii jest kopią komponentu z biblioteki (w kopii nie ma lokalnych wzorców Lucide) - w oryginale
+      podmienić na lokalny `lucide/filter-x`.
+
 ## Przeniesione
 
 _(pusto)_
