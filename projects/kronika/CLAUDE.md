@@ -52,6 +52,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   i „Category label” (te zostały na swoich miejscach). Wcześniej podane pozycje x/y tych
   komponentów są nieaktualne. Stara wersja przełącznika widoku („– kwadraty (poprzednia
   wersja)” `8951:7085`) nie jest używana i została obok makiety kart.
+- **Tabela styli tekstowych (stała zasada użytkownika, 2026-12-01):** komponent „Tabela fontów — tokeny KRONIKA2”
+  `10479:95423` na stronie „- Typography” (oryginał: https://www.figma.com/design/XvZvAuEpnnShbbxSqZoseo/KRONIKA?node-id=10479-95423 ;
+  jest też w kopii roboczej) opisuje style tekstowe Figmy i trafi do programistów - **ma być zawsze zgodna z ustawieniami
+  styli tekstowych w Figmie**. Każda zmiana stylu tekstowego w Figmie (rozmiar, grubość, interlinia, odstęp liter, nowy
+  lub usunięty styl) → odpowiednia zmiana w tabeli. **Przed każdą zmianą w tabeli zapytaj użytkownika** (powiedz, co i
+  w którym wierszu chcesz zmienić). Tabelę zmieniaj w oryginale i w kopii (jak sam styl).
 - **Przyciski w Figmie — zasada (użytkownik, 2026-11-16):** strona „BUTTONS” to oficjalny
   zbiór wszystkich przycisków serwisu. **Każdy nowy przycisk** powstały podczas pracy: jego
   **komponent główny (wzorzec)** umieść w tabeli **„Nowe przyciski”** (`8988:324`, w ramce
