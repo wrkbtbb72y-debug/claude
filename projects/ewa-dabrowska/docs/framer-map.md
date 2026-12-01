@@ -147,6 +147,20 @@ Od 2026-12-01 trigger kolumn 1-3 = **„onScroll”** zamiast „onScrollTarget�
 znacznikami. ⚠ Do potwierdzenia w Preview, czy ruch jest rzeczywiście płynny (API nie pozwala tego sprawdzić na screenshocie).
 ⚠ Linter pokazuje tu „siblings too close” z ujemnym odstępem - to artefakt pomiaru (getRect zwraca 200 × 200), na screenach nic nie zachodzi.
 
+**Kafelki IN SITU (2026-12-01, wieczór - obecny stan):** stary rząd `jP7D6wUMo` (opis niżej, historyczny) **usunięty**.
+W **locations** `zkj25_yK3` (overflow zmieniony z clip na **visible**, żeby sticky działało) pod nagłówkiem nowa ramka
+**in-situ-stack (sticky cards)** `fUkEsZbKM` (stack pionowy, wyśrodkowany, gap 120, padding dół 240 px - tyle stos stoi
+złożony, max 1400). Karty = `<article>`, Paper, ramka 1 px Line, padding 56, gap 56, **position sticky**:
+- **Herd** `Cny0zu05V` - szer. **90%**, sticky top **120 px**; tytuł `MEv5cWrKM` (Intro Quote, h3), opis `Vto8m_v4A`
+  (Body 2 Instrument); mapa `m3W_JQ2cD` (ramka z ryciną Herd, 1fr × 400 px, kadr 53% / 45%, role img + aria-label);
+  info `wyWH6oJGO` = lista faktów `F9A3ax7A6` (wiersze: etykieta Caption Muted 96 px + wartość Caption Night, kreska
+  dół 1 px Line: Place / Year / Context / Material) + See more `zLdZ7RqGF` (link do Google Maps, nowa karta).
+- **Słoneczny Stwór** `XU9fZaiXY` - szer. **94%** (odrobinę większa), sticky top **144 px** (wystaje 24 px spod Herd);
+  mapa `BaecrXQGJ` = **tymczasowo rycina Herd** (TODO: mapa pracy); opis, Context, Material = TODO; See more
+  `FNQFc9fOS` **bez linku** (TODO: link do mapy - kandydat w works.csv do potwierdzenia).
+Kolejne kafelki: zduplikować kartę, szerokość +4% i sticky top +24 px. Komponent `location-map-tile` `rV26SIrIn`
+nie jest już używany (ma sizer 600 px - za wysoki do karty).
+
 **Rząd lokalizacji „Herd” (2026-12-01, stan po przebudowie):** **locations-columns** `jP7D6wUMo` to **siatka 4 kolumny**
 (gap 60 / Desktop Large 40 - te same kolumny co prace powyżej; wiersze Fit). Wcześniej Piotr ręcznie usunął kolumnę 2
 i dał mapie 2fr - zamienione na siatkę, bo stack z 2fr przesuwał tekst o 20 px względem kolumn prac.
