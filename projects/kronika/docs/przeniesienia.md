@@ -42,6 +42,9 @@ pozycja dostaje `[x]`.
       kolumna = ramka (przycinanie) > [ramka zdjęcia (przycinanie, Stretch/Center) > prostokąt ze zdjęciem] + „top bar” >
       jeden tekst (nazwa = treść); usunięte ukryte stare teksty „Heading 3 …”. Przenosi się z całą ramką `10388:87095`.
 
+- [ ] 2026-12-01 - **Makiety Home: etykiety kategorii na kartach na Tablecie i Mobile 13 px** (zresetowane nadpisanie
+      12 px w instancjach „Category label” `10394:7610`, `10394:7617`, `10394:7635`). Przenosi się z całą ramką `10388:87095`.
+
 ## Przeniesione
 
 _(pusto)_
