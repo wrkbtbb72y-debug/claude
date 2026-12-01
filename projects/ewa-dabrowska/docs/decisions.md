@@ -5,6 +5,25 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-01 · Strona 404: pokaz rysunków prac z przejściem „Splot” - ✅
+- **Decyzja:** `/404` (`nmeRmMMOt`) bez zdjęcia w tle. Na czarnym tle: nagłówek „Page not found” (h1) +
+  „This page doesn’t exist. These works did.” oraz komponent kodowy **ArtworkMorph404** - 22 liniowe rysunki prac
+  (źródło: Figma „E.D. Web”, ramka „Ikony prac (SVG)”, node `551:2`) pokazywane jeden po drugim.
+- **Przejście „Splot”:** kreski jednej pracy przeplatają się w kreski następnej (pary kresek dobierane po położeniu
+  i długości, nadmiarowe wsiąkają w ziemię, brakujące z niej wyrastają). Animacja w rytmie stop-motion
+  (10 klatek/s, drżenie linii), nawiązanie do „Drawing & stop-motion”. Inspiracja: species-in-pieces.com
+  (tamtego przejścia nie da się użyć, bo grafiki są z kresek, nie z trójkątów).
+- **Podpis jak na species-in-pieces:** numer „07 / 22”, duży tytuł EN, oryginalny tytuł PL kursywą, wiersze
+  Year / Material / Place (puste pola ukryte; wiersz Practice usunięty 2026-12-01 na prośbę Piotra), 1-2 zdania opisu z portfolio artystki.
+- **Tytuły angielskie:** brakujące to **propozycje tłumaczeń** (prośba Piotra) - do akceptacji artystki, lista w backlogu.
+- Najechanie myszą wstrzymuje pokaz; przy `prefers-reduced-motion` prace zmieniają się bez animacji.
+- **Ręczne przełączanie (2026-12-01, prośba Piotra):** kliknięcie rysunku = następna praca; strzałki ← → przy liczniku
+  (przyciski z aria-label „Previous work” / „Next work”); klawisze ← → na klawiaturze. Przejście startuje od kształtu,
+  który jest akurat na ekranie (także w połowie animacji), a potem pokaz dalej przewija się sam.
+- **Pasek nawigacji (2026-12-01, wybór Piotra z makiet):** strzałki przy liczniku zastąpione paskiem „D” - tytuły
+  poprzedniej i następnej pracy kursywą („← New Species · 01 / 22 · Rain Dance →”) między dwiema liniami, na całą szerokość
+  na dole (wariant „3 - listwa”). Na telefonie pasek stoi pod rysunkiem, nad tytułem. Odrzucone: tekst Prev/Next, duży numer,
+  kreski-szrafura, kwadratowe przyciski, pasek postępu; miejsca: pod rysunkiem, pod podpisem, góra po prawej.
 ### 2026-12-01 · Ikony kreskowe dla wszystkich prac z listy CMS na `/prace` - 🟡 do akceptacji
 - Prośba Piotra: grafika w stylu ikony „Słonecznego Stwora” (ikona paska „Explore projects” na Home, `KctcvVuYe`)
   dla każdej pracy pokazywanej na liście CMS strony Prace (filtr „Show on Works” = 22 prace).

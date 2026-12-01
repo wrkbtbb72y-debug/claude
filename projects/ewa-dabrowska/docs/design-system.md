@@ -87,6 +87,7 @@ ABC Arizona Mix Condensed **Unlicensed Trial**, Syne, Inter.
 | Intro Subtext | `dLnxv11ux` | 1, 2 | Podmieniany tekst w intro (blend „difference”) |
 | Read More Underline | `WMRFPcODi` | Hidden, Drawn | Animowane podkreślenie „Read more” |
 | nav-primary-button | `pB54bUj0P` | Variant 1, Active (Mouse Enter / Leave), Hidden (napis schowany pod kreską — zamknięte menu) | Link w otwartym menu; hover: tło `wipe` wjeżdża od dołu, tekst zmienia kolor na krawędzi (zob. decisions.md 2026-11-21). Zmienne: Text color, Hover text color (2026-11-29) |
+| ArtworkMorph404 (kod) | `ArtworkMorph404.tsx` | - | Strona 404: liniowe rysunki prac (biała kreska) zmieniające się przejściem „Splot” w rytmie stop-motion + podpis (numer, tytuł Instrument Serif 60/40, oryginał kursywą, wiersze Year/Material/Place w ABC Diatype; Practice usunięte 2026-12-01) (2026-12-01) |
 | work-image-reveal | `JdB4oBX5E` | Rest, Hover | Zdjęcie pracy w liście Works: na hover okienko rośnie o 6 px (boki i dół) i odsłania przycięte krawędzie (2026-11-29) |
 
 Zewnętrzne: **Lenis** (smooth scroll), **Video** (np. „wszechkarmicielka-video”),

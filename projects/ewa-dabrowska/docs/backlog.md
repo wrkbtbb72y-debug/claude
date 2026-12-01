@@ -57,8 +57,16 @@
 
 ## P1 — fundamenty pod rozbudowę
 
+- [ ] **Strona 404 - do akceptacji artystki (2026-12-01).** Komponent ArtworkMorph404 (plik `ArtworkMorph404.tsx` we Framerze)
+      ma podpisy wpisane w kod. Proponowane tytuły EN: Sun Creature (Słoneczny Stwór), Rain Dance (Taniec deszczu),
+      Reclining Goddess (Leżąca bogini), The All-Nourisher (Wszechkarmicielka), Little Flames (Płomyki), Leaves (Liście),
+      Crawlers (Pełzacze), Reconstruction of a Tree (Rekonstrukcja drzewa), The Nursing Mother (Homo empathicus / Karmiąca),
+      Whirling (Wirowanie), Trace (Ślad), To Myself (Do siebie), Ear of Grain (Kłos), Mr and Mrs Sponge (Państwo Gąbczakowie),
+      New Species (Nowy gatunek). Braki danych: **Kłos** (rok, materiał, miejsce, opis), **Słoneczny Stwór** (praktyka,
+      materiał, opis), **Wszechkarmicielka** (praktyka, opis). Po akceptacji poprawić `CAPTIONS` w kodzie i tytuły w CMS.
+- [ ] Strona `/404-2` (`HPrdZ1W2H`) - stara wersja 404? Do usunięcia albo wyjaśnienia (pytanie do Piotra).
 - [x] **Strona 404** (2026-12-01): `/404` - pasek `navi-top` bez kreski + zdjęcie na cały ekran, bez przewijania.
-- [ ] **Strona 404 - komunikat:** zapytać Piotra, czy dodać napis „Page not found” i link „Back to home” (teraz tylko zdjęcie i pasek).
+- [x] **Strona 404 - komunikat** (2026-12-01): dodany napis „Page not found”; zdjęcie zastąpione pokazem rysunków prac (ArtworkMorph404). Link „Back to home” - Piotr nie wybrał (powrót przez logo w pasku).
 - [x] **Przełącznik języków EN / PL w Nav Bar** — dodany wizualnie we wszystkich 4 wariantach (2026-11-15);
       **aktywować** (podpiąć pod lokalizację Framera) na etapie wersji PL.
 - [ ] **[KLIKA]** **Podstrony + szablon (Layout Template) z nawigacją i stopką** — Work, Exhibitions (z mapą prac),
