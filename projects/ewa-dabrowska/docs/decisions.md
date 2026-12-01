@@ -61,6 +61,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Do decyzji: etykiety faktów (Muted) mają na tych tłach kontrast ok. 2,5 : 1 - propozycja Night 60%.
 - Ten sam dzień (Piotr: kolory ładne, ale odrobinę jaśniejsze): rozjaśnione o ok. 12-16 jednostek - Card Straw #E0DBD2,
   Card Lichen #D8DBD3, Card Clay #DFD8D3; karta 1 dostała nowy token **Card Stone** #D4D4D3 (Line zostaje bez zmian dla stopki).
+- Ten sam dzień (prośba Piotra): kreska zaczyna znikać **dopiero po dojechaniu karty 1** - dwa niewidoczne znaczniki w stosie
+  (start = moment przyklejenia karty 1, koniec +300 px scrolla, przed wjazdem karty 2), viewport start.
 - Ten sam dzień, później (prośba Piotra): animacja kreski **odwrócona** - na początku cała, przy scrollu znika od lewej do
   prawej (punkt odniesienia prawa krawędź, skala 1 → 0, ten sam odcinek scrolla).
 - Ten sam dzień (prośba Piotra): kreska pojawia się stopniowo od lewej do prawej podczas scrolla (Scroll Transform,
