@@ -147,6 +147,16 @@ Od 2026-12-01 trigger kolumn 1-3 = **„onScroll”** zamiast „onScrollTarget�
 znacznikami. ⚠ Do potwierdzenia w Preview, czy ruch jest rzeczywiście płynny (API nie pozwala tego sprawdzić na screenshocie).
 ⚠ Linter pokazuje tu „siblings too close” z ujemnym odstępem - to artefakt pomiaru (getRect zwraca 200 × 200), na screenach nic nie zachodzi.
 
+**Kafelek mapy lokalizacji (2026-12-01):** komponent **location-map-tile** `rV26SIrIn` - wariant Rest `P0jcpbq01` (300 px,
+stack pionowy) = **sizer** `luXxJFX0c` (100% × **600 px**, jak placeholdery po zmianie Piotra) + **map window** `SZFhTXsJT`
+(absolute: lewo/góra/dół 0, szerokość 100%, clip; wypełnienie = zmienna obrazu **Map** `cpwEsMUg1`, kadr środek).
+Gest **Hover** `xImNUljqj`: okno ma szerokość **213%** (= 2 kolumny + odstęp 40 px przy kolumnie ~300 px), przejście tween
+0,6 s [0.22, 1, 0.36, 1] - kafelek rozszerza się w prawo na sąsiednią kolumnę i odsłania więcej mapy (kadr cover, więc mapa
+lekko się przesuwa). Instancja `FUE25KNmu` w kolumnie 1 (`CrzTyzEu9`, **z-index 2**, żeby przykryła kolumnę 2); placeholder
+`OSyFfDJ4p` usunięty. Grafika: `location-herd-map@2x.jpg` (3000 × 1874), zrobiona skryptem `tools/map-engrave.py` ze zrzutu
+Google Maps miejsca pracy „Herd” (49°31'54.4"N 1°02'17.1"E), w stylu ryciny jak mapa chartogne-taillet.com; alt: „Illustrated
+map of the location of the work Herd”. Brak podpisu pod kafelkiem (do decyzji). Hover nie działa na dotyku (sekcja jest i tak tylko na Desktop Large).
+
 **Ruch zdjęć w kadrze przez Scroll Section - wycofany (2026-11-30).** Próba: 10 wspólnych triggerów na stronie
 (40 px × 80vh) + pola Scroll Section w komponencie. ⚠ API Framera nie potrafi ustawić pól typu Scroll Section na instancjach,
 więc wymagałoby to 40 ręcznych wyborów - Piotr zrezygnował. Triggery, pola i warstwa photo-motion usunięte; karta jak przed próbą.
