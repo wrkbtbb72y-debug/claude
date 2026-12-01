@@ -54,10 +54,14 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   wersja)” `8951:7085`) nie jest używana i została obok makiety kart.
 - **Tabela styli tekstowych (stała zasada użytkownika, 2026-12-01):** komponent „Tabela fontów — tokeny KRONIKA2”
   `10479:95423` na stronie „- Typography” (oryginał: https://www.figma.com/design/XvZvAuEpnnShbbxSqZoseo/KRONIKA?node-id=10479-95423 ;
-  jest też w kopii roboczej) opisuje style tekstowe Figmy i trafi do programistów - **ma być zawsze zgodna z ustawieniami
+  w kopii roboczej jej nie ma - tabela jest tylko w oryginale) opisuje style tekstowe Figmy i trafi do programistów - **ma być zawsze zgodna z ustawieniami
   styli tekstowych w Figmie**. Każda zmiana stylu tekstowego w Figmie (rozmiar, grubość, interlinia, odstęp liter, nowy
   lub usunięty styl) → odpowiednia zmiana w tabeli. **Przed każdą zmianą w tabeli zapytaj użytkownika** (powiedz, co i
-  w którym wierszu chcesz zmienić). Tabelę zmieniaj w oryginale i w kopii (jak sam styl).
+  w którym wierszu chcesz zmienić). Tabelę zmieniaj w oryginale (to wyjątek od pracy na kopii).
+  2026-12-01: usunięty wiersz „Metric” (`7198:1523`, styl usunięty). Porównanie tabeli ze stylami Figmy (2026-12-01) -
+  różnice czekające na decyzję użytkownika: H1 interlinia w tabeli 1.5, w stylu 1.4; Body 1 grubość w tabeli 250,
+  w stylu 300; w tabeli brak styli: Button, Button Thin, Button Active, Pagination Bold, Pagination Thin, Links,
+  Breadcrumbs (4 breakpointy); w Figmie zdublowany styl „Body 6 Footer” poza grupą „Wszystkie breakpointy”.
 - **Przyciski w Figmie — zasada (użytkownik, 2026-11-16):** strona „BUTTONS” to oficjalny
   zbiór wszystkich przycisków serwisu. **Każdy nowy przycisk** powstały podczas pracy: jego
   **komponent główny (wzorzec)** umieść w tabeli **„Nowe przyciski”** (`8988:324`, w ramce
