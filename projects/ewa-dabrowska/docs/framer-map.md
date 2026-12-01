@@ -138,6 +138,11 @@ treść lokalizacji). Efekt: Scroll Transform „onScrollTarget”, viewport **e
 przesunięte w dół o **220 / 180 / 145 / 0 px** (schodek jak ostatnie zdjęcia kolumn CMS, wg makiety Piotra), trzymają to aż
 `locations` wejdzie od dołu ekranu, potem podjeżdżają i są w **równym rzędzie**, gdy `locations-end` pojawi się na dole ekranu
 (cała sekcja odsłonięta). Wygładzenie tween 0,3 s [0.22, 1, 0.36, 1] jak w bar-line.
+**Kolejność dojazdu od prawej (2026-12-01):** kolumna 4 stoi w miejscu; kolumny 3 → 2 → 1 dojeżdżają po kolei, każda
+w swoim odcinku scrolla. Odcinki wyznaczają niewidoczne znaczniki 1 × 1 px (absolute, w kolumnie 4, która się nie rusza):
+`SKSyqm156` (top 60), `vbmhS9G5G` (150), `gBylDIQYO` (240), `ioJP1yRMi` (330). Kolumna 3: od `locations` do `gBylDIQYO`;
+kolumna 2: od `SKSyqm156` do `ioJP1yRMi`; kolumna 1: od `vbmhS9G5G` do `locations-end` (wszystko viewport end).
+⚠ Linter pokazuje tu „siblings too close” z ujemnym odstępem - to artefakt pomiaru (getRect zwraca 200 × 200), na screenach nic nie zachodzi.
 
 **Ruch zdjęć w kadrze przez Scroll Section - wycofany (2026-11-30).** Próba: 10 wspólnych triggerów na stronie
 (40 px × 80vh) + pola Scroll Section w komponencie. ⚠ API Framera nie potrafi ustawić pól typu Scroll Section na instancjach,
