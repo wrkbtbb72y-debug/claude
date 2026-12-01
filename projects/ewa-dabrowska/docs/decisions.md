@@ -20,6 +20,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Ręczne przełączanie (2026-12-01, prośba Piotra):** kliknięcie rysunku = następna praca; strzałki ← → przy liczniku
   (przyciski z aria-label „Previous work” / „Next work”); klawisze ← → na klawiaturze. Przejście startuje od kształtu,
   który jest akurat na ekranie (także w połowie animacji), a potem pokaz dalej przewija się sam.
+- **Pasek nawigacji (2026-12-01, wybór Piotra z makiet):** strzałki przy liczniku zastąpione paskiem „D” - tytuły
+  poprzedniej i następnej pracy kursywą („← New Species · 01 / 22 · Rain Dance →”) między dwiema liniami, na całą szerokość
+  na dole (wariant „3 - listwa”). Na telefonie pasek stoi pod rysunkiem, nad tytułem. Odrzucone: tekst Prev/Next, duży numer,
+  kreski-szrafura, kwadratowe przyciski, pasek postępu; miejsca: pod rysunkiem, pod podpisem, góra po prawej.
 ### 2026-12-01 · Ikony kreskowe dla wszystkich prac z listy CMS na `/prace` - 🟡 do akceptacji
 - Prośba Piotra: grafika w stylu ikony „Słonecznego Stwora” (ikona paska „Explore projects” na Home, `KctcvVuYe`)
   dla każdej pracy pokazywanej na liście CMS strony Prace (filtr „Show on Works” = 22 prace).
