@@ -10,6 +10,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   (ciemny napis, ikona i kreska na białym tle) i **ta sama ikona** ścieżki z flagą.
 - Napis „IN SITU” przeszedł z Intro Quote (duży szeryf, środek) na Heading 3 (mały grotesk, wersaliki, z lewej), ikona z prawej.
 - Kreska pod paskiem była na Desktop Large ukryta (ręcznie) - włączona, bo jest częścią wzoru. Sticky i wysokość paska bez zmian.
+- Ten sam dzień (prośba Piotra): kreska pojawia się stopniowo od lewej do prawej podczas scrolla (Scroll Transform,
+  skala 0 → 1 od wejścia sekcji na ekran do wejścia kart, ok. 300 px scrolla). 🟡 do sprawdzenia w Preview - wcześniej
+  „onScrollTarget” w sekcji lokalizacji przeskakiwał zamiast płynąć; kreska Gallery z tym samym ustawieniem działa.
 
 ### 2026-12-01 · Strona błędu 404 (`/404`): pasek bez kreski + zdjęcie na cały ekran - ✅
 - Prośba Piotra: osobna strona 404, bez przewijania, na wysokość ekranu; u góry pasek nawigacji bez kreski,
