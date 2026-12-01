@@ -130,7 +130,7 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations (2026-11-30, widoczna tylko na Desktop Large):** ramka **locations** `zkj25_yK3` (elementId `locations`,
-scroll target; na Desktop ukryta) = view-switch-bar „LOCATIONS” `ctJt45Zkj` (dodany przez Piotra) → **locations-columns**
+scroll target; na Desktop ukryta) = view-switch-bar `ctJt45Zkj` (dodany przez Piotra) z nagłówkiem `dKDr2rrDx` **„IN SITU”** (do 2026-12-01 „LOCATIONS”; preset Intro Quote, Night) → **locations-columns**
 `jP7D6wUMo` (poziomy stack, max 1400 px, gap 60 / Desktop Large **40** - jak `AxDnxynVv`, więc kolumny mają tę samą
 szerokość co kolumny CMS) → **locations-end** `OxncaDKdR` (znacznik 1 px, elementId `locations-end`).
 Kolumny `CrzTyzEu9`, `FX7rSSeIz`, `Yx8DBBHl1`, `UQJXjLThp` - w każdej na razie **placeholder** (Line, opacity 30%, 3:4, TODO

@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-01 · `/prace`: nagłówek sekcji lokalizacji „LOCATIONS” → „IN SITU” - ✅
+- Prośba Piotra: nagłówek w duchu „zobacz na własne oczy”. Z propozycji (See them in person, In situ, Where they stand…)
+  wybrał **IN SITU** - termin z land artu (praca w miejscu, dla którego powstała), krótki i galeryjny.
+- Zmieniony tylko tekst; elementId `locations` (kotwica) bez zmian.
+
 ### 2026-12-01 · `/prace`: przetasowanie prac w kolumnach, żeby dolne krawędzie zrównały się na końcu scrolla - 🟡 do oceny w Preview
 - Prośba Piotra: pod koniec listy dolne krawędzie 4 kolumn mają wypaść w jednej linii, bez zmiany stanu początkowego
   i (najlepiej) bez zmiany prędkości paralaksy.
