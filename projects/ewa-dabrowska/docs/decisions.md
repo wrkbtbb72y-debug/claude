@@ -1076,3 +1076,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Naprawa: od zmiany przycisków ostatniego kroku (lewy przycisk paska też mówi „Go Home”) kod podkreślał napis w pasku zamiast w nagłówku. `goHomeText()` pomija teraz warstwę `prev`.
 - Decyzja: po podniesieniu ręki od okolic dłoni do przycisku „Go Home” biegnie delikatna (1 px, maks. 65% krycia), lekko wygięta w łuk i falująca linia (`makeGuide()`, warstwa fixed nad stroną, bez klikania). Głowa linii 1,0–1,7 s cyklu, ogon zanika od strony dłoni 1,25–1,95 s (jasność rośnie ku głowie). Podkreślenie „Go Home” rysuje się, gdy linia dochodzi do przycisku (1,55–2,05 s), znika jak dotąd przy opuszczaniu ręki.
 - Powód: prośba użytkownika.
+
+## 2026-12-02 - 404 The All-Nourisher: prosięta podchodzą bliżej i wcześniej
+- Decyzja: przesunięcia prosiąt (`PIGLETS` [dx, dy]) zwiększone z ok. 4 do 8,5–11 j. w górę (uszy kończą ok. 3 j. pod brzuchem matki), w poziomie bez zmian: 4, 2, 0, -2, -4 (skrajne ku środkowi, środkowe prosto). Trzy kroki startują po 0,5 s zamiast 1,6 s; dalej bez powtarzania.
+- Powód: prośba użytkownika (większe przesunięcia w stronę matki, wcześniejszy start).
