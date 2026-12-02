@@ -38,7 +38,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-02 · Strona 404: To Myself wskazuje „Go Home” - ✅
 - `ArtworkMorph404.tsx` (stała `POINT`): jej prawa ręka (po lewej patrząc od frontu) w fazie „hold” unosi się o 120° wokół
   barku (15, 32) i wskazuje lewy górny róg (0,6-1,2 s), trzyma do 3,2 s, opada do 3,8 s. Przy barku obrót słabnie, żeby ręka
-  nie odrywała się od tułowia. Raz na pokaz (przy „Hold” 4 s).
+  nie odrywała się od tułowia. W pętli co 5 s (ręka + podkreślenie, potem 1,2 s przerwy).
 - Korekta: pierwsza wersja robiła nienaturalne wgniecenie przy barku. Teraz obrót wokół (15, 30): ręka obraca się sztywno,
   łuk barku stopniowo (do 85%, żeby bark się unosił), a bok tułowia pod pachą lekko podąża (do 35%). Wariant sprawdzony
   w lokalnym renderze SVG (te same próbki co komponent). Drobna kreska na wskazującej ręce znika, gdy ręka się unosi
