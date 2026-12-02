@@ -22,6 +22,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-02 · Strona 404: The All-Nourisher - wymiona - ✅
 - W rysunku `wszechkarmicielka` w `ArtworkMorph404.tsx` falista kreska przez środek brzucha (y 26) zastąpiona wymionami:
   6 zaokrąglonych płatów wzdłuż dolnej części brzucha (x 29-77, y 33-36,6), każdy z krótkim sutkiem (do y 37,9).
+- Korekta: wymiona 1,5 j. wyżej (y 31,5-35,1, sutki do 36,4). Prosięta dostały malutkie zakręcone ogonki po lewej
+  (osobna ścieżka sw 1.35). Animacja: 3,0-3,7 s po wejściu prosięta podchodzą do maciory - tułowie w górę o 4 j., nogi się
+  wyciągają, stopy zostają na ziemi (`PIGLETS`, `pigletShift`); kolejny splot rusza z tej pozycji.
   Ikona w repo (`content/ikony/wszechkarmicielka.svg`) i w Figmie bez zmian.
 
 ### 2026-12-02 · Strona 404: Rain Dance tańczy - ✅
