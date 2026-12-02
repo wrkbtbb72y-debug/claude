@@ -1055,3 +1055,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-02 - 404: ostatni krok ma przyciski „Go Home” i „Start Again”
 - Decyzja: na kroku 08/08 (To Myself) lewy przycisk paska 404 mówi „Go Home” i prowadzi na stronę główną (ten sam adres co „Go Home” w nagłówku), a prawy mówi „Start Again” (dalej prowadzi do Sun Creature). Zrobione w kodzie `ArtworkMorph404.tsx` (`barLabels`, `LAST_SLUG = "do-siebie"`), bez zmian w CMS. Działa w podglądzie i na stronie; canvas Framera pokazuje tytuły z CMS. Strzałka w lewo na klawiaturze nadal cofa do Ear of Grain.
 - Powód: prośba użytkownika.
+
+## 2026-12-02 - 404: wejście dużych napisów słowo po słowie
+- Decyzja: wszystkie 8 nagłówków 404 mają natywny Text Effect Framera: trigger „On Mount” (odpala się przy każdej zmianie pracy), podział na słowa, start 0,15 s, każde słowo z przezroczystości, 14 px niżej i rozmycia 6 px, tween 0,7 s, kolejne słowa co 0,1 s. Ustawione na warstwach głównych, Tablet i Phone dziedziczą.
+- Powód: prośba użytkownika o bardziej atrakcyjne wejście napisów.
