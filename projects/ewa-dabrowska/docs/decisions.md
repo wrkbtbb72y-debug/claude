@@ -14,6 +14,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   do widza + 5° w dół), 1,8-2,4 s ku prawemu małemu (12° w dół, pysk w prawo w dół), 3,0-3,6 s wraca.
 - Małe odwzajemniają spojrzenie w tym samym czasie: lewe (szyja 51,5/85,9) przy pierwszym zwrocie, prawe (szyja 96/84,6)
   przy drugim - głowa unosi się o 10° i skraca do 85% (zwrot w górę w lewo, ku dużemu).
+- Wyjście z Herd (splot do kolejnej pracy, np. po kliknięciu The All-Nourisher): kształt przesuwa się w prawo (do ok. 5 j.
+  w 1/3 splotu, potem wraca) z drobnymi podskokami kroków - wygląda, jakby stado ruszyło w prawo. `memory.slug` pamięta
+  poprzednią pracę.
 - Ikona w repo (`content/ikony/herd.svg`) i w Figmie nadal ma jedno stworzenie - rysunek na 404 celowo się różni.
 
 ### 2026-12-02 · Strona 404: Rain Dance tańczy - ✅
