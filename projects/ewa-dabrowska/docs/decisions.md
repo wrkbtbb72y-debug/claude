@@ -22,6 +22,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   poprzednią pracę.
 - Ikona w repo (`content/ikony/herd.svg`) i w Figmie nadal ma jedno stworzenie - rysunek na 404 celowo się różni.
 
+### 2026-12-02 · Strona 404: pokaz skrócony do 8 prac - ✅
+- Wyłączona New Species (`nowy-gatunek`, zostaje w CMS, usunięta warstwa nagłówka). Kolejność 1-8: Sun Creature, Rain Dance,
+  Herd, The All-Nourisher, Singers from Cered, Owl Spirit, Ear of Grain, To Myself (w kółko). Licznik „01 / 08”.
+
 ### 2026-12-02 · Strona 404: wszystkie animacje rysunków w pętli - ✅
 - `ArtworkMorph404.tsx`: animacje fazy „hold” liczą czas od osobnego zegara `a0` (start pracy), a nie od `t0` (zegar
   autoplay, który przy najechaniu kursorem stoi). Dzięki temu przy pauzie (hover) i przy dłuższym „Hold” wszystko się
