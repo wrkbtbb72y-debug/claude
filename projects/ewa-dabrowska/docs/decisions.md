@@ -17,7 +17,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   nie odrywała się od tułowia. Raz na pokaz (przy „Hold” 4 s).
 - Korekta: pierwsza wersja robiła nienaturalne wgniecenie przy barku. Teraz obrót wokół (15, 30): ręka obraca się sztywno,
   łuk barku stopniowo (do 85%, żeby bark się unosił), a bok tułowia pod pachą lekko podąża (do 35%). Wariant sprawdzony
-  w lokalnym renderze SVG (te same próbki co komponent).
+  w lokalnym renderze SVG (te same próbki co komponent). Drobna kreska na wskazującej ręce znika, gdy ręka się unosi
+  (wzór od Piotra: podniesiona ręka gładka, spód płynnie przechodzi w bok tułowia). Warianty 135° i mocniejsze podążanie
+  boku dawały garb na tułowiu - odrzucone.
 - Gdy ręka wskaże, pod tekstem „Go Home” rysuje się od lewej do prawej linia 1 px (1,2-1,7 s), znika przy opuszczaniu ręki.
   Komponent sam znajduje na stronie element z tekstem dokładnie „Go Home” i ustawia mu `background-image` (gradient) -
   **zmiana tekstu przycisku zepsuje to powiązanie** (trzeba poprawić `goHomeText()`). Wyłączone przy reduced motion.
