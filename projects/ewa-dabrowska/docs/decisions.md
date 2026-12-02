@@ -85,6 +85,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Dopisane: gdy głowa dojdzie do końca obrotu, przycisk następnej pracy (warstwa **`next`** `j8Lq4KEXz` w 404-bar - tytuł +
   strzałka) na 0,6 s powiększa się do ~110% (scale 1.096; wcześniej 1.12) (CSS transition 0,3 s, od prawej krawędzi). Komponent szuka go po
   `data-framer-name="next"` - **nie zmieniaj nazwy tej warstwy**.
+- Korekta: puls spokojniejszy i dłuższy - CSS transition 0,7 s (cubic-bezier 0.45, 0, 0.25, 1), powiększony od 0,4 do 1,5 s
+  cyklu (wcześniej 0,3 s / 0,6 s). Na powiększeniu pod tytułem rysuje się linia 1 px od lewej do prawej, przy pomniejszaniu
+  znika od prawej do lewej (background-size na tekście w warstwie `next`).
 
 ### 2026-12-02 · Strona 404: Owl Spirit mruga, To Myself na końcu - ✅
 - `ArtworkMorph404.tsx` (stała `BLINK`): oczy sowy (małe zamknięte kontury, wys. < 8) w fazie „hold” co ok. 2,6 s mrugają -
