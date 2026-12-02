@@ -311,8 +311,8 @@ Komponent (bez overlay, bez custom code). Root wariantu = `<nav>`, pionowy stack
 ## Strona 404 `/404` `nmeRmMMOt` (2026-12-01)
 
 Breakpointy: Desktop `dh24mHek9` (1200, primary, tło Ink, overflow clip) · Tablet `AUNa1UIAj` (810) · Phone `RO5gjRpuH` (390).
-- **404-main** `ixUD3GWNC` (`<main>`, stack pionowy, 100vh, maxWidth 1600; padding D 136/56/56, T 120/20/40, P 104/12/40,
-  na telefonie wysokość auto) → **404-header** `EHMnd_QIe` (h1 „Page not found” `BYXNOBbQM` preset Hero Eyebrow, podtytuł
+- **404-main** `ixUD3GWNC` (`<main>`, stack pionowy, 100vh na wszystkich breakpointach, maxWidth 1600, padding 0 -
+  odstępy są na 404-work; struktura od 2026-12-02 opisana w decisions.md: nagłówek, 404-stage, podpis absolute na całą wysokość) → (od 2026-12-02 wewnątrz 404-work) **404-header** `EHMnd_QIe` (h1 „Page not found” `BYXNOBbQM` preset Hero Eyebrow, podtytuł
   `mv9uwEbsw` preset Body 2 Instrument) → **404-work-list** `hQWV05psn` (lista CMS Works, limit 1, filtr **Key = Current work**;
   Empty State `wE4yuHrJU`).
 - Zmienna strony **Current work** `BtnIJJvjR` (string, start `sloneczny-stwor`).
