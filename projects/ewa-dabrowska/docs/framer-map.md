@@ -308,31 +308,29 @@ Komponent (bez overlay, bez custom code). Root wariantu = `<nav>`, pionowy stack
 - W komponencie leży też ramka `GkUviYHV8` „OLD — stara wersja paska (nieużywana)” — kopia Piotra; Framer nie
   pozwala przenieść jej poza komponent. Można ją usunąć, gdy nie będzie potrzebna.
 
-## Strona 404 `/404` `nmeRmMMOt` (2026-12-01)
+## Strona 404 `/404` `nmeRmMMOt` (struktura od 2026-12-02)
 
-Breakpointy: Desktop `dh24mHek9` (1200, primary, tło Ink, overflow clip) · Tablet `AUNa1UIAj` (810) · Phone `RO5gjRpuH` (390).
-- **404-main** `ixUD3GWNC` (`<main>`, stack pionowy, 100vh na wszystkich breakpointach, maxWidth 1600, padding 0 -
-  odstępy są na 404-work; struktura od 2026-12-02 opisana w decisions.md: nagłówek, 404-stage, podpis absolute na całą wysokość) → (od 2026-12-02 wewnątrz 404-work) **404-header** `EHMnd_QIe` (h1 „Page not found” `BYXNOBbQM` preset Hero Eyebrow, podtytuł
-  `mv9uwEbsw` preset Body 2 Instrument) → **404-work-list** `hQWV05psn` (lista CMS Works, limit 1, filtr **Key = Current work**;
-  Empty State `wE4yuHrJU`).
-- Zmienna strony **Current work** `BtnIJJvjR` (string, start `sloneczny-stwor`).
-- Zmienna strony **Leaving work** `S4CIRADNf` (string, start `none`) - poprzednia praca do przenikania.
-- Element listy **404-work** `MA26rQnMR` → **404-row** `NTGWJqkqk` (poziomo, gap 64; telefon: pionowo, kolejność rysunek → pasek →
-  podpis) z **404-caption** `FvUhrn7xO` (szerokość 1fr, padding góra 120; w środku **content** `R11PtPCV8`: titles - Title (EN) `BWaiaMyJv`,
-  Original `odzygfCQZ` ukryty, gdy = tytuł EN; Short text `ZiwMf93Ej`; meta `g7Y5LUrYy` - wiersze Year / Material / Place, ukryte, gdy
-  pole puste; Appear on mount opacity 0 → 1, 0,7 s; oraz nakładka **404-caption (previous, fades out)** `G2QGDxOlO` - lista CMS z filtrem
-  Key = Leaving work, absolute, bez kliknięć, opacity 1 → 0, 0,7 s), **ArtworkMorph404 (drawing)** `uSspJhrOV` (kod,
-  telefon 420 px) i **404-bar (phone)** `avtdRDcov` (widoczny tylko na telefonie). Pod rzędem **404-bar** `hdD2tkFNP` (ukryty na
-  telefonie). Pasek: prev (`yyRRJJ6LV` / tel. `ksmyYQ9p8`, opacity 0,55) · counter („404 no.” + „ / 22”) · next (`j8Lq4KEXz` /
-  tel. `GGpyaQG73`); onTap = Set Variable Leaving work ← Key bieżącej pracy, Current work ← Key poprzedniej / następnej.
-  Strzałki w pasku (od 2026-12-02): węzły SVG „arrow left (svg)” / „arrow right (svg)” (20 × 12, kreska 1,3, biel) obok
-  tytułów; wcześniej znaki ← → w tekście. Ikona „arrow-right” z zestawu Icon Set nie renderowała się na ciemnym tle.
-- Plik kodu `ArtworkMorph404.tsx`: tylko rysunki (`DRAWINGS`) i animacja. Kontrolki: Work slug (= Key z CMS), Color, Line, Hold,
-  Morph, Frames/s, Wobble, Line boil, Autoplay, Hover pause, zdarzenia Next / Previous. Na canvasie statyczny rysunek.
-- Linter zgłasza „meta may collapse” - fałszywy alarm (wiersze mają widoczność zależną od CMS).
-  Do 2026-12-01 było tu zdjęcie na 100vh (asset `upB90nOTMYwzTQaqelwSzyhyfzc.jpg`) - usunięte na prośbę Piotra.
-- **navi - bez kreski** `kOddSwree` - instancja `navi-top` (absolute, góra, 100%, z-index 10, wariant menu-closed,
-  kolory domyślne jak na Home), **Line opacity = 0**; Navi-main-padding 56 / 20 / 12 (Desktop / Tablet / Phone).
+Breakpointy: Desktop `dh24mHek9` · Tablet `AUNa1UIAj` · Phone `RO5gjRpuH`. Zmienna strony **Current work** `BtnIJJvjR`
+(string, start `sloneczny-stwor`).
+
+```
+Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
+├─ navi - bez kreski `kOddSwree` (navi-top, absolute, góra)
+└─ 404-work-list `hQWV05psn` (lista CMS Works, limit 1, filtr Key = Current work; Empty State `wE4yuHrJU`)
+   └─ 404-work `MA26rQnMR` (jedyny element, cały ekran, stack pionowy; padding D 232/56/78/56, T 232/24/78/24,
+      │                      P 104/24/24/24 + space-between)
+      ├─ 404-header `LrJMk0SR3` („404” + „Page not found”; szer. 544 / T 300 / P 100%)
+      ├─ 404-info `enIdhGHuA` (1fr, wyśrodkowany w pionie między nagłówkiem a paskiem; Appear 1,1 s przenikanie)
+      │    ├─ Title (EN) `BWaiaMyJv`  ├─ Short text `ZiwMf93Ej` (max 420)  └─ meta `g7Y5LUrYy` (Year / Material / Place; ukryta na P)
+      ├─ ArtworkMorph404 (drawing) `uSspJhrOV` - ABSOLUTE: right 56, bottom 138, szer. 45%, wys. 68vh
+      │    (T: right 24, szer. 50%, wys. 60vh; P: w przepływie, 100% × 52vh, kolejność: po nagłówku)
+      └─ 404-bar `hdD2tkFNP` - ABSOLUTE: left/right 24, bottom 0 (linie jak Navi-line); P: w przepływie
+           prev `yyRRJJ6LV` (strzałka SVG + tytuł poprzedniej, opacity 0,55) · counter `CuqR7Lmf7` · next `j8Lq4KEXz`
+```
+- Kliknięcia (prev / next) i zdarzenia rysunku Next / Previous: Set Variable Current work ← Key poprzedniej / następnej pracy.
+- Plik kodu `ArtworkMorph404.tsx`: rysunki i animacja „Splot”; kontrolki Work slug (= Key), Color, Line, Hold, Morph, Frames/s,
+  Wobble, Line boil, Autoplay (tymczasowo wyłączony), Hover pause, zdarzenia Next / Previous.
+- Linter: „meta may collapse” - fałszywy alarm (wiersze zależne od CMS).
 
 ## navi-top `TResx8GqO` — nowy pasek z menu „roletą” (2026-11-21)
 

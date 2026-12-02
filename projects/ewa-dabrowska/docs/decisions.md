@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-02 · Strona 404: uproszczona struktura warstw - ✅
+- Piotr: poprzednia struktura była nielogiczna (7 poziomów, dwie listy CMS, puste ramki). Nowa: jedna lista CMS, której jedyny
+  element wypełnia ekran; w nim stack: nagłówek → 404-info (tytuł, opis, tabela; 1fr, wyśrodkowany między nagłówkiem a paskiem);
+  rysunek i pasek jako absolute w tym samym elemencie (te same dane, bez drugiej listy). Szczegóły i ID w framer-map.md.
+- Decyzje Piotra: tytuł = środek między nagłówkiem a paskiem; rysunek skaluje się z wysokością okna (68vh, prawa połowa);
+  polski tytuł usunięty z układu (zostaje w CMS); na telefonie tabela ukryta, kolejność nagłówek → rysunek → tytuł i opis → pasek.
+- Usunięte: 404-stage, 404-row, caption space, space above title, ramki bez nazw, osobny pasek telefonu, druga lista paska,
+  zmienna Leaving work.
+
 ### 2026-12-02 · Strona 404: pasek 404-bar jako element absolute poza elementem listy - ✅
 - Piotr wyniósł 404-bar poza 404-work (bezpośrednio w 404-main) i ustawił absolute (dół, 24 px po bokach). Poza listą CMS pasek
   tracił dane („Text”, „NAN / 22”) i akcje.
