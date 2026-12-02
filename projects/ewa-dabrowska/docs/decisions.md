@@ -32,7 +32,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   do pierwotnej długości przy zwężaniu: środkowa o 10%, kolejne coraz mniej, skrajne o ok. 4%.
 - Korekta 3: przy pełnym rozchyleniu robiła się pusta luka między bokiem a najbliższą linią wewnętrzną. Każdy bok ma teraz
   ukrytą pod sobą cienką kopię (`anc[2] = 2`), która przy rozchylaniu wysuwa się z krawędzi do środka (obrót 75% zamachu
-  boku, długość 94%) i chowa się z powrotem przy zwężaniu.
+  boku) i chowa się z powrotem przy zwężaniu. Długość: 98% boku w spoczynku, rośnie do 104% w szczycie (wcześniej stałe 94% - za krótkie).
 
 ### 2026-12-02 · Strona 404: pokaz skrócony do 9 prac - ✅
 - Wyłączone dodatkowo: Crawlers (`pelzacze`) i The Nursing Mother (`karmiaca`) - zostają w CMS, usunięte ich warstwy nagłówka.
