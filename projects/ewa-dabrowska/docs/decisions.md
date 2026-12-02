@@ -19,6 +19,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   w takt 1,6 s: ręce do ±12° (unoszą się i opadają razem), nogi do ±6° (w przeciwfazie do rąk). Taniec wchodzi przez 0,6 s
   i wygasa w ostatnich 0,5 s przed kolejną pracą. Przy stawie obrót słabnie, żeby kończyny nie odrywały się od tułowia.
   Konczyny rozpoznawane po punkcie startu konturu, kreskowanie po obszarze. Wyłączone przy reduced motion.
+- Korekta: taniec w pętli 6,2 s (start po 0,3 s) = 2 takty po 1,6 s ruchu, potem 3 s przerwy (wcześniej ruch ciągły,
+  ok. 3 powtórzenia na pokaz). Wejście i wyjście z ruchu wygładzone (0,3 s).
 
 ### 2026-12-02 · Strona 404: To Myself wskazuje „Go Home” - ✅
 - `ArtworkMorph404.tsx` (stała `POINT`): jej prawa ręka (po lewej patrząc od frontu) w fazie „hold” unosi się o 120° wokół
