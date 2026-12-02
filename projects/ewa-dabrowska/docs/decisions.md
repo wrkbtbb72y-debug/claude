@@ -1047,3 +1047,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ### (wcześniej) · Kierunek wizualny: ciemna galeria + duży szeryf + efekty scrolla — ✅
 - Odtworzone ze stanu projektu. Powody/inspiracje: _TODO — dopisać, jeśli były ustalenia_.
+
+## 2026-12-02 - 404: nagłówki 2-8 w jednej linii
+- Decyzja: nagłówki wszystkich prac oprócz Sun Creature są jednolinijkowe (Desktop i Tablet: szerokość wg treści, bez maxWidth). Ramka „404 headlines” (`wajfB1Psj`) ma stałą wysokość dwóch linii (Desktop 100px, Tablet 84px) i wyśrodkowanie w pionie, więc jedna linia stoi na środku dwulinijkowego nagłówka Sun Creature. Na Phone teksty łamią się do szerokości ekranu (w jednej linii by się nie zmieściły).
+- Powód: prośba użytkownika.
