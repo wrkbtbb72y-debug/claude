@@ -17,6 +17,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Zmiana (zastępuje zwroty głów powyżej - wyglądały źle):** wszystkie trzy świnki co 6 s unoszą się o 3 j. (skala rysunku
   źródłowego; 0,5-1,1 s w górę, do 3,0 s w górze, 3,6 s z powrotem), stopy zostają w miejscu, nogi się wydłużają
   (punkty od y 56 do 70 źródła przesuwają się proporcjonalnie). Ogonki bez zmian.
+- Przywrócone ruchy głów (Piotr chciał je zachować; źle wyglądał tylko skrót w poziomie), teraz bez skrótu, razem
+  z unoszeniem: duża pochyla pysk w dół o 6° (ku lewemu małemu, 0,5-1,8 s), potem o 12° (ku prawemu, 1,8-3,0 s);
+  lewe małe unosi głowę o 10° przy pierwszym, prawe przy drugim; powrót do 3,6 s. Pola: `hr` unoszenie, `ha`/`hb` głowy.
 - Wyjście z Herd (splot do kolejnej pracy, np. po kliknięciu The All-Nourisher): kształt przesuwa się w prawo (do ok. 5 j.
   w 1/3 splotu, potem wraca) z drobnymi podskokami kroków - wygląda, jakby stado ruszyło w prawo. `memory.slug` pamięta
   poprzednią pracę.
