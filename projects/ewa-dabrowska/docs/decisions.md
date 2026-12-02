@@ -19,6 +19,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   poprzednią pracę.
 - Ikona w repo (`content/ikony/herd.svg`) i w Figmie nadal ma jedno stworzenie - rysunek na 404 celowo się różni.
 
+### 2026-12-02 · Strona 404: The All-Nourisher - wymiona - ✅
+- W rysunku `wszechkarmicielka` w `ArtworkMorph404.tsx` falista kreska przez środek brzucha (y 26) zastąpiona wymionami:
+  6 zaokrąglonych płatów wzdłuż dolnej części brzucha (x 29-77, y 33-36,6), każdy z krótkim sutkiem (do y 37,9).
+  Ikona w repo (`content/ikony/wszechkarmicielka.svg`) i w Figmie bez zmian.
+
 ### 2026-12-02 · Strona 404: Rain Dance tańczy - ✅
 - `ArtworkMorph404.tsx` (stała `DANCE`): w fazie „hold” ręce i nogi (kontury + ich kreskowanie) kołyszą się wokół stawów
   w takt 1,6 s: ręce do ±12° (unoszą się i opadają razem), nogi do ±6° (w przeciwfazie do rąk). Taniec wchodzi przez 0,6 s
