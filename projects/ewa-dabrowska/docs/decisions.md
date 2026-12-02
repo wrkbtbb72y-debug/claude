@@ -1080,3 +1080,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-02 - 404 The All-Nourisher: prosięta podchodzą bliżej i wcześniej
 - Decyzja: przesunięcia prosiąt (`PIGLETS` [dx, dy]) zwiększone z ok. 4 do 8,5–11 j. w górę (uszy kończą ok. 3 j. pod brzuchem matki), w poziomie bez zmian: 4, 2, 0, -2, -4 (skrajne ku środkowi, środkowe prosto). Trzy kroki startują po 0,5 s zamiast 1,6 s; dalej bez powtarzania.
 - Powód: prośba użytkownika (większe przesunięcia w stronę matki, wcześniejszy start).
+
+## 2026-12-02 - 404 Herd: unoszenie z wydłużeniem samych nóg
+- Decyzja: przy unoszeniu (`frame.hr`) wszystko nad górną krawędzią nóg (y ≤ 60,3 w rysunku źródłowym: tułów, brzuch, łuki między nogami) idzie w górę w całości, a przesunięcie maleje liniowo do zera przy stopach (y 67,4). Rozciągają się więc tylko pionowe odcinki nóg, stopy zostają. Wcześniej waga malała już od y 56, przez co dół tułowia i łuki między nogami się wyginały.
+- Powód: prośba użytkownika.
