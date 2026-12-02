@@ -19,6 +19,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   poprzednią pracę.
 - Ikona w repo (`content/ikony/herd.svg`) i w Figmie nadal ma jedno stworzenie - rysunek na 404 celowo się różni.
 
+### 2026-12-02 · Strona 404: wszystkie animacje rysunków w pętli - ✅
+- `ArtworkMorph404.tsx`: animacje fazy „hold” liczą czas od osobnego zegara `a0` (start pracy), a nie od `t0` (zegar
+  autoplay, który przy najechaniu kursorem stoi). Dzięki temu przy pauzie (hover) i przy dłuższym „Hold” wszystko się
+  powtarza: Singers (oddech), Owl (przechył + mrugnięcie + otrzepanie, 4 s), Sun (spojrzenie, 4,4 s), To Myself (5 s),
+  Rain Dance (2 takty + 3 s przerwy, 6,2 s), Herd (ogonki ciągle, spojrzenia co 6 s), The All-Nourisher (prosięta
+  podchodzą i wracają, 8 s). Wygaszanie tańca/ogonków przed przejściem liczone od zegara autoplay.
+
 ### 2026-12-02 · Strona 404: The All-Nourisher - wymiona - ✅
 - W rysunku `wszechkarmicielka` w `ArtworkMorph404.tsx` falista kreska przez środek brzucha (y 26) zastąpiona wymionami:
   6 zaokrąglonych płatów wzdłuż dolnej części brzucha (x 29-77, y 33-36,6), każdy z krótkim sutkiem (do y 37,9).
