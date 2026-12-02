@@ -17,6 +17,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   proporcjonalnie do swojego kąta (wachlarz), więc zostają proste i wychodzą z tego samego punktu. Linie tułowia nie mają
   „gotowania” (boil), żeby się nie wiły. Wyłączone przy `prefers-reduced-motion`. Widać tylko w Preview / na stronie.
 - Pierwsza wersja (skalowanie +30% w poziomie) była za słaba, a linie wewnętrzne za bardzo drgały - zmienione na prośbę Piotra.
+- Korekta: `ROT` zmniejszony do 0,45 rad (ok. 26°) - 0,7 szło za bardzo na boki. Linie wewnętrzne nie są już idealnie
+  proste: w ruchu lekko gną się w łuk (do 2,2 j., jakby nie nadążały za rękami) i delikatnie drżą (60% boil, słabnie przy
+  czubku). Zewnętrzne boki dalej bez drżenia.
 
 ### 2026-12-02 · Strona 404: pokaz skrócony do 9 prac - ✅
 - Wyłączone dodatkowo: Crawlers (`pelzacze`) i The Nursing Mother (`karmiaca`) - zostają w CMS, usunięte ich warstwy nagłówka.
