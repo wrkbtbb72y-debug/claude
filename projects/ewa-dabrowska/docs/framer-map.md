@@ -322,8 +322,9 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
       ├─ 404-header `LrJMk0SR3` („404” + „Page not found”; szer. 544 / T 300 / P 100%)
       ├─ 404-info `enIdhGHuA` (1fr, wyśrodkowany w pionie między nagłówkiem a paskiem; Appear 1,1 s przenikanie)
       │    ├─ Title (EN) `BWaiaMyJv`  ├─ Short text `ZiwMf93Ej` (max 420)  └─ meta `g7Y5LUrYy` (Year / Material / Place; ukryta na P)
-      ├─ ArtworkMorph404 (drawing) `uSspJhrOV` - ABSOLUTE: right 56, bottom 138, szer. 45%, wys. 68vh
-      │    (T: right 24, szer. 50%, wys. 60vh; P: w przepływie, 100% × 52vh, kolejność: po nagłówku)
+      ├─ ArtworkMorph404 (drawing) `uSspJhrOV` - ABSOLUTE: right 56, bottom 138, szer. 640 px, wys. 58,5vh
+      │    (T: right 24, 440 px × 32,5vh; P: w przepływie, 320 px × 35vh, wyśrodkowany). Szerokość ramki stała i z zapasem,
+      │    więc rozmiar rysunku zależy tylko od wysokości okna, nie od szerokości (prośba Piotra 2026-12-02)
       └─ 404-bar `hdD2tkFNP` - ABSOLUTE: left/right 24, bottom 0 (linie jak Navi-line); P: w przepływie
            prev `yyRRJJ6LV` (strzałka SVG + tytuł poprzedniej, opacity 0,55) · counter `CuqR7Lmf7` · next `j8Lq4KEXz`
 ```
