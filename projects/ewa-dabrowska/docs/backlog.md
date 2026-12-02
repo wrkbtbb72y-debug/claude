@@ -65,7 +65,7 @@
       New Species (Nowy gatunek); prace ukryte na `/prace`: Girl with a Bun (Panna z kokiem), Relief (Płaskorzeźba),
       Olmec Head (Głowa olmecka), Heads and Busts (Głowy i popiersia); Micro voyagers bez zmian (oficjalny tytuł). Braki danych: **Kłos** (rok, materiał, miejsce, opis), **Słoneczny Stwór** (praktyka,
       materiał, opis), **Wszechkarmicielka** (praktyka, opis). Po akceptacji poprawić pola w CMS.
-- [x] Strona 404 - **docelowo ok. 10 prac** (zrobione: 9 prac, 2026-12-02) (decyzja Piotra).
+- [x] Strona 404 - **docelowo ok. 10 prac** (zrobione: 8 prac, 2026-12-02) (decyzja Piotra).
 - [ ] Strona 404 - **inne duże zdanie dla każdej pracy** (warstwy w ramce 404 headlines; teraz wszędzie ten sam tekst) - Piotr wpisuje ręcznie.
 - [x] **Strona 404 wg makiety Figma `570:346`** (2026-12-02): tło „404”, PAGE NOT FOUND w pasku, duże zdanie z CMS, kreska + meta.
 - [ ] Strona 404: **Autoplay wyłączony tymczasowo** (2026-12-02, prośba Piotra) - instancja ArtworkMorph404 (drawing) `uSspJhrOV`,
