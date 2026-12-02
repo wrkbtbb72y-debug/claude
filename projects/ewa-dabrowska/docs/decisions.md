@@ -13,6 +13,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-02 · Strona 404: Owl Spirit mruga, To Myself na końcu - ✅
 - `ArtworkMorph404.tsx` (stała `BLINK`): oczy sowy (małe zamknięte kontury, wys. < 8) w fazie „hold” co ok. 2,6 s mrugają -
   przez 0,3 s spłaszczają się do kreski i otwierają. Wyłączone przy `prefers-reduced-motion`. Widać tylko w Preview / na stronie.
+- Dopisane: przed mrugnięciem głowa (kontury nad szyją) przechyla się w lewo o 10° wokół szyi (35, 47). Cykl 3,4 s, start po 0,6 s:
+  przechył 0-0,4 s, mrugnięcie 0,7-1,0 s (z przechyloną głową), powrót 1,0-1,4 s. Przy „Hold” 4 s wypada jeden taki cykl na pokaz.
 - Kolejność pokazu 1-9: Sun Creature, Rain Dance, Herd, The All-Nourisher, Singers from Cered, Owl Spirit, Ear of Grain,
   New Species, To Myself (w kółko).
 
