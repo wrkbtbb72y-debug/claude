@@ -315,7 +315,7 @@ Breakpointy: Desktop `dh24mHek9` · Tablet `AUNa1UIAj` · Phone `RO5gjRpuH`. Zmi
 
 ```
 Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
-├─ navi - bez kreski `kOddSwree` (navi-top, absolute, góra)
+├─ navi - bez kreski `kOddSwree` (navi-top, absolute, góra; **Go Back = tak** - zamiast logo przycisk „Go Back” → `/`)
 └─ 404-work-list `hQWV05psn` (lista CMS Works, limit 1, filtr Key = Current work; Empty State `wE4yuHrJU`)
    └─ 404-work `MA26rQnMR` (jedyny element, cały ekran, stack pionowy; padding D 232/56/78/56, T 232/24/78/24,
       │                      P 104/24/24/24 + space-between)
