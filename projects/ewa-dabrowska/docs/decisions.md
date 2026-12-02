@@ -10,6 +10,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   trzy kopie tego samego rysunku: duże (skala 0,72) z tyłu po prawej i dwa małe (0,40 i 0,36) z przodu, wszystkie patrzą w lewo.
 - Ikona w repo (`content/ikony/herd.svg`) i w Figmie nadal ma jedno stworzenie - rysunek na 404 celowo się różni.
 
+### 2026-12-02 · Strona 404: Sun Creature spogląda w prawy dolny róg - ✅
+- `ArtworkMorph404.tsx` (stała `LOOK`): w fazie „hold” (cykl 4 s, start po 0,6 s) głowa-słońce (kontury z y <= 46) obraca się
+  o 7° zgodnie z ruchem wskazówek wokół szyi (26, 42), a twarz (elementy w środkowym kole) dodatkowo przesuwa się o
+  (1,3; 1,1) w prawo w dół, jak spojrzenie. Obrót 0,5 s, przytrzymanie 1,5 s, powrót 0,5 s. Wyłączone przy reduced motion.
+
 ### 2026-12-02 · Strona 404: Owl Spirit mruga, To Myself na końcu - ✅
 - `ArtworkMorph404.tsx` (stała `BLINK`): oczy sowy (małe zamknięte kontury, wys. < 8) w fazie „hold” co ok. 2,6 s mrugają -
   przez 0,3 s spłaszczają się do kreski i otwierają. Wyłączone przy `prefers-reduced-motion`. Widać tylko w Preview / na stronie.
