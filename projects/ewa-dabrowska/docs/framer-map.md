@@ -325,6 +325,8 @@ Breakpointy: Desktop `dh24mHek9` (1200, primary, tło Ink, overflow clip) · Tab
   telefon 420 px) i **404-bar (phone)** `avtdRDcov` (widoczny tylko na telefonie). Pod rzędem **404-bar** `hdD2tkFNP` (ukryty na
   telefonie). Pasek: prev (`yyRRJJ6LV` / tel. `ksmyYQ9p8`, opacity 0,55) · counter („404 no.” + „ / 22”) · next (`j8Lq4KEXz` /
   tel. `GGpyaQG73`); onTap = Set Variable Leaving work ← Key bieżącej pracy, Current work ← Key poprzedniej / następnej.
+  Strzałki w pasku (od 2026-12-02): węzły SVG „arrow left (svg)” / „arrow right (svg)” (20 × 12, kreska 1,3, biel) obok
+  tytułów; wcześniej znaki ← → w tekście. Ikona „arrow-right” z zestawu Icon Set nie renderowała się na ciemnym tle.
 - Plik kodu `ArtworkMorph404.tsx`: tylko rysunki (`DRAWINGS`) i animacja. Kontrolki: Work slug (= Key z CMS), Color, Line, Hold,
   Morph, Frames/s, Wobble, Line boil, Autoplay, Hover pause, zdarzenia Next / Previous. Na canvasie statyczny rysunek.
 - Linter zgłasza „meta may collapse” - fałszywy alarm (wiersze mają widoczność zależną od CMS).
