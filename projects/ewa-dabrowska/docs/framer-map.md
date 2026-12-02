@@ -41,7 +41,7 @@ Featured on Home `tG4628spA` · **Show on Works** `c4VVHNZrN` (Toggle, domyślni
 Cover image `DxHd9Q0PN` · Gallery `NYI0ZAt_H` · Description `NM5SrvrVs` (puste) · Materials `iGwXHAKjU` ·
 Dimensions `SSPzrvI4E` · Context `c28BHMS4b` · Collaborators `ZUuWu0sXo` · Location `CkNmLthkp` ·
 Country `GYOtKiSnZ` · Can visit `bP3XnnkGZ` (puste) · Google Maps `rzQH2k1i0` · Video `Dy1n8eRUL` ·
-Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · **Strona 404 (2026-12-01):** Title (EN) `zjoWU01jl` · Short text `KKaauZv8E` · Previous work `qxkq52G0f` / Next work `qXdUyc1fB` (referencje, kolejność rysunków, w kółko) · 404 no. `QxpxN6Wd9` · Key `GDF5fMUOd` (string = slug; do filtrów i Set Variable) · **404 headline** `rKKiSw4vx` (formatted text, duże zdanie po lewej na 404; na razie we wszystkich pracach to samo: „Darkness aside, *Sun Creature* shows the way”, 2026-12-02). · Works column `a4BoxkOG2` (enum 1-4 - kolumna na `/works`, Desktop Large) · Works offset `LJMNedZO8` (enum Top / Nudge / Middle / Bottom - przesunięcie zdjęcia w dół na `/works`, Desktop Large) · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`) · Column `CUp2nDYZa` (Left / Right - kolumna na `/works-2`).
+Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · **Strona 404 (2026-12-01):** Title (EN) `zjoWU01jl` · Short text `KKaauZv8E` · Previous work `qxkq52G0f` / Next work `qXdUyc1fB` (referencje, kolejność rysunków, w kółko) · 404 no. `QxpxN6Wd9` · Key `GDF5fMUOd` (string = slug; do filtrów i Set Variable). · Works column `a4BoxkOG2` (enum 1-4 - kolumna na `/works`, Desktop Large) · Works offset `LJMNedZO8` (enum Top / Nudge / Middle / Bottom - przesunięcie zdjęcia w dół na `/works`, Desktop Large) · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`) · Column `CUp2nDYZa` (Left / Right - kolumna na `/works-2`).
 
 **Exhibitions** `T6szg68Z3` — 18 wystaw. Pola: Title `rqF5Iwx_r` · Slug `eiaa4zvBL` · Year (number)
 `VzrrcKmZt` · Venue `N7AuqP9nD` · City `p75Rs9FWW` · Country `qQ9KgIhrq` · Type `VtyAOyIX1` (Solo,
@@ -321,8 +321,10 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
 ├─ navi - bez kreski `kOddSwree` (navi-top, absolute, góra; Go Back = tak; Line opacity 0,25)
 └─ 404-work-list `hQWV05psn` (lista CMS Works, limit 1, filtr Key = Current work; Empty State `wE4yuHrJU`)
    └─ 404-work `MA26rQnMR` (jedyny element, cały ekran, stack pionowy)
-      ├─ 404 headline `D5NOHUZ3y` - pole CMS **404 headline** (formatted text), preset per-tag 404 Headline;
-      │    Element ID `headline-404` (kursywa przez własny kod `W5j5XItDl`); ABSOLUTE: left 56 (T 24), środek wysokości ekranu, szer. 640 (T 400); P: w przepływie, na górze, 100%
+      ├─ 404 headlines `wajfB1Psj` - ramka ze **zwykłym tekstem (bez CMS)**: 22 warstwy „headline - <tytuł pracy>”, każda
+      │    widoczna tylko, gdy Current work = slug tej pracy (np. `QMMozJn19` - Sun Creature). Tekst wpisujesz ręcznie na canvasie;
+      │    preset 404 Headline, kursywa = fragment z fontem Instrument Serif Italic. ABSOLUTE: left 56 (T 24), środek wysokości,
+      │    szer. 640 (T 400); P: w przepływie, na górze, 100%. Nowa praca w pokazie 404 = zduplikuj warstwę i zmień slug w Visible.
       ├─ 404-info `enIdhGHuA` (1fr, dół; padding dolny 48 / P 24; Appear 1,1 s przenikanie)
       │    └─ title-meta `ICSF43ZrW` (gap 18): Title (EN) `BWaiaMyJv` → line `BgHbKluTq` (1 px, biel 18%, 352 px,
       │       przesunięta −32 px do krawędzi kreski nawigacji; T 300 / −24; P 120, środek) → meta `vY9f7hX52`
@@ -336,7 +338,7 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
 - Kliknięcia (prev / next) i zdarzenia rysunku Next / Previous: Set Variable Current work ← Key poprzedniej / następnej pracy.
 - Plik kodu `ArtworkMorph404.tsx`: rysunki i animacja „Splot”; kontrolki Work slug (= Key), Color, Line, Hold, Morph, Frames/s,
   Wobble, Line boil, Autoplay (tymczasowo wyłączony), Hover pause, zdarzenia Next / Previous.
-- Linter: kontrast „404 (tło)” - celowo (dekoracja); „brak presetu Heading 1” przy 404 headline - pole ma tylko akapity.
+- Linter: kontrast „404 (tło)” - celowo (dekoracja).
 
 ## navi-top `TResx8GqO` — nowy pasek z menu „roletą” (2026-11-21)
 

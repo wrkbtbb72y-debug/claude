@@ -80,8 +80,8 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 **Style strony 404 (2026-12-01):** 404 Work Title `eeYiKUZRH` (Instrument Serif 60 / tel. 40, 100%, h2) · 404 Work Original
 `ndSqTSDEw` (Instrument Serif kursywa 22 / 18, biel 55%) · 404 Label `PSX0Fnr0a` (Diatype 12, wersaliki, 0,12em, biel 55%) ·
 404 Value `EF_mU3lzs` (Diatype 14, Paper) · 404 Text `hv3Bt4R7b` (Instrument Serif 19 / 17, 135%, biel 80%) · 404 Nav `bUQ1zlL1w`
-(Instrument Serif kursywa 18 / 16) · **404 Headline** `z95rZl8xc` (Instrument Serif 50 / T 42 / P 34, 100%, Paper; per-tag
-paragraph dla pola CMS „404 headline”, 2026-12-02). Próg telefonu w tych stylach: 810 px.
+(Instrument Serif kursywa 18 / 16) · **404 Headline** `z95rZl8xc` (Instrument Serif 50 / T 42 / P 34, 100%, Paper;
+duże zdanie po lewej na 404, 2026-12-02). Próg telefonu w tych stylach: 810 px.
 
 Link style: `Contact Email Link` (`JrZOvXHMr`).
 

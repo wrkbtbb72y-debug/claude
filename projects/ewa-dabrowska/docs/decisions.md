@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-02 · Strona 404: duże zdanie jako zwykły tekst, nie z CMS - ✅ (zastępuje część wpisu niżej o polu CMS)
+- Piotr: w CMS kursywa wychodziła złym fontem (Framer nie pozwala nadać fontu fragmentowi tekstu z CMS) - zdanie ma być zwykłym
+  tekstem pisanym ręcznie, osobnym dla każdej pracy.
+- Ramka **404 headlines** `wajfB1Psj` w elemencie listy: 22 warstwy tekstu, każda widoczna przy swojej pracy (Current work = slug).
+  Na start wszędzie „Darkness aside, *Sun Creature* shows the way”. Kursywa to fragment z fontem Instrument Serif Italic.
+- Usunięte: pole CMS „404 headline”, warstwa związana z CMS i własny kod z obejściem kursywy.
+
 ### 2026-12-02 · Strona 404: układ przeniesiony z makiety Figmy (`570:346`) - ✅
 - Prośba Piotra: 404 ma wyglądać jak makieta „Frame 1” w Figmie „E.D. Web”. Zrobione: duże, prawie niewidoczne „404” w tle
   (biel 4%), „PAGE NOT FOUND” na środku paska u góry (h1), duże zdanie po lewej na środku wysokości, pod tytułem pracy krótka
