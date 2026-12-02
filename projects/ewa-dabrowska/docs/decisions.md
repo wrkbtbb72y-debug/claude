@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-02 · Strona 404: linie 404-bar tej samej długości co kreska nawigacji - ✅
+- Navi-line w navi-top jest absolute z odstępem **24 px** od krawędzi na każdym breakpoincie; linie paska kończyły się na krawędzi
+  treści (56 / 20 / 12 px).
+- Desktop: 404-work padding boczny 24, a nagłówek, row i teksty paska mają po 32 px wewnątrz (treść dalej na 56 px, linie od 24 px).
+  Tablet: wszystko na 24 px (treść przesunięta o 4 px, równo z logo). Telefon: pasek w ramce **404-bar (phone) wrap** `uk9Uir7ID`
+  z odstępem 12 px (linie 24 px od krawędzi).
+
 ### 2026-12-02 · Strona 404: tytuł pracy zawsze na środku wysokości ekranu (wariant 1 „scena na cały ekran”) - ✅
 - Prośba Piotra: stack z tytułem (`titles` `bk02zcm9H`) zawsze w połowie wysokości ekranu; rysunek ma zostać tej samej wielkości;
   na telefonie układ jak na jego szkicu (jeden ekran: nagłówek, rysunek, wyśrodkowany tytuł i opis, pasek na dole).
