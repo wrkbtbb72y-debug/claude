@@ -24,7 +24,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Dopisane: po powrocie głowy (2,0-2,9 s cyklu) sowa „otrzepuje piórka” - tułów (bez głowy i linii ziemi) lekko ściska się
   do środka (max 4%) i drobno drży (max 0,35 j., kreski piór naprzemiennie); stopy zostają w miejscu, efekt rośnie ku górze.
 - Korekta: drżenie do 0,5 j.; kontur brzucha przy ściśnięciu spłaszcza owalne boki (najmocniej w połowie wysokości, do 9%);
-  kreski piór „gotują się” słabiej (40% boil i wobble), żeby mniej się wiły.
+  kreski piór „gotują się” słabiej (15% boil i wobble - najpierw 40%, nadal za dużo), żeby mniej się wiły.
 - Kolejność pokazu 1-9: Sun Creature, Rain Dance, Herd, The All-Nourisher, Singers from Cered, Owl Spirit, Ear of Grain,
   New Species, To Myself (w kółko).
 
