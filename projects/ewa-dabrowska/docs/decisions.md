@@ -12,8 +12,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Duże zdanie jest polem CMS „404 headline”** (formatted text), bo Piotr chce mieć inne zdanie dla każdej pracy. Na razie we
   wszystkich 27 pracach ten sam tekst „Darkness aside, *Sun Creature* shows the way” (kursywa = znacznik italic).
 - Opis pracy (Short text) ukryty, bo nie ma go w makiecie (pole w CMS zostaje). Hamburger w pasku został (komponent navi-top).
-- ⚠ Kursywa w polu CMS: na screenshotach canvasu „Sun Creature” wychodzi zastępczym groteskiem zamiast kursywy Instrument Serif;
-  Framer nie pozwala nadać fontu fragmentowi tekstu z CMS. Sprawdzić w podglądzie (Preview) - zob. backlog.
+- Kursywa w polu CMS renderowała się zastępczym groteskiem (także w Preview - screen Piotra). Framer nie pozwala nadać fontu
+  fragmentowi tekstu z CMS, a preset nie ma ustawienia kursywy. **Obejście:** 404 headline ma Element ID `headline-404`, a własny
+  kod strony **„404: kursywa w 404 headline”** `W5j5XItDl` (Head End, tylko `/404`) ładuje kursywę Instrument Serif z Google Fonts
+  i ustawia ją dla `em`/`i` w tym elemencie. Działa tylko w Preview / na opublikowanej stronie, na canvasie nadal widać zły font.
 
 ### 2026-12-02 · Strona 404: nowy układ sekcji z pracą - makieta w Figmie - 🟡 (do przeniesienia do Framera)
 - Piotr wybrał układ (na bazie propozycji A-E): nagłówek „404” obok „PAGE NOT FOUND” w poziomie; pod spodem tytuł pracy
