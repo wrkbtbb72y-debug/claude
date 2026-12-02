@@ -10,6 +10,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   trzy kopie tego samego rysunku: duże (skala 0,72) z tyłu po prawej i dwa małe (0,40 i 0,36) z przodu, wszystkie patrzą w lewo.
 - Ikona w repo (`content/ikony/herd.svg`) i w Figmie nadal ma jedno stworzenie - rysunek na 404 celowo się różni.
 
+### 2026-12-02 · Strona 404: pokaz skrócony do 9 prac - ✅
+- Wyłączone dodatkowo: Crawlers (`pelzacze`) i The Nursing Mother (`karmiaca`) - zostają w CMS, usunięte ich warstwy nagłówka.
+  Kolejność 1-9: Sun Creature, Rain Dance, Herd, The All-Nourisher, Singers from Cered, Owl Spirit, To Myself, Ear of Grain,
+  New Species (w kółko). Licznik „01 / 09” (suffix z zerem wiodącym, jak numer bieżącej pracy). Cel „ok. 10 prac” osiągnięty.
+
 ### 2026-12-02 · Strona 404: pokaz skrócony do 11 prac - ✅
 - Wyłączony dodatkowo Billboard (zostaje w CMS, usunięta też jego warstwa nagłówka). Kolejność 1-11: Sun Creature,
   Rain Dance, Herd, The All-Nourisher, Crawlers, The Nursing Mother, Singers from Cered, Owl Spirit, To Myself, Ear of Grain,
