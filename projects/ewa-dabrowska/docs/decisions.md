@@ -10,6 +10,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   trzy kopie tego samego rysunku: duże (skala 0,72) z tyłu po prawej i dwa małe (0,40 i 0,36) z przodu, wszystkie patrzą w lewo.
 - Ikona w repo (`content/ikony/herd.svg`) i w Figmie nadal ma jedno stworzenie - rysunek na 404 celowo się różni.
 
+### 2026-12-02 · Strona 404: pokaz skrócony do 12 prac - ✅
+- Wyłączona dodatkowo Reclining Goddess (zostaje w CMS, usunięta też jej warstwa nagłówka). Kolejność 1-12: Sun Creature,
+  Rain Dance, Herd, The All-Nourisher, Crawlers, The Nursing Mother, Singers from Cered, Owl Spirit, To Myself, Ear of Grain,
+  Billboard, New Species (w kółko). Licznik „01 / 12”.
+
 ### 2026-12-02 · Strona 404: pokaz skrócony do 13 prac - ✅
 - Wyłączone dodatkowo: Trace, Kroppemaan, Mr and Mrs Sponge (zostają w CMS). Kolejność 1-13: Sun Creature, Rain Dance, Herd,
   Reclining Goddess, The All-Nourisher, Crawlers, The Nursing Mother, Singers from Cered, Owl Spirit, To Myself, Ear of Grain,
