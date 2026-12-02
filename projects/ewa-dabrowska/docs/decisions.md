@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-02 · Strona 404: pasek 404-bar jako element absolute poza elementem listy - ✅
+- Piotr wyniósł 404-bar poza 404-work (bezpośrednio w 404-main) i ustawił absolute (dół, 24 px po bokach). Poza listą CMS pasek
+  tracił dane („Text”, „NAN / 22”) i akcje.
+- **Rozwiązanie:** pasek jest elementem własnej listy CMS **404-bar-list (absolute)** `u9GYs3Dbr` (Works, limit 1, filtr Key =
+  Current work); to lista jest absolute (left/right 24, bottom 0, z-index 1). Teksty, licznik i akcje przepięte na tę listę.
+  Obie listy słuchają tej samej zmiennej strony, więc zmieniają się razem. Na telefonie lista ukryta (tam działa pasek pod podpisem).
+- 404-stage ma dolny odstęp 138 px (miejsce po pasku), więc rysunek zachował rozmiar.
+- Przy okazji: na telefonie ramka z tytułem i opisem (nowa, 1fr) zwijała się do 0 - ustawiona na wysokość auto. Nagłówek
+  „404 / Page not found” jest teraz w „space above title”, które na telefonie jest ukryte (do decyzji Piotra).
+
 ### 2026-12-02 · Strona 404: linie 404-bar tej samej długości co kreska nawigacji - ✅
 - Navi-line w navi-top jest absolute z odstępem **24 px** od krawędzi na każdym breakpoincie; linie paska kończyły się na krawędzi
   treści (56 / 20 / 12 px).
