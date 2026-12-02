@@ -1067,3 +1067,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-02 - 404: tytuł pracy zawsze na tej samej wysokości
 - Decyzja: meta (`vY9f7hX52`) ma min. wysokość 46 px (dwie linie) i wyrównanie do góry, więc zawijanie meta do drugiej linii nie podnosi już tytułu i kreski. Na Desktop meta mieści się w jednej linii, więc dolny padding 404-info zmniejszony z 48 do 19 px (Tablet 48 bez zmian) - tytuły na Desktop zostały tam, gdzie były. Na Tablet tytuły stoją teraz tam, gdzie wcześniej stały prace z dwulinijkową meta.
 - Powód: prośba użytkownika (tytuły prac mają być zawsze w jednej linii poziomej).
+
+## 2026-12-02 - 404 To Myself: podniesiona ręka według wzoru
+- Decyzja: zamiast obrotu ręki z wagami kontur ma zdefiniowany kształt docelowy (`ARM_RK` / `armUp()` w `ArtworkMorph404.tsx`): prosta ręka w górę-w lewo, zaokrąglona dłoń, wcięcie przy szyi, łuk pod pachą przechodzący w bok tułowia - wg rysunku od Piotra. Ruch: każdy punkt konturu idzie po łuku wokół barku (15, 30), interpolując kąt i odległość. Odcinki konturu w spoczynku przypisane do odcinków kształtu docelowego (`ARM_AK` ↔ `ARM_RK`), żeby ręka przy unoszeniu nie zmieniała kształtu. Kreska na ręce dalej obraca się i znika.
+- Powód: prośba użytkownika (podniesiona ręka ma wyglądać jak na rysunku).
