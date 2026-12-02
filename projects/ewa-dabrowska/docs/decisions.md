@@ -15,6 +15,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - `ArtworkMorph404.tsx` (stała `POINT`): jej prawa ręka (po lewej patrząc od frontu) w fazie „hold” unosi się o 120° wokół
   barku (15, 32) i wskazuje lewy górny róg (0,6-1,2 s), trzyma do 3,2 s, opada do 3,8 s. Przy barku obrót słabnie, żeby ręka
   nie odrywała się od tułowia. Raz na pokaz (przy „Hold” 4 s).
+- Korekta: pierwsza wersja robiła nienaturalne wgniecenie przy barku. Teraz obrót wokół (15, 30): ręka obraca się sztywno,
+  łuk barku stopniowo (do 85%, żeby bark się unosił), a bok tułowia pod pachą lekko podąża (do 35%). Wariant sprawdzony
+  w lokalnym renderze SVG (te same próbki co komponent).
 - Gdy ręka wskaże, pod tekstem „Go Home” rysuje się od lewej do prawej linia 1 px (1,2-1,7 s), znika przy opuszczaniu ręki.
   Komponent sam znajduje na stronie element z tekstem dokładnie „Go Home” i ustawia mu `background-image` (gradient) -
   **zmiana tekstu przycisku zepsuje to powiązanie** (trzeba poprawić `goHomeText()`). Wyłączone przy reduced motion.
