@@ -118,6 +118,8 @@
 - [ ] **Contact:** podstrona z widocznym e-mailem + formularzem (formularz ⇒ Privacy Policy).
 - [ ] `/prace` IN SITU: dane od artystki - „Słoneczny Stwór” (opis, kontekst, materiał, link) i „Kłos” (wszystko poza linkiem);
       mapy dla Słonecznego Stwora, Kłosa i Pełzaczy (zrzut widoku 3D Google Maps → `tools/map-engrave.py`).
+- [ ] **Materiały tymczasowe w CMS „Works” (Piotr, 2026-12-02):** „Kłos” i „Państwo Gąbczakowie” - wpisane materiały
+      są robocze; podmienić na dane od artystki (i potem przetłumaczyć na PL).
 - [ ] **Czekamy na artystkę:** inspiracje, lokalizacje prac do mapy, prawdziwy e-mail,
       wybór logotypów instytucji (kandydaci w `content/awards-press.md`), szkic znaku (bez terminu).
       Linki YouTube — 4 są w portfolio (`awards-press.md` → Filmy); zapytać o kolejne (np. „Spójnia”).
