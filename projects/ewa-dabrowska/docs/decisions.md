@@ -40,9 +40,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - W rysunku `wszechkarmicielka` w `ArtworkMorph404.tsx` falista kreska przez środek brzucha (y 26) zastąpiona wymionami:
   6 zaokrąglonych płatów wzdłuż dolnej części brzucha (x 29-77, y 33-36,6), każdy z krótkim sutkiem (do y 37,9).
 - Korekta: wymiona 1,5 j. wyżej (y 31,5-35,1, sutki do 36,4). Prosięta dostały malutkie zakręcone ogonki po lewej, na środku wysokości owalnego tułowia
-  (osobna ścieżka sw 1.35). Animacja (cykl 8 s): 1,8-2,6 s prosięta przysuwają się do maciory w całości (z nogami) o 4 j.
-  w górę, do 5,4 s zostają, do 6,2 s wracają (`PIGLETS`, `pigletShift`); kolejny splot rusza z bieżącej pozycji. Pierwsza
-  wersja (tułów w górę, wydłużone nogi, start po 3 s) odrzucona.
+  (osobna ścieżka sw 1.35). Animacja (bez powtarzania): od 1,6 s prosięta idą do wymion w trzech krokach (po 0,45 s, co
+  0,6 s, z małym podskokiem) i zostają tam do przejścia. Każde po swojej linii (`PIGLETS` [x, y, dx, dy]): dwa lewe w górę
+  i lekko w prawo (+4, +2), środkowe prosto w górę, dwa prawe w górę i lekko w lewo (-2, -4); dy -4. Wcześniejsze wersje
+  (wydłużone nogi; pętla 8 s) odrzucone.
   Ikona w repo (`content/ikony/wszechkarmicielka.svg`) i w Figmie bez zmian.
 
 ### 2026-12-02 · Strona 404: Rain Dance tańczy - ✅
