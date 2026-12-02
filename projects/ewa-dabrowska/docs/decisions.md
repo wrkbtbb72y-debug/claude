@@ -11,6 +11,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Zmiana: cały rysunek odbity lustrzanie (x -> 110 - x), stworzenia patrzą w prawo; duże jest teraz po lewej z tyłu.
 - Ikona w repo (`content/ikony/herd.svg`) i w Figmie nadal ma jedno stworzenie - rysunek na 404 celowo się różni.
 
+### 2026-12-02 · Strona 404: Rain Dance tańczy - ✅
+- `ArtworkMorph404.tsx` (stała `DANCE`): w fazie „hold” ręce i nogi (kontury + ich kreskowanie) kołyszą się wokół stawów
+  w takt 1,6 s: ręce do ±12° (unoszą się i opadają razem), nogi do ±6° (w przeciwfazie do rąk). Taniec wchodzi przez 0,6 s
+  i wygasa w ostatnich 0,5 s przed kolejną pracą. Przy stawie obrót słabnie, żeby kończyny nie odrywały się od tułowia.
+  Konczyny rozpoznawane po punkcie startu konturu, kreskowanie po obszarze. Wyłączone przy reduced motion.
+
 ### 2026-12-02 · Strona 404: To Myself wskazuje „Go Home” - ✅
 - `ArtworkMorph404.tsx` (stała `POINT`): jej prawa ręka (po lewej patrząc od frontu) w fazie „hold” unosi się o 120° wokół
   barku (15, 32) i wskazuje lewy górny róg (0,6-1,2 s), trzyma do 3,2 s, opada do 3,8 s. Przy barku obrót słabnie, żeby ręka
