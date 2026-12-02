@@ -12,6 +12,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Animacja (faza „hold”): ogonki (kreska sw 1.5) kołyszą się ±16° wokół nasady, takt 0,8 s, każde zwierzę w innej fazie.
   Głowa dużego (x > 55, y < 55, szyja w (57, 44)): 0,5-1,1 s zwraca się ku lewemu małemu (skrót w poziomie do 80% = obrót
   do widza + 5° w dół), 1,8-2,4 s ku prawemu małemu (12° w dół, pysk w prawo w dół), 3,0-3,6 s wraca.
+- Małe odwzajemniają spojrzenie w tym samym czasie: lewe (szyja 51,5/85,9) przy pierwszym zwrocie, prawe (szyja 96/84,6)
+  przy drugim - głowa unosi się o 10° i skraca do 85% (zwrot w górę w lewo, ku dużemu).
 - Ikona w repo (`content/ikony/herd.svg`) i w Figmie nadal ma jedno stworzenie - rysunek na 404 celowo się różni.
 
 ### 2026-12-02 · Strona 404: Rain Dance tańczy - ✅
