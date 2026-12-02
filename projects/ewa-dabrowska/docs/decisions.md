@@ -14,6 +14,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   do widza + 5° w dół), 1,8-2,4 s ku prawemu małemu (12° w dół, pysk w prawo w dół), 3,0-3,6 s wraca.
 - Małe odwzajemniają spojrzenie w tym samym czasie: lewe (szyja 51,5/85,9) przy pierwszym zwrocie, prawe (szyja 96/84,6)
   przy drugim - głowa unosi się o 10° i skraca do 85% (zwrot w górę w lewo, ku dużemu).
+- **Zmiana (zastępuje zwroty głów powyżej - wyglądały źle):** wszystkie trzy świnki co 6 s unoszą się o 3 j. (skala rysunku
+  źródłowego; 0,5-1,1 s w górę, do 3,0 s w górze, 3,6 s z powrotem), stopy zostają w miejscu, nogi się wydłużają
+  (punkty od y 56 do 70 źródła przesuwają się proporcjonalnie). Ogonki bez zmian.
 - Wyjście z Herd (splot do kolejnej pracy, np. po kliknięciu The All-Nourisher): kształt przesuwa się w prawo (do ok. 5 j.
   w 1/3 splotu, potem wraca) z drobnymi podskokami kroków - wygląda, jakby stado ruszyło w prawo. `memory.slug` pamięta
   poprzednią pracę.
