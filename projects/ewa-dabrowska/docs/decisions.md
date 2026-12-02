@@ -20,6 +20,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Korekta: `ROT` zmniejszony do 0,45 rad (ok. 26°) - 0,7 szło za bardzo na boki. Linie wewnętrzne nie są już idealnie
   proste: w ruchu lekko gną się w łuk (do 2,2 j., jakby nie nadążały za rękami) i delikatnie drżą (60% boil, słabnie przy
   czubku). Zewnętrzne boki dalej bez drżenia.
+- Korekta 2: `ROT` = 0,36 rad (ok. 21°, o 20% mniej). Linie wewnętrzne przy rozchyleniu subtelnie się wydłużają i wracają
+  do pierwotnej długości przy zwężaniu: środkowa o 10%, kolejne coraz mniej, skrajne o ok. 4%.
 
 ### 2026-12-02 · Strona 404: pokaz skrócony do 9 prac - ✅
 - Wyłączone dodatkowo: Crawlers (`pelzacze`) i The Nursing Mother (`karmiaca`) - zostają w CMS, usunięte ich warstwy nagłówka.
