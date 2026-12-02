@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-02 · Strona 404: pokaz skrócony z 22 do 16 prac - ✅
+- Piotr chce ok. 10 prac w pokazie 404. Wyłączone (nie usunięte z CMS): Planetnik, Little Flames, Animal, Leaves,
+  Reconstruction of a Tree, Whirling - pole „404 no.” = 0, puste Previous / Next, usunięte ich warstwy w 404 headlines.
+- Nowa kolejność 1-16: Sun Creature, Rain Dance, Herd, Reclining Goddess, The All-Nourisher, Crawlers, The Nursing Mother,
+  Singers from Cered, Trace, Owl Spirit, Kroppemaan, To Myself, Ear of Grain, Mr and Mrs Sponge, Billboard, New Species
+  (w kółko). Licznik „01 / 16”. Trace zostaje do decyzji Piotra.
+- Jak wyłączyć kolejną pracę: w CMS „404 no.” = 0 i wyczyścić jej Previous / Next, przepiąć Next poprzedniej i Previous
+  następnej, przenumerować, zmienić sufiks licznika (`CuqR7Lmf7`), usunąć warstwę w 404 headlines.
+
 ### 2026-12-02 · Strona 404: duże zdanie jako zwykły tekst, nie z CMS - ✅ (zastępuje część wpisu niżej o polu CMS)
 - Piotr: w CMS kursywa wychodziła złym fontem (Framer nie pozwala nadać fontu fragmentowi tekstu z CMS) - zdanie ma być zwykłym
   tekstem pisanym ręcznie, osobnym dla każdej pracy.
