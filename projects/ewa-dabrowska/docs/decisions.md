@@ -11,6 +11,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Zmiana: cały rysunek odbity lustrzanie (x -> 110 - x), stworzenia patrzą w prawo; duże jest teraz po lewej z tyłu.
 - Ikona w repo (`content/ikony/herd.svg`) i w Figmie nadal ma jedno stworzenie - rysunek na 404 celowo się różni.
 
+### 2026-12-02 · Strona 404: To Myself wskazuje „Go Home” - ✅
+- `ArtworkMorph404.tsx` (stała `POINT`): jej prawa ręka (po lewej patrząc od frontu) w fazie „hold” unosi się o 120° wokół
+  barku (15, 32) i wskazuje lewy górny róg (0,6-1,2 s), trzyma do 3,2 s, opada do 3,8 s. Przy barku obrót słabnie, żeby ręka
+  nie odrywała się od tułowia. Raz na pokaz (przy „Hold” 4 s).
+- Gdy ręka wskaże, pod tekstem „Go Home” rysuje się od lewej do prawej linia 1 px (1,2-1,7 s), znika przy opuszczaniu ręki.
+  Komponent sam znajduje na stronie element z tekstem dokładnie „Go Home” i ustawia mu `background-image` (gradient) -
+  **zmiana tekstu przycisku zepsuje to powiązanie** (trzeba poprawić `goHomeText()`). Wyłączone przy reduced motion.
+
 ### 2026-12-02 · Strona 404: Sun Creature spogląda w prawy dolny róg - ✅
 - `ArtworkMorph404.tsx` (stała `LOOK`): w fazie „hold” (własny cykl 5,5 s - wcześniej 4 s, przerwa była za krótka; start po 0,6 s) głowa-słońce (kontury z y <= 46) obraca się
   o 7° zgodnie z ruchem wskazówek wokół szyi (26, 42), a twarz (elementy w środkowym kole) dodatkowo przesuwa się o
