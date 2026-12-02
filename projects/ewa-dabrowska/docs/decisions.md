@@ -1084,3 +1084,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-02 - 404 Herd: unoszenie z wydłużeniem samych nóg
 - Decyzja: przy unoszeniu (`frame.hr`) wszystko nad górną krawędzią nóg (y ≤ 60,3 w rysunku źródłowym: tułów, brzuch, łuki między nogami) idzie w górę w całości, a przesunięcie maleje liniowo do zera przy stopach (y 67,4). Rozciągają się więc tylko pionowe odcinki nóg, stopy zostają. Wcześniej waga malała już od y 56, przez co dół tułowia i łuki między nogami się wyginały.
 - Powód: prośba użytkownika.
+
+## 2026-12-02 - 404: kreska pod tytułem na Tablet równo z pozostałymi
+- Decyzja: na Tablet kreska `BgHbKluTq` bez przesunięcia (translateX 0 zamiast −24 px), więc zaczyna się na 24 px, równo z kreskami nawigacji i paska 404. Desktop bez zmian (−32 px).
+- Powód: prośba użytkownika.
