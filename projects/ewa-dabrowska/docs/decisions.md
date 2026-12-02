@@ -1059,3 +1059,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-02 - 404: wejście dużych napisów słowo po słowie
 - Decyzja: wszystkie 8 nagłówków 404 mają natywny Text Effect Framera: trigger „On Mount” (odpala się przy każdej zmianie pracy), podział na słowa, start 0,15 s, każde słowo z przezroczystości, 14 px niżej i rozmycia 6 px, tween 0,7 s, kolejne słowa co 0,1 s. Ustawione na warstwach głównych, Tablet i Phone dziedziczą.
 - Powód: prośba użytkownika o bardziej atrakcyjne wejście napisów.
+
+## 2026-12-02 - 404: tytuł i linia we wspólnym stacku
+- Decyzja: Title (EN) i line są w nowym stacku `title-line` (`UmRjS2eQ8`, gap 18 px) wewnątrz `title-meta`. Gap `title-line` = odstęp tytuł–linia, gap `title-meta` = odstęp linia–meta; można je ustawiać niezależnie. Wygląd bez zmian.
+- Powód: prośba użytkownika.
