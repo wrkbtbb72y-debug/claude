@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-02 · Materiały „Kłosa” i „Państwa Gąbczaków” w CMS są tymczasowe - ✅
+- Piotr: materiały wpisane w CMS „Works” (pole Materials) dla tych dwóch prac są robocze, do podmiany na dane od artystki.
+- Nie traktować ich jako potwierdzonych faktów (np. w alt-tekstach, opisach, tłumaczeniu PL). Wpis w backlogu i w `content/works.csv` (notes).
+- Przy okazji: projekt nie ma jeszcze wersji językowej PL we Framerze; „Materials” jest tylko po angielsku.
+
 ### 2026-12-01 · Strona 404: poprawka mignięcia rysunku przy zmianie pracy - ✅
 - Nagranie Piotra: po kliknięciu „następna” rysunek na chwilę znikał / pokazywał inny kształt i dopiero potem się przekształcał.
 - Przyczyna: element listy CMS tworzy się od nowa, a nowa kopia komponentu przez pierwszą klatkę brała nieaktualny kształt
