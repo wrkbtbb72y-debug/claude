@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-02 · Strona 404: rysunek „Herd” - jedno duże stworzenie i dwa małe - ✅
+- Prośba Piotra: na rysunku Herd było tylko jedno stworzenie. W `ArtworkMorph404.tsx` (wpis `herd`, ramka 110 × 100) są teraz
+  trzy kopie tego samego rysunku: duże (skala 0,72) z tyłu po prawej i dwa małe (0,40 i 0,36) z przodu, wszystkie patrzą w lewo.
+- Ikona w repo (`content/ikony/herd.svg`) i w Figmie nadal ma jedno stworzenie - rysunek na 404 celowo się różni.
+
 ### 2026-12-02 · Strona 404: pokaz skrócony do 13 prac - ✅
 - Wyłączone dodatkowo: Trace, Kroppemaan, Mr and Mrs Sponge (zostają w CMS). Kolejność 1-13: Sun Creature, Rain Dance, Herd,
   Reclining Goddess, The All-Nourisher, Crawlers, The Nursing Mother, Singers from Cered, Owl Spirit, To Myself, Ear of Grain,
