@@ -34,11 +34,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   **zmiana tekstu przycisku zepsuje to powiązanie** (trzeba poprawić `goHomeText()`). Wyłączone przy reduced motion.
 
 ### 2026-12-02 · Strona 404: Sun Creature spogląda w prawy dolny róg - ✅
-- `ArtworkMorph404.tsx` (stała `LOOK`): w fazie „hold” (własny cykl 5,5 s - wcześniej 4 s, przerwa była za krótka; start po 0,6 s) głowa-słońce (kontury z y <= 46) obraca się
+- `ArtworkMorph404.tsx` (stała `LOOK`): w fazie „hold” (własny cykl 4,9 s = 2,5 s ruchu + 2,4 s przerwy; wcześniej 4 s, potem 5,5 s; start po 0,6 s) głowa-słońce (kontury z y <= 46) obraca się
   o 7° zgodnie z ruchem wskazówek wokół szyi (26, 42), a twarz (elementy w środkowym kole) dodatkowo przesuwa się o
   (1,3; 1,1) w prawo w dół, jak spojrzenie. Obrót 0,5 s, przytrzymanie 1,5 s, powrót 0,5 s. Wyłączone przy reduced motion.
 - Dopisane: gdy głowa dojdzie do końca obrotu, przycisk następnej pracy (warstwa **`next`** `j8Lq4KEXz` w 404-bar - tytuł +
-  strzałka) na 0,6 s powiększa się do 112% (CSS transition 0,3 s, od prawej krawędzi). Komponent szuka go po
+  strzałka) na 0,6 s powiększa się do ~110% (scale 1.096; wcześniej 1.12) (CSS transition 0,3 s, od prawej krawędzi). Komponent szuka go po
   `data-framer-name="next"` - **nie zmieniaj nazwy tej warstwy**.
 
 ### 2026-12-02 · Strona 404: Owl Spirit mruga, To Myself na końcu - ✅
