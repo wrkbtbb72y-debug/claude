@@ -322,7 +322,7 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
 └─ 404-work-list `hQWV05psn` (lista CMS Works, limit 1, filtr Key = Current work; Empty State `wE4yuHrJU`)
    └─ 404-work `MA26rQnMR` (jedyny element, cały ekran, stack pionowy)
       ├─ 404 headline `D5NOHUZ3y` - pole CMS **404 headline** (formatted text), preset per-tag 404 Headline;
-      │    ABSOLUTE: left 56 (T 24), środek wysokości ekranu, szer. 640 (T 400); P: w przepływie, na górze, 100%
+      │    Element ID `headline-404` (kursywa przez własny kod `W5j5XItDl`); ABSOLUTE: left 56 (T 24), środek wysokości ekranu, szer. 640 (T 400); P: w przepływie, na górze, 100%
       ├─ 404-info `enIdhGHuA` (1fr, dół; padding dolny 48 / P 24; Appear 1,1 s przenikanie)
       │    └─ title-meta `ICSF43ZrW` (gap 18): Title (EN) `BWaiaMyJv` → line `BgHbKluTq` (1 px, biel 18%, 352 px,
       │       przesunięta −32 px do krawędzi kreski nawigacji; T 300 / −24; P 120, środek) → meta `vY9f7hX52`
