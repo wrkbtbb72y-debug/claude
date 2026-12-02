@@ -10,6 +10,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   trzy kopie tego samego rysunku: duże (skala 0,72) z tyłu po prawej i dwa małe (0,40 i 0,36) z przodu, wszystkie patrzą w lewo.
 - Ikona w repo (`content/ikony/herd.svg`) i w Figmie nadal ma jedno stworzenie - rysunek na 404 celowo się różni.
 
+### 2026-12-02 · Strona 404: Singers from Cered - „oddychające” tułowie - ✅
+- W `ArtworkMorph404.tsx` (stała `BREATHE`) trójkątne tułowie śpiewaków w fazie „hold” płynnie się rozchylają i wracają
+  (ok. 3 s na oddech, zawsze kończy się przed przejściem do następnej pracy). Każda prosta linia tułowia jest skalowana
+  wokół swojego górnego punktu pod głową: w poziomie do +30% (`BREATH_X`), w pionie do +7% (`BREATH_Y`), więc czubek stoi
+  w miejscu, a boki i linie wewnętrzne rozchodzą się jak rozkładane ręce. Wyłączone przy `prefers-reduced-motion`.
+  Widać to tylko w Preview / na stronie (canvas pokazuje statyczny rysunek). Inną pracę można dodać do `BREATHE`.
+
 ### 2026-12-02 · Strona 404: pokaz skrócony do 9 prac - ✅
 - Wyłączone dodatkowo: Crawlers (`pelzacze`) i The Nursing Mother (`karmiaca`) - zostają w CMS, usunięte ich warstwy nagłówka.
   Kolejność 1-9: Sun Creature, Rain Dance, Herd, The All-Nourisher, Singers from Cered, Owl Spirit, To Myself, Ear of Grain,
