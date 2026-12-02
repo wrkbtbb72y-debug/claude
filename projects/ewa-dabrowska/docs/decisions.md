@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-02 · Strona 404: układ przeniesiony z makiety Figmy (`570:346`) - ✅
+- Prośba Piotra: 404 ma wyglądać jak makieta „Frame 1” w Figmie „E.D. Web”. Zrobione: duże, prawie niewidoczne „404” w tle
+  (biel 4%), „PAGE NOT FOUND” na środku paska u góry (h1), duże zdanie po lewej na środku wysokości, pod tytułem pracy krótka
+  kreska i jedna linia meta (rok · miejsce · materiał). Wymiary przeskalowane z makiety 1440 na breakpoint 1200 (×0,83).
+- **Duże zdanie jest polem CMS „404 headline”** (formatted text), bo Piotr chce mieć inne zdanie dla każdej pracy. Na razie we
+  wszystkich 27 pracach ten sam tekst „Darkness aside, *Sun Creature* shows the way” (kursywa = znacznik italic).
+- Opis pracy (Short text) ukryty, bo nie ma go w makiecie (pole w CMS zostaje). Hamburger w pasku został (komponent navi-top).
+- ⚠ Kursywa w polu CMS: na screenshotach canvasu „Sun Creature” wychodzi zastępczym groteskiem zamiast kursywy Instrument Serif;
+  Framer nie pozwala nadać fontu fragmentowi tekstu z CMS. Sprawdzić w podglądzie (Preview) - zob. backlog.
+
 ### 2026-12-02 · Strona 404: nowy układ sekcji z pracą - makieta w Figmie - 🟡 (do przeniesienia do Framera)
 - Piotr wybrał układ (na bazie propozycji A-E): nagłówek „404” obok „PAGE NOT FOUND” w poziomie; pod spodem tytuł pracy
   (Instrument Serif ~40 px), miejsce wersalikami (szare), opis (Diatype 16 px, prawie biały); **bez tabeli** i bez tytułu PL.

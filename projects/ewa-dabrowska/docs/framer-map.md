@@ -41,7 +41,7 @@ Featured on Home `tG4628spA` · **Show on Works** `c4VVHNZrN` (Toggle, domyślni
 Cover image `DxHd9Q0PN` · Gallery `NYI0ZAt_H` · Description `NM5SrvrVs` (puste) · Materials `iGwXHAKjU` ·
 Dimensions `SSPzrvI4E` · Context `c28BHMS4b` · Collaborators `ZUuWu0sXo` · Location `CkNmLthkp` ·
 Country `GYOtKiSnZ` · Can visit `bP3XnnkGZ` (puste) · Google Maps `rzQH2k1i0` · Video `Dy1n8eRUL` ·
-Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · **Strona 404 (2026-12-01):** Title (EN) `zjoWU01jl` · Short text `KKaauZv8E` · Previous work `qxkq52G0f` / Next work `qXdUyc1fB` (referencje, kolejność rysunków, w kółko) · 404 no. `QxpxN6Wd9` · Key `GDF5fMUOd` (string = slug; do filtrów i Set Variable). · Works column `a4BoxkOG2` (enum 1-4 - kolumna na `/works`, Desktop Large) · Works offset `LJMNedZO8` (enum Top / Nudge / Middle / Bottom - przesunięcie zdjęcia w dół na `/works`, Desktop Large) · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`) · Column `CUp2nDYZa` (Left / Right - kolumna na `/works-2`).
+Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · **Strona 404 (2026-12-01):** Title (EN) `zjoWU01jl` · Short text `KKaauZv8E` · Previous work `qxkq52G0f` / Next work `qXdUyc1fB` (referencje, kolejność rysunków, w kółko) · 404 no. `QxpxN6Wd9` · Key `GDF5fMUOd` (string = slug; do filtrów i Set Variable) · **404 headline** `rKKiSw4vx` (formatted text, duże zdanie po lewej na 404; na razie we wszystkich pracach to samo: „Darkness aside, *Sun Creature* shows the way”, 2026-12-02). · Works column `a4BoxkOG2` (enum 1-4 - kolumna na `/works`, Desktop Large) · Works offset `LJMNedZO8` (enum Top / Nudge / Middle / Bottom - przesunięcie zdjęcia w dół na `/works`, Desktop Large) · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`) · Column `CUp2nDYZa` (Left / Right - kolumna na `/works-2`).
 
 **Exhibitions** `T6szg68Z3` — 18 wystaw. Pola: Title `rqF5Iwx_r` · Slug `eiaa4zvBL` · Year (number)
 `VzrrcKmZt` · Venue `N7AuqP9nD` · City `p75Rs9FWW` · Country `qQ9KgIhrq` · Type `VtyAOyIX1` (Solo,
@@ -308,30 +308,35 @@ Komponent (bez overlay, bez custom code). Root wariantu = `<nav>`, pionowy stack
 - W komponencie leży też ramka `GkUviYHV8` „OLD — stara wersja paska (nieużywana)” — kopia Piotra; Framer nie
   pozwala przenieść jej poza komponent. Można ją usunąć, gdy nie będzie potrzebna.
 
-## Strona 404 `/404` `nmeRmMMOt` (struktura od 2026-12-02)
+## Strona 404 `/404` `nmeRmMMOt` (struktura od 2026-12-02, układ wg makiety Figma `570:346`)
 
 Breakpointy: Desktop `dh24mHek9` · Tablet `AUNa1UIAj` · Phone `RO5gjRpuH`. Zmienna strony **Current work** `BtnIJJvjR`
 (string, start `sloneczny-stwor`).
 
 ```
 Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
-├─ navi - bez kreski `kOddSwree` (navi-top, absolute, góra; **Go Back = tak** - zamiast logo przycisk „Go Back” → `/`)
+├─ 404 (tło) `bpD5um10a` - ABSOLUTE, środek (X 50%, Y 52% / P 45%), Instrument Serif 644 px (T 430, P 220), biel 4%,
+│    aria-hidden, bez kliknięć. Zastąpił dawny nagłówek „404” obok „Page not found” (ramka 404-header usunięta)
+├─ Page not found (h1) `kGpIEM7IN` - ABSOLUTE, środek paska u góry (top 31; P: top 100, pod paskiem), preset Hero Eyebrow 2, biel 60%
+├─ navi - bez kreski `kOddSwree` (navi-top, absolute, góra; Go Back = tak; Line opacity 0,25)
 └─ 404-work-list `hQWV05psn` (lista CMS Works, limit 1, filtr Key = Current work; Empty State `wE4yuHrJU`)
-   └─ 404-work `MA26rQnMR` (jedyny element, cały ekran, stack pionowy; padding D 232/56/78/56, T 232/24/78/24,
-      │                      P 104/24/24/24 + space-between)
-      ├─ 404-header `LrJMk0SR3` („404” + „Page not found”; szer. 544 / T 300 / P 100%)
-      ├─ 404-info `enIdhGHuA` (1fr, wyśrodkowany w pionie między nagłówkiem a paskiem; Appear 1,1 s przenikanie)
-      │    ├─ Title (EN) `BWaiaMyJv`  ├─ Short text `ZiwMf93Ej` (max 420)  └─ meta `g7Y5LUrYy` (Year / Material / Place; ukryta na P)
+   └─ 404-work `MA26rQnMR` (jedyny element, cały ekran, stack pionowy)
+      ├─ 404 headline `D5NOHUZ3y` - pole CMS **404 headline** (formatted text), preset per-tag 404 Headline;
+      │    ABSOLUTE: left 56 (T 24), środek wysokości ekranu, szer. 640 (T 400); P: w przepływie, na górze, 100%
+      ├─ 404-info `enIdhGHuA` (1fr, dół; padding dolny 48 / P 24; Appear 1,1 s przenikanie)
+      │    └─ title-meta `ICSF43ZrW` (gap 18): Title (EN) `BWaiaMyJv` → line `BgHbKluTq` (1 px, biel 18%, 352 px,
+      │       przesunięta −32 px do krawędzi kreski nawigacji; T 300 / −24; P 120, środek) → meta `vY9f7hX52`
+      │       [year `Oz13R5jgb` · dot · place `p2H1S7BWM` (Location + „, Country”) · dot · materials `BbRFIxbED`],
+      │       preset 404 Label, kropki znikają przy pustym polu. Short text `ZiwMf93Ej` ukryty (nie ma go w makiecie).
       ├─ ArtworkMorph404 (drawing) `uSspJhrOV` - ABSOLUTE: right 56, bottom 138, szer. 640 px, wys. 58,5vh
-      │    (T: right 24, 440 px × 32,5vh; P: w przepływie, 320 px × 35vh, wyśrodkowany). Szerokość ramki stała i z zapasem,
-      │    więc rozmiar rysunku zależy tylko od wysokości okna, nie od szerokości (prośba Piotra 2026-12-02)
-      └─ 404-bar `hdD2tkFNP` - ABSOLUTE: left/right 24, bottom 0 (linie jak Navi-line); P: w przepływie
-           prev `yyRRJJ6LV` (strzałka SVG + tytuł poprzedniej, opacity 0,55) · counter `CuqR7Lmf7` · next `j8Lq4KEXz`
+      │    (T: right 24, 440 px × 32,5vh; P: w przepływie, 320 px × 35vh, wyśrodkowany)
+      └─ 404-bar `hdD2tkFNP` - ABSOLUTE: left/right 24, bottom 0; P: w przepływie
+           prev `yyRRJJ6LV` · counter `CuqR7Lmf7` · next `j8Lq4KEXz`
 ```
 - Kliknięcia (prev / next) i zdarzenia rysunku Next / Previous: Set Variable Current work ← Key poprzedniej / następnej pracy.
 - Plik kodu `ArtworkMorph404.tsx`: rysunki i animacja „Splot”; kontrolki Work slug (= Key), Color, Line, Hold, Morph, Frames/s,
   Wobble, Line boil, Autoplay (tymczasowo wyłączony), Hover pause, zdarzenia Next / Previous.
-- Linter: „meta may collapse” - fałszywy alarm (wiersze zależne od CMS).
+- Linter: kontrast „404 (tło)” - celowo (dekoracja); „brak presetu Heading 1” przy 404 headline - pole ma tylko akapity.
 
 ## navi-top `TResx8GqO` — nowy pasek z menu „roletą” (2026-11-21)
 
