@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-02 · Strona 404: nowy układ sekcji z pracą - makieta w Figmie - 🟡 (do przeniesienia do Framera)
+- Piotr wybrał układ (na bazie propozycji A-E): nagłówek „404” obok „PAGE NOT FOUND” w poziomie; pod spodem tytuł pracy
+  (Instrument Serif ~40 px), miejsce wersalikami (szare), opis (Diatype 16 px, prawie biały); **bez tabeli** i bez tytułu PL.
+- Makieta 1440 × 900: Figma „E.D. Web”, strona „grafiki”, ramka **404 - Desktop 1440** `570:221`
+  (Inter zamiast ABC Diatype, bo Diatype nie ma w Figmie; logo z `545:2`, rysunek z „Ikony prac (SVG)” `551:3`).
+
 ### 2026-12-02 · Strona 404: uproszczona struktura warstw - ✅
 - Piotr: poprzednia struktura była nielogiczna (7 poziomów, dwie listy CMS, puste ramki). Nowa: jedna lista CMS, której jedyny
   element wypełnia ekran; w nim stack: nagłówek → 404-info (tytuł, opis, tabela; 1fr, wyśrodkowany między nagłówkiem a paskiem);
