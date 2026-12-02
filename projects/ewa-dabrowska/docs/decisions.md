@@ -25,6 +25,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   poprzednią pracę.
 - Ikona w repo (`content/ikony/herd.svg`) i w Figmie nadal ma jedno stworzenie - rysunek na 404 celowo się różni.
 
+### 2026-12-02 · Strona 404: osobne duże nagłówki dla każdej pracy - ✅
+- Teksty od Piotra (warstwy „headline - <tytuł>” w `wajfB1Psj`, preset 404 Headline), `\n` = złamanie wiersza:
+  Sun Creature „Darkness aside, / *Sun Creature* shows the way” (bez zmian); Rain Dance „Reed-woven beast, / One drop of
+  rain.”; Herd „A pack of timber boars / crosses your path”; The All-Nourisher „The Mother – / wise, calm and kind”;
+  Singers from Cered „Mythical Creatures / flow in the wind”; Owl Spirit „You’re close, / the wise owl calls”;
+  Ear of Grain „The totem is the sign / of your place in time”; To Myself „At last, / you found yourself.”
+- Kursywa tylko w Sun Creature (jak w makiecie). Myślnik w The All-Nourisher jako półpauza „–”; końcowe przecinki
+  z listy (1., 3.) pominięte. Tekst zmienia się przez `tree.patch(id, { text })` - „\n” tworzy TextLineBreak.
+
 ### 2026-12-02 · Strona 404: pokaz skrócony do 8 prac - ✅
 - Wyłączona New Species (`nowy-gatunek`, zostaje w CMS, usunięta warstwa nagłówka). Kolejność 1-8: Sun Creature, Rain Dance,
   Herd, The All-Nourisher, Singers from Cered, Owl Spirit, Ear of Grain, To Myself (w kółko). Licznik „01 / 08”.
