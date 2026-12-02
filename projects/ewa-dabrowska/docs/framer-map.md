@@ -325,9 +325,9 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
       │    (od 2026-12-02: 8) widoczna tylko, gdy Current work = slug tej pracy (np. `QMMozJn19` - Sun Creature). Tekst wpisujesz ręcznie na canvasie;
       │    preset 404 Headline, kursywa = fragment z fontem Instrument Serif Italic. ABSOLUTE: left 56 (T 24), środek wysokości,
       │    szer. 640 (T 400); P: w przepływie, na górze, 100%. Nowa praca w pokazie 404 = zduplikuj warstwę i zmień slug w Visible.
-      ├─ 404-info `enIdhGHuA` (1fr, dół; padding dolny 48 / P 24; Appear 1,1 s przenikanie)
+      ├─ 404-info `enIdhGHuA` (1fr, dół; padding dolny D 19 / T 48 / P 24; Appear 1,1 s przenikanie)
       │    └─ title-meta `ICSF43ZrW` (gap 18 = odstęp linii od meta): title-line `UmRjS2eQ8` (stack, gap 18 = odstęp tytułu od linii; P środek) [Title (EN) `BWaiaMyJv` → line `BgHbKluTq` (1 px, biel 18%, 352 px,
-      │       przesunięta −32 px do krawędzi kreski nawigacji; T 300 / −24; P 120, środek)] → meta `vY9f7hX52`
+      │       przesunięta −32 px do krawędzi kreski nawigacji; T 300 / −24; P 120, środek)] → meta `vY9f7hX52` (min. wys. 46 px = 2 linie, wyrównanie do góry - tytuł zawsze na tej samej wysokości)
       │       [year `Oz13R5jgb` · dot · place `p2H1S7BWM` (Location + „, Country”) · dot · materials `BbRFIxbED`],
       │       preset 404 Label, kropki znikają przy pustym polu. Short text `ZiwMf93Ej` ukryty (nie ma go w makiecie).
       ├─ ArtworkMorph404 (drawing) `uSspJhrOV` - ABSOLUTE: right 56, bottom 138, szer. 640 px, wys. 58,5vh

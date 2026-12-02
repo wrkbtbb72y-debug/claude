@@ -1063,3 +1063,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-02 - 404: tytuł i linia we wspólnym stacku
 - Decyzja: Title (EN) i line są w nowym stacku `title-line` (`UmRjS2eQ8`, gap 18 px) wewnątrz `title-meta`. Gap `title-line` = odstęp tytuł–linia, gap `title-meta` = odstęp linia–meta; można je ustawiać niezależnie. Wygląd bez zmian.
 - Powód: prośba użytkownika.
+
+## 2026-12-02 - 404: tytuł pracy zawsze na tej samej wysokości
+- Decyzja: meta (`vY9f7hX52`) ma min. wysokość 46 px (dwie linie) i wyrównanie do góry, więc zawijanie meta do drugiej linii nie podnosi już tytułu i kreski. Na Desktop meta mieści się w jednej linii, więc dolny padding 404-info zmniejszony z 48 do 19 px (Tablet 48 bez zmian) - tytuły na Desktop zostały tam, gdzie były. Na Tablet tytuły stoją teraz tam, gdzie wcześniej stały prace z dwulinijkową meta.
+- Powód: prośba użytkownika (tytuły prac mają być zawsze w jednej linii poziomej).
