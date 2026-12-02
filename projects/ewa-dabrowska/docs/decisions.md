@@ -8,6 +8,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-02 · Strona 404: rysunek „Herd” - jedno duże stworzenie i dwa małe - ✅
 - Prośba Piotra: na rysunku Herd było tylko jedno stworzenie. W `ArtworkMorph404.tsx` (wpis `herd`, ramka 110 × 100) są teraz
   trzy kopie tego samego rysunku: duże (skala 0,72) z tyłu po prawej i dwa małe (0,40 i 0,36) z przodu, wszystkie patrzą w lewo.
+- Zmiana: cały rysunek odbity lustrzanie (x -> 110 - x), stworzenia patrzą w prawo; duże jest teraz po lewej z tyłu.
 - Ikona w repo (`content/ikony/herd.svg`) i w Figmie nadal ma jedno stworzenie - rysunek na 404 celowo się różni.
 
 ### 2026-12-02 · Strona 404: Sun Creature spogląda w prawy dolny róg - ✅
