@@ -105,7 +105,9 @@ ABC Arizona Mix Condensed **Unlicensed Trial**, Syne, Inter.
 Zewnętrzne: **Lenis** (smooth scroll), **Video** (np. „wszechkarmicielka-video”),
 override **withLinksAfterSection**.
 
-**navi-top** `TResx8GqO` - kolory przez zmienne: Bar color / Menu background / Menu color (domyślnie Paper / Paper / Night,
+**navi-top** `TResx8GqO` - zmienna **Go Back** `J9MWOxwZw` (boolean, domyślnie nie; 2026-12-02): zamiast logo przycisk
+„Go Back” (`Nav-back` `e6ebM4i7A`: cienka strzałka w lewo jak w „Back to top” - ramka z maską SVG w kolorze Bar color - + tekst
+preset links, link `/`). Włączone tylko na stronie 404. - kolory przez zmienne: Bar color / Menu background / Menu color (domyślnie Paper / Paper / Night,
 na jasnych stronach np. Works: Night / Night / Paper). Nową stronę z jasnym tłem ustawiaj tak samo, bez nowych wariantów.
 
 Ikony: zestaw z ikonami `Copy`, `Arrow Down`, `Facebook`, `Instagram` (+ własne wektory „arrow big”).
