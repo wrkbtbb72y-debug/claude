@@ -45,6 +45,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Konczyny rozpoznawane po punkcie startu konturu, kreskowanie po obszarze. Wyłączone przy reduced motion.
 - Korekta: taniec w pętli 6,2 s (start po 0,3 s) = 2 takty po 1,6 s ruchu, potem 3 s przerwy (wcześniej ruch ciągły,
   ok. 3 powtórzenia na pokaz). Wejście i wyjście z ruchu wygładzone (0,3 s).
+- Podczas tańca z góry spadają krople deszczu: 14 krótkich skośnych kresek (krycie 0,55, x 18-105 w viewBox), pojawiają się
+  i gasną razem z ruchem (0,4 s). Rysowane osobno, poza splotem - nie biorą udziału w przejściach.
 
 ### 2026-12-02 · Strona 404: To Myself wskazuje „Go Home” - ✅
 - `ArtworkMorph404.tsx` (stała `POINT`): jej prawa ręka (po lewej patrząc od frontu) w fazie „hold” unosi się o 120° wokół
