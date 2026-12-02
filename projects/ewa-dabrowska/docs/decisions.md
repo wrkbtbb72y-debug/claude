@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-02 · Strona 404: tytuł pracy zawsze na środku wysokości ekranu (wariant 1 „scena na cały ekran”) - ✅
+- Prośba Piotra: stack z tytułem (`titles` `bk02zcm9H`) zawsze w połowie wysokości ekranu; rysunek ma zostać tej samej wielkości;
+  na telefonie układ jak na jego szkicu (jeden ekran: nagłówek, rysunek, wyśrodkowany tytuł i opis, pasek na dole).
+- **Desktop / tablet:** odstępy przeniesione z 404-main na element listy (404-work: 136/56/24/56, tablet 120/20/40/20).
+  W 404-work: nagłówek → **404-stage** `v2m9t5hbP` (row + pasek, gap 60 jak wcześniej, więc rysunek bez zmian; w row pusta
+  kolumna **caption space** `zg0iqOvzc` w miejscu podpisu) → **404-caption** jako kolumna absolute na całą wysokość ekranu
+  (left 56 / tablet 20, szer. 544 / 300, bez kliknięć). W środku: **space above title** `Ee_KUxL2J` (1fr) · titles ·
+  **below title** `Ji_oEExSG` (1fr, padding góra 60, w nim opis i tabela). Równe 1fr nad i pod = tytuł na osi ekranu.
+- **Telefon:** 404-main 100vh; kolejność: nagłówek → rysunek (wypełnia) → tytuł i opis wyśrodkowane (oryginał i tabela ukryte)
+  → pasek (phone) na dole.
+
 ### 2026-12-02 · Materiały „Kłosa” i „Państwa Gąbczaków” w CMS są tymczasowe - ✅
 - Piotr: materiały wpisane w CMS „Works” (pole Materials) dla tych dwóch prac są robocze, do podmiany na dane od artystki.
 - Nie traktować ich jako potwierdzonych faktów (np. w alt-tekstach, opisach, tłumaczeniu PL). Wpis w backlogu i w `content/works.csv` (notes).
