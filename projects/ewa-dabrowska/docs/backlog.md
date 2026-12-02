@@ -65,6 +65,10 @@
       New Species (Nowy gatunek); prace ukryte na `/prace`: Girl with a Bun (Panna z kokiem), Relief (Płaskorzeźba),
       Olmec Head (Głowa olmecka), Heads and Busts (Głowy i popiersia); Micro voyagers bez zmian (oficjalny tytuł). Braki danych: **Kłos** (rok, materiał, miejsce, opis), **Słoneczny Stwór** (praktyka,
       materiał, opis), **Wszechkarmicielka** (praktyka, opis). Po akceptacji poprawić pola w CMS.
+- [ ] Strona 404 - **kursywa w „404 headline”** (2026-12-02): na canvasie „Sun Creature” renderuje się zastępczym fontem,
+      nie kursywą Instrument Serif. Sprawdzić w Preview; jeśli tak samo, zmienić sposób (np. kursywa jako osobny akapit / preset).
+- [ ] Strona 404 - **inne „404 headline” dla każdej pracy** (pole CMS; teraz wszędzie ten sam tekst) - treści od Piotra.
+- [x] **Strona 404 wg makiety Figma `570:346`** (2026-12-02): tło „404”, PAGE NOT FOUND w pasku, duże zdanie z CMS, kreska + meta.
 - [ ] Strona 404: **Autoplay wyłączony tymczasowo** (2026-12-02, prośba Piotra) - instancja ArtworkMorph404 (drawing) `uSspJhrOV`,
       kontrolka Autoplay. Włączyć z powrotem, gdy Piotr skończy testy.
 - [ ] Strona `/404-2` (`HPrdZ1W2H`) - stara wersja 404? Do usunięcia albo wyjaśnienia (pytanie do Piotra).
