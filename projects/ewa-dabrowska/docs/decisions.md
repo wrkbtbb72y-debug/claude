@@ -1071,3 +1071,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-02 - 404 To Myself: podniesiona ręka według wzoru
 - Decyzja: zamiast obrotu ręki z wagami kontur ma zdefiniowany kształt docelowy (`ARM_RK` / `armUp()` w `ArtworkMorph404.tsx`): prosta ręka w górę-w lewo, zaokrąglona dłoń, wcięcie przy szyi, łuk pod pachą przechodzący w bok tułowia - wg rysunku od Piotra. Ruch: każdy punkt konturu idzie po łuku wokół barku (15, 30), interpolując kąt i odległość. Odcinki konturu w spoczynku przypisane do odcinków kształtu docelowego (`ARM_AK` ↔ `ARM_RK`), żeby ręka przy unoszeniu nie zmieniała kształtu. Kreska na ręce dalej obraca się i znika.
 - Powód: prośba użytkownika (podniesiona ręka ma wyglądać jak na rysunku).
+
+## 2026-12-02 - 404 To Myself: linia naprowadzająca na „Go Home” i naprawa podkreślenia
+- Naprawa: od zmiany przycisków ostatniego kroku (lewy przycisk paska też mówi „Go Home”) kod podkreślał napis w pasku zamiast w nagłówku. `goHomeText()` pomija teraz warstwę `prev`.
+- Decyzja: po podniesieniu ręki od okolic dłoni do przycisku „Go Home” biegnie delikatna (1 px, maks. 65% krycia), lekko wygięta w łuk i falująca linia (`makeGuide()`, warstwa fixed nad stroną, bez klikania). Głowa linii 1,0–1,7 s cyklu, ogon zanika od strony dłoni 1,25–1,95 s (jasność rośnie ku głowie). Podkreślenie „Go Home” rysuje się, gdy linia dochodzi do przycisku (1,55–2,05 s), znika jak dotąd przy opuszczaniu ręki.
+- Powód: prośba użytkownika.
