@@ -322,7 +322,7 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
 └─ 404-work-list `hQWV05psn` (lista CMS Works, limit 1, filtr Key = Current work; Empty State `wE4yuHrJU`)
    └─ 404-work `MA26rQnMR` (jedyny element, cały ekran, stack pionowy)
       ├─ 404 headlines `wajfB1Psj` - ramka ze **zwykłym tekstem (bez CMS)**: warstwy „headline - <tytuł pracy>”, każda
-      │    (od 2026-12-02: 16) widoczna tylko, gdy Current work = slug tej pracy (np. `QMMozJn19` - Sun Creature). Tekst wpisujesz ręcznie na canvasie;
+      │    (od 2026-12-02: 13) widoczna tylko, gdy Current work = slug tej pracy (np. `QMMozJn19` - Sun Creature). Tekst wpisujesz ręcznie na canvasie;
       │    preset 404 Headline, kursywa = fragment z fontem Instrument Serif Italic. ABSOLUTE: left 56 (T 24), środek wysokości,
       │    szer. 640 (T 400); P: w przepływie, na górze, 100%. Nowa praca w pokazie 404 = zduplikuj warstwę i zmień slug w Visible.
       ├─ 404-info `enIdhGHuA` (1fr, dół; padding dolny 48 / P 24; Appear 1,1 s przenikanie)

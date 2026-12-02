@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-02 · Strona 404: pokaz skrócony do 13 prac - ✅
+- Wyłączone dodatkowo: Trace, Kroppemaan, Mr and Mrs Sponge (zostają w CMS). Kolejność 1-13: Sun Creature, Rain Dance, Herd,
+  Reclining Goddess, The All-Nourisher, Crawlers, The Nursing Mother, Singers from Cered, Owl Spirit, To Myself, Ear of Grain,
+  Billboard, New Species (w kółko). Licznik „01 / 13”.
+
 ### 2026-12-02 · Strona 404: pokaz skrócony z 22 do 16 prac - ✅
 - Piotr chce ok. 10 prac w pokazie 404. Wyłączone (nie usunięte z CMS): Planetnik, Little Flames, Animal, Leaves,
   Reconstruction of a Tree, Whirling - pole „404 no.” = 0, puste Previous / Next, usunięte ich warstwy w 404 headlines.
