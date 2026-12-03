@@ -89,6 +89,7 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 | `9356:21285` | **zrzut strony dev** (sidusis-dev01, dashboard po zalogowaniu): desktop `9356:20363`, tablet `9356:20652`, mobile `9356:21072` - **główny wzór stylu** |
 | `9356:20211` | „wzornik” - wzór stylu: landing + dashboard gminy (`9356:1867`) |
 | `9356:19913` | „1440” - **dashboard operatora**, Desktop 1440 (2026-12-03, ze szkicu użytkownika) |
+| `9363:394` | „1440 - wariant 3 kolumny” (2026-12-03) - kopia dashboardu operatora: siatka 3 × 413 px, sprawozdawczość na 2 kolumnach, „Raporty” na 1 - x 12476 |
 | `9359:351` | treść dashboardu operatora: lewa kolumna (sekcje „Zasięgi sieci”, „Planowane inwestycje”, po 4 karty), prawa - karta „Raporty” |
 | `9359:338` | „Komponenty - dashboard operatora” (pod ekranem, y ≈ 3500): „Dashboard / Skrót” `9359:339`, „Dashboard / Wiersz raportu” `9359:343` |
 
