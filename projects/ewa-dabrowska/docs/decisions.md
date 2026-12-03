@@ -1116,3 +1116,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-03 - 404: dolny „Go Home” (ostatni krok) naprawiony
 - Decyzja: w `ArtworkMorph404.tsx` obsługa kliknięcia lewego przycisku paska na kroku To Myself nasłuchuje teraz na całym oknie (faza capture) i sprawdza, czy klik był w `prev` - zamiast przypinać się do konkretnego elementu. Lista CMS po zmianie Current work podmieniała element `prev` na nowy, więc wcześniejsze nasłuchy zostawały na starym elemencie i klik nie przenosił na stronę główną. Dodana też obsługa Enter/spacji. Cel: adres linku „Go Home” z górnej nawigacji (`/`).
 - Powód: zgłoszenie użytkownika (dolny „Go Home” nie działał).
+
+## 2026-12-03 - 404: totem (Ear of Grain / klos) w lesie
+- Decyzja: rysunek `klos` w `ArtworkMorph404.tsx` poszerzony z 40 do 110 j. (totem przesunięty o +35, bez zmiany skali). Dookoła 4 jodły z pni i daszków gałęzi (dwie bliższe: grubość 1,35 / krycie 0,4; dwie dalsze, niższe: 1,15 / 0,3), linia gruntu po bokach i kępki trawy u stóp totemu i drzew (1,15 / 0,5). Kontur totemu ma 1,89 / 1, więc las jest cieńszy i bardziej przezroczysty - tło, nie konkurencja.
+- Powód: prośba użytkownika (kreski sugerujące las i trawę u stóp totemu).
