@@ -332,12 +332,14 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
       │       preset 404 Label, kropki znikają przy pustym polu. Short text `ZiwMf93Ej` ukryty (nie ma go w makiecie).
       ├─ ArtworkMorph404 (drawing) `uSspJhrOV` - ABSOLUTE: right 56, bottom 138, szer. 640 px, wys. 58,5vh
       │    (T: right 24, 440 px × 32,5vh; P: w przepływie, 320 px × 35vh, wyśrodkowany)
-      └─ 404-bar `hdD2tkFNP` - ABSOLUTE: left/right 24, bottom 0; P: w przepływie
-           prev `yyRRJJ6LV` · counter `CuqR7Lmf7` · next `j8Lq4KEXz`
-           Górna kreska paska: T/P = border-top 1 px (biel 18%); Desktop = border przezroczysty, a kreskę rysuje ↓
-404-bar line (Desktop) `QWK8N1qWQ` - bezpośrednio w breakpoincie (poza Main 1600 px): ABSOLUTE, left/right 24, bottom 69,
-     1 px, biel 18%; ukryta na T/P. Dzięki temu na ekranach > 1600 px kreska idzie od krawędzi do krawędzi (24 px), równo
-     z kreską navi-top. Gdy zmienisz wysokość 404-bar (padding/tekst), popraw jej bottom (= wysokość paska − 1).
+      (404-bar przeniesiony 2026-12-03 do osobnej listy ↓; na P 404-work ma padding dolny 109 px = miejsce na pasek)
+404-bar-list `eWyMczos6` - druga lista CMS Works (limit 1, ten sam filtr Key = Current work), bezpośrednio w breakpoincie
+│    (poza Main 1600 px): ABSOLUTE left/right/bottom 0, z-index 2
+└─ 404-bar-item `g0Pk9r5Ub` (padding boczny D/T 24, P 16)
+   └─ 404-bar `QBAmR8Tjx` - border-top 1 px biel 18% (= kreska, zawsze 24/16 px od krawędzi ekranu, równo z navi);
+      │    padding pionowy D 20 / T 24 / P 16
+      └─ bar-row `aZMHSyENn` (maxWidth 1552, środek, space-between; padding boczny D 32, T/P 0)
+           prev `vBCaZtqyx` · counter `ygOZdpRjF` · next `O2UjnirF6` (Set Variable z referencjami tej listy)
 ```
 - Kliknięcia (prev / next) i zdarzenia rysunku Next / Previous: Set Variable Current work ← Key poprzedniej / następnej pracy.
 - Plik kodu `ArtworkMorph404.tsx`: rysunki i animacja „Splot”; kontrolki Work slug (= Key), Color, Line, Hold, Morph, Frames/s,
