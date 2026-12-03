@@ -358,6 +358,7 @@ Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szer
   Logo `ue2xEXXLt` **151 × 27,5 px**, proporcja 5,5 (od 2026-12-01; wcześniej 128 px szerokości przy proporcji 5,29).
   menu-panel w navi-closed: Bottom **80 px**.
   Zmienna **Hamburger visible** `lIvv6UE1r` (boolean, domyślnie tak; 2026-12-03) pokazuje/ukrywa hamburger-wrapper `xunJoZMWg` (na `/404` = nie). `navi-row` ma minHeight 44 px, więc bez hamburgera pasek zachowuje wysokość 80/68 px.
+  Strzałka „Go Back” `BwLaXhweS` (w Nav-back `e6ebM4i7A`) = maska SVG `arrow-left-short.svg` **20 × 13 px** (od 2026-12-03; wcześniej 27 × 13, dłuższy i bardziej wznoszący się ogonek), kolor z fill.
   Zmienna **Line opacity** `GtlTTBMmi` (2026-12-01) steruje przezroczystością Navi-line w menu-closed (domyślnie 0,1; na `/404` = 0 - pasek bez kreski).
   Od 2026-12-01 maska logo = **`Ewa Dabrowska (stroke) v2.2.svg`** (asset `5r9O4FjRm503l5MEon5W96m3tY.svg`, 87,24 × 15,87,
   podpis v2.2 „dopracowany” z Figmy „E.D. Web” `545:2`, plik w repo `content/logo/podpis-v2-1-dopracowany.svg`; zob. decisions.md).
