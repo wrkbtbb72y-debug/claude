@@ -344,7 +344,11 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
 
 Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szerokość 100%, z-index 10). Wysuwa się tylko na samej górze strony: appear **In View**, próg 0, replay, schowany = Y −40 px + opacity 0, 0,4 s (2026-11-28; wcześniej fixed + Scroll Direction). Warianty: **navi-open** `uSok_Ju8O`
 (primary, wysokość z rozpórki) i **navi-closed** `lmfEqZApa` (**80 px** od 2026-11-30; wcześniej 74 → 80 → 100). Oba bez tła, overflow clip.
-- `kNqO7Bcte` top-bar-container (absolute, góra, **80 px**, z-index 1) — hamburger, logo, Contact / EN-PL, Navi-line.
+- `kNqO7Bcte` top-bar-container (absolute, góra, z-index 1) — hamburger, logo, Contact / EN-PL, Navi-line.
+  **Wysokość z paddingu (od 2026-12-03):** `navi` i `navi-row` mają wysokość auto; pionowy padding pochodzi ze zmiennej
+  **Navi-main-padding** `iPVVI4H7j` (44 px treści + 2 × padding): Desktop/Tablet **18 px → 80 px**, **Phone 12 px → 68 px**
+  (domyślnie „18 0 18 0”). Wysokość nie da się podpiąć pod zmienną, stąd padding. Ta sama zmienna daje padding
+  menu-panelu (pionowy padding symetryczny, treść wyśrodkowana - bez wpływu). Korzeń navi-closed zostaje 80 px (bez tła).
   Logo `ue2xEXXLt` **151 × 27,5 px**, proporcja 5,5 (od 2026-12-01; wcześniej 128 px szerokości przy proporcji 5,29).
   menu-panel w navi-closed: Bottom **80 px**.
   Zmienna **Line opacity** `GtlTTBMmi` (2026-12-01) steruje przezroczystością Navi-line w menu-closed (domyślnie 0,1; na `/404` = 0 - pasek bez kreski).
