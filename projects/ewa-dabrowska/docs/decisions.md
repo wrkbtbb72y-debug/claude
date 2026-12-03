@@ -1128,3 +1128,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-03 - 404: bez hamburgera
 - Decyzja: nowa zmienna komponentu navi-top „Hamburger visible” (domyślnie tak) steruje widocznością hamburgera; na `/404` ustawiona na nie (wszystkie breakpointy). `navi-row` dostał minHeight 44 px (dotąd wysokość rzędu wyznaczał hamburger), żeby pasek nie zmalał.
 - Powód: prośba użytkownika.
+
+## 2026-12-03 - 404: dolny pasek jako osobna lista CMS (kreska znów częścią paska)
+- Decyzja: zamiast osobnej warstwy kreski (`404-bar line (Desktop)`, usunięta) cały dolny pasek przeniesiony z listy `404-work-list` (która siedzi w Main, max. 1600 px) do nowej listy CMS `404-bar-list` bezpośrednio w breakpoincie (ten sam filtr Key = Current work, limit 1). Kreska to znów border-top paska, zawsze 24 px (P 16 px) od krawędzi ekranu - jak w navi-top; przyciski w wewnętrznym rzędzie max. 1552 px, więc na szerokich ekranach trzymają się treści. Na Phone pasek przestał być w przepływie - 404-work dostał padding dolny 109 px, układ bez zmian. Szerokość w `vw` (kreska w pasku, ale szersza od niego) Framer odrzuca.
+- Powód: prośba użytkownika - kreska ma być w tym samym stacku co pasek.
