@@ -362,9 +362,11 @@ Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szer
   i ikona w paskach sekcji Home („Explore projects”, „My Journey”). Odstęp = zmienna instancji **Navi-main-padding**
   `iPVVI4H7j` + 4 px paddingu `navi-row` `SEi4l600t`: Home Desktop `OIeRrf3DF` **56** (→ 60 px), Tablet **20** (→ 24),
   Phone **12** (→ 16); `/prace` `Cxpmcf8o_` / Desktop Large **56**. `navi-row` ma **maxWidth 1600 px** (zmiana Piotra 2026-11-30;
-  wcześniej 1408 = dokładne zrównanie z sekcjami także powyżej 1520 px). **Navi-line** `OmrYt6QwD` jest **absolute**, piny
-  lewo/prawo **24 px** i dół 0 (we wszystkich wariantach), więc zawsze ma szerokość ekranu minus 24 px z każdej strony,
-  niezależnie od paddingu paska.
+  wcześniej 1408 = dokładne zrównanie z sekcjami także powyżej 1520 px). **Navi-line** `OmrYt6QwD` (2026-12-03) siedzi w
+  **navi-line-wrap** `qbSQDpnH6` (absolute, piny lewo/prawo/dół 0, poziomy stack, pointer-events none) między dwoma
+  spacerami 0 px (`ooFzSpFwP`, `nkbiryqc4`); sama kreska ma szerokość 1fr. Odstęp od krawędzi ekranu = **gap** wrappera,
+  podpięty pod zmienną liczbową **Line inset** `F12Y1yT9j` (domyślnie **24**; instancje na Phone **16**). Niezależne od
+  paddingu paska. (Framer nie pozwala podpiąć paddingu ani pinów pod zmienną - stąd gap.)
   Zmierzone na screenshotach: 60/60, 24/24, 16/16 px - zgodne z paskami sekcji. Kreski hamburgera w wariancie
   zamkniętym leżą przy prawym brzegu pola 44 px (bez dodatkowego przesunięcia).
 - `rYB7_toMi` „100vh” — pusta rozpórka (relative, 100vh); bez niej otwarte menu spada do 200 px.
