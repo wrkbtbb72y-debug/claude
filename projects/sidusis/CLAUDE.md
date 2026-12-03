@@ -14,7 +14,15 @@ Zasady wspólne (definition of done, zasady treści) są w głównym `CLAUDE.md`
 ## O projekcie
 
 SIDUSIS - serwis internet.gov.pl (sprawdzanie dostępu do szerokopasmowego internetu pod adresem).
-Zakres prac w Figmie: _TODO_.
+Serwis jest **wdrożony i działa** pod https://internet.gov.pl/. Obecny etap: użytkownik
+doprojektowuje w Figmie nowe ekrany i nowe funkcjonalności do istniejącego serwisu - nowe
+projekty mają pasować do tego, co już jest na produkcji i w pliku Figmy.
+
+## Ikony
+
+- Źródło: **Font Awesome, tylko ikony bezpłatne (Free)** - https://fontawesome.com/search
+  (filtr „Free”). Nie używać ikon Pro.
+- Nazwa warstwy w Figmie = nazwa ikony z Font Awesome (np. `circle-info`).
 
 ## Mapa Figmy
 
@@ -77,7 +85,7 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 ## Ustalenia i decyzje
 
 - 2026-12-03 - dodano projekt do bazy.
+- 2026-12-03 - ikony tylko z Font Awesome Free (prośba użytkownika).
 
 ## Do zrobienia
 
-- [ ] Uzupełnić zakres prac
