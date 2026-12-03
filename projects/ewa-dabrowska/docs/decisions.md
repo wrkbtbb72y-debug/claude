@@ -1100,3 +1100,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-03 - navi-top: na Phone pasek 68 px
 - Decyzja: wysokość górnego paska `navi-top` liczona z paddingu zamiast stałych 80 px: `navi` (`kNqO7Bcte`) i `navi-row` (`SEi4l600t`) mają wysokość auto, a pionowy padding pochodzi ze zmiennej Navi-main-padding (domyślnie „18px 0 18px 0”). Wszystkie instancje dostały pionowe 18 px (Desktop/Tablet, pasek 80 px), instancje na Phone 12 px (pasek 68 px); poziome wartości bez zmian. Framer nie pozwala podpiąć wysokości pod zmienną liczbową, dlatego padding. Po drodze na chwilę (jedna próba) paski miały 44 px - naprawione w tej samej sesji.
 - Powód: prośba użytkownika (Navi na mobile 68 px).
+
+## 2026-12-03 - navi-top: kreska na Phone 16 px od krawędzi
+- Decyzja: Navi-line przeniesiona do wrappera `navi-line-wrap` (poziomy stack ze spacerami); odstęp od krawędzi = gap podpięty pod nową zmienną komponentu Line inset (domyślnie 24 px, na Phone 16 px - równo z marginesem strony). Piny i padding nie dają się podpiąć pod zmienną, gap tak.
+- Powód: prośba użytkownika (kreska na mobile ma dochodzić do marginesu 16 px).
