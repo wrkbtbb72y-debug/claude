@@ -22,6 +22,8 @@
       Do weryfikacji i podpięcia (kotwice `#work`, `#about`, mailto:, profile social).
       KLIKA: linki bez tekstu (logo, ikony social, „Back to top”) muszą mieć **aria-label**.
       ⚠ Pozycje menu zmienią się wg nowej architektury (P1) — linki podpinać już do docelowych podstron.
+      🟡 2026-12-03: stopka B - Instagram / Facebook (dolny pas) i PL / EN bez linków; Privacy Policy nie ma
+      w stopce B (jest tylko w ukrytym klasycznym dole) - do decyzji, gdzie ją dać.
       ➡ 2026-11-15: menu ma już docelowe pozycje (Work, Where to see — do usunięcia 2026-11-20, Exhibitions, Film / Performance,
       Publications / Press, About + Contact + EN / PL); logo prowadzi do `/`. **Linki pozycji menu
       czekają na utworzenie podstron** (wstrzymane na prośbę Piotra).

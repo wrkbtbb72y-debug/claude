@@ -1182,3 +1182,15 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Dół: odręczna linia → pas z linkami (lewo: INSTAGRAM, FACEBOOK - Instrument Serif 20 px, wersaliki; środek: strzałka + BACK TO TOP - Inter 14 px, wersaliki, rozstrzelenie 8%; prawo: PRIVACY POLICY) → druga linia → Site credits (lewo) i © 2026 (prawo), 13 px Light. Kolumny Menu / Contact / Legal z dawnego dołu usunięte.
 - Lewy dolny róg `top 1` (`footer-columns`, ok. 48 px wysokości): dwie grupy obok siebie (odstęp 72 px), w każdej nagłówek nad rzędem linków. **SITE** - Works · Info · Awards · Contact (14 px Light, 85%, odstęp 24 px); **LANGUAGE** - PL / EN (PL 55%, ukośnik 35%, EN aktywny: Regular, podkreślenie 1 px z odstępem 4 px). Nagłówki 12 px, wersaliki, rozstrzelenie 10%. Wcześniejsze wersje (pionowe kolumny 128 px, potem wiersze „etykieta + linki”) odrzucone przez Piotra. Blok „Get in touch” wyśrodkowany w pozostałej wysokości (`info-center`), więc podniósł się o ok. 50 px.
 - Status: propozycja do oceny, we Framerze nic nie zmienione.
+
+## 2026-12-03 - Stopka we Framerze zmieniona na wariant B (z Figmy `608:2`) - ✅
+
+- Decyzja: stopka na Home i w szablonie „Strona ze stopką” wygląda jak wariant B z Figmy: blok LANGUAGE (PL / EN, EN aktywny)
+  w lewym dolnym rogu `top 1`, nowy dół: odręczna linia, pas INSTAGRAM · ↑ BACK TO TOP · FACEBOOK, linia, Site credits i ©.
+- Łatwy powrót: zamiast komponentu z wariantami (stopka ma osobne ustawienia na Tablet/Phone, które komponent by zgubił)
+  oba wygląda siedzą w tej samej ramce - klasyczny dół jest ukryty („footer-bottom [A klasyczna]”), nowe warstwy mają
+  w nazwie „[B]”. Instrukcja przełączenia w `framer-map.md`, sekcja „Stopka: wariant B”.
+- Nowe presety: Footer Serif Link, Footer Label, Footer CTA, Footer Lang, Footer Lang Active (`design-system.md`).
+- Footer Bar i znaczniki scrolla bez zmian - wysuwany pasek działa jak wcześniej.
+- TODO: Instagram / Facebook w dolnym pasie i PL / EN nie mają jeszcze linków (brak adresów profili, brak wersji PL).
+- Powód: prośba Piotra.

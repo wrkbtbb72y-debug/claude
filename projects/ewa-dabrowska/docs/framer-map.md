@@ -441,9 +441,28 @@ jKwXMbO36  Desktop Large Primary (fill #000, stack vertical)
         ├─ vJjOZlmbG About  #about — jOjY0LRDG „My Journey”, WofT2fgDc cytat,
         │     Practice: jmcxRpJ7U / xcfzwDUar / tGNhInyzO / Mi6naZeIe,
         │     DJOzTCWGP „Read more” + Dn5XeEUW7 Read More Underline
-        └─ stopka: XX1mW0A7e „Get in touch”, mTqFRSUk0 e-mail,
-              kolumny Menu / Contact / Legal, xCRqk8oKn Back to top (href „/”)
+        └─ stopka NMyUr1YCD (wariant B od 2026-12-03, patrz niżej): XX1mW0A7e „Get in touch”, mTqFRSUk0 e-mail,
+              top 1 SETKFSe4j → info-center IN6VeH1YT (info p8i5Uf8Wf) + footer-language [B] jwwXMPYLT,
+              footer-bottom [B] GNJ6uSyjs (Instagram · Back to top ogFx1u2l8 href „/” · Facebook; Site credits · ©),
+              footer-bottom [A klasyczna] mmWFoUaUR (ukryta: kolumny Menu / Contact / Legal, xCRqk8oKn Back to top)
 ```
+
+## Stopka: wariant B i powrót do klasycznej (od 2026-12-03)
+
+Wygląd wg Figmy „E.D. Web” `608:2`. Klasyczna stopka nie została usunięta - jej dół jest tylko ukryty.
+Zmiany są w **dwóch kopiach** stopki: Home i szablon „Strona ze stopką”.
+
+| Kopia | blok LANGUAGE [B] | dół [B] | dół [A klasyczna] |
+|---|---|---|---|
+| Home `NMyUr1YCD` | `jwwXMPYLT` | `GNJ6uSyjs` | `mmWFoUaUR` |
+| Szablon `QSxr6FIow` | `ozF2mMJ6U` | `ekLgvhKcb` (Back to top → `/prace#footer-bar-hide`) | `VVDISh2W7` |
+
+**Powrót do klasycznej stopki** (w każdej kopii): ukryj „footer-language [B]” i „footer-bottom [B]”, pokaż
+„footer-bottom [A klasyczna]” (Visible w panelu po prawej). Wrapper „info-center” może zostać - bez bloku LANGUAGE
+wyśrodkowuje „Get in touch” tak jak wcześniej. **Footer Bar** (wysuwany pasek) i znaczniki `footer-bar-hide` /
+`footer-revealed` nie były zmieniane - działają w obu wariantach.
+Breakpointy Home: na Tablecie `top 1` jest poziomy (Get in touch po lewej, LANGUAGE po prawej na dole), bo w pionie
+brakowało miejsca; padding dołu B: Tablet 0 24 24, Phone 0 16 20 (pas linków 22 px w pionie, meta 16 px).
 
 ## Warstwy (z-index) na Home — stan 2026-11-20
 
