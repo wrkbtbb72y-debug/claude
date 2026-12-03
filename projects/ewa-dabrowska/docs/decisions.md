@@ -1167,3 +1167,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - Decyzja: w `ArtworkMorph404.tsx` (`pgStep`) prosięta robią 4 kroki zamiast 3 (start 0,5 s, krok 0,45 s, co 0,6 s - czwarty kończy się ok. 2,75 s). Każdy krok to nadal 1/3 linii z `PIGLETS`, więc czwarty dodatkowo przybliża je do matki (łącznie 4/3 dawnej drogi, uszy tuż pod brzuchem).
 - Powód: prośba użytkownika.
+
+## 2026-12-03 - Stopka przeniesiona do Figmy (Desktop 1200)
+
+- Decyzja: stopka z Framera (Home `NMyUr1YCD`, stan jak w szablonie „Strona ze stopką”) odtworzona jako edytowalne warstwy w Figmie „E.D. Web”, strona `stopka`, ramka **Footer - Desktop 1200** `605:6` (1200 × 1000, auto layout: footer-top 816 + footer-bottom 184).
+- Wartości z presetów Framera dla 1200 px (zakres „medium”): Get in touch 16 px, e-mail Instrument Serif 36 / 115%, linki 14 px Light, „footer small” 13 px Light 80%, nagłówki kolumn 14 / 19 px. Tło = token Line `#C4C4C4`.
+- ABC Diatype nie jest dostępny w Figmie - zastąpiony **Inter** (Regular / Light), tak jak na makiecie 404. Odręczne linie i strzałka to oryginalne SVG z Framera (odwrócone na czarno). Ikona kopiowania odtworzona jako zwykły wektor.
+- W miejscu wideo „Wszechkarmicielka” jest kadr z tego pliku (0,5 s), bo Figma nie odtwarza wideo.
+- Powód: prośba Piotra (praca nad stopką w Figmie).
