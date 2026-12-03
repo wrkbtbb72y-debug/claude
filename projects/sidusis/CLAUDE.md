@@ -95,6 +95,8 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 | `9366:703` | „390 - wariant 3 kolumny (mobile)” (2026-12-03) - margines 16, wszystkie karty w jednej kolumnie, powitanie 28 px |
 | `9359:351` | treść dashboardu operatora: lewa kolumna (sekcje „Zasięgi sieci”, „Planowane inwestycje”, po 4 karty), prawa - karta „Raporty” |
 | `9389:1013` | „1440 - wariant 3 kolumny - Redesigned” (2026-12-03) - kopia `9356:22239` z poprawkami UX/WCAG/siatki (x 11548, y -25627). Treść w auto layoucie „Treść” `9389:1242` |
+| `9398:838` | „810 - wariant 3 kolumny - Redesigned (tablet)” (2026-12-03) - margines 56, karty po 2 w rzędzie, karta raportów pod każdą sekcją na całą szerokość. Treść `9398:869` |
+| `9398:1045` | „390 - wariant 3 kolumny - Redesigned (mobile)” (2026-12-03) - margines 16, jedna kolumna, odstępy 16, powitanie 28/36. Treść `9398:1076` |
 | `9359:338` | „Komponenty - dashboard operatora” (pod ekranem, y ≈ 3500): „Dashboard / Skrót” `9359:339`, „Dashboard / Wiersz raportu” `9359:343` |
 
 ## Styl - wg strony dev (zrzut `9356:20363`), obowiązuje od 2026-12-03
@@ -147,8 +149,12 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 - 2026-12-03 - Redesigned: karty „Obowiązek sprawozdawczy” (obie sekcje) dostały ten sam układ co „Przekazane dane” -
   tytuł zostaje na górze, blok treści (Fill, wyrównanie do środka, padding górny 24 = padding dolny karty) wyśrodkowany
   w pionie między tytułem a dolną krawędzią. Poprawiony też „Przekazane dane” w „Planowanych inwestycjach” (było 24/46, jest 35/35).
+- 2026-12-03 - breakpointy Redesigned (tablet `9398:838`, mobile `9398:1045`): treść to kopia „Treść” z desktopu przełożona
+  w układ pionowy; nagłówek (logo + dzwonek + menu) i stopka skopiowane ze starych wariantów 810/390 i przestawione na Lato.
+  Każda sekcja zachowuje własną kartę raportów („Raporty o zasięgach” / „o inwestycjach”) pod kartami sekcji - inaczej niż
+  w starym wariancie tabletu (jedna wspólna karta „Raporty” na dole), żeby raporty zostały przy swoim kontekście.
+  „Okres sprawozdawczy” - etykieta nad datami. Tablet: odstępy 24, sekcje co 48; mobile: odstępy 16, sekcje co 40.
 
 ## Do zrobienia
 
-- Wersje tablet/mobile dla wariantu Redesigned - do decyzji.
 
