@@ -69,6 +69,11 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 | Caption | `q8a80OhDX` | ABC Diatype 400 | 14 | 140% | Podpisy pod zdjęciami prac |
 | links | `sAkSZeyYk` | ABC Diatype 300 | 14 | 145% | Linki („Read more”, social) |
 | footer small | `VPJZTLXqN` | ABC Diatype 300 | 14 / 13 | — | Stopka |
+| Footer Serif Link | `SWavLCqEk` | Instrument Serif 400, wersaliki, odstęp 0,02em | 20 / 16 (<810) | 100% | Instagram / Facebook w dolnym pasie stopki B |
+| Footer Label | `kR_5Nins1` | ABC Diatype 400, wersaliki, odstęp 0,1em | 12 | 16px | Nagłówek „Language” w stopce B |
+| Footer CTA | `t2HF7paQi` | ABC Diatype 400, wersaliki, odstęp 0,08em | 14 | 18px | „Back to top” w stopce B |
+| Footer Lang | `FwhSbH8Q3` | ABC Diatype 300, odstęp 0,06em | 14 | 20px | PL i „/” w stopce B (kolor: czerń 55% / 35% na warstwie) |
+| Footer Lang Active | `h5rnQvd1j` | ABC Diatype 400, odstęp 0,06em, podkreślenie 1px, odstęp 4px | 14 | 20px | Aktywny język (EN) w stopce B |
 | Nav Primary | `g8gsJNo38` | Instrument Serif 400 | 88 / 72 / 52 | 100% | Nieużywany od 2026-11-20 (zastąpiony przez Nav Primary 2) |
 | Nav Secondary | `N3PQzeLo4` | Instrument Serif 400 | 24 / 22 / 20 | 120% | Nieużywany od 2026-11-20 (wcześniej linki secondary) |
 | Hero Eyebrow | `LXw2ZBp59` | ABC Diatype 400, wersaliki, odstęp 0,12em, biel 80% | 13 | 140% | Mały napis nad hasłem w hero |
