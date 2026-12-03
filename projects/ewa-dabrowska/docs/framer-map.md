@@ -358,7 +358,7 @@ Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szer
   Logo `ue2xEXXLt` **151 × 27,5 px**, proporcja 5,5 (od 2026-12-01; wcześniej 128 px szerokości przy proporcji 5,29).
   menu-panel w navi-closed: Bottom **80 px**.
   Zmienna **Hamburger visible** `lIvv6UE1r` (boolean, domyślnie tak; 2026-12-03) pokazuje/ukrywa hamburger-wrapper `xunJoZMWg` (na `/404` = nie). `navi-row` ma minHeight 44 px, więc bez hamburgera pasek zachowuje wysokość 80/68 px.
-  Strzałka „Go Back” `BwLaXhweS` (w Nav-back `e6ebM4i7A`) = maska SVG `arrow-left-short.svg` **20 × 13 px** (od 2026-12-03; wcześniej 27 × 13, dłuższy i bardziej wznoszący się ogonek), kolor z fill.
+  Strzałka „Go Back” `BwLaXhweS` (w Nav-back `e6ebM4i7A`) = maska SVG `arrow-left-flat.svg` **20 × 13 px** (od 2026-12-03: ogonek prawie płaski, lekko wznosi się i opada na końcu - wg szkicu użytkownika; wcześniej 27 × 13, dłuższy i stromszy), kolor z fill.
   Zmienne **Arrow scale** `g2KIBxSx6` (skala strzałki, origin lewo-środek, domyślnie 1) i **Back gap** `noROmk2tM` (gap w Nav-back, domyślnie 8). Na Phone (instancje `dHjtNw9CSOIeRrf3DF`, `aMSgMokL0dJPtTooH5`, `UQEhNHaLXh8gHb7oaJ`, `RO5gjRpuHkOddSwree`) = 0,7 i 2 - strzałka o 30% mniejsza, a widoczny odstęp do tekstu zostaje ok. 8 px (skala nie zmienia miejsca w layoucie, więc gap kompensuje 6 px). Nowa instancja na Phone - ustaw te dwie wartości ręcznie.
   Zmienna **Line opacity** `GtlTTBMmi` (2026-12-01) steruje przezroczystością Navi-line w menu-closed (domyślnie 0,1; na `/404` = 0 - pasek bez kreski).
   Od 2026-12-01 maska logo = **`Ewa Dabrowska (stroke) v2.2.svg`** (asset `5r9O4FjRm503l5MEon5W96m3tY.svg`, 87,24 × 15,87,
