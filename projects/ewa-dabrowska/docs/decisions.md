@@ -1137,3 +1137,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - Decyzja: przed Title (EN) na 404 stoi numer „1.”–„8.” z pola CMS 404 no. (`QxpxN6Wd9`, liczba + sufiks „.”), w nowym wierszu `title-row` `mtrvDkwKW` (gap 10). Na Phone wiersz wyśrodkowany, tytuł szerokość auto.
 - Powód: prośba użytkownika; numer zgodny z licznikiem w dolnym pasku (01 / 08) i nie trzeba go wpisywać ręcznie.
+
+## 2026-12-03 - Krótszy ogonek strzałki „Go Home”
+
+- Decyzja: strzałka w navi-top (`BwLaXhweS`) ma ogonek ok. 30% krótszy i łagodniej wznoszący się (nowe SVG 20 × 13 px zamiast 27 × 13). Grot bez zmian; tekst przesunął się o 7 px w lewo.
+- Powód: prośba użytkownika.
