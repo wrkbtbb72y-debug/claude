@@ -1157,3 +1157,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - Decyzja: ogonek strzałki w navi-top przerysowany wg szkicu użytkownika - prawie poziomy, lekki łuk opadający na końcu (`arrow-left-flat.svg`, 20 × 13). Grot i rozmiar bez zmian.
 - Powód: prośba użytkownika.
+
+## 2026-12-03 - To Myself (404): dłuższe nogi
+
+- Decyzja: w `ArtworkMorph404.tsx` rysunek `do-siebie` ma nogi wydłużone o 5% poniżej krocza (y > 64): stopy z 94 na 95,5 j., bliżej linii ziemi (97). Kreski na udach przesunięte proporcjonalnie.
+- Powód: prośba użytkownika - stopy były za wysoko nad ziemią.
