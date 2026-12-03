@@ -94,6 +94,7 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 | `9366:448` | „810 - wariant 3 kolumny (tablet)” (2026-12-03) - margines 56, karty po 2 w rzędzie (341 px), „Raporty” pod spodem na całą szerokość |
 | `9366:703` | „390 - wariant 3 kolumny (mobile)” (2026-12-03) - margines 16, wszystkie karty w jednej kolumnie, powitanie 28 px |
 | `9359:351` | treść dashboardu operatora: lewa kolumna (sekcje „Zasięgi sieci”, „Planowane inwestycje”, po 4 karty), prawa - karta „Raporty” |
+| `9389:1013` | „1440 - wariant 3 kolumny - Redesigned” (2026-12-03) - kopia `9356:22239` z poprawkami UX/WCAG/siatki (x 11548, y -25627). Treść w auto layoucie „Treść” `9389:1242` |
 | `9359:338` | „Komponenty - dashboard operatora” (pod ekranem, y ≈ 3500): „Dashboard / Skrót” `9359:339`, „Dashboard / Wiersz raportu” `9359:343` |
 
 ## Styl - wg strony dev (zrzut `9356:20363`), obowiązuje od 2026-12-03
@@ -132,5 +133,15 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   i nawigacja schowane pod przyciskiem; „Okres sprawozdawczy” - etykieta nad datami (inaczej zakres dat się nie mieści);
   stopka - linki łamane do kolejnych wierszy, pod kreską logotypy (na mobile też łamane).
 
+- 2026-12-03 - „1440 - wariant 3 kolumny - Redesigned” (`9389:1013`): cała treść w auto layoucie (Treść → Sekcja → Siatka 3 kolumny),
+  kolumny 408 px, odstępy 24, padding kart 24 (zamiast 24/28), interlinie na siatce 4 pt (32/40, 24/32, 20/28, 18/24, 16/24, 14/20),
+  nawigacja i stopka z Roboto na Lato, wiersze raportów jako instancje komponentu `9359:343` (były odłączone ramki),
+  liczby w kartach (KPI) jednolicie 24/32, „1 000 m”, alert z jasnożółtym tłem i ciemniejszą ikoną (kontrast ≥ 3:1),
+  link „Zaktualizuj dane” podkreślony, nr wersji w stopce `#595959` i bez łamania, stopka podciągnięta pod treść.
+  Oryginał `9356:22239` nietknięty.
+
 ## Do zrobienia
+
+- Komponent „Dashboard / Wiersz raportu” (`9359:343`) ma padding 17 - poza siatką 8 pt; poprawić tylko za zgodą (zmiana komponentu).
+- Wersje tablet/mobile dla wariantu Redesigned - do decyzji.
 
