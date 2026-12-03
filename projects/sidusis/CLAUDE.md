@@ -139,9 +139,11 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   liczby w kartach (KPI) jednolicie 24/32, „1 000 m”, alert z jasnożółtym tłem i ciemniejszą ikoną (kontrast ≥ 3:1),
   link „Zaktualizuj dane” podkreślony, nr wersji w stopce `#595959` i bez łamania, stopka podciągnięta pod treść.
   Oryginał `9356:22239` nietknięty.
+- 2026-12-03 - komponent „Dashboard / Wiersz raportu” (`9359:343`): padding 17 → 16 (siatka 8 pt, zgoda użytkownika) -
+  zmienia wszystkie instancje w pliku. W Redesigned karty „Raporty” przemianowane na „Raporty o zasięgach”
+  i „Raporty o inwestycjach” (rozróżnienie dwóch kart o tej samej nazwie).
 
 ## Do zrobienia
 
-- Komponent „Dashboard / Wiersz raportu” (`9359:343`) ma padding 17 - poza siatką 8 pt; poprawić tylko za zgodą (zmiana komponentu).
 - Wersje tablet/mobile dla wariantu Redesigned - do decyzji.
 
