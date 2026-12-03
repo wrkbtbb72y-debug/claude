@@ -1096,3 +1096,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-03 - 404 Herd: prawa mała świnka bez ruchu głowy
 - Decyzja: usunięty obrót głowy prawej małej świnki (unoszenie głowy o 10° ku dużej przy `hb`) - zniekształcał jej pysk. Duża świnka nadal kieruje głowę ku obu małym, lewa mała dalej unosi głowę; unoszenie całego stada i ogonki bez zmian.
 - Powód: prośba użytkownika.
+
+## 2026-12-03 - navi-top: na Phone pasek 68 px
+- Decyzja: wysokość górnego paska `navi-top` liczona z paddingu zamiast stałych 80 px: `navi` (`kNqO7Bcte`) i `navi-row` (`SEi4l600t`) mają wysokość auto, a pionowy padding pochodzi ze zmiennej Navi-main-padding (domyślnie „18px 0 18px 0”). Wszystkie instancje dostały pionowe 18 px (Desktop/Tablet, pasek 80 px), instancje na Phone 12 px (pasek 68 px); poziome wartości bez zmian. Framer nie pozwala podpiąć wysokości pod zmienną liczbową, dlatego padding. Po drodze na chwilę (jedna próba) paski miały 44 px - naprawione w tej samej sesji.
+- Powód: prośba użytkownika (Navi na mobile 68 px).
