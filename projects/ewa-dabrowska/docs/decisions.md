@@ -1108,3 +1108,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-03 - 404: kreska dolnego paska równo z kreską nawigacji (Desktop)
 - Decyzja: na Desktopie kreska nad 404-bar to osobna warstwa `404-bar line (Desktop)` w breakpoincie (left/right 24 px, bottom 69 px), a border paska jest przezroczysty. Na Tablet/Phone bez zmian (border paska). Powód techniczny: 404-bar siedzi w Main (maxWidth 1600) i w liście CMS (potrzebuje referencji prev/next), a Framer nie pozwala na position fixed poza bezpośrednim dzieckiem breakpointu.
 - Powód: prośba użytkownika - na szerokich ekranach dolna kreska była węższa niż górna.
+
+## 2026-12-03 - Herd: prawa mała świnka bez ruchu głowy (poprawka)
+- Decyzja: w `ArtworkMorph404.tsx` obszar obrotu głowy lewej małej świnki dostał prawą granicę (x ≤ 62). Wcześniej sięgał w prawo bez ograniczenia i łapał górę prawej małej świnki (szczecina i grzbiet obracały się, a punkty tuż nad linią 72 nie) - stąd ukośne kreski i zniekształcenie, mimo usunięcia jej własnego ruchu głowy.
+- Powód: zgłoszenie użytkownika („prawa mała świnka ciągle ma ten ruch”).
