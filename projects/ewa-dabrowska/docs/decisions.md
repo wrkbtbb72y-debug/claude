@@ -1175,3 +1175,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - ABC Diatype nie jest dostępny w Figmie - zastąpiony **Inter** (Regular / Light), tak jak na makiecie 404. Odręczne linie i strzałka to oryginalne SVG z Framera (odwrócone na czarno). Ikona kopiowania odtworzona jako zwykły wektor.
 - W miejscu wideo „Wszechkarmicielka” jest kadr z tego pliku (0,5 s), bo Figma nie odtwarza wideo.
 - Powód: prośba Piotra (praca nad stopką w Figmie).
+
+## 2026-12-03 - Stopka, wariant B dolnej części (Figma) - 🟡 propozycja
+
+- Kopia stopki w Figmie „E.D. Web”, strona `stopka`: **Footer - Desktop 1200 - wariant B (dół)** `608:2` (obok oryginału `605:6`). Wzór: stopka studia wnętrz ze screena Piotra (pasy między liniami, linki w wersalikach).
+- Dół: odręczna linia → pas z linkami (lewo: INSTAGRAM, FACEBOOK - Instrument Serif 20 px, wersaliki; środek: strzałka + BACK TO TOP - Inter 14 px, wersaliki, rozstrzelenie 8%; prawo: PRIVACY POLICY) → druga linia → Site credits (lewo) i © 2026 (prawo), 13 px Light. Kolumny Menu / Contact / Legal z dawnego dołu usunięte.
+- Lewy dolny róg `top 1`: kolumny MENU (Works, Info, Awards, Contact) i LANGUAGE (English, Polski), nagłówki 12 px wersaliki; blok „Get in touch” wyśrodkowany w pozostałej wysokości (`info-center`), więc podniósł się o ok. 50 px.
+- Status: propozycja do oceny, we Framerze nic nie zmienione.
