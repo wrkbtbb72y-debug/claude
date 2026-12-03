@@ -1180,5 +1180,5 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - Kopia stopki w Figmie „E.D. Web”, strona `stopka`: **Footer - Desktop 1200 - wariant B (dół)** `608:2` (obok oryginału `605:6`). Wzór: stopka studia wnętrz ze screena Piotra (pasy między liniami, linki w wersalikach).
 - Dół: odręczna linia → pas z linkami (lewo: INSTAGRAM, FACEBOOK - Instrument Serif 20 px, wersaliki; środek: strzałka + BACK TO TOP - Inter 14 px, wersaliki, rozstrzelenie 8%; prawo: PRIVACY POLICY) → druga linia → Site credits (lewo) i © 2026 (prawo), 13 px Light. Kolumny Menu / Contact / Legal z dawnego dołu usunięte.
-- Lewy dolny róg `top 1`: kolumny MENU (Works, Info, Awards, Contact) i LANGUAGE (English, Polski), nagłówki 12 px wersaliki; blok „Get in touch” wyśrodkowany w pozostałej wysokości (`info-center`), więc podniósł się o ok. 50 px.
+- Lewy dolny róg `top 1` (`footer-columns`): dwa wiersze „etykieta + linki w linii” - MENU: Works · Info · Awards · Contact, LANGUAGE: English · Polski (etykieta 12 px wersaliki, kolumna 104 px; linki 13 px Light, odstęp 20 px; ok. 52 px wysokości). Pierwotne pionowe kolumny (128 px) były za wysokie - uwaga Piotra. Blok „Get in touch” wyśrodkowany w pozostałej wysokości (`info-center`), więc podniósł się o ok. 50 px.
 - Status: propozycja do oceny, we Framerze nic nie zmienione.
