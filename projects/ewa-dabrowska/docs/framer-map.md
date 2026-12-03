@@ -334,6 +334,10 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
       │    (T: right 24, 440 px × 32,5vh; P: w przepływie, 320 px × 35vh, wyśrodkowany)
       └─ 404-bar `hdD2tkFNP` - ABSOLUTE: left/right 24, bottom 0; P: w przepływie
            prev `yyRRJJ6LV` · counter `CuqR7Lmf7` · next `j8Lq4KEXz`
+           Górna kreska paska: T/P = border-top 1 px (biel 18%); Desktop = border przezroczysty, a kreskę rysuje ↓
+404-bar line (Desktop) `QWK8N1qWQ` - bezpośrednio w breakpoincie (poza Main 1600 px): ABSOLUTE, left/right 24, bottom 69,
+     1 px, biel 18%; ukryta na T/P. Dzięki temu na ekranach > 1600 px kreska idzie od krawędzi do krawędzi (24 px), równo
+     z kreską navi-top. Gdy zmienisz wysokość 404-bar (padding/tekst), popraw jej bottom (= wysokość paska − 1).
 ```
 - Kliknięcia (prev / next) i zdarzenia rysunku Next / Previous: Set Variable Current work ← Key poprzedniej / następnej pracy.
 - Plik kodu `ArtworkMorph404.tsx`: rysunki i animacja „Splot”; kontrolki Work slug (= Key), Color, Line, Hold, Morph, Frames/s,

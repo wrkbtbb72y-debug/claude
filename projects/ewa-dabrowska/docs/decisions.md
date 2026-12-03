@@ -1104,3 +1104,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-03 - navi-top: kreska na Phone 16 px od krawędzi
 - Decyzja: Navi-line przeniesiona do wrappera `navi-line-wrap` (poziomy stack ze spacerami); odstęp od krawędzi = gap podpięty pod nową zmienną komponentu Line inset (domyślnie 24 px, na Phone 16 px - równo z marginesem strony). Piny i padding nie dają się podpiąć pod zmienną, gap tak.
 - Powód: prośba użytkownika (kreska na mobile ma dochodzić do marginesu 16 px).
+
+## 2026-12-03 - 404: kreska dolnego paska równo z kreską nawigacji (Desktop)
+- Decyzja: na Desktopie kreska nad 404-bar to osobna warstwa `404-bar line (Desktop)` w breakpoincie (left/right 24 px, bottom 69 px), a border paska jest przezroczysty. Na Tablet/Phone bez zmian (border paska). Powód techniczny: 404-bar siedzi w Main (maxWidth 1600) i w liście CMS (potrzebuje referencji prev/next), a Framer nie pozwala na position fixed poza bezpośrednim dzieckiem breakpointu.
+- Powód: prośba użytkownika - na szerokich ekranach dolna kreska była węższa niż górna.
