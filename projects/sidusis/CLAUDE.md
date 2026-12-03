@@ -89,6 +89,7 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 | `9356:21285` | **zrzut strony dev** (sidusis-dev01, dashboard po zalogowaniu): desktop `9356:20363`, tablet `9356:20652`, mobile `9356:21072` - **główny wzór stylu** |
 | `9356:20211` | „wzornik” - wzór stylu: landing + dashboard gminy (`9356:1867`) |
 | `9356:19913` | „1440” - **dashboard operatora**, Desktop 1440 (2026-12-03, ze szkicu użytkownika) |
+| `9356:22196` | ramka z wariantem 3 kolumn w trzech breakpointach: 1440, 810 (tablet), 390 (mobile) |
 | `9363:394` | „1440 - wariant 3 kolumny” (2026-12-03) - kopia dashboardu operatora: siatka 3 × 413 px, sprawozdawczość na 2 kolumnach, „Raporty” na 1 - x 12476 |
 | `9366:448` | „810 - wariant 3 kolumny (tablet)” (2026-12-03) - margines 56, karty po 2 w rzędzie (341 px), „Raporty” pod spodem na całą szerokość |
 | `9366:703` | „390 - wariant 3 kolumny (mobile)” (2026-12-03) - margines 16, wszystkie karty w jednej kolumnie, powitanie 28 px |
@@ -97,6 +98,7 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 
 ## Styl - wg strony dev (zrzut `9356:20363`), obowiązuje od 2026-12-03
 
+- **Wysokość linii tekstu: Auto** we wszystkich tekstach makiet (prośba użytkownika, 2026-12-03).
 - Font **Lato** wszędzie (nie Roboto). Kolor główny tekstu `#052C65`, podtytuł `#212529`, linki stopki `#0562AF`.
 - Kontener 1272 px (x 84 przy 1440). Siatka: karty 306 / 628, odstęp poziomy 16, pionowy 20.
 - Karta: biel 80%, promień 20, padding 28; tytuł Lato Bold 20 / 30, odstęp tytuł-treść 16.
