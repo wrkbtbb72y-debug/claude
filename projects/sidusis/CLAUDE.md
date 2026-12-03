@@ -98,7 +98,6 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 
 ## Styl - wg strony dev (zrzut `9356:20363`), obowiązuje od 2026-12-03
 
-- **Wysokość linii tekstu: Auto** we wszystkich tekstach makiet (prośba użytkownika, 2026-12-03).
 - Font **Lato** wszędzie (nie Roboto). Kolor główny tekstu `#052C65`, podtytuł `#212529`, linki stopki `#0562AF`.
 - Kontener 1272 px (x 84 przy 1440). Siatka: karty 306 / 628, odstęp poziomy 16, pionowy 20.
 - Karta: biel 80%, promień 20, padding 28; tytuł Lato Bold 20 / 30, odstęp tytuł-treść 16.
