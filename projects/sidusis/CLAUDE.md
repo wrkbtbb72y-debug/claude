@@ -142,6 +142,8 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 - 2026-12-03 - komponent „Dashboard / Wiersz raportu” (`9359:343`): padding 17 → 16 (siatka 8 pt, zgoda użytkownika) -
   zmienia wszystkie instancje w pliku. W Redesigned karty „Raporty” przemianowane na „Raporty o zasięgach”
   i „Raporty o inwestycjach” (rozróżnienie dwóch kart o tej samej nazwie).
+- 2026-12-03 - Redesigned: w kartach raportów lista i wiersze mają wysokość Fill - wiersze dzielą wysokość karty po równo,
+  pod ostatnim wierszem zostaje tylko padding karty (24), bez pustego pasa.
 
 ## Do zrobienia
 
