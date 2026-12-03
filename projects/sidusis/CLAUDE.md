@@ -121,6 +121,9 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   status z ikoną i kolorem, „Zaktualizuj dane” jako link w alercie, literówka „infrastuktury”.
 - 2026-12-03 - dashboard operatora przestylowany wg strony dev (Lato, `#052C65`, kontener 1272, odstępy 16/20,
   alert ostrzegawczy żółty jak na stronie). Nagłówek/nawigacja ekranu bazowego nie ruszone (różni się od dev).
+- 2026-12-03 - karty „Przekazane dane” (oba warianty dashboardu operatora, 4 karty): frame „Statystyki” wyśrodkowany
+  pionowo między dolną krawędzią tytułu a dolną krawędzią karty - gap karty 0, „Statystyki” wypełnia wysokość
+  (Fill, wyrównanie do środka) i ma padding górny = padding dolny karty, więc odstęp nad i pod treścią jest równy.
 
 ## Do zrobienia
 
