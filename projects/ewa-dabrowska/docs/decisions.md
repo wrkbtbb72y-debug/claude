@@ -1152,3 +1152,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - Decyzja: na Phone licznik w dolnym pasku 404 pokazuje „1 / 8” (min. cyfr 1, sufiks „ / 8”); Desktop/Tablet bez zmian „01 / 08”.
 - Powód: prośba użytkownika.
+
+## 2026-12-03 - Płaski ogonek strzałki „Go Home”
+
+- Decyzja: ogonek strzałki w navi-top przerysowany wg szkicu użytkownika - prawie poziomy, lekki łuk opadający na końcu (`arrow-left-flat.svg`, 20 × 13). Grot i rozmiar bez zmian.
+- Powód: prośba użytkownika.
