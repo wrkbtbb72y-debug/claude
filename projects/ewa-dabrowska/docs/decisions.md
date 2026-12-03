@@ -1142,3 +1142,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - Decyzja: strzałka w navi-top (`BwLaXhweS`) ma ogonek ok. 30% krótszy i łagodniej wznoszący się (nowe SVG 20 × 13 px zamiast 27 × 13). Grot bez zmian; tekst przesunął się o 7 px w lewo.
 - Powód: prośba użytkownika.
+
+## 2026-12-03 - Mniejsza strzałka „Go Home” na Phone
+
+- Decyzja: na Phone strzałka w navi-top jest o 30% mniejsza (zmienna Arrow scale = 0,7, Back gap = 2). Szerokości nie da się podpiąć pod zmienną, więc użyta skala + kompensacja gapu.
+- Powód: prośba użytkownika.
