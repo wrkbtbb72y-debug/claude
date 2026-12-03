@@ -318,7 +318,7 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
 ├─ 404 (tło) `bpD5um10a` - ABSOLUTE, środek (X 50%, Y 52% / P 45%), Instrument Serif 644 px (T 430, P 220), biel 4%,
 │    aria-hidden, bez kliknięć. Zastąpił dawny nagłówek „404” obok „Page not found” (ramka 404-header usunięta)
 ├─ Page not found (h1) `kGpIEM7IN` - ABSOLUTE, środek paska u góry (top 31; P: top 100, pod paskiem), preset Hero Eyebrow 2, biel 60%
-├─ navi - bez kreski `kOddSwree` (navi-top, absolute, góra; Go Back = tak; Line opacity 0,25)
+├─ navi - bez kreski `kOddSwree` (navi-top, absolute, góra; Go Back = tak; Line opacity 0,25; Hamburger visible = nie)
 └─ 404-work-list `hQWV05psn` (lista CMS Works, limit 1, filtr Key = Current work; Empty State `wE4yuHrJU`)
    └─ 404-work `MA26rQnMR` (jedyny element, cały ekran, stack pionowy)
       ├─ 404 headlines `wajfB1Psj` - ramka ze **zwykłym tekstem (bez CMS)**: warstwy „headline - <tytuł pracy>”, każda
@@ -355,6 +355,7 @@ Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szer
   menu-panelu (pionowy padding symetryczny, treść wyśrodkowana - bez wpływu). Korzeń navi-closed zostaje 80 px (bez tła).
   Logo `ue2xEXXLt` **151 × 27,5 px**, proporcja 5,5 (od 2026-12-01; wcześniej 128 px szerokości przy proporcji 5,29).
   menu-panel w navi-closed: Bottom **80 px**.
+  Zmienna **Hamburger visible** `lIvv6UE1r` (boolean, domyślnie tak; 2026-12-03) pokazuje/ukrywa hamburger-wrapper `xunJoZMWg` (na `/404` = nie). `navi-row` ma minHeight 44 px, więc bez hamburgera pasek zachowuje wysokość 80/68 px.
   Zmienna **Line opacity** `GtlTTBMmi` (2026-12-01) steruje przezroczystością Navi-line w menu-closed (domyślnie 0,1; na `/404` = 0 - pasek bez kreski).
   Od 2026-12-01 maska logo = **`Ewa Dabrowska (stroke) v2.2.svg`** (asset `5r9O4FjRm503l5MEon5W96m3tY.svg`, 87,24 × 15,87,
   podpis v2.2 „dopracowany” z Figmy „E.D. Web” `545:2`, plik w repo `content/logo/podpis-v2-1-dopracowany.svg`; zob. decisions.md).

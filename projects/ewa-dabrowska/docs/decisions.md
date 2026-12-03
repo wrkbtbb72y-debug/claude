@@ -1124,3 +1124,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-03 - 404: lewy przycisk paska na kroku To Myself znów = poprzednia praca
 - Decyzja: wycofana zmiana etykiety lewego przycisku na „Go Home” (i jego przekierowanie na stronę główną) na ostatnim kroku. Lewy przycisk zawsze prowadzi do poprzedniej pracy (Ear of Grain); prawy na tym kroku nadal „Start Again”. Linia naprowadzająca i podkreślenie przy podniesionej ręce wskazują górny „Go Home” w nawigacji.
 - Powód: prośba użytkownika.
+
+## 2026-12-03 - 404: bez hamburgera
+- Decyzja: nowa zmienna komponentu navi-top „Hamburger visible” (domyślnie tak) steruje widocznością hamburgera; na `/404` ustawiona na nie (wszystkie breakpointy). `navi-row` dostał minHeight 44 px (dotąd wysokość rzędu wyznaczał hamburger), żeby pasek nie zmalał.
+- Powód: prośba użytkownika.
