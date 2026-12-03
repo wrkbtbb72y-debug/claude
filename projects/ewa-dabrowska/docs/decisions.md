@@ -1088,3 +1088,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-02 - 404: kreska pod tytułem na Tablet równo z pozostałymi
 - Decyzja: na Tablet kreska `BgHbKluTq` bez przesunięcia (translateX 0 zamiast −24 px), więc zaczyna się na 24 px, równo z kreskami nawigacji i paska 404. Desktop bez zmian (−32 px).
 - Powód: prośba użytkownika.
+
+## 2026-12-03 - 404 Herd: wyraźniejsze unoszenie
+- Decyzja: świnki unoszą się o 5 j. rysunku źródłowego zamiast 3 (wg rysunku od Piotra: tułów, brzuch i łuki między nogami idą w górę, piony nóg się wydłużają, stopy na ziemi).
+- Powód: prośba użytkownika.
