@@ -1132,3 +1132,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-03 - 404: dolny pasek jako osobna lista CMS (kreska znów częścią paska)
 - Decyzja: zamiast osobnej warstwy kreski (`404-bar line (Desktop)`, usunięta) cały dolny pasek przeniesiony z listy `404-work-list` (która siedzi w Main, max. 1600 px) do nowej listy CMS `404-bar-list` bezpośrednio w breakpoincie (ten sam filtr Key = Current work, limit 1). Kreska to znów border-top paska, zawsze 24 px (P 16 px) od krawędzi ekranu - jak w navi-top; przyciski w wewnętrznym rzędzie max. 1552 px, więc na szerokich ekranach trzymają się treści. Na Phone pasek przestał być w przepływie - 404-work dostał padding dolny 109 px, układ bez zmian. Szerokość w `vw` (kreska w pasku, ale szersza od niego) Framer odrzuca.
 - Powód: prośba użytkownika - kreska ma być w tym samym stacku co pasek.
+
+## 2026-12-03 - Numer pracy przed tytułem na 404
+
+- Decyzja: przed Title (EN) na 404 stoi numer „1.”–„8.” z pola CMS 404 no. (`QxpxN6Wd9`, liczba + sufiks „.”), w nowym wierszu `title-row` `mtrvDkwKW` (gap 10). Na Phone wiersz wyśrodkowany, tytuł szerokość auto.
+- Powód: prośba użytkownika; numer zgodny z licznikiem w dolnym pasku (01 / 08) i nie trzeba go wpisywać ręcznie.
