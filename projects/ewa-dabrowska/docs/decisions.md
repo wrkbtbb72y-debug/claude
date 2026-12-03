@@ -1092,3 +1092,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-03 - 404 Herd: wyraźniejsze unoszenie
 - Decyzja: świnki unoszą się o 5 j. rysunku źródłowego zamiast 3 (wg rysunku od Piotra: tułów, brzuch i łuki między nogami idą w górę, piony nóg się wydłużają, stopy na ziemi).
 - Powód: prośba użytkownika.
+
+## 2026-12-03 - 404 Herd: prawa mała świnka bez ruchu głowy
+- Decyzja: usunięty obrót głowy prawej małej świnki (unoszenie głowy o 10° ku dużej przy `hb`) - zniekształcał jej pysk. Duża świnka nadal kieruje głowę ku obu małym, lewa mała dalej unosi głowę; unoszenie całego stada i ogonki bez zmian.
+- Powód: prośba użytkownika.
