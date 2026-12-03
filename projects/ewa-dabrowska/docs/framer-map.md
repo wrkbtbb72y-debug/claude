@@ -339,7 +339,7 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
    └─ 404-bar `QBAmR8Tjx` - border-top 1 px biel 18% (= kreska, zawsze 24/16 px od krawędzi ekranu, równo z navi);
       │    padding pionowy D 20 / T 24 / P 16
       └─ bar-row `aZMHSyENn` (maxWidth 1552, środek, space-between; padding boczny D 32, T/P 0)
-           prev `vBCaZtqyx` · counter `ygOZdpRjF` · next `O2UjnirF6` (Set Variable z referencjami tej listy)
+           prev `vBCaZtqyx` · counter `ygOZdpRjF` (pole 404 no.; D/T „01 / 08”, P „1 / 8” - bez zera wiodącego) · next `O2UjnirF6` (Set Variable z referencjami tej listy)
 ```
 - Kliknięcia (prev / next) i zdarzenia rysunku Next / Previous: Set Variable Current work ← Key poprzedniej / następnej pracy.
 - Plik kodu `ArtworkMorph404.tsx`: rysunki i animacja „Splot”; kontrolki Work slug (= Key), Color, Line, Hold, Morph, Frames/s,

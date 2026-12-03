@@ -1147,3 +1147,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - Decyzja: na Phone strzałka w navi-top jest o 30% mniejsza (zmienna Arrow scale = 0,7, Back gap = 2). Szerokości nie da się podpiąć pod zmienną, więc użyta skala + kompensacja gapu.
 - Powód: prośba użytkownika.
+
+## 2026-12-03 - Licznik 404 na Phone bez zer wiodących
+
+- Decyzja: na Phone licznik w dolnym pasku 404 pokazuje „1 / 8” (min. cyfr 1, sufiks „ / 8”); Desktop/Tablet bez zmian „01 / 08”.
+- Powód: prośba użytkownika.
