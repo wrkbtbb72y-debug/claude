@@ -82,10 +82,31 @@ Strony pliku (sprawdzone 2026-12-03, kolejność jak w Figmie; separatory `____`
 
 Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie.
 
+### Strona „dashboard” (`9356:2`)
+
+| Węzeł | Co to |
+|---|---|
+| `9356:20211` | „wzornik” - wzór stylu: landing + dashboard gminy (`9356:1867`) |
+| `9356:19913` | „1440” - **dashboard operatora**, Desktop 1440 (2026-12-03, ze szkicu użytkownika) |
+| `9359:351` | treść dashboardu operatora: lewa kolumna (sekcje „Zasięgi sieci”, „Planowane inwestycje”, po 4 karty), prawa - karta „Raporty” |
+| `9359:338` | „Komponenty - dashboard operatora” (pod ekranem, y ≈ 3500): „Dashboard / Skrót” `9359:339`, „Dashboard / Wiersz raportu” `9359:343` |
+
+## Styl (z dashboardu gminy, `9356:1867`)
+
+- Karta: biel 80%, promień 20, padding 28, odstęp między kartami 24; tytuł karty Roboto Medium 20 `#061E49`.
+- Powitanie Lato SemiBold 32 `#010856`; nagłówek sekcji Lato SemiBold 24 `#010856`.
+- Liczba Roboto Bold 32 `#010856`; etykieta Roboto Regular 14-16 `#333333`/`#061E49`.
+- Przycisk drugorzędny: biały, obrys 1 `#061E49`, promień 34, padding 12/18, Roboto Medium 16 `#03295F`.
+- Wiersz raportu: biały, obrys `#061E49` 20%, promień 8, padding 16; strzałka = komponent `7322:20380`.
+- Alerty: info `#DCECFB`/`#0052A5`, sukces `#E6F2E6`/`#027D06`, Lato 14; błąd (dodany) `#FBE8E8`/`#C4161C`.
+
 ## Ustalenia i decyzje
 
 - 2026-12-03 - dodano projekt do bazy.
 - 2026-12-03 - ikony tylko z Font Awesome Free (prośba użytkownika).
+- 2026-12-03 - dashboard operatora (Desktop 1440): poprawki względem szkicu - jeden kolor nagłówków
+  sekcji, każda karta ma tytuł, „Koniec za” → „Do końca okresu”, daty okresu jako zakres,
+  status z ikoną i kolorem, „Zaktualizuj dane” jako link w alercie, literówka „infrastuktury”.
 
 ## Do zrobienia
 
