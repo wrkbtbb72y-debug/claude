@@ -1112,3 +1112,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-03 - Herd: prawa mała świnka bez ruchu głowy (poprawka)
 - Decyzja: w `ArtworkMorph404.tsx` obszar obrotu głowy lewej małej świnki dostał prawą granicę (x ≤ 62). Wcześniej sięgał w prawo bez ograniczenia i łapał górę prawej małej świnki (szczecina i grzbiet obracały się, a punkty tuż nad linią 72 nie) - stąd ukośne kreski i zniekształcenie, mimo usunięcia jej własnego ruchu głowy.
 - Powód: zgłoszenie użytkownika („prawa mała świnka ciągle ma ten ruch”).
+
+## 2026-12-03 - 404: dolny „Go Home” (ostatni krok) naprawiony
+- Decyzja: w `ArtworkMorph404.tsx` obsługa kliknięcia lewego przycisku paska na kroku To Myself nasłuchuje teraz na całym oknie (faza capture) i sprawdza, czy klik był w `prev` - zamiast przypinać się do konkretnego elementu. Lista CMS po zmianie Current work podmieniała element `prev` na nowy, więc wcześniejsze nasłuchy zostawały na starym elemencie i klik nie przenosił na stronę główną. Dodana też obsługa Enter/spacji. Cel: adres linku „Go Home” z górnej nawigacji (`/`).
+- Powód: zgłoszenie użytkownika (dolny „Go Home” nie działał).
