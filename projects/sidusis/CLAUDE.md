@@ -86,12 +86,23 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 
 | Węzeł | Co to |
 |---|---|
+| `9356:21285` | **zrzut strony dev** (sidusis-dev01, dashboard po zalogowaniu): desktop `9356:20363`, tablet `9356:20652`, mobile `9356:21072` - **główny wzór stylu** |
 | `9356:20211` | „wzornik” - wzór stylu: landing + dashboard gminy (`9356:1867`) |
 | `9356:19913` | „1440” - **dashboard operatora**, Desktop 1440 (2026-12-03, ze szkicu użytkownika) |
 | `9359:351` | treść dashboardu operatora: lewa kolumna (sekcje „Zasięgi sieci”, „Planowane inwestycje”, po 4 karty), prawa - karta „Raporty” |
 | `9359:338` | „Komponenty - dashboard operatora” (pod ekranem, y ≈ 3500): „Dashboard / Skrót” `9359:339`, „Dashboard / Wiersz raportu” `9359:343` |
 
-## Styl (z dashboardu gminy, `9356:1867`)
+## Styl - wg strony dev (zrzut `9356:20363`), obowiązuje od 2026-12-03
+
+- Font **Lato** wszędzie (nie Roboto). Kolor główny tekstu `#052C65`, podtytuł `#212529`, linki stopki `#0562AF`.
+- Kontener 1272 px (x 84 przy 1440). Siatka: karty 306 / 628, odstęp poziomy 16, pionowy 20.
+- Karta: biel 80%, promień 20, padding 28; tytuł Lato Bold 20 / 30, odstęp tytuł-treść 16.
+- Powitanie Lato Bold 32 `#052C65`; podtytuł Lato Regular 16.
+- Wiersz raportu: obrys `#D7D7D7`, promień 8, padding 17, tytuł Lato Bold 18 / 27, opis Lato Regular 14 / 21, odstęp 16.
+- Przycisk: biały, obrys `#052C65`, promień 34, padding 11/28, Lato Bold 16.
+- Alerty: biel 50%, promień 4, obrys `#0052A5` (info) albo `#FFC22B` (ostrzeżenie).
+
+### Starszy wzór (dashboard gminy, `9356:1867`) - Roboto, tylko pomocniczo
 
 - Karta: biel 80%, promień 20, padding 28, odstęp między kartami 24; tytuł karty Roboto Medium 20 `#061E49`.
 - Powitanie Lato SemiBold 32 `#010856`; nagłówek sekcji Lato SemiBold 24 `#010856`.
@@ -107,6 +118,8 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 - 2026-12-03 - dashboard operatora (Desktop 1440): poprawki względem szkicu - jeden kolor nagłówków
   sekcji, każda karta ma tytuł, „Koniec za” → „Do końca okresu”, daty okresu jako zakres,
   status z ikoną i kolorem, „Zaktualizuj dane” jako link w alercie, literówka „infrastuktury”.
+- 2026-12-03 - dashboard operatora przestylowany wg strony dev (Lato, `#052C65`, kontener 1272, odstępy 16/20,
+  alert ostrzegawczy żółty jak na stronie). Nagłówek/nawigacja ekranu bazowego nie ruszone (różni się od dev).
 
 ## Do zrobienia
 
