@@ -1162,3 +1162,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - Decyzja: w `ArtworkMorph404.tsx` rysunek `do-siebie` ma nogi wydłużone o 5% poniżej krocza (y > 64): stopy z 94 na 95,5 j., bliżej linii ziemi (97). Kreski na udach przesunięte proporcjonalnie.
 - Powód: prośba użytkownika - stopy były za wysoko nad ziemią.
+
+## 2026-12-03 - All-Nourisher (404): czwarty krok prosiąt
+
+- Decyzja: w `ArtworkMorph404.tsx` (`pgStep`) prosięta robią 4 kroki zamiast 3 (start 0,5 s, krok 0,45 s, co 0,6 s - czwarty kończy się ok. 2,75 s). Każdy krok to nadal 1/3 linii z `PIGLETS`, więc czwarty dodatkowo przybliża je do matki (łącznie 4/3 dawnej drogi, uszy tuż pod brzuchem).
+- Powód: prośba użytkownika.
