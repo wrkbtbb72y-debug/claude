@@ -144,6 +144,9 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   i „Raporty o inwestycjach” (rozróżnienie dwóch kart o tej samej nazwie).
 - 2026-12-03 - Redesigned: w kartach raportów lista i wiersze mają wysokość Fill - wiersze dzielą wysokość karty po równo,
   pod ostatnim wierszem zostaje tylko padding karty (24), bez pustego pasa.
+- 2026-12-03 - Redesigned: karty „Obowiązek sprawozdawczy” (obie sekcje) dostały ten sam układ co „Przekazane dane” -
+  tytuł zostaje na górze, blok treści (Fill, wyrównanie do środka, padding górny 24 = padding dolny karty) wyśrodkowany
+  w pionie między tytułem a dolną krawędzią. Poprawiony też „Przekazane dane” w „Planowanych inwestycjach” (było 24/46, jest 35/35).
 
 ## Do zrobienia
 
