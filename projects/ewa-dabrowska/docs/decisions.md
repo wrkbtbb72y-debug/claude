@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-04 · Works `/prace`: breakpoint Desktop wygląda jak Desktop Large Primary - ✅
+- Prośba Piotra: Desktop `tGNBX0wX_` (≤ 1439 px, primary, 1200 px) dostosować do Desktop Large Primary `VtETNlscV` (≥ 1440 px):
+  te same paddingi, odstępy i ustawienia stacków, włączyć elementy widoczne tylko na Desktop Large.
+- Wartości z Desktop Large przeniesione na Desktop (primary): works-main padding 0/60 + center; Content gap 0, center, max 1520;
+  intro padding-top 80, max 1400; etykieta „Projects” preset Heading 3, gap 12; zdanie intro max 773; ramka `US1iUm93C` gap 60,
+  overflow visible; view-switch-bar gap 24, center, 1fr; works-columns gap 40, padding-bottom 240, bez max-width;
+  kolumny gap 120 (kolumna 2 bez górnego paddingu 20); karty IN SITU (inner) gap 40.
+- Włączone na Desktop: navi `Cxpmcf8o_`, sekcja **locations / IN SITU** `zkj25_yK3`, bar-line `lCdx85ZNZ`, ramka `kOSJ_20T5`.
+- Nadpisania na Desktop Large zostały (mają teraz te same wartości) - przy kolejnych zmianach warto zmieniać primary.
+- Cofnięcie: historia wersji Framera (projekt bez branchy).
+
 ### 2026-12-02 · Strona 404: rysunek „Herd” - jedno duże stworzenie i dwa małe - ✅
 - Prośba Piotra: na rysunku Herd było tylko jedno stworzenie. W `ArtworkMorph404.tsx` (wpis `herd`, ramka 110 × 100) są teraz
   trzy kopie tego samego rysunku: duże (skala 0,72) z tyłu po prawej i dwa małe (0,40 i 0,36) z przodu, wszystkie patrzą w lewo.

@@ -49,7 +49,11 @@ Group, International, Festival, Open-air) · Link `mM2hTlwr3`.
 
 ## Strona Works `/prace` `qW27uWrNS` (dawniej `/works`; Layout Template „Strona ze stopką” od 2026-11-30) (breakpointy Desktop `tGNBX0wX_` i Desktop Large `VtETNlscV`)
 
-Pasek: instancja `Cxpmcf8o_` komponentu navi-top (ciemne kolory przez zmienne; na Desktop `tGNBX0wX_` ukryta, widoczna na Desktop Large).
+Breakpointy (2026-12-04): Desktop `tGNBX0wX_` (≤ 1439 px, primary) i **Desktop Large Primary** `VtETNlscV` (≥ 1440 px, replika).
+**Od 2026-12-04 Desktop ma ten sam układ co Desktop Large** (paddingi, gapy, stacki, widoczność - zob. decisions.md), więc opisy
+„tylko Desktop Large” / „na Desktop ukryta” niżej są historyczne.
+
+Pasek: instancja `Cxpmcf8o_` komponentu navi-top (ciemne kolory przez zmienne; widoczna na obu breakpointach od 2026-12-04).
 
 
 Od 2026-11-30 padding i tło przeszły z breakpointu do ramki **works-main** `W2sobAmNN` (Desktop 160/120 px,
