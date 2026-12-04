@@ -5,10 +5,20 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-04 · Locations v2: panele wjeżdżające na siebie zamiast rozwijanych rzędów - ✅
+- Piotr: przełączanie rzędów scrollem było nieintuicyjne (scroll nic nie przesuwał, a coś się nagle rozwijało). Zasada: tekst
+  przesuwa się ze scrollem 1:1, mapa zmienia się jako skutek.
+- Teraz: mapa przyklejona po lewej; po prawej panele, wszystkie otwarte, sticky - każdy kolejny wjeżdża na poprzedni i zatrzymuje się
+  48 px niżej, więc z poprzednich zostaje kreska + tytuł (zakładki). Na końcu widać listę 4 tytułów nad Pełzaczami, potem odjazd i stopka.
+- Bez rozwijania i bez klikania w zakładki (decyzja Piotra). Link „Open all locations” przeniesiony pod mapę.
+- Na start panel „Across Europe” z tekstem o pracach w różnych miejscach Europy (pomysł Piotra) przy mapie Europy; Herd zakrywa go w całości.
+  Copy wprowadzenia to propozycja - do akceptacji Piotra / artystki.
+- Mapa: przenikanie + lekki zoom (scale 1,5 → 1,35) przy zmianie wariantu.
+
 ### 2026-12-04 · Works `/prace`: sekcja Locations przebudowana na mapę + 4 rozwijane rzędy - ✅
 - Prośba Piotra (makieta „pasek view-switch-bar → napis → dwie kolumny”). Zamiast 4 przyklejanych kart IN SITU: nagłówek
   „Explore the locations of the works in person”, po lewej mapa, po prawej 4 rzędy (tytuł + miejsce + strzałka) z dropdownem.
-- Decyzje Piotra (pytania przed zmianą): start = mapa Europy, rzędy zwinięte; otwarty tylko jeden rząd, ponowny klik wraca do Europy;
+- (Zastąpione wersją 2 - patrz wpis wyżej.) Decyzje Piotra (pytania przed zmianą): start = mapa Europy, rzędy zwinięte; otwarty tylko jeden rząd, ponowny klik wraca do Europy;
   **scroll przełącza projekty** podczas przyklejenia (Europa → Herd → Słoneczny Stwór → Kłos → Pełzacze, ok. 2000 px scrolla);
   w dropdownie treść z dawnych kart (opis, fakty, See more), karty usunięte; pod rzędami link „Open all locations in Google Maps”.
 - Miejsca: Słoneczny Stwór „Warsaw, Poland”, Kłos „Polish-Belarusian border” (podane przez Piotra 2026-12-04).
