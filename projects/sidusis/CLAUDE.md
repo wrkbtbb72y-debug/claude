@@ -191,6 +191,11 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   mapy (budynki) zamienione na białe. Figma nie ma filtra „odwróć”, więc: ramka `9417:1034` = maska luminancji `9417:1035`
   (mapa: nasycenie -1, kontrast +1; nad nią biel w trybie Difference = odwrócenie; szarość 80% w trybie Color Dodge = wzmocnienie)
   + biały prostokąt `9417:1037` widoczny tam, gdzie maska jasna. Siłę bieli reguluje szarość „Wzmocnienie” (0,8) albo krycie „Biel”.
+- 2026-12-04 - zasada wysokości w siatce 3 kolumn (Desktop Large, sprawdzone): rzędy kart Hug, karty w rzędzie Fill →
+  wyższa karta narzuca wysokość niższej; kolumny 1-2 Hug, karta raportów Fill → dziedziczy wysokość dwóch rzędów + odstęp 24;
+  lista i wiersze raportów Fill → równe wiersze do paddingu karty. Uwaga: zależność działa tylko w jedną stronę - gdy treść
+  raportów jest wyższa niż kolumny obok (więcej wierszy, wąski ekran), karta NIE rośnie, wiersze się ściskają i tekst nachodzi
+  (test na kopii: 6 wierszy → po 50 px). Zabezpieczenie: min. wysokość wierszy - do decyzji użytkownika.
 - 2026-12-04 - plansza porównawcza `9415:1088`: 1 błękit `#C9DDF5`, 2 szałwia `#E3F2EF` (obecny), 3 ciepła szarość `#F1EFEA`,
   4 biel + pas `#C9DDF5` pod tytułem, 5 biel + lewy pas 6 px `#00786B` i pełne kółka ikon. Wybór - TODO (użytkownik).
 
