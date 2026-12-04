@@ -138,7 +138,7 @@ prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-1
 `locations` `zkj25_yK3` → **pin scope** `ArwMxZLqo` (wys. auto, gap 40) = view-switch-bar `ctJt45Zkj` (sticky top 0; kreska
 `lCdx85ZNZ` bez Scroll Transform) → nagłówek `EV2r4GEit` „Explore the locations of the works in person” (Intro Quote, h2) →
 **locations columns** `XHQkFNV25` (siatka 2 × 1fr, gap 60 / DL 40, wiersz Fit):
-- **map cell** `oUpno2_3l` (wys. 1fr = wysokość kolumny paneli) → **map (sticky)** `m7iphpxtT` (top **99 px**) = instancja
+- **map cell** `oUpno2_3l` (wys. **stała 2760 px** = wysokość kolumny paneli 5 × 440 + 5 × 80 + 160; przy 1fr komórka się nie rozciągała i mapa uciekała w górę - poprawka 2026-12-04; po zmianie paneli przeliczyć) → **map (sticky)** `m7iphpxtT` (top **99 px**) = instancja
   **locations-map** `eHWZ5ikVw` + tekst `ARNhncnYi` „Open all locations in Google Maps ↗” (Caption Muted, **bez linku - TODO**).
 - **panels cell** `XRtfobDCW` (stack pionowy, gap **80**) = 5 paneli `<article>` (wys. **440**, tło Paper, kreska górna 1 px Night 35%,
   padding górny 6, clip, **sticky**): intro „Across Europe” `gkEbC9PVm` (top 99) · Herd `aPUEmQnxm` (99 - zakrywa intro w całości) ·
