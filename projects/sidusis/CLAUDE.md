@@ -173,6 +173,9 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   D - wiersze raportów z ikoną po lewej (kółko 40 px `#DCECFB`, ikona `#0052A5`): Lista raportów `list`, Adresy niezgodne
   `map-location-dot`, Infrastruktura obca `tower-cell`, Potencjał `chart-line`, Nowe adresy `house-circle-check`,
   Pustostany `house-circle-xmark`. Nowy komponent zamiast zmiany istniejącego `9359:343`.
+- 2026-12-04 - poprawki B+D (uwagi użytkownika): granatowy gradient był za ciężki i spoza systemu → karty „Przekazane dane”
+  na tle `#DCECFB` (kolor info z systemu), tekst `#052C65`, kółka ikon białe, ikony `#0052A5`. Ikony w wierszach raportów
+  zabierały miejsce na tekst → ikona 20 px bez kółka, w jednym wierszu z tytułem (odstęp 8), opis na pełną szerokość.
 
 ## Do zrobienia
 
