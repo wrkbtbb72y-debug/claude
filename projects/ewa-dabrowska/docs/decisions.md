@@ -5,6 +5,19 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-04 · Works `/prace`: sekcja Locations przebudowana na mapę + 4 rozwijane rzędy - ✅
+- Prośba Piotra (makieta „pasek view-switch-bar → napis → dwie kolumny”). Zamiast 4 przyklejanych kart IN SITU: nagłówek
+  „Explore the locations of the works in person”, po lewej mapa, po prawej 4 rzędy (tytuł + miejsce + strzałka) z dropdownem.
+- Decyzje Piotra (pytania przed zmianą): start = mapa Europy, rzędy zwinięte; otwarty tylko jeden rząd, ponowny klik wraca do Europy;
+  **scroll przełącza projekty** podczas przyklejenia (Europa → Herd → Słoneczny Stwór → Kłos → Pełzacze, ok. 2000 px scrolla);
+  w dropdownie treść z dawnych kart (opis, fakty, See more), karty usunięte; pod rzędami link „Open all locations in Google Maps”.
+- Miejsca: Słoneczny Stwór „Warsaw, Poland”, Kłos „Polish-Belarusian border” (podane przez Piotra 2026-12-04).
+- Mapa Europy narysowana od zera z Natural Earth (domena publiczna) w stylu ryciny jak „map image (zoomed)” - nie kopia zrzutu
+  Google (prawa autorskie). Grafiki lokalizacji prac na razie = placeholder Herd.
+- Tylko natywne funkcje Framera: komponent z wariantami + Set Variant + Scroll Variant (onScrollTarget) + sticky.
+- ⚠ Do sprawdzenia w Preview: moment przełączania wariantów przy scrollu (canvas nie pokazuje sticky ani scrolla).
+- Cofnięcie: historia wersji Framera (plan bez branchy).
+
 ### 2026-12-04 · Works `/prace`: breakpoint Desktop wygląda jak Desktop Large Primary - ✅
 - Prośba Piotra: Desktop `tGNBX0wX_` (≤ 1439 px, primary, 1200 px) dostosować do Desktop Large Primary `VtETNlscV` (≥ 1440 px):
   te same paddingi, odstępy i ustawienia stacków, włączyć elementy widoczne tylko na Desktop Large.
