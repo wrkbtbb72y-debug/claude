@@ -1817,6 +1817,15 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
     użytkownika, `10830:1417`). Dotyczy też 68 instancji na „5. Instytucje” i „NAWIGACJA I”. Zasada: Focus = stan
     Domyślny + pierścień. „Link zewnętrzny z ikoną” nadal podkreślony we wszystkich stanach.
 
+- 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
+  i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
+  AA 4,5:1, AAA 7:1) na zdjęciu bez nakładki. Pomiar tła pod tekstem (kratki 2-4 px): Desktop Large i Tablet - najgorzej
+  ok. 11:1 (OK z zapasem). **Desktop Small** - nagłówek średnio ok. 11:1, ale koniec 2. linii („Kultury”) wchodzi na
+  jasną część zdjęcia: najgorzej 2,5:1 (ok. 1,4 % tła < 3:1, 14 % < 4,5:1); przycisk najgorzej ok. 5:1. **Mobile** -
+  nagłówek najgorzej 3,2:1 (AA tak, AAA nie wszędzie), przycisk średnio ok. 9:1. Rekomendacja (do decyzji): gradient
+  przyciemniający po lewej stronie zdjęcia, ciemny kolor tła pod zdjęciem (gdy obraz się nie wczyta), test w szerokościach
+  pośrednich (zdjęcie „cover” przesuwa się pod tekstem), cel kliknięcia „Wyszukiwanie zaawansowane” min. 24 px wysokości.
+
 ## Do zrobienia
 
 - [ ] Wzornik „Pole formularza” (`10365:1726`): akceptacja stanów; rozróżnienie Hover vs Tylko do odczytu; miejsce
