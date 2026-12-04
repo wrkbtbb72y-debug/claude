@@ -97,6 +97,7 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 | `9389:1013` | „1440 - wariant 3 kolumny - Redesigned” (2026-12-03) - kopia `9356:22239` z poprawkami UX/WCAG/siatki (x 11548, y -25627). Treść w auto layoucie „Treść” `9389:1242` |
 | `9398:838` | „810 - wariant 3 kolumny - Redesigned (tablet)” (2026-12-03) - margines 56, karty po 2 w rzędzie, karta raportów pod każdą sekcją na całą szerokość. Treść `9398:869` |
 | `9398:1045` | „390 - wariant 3 kolumny - Redesigned (mobile)” (2026-12-03) - margines 16, jedna kolumna, odstępy 16, powitanie 28/36. Treść `9398:1076` |
+| `9407:946` | „1440 - wariant 3 kolumny - Redesigned - kolor” (2026-12-04) - kopia desktopu Redesigned pod nim (y -23679), opcje kolorystyczne A + C |
 | `9359:338` | „Komponenty - dashboard operatora” (pod ekranem, y ≈ 3500): „Dashboard / Skrót” `9359:339`, „Dashboard / Wiersz raportu” `9359:343` |
 
 ## Styl - wg strony dev (zrzut `9356:20363`), obowiązuje od 2026-12-03
@@ -159,7 +160,15 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   Stopki przesunięte pod wydłużoną treść.
 - 2026-12-04 - „Zmień ustawienia” zmienione z przycisku na link w stylu „Zaktualizuj dane” (Lato Bold 14/20, `#0562AF`,
   podkreślenie) - prośba użytkownika.
+- 2026-12-04 - wariant „Redesigned - kolor” (`9407:946`, tylko desktop), opcje A + C z propozycji:
+  A - kolor sekcji: „Zasięgi sieci” `#0052A5` (tło ikon `#DCECFB`), „Planowane inwestycje” `#00786B` (tło ikon `#DDF1EE`);
+  belka 4 × 24 przy nagłówku sekcji, ikony statystyk i strzałki w wierszach raportów w kolorze sekcji (override instancji).
+  C - karta „Obowiązek sprawozdawczy” wg statusu: „Nie” tło `#FDF0F0` + pasek 6 px `#C4161C`, „Tak” tło `#EEF7EE` + pasek `#027D06`;
+  „Do końca okresu” jako plakietka - ≤ 7 dni czerwona `#C4161C` z białym tekstem, więcej - neutralna `#DCECFB`.
+  Odrzucone na razie: B (granatowa karta KPI - konkuruje ze statusem), D (ikony przy raportach).
 
 ## Do zrobienia
+
+- „Redesigned - kolor”: po akceptacji przenieść na tablet 810 i mobile 390.
 
 
