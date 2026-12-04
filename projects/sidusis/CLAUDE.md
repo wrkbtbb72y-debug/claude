@@ -98,6 +98,8 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 | `9398:838` | „810 - wariant 3 kolumny - Redesigned (tablet)” (2026-12-03) - margines 56, karty po 2 w rzędzie, karta raportów pod każdą sekcją na całą szerokość. Treść `9398:869` |
 | `9398:1045` | „390 - wariant 3 kolumny - Redesigned (mobile)” (2026-12-03) - margines 16, jedna kolumna, odstępy 16, powitanie 28/36. Treść `9398:1076` |
 | `9407:946` | „1440 - wariant 3 kolumny - Redesigned - kolor” (2026-12-04) - kopia desktopu Redesigned pod nim (y -23679), opcje kolorystyczne A + C |
+| `9411:1031` | „1440 - wariant 3 kolumny - Redesigned - wariant B+D” (2026-12-04) - kopia desktopu Redesigned pod wariantem „kolor” (y -19799) |
+| `9411:1000` | „Komponenty - wariant B+D” (na prawo od B+D): ikony FA Free `fa-solid / …` (6 szt.) i „Dashboard / Wiersz raportu z ikoną” `9411:1020` (instance swap „Ikona”) |
 | `9359:338` | „Komponenty - dashboard operatora” (pod ekranem, y ≈ 3500): „Dashboard / Skrót” `9359:339`, „Dashboard / Wiersz raportu” `9359:343` |
 
 ## Styl - wg strony dev (zrzut `9356:20363`), obowiązuje od 2026-12-03
@@ -166,9 +168,14 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   C - karta „Obowiązek sprawozdawczy” wg statusu: „Nie” tło `#FDF0F0` + pasek 6 px `#C4161C`, „Tak” tło `#EEF7EE` + pasek `#027D06`;
   „Do końca okresu” jako plakietka - ≤ 7 dni czerwona `#C4161C` z białym tekstem, więcej - neutralna `#DCECFB`.
   Odrzucone na razie: B (granatowa karta KPI - konkuruje ze statusem), D (ikony przy raportach).
+- 2026-12-04 - „wariant B+D” (`9411:1031`, tylko desktop) - alternatywa dla „kolor” (A + C):
+  B - karty „Przekazane dane” z gradientem `#052C65` → `#0052A5`, liczby i tytuł białe, podpisy `#DCECFB`, kółka ikon biel 15%.
+  D - wiersze raportów z ikoną po lewej (kółko 40 px `#DCECFB`, ikona `#0052A5`): Lista raportów `list`, Adresy niezgodne
+  `map-location-dot`, Infrastruktura obca `tower-cell`, Potencjał `chart-line`, Nowe adresy `house-circle-check`,
+  Pustostany `house-circle-xmark`. Nowy komponent zamiast zmiany istniejącego `9359:343`.
 
 ## Do zrobienia
 
-- „Redesigned - kolor”: po akceptacji przenieść na tablet 810 i mobile 390.
+- Wybrać kierunek kolorystyczny („kolor” A + C albo „B+D”), potem przenieść na tablet 810 i mobile 390.
 
 
