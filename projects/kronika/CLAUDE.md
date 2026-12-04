@@ -1798,8 +1798,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
     tle **#173EA3** (Claude ustawił #1A1A1A, kolor zmieniony w Figmie przez użytkownika). Pozostałe pierścienie focus
     na „Buttons” (Dodaj do kolekcji, Podpowiedź wyszukiwania, Sortowanie, Przycisk konta) nadal inside -4/+8.
   - Ten sam dzień: **„Wyszukiwanie zaawansowane” dostał stan Hover** `10827:1403` (podkreślenie tekstu, kolor bez zmian,
-    jak w innych tertiary); kolejność Domyślny / Hover / Focus. Zauważone: Hover w „Tabela…” jest teraz bez podkreślenia
-    (zmiana użytkownika w Figmie, nie ruszano).
+    jak w innych tertiary); kolejność Domyślny / Hover / Focus. Hover w „Tabela…” stracił podkreślenie (zmiana w Figmie
+    poza Claude) - **przywrócone na prośbę użytkownika** (`10182:15274`). Zauważone przy tym: stan Domyślny `10182:15270`
+    też ma teraz podkreślenie (wcześniej nie miał; nie ruszano) - Domyślny i Hover wyglądają tak samo, do decyzji.
   - Opis sekcji „Aktualnie tylko na dole Hero strony głównej” zostawiony bez zmian, choć sekcja obejmuje już filtry i tabele.
 
 ## Do zrobienia
