@@ -1786,15 +1786,20 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
     13/500 #1A1A1A + font + kolor (12/450 #737373), zestaw komponentów (fioletowa przerywana ramka #9647FF, padding 16/24,
     odstęp 40), pod wariantami podpisy stanów 12/450 #737373. Stara ramka `10748:79877` (z podpisami „Home”, „font:…”) usunięta.
   - **„Wyszukiwanie zaawansowane”** (dół Hero) - dawna zwykła ramka zamieniona na zestaw **„Przycisk Wyszukiwanie
-    zaawansowane”** `10824:1449` (Stan = Domyślny `10824:1448` / Focus `10824:1450`), bez własnego tła. Zestaw leży
+    zaawansowane”** `10824:1449` (Stan = Domyślny `10824:1448` / Hover `10827:1403` / Focus `10824:1450`), bez własnego tła. Zestaw leży
     w ciemnym panelu „Tło strony (Hero) - nie część przycisku” (#222222, padding 20/32/32/32) z podpisem „Tło strony #222222
-    (sekcja Hero) - przycisk nie ma własnego tła” (#A3A3A3) - żeby było widać, że ciemne tło to tło strony. Stanu Hover
-    tego przycisku nie było i nie dodano (do decyzji). Instancje na makietach Home nie są podpięte pod ten komponent
+    (sekcja Hero) - przycisk nie ma własnego tła” (#A3A3A3) - żeby było widać, że ciemne tło to tło strony. Instancje na makietach Home nie są podpięte pod ten komponent
     (do przepięcia - punkt w „Do zrobienia”).
   - **„Przycisk Wyczyść filtry”** `10559:20342`: nowy wariant Focus `10824:1455`. **„Tabela - domyślny, hover i focus”**
     (zmieniona nazwa, `10182:15268`): nowy wariant Focus `10824:1459`. Opisy zestawów uzupełnione.
-  - **Focus przycisków tekstowych (zasada):** prostokąt „Focus ring” (absolutny, -4/-4, wymiar +8, obrys 2 px wewnątrz,
-    bez zaokrągleń) = 2 px odstępu od przycisku; na jasnym tle **#1A1A1A**, na ciemnym tle strony **#FFFFFF**.
+  - **Focus przycisków tekstowych (zasada):** prostokąt „Focus ring” (absolutny, **-2/-2, wymiar +4, obrys 2 px OUTSIDE**,
+    bez zaokrągleń; prośba użytkownika, ten sam dzień - wcześniej inside -4/+8, wygląd identyczny, ale outside = CSS
+    `outline: 2px` + `outline-offset: 2px`) = 2 px odstępu od przycisku; na ciemnym tle strony **#FFFFFF**, na jasnym
+    tle **#173EA3** (Claude ustawił #1A1A1A, kolor zmieniony w Figmie przez użytkownika). Pozostałe pierścienie focus
+    na „Buttons” (Dodaj do kolekcji, Podpowiedź wyszukiwania, Sortowanie, Przycisk konta) nadal inside -4/+8.
+  - Ten sam dzień: **„Wyszukiwanie zaawansowane” dostał stan Hover** `10827:1403` (podkreślenie tekstu, kolor bez zmian,
+    jak w innych tertiary); kolejność Domyślny / Hover / Focus. Zauważone: Hover w „Tabela…” jest teraz bez podkreślenia
+    (zmiana użytkownika w Figmie, nie ruszano).
   - Opis sekcji „Aktualnie tylko na dole Hero strony głównej” zostawiony bez zmian, choć sekcja obejmuje już filtry i tabele.
 
 ## Do zrobienia
@@ -1870,5 +1875,5 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - [ ] „Tabela / Zaproszenia” (`9258:25269`): czy zmienić opcje „Pokaż na stronie” na 50/75/100
       jak na zrzucie? Status pogrubiony jak na zrzucie — nowy styl czy zostaje Uppercase S?
 - [ ] Figma: makiety Home - przycisk „Wyszukiwanie zaawansowane” podmienić na instancję zestawu `10824:1449` ze strony
-      „Buttons” (zasada „Przyciski w Figmie”). Do decyzji: stan Hover tego przycisku; opis sekcji „Tertiary”
+      „Buttons” (zasada „Przyciski w Figmie”). Do decyzji: opis sekcji „Tertiary”
       („Aktualnie tylko na dole Hero…”) - zaktualizować, bo sekcja obejmuje też filtry i tabele?
