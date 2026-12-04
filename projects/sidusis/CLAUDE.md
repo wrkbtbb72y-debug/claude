@@ -184,6 +184,9 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 - 2026-12-04 - B+D: karty „Przekazane dane” na tle szałwiowym `#E3F2EF` (inny odcień niż niebieskie tło strony, więc nie ginie;
   odrzucone: błękity - giną na mapie, żółć/krem - kojarzą się z ostrzeżeniem, jasna zieleń - ze statusem „Tak”).
   Tekst `#052C65`, kółka ikon białe, ikony `#00786B`.
+- 2026-12-04 - „Desktop Large - kolor” (`9407:946`): przed tytułami sekcji ikony FA Free w kółku 40 px w kolorze sekcji -
+  „Zasięgi sieci” `tower-broadcast` (`#0052A5` na `#DCECFB`), „Planowane inwestycje” `person-digging` (`#00786B` na `#DDF1EE`),
+  odstęp 12. Pionowe belki akcentu przy nagłówkach usunął wcześniej użytkownik.
 - 2026-12-04 - plansza porównawcza `9415:1088`: 1 błękit `#C9DDF5`, 2 szałwia `#E3F2EF` (obecny), 3 ciepła szarość `#F1EFEA`,
   4 biel + pas `#C9DDF5` pod tytułem, 5 biel + lewy pas 6 px `#00786B` i pełne kółka ikon. Wybór - TODO (użytkownik).
 
