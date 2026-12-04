@@ -97,9 +97,11 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 | `9389:1013` | „1440 - wariant 3 kolumny - Redesigned” (2026-12-03) - kopia `9356:22239` z poprawkami UX/WCAG/siatki (x 11548, y -25627). Treść w auto layoucie „Treść” `9389:1242` |
 | `9398:838` | „810 - wariant 3 kolumny - Redesigned (tablet)” (2026-12-03) - margines 56, karty po 2 w rzędzie, karta raportów pod każdą sekcją na całą szerokość. Treść `9398:869` |
 | `9398:1045` | „390 - wariant 3 kolumny - Redesigned (mobile)” (2026-12-03) - margines 16, jedna kolumna, odstępy 16, powitanie 28/36. Treść `9398:1076` |
-| `9407:946` | „1440 - wariant 3 kolumny - Redesigned - kolor” (2026-12-04) - kopia desktopu Redesigned pod nim (y -23679), opcje kolorystyczne A + C |
-| `9411:1031` | „1440 - wariant 3 kolumny - Redesigned - wariant B+D” (2026-12-04) - kopia desktopu Redesigned pod wariantem „kolor” (y -19799) |
-| `9411:1000` | „Komponenty - wariant B+D” (na prawo od B+D): ikony FA Free `fa-solid / …` (6 szt.) i „Dashboard / Wiersz raportu z ikoną” `9411:1020` (instance swap „Ikona”) |
+| `9381:23429` | „Dashboard 2.0” - ramka, do której użytkownik przeniósł Redesigned (2026-12-04): „Desktop Large” `9389:1013`, „Tablet” `9398:838`, „Mobile” `9398:1045` |
+| `9407:946` | „Desktop Large - kolor” (dawniej „… Redesigned - kolor”, przeniesione przez użytkownika na (0, 1948)) - opcje kolorystyczne A + C |
+| `9411:1031` | „kolory2” (dawniej „… Redesigned - wariant B+D”, użytkownik przeniósł na (0, 3888)) - wariant B+D |
+| `9415:1088` | „Porównanie - tło karty „Przekazane dane”” (1640, 4202) - 5 wariantów tła karty na tle strony |
+| `9411:1000` | „Komponenty - wariant B+D” (1640, 3888, na prawo od „kolory2”): ikony FA Free `fa-solid / …` (6 szt.) i „Dashboard / Wiersz raportu z ikoną” `9411:1020` (instance swap „Ikona”) |
 | `9359:338` | „Komponenty - dashboard operatora” (pod ekranem, y ≈ 3500): „Dashboard / Skrót” `9359:339`, „Dashboard / Wiersz raportu” `9359:343` |
 
 ## Styl - wg strony dev (zrzut `9356:20363`), obowiązuje od 2026-12-03
@@ -182,6 +184,8 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 - 2026-12-04 - B+D: karty „Przekazane dane” na tle szałwiowym `#E3F2EF` (inny odcień niż niebieskie tło strony, więc nie ginie;
   odrzucone: błękity - giną na mapie, żółć/krem - kojarzą się z ostrzeżeniem, jasna zieleń - ze statusem „Tak”).
   Tekst `#052C65`, kółka ikon białe, ikony `#00786B`.
+- 2026-12-04 - plansza porównawcza `9415:1088`: 1 błękit `#C9DDF5`, 2 szałwia `#E3F2EF` (obecny), 3 ciepła szarość `#F1EFEA`,
+  4 biel + pas `#C9DDF5` pod tytułem, 5 biel + lewy pas 6 px `#00786B` i pełne kółka ikon. Wybór - TODO (użytkownik).
 
 ## Do zrobienia
 
