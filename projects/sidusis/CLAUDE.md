@@ -179,6 +179,9 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 - 2026-12-04 - B+D, kolejne uwagi: tło `#DCECFB` ginęło na tle strony → karty „Przekazane dane” białe jak inne karty,
   kolor w pełnych kółkach ikon `#0052A5` (ikona biała) i w liczbach `#0052A5`. Wiersz raportu: ikona w osobnej kolumnie
   (padding górny 4), tytuł i opis zaczynają się w jednej linii (wiszące wcięcie).
+- 2026-12-04 - B+D: karty „Przekazane dane” na tle szałwiowym `#E3F2EF` (inny odcień niż niebieskie tło strony, więc nie ginie;
+  odrzucone: błękity - giną na mapie, żółć/krem - kojarzą się z ostrzeżeniem, jasna zieleń - ze statusem „Tak”).
+  Tekst `#052C65`, kółka ikon białe, ikony `#00786B`.
 
 ## Do zrobienia
 
