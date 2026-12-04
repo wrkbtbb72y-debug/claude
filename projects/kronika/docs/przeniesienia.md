@@ -48,6 +48,15 @@ pozycja dostaje `[x]`.
 - [ ] 2026-12-01 - **Makiety Home: tekst „Dostęp do ponad 19 milionów obiektów…” (bez stylu) grubość 300 → 350**
       (jak Body 1). Teksty `7652:1608` / `1613` / `1618` / `1623`. Przenosi się z całą ramką `10388:87095`.
 
+- [ ] 2026-12-04 - **Rejestracja: makiety kroku 2 „Aktywacja konta” i kroku 3 „Gotowe” (Desktop Large)**.
+      Kopia: strona „formularz rejestracyjny” (`12034:7878`), sekcja „🟡 DO PRZENIESIENIA - rejestracja krok 2 i 3”
+      `12041:2913` z ramkami „Desktop Large - Krok 2 Aktywacja konta” `12041:1605` i „Desktop Large - Krok 3 Gotowe”
+      `12041:2247` (na prawo od kroku 1 `12034:7923`). Oryginał: strona „formularz rejestracyjny” (`10327:55568`),
+      wkleić obok makiety kroku 1.
+      Uwagi: instancje „Przycisk CTA 46 px”, „Section heading”, „Podwójna nawigacja”, „Footer desktop” i ikon lucide
+      (mail-check, circle-check, check, chevron-right - w kopii z biblioteki) - po wklejeniu sprawdzić, czy wskazują
+      na komponenty oryginału.
+
 ## Przeniesione
 
 _(pusto)_

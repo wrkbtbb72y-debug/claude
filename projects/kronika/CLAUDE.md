@@ -1826,7 +1826,31 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   przyciemniający po lewej stronie zdjęcia, ciemny kolor tła pod zdjęciem (gdy obraz się nie wczyta), test w szerokościach
   pośrednich (zdjęcie „cover” przesuwa się pod tekstem), cel kliknięcia „Wyszukiwanie zaawansowane” min. 24 px wysokości.
 
+- 2026-12-04 - **Figma (kopia robocza), rejestracja: kroki 2 „Aktywacja konta” i 3 „Gotowe” - Desktop Large**
+  (prośba użytkownika; treść ze zrzutów gov.pl „image 3” i „image 5” w ramce `12034:9864`). Strona „formularz
+  rejestracyjny” (`12034:7878`), w sekcji „🟡 DO PRZENIESIENIA…” `12041:2913`: **krok 2** `12041:1605`, **krok 3**
+  `12041:2247` - kopie kroku 1 `12034:7923` (ta sama nawigacja, okruszki, stopka, układ: stepper po lewej 320 px,
+  biała karta po prawej, padding 64, odstęp 40). Nagłówek strony („Section heading”) zmienia się z krokiem:
+  „Aktywuj konto” / „Twoje konto zostało aktywowane!”. **Stepper - stany:** ukończony = czarny kwadrat z białym
+  lucide/check 18 px, etykieta Body 4 Thin #1A1A1A; aktywny = czarny z numerem, Body 4 Bold; następny = biały
+  z ramką 20 %, Body 4 Thin #656766; łącznik między ukończonymi krokami #1A1A1A 100 % (dalej 20 %). Na kroku 3
+  wszystkie kroki ukończone, „Gotowe” pogrubione. Blok „Masz już konto? Zaloguj się” usunięty na krokach 2-3
+  (konto już istnieje). **Karta kroku 2:** lucide/mail-check 40 px · tytuł H3 „Dziękujemy za rejestrację
+  w serwisie KRONIK@” + kreska 20 % · Body 3 „Na Twój adres e-mail **gcsmd@mail.com** został wysłany link do
+  aktywacji konta. Sprawdź także folder Spam.” (adres pogrubiony 500, przykładowy) · „Przycisk CTA 46 px”
+  Secondary „Wyślij ponownie link weryfikacyjny” (340). **Karta kroku 3:** lucide/circle-check 40 px · H3 „Od teraz
+  możesz korzystać z dodatkowych funkcjonalności w portalu KRONIK@” + kreska · lista 4 pozycji (lucide/chevron-right
+  20 px + Body 3, odstęp 12) · Primary „Przejdź do portalu KRONIK@” (340). Poprawki treści względem zrzutu (do
+  akceptacji): „Twój”, „e-mail”, „kolekcje” małą literą, kropki zamiast średników, przecinek przed „zgłaszając”,
+  ostatnie zdanie jako 4. punkt listy (na zrzucie bez strzałki). Tylko Desktop Large, jak krok 1 - pozostałe
+  breakpointy po akceptacji.
+
 ## Do zrobienia
+
+- [ ] Rejestracja krok 2 (`12041:1605`) i krok 3 (`12041:2247`): akceptacja makiet i poprawek treści; potem
+      Desktop Small / Tablet / Mobile (razem z krokiem 1). Do decyzji: czy nagłówek strony ma się zmieniać z krokiem
+      (teraz tak, jak na zrzutach), stan przycisku „Wyślij ponownie…” po kliknięciu (komunikat / odliczanie),
+      dokąd prowadzi „Przejdź do portalu KRONIK@” (strona główna? Moje konto?).
 
 - [ ] Wzornik „Pole formularza” (`10365:1726`): akceptacja stanów; rozróżnienie Hover vs Tylko do odczytu; miejsce
       komponentu w pliku; ewentualnie warianty Mobile / Select / Textarea i komponent „Checkbox”.
