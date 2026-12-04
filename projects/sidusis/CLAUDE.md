@@ -154,6 +154,9 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   Każda sekcja zachowuje własną kartę raportów („Raporty o zasięgach” / „o inwestycjach”) pod kartami sekcji - inaczej niż
   w starym wariancie tabletu (jedna wspólna karta „Raporty” na dole), żeby raporty zostały przy swoim kontekście.
   „Okres sprawozdawczy” - etykieta nad datami. Tablet: odstępy 24, sekcje co 48; mobile: odstępy 16, sekcje co 40.
+- 2026-12-04 - Redesigned (1440/810/390): w karcie „Zapotrzebowanie” przywrócony przycisk „Zmień ustawienia” pod promieniem
+  świadczonego zasięgu (był w starszych wariantach, brakowało go w ramce `9356:22239`, z której powstał Redesigned).
+  Przycisk drugorzędny: Lato Bold 16/20, padding 12/24, szerokość Hug. Stopki przesunięte pod wydłużoną treść.
 
 ## Do zrobienia
 
