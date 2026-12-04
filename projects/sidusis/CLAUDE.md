@@ -99,7 +99,7 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 | `9398:1045` | „390 - wariant 3 kolumny - Redesigned (mobile)” (2026-12-03) - margines 16, jedna kolumna, odstępy 16, powitanie 28/36. Treść `9398:1076` |
 | `9381:23429` | „Dashboard 2.0” - ramka, do której użytkownik przeniósł Redesigned (2026-12-04): „Desktop Large” `9389:1013`, „Tablet” `9398:838`, „Mobile” `9398:1045` |
 | `9407:946` | „Desktop Large - kolor” (dawniej „… Redesigned - kolor”, przeniesione przez użytkownika na (0, 1948)) - opcje kolorystyczne A + C |
-| `9411:1031` | „kolory2” (dawniej „… Redesigned - wariant B+D”, użytkownik przeniósł na (0, 3888)) - wariant B+D |
+| `9411:1031` | „kolory3” (wcześniej „kolory2”, „… Redesigned - wariant B+D”, użytkownik przeniósł na (0, 3888)) - wariant B+D |
 | `9415:1088` | „Porównanie - tło karty „Przekazane dane”” (1640, 4202) - 5 wariantów tła karty na tle strony |
 | `9411:1000` | „Komponenty - wariant B+D” (1640, 3888, na prawo od „kolory2”): ikony FA Free `fa-solid / …` (6 szt.) i „Dashboard / Wiersz raportu z ikoną” `9411:1020` (instance swap „Ikona”) |
 | `9359:338` | „Komponenty - dashboard operatora” (pod ekranem, y ≈ 3500): „Dashboard / Skrót” `9359:339`, „Dashboard / Wiersz raportu” `9359:343` |
@@ -187,6 +187,10 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 - 2026-12-04 - „Desktop Large - kolor” (`9407:946`): przed tytułami sekcji ikony FA Free w kółku 40 px w kolorze sekcji -
   „Zasięgi sieci” `tower-broadcast` (`#0052A5` na `#DCECFB`), „Planowane inwestycje” `person-digging` (`#00786B` na `#DDF1EE`),
   odstęp 12. Pionowe belki akcentu przy nagłówkach usunął wcześniej użytkownik.
+- 2026-12-04 - „kolory3”, karta „Przekazane dane” `9403:23714` (tło `#C9DDF5` + mapa wstawiona przez użytkownika): ciemne kształty
+  mapy (budynki) zamienione na białe. Figma nie ma filtra „odwróć”, więc: ramka `9417:1034` = maska luminancji `9417:1035`
+  (mapa: nasycenie -1, kontrast +1; nad nią biel w trybie Difference = odwrócenie; szarość 80% w trybie Color Dodge = wzmocnienie)
+  + biały prostokąt `9417:1037` widoczny tam, gdzie maska jasna. Siłę bieli reguluje szarość „Wzmocnienie” (0,8) albo krycie „Biel”.
 - 2026-12-04 - plansza porównawcza `9415:1088`: 1 błękit `#C9DDF5`, 2 szałwia `#E3F2EF` (obecny), 3 ciepła szarość `#F1EFEA`,
   4 biel + pas `#C9DDF5` pod tytułem, 5 biel + lewy pas 6 px `#00786B` i pełne kółka ikon. Wybór - TODO (użytkownik).
 
