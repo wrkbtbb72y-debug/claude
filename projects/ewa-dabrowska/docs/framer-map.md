@@ -134,34 +134,31 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 ⚠ **Nie dawać Scroll Speed na zdjęcie wewnątrz okienka** - Framer liczy przesunięcie od góry strony, więc niżej położone
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
-**Sekcja Locations - OBECNY STAN (2026-12-04, przebudowa; opisy kart IN SITU, rzędu Herd i kolumn niżej są historyczne):**
-`locations` `zkj25_yK3` → **locations pin scope** `ArwMxZLqo` (stała wys. **2600 px** = długość przyklejenia, gap 0) =
-[view-switch-bar `ctJt45Zkj` (sticky top 0, bez zmian; kreska `lCdx85ZNZ` już **bez** Scroll Transform - jej znaczniki usunięte)]
-+ [**locations stage (sticky)** `J3lyfFtzS` (sticky top **59 px**, szer. 100%, padding 40/0, gap 32, z-index 2) =
-nagłówek `EV2r4GEit` „Explore the locations of the works in person” (Intro Quote, h2, jedna linia) + instancja
-**locations-explorer** `QL2yXElQZ`] + 5 niewidocznych **kroków scrolla** (absolute, szer. 1 px, elementId + scroll target):
-`FYzqZCBt2` loc-step-europe (top 0, 760 px) · `QhGLFrqLW` loc-step-herd (760, 380) · `bpwmcDLS_` loc-step-sloneczny (1140, 380) ·
-`uBfjj4xOm` loc-step-klos (1520, 380) · `vWi8V0DHb` loc-step-pelzacze (1900, 700).
-Instancja ma **Scroll Variant „onScrollTarget”** (threshold 0,5, replay): krok → wariant (Europe / Herd / Słoneczny Stwór / Kłos / Pełzacze).
-Pod scope: padding dolny `locations` 120, potem stopka jak wcześniej (tail spacer `GpP_Qlrwr` usunięty).
-Usunięte: stos kart `fUkEsZbKM` (4 karty + pauza), znaczniki kreski `DYeZytFwM` … `OvSqe4sL1`, ramka `nT6OXuOBI`.
-⚠ Zmiana wysokości stage lub długości przyklejenia → przeliczyć wysokość scope i topy kroków (suma kroków = 2600).
+**Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+`locations` `zkj25_yK3` → **pin scope** `ArwMxZLqo` (wys. auto, gap 40) = view-switch-bar `ctJt45Zkj` (sticky top 0; kreska
+`lCdx85ZNZ` bez Scroll Transform) → nagłówek `EV2r4GEit` „Explore the locations of the works in person” (Intro Quote, h2) →
+**locations columns** `XHQkFNV25` (siatka 2 × 1fr, gap 60 / DL 40, wiersz Fit):
+- **map cell** `oUpno2_3l` (wys. 1fr = wysokość kolumny paneli) → **map (sticky)** `m7iphpxtT` (top **99 px**) = instancja
+  **locations-map** `eHWZ5ikVw` + tekst `ARNhncnYi` „Open all locations in Google Maps ↗” (Caption Muted, **bez linku - TODO**).
+- **panels cell** `XRtfobDCW` (stack pionowy, gap **80**) = 5 paneli `<article>` (wys. **440**, tło Paper, kreska górna 1 px Night 35%,
+  padding górny 6, clip, **sticky**): intro „Across Europe” `gkEbC9PVm` (top 99) · Herd `aPUEmQnxm` (99 - zakrywa intro w całości) ·
+  Słoneczny Stwór `tCQImhyVj` (147) · Kłos `hJHZHAWFl` (195) · Pełzacze `pu0RlKxAL` (243) + hold spacer `x1rp5SuoI` (160).
+  Krok **48 px** = widoczna „zakładka” poprzedniego panelu: tylko kreska + tytuł (miejsce jest pod tytułem, już schowane).
+  Panel pracy: tytuł (Intro Quote h3) → body (miejsce Caption Muted, opis Body 2 Instrument, fakty 2 × 2, See more).
+  Bez klikania i rozwijania (decyzja Piotra).
+- Kroki scrolla (absolute w panels cell, szer. 1 px, elementId + scroll target): `G5tw2uf7h` europe 0-770 · `cVWohg5tf` herd 770-1290 ·
+  `VqdUDRWHT` sloneczny 1290-1810 · `wMIkFpklt` klos 1810-2330 · `GcYjlYxfj` pelzacze 2330-2840. Granica = naturalny top panelu + 250 px.
+  Instancja mapy: Scroll Variant onScrollTarget, threshold 0,5, krok → wariant.
+⚠ Zmiana wysokości paneli (440), gapu (80) lub sticky top → przeliczyć topy kroków. Wszystkie panele muszą mieć tę samą wysokość,
+a treść musi się w niej zmieścić (opis maks. ok. 4 linijki). Canvas nie rysuje sticky - oceniać w Preview.
 
-**Komponent locations-explorer** `PZ5sXsnN9` - warianty: **Europe** `cojW45WwB` (primary, wszystko zwinięte) · **Herd** `V7tgnLfT0` ·
-**Słoneczny Stwór** `FQIQbQvKB` · **Kłos** `c2va4HdWj` · **Pełzacze** `WLhE4Id52`; przejście tween 0,6 s [0.22, 1, 0.36, 1].
-Układ: poziomy stack, gap 60, dwie kolumny 1fr:
-- **map** `xmKo0v6DT` (fill = mapa Europy `locations-europe-map-mono@2x.jpg` 2400 × 1500, **Fit Image**, clip, role img + aria-label
-  zależny od wariantu) z 4 warstwami absolute **map image (zoomed)** `zPQL1Hwkd` Herd · `UmztvKB2r` Słoneczny · `jiLPRcFv0` Kłos ·
-  `ndXP5qv7r` Pełzacze (na razie wszystkie = rycina Herd, scale 1,35, punkt 53% / 45%; opacity 0 → 1 w swoim wariancie). Podmiana
-  grafiki lokalizacji pracy = zmiana fill tej jednej warstwy.
-- **projects column** `kxqEc_bcu` = **projects list** `oAOKRMjLm` (kreska dolna 1 px Night 35%) + mały tekst `d76mRw8bW`
-  „Open all locations in Google Maps ↗” (Caption, Muted; **bez linku - TODO**).
-  Rzędy (kreska górna 1 px Night 35%, pierwsza zrównana z górą mapy): Herd `mx8_86QSf`, Słoneczny `V_qm4uu_C`, Kłos `HUeHTkSgH`,
-  Pełzacze `fa82WoOEA`. Rząd = **row header (toggle)** (htmlTag button, padding 15/0, ariaExpanded; tytuł Intro Quote h3 +
-  miejsce Caption Muted + chevron SVG obracany o 180°) + **dropdown body** (opis Body 2 Instrument, fakty 2 × 2, See more z linkiem
-  Google Maps; widoczne tylko w wariancie pracy). Nagłówki: Herd `G9d9zFFvQ`, Słoneczny `iy0UY5U8C`, Kłos `kbfGPnxr1`, Pełzacze `i3vnQ35ac`.
-  Klik w nagłówek → wariant pracy; w otwartym wariancie klik w ten sam nagłówek → Europe.
-Mapa Europy: skrypt `tools/map-europe.py` (Natural Earth, rycina papier #F4F4F3 / tusz Night, znaczniki-tarcze z tytułem i współrzędnymi).
+**Komponent locations-map** `zr0N96A40` (szer. 600, Fit Image, fill = mapa Europy `locations-europe-map-mono@2x.jpg`, clip, role img,
+aria-label zależny od wariantu; przejście tween 0,7 s [0.22, 1, 0.36, 1]): warianty **Europe** `jB8gRQKFB` · Herd `CRwtLsTMG` ·
+Słoneczny Stwór `z5ApnhHfu` · Kłos `hgFg8xvvu` · Pełzacze `SdtxCziOL`. Warstwy absolute „map image (zoomed)”: Herd `eGJ5ubBK1`,
+Słoneczny `z992V9brE`, Kłos `Njz9HZH4f`, Pełzacze `rmK4CRaPb` (wszystkie na razie = rycina Herd, punkt 53% / 45%); domyślnie opacity 0,
+scale 1,5 → w swoim wariancie opacity 1, scale 1,35 (przenikanie z lekkim „zoomem”). Podmiana grafiki = fill jednej warstwy.
+Komponent **locations-explorer** (wersja 1 z rozwijanymi rzędami) usunięty.
+Mapa Europy: skrypt `tools/map-europe.py`, plik w `content/mapy/`.
 
 **Sekcja Locations (2026-11-30, widoczna tylko na Desktop Large):** ramka **locations** `zkj25_yK3` (elementId `locations`,
 scroll target; na Desktop ukryta) = view-switch-bar `ctJt45Zkj` (dodany przez Piotra) z nagłówkiem `dKDr2rrDx` **„IN SITU”** (do 2026-12-01 „LOCATIONS”; preset Intro Quote, Night) → **locations-columns**
