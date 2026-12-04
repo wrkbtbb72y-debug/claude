@@ -135,21 +135,23 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
-`locations` `zkj25_yK3` → **pin scope** `ArwMxZLqo` (wys. auto, gap 40) = view-switch-bar `ctJt45Zkj` (sticky top 0; kreska
-`lCdx85ZNZ` bez Scroll Transform) → nagłówek `EV2r4GEit` „Explore the locations of the works in person” (Intro Quote, h2) →
+`locations` `zkj25_yK3` → **pin scope** `ArwMxZLqo` (wys. auto, gap 0) = view-switch-bar `ctJt45Zkj` (sticky top 0; kreska
+`lCdx85ZNZ` bez Scroll Transform) → **heading (sticky)** `i0L3QGfV3` (sticky top **59 px** pod paskiem, padding 64 / 0 / 48 / 0,
+tło Paper, z-index 3, szer. 100%) z nagłówkiem `EV2r4GEit` „Explore the locations of the works in person” (Intro Quote, h2; od 2026-12-04
+zatrzymuje się na ekranie) →
 **locations columns** `XHQkFNV25` (siatka 2 × 1fr, gap 60 / DL 40, wiersz Fit):
-- **map cell** `oUpno2_3l` (wys. **stała 2760 px** = wysokość kolumny paneli 5 × 440 + 5 × 80 + 160; przy 1fr komórka się nie rozciągała i mapa uciekała w górę - poprawka 2026-12-04; po zmianie paneli przeliczyć) → **map (sticky)** `m7iphpxtT` (top **99 px**) = instancja
+- **map cell** `oUpno2_3l` (wys. **stała 2560 px** = wysokość kolumny paneli 5 × 400 + 5 × 80 + 160; przy 1fr komórka się nie rozciągała i mapa uciekała w górę - poprawka 2026-12-04; po zmianie paneli przeliczyć) → **map (sticky)** `m7iphpxtT` (top **209 px** = 59 pasek + 64 + 38 nagłówek + 48) = instancja
   **locations-map** `eHWZ5ikVw` + tekst `ARNhncnYi` „Open all locations in Google Maps ↗” (Caption Muted, **bez linku - TODO**).
-- **panels cell** `XRtfobDCW` (stack pionowy, gap **80**) = 5 paneli `<article>` (wys. **440**, tło Paper, kreska górna 1 px Night 35%,
-  padding górny 6, clip, **sticky**): intro „Across Europe” `gkEbC9PVm` (top 99) · Herd `aPUEmQnxm` (99 - zakrywa intro w całości) ·
-  Słoneczny Stwór `tCQImhyVj` (147) · Kłos `hJHZHAWFl` (195) · Pełzacze `pu0RlKxAL` (243) + hold spacer `x1rp5SuoI` (160).
+- **panels cell** `XRtfobDCW` (stack pionowy, gap **80**) = 5 paneli `<article>` (wys. **400**, tło Paper, kreska górna 1 px Night 35%,
+  padding górny 6, clip, **sticky**): intro „Across Europe” `gkEbC9PVm` (top 209) · Herd `aPUEmQnxm` (209 - zakrywa intro w całości) ·
+  Słoneczny Stwór `tCQImhyVj` (257) · Kłos `hJHZHAWFl` (305) · Pełzacze `pu0RlKxAL` (353; dół 753 - mieści się na ekranie ok. 800 px) + hold spacer `x1rp5SuoI` (160).
   Krok **48 px** = widoczna „zakładka” poprzedniego panelu: tylko kreska + tytuł (miejsce jest pod tytułem, już schowane).
   Panel pracy: tytuł (Intro Quote h3) → body (miejsce Caption Muted, opis Body 2 Instrument, fakty 2 × 2, See more).
   Bez klikania i rozwijania (decyzja Piotra).
-- Kroki scrolla (absolute w panels cell, szer. 1 px, elementId + scroll target): `G5tw2uf7h` europe 0-770 · `cVWohg5tf` herd 770-1290 ·
-  `VqdUDRWHT` sloneczny 1290-1810 · `wMIkFpklt` klos 1810-2330 · `GcYjlYxfj` pelzacze 2330-2840. Granica = naturalny top panelu + 250 px.
+- Kroki scrolla (absolute w panels cell, szer. 1 px, elementId + scroll target): `G5tw2uf7h` europe 0-730 · `cVWohg5tf` herd 730-1210 ·
+  `VqdUDRWHT` sloneczny 1210-1690 · `wMIkFpklt` klos 1690-2170 · `GcYjlYxfj` pelzacze 2170-2560. Granica = naturalny top panelu + 250 px.
   Instancja mapy: Scroll Variant onScrollTarget, threshold 0,5, krok → wariant.
-⚠ Zmiana wysokości paneli (440), gapu (80) lub sticky top → przeliczyć topy kroków. Wszystkie panele muszą mieć tę samą wysokość,
+⚠ Zmiana wysokości paneli (400), gapu (80), paddingu nagłówka lub sticky top (209) → przeliczyć topy kroków i wysokość map cell. Wszystkie panele muszą mieć tę samą wysokość,
 a treść musi się w niej zmieścić (opis maks. ok. 4 linijki). Canvas nie rysuje sticky - oceniać w Preview.
 
 **Komponent locations-map** `zr0N96A40` (szer. 600, Fit Image, fill = mapa Europy `locations-europe-map-mono@2x.jpg`, clip, role img,

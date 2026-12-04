@@ -14,6 +14,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Na start panel „Across Europe” z tekstem o pracach w różnych miejscach Europy (pomysł Piotra) przy mapie Europy; Herd zakrywa go w całości.
   Copy wprowadzenia to propozycja - do akceptacji Piotra / artystki.
 - Mapa: przenikanie + lekki zoom (scale 1,5 → 1,35) przy zmianie wariantu.
+- Poprawka (Piotr: „obrazki z mapą uciekają ku górze”): komórka mapy ma stałą wysokość równą kolumnie paneli (przy 1fr się nie rozciągała).
+- Nagłówek „Explore the locations of the works in person” też zatrzymuje się na ekranie (sticky pod paskiem), z większym
+  oddechem: 64 px nad i 48 px pod (prośba Piotra). Panele i mapa dokują teraz na 209 px, panele skrócone z 440 do 400 px,
+  żeby cały stos (4 zakładki + Pełzacze) mieścił się na ekranie ok. 800 px.
 
 ### 2026-12-04 · Works `/prace`: sekcja Locations przebudowana na mapę + 4 rozwijane rzędy - ✅
 - Prośba Piotra (makieta „pasek view-switch-bar → napis → dwie kolumny”). Zamiast 4 przyklejanych kart IN SITU: nagłówek
