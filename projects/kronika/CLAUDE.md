@@ -1778,6 +1778,25 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   **Stan Framera 2026-11-30: zdjęcia w sekcji Kategorie** mają wysokość **520 px** (Duży desktop i Desktop 1024) i
   **440 px** (Tablet) - wpis z 2026-11-24 o 580 px jest nieaktualny.
 
+- 2026-12-04 - **Figma (ORYGINAŁ, wyjątek od pracy na kopii - zgoda użytkownika w tej sesji): strona „Buttons”,
+  sekcja „Tertiary”** (`8578:129042`, w „Przyciski – specyfikacja”) uporządkowana i uzupełniona o **stany Focus**
+  (prośba użytkownika). Powód wyjątku: w kopii roboczej ta sekcja była nieaktualna (bez „Wyczyść filtry”), a Focus to nowe
+  warianty zestawów - przenoszenie z kopii dałoby duplikaty komponentów. Nic do przeniesienia.
+  - Układ: kolumna „Opis” + ramka **„Warianty”** `10824:1464` z trzema grupami jedna pod drugą (odstęp 40): tytuł grupy
+    13/500 #1A1A1A + font + kolor (12/450 #737373), zestaw komponentów (fioletowa przerywana ramka #9647FF, padding 16/24,
+    odstęp 40), pod wariantami podpisy stanów 12/450 #737373. Stara ramka `10748:79877` (z podpisami „Home”, „font:…”) usunięta.
+  - **„Wyszukiwanie zaawansowane”** (dół Hero) - dawna zwykła ramka zamieniona na zestaw **„Przycisk Wyszukiwanie
+    zaawansowane”** `10824:1449` (Stan = Domyślny `10824:1448` / Focus `10824:1450`), bez własnego tła. Zestaw leży
+    w ciemnym panelu „Tło strony (Hero) - nie część przycisku” (#222222, padding 20/32/32/32) z podpisem „Tło strony #222222
+    (sekcja Hero) - przycisk nie ma własnego tła” (#A3A3A3) - żeby było widać, że ciemne tło to tło strony. Stanu Hover
+    tego przycisku nie było i nie dodano (do decyzji). Instancje na makietach Home nie są podpięte pod ten komponent
+    (do przepięcia - punkt w „Do zrobienia”).
+  - **„Przycisk Wyczyść filtry”** `10559:20342`: nowy wariant Focus `10824:1455`. **„Tabela - domyślny, hover i focus”**
+    (zmieniona nazwa, `10182:15268`): nowy wariant Focus `10824:1459`. Opisy zestawów uzupełnione.
+  - **Focus przycisków tekstowych (zasada):** prostokąt „Focus ring” (absolutny, -4/-4, wymiar +8, obrys 2 px wewnątrz,
+    bez zaokrągleń) = 2 px odstępu od przycisku; na jasnym tle **#1A1A1A**, na ciemnym tle strony **#FFFFFF**.
+  - Opis sekcji „Aktualnie tylko na dole Hero strony głównej” zostawiony bez zmian, choć sekcja obejmuje już filtry i tabele.
+
 ## Do zrobienia
 
 - [ ] Wzornik „Pole formularza” (`10365:1726`): akceptacja stanów; rozróżnienie Hover vs Tylko do odczytu; miejsce
@@ -1850,3 +1869,6 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
       (Pogrubiona liczba wyników i makieta „brak wyników” — zrobione 2026-11-16.)
 - [ ] „Tabela / Zaproszenia” (`9258:25269`): czy zmienić opcje „Pokaż na stronie” na 50/75/100
       jak na zrzucie? Status pogrubiony jak na zrzucie — nowy styl czy zostaje Uppercase S?
+- [ ] Figma: makiety Home - przycisk „Wyszukiwanie zaawansowane” podmienić na instancję zestawu `10824:1449` ze strony
+      „Buttons” (zasada „Przyciski w Figmie”). Do decyzji: stan Hover tego przycisku; opis sekcji „Tertiary”
+      („Aktualnie tylko na dole Hero…”) - zaktualizować, bo sekcja obejmuje też filtry i tabele?
