@@ -1811,8 +1811,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   - **„Link”** `10830:1415` - dotychczasowy komponent `7110:79296` (leżał w ramce „nieaktualne”, a ma **68 instancji**:
     „5. Instytucje” 44, „NAWIGACJA I” 24) zamieniony w zestaw i przeniesiony do sekcji; jest teraz wariantem
     Stan=Domyślny, instancje bez zmian. Nowe: Hover `10830:1416` (#193680), Focus `10830:1418`.
-  - Focus linków: pierścień 2 px **#173EA3**, obrys outside, -2/-2, +4 (jak w „Tertiary” na jasnym tle). Linki domyślnie
-    podkreślone, hover różni się tylko kolorem #173EA3 → #193680 (wg opisu sekcji; różnica słabo widoczna - do decyzji).
+  - Focus linków: pierścień 2 px **#173EA3**, obrys outside, -2/-2, +4 (jak w „Tertiary” na jasnym tle).
+  - Ten sam dzień: w zestawie **„Link”** użytkownik zdjął podkreślenie ze stanów Domyślny i Focus (w Figmie) - teraz
+    **Domyślny i Focus bez podkreślenia, Hover podkreślony** (#193680; podkreślenie Hover dodane przez Claude na prośbę
+    użytkownika, `10830:1417`). Dotyczy też 68 instancji na „5. Instytucje” i „NAWIGACJA I”. Zasada: Focus = stan
+    Domyślny + pierścień. „Link zewnętrzny z ikoną” nadal podkreślony we wszystkich stanach.
 
 ## Do zrobienia
 
