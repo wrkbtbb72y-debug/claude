@@ -176,6 +176,9 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 - 2026-12-04 - poprawki B+D (uwagi użytkownika): granatowy gradient był za ciężki i spoza systemu → karty „Przekazane dane”
   na tle `#DCECFB` (kolor info z systemu), tekst `#052C65`, kółka ikon białe, ikony `#0052A5`. Ikony w wierszach raportów
   zabierały miejsce na tekst → ikona 20 px bez kółka, w jednym wierszu z tytułem (odstęp 8), opis na pełną szerokość.
+- 2026-12-04 - B+D, kolejne uwagi: tło `#DCECFB` ginęło na tle strony → karty „Przekazane dane” białe jak inne karty,
+  kolor w pełnych kółkach ikon `#0052A5` (ikona biała) i w liczbach `#0052A5`. Wiersz raportu: ikona w osobnej kolumnie
+  (padding górny 4), tytuł i opis zaczynają się w jednej linii (wiszące wcięcie).
 
 ## Do zrobienia
 
