@@ -1803,6 +1803,17 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
     też ma teraz podkreślenie (wcześniej nie miał; nie ruszano) - Domyślny i Hover wyglądają tak samo, do decyzji.
   - Opis sekcji „Aktualnie tylko na dole Hero strony głównej” zostawiony bez zmian, choć sekcja obejmuje już filtry i tabele.
 
+- 2026-12-04 - **Figma (ORYGINAŁ, zgoda użytkownika w sesji): strona „Buttons”, sekcja „Linki”** (`8578:129398`)
+  przebudowana jak „Tertiary” (prośba użytkownika): ramka „Warianty” z dwoma rzędami jeden pod drugim, w każdym zestaw
+  Domyślny / Hover / Focus + podpisy stanów. Szara ramka „Container” `10182:15286` (#EBEBEB) usunięta.
+  - **„Link zewnętrzny z ikoną”** `10830:1406` (dawna ramka „Zobacz na mapie”): Domyślny `10830:1405`, Hover `10830:1407`
+    (tekst i ikona #193680), Focus `10830:1411`.
+  - **„Link”** `10830:1415` - dotychczasowy komponent `7110:79296` (leżał w ramce „nieaktualne”, a ma **68 instancji**:
+    „5. Instytucje” 44, „NAWIGACJA I” 24) zamieniony w zestaw i przeniesiony do sekcji; jest teraz wariantem
+    Stan=Domyślny, instancje bez zmian. Nowe: Hover `10830:1416` (#193680), Focus `10830:1418`.
+  - Focus linków: pierścień 2 px **#173EA3**, obrys outside, -2/-2, +4 (jak w „Tertiary” na jasnym tle). Linki domyślnie
+    podkreślone, hover różni się tylko kolorem #173EA3 → #193680 (wg opisu sekcji; różnica słabo widoczna - do decyzji).
+
 ## Do zrobienia
 
 - [ ] Wzornik „Pole formularza” (`10365:1726`): akceptacja stanów; rozróżnienie Hover vs Tylko do odczytu; miejsce
