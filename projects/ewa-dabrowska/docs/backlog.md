@@ -59,6 +59,12 @@
 
 ## P1 — fundamenty pod rozbudowę
 
+- [ ] **Locations (/prace):** grafiki lokalizacji dla Słonecznego Stwora, Kłosa i Pełzaczy (teraz placeholder Herd) - podmienić fill
+  warstw „map image (zoomed)” w komponencie locations-explorer.
+- [ ] **Locations:** link „Open all locations in Google Maps” - wgrać `content/mapa-prac.kml` do Google My Maps i podać URL.
+- [ ] **Locations:** sprawdzić w Preview przełączanie wariantów przy scrollu i długość przyklejenia (2600 px scope).
+- [ ] **Locations:** Słoneczny Stwór - opis, Context, Material, link See more; Kłos - opis, rok, Context, Material (od artystki).
+
 - [ ] **Strona 404 - do akceptacji artystki (2026-12-01).** Podpisy są w CMS Works (pola „Title (EN)”,
       „Short text”). Proponowane tytuły EN: Sun Creature (Słoneczny Stwór), Rain Dance (Taniec deszczu),
       Reclining Goddess (Leżąca bogini), The All-Nourisher (Wszechkarmicielka), Little Flames (Płomyki), Leaves (Liście),
