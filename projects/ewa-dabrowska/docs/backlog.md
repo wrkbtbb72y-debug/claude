@@ -59,7 +59,7 @@
 
 ## P1 — fundamenty pod rozbudowę
 
-- [ ] **Locations (/prace):** grafiki lokalizacji dla Słonecznego Stwora, Kłosa i Pełzaczy (teraz placeholder Herd) - podmienić fill
+- [ ] **Locations (/prace):** grafiki lokalizacji dla ~~Słonecznego Stwora~~ (✅ 2026-12-05), Kłosa i Pełzaczy (teraz placeholder Herd) - podmienić fill
   warstw „map image (zoomed)” w komponencie locations-map.
 - [x] ~~**Locations:** link „Open all locations in Google Maps”~~ - zastąpiony paskiem postępu (2026-12-05). Mapa My Maps (`content/mapa-prac.kml`) może wrócić gdzie indziej, np. w Exhibitions.
 - [ ] **Locations:** sprawdzić w Preview wjeżdżanie paneli, zakładki 48 px i moment zmiany mapy (kroki scrolla).
