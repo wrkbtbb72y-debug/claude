@@ -1380,3 +1380,14 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Footer Bar i znaczniki scrolla bez zmian - wysuwany pasek działa jak wcześniej.
 - TODO: Instagram / Facebook w dolnym pasie i PL / EN nie mają jeszcze linków (brak adresów profili, brak wersji PL).
 - Powód: prośba Piotra.
+
+## 2026-12-05 - Locations v2: pasek postępu zgrany z panelami (wariant A) - ✅
+
+- Decyzja: każdy z 4 odcinków paska pod mapą zapełnia się dokładnie wtedy, gdy jego panel jest na wierzchu, i kończy w chwili,
+  gdy przykrywa go następny. Pierwszy odcinek rusza od razu, gdy sekcja staje na ekranie. Mapa przełącza wariant w tych samych momentach.
+- Jak: nowe topy i wysokości kroków scrolla (liczone z momentów dokowania paneli), pasek wyrównany do góry ekranu (Align 0 zamiast 50),
+  próg przełączania mapy 0 zamiast 0,5. Liczby w `framer-map.md` („PASEK POSTĘPU = PANELE”).
+- Wcześniej: pierwsze ok. 260 px pasek był pusty, każdy odcinek spóźniał się o 60-110 px, a odcinek Pełzaczy zapełniał się dopiero po zniknięciu sekcji.
+- Odrzucone: wariant B (dłuższy postój Pełzaczy o 188 px, żeby ostatni odcinek był dłuższy).
+- Do sprawdzenia w Preview (canvas nie pokazuje sticky).
+- Powód: prośba Piotra („pierwszy pasek powinien się zapełniać od samego początku, muszą korespondować z sekcjami”).

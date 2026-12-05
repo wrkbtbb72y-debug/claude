@@ -173,6 +173,17 @@ starą; **stara `zkj25_yK3` jest ukryta na obu breakpointach** (kopia zapasowa, 
   D = 46 + 28 + 100 = 174 (start paneli; 100 = opóźnienie Herda względem napisu); top toru i = D + 400·i, sticky panelu i = T + 74 + 48·i; H = B + (D + 1200 − sticky Pełzaczy) + 160 = 1934;
   tor panelu i = H − top − (B − (sticky + 400)); krok o = D + 250; tor paska = 219 + H − (B − 59).
   Lewa kolumna i Herd przyklejają się w tej samej chwili, na końcu wszystko odjeżdża w górę równo (po 160 px postoju Pełzaczy).
+- **PASEK POSTĘPU = PANELE (2026-12-05, wariant A - mają pierwszeństwo przed liczbami kroków wyżej):** odcinek n zapełnia się, gdy
+  panel n jest na wierzchu, i kończy w chwili, gdy przykrywa go następny; mapa przełącza się w tych samych momentach. Kroki (absolute
+  w panels cell, [top, wys.]) **Desktop:** europe `AOVndfGRj` [−735, 600] · herd `r2Rjn2W_P` [−135, 602] · słoneczny `C3r41AmYO` [467, 352] ·
+  kłos `ouBRa_Xx2` [819, 352] · pełzacze `qlUifjf2U` [1171, 160]. **DL:** europe [−735, 600] · herd [−135, 598] · słoneczny [463, 348] ·
+  kłos [811, 348] · pełzacze [1159, 160]. ShowcaseProgress `u6M9VYNG_`: **Align to Viewport 0** (góra ekranu, było 50 - nie zależy
+  od wysokości ekranu); mapa `Z68Vl6Auf`: Scroll Variant **threshold 0** (było 0,5). Na obu breakpointach te same wartości w replice DL.
+  Wzór (cellTop = położenie góry panels cell względem góry ekranu): lewa kolumna staje przy cellTop 135, więc herd startuje od top −135;
+  panel i dokuje przy cellTop = sticky panelu − top jego toru (tory 324/724/1124/1524), czyli Desktop −467 / −819 / −1171, DL −463 / −811 / −1159;
+  odklejenie przy cellTop = 753 − wys. komórki (Desktop −1331, DL −1319). Top kroku = −cellTop jego początku, wys. = do następnego
+  dokowania. Europe (600 px przed herdem) tylko zapewnia pusty pasek przed sekcją. Odcinek Pełzaczy jest krótki (160 px postoju) -
+  wariant B (dłuższy postój o 188 px) odrzucony. Po zmianie sticky, torów lub wys. komórki przeliczyć kroki.
 
 **AKTUALNE LICZBY (2026-12-05, najpóźniej - mają pierwszeństwo przed akapitami niżej):** odstęp napis ↔ kreska Herda **28 px**;
 gap panels cell **0 na obu breakpointach**; intro: wys. 220, padding dolny 28 (= 28 − gap), sticky top −11 (= 209 − gap − 220);
