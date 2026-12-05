@@ -136,7 +136,7 @@ prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-1
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
 **⚠ Od 2026-12-05 Desktop = Desktop Large** (układ Piotra; wartości z tego akapitu mają pierwszeństwo przed opisem niżej):
-scope gap 160 · nagłówek `i0L3QGfV3`/`EV2r4GEit` ukryty · kolumny: **panele po lewej, mapa po prawej**, gap 40 · panels cell gap 40 ·
+scope gap 160 · stary nagłówek `i0L3QGfV3`/`EV2r4GEit` „Explore the locations…” **usunięty** (2026-12-05) · kolumny: **panele po lewej, mapa po prawej**, gap 40 · panels cell gap 40 ·
 intro wrapper `xvWgkvsMi` **wys. 220, sticky top −51** (= 209 − 40 − 220) z intro bez kreski, padding górny 40, tekst
 „Discover the art on site”, body ukryte (copy „Across Europe” zostaje w ukrytym body) · kroki 0-510 · 510-950 · 950-1390 · 1390-1830 ·
 1830-2180 · map cell **2180** (= 220 + 4 × 400 + 5 × 40 + 160). Różni się tylko padding pod numerem/miejscem (8 Desktop / 4 DL).
