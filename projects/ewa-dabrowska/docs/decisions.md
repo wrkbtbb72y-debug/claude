@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations: bez mapy Europy - od razu zdjęcie pierwszej pracy - ✅
+- Piotr: nie pokazywać mapy Europy, zaczynać od zdjęcia Herda. Wariant Europa zostaje w komponencie (nieużywany).
+
 ### 2026-12-05 · Locations: Desktop dopasowany do Desktop Large - ✅
 - Piotr: mniejszy Desktop ma wyglądać jak większy (panele po lewej, mapa po prawej, „Discover the art on site” zamiast nagłówka i intro).
 - Ramka intro skrócona przez Piotra do 220 px - przeliczony sticky top (−51), żeby napis dalej zatrzymywał się razem z Herdem, oraz kroki scrolla.
