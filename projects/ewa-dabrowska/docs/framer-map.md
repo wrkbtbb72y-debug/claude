@@ -147,6 +147,19 @@ padding-bottom intro = 40 − gap, sticky top intro = 209 − gap − 220. **Des
 map cell 2180. **DL:** gap **0** (zmiana Piotra) → padding 40, top −11, kroki 0-470-870-1270-1670-1980, map cell 1980.
 Zmiana gapu na danym breakpoincie = przeliczyć: padding i top intro, kroki (Herd = 220 + gap + 250, dalej co 400 + gap), map cell
 (220 + 4 × 400 + 5 × gap + 160).
+**WERSJA 2 SEKCJI LOCATIONS (2026-12-05, wieczór - OBECNIE WIDOCZNA):** kopia `uUDtekXyR` („locations v2”, #locations) stoi pod
+starą; **stara `zkj25_yK3` jest ukryta na obu breakpointach** (kopia zapasowa, opisy niżej dotyczą jej; jej kotwice przemianowane na
+`locations-old` i `old-loc-step-*`). Przywrócenie v1: pokazać `zkj25_yK3`, ukryć `uUDtekXyR` i oddać kotwice.
+- Scope `yghm4yJDr` (padding-top 219) → tor paska `BcCcFn556` (absolute, wys. 1359) + kolumny `e4irBJQft` (grid 2, gap 40):
+  **po lewej map cell `vTcw8KoCv`** (wys. 1834) z ramką **„left (sticky): heading + map” `kkhTRTX4e`** (sticky **135**, gap 28):
+  nagłówek „Discover the art on site” `c2hKXZCWL` (h2, zwykły, nie sticky) + „map + progress” `JEK042XTf` (544: mapa `Z68Vl6Auf`
+  + pasek postępu `u6M9VYNG_`). **Po prawej panels cell `tqTgTFNJP`** (wys. 1834): tory paneli absolute, topy 0/400/800/1200,
+  panele Herd `jfuYlBznC` / Słoneczny `Qe0COnD_9` / Kłos `olpF8bsDy` / Pełzacze `bzvj3WE7p` - sticky 135/183/231/279 (nachodzą,
+  zakładka 48 px). Kroki `AOVndfGRj` 0-324 · `r2Rjn2W_P` 324-724 · `C3r41AmYO` 724-1124 · `ouBRa_Xx2` 1124-1524 · `qlUifjf2U` 1524-1834.
+- Wzory (G = wys. nagłówka ok. 46 + 28 + 544 = 618; linia odklejenia B = 753): sticky lewej kolumny i Herda T = B − G = 135;
+  wys. komórek H = 1216 + G; tor panelu i = H − 400·i − (B − (T + 48·i + 400)); krok o = 250 + (209 − T); tor paska = 219 + H − (B − 59).
+  Lewa kolumna i Herd przyklejają się w tej samej chwili, na końcu wszystko odjeżdża w górę równo (po 160 px postoju Pełzaczy).
+
 **AKTUALNE LICZBY (2026-12-05, najpóźniej - mają pierwszeństwo przed akapitami niżej):** odstęp napis ↔ kreska Herda **28 px**;
 gap panels cell **0 na obu breakpointach**; intro: wys. 220, padding dolny 28 (= 28 − gap), sticky top −11 (= 209 − gap − 220);
 komórki (panels / map) **1980**; kroki 0-470 · 470-870 · 870-1270 · 1270-1670 · 1670-1980; tor paska wys. 1505 (= 219 + 1980 − 694);
