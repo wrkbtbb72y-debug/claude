@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations: grafika lokalizacji Kłosa - ✅
+- Ze zrzutu Piotra (łąka nad Bugiem, granica PL-BY). Bug ma kolor jak łąki, więc rzeka z maski (floodFill + korytarz), zapisanej w repo.
+- Skrypt: gładkie powierzchnie bez faktury = pola/łąki (pasy), drzewa tylko tam, gdzie jest faktura. Znacznik wypada ok. 1/3 od lewej
+  (kadr nie może iść dalej w lewo, a rzeka - ważny kontekst - jest po prawej).
+
 ### 2026-12-05 · Locations: grafika lokalizacji Słonecznego Stwora - ✅
 - Ze zrzutu widoku 3D Google Maps od Piotra (Łąki Golędzinowskie, Warszawa) tym samym skryptem rycinowym co Herd.
 - Skrypt `tools/map-engrave.py` rozszerzony: kadr, znacznik i obszary do wymazania jako argumenty; rozpoznaje wodę (Wisła - poziome
