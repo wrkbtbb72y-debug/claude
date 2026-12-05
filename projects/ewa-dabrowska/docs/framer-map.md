@@ -147,11 +147,20 @@ padding-bottom intro = 40 − gap, sticky top intro = 209 − gap − 220. **Des
 map cell 2180. **DL:** gap **0** (zmiana Piotra) → padding 40, top −11, kroki 0-470-870-1270-1670-1980, map cell 1980.
 Zmiana gapu na danym breakpoincie = przeliczyć: padding i top intro, kroki (Herd = 220 + gap + 250, dalej co 400 + gap), map cell
 (220 + 4 × 400 + 5 × gap + 160).
+**Równe odjechanie na końcu (2026-12-05):** każdy element sticky siedzi we własnym **torze** (absolute ramka), który kończy się tak, by
+wszystkie odkleiły się w tej samej chwili - gdy dół stosu (Pełzacze 353 + 400 = **linia 753 px**) dojdzie do końca toru:
+- tory w panels cell (stała wys. Desktop 2180 / DL 1980, hold spacer usunięty): intro `z64AqGzOX`, Herd `kQkuqwux1`, Słoneczny `gXJd_p6IZ`,
+  Kłos `QE6GONOh_`, Pełzacze `dfRb5yckk`. Top toru = naturalne miejsce panelu (0 / 220+gap / +400+gap…), wysokość = komórka − top −
+  (753 − dół elementu po zadokowaniu). Doły: intro 169 (Desktop) / 209 (DL), Herd 609, Słoneczny 657, Kłos 705, Pełzacze 753.
+- mapa `m7iphpxtT`: stała wys. **544** (= 753 − 209), więc jej dół też leży na linii 753 (map cell = panels cell).
+- pasek `ctJt45Zkj` w torze `LOMfZ_FvZ` (absolute w scope, z-index 5, wys. = 219 + komórka − 694); scope ma padding górny **219**
+  (zamiast paska 59 + gap 160 - gap scope nie działa już na pasek).
+Zmiana wysokości/sticky top paneli, gapu lub komórki = przeliczyć wysokości torów.
 **Pokrętła (co zmieniać, żeby nie zepsuć scrolla):**
 - Odstęp napis ↔ Herd w chwili pchania i po zatrzymaniu = **padding dolny ramki intro** + 40 (gap kolumny). Zmieniaj tylko padding -
   wysokość ramki zostaje 220, więc Herd, kroki scrolla i mapa się nie przesuwają. Uwaga: padding + wys. napisu musi być < 220.
 - Gdzie napis stoi przed pchaniem = **sticky top napisu** = **219** (= 59 pasek + 160 gap scope, czyli jego naturalne miejsce).
-  Większa wartość niż naturalne miejsce = napis zjeżdża w dół na starcie (zgłoszone 2026-12-05). Po zmianie gapu scope lub paska przeliczyć.
+  Większa wartość niż naturalne miejsce = napis zjeżdża w dół na starcie (zgłoszone 2026-12-05). Naturalne miejsce = padding górny scope (219).
 - Jak długo napis stoi, zanim przyjedzie Herd = **wysokość ramki intro** (220). Ta zmiana WYMAGA przeliczenia: sticky top ramki =
   209 − 40 − wysokość, kroki scrolla (+ różnica) i map cell (+ różnica).
 Copy usuniętego intro (do ewentualnego użycia): „Ewa Dąbrowska’s land art lives outside the gallery – in forests, on mountain slopes and in
