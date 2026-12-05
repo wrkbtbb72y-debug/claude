@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations v2: kreska Herda niżej, staje równo z obrazkiem mapy - ✅
+- Piotr: zanim napis się zatrzyma, kreska Herda (i wszystko pod nią) ma być ok. 100 px niżej, a w chwili zatrzymania napisu -
+  równo z górną krawędzią obrazka. Oba warunki naraz spełnia przesunięcie o dokładnie wys. nagłówka + odstęp = 74 px
+  (przy 100 px kreska stanęłaby pod krawędzią obrazka). Nagłówek dostał stałą wys. 46 px, żeby to wyrównanie było identyczne
+  na Desktop i DL. Panele wróciły do sticky 209/257/305/353 jak w v1.
+
 ### 2026-12-05 · Locations: wersja 2 - nagłówek i mapa po lewej, panele po prawej - ✅ (do oceny)
 - Prośba Piotra: alternatywa, w której nagłówek stoi normalnie po lewej, pod nim mapa, a po prawej 4 panele.
 - Wybory Piotra: kopia sekcji, stara ukryta (do przywrócenia); lewa kolumna (nagłówek + mapa + pasek postępu) przyklejona,
