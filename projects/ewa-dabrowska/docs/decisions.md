@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations (Desktop Large): napis „Discover the art on site” pchany przez Herd - ✅
+- Piotr: napis ma ruszyć w górę razem z panelem Herd, gdy ten podjedzie na ok. 40 px, i zatrzymać się razem z nim (zamiast być zakrywany).
+- Sposób natywny: intro w sticky ramce o ujemnym top - koniec ramki pcha napis, a sama ramka dokuje w chwili, gdy Herd dokuje.
+  Tylko DL (Desktop zachowuje się jak dotąd). Kroki scrolla DL przeliczone (gap 40) - przy okazji naprawia przesunięcie o jeden panel.
+
 ### 2026-12-05 · Locations: pasek postępu pod mapą zamiast linku do Google Maps - ✅
 - Piotr: zamiast „Open all locations in Google Maps ↗” pasek postępu jak w komponencie Sticky Scroll (ShowcaseProgress).
 - 4 odcinki = 4 prace (intro „Across Europe” to pusty pasek), wypełnienie liczone od kroków scrolla, więc pasek i mapa zmieniają się razem.
