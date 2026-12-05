@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations: wersja 2 - nagłówek i mapa po lewej, panele po prawej - ✅ (do oceny)
+- Prośba Piotra: alternatywa, w której nagłówek stoi normalnie po lewej, pod nim mapa, a po prawej 4 panele.
+- Wybory Piotra: kopia sekcji, stara ukryta (do przywrócenia); lewa kolumna (nagłówek + mapa + pasek postępu) przyklejona,
+  panele nachodzą w zakładki jak dotąd; pasek postępu pod mapą.
+- Sticky top 135 dobrany tak, by lewa kolumna (ok. 618 px) kończyła się na tej samej linii 753 px co wcześniej (mieści się na
+  ekranie ok. 800 px). Szczegóły i wzory w framer-map.md.
+
 ### 2026-12-05 · Locations: w panelach jedno krótkie zdanie opisu - ✅
 - Prośba Piotra: zamiast długich opisów w każdym panelu jedno krótkie zdanie, wpisane ręcznie (nie z CMS). Oba breakpointy.
   - Herd: „A herd of nine wild boars twisted from branches for La Forêt Monumentale in Rouen.”
