@@ -142,6 +142,11 @@ intro wrapper `xvWgkvsMi` **wys. 220, sticky top −51** (= 209 − 40 − 220) 
 1830-2180 · map cell **2180** (= 220 + 4 × 400 + 5 × 40 + 160). Różni się tylko padding pod numerem/miejscem (8 Desktop / 4 DL).
 **Intro (uproszczone 2026-12-05):** `xvWgkvsMi` „intro” (wys. 220, sticky top −51, padding 0) → od razu tekst `Pr9Tc9qUF`
 „Discover the art on site” (Intro Quote, **h2**, sticky top 249). Panel `gkEbC9PVm` i ukryte body („Across Europe”) usunięte.
+**Stan 2026-12-05 (późno):** odstęp napis ↔ Herd stały **40 px** od chwili zetknięcia do zatrzymania. Wzory (gap = gap panels cell):
+padding-bottom intro = 40 − gap, sticky top intro = 209 − gap − 220. **Desktop:** gap 40 → padding 0, top −51, kroki 0-510-950-1390-1830-2180,
+map cell 2180. **DL:** gap **0** (zmiana Piotra) → padding 40, top −11, kroki 0-470-870-1270-1670-1980, map cell 1980.
+Zmiana gapu na danym breakpoincie = przeliczyć: padding i top intro, kroki (Herd = 220 + gap + 250, dalej co 400 + gap), map cell
+(220 + 4 × 400 + 5 × gap + 160).
 **Pokrętła (co zmieniać, żeby nie zepsuć scrolla):**
 - Odstęp napis ↔ Herd w chwili pchania i po zatrzymaniu = **padding dolny ramki intro** + 40 (gap kolumny). Zmieniaj tylko padding -
   wysokość ramki zostaje 220, więc Herd, kroki scrolla i mapa się nie przesuwają. Uwaga: padding + wys. napisu musi być < 220.
