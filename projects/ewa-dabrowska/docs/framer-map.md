@@ -154,14 +154,16 @@ starą; **stara `zkj25_yK3` jest ukryta na obu breakpointach** (kopia zapasowa, 
   **po lewej map cell `vTcw8KoCv`** (wys. 1834) z ramką **„left (sticky): heading + map” `kkhTRTX4e`** (sticky **135**, gap 28):
   nagłówek „Discover the art on site” `c2hKXZCWL` (h2, zwykły, nie sticky) + „map + progress” `JEK042XTf` (544: mapa `Z68Vl6Auf`
   + pasek postępu `u6M9VYNG_`). Nagłówek ma **stałą wys. 46 px** (preset ma inną wysokość linii na Desktop i DL), więc obrazek
-  mapy zaczyna się zawsze 74 px pod górą nagłówka. **Po prawej panels cell `tqTgTFNJP`** (wys. **1934**): tory paneli absolute,
-  topy **174/574/974/1374** (kreska Herda startuje 100 px pod górną krawędzią obrazka), panele Herd `jfuYlBznC` / Słoneczny
-  `Qe0COnD_9` / Kłos `olpF8bsDy` / Pełzacze `bzvj3WE7p` - sticky **209/257/305/353** (nachodzą, zakładka 48 px); wys. torów
-  1616/1264/912/560. Kolejność (wariant 2 Piotra, bez kodu): napis + mapa stają (135), panele jadą jeszcze 100 px scrolla i Herd
-  staje równo z górną krawędzią obrazka (209 = 135 + 74). Map cell też 1934; kroki 0-424 · 424-824 · 824-1224 · 1224-1624 ·
-  1624-1934; tor paska 1459. Kroki: `AOVndfGRj` · `r2Rjn2W_P` · `C3r41AmYO` · `ouBRa_Xx2` · `qlUifjf2U` (liczby wyżej).
+  mapy zaczyna się zawsze 74 px pod górą nagłówka. **Po prawej panels cell `tqTgTFNJP`** (wys. **1834**): tory paneli absolute,
+  topy **74/474/874/1274**, panele Herd `jfuYlBznC` / Słoneczny `Qe0COnD_9` / Kłos `olpF8bsDy` / Pełzacze `bzvj3WE7p` - sticky
+  **209/257/305/353** (zakładka 48 px); wys. torów 1616/1264/912/560. Map cell 1834; kroki 0-324 · 324-724 · 724-1124 · 1124-1524 ·
+  1524-1834; tor paska 1359. Napis i Herd stają w tej samej chwili, kreska równo z górną krawędzią obrazka (209 = 135 + 74).
+  **Dogonienie (Scroll Transform, bez kodu):** panels cell ma `styleTransformEffect` onScrollTarget, viewport **start**: y **100 px**
+  na starcie, potem −10 px przy każdym z 10 znaczników `loc-v2-catch-1…10` (absolute 1 × 1 w map cell, które się nie rusza; topy
+  −1098 … −135 co 107 px) - ostatni (−135) = chwila przyklejenia napisu → y 0. Ruch startuje, zanim sekcja wejdzie na ekran
+  (ok. 960 px scrolla na 100 px). Tween 0,35 s. Zmiana sticky top lewej kolumny (135) → przesunąć znaczniki. Kroki: `AOVndfGRj` · `r2Rjn2W_P` · `C3r41AmYO` · `ouBRa_Xx2` · `qlUifjf2U` (liczby wyżej).
 - Wzory (G = wys. nagłówka ok. 46 + 28 + 544 = 618; linia odklejenia B = 753): sticky lewej kolumny T = B − G = 135;
-  D = 46 + 28 + 100 = 174 (start paneli; 100 = opóźnienie Herda względem napisu); top toru i = D + 400·i, sticky panelu i = T + 74 + 48·i; H = B + (D + 1200 − sticky Pełzaczy) + 160;
+  D = 46 + 28 = 74 (start paneli); top toru i = D + 400·i, sticky panelu i = T + D + 48·i; H = 1216 + G = 1834;
   tor panelu i = H − top − (B − (sticky + 400)); krok o = D + 250; tor paska = 219 + H − (B − 59).
   Lewa kolumna i Herd przyklejają się w tej samej chwili, na końcu wszystko odjeżdża w górę równo (po 160 px postoju Pełzaczy).
 
