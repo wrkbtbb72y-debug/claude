@@ -5,6 +5,18 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations: w panelach jedno krótkie zdanie opisu - ✅
+- Prośba Piotra: zamiast długich opisów w każdym panelu jedno krótkie zdanie, wpisane ręcznie (nie z CMS). Oba breakpointy.
+  - Herd: „A herd of nine wild boars twisted from branches for La Forêt Monumentale in Rouen.”
+  - Słoneczny Stwór: „A work on the Łąki Golędzinowskie meadows by the Vistula in Warsaw.”
+  - Kłos: „A work on a riverside meadow by the Bug, on the Polish-Belarusian border.”
+  - Pełzacze: „Abstract forms of sawmill offcut sticks crawling down the slopes of Babia Góra.”
+- Zdania o Słonecznym Stworze i Kłosie opisują tylko miejsce (ze zrzutów map Piotra) - brak danych od artystki; do podmiany, gdy będą.
+- Dawne teksty (archiwum): Herd „A herd of wild boars – four adults and five young – twisted from branches for the La Forêt
+  Monumentale festival.” · Słoneczny i Kłos „TODO: short description of the work (from the artist).” · Pełzacze „A group of abstract
+  forms crawling down the mountain slopes towards the village of Zawoja, with the Babia Góra range in the background. Made of sticks –
+  offcuts from a local sawmill – during the Land Art Festival in Zawoja.”
+
 ### 2026-12-05 · Locations: odstęp napis ↔ kreska Herda 28 px - ✅
 - Prośba Piotra (było 40). Na Desktopie gap paneli 40 nie pozwalał zejść niżej, więc gap 0 jak na DL; 28 px daje padding dolny intro.
   Teraz oba breakpointy mają te same liczby (komórka 1980, kroki, tory).
