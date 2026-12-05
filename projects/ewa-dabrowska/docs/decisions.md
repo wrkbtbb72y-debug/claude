@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations: przycisk „See on Map” zamiast miejsca w wierszu tytułu - ✅
+- Prośba Piotra: w każdym panelu zamiast „place (baseline pad)” przycisk „See on Map”. Nowy komponent See on Map button
+  (obrysowany, płaski, bez zaokrągleń - zgodnie z marką; hover odwraca kolory). Gotowy „Nav bar button outlined” ma wpisane na stałe
+  „Contact”, więc się nie nadawał. Linki - te same mapy co „See more”. Słoneczny Stwór bez linku (kandydat w works.csv niepotwierdzony).
+
 ### 2026-12-05 · Locations v2 (DL): panele dokują kreska na kresce - ✅
 - Prośba Piotra: niższy panel ma się zatrzymać tak, by jego line top była w tym samym miejscu co line bottom wyższego.
   Zakładka 48 → 52 px (wys. title row 53 − 1), sticky 209/261/313/365; tory i komórki przeliczone, sekcja nadal odjeżdża równo.
