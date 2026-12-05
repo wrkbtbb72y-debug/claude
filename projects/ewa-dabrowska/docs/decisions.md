@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations v2 (DL): panele dokują kreska na kresce - ✅
+- Prośba Piotra: niższy panel ma się zatrzymać tak, by jego line top była w tym samym miejscu co line bottom wyższego.
+  Zakładka 48 → 52 px (wys. title row 53 − 1), sticky 209/261/313/365; tory i komórki przeliczone, sekcja nadal odjeżdża równo.
+  Tylko Desktop Large (na Desktopie title row nie ma tych kresek).
+
 ### 2026-12-05 · Locations v2: kreski w title row jako ramki z wypełnieniem (DL) - ✅
 - Prośba Piotra: kreski nad i pod wierszem tytułu w każdym panelu zamiast bordera mają być ramkami 1 px z wypełnieniem
   (ten sam kolor Night 35%). Wygląd bez zmian. Dotyczy Desktop Large - tylko tam title row miał border; na Desktopie kreska
