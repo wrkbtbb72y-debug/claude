@@ -155,6 +155,12 @@ zatrzymuje się na ekranie) →
 - Kroki scrolla (absolute w panels cell, szer. 1 px, elementId + scroll target): `G5tw2uf7h` europe 0-730 · `cVWohg5tf` herd 730-1210 ·
   `VqdUDRWHT` sloneczny 1210-1690 · `wMIkFpklt` klos 1690-2170 · `GcYjlYxfj` pelzacze 2170-2560. Granica = naturalny top panelu + 250 px.
   Instancja mapy: Scroll Variant onScrollTarget, threshold 0,5, krok → wariant.
+- **Desktop Large (przebudowa Piotra 2026-12-05):** nagłówek `i0L3QGfV3` ukryty; panele po lewej, mapa po prawej; panel intro
+  `gkEbC9PVm` pokazuje tylko „Discover the art on site” (`Pr9Tc9qUF`, body ukryte, wys. auto, padding górny 40). Intro siedzi w ramce
+  **intro wrapper** `xvWgkvsMi` (Desktop: sticky 209, wys. auto = zachowanie jak dawniej; **DL: sticky top −231 px, wys. 400**).
+  Efekt na DL: napis stoi (top 209), gdy Herd podjedzie na 40 px pod napis, rusza z nim w górę (koniec ramki go pcha) i zatrzymuje się
+  razem z Herdem (−231 = 209 dok Herda − 40 gap − 400 wys. ramki). DL: gap panels cell **40**, kroki 0-690 · 690-1130 · 1130-1570 ·
+  1570-2010 · 2010-2360, map cell **2360**. Desktop bez zmian (gap 80, kroki i 2560 jak wyżej).
 ⚠ Zmiana wysokości paneli (400), gapu (80), paddingu nagłówka lub sticky top (209) → przeliczyć topy kroków i wysokość map cell. Wszystkie panele muszą mieć tę samą wysokość,
 a treść musi się w niej zmieścić (opis maks. ok. 4 linijki). Canvas nie rysuje sticky - oceniać w Preview.
 
