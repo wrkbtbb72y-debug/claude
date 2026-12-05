@@ -5,7 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-05 · Locations v2: prawa kolumna startuje 150 px niżej (zamiast 100) - ✅
+### 2026-12-05 · Locations v2: prawa kolumna startuje 250 px niżej (zamiast 100) - ✅
+- Doprecyzowanie Piotra (screen ze strzałką nad Herdem): tylko prawa sekcja niżej, wyraźniej - opóźnienie 150 → **250 px**
+  (+150 względem stanu sprzed zmian). Topy torów 324/…, komórki 2084, kroki +100, tor paska 1609. Lewa kolumna bez zmian.
+
+### 2026-12-05 · Locations v2: prawa kolumna startuje 150 px niżej (zamiast 100) - zastąpione wpisem wyżej
 - Prośba Piotra: prawa sekcja (panele) ma się pojawiać ok. 150 px niżej. Opóźnienie Herda względem napisu 100 → 150 px
   (D = 46 + 28 + 150 = 224): topy torów +50, komórki 1934 → 1984, kroki scrolla +50, tor paska 1459 → 1509. Oba breakpointy.
   Panele nadal stają na 209/257/305/353, a na końcu cała sekcja odjeżdża równo (wysokości torów bez zmian).
