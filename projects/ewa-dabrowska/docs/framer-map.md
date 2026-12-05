@@ -141,6 +141,8 @@ intro wrapper `xvWgkvsMi` **wys. 220, sticky top −51** (= 209 − 40 − 220) 
 „Discover the art on site”, body ukryte (copy „Across Europe” zostaje w ukrytym body) · kroki 0-510 · 510-950 · 950-1390 · 1390-1830 ·
 1830-2180 · map cell **2180** (= 220 + 4 × 400 + 5 × 40 + 160). Różni się tylko padding pod numerem/miejscem (8 Desktop / 4 DL).
 Po zmianie wysokości wrappera: sticky top = 209 − 40 − wysokość, i przeliczyć kroki + map cell.
+Mapa **bez widoku Europy** (2026-12-05): instancja `eHWZ5ikVw` ma wariant bazowy Herd (`$control__variant` `CRwtLsTMG`), a krok
+`G5tw2uf7h` (intro) też → Herd. Wariant Europa `jB8gRQKFB` zostaje w komponencie, nieużywany.
 `locations` `zkj25_yK3` → **pin scope** `ArwMxZLqo` (wys. auto, gap 0) = view-switch-bar `ctJt45Zkj` (sticky top 0; kreska
 `lCdx85ZNZ` bez Scroll Transform) → **heading (sticky)** `i0L3QGfV3` (sticky top **59 px** pod paskiem, padding 64 / 0 / 48 / 0,
 tło Paper, z-index 3, szer. 100%) z nagłówkiem `EV2r4GEit` „Explore the locations of the works in person” (Intro Quote, h2; od 2026-12-04
