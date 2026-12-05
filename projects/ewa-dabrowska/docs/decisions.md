@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations: stały odstęp 40 px między napisem a Herdem - ✅
+- Piotr: gdy Herd dojedzie na 40 px do „Discover the art on site”, odstęp ma się już nie zmieniać.
+- Przyczyna: na DL gap paneli zmieniony na 0, a przyklejanie liczone dla 40 - napis stawał za wcześnie. Teraz padding dolny intro
+  dopełnia gap do 40, a sticky top uwzględnia gap; przeliczone kroki i map cell na DL.
+
 ### 2026-12-05 · Locations: grafika lokalizacji Kłosa - ✅
 - Ze zrzutu Piotra (łąka nad Bugiem, granica PL-BY). Bug ma kolor jak łąki, więc rzeka z maski (floodFill + korytarz), zapisanej w repo.
 - Skrypt: gładkie powierzchnie bez faktury = pola/łąki (pasy), drzewa tylko tam, gdzie jest faktura. Znacznik wypada ok. 1/3 od lewej
