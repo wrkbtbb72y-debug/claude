@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations: nowy układ treści paneli (tytuł → miejsce → opis → przyciski) - ✅
+- Prośba Piotra: w nagłówku sam tytuł, pod nim krótki opis, miejsce i dwa przyciski. Pokazane warianty na obrazkach; Piotr wybrał
+  swój szkic dopracowany pod odstępy, **bez kreski** między opisem a przyciskami.
+- Odstępy (siatka 4 px): nagłówek → miejsce 24 (padding body), miejsce → opis 12, opis → przyciski 32. Miejsce = pinezka + Caption
+  (Muted). Opis nowym presetem **Location Description** (22/28, maks. 520 px) - Piotr wybrał większy opis niż 18 px.
+- Przyciski: nowy komponent **Panel button** (Primary pełny Night / Secondary z ramką, wys. 40, padding 0 20, strzałki → i ↗).
+  Teksty „See the work →” i „Open in Maps ↗”. Stary See on Map button i „See more” ukryte (nie usunięte).
+- „See the work” **ukryty** do czasu podstron prac (decyzja Piotra) - dziś nie ma dokąd prowadzić. Słoneczny Stwór bez przycisku mapy
+  (brak potwierdzonego linku). Numery 01-04 i fakty (Place, Year, Context, Material) ukryte na obu breakpointach.
+
 ### 2026-12-05 · Locations (DL): wszystkie panele jak Herd - ✅; zdjęcie pracy pod opisem - ❌ usunięte (Piotr: „usuń jednak te zdjęcia”)
 - Prośba Piotra (screen panelu Herd, który sam przestylował): pozostałe panele tak samo - odstęp 20 px nad opisem, fakty tylko Place
   i Material. Pod krótkim opisem zdjęcie pracy (okładka z CMS Works, 160 px wys., kadr dobrany na rzeźbę). Tylko Desktop Large -
