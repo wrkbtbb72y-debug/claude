@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations: grafika lokalizacji Słonecznego Stwora - ✅
+- Ze zrzutu widoku 3D Google Maps od Piotra (Łąki Golędzinowskie, Warszawa) tym samym skryptem rycinowym co Herd.
+- Skrypt `tools/map-engrave.py` rozszerzony: kadr, znacznik i obszary do wymazania jako argumenty; rozpoznaje wodę (Wisła - poziome
+  kreski jak morze na mapie Europy) i suchą łąkę (pasy).
+
 ### 2026-12-05 · Locations: intro uproszczone do ramki + napisu - ✅
 - Piotr: usunąć zbędne warstwy i ułożyć intro tak, by łatwo zmieniać odstęp do Herda bez psucia scrolla.
 - Ramka intro → sam napis (sticky). Odstęp do Herda = padding dolny ramki (wysokość ramki stała, więc nic się nie przesuwa).

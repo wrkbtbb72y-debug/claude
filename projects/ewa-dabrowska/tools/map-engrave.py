@@ -1,11 +1,14 @@
 """Zamienia zrzut widoku 3D z Google Maps w grafikę w stylu ryciny (papier, kreskowanie, okrągłe korony drzew,
 tarcza-znacznik). Użyte 2026-12-01 do kafelka lokalizacji pracy „Herd” na /prace (sekcja Locations).
 
-Użycie: python3 -I map-engrave.py <zrzut.webp|png> <wynik.jpg>
+Użycie: python3 -I map-engrave.py <zrzut.webp|png> <wynik.jpg> [x0,y0,x1,y1 kadru] [x,y znacznika] [prostokąty do wymazania "x0,y0,x1,y1;..."]
+Bez opcji = wartości dla Herd. Słoneczny Stwór (2026-12-05):
+  python3 -I map-engrave.py laki.webp out.jpg 491,150,2000,1093 1250,705 "1060,655,1240,720;1225,650,1275,715;1265,660,1450,708"
 Do dostosowania przy nowym miejscu (wartości w pikselach zrzutu):
   - lista prostokątów do wymazania (napisy i ikony Google) w pętli `for x0,y0,x1,y1 in [...]`,
   - `y0=330` - górna krawędź kadru (kadr ma proporcje 1,6 : 1),
-  - `mx,my=800*S,(752-330)*S` - położenie znacznika (x, y w zrzucie; drugie 330 = y0).
+  - położenie znacznika (x, y w zrzucie) - 4. argument.
+Od 2026-12-05 rozpoznaje też wodę (poziome kreski, gęstsze ku horyzontowi) i suchą łąkę (pasy jak trawa).
 Wynik ma 2x rozdzielczość zrzutu (3000 px dla zrzutu 1500 px). Wymaga: numpy, scipy, scikit-image, opencv-python-headless, pillow.
 """
 import numpy as np, sys, cv2
@@ -17,14 +20,18 @@ src=np.asarray(Image.open(sys.argv[1]).convert('RGB')).copy()
 H,W,_=src.shape
 # 1) remove Google labels/icons by inpainting
 mask=np.zeros((H,W),np.uint8)
-for x0,y0,x1,y1 in [(525,722,780,778),(770,700,830,780),(328,1018,362,1052),(500,1064,535,1098),(1040,1135,1255,1188)]:
+ERASE=[(525,722,780,778),(770,700,830,780),(328,1018,362,1052),(500,1064,535,1098),(1040,1135,1255,1188)]
+if len(sys.argv)>5: ERASE=[tuple(int(v) for v in r.split(',')) for r in sys.argv[5].split(';')]
+for x0,y0,x1,y1 in ERASE:
     mask[y0:y1,x0:x1]=255
 src=cv2.inpaint(src,mask,9,cv2.INPAINT_TELEA)
-Image.fromarray(src).save('clean.jpg')
-y0=330; ch=int(W/1.6)
-img=src[y0:y0+ch].astype(float)/255
+CX0,CY0,CX1,CY1=0,330,W,330+int(W/1.6)
+if len(sys.argv)>3: CX0,CY0,CX1,CY1=(int(v) for v in sys.argv[3].split(','))
+MX,MY=800,752
+if len(sys.argv)>4: MX,MY=(int(v) for v in sys.argv[4].split(','))
+img=src[CY0:CY1,CX0:CX1].astype(float)/255
 S=2
-img=cv2.resize(img,(W*S,ch*S),interpolation=cv2.INTER_CUBIC)
+img=cv2.resize(img,((CX1-CX0)*S,(CY1-CY0)*S),interpolation=cv2.INTER_CUBIC)
 h,w,_=img.shape
 hsv=color.rgb2hsv(np.clip(img,0,1)); lab=color.rgb2lab(np.clip(img,0,1))
 L=lab[...,0]/100
@@ -39,6 +46,16 @@ grass=ndi.binary_opening(grass,iterations=4); grass=ndi.binary_closing(grass,ite
 roof=(r>g*1.1)&(r>b*1.1)&(sat>0.18)
 roof=ndi.binary_opening(roof,iterations=1)
 veg=(green|((Ls<0.45)&(sat>0.15)))&~ndi.binary_dilation(roof,iterations=2)
+H_=hsv[...,0]; V_=hsv[...,2]
+smh=color.rgb2hsv(np.clip(sm,0,1))
+water=(texture<0.035)&((smh[...,0]>0.8)|(smh[...,0]<0.07))&(smh[...,1]<0.2)&(smh[...,2]>0.3)&(smh[...,2]<0.62)
+water=ndi.binary_opening(water,iterations=3); water=ndi.binary_closing(water,iterations=6)
+lab_,n_=ndi.label(water); sz=ndi.sum(water,lab_,range(1,n_+1)); water=np.isin(lab_,1+np.where(sz>0.01*water.size)[0])
+water=ndi.binary_fill_holes(water)
+meadow=(smh[...,0]>0.07)&(smh[...,0]<0.2)&(smh[...,1]>0.1)&(smh[...,1]<0.4)&(smh[...,2]>0.5)&(texture<0.06)&~water
+meadow=ndi.binary_opening(meadow,iterations=3); meadow=ndi.binary_closing(meadow,iterations=6)
+veg=(veg|((texture>0.045)&(smh[...,1]<0.25)&(smh[...,2]<0.75)))&~water&~meadow
+grass=(grass|meadow)&~water
 trees=veg&~grass
 trees=ndi.binary_opening(trees,iterations=2); trees=ndi.binary_closing(trees,iterations=4)
 road=(sat<0.12)&(Ls>0.55)&~green
@@ -50,13 +67,18 @@ def hatch(angle,period,width,jit=0,seed=1):
     return np.clip(1-(m-width/2),0,1)
 ink=np.zeros((h,w))
 dark=1-exposure.rescale_intensity(Ls,in_range=(np.percentile(Ls,3),np.percentile(Ls,97)),out_range=(0,1))
+# water: horizontal engraved lines, denser toward the horizon + crisp bank line
+per=np.clip(4+9*(yy/h),4,13)
+wl=np.clip(1-(np.abs(((yy/per)%1)-0.5)*per-0.7),0,1)
+ink=np.maximum(ink,wl*water*0.55)
+wb=segmentation.find_boundaries(water,mode='inner'); ink=np.maximum(ink,ndi.binary_dilation(wb,iterations=1)*0.95)
 # grass: soft parallel stripes like ploughed fields
 gr=hatch(25,11,1.4,30,3)*grass*0.38
 ink=np.maximum(ink,gr)
 # houses/others (not tree, not grass, not road): outlines + light hatch
-other=~trees&~grass&~road
+other=~trees&~grass&~road&~water
 e=filters.sobel(ndi.gaussian_filter(Ls,1.2)); e=np.clip((e/np.percentile(e,99.4)-0.4)*2.5,0,1)
-ink=np.maximum(ink,e*(~trees)*(~grass)*0.9)
+ink=np.maximum(ink,e*(~trees)*(~grass)*(~water)*0.9)
 ink=np.maximum(ink,hatch(-60,7,1.2)*(other&(dark>0.5))*0.55)
 rb2=segmentation.find_boundaries(ndi.binary_closing(roof,iterations=1),mode='inner')
 ink=np.maximum(ink,hatch(60,4,1.3)*roof*0.6)
@@ -110,7 +132,7 @@ base=paper+noise[...,None]
 out=base*(1-ink[...,None])+inkc*ink[...,None]
 
 # shield marker at the work location
-mx,my=800*S,(752-330)*S
+mx,my=(MX-CX0)*S,(MY-CY0)*S
 sw,sh_=72,86
 ly,lx=np.mgrid[0:h,0:w]
 inbox=(np.abs(lx-mx)<=sw/2)&(ly>=my-sh_)&(ly<=my)
