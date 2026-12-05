@@ -5,7 +5,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-05 · Locations (DL): wszystkie panele jak Herd + zdjęcie pracy pod opisem - ✅
+### 2026-12-05 · Locations (DL): wszystkie panele jak Herd - ✅; zdjęcie pracy pod opisem - ❌ usunięte (Piotr: „usuń jednak te zdjęcia”)
 - Prośba Piotra (screen panelu Herd, który sam przestylował): pozostałe panele tak samo - odstęp 20 px nad opisem, fakty tylko Place
   i Material. Pod krótkim opisem zdjęcie pracy (okładka z CMS Works, 160 px wys., kadr dobrany na rzeźbę). Tylko Desktop Large -
   na Desktopie panele mają pełne fakty i zdjęcie by się nie zmieściło w 400 px.
