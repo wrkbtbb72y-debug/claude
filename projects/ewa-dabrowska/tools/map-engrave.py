@@ -8,6 +8,8 @@ Do dostosowania przy nowym miejscu (wartości w pikselach zrzutu):
   - lista prostokątów do wymazania (napisy i ikony Google) w pętli `for x0,y0,x1,y1 in [...]`,
   - `y0=330` - górna krawędź kadru (kadr ma proporcje 1,6 : 1),
   - położenie znacznika (x, y w zrzucie) - 4. argument.
+Kłos (2026-12-05) - z maską Bugu (6. argument; maska z floodFill po pyrMeanShift od punktów na rzece, przycięta korytarzem):
+  python3 -I map-engrave.py klos.webp out.jpg 0,250,1792,1370 603,822 "<prostokąty z napisami>" ../content/mapy/masks/klos-water.png
 Od 2026-12-05 rozpoznaje też wodę (poziome kreski, gęstsze ku horyzontowi) i suchą łąkę (pasy jak trawa).
 Wynik ma 2x rozdzielczość zrzutu (3000 px dla zrzutu 1500 px). Wymaga: numpy, scipy, scikit-image, opencv-python-headless, pillow.
 """
@@ -52,11 +54,17 @@ water=(texture<0.035)&((smh[...,0]>0.8)|(smh[...,0]<0.07))&(smh[...,1]<0.2)&(smh
 water=ndi.binary_opening(water,iterations=3); water=ndi.binary_closing(water,iterations=6)
 lab_,n_=ndi.label(water); sz=ndi.sum(water,lab_,range(1,n_+1)); water=np.isin(lab_,1+np.where(sz>0.01*water.size)[0])
 water=ndi.binary_fill_holes(water)
+if len(sys.argv)>6:  # gotowa maska wody (PNG w rozmiarze zrzutu, biały = woda) - gdy kolor rzeki nie odróżnia się od łąk
+    wm=np.asarray(Image.open(sys.argv[6]).convert('L'))[CY0:CY1,CX0:CX1]>127
+    water=cv2.resize(wm.astype(np.uint8),(w,h),interpolation=cv2.INTER_NEAREST)>0
 meadow=(smh[...,0]>0.07)&(smh[...,0]<0.2)&(smh[...,1]>0.1)&(smh[...,1]<0.4)&(smh[...,2]>0.5)&(texture<0.06)&~water
 meadow=ndi.binary_opening(meadow,iterations=3); meadow=ndi.binary_closing(meadow,iterations=6)
 veg=(veg|((texture>0.045)&(smh[...,1]<0.25)&(smh[...,2]<0.75)))&~water&~meadow
 grass=(grass|meadow)&~water
-trees=veg&~grass
+# gładkie (bez faktury) = pole / łąka, nie las - korony drzew zawsze mają fakturę
+smooth=ndi.binary_opening(texture<0.03,iterations=3)
+grass=(grass|(smooth&~water&~((sat<0.12)&(Ls>0.55)&~green)))
+trees=veg&~grass&(texture>0.03)
 trees=ndi.binary_opening(trees,iterations=2); trees=ndi.binary_closing(trees,iterations=4)
 road=(sat<0.12)&(Ls>0.55)&~green
 yy,xx=np.mgrid[0:h,0:w]

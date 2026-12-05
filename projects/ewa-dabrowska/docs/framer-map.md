@@ -153,6 +153,7 @@ open landscape. Her works stand in different places across Europe, from Normandy
 Komponent mapy: każdy wariant ma 4 warstwy zdjęć (`eGJ5ubBK1` Herd, `z992V9brE` Słoneczny Stwór, `Njz9HZH4f` Kłos, `rmK4CRaPb`
 Pełzacze), widoczna jest jedna (przenikanie). **Nowe zdjęcie podmieniać na warstwie głównej** (bez prefiksu wariantu) - trafia do wszystkich
 wariantów. Słoneczny Stwór: `location-sloneczny-stwor-map-mono@2x.jpg` (3018 × 1886, Łąki Golędzinowskie nad Wisłą, 2026-12-05).
+Kłos: `location-klos-map-mono@2x.jpg` (3584 × 2240, łąka nad Bugiem, maska rzeki `content/mapy/masks/klos-water.png`, 2026-12-05).
 Mapa **bez widoku Europy** (2026-12-05): instancja `eHWZ5ikVw` ma wariant bazowy Herd (`$control__variant` `CRwtLsTMG`), a krok
 `G5tw2uf7h` (intro) też → Herd. Wariant Europa `jB8gRQKFB` zostaje w komponencie, nieużywany.
 `locations` `zkj25_yK3` → **pin scope** `ArwMxZLqo` (wys. auto, gap 0) = view-switch-bar `ctJt45Zkj` (sticky top 0; kreska
