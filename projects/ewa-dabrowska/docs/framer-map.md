@@ -154,13 +154,15 @@ starą; **stara `zkj25_yK3` jest ukryta na obu breakpointach** (kopia zapasowa, 
   **po lewej map cell `vTcw8KoCv`** (wys. 1834) z ramką **„left (sticky): heading + map” `kkhTRTX4e`** (sticky **135**, gap 28):
   nagłówek „Discover the art on site” `c2hKXZCWL` (h2, zwykły, nie sticky) + „map + progress” `JEK042XTf` (544: mapa `Z68Vl6Auf`
   + pasek postępu `u6M9VYNG_`). Nagłówek ma **stałą wys. 46 px** (preset ma inną wysokość linii na Desktop i DL), więc obrazek
-  mapy zaczyna się zawsze 74 px pod górą nagłówka. **Po prawej panels cell `tqTgTFNJP`** (wys. 1834): tory paneli absolute,
-  topy **74/474/874/1274** (kreska Herda startuje 74 px niżej niż nagłówek), panele Herd `jfuYlBznC` / Słoneczny `Qe0COnD_9` /
-  Kłos `olpF8bsDy` / Pełzacze `bzvj3WE7p` - sticky **209/257/305/353** (nachodzą, zakładka 48 px); wys. torów 1616/1264/912/560.
-  Nagłówek i Herd stają w tej samej chwili, kreska Herda równo z górną krawędzią obrazka (209 = 135 + 74). Kroki `AOVndfGRj` 0-324 · `r2Rjn2W_P` 324-724 · `C3r41AmYO` 724-1124 · `ouBRa_Xx2` 1124-1524 · `qlUifjf2U` 1524-1834.
+  mapy zaczyna się zawsze 74 px pod górą nagłówka. **Po prawej panels cell `tqTgTFNJP`** (wys. **1934**): tory paneli absolute,
+  topy **174/574/974/1374** (kreska Herda startuje 100 px pod górną krawędzią obrazka), panele Herd `jfuYlBznC` / Słoneczny
+  `Qe0COnD_9` / Kłos `olpF8bsDy` / Pełzacze `bzvj3WE7p` - sticky **209/257/305/353** (nachodzą, zakładka 48 px); wys. torów
+  1616/1264/912/560. Kolejność (wariant 2 Piotra, bez kodu): napis + mapa stają (135), panele jadą jeszcze 100 px scrolla i Herd
+  staje równo z górną krawędzią obrazka (209 = 135 + 74). Map cell też 1934; kroki 0-424 · 424-824 · 824-1224 · 1224-1624 ·
+  1624-1934; tor paska 1459. Kroki: `AOVndfGRj` · `r2Rjn2W_P` · `C3r41AmYO` · `ouBRa_Xx2` · `qlUifjf2U` (liczby wyżej).
 - Wzory (G = wys. nagłówka ok. 46 + 28 + 544 = 618; linia odklejenia B = 753): sticky lewej kolumny T = B − G = 135;
-  D = 46 + 28 = 74 (przesunięcie paneli); top toru i = D + 400·i, sticky panelu i = T + D + 48·i; wys. komórek H = 1216 + G;
-  tor panelu i = H − top − (B − (sticky + 400)); krok o = 250 + (209 − T); tor paska = 219 + H − (B − 59).
+  D = 46 + 28 + 100 = 174 (start paneli; 100 = opóźnienie Herda względem napisu); top toru i = D + 400·i, sticky panelu i = T + 74 + 48·i; H = B + (D + 1200 − sticky Pełzaczy) + 160;
+  tor panelu i = H − top − (B − (sticky + 400)); krok o = D + 250; tor paska = 219 + H − (B − 59).
   Lewa kolumna i Herd przyklejają się w tej samej chwili, na końcu wszystko odjeżdża w górę równo (po 160 px postoju Pełzaczy).
 
 **AKTUALNE LICZBY (2026-12-05, najpóźniej - mają pierwszeństwo przed akapitami niżej):** odstęp napis ↔ kreska Herda **28 px**;

@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations v2: Herd staje 100 px scrolla po napisie (wariant 2) - ✅
+- Wybór Piotra spośród opcji bez kodu (Scroll Speed odrzucony: działa bez końca, więc przyklejone panele dalej by się przesuwały).
+- Panele startują 100 px pod górną krawędzią obrazka; napis z mapą stają pierwsze, Herd dojeżdża jeszcze 100 px scrolla i staje
+  równo z obrazkiem. Czysto sticky, płynnie; komórki 1934, reszta wzorów w framer-map.md.
+
 ### 2026-12-05 · Locations v2: prawa kolumna dogania lewą (override) - ❌ wycofane
 - Nagranie Piotra: kreska Herda cały czas równo z obrazkiem. Przyczyna: napis, obrazek i panele jadą razem ze scrollem, więc samo
   sticky nie zmieni odległości między nimi. Potrzebny ruch szybszy niż scroll.
