@@ -154,9 +154,10 @@ starą; **stara `zkj25_yK3` jest ukryta na obu breakpointach** (kopia zapasowa, 
   **po lewej map cell `vTcw8KoCv`** (wys. 1834) z ramką **„left (sticky): heading + map” `kkhTRTX4e`** (sticky **135**, gap 28):
   nagłówek „Discover the art on site” `c2hKXZCWL` (h2, zwykły, nie sticky) + „map + progress” `JEK042XTf` (544: mapa `Z68Vl6Auf`
   + pasek postępu `u6M9VYNG_`). Nagłówek ma **stałą wys. 46 px** (preset ma inną wysokość linii na Desktop i DL), więc obrazek
-  mapy zaczyna się zawsze 74 px pod górą nagłówka. **Od 2026-12-05 (najpóźniej): opóźnienie Herda 150 px (było 100)** - topy torów
-  **224/624/1024/1424**, komórki (panels i map) **1984**, kroki 0-474 · 474-874 · 874-1274 · 1274-1674 · 1674-1984, tor paska **1509**;
-  sticky paneli i wysokości torów bez zmian. Liczby 174/574…/1934/1459 w tym akapicie są sprzed tej zmiany.
+  mapy zaczyna się zawsze 74 px pod górą nagłówka. **Od 2026-12-05 (najpóźniej): opóźnienie Herda 250 px (było 100, potem 150)** - przesunięte TYLKO panele po prawej
+  (lewa kolumna bez zmian): topy torów **324/724/1124/1524**, komórki (panels i map) **2084**, kroki 0-574 · 574-974 · 974-1374 ·
+  1374-1774 · 1774-2084, tor paska **1609**; sticky paneli i wysokości torów bez zmian. Wzory niżej z D = 46 + 28 + 250 = 324.
+  Liczby 174/574…/1934/1459 w tym akapicie są sprzed tej zmiany.
   **Po prawej panels cell `tqTgTFNJP`** (wys. **1934**): tory paneli absolute,
   topy **174/574/974/1374** (kreska Herda startuje 100 px pod górną krawędzią obrazka), panele Herd `jfuYlBznC` / Słoneczny
   `Qe0COnD_9` / Kłos `olpF8bsDy` / Pełzacze `bzvj3WE7p` - sticky **209/257/305/353** (nachodzą, zakładka 48 px); wys. torów
