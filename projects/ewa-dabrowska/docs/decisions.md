@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Przycisk „See on Map”: font jak „See more” + strzałka → - ✅
+- Prośba Piotra. Preset links zamiast Footer Label (bez wersalików), po prawej cienka strzałka `arrow-right` z istniejącego zestawu ikon.
+  Padding pionowy 6 → 4, żeby title row na DL został 53 px (inaczej trzeba by przeliczyć zakładkę 52 i tory).
+
 ### 2026-12-05 · Locations: przycisk „See on Map” zamiast miejsca w wierszu tytułu - ✅
 - Prośba Piotra: w każdym panelu zamiast „place (baseline pad)” przycisk „See on Map”. Nowy komponent See on Map button
   (obrysowany, płaski, bez zaokrągleń - zgodnie z marką; hover odwraca kolory). Gotowy „Nav bar button outlined” ma wpisane na stałe
