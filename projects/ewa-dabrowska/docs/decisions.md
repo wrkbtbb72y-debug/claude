@@ -5,11 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-05 · Locations v2: prawa kolumna dogania lewą (override) - 🟡 do sprawdzenia w Preview
+### 2026-12-05 · Locations v2: prawa kolumna dogania lewą (override) - ❌ wycofane
 - Nagranie Piotra: kreska Herda cały czas równo z obrazkiem. Przyczyna: napis, obrazek i panele jadą razem ze scrollem, więc samo
   sticky nie zmieni odległości między nimi. Potrzebny ruch szybszy niż scroll.
 - Scroll Transform w tym projekcie działa skokowo (zob. wcześniejsze wpisy), więc mały override kodu: prawa kolumna startuje 100 px
   niżej i płynnie dojeżdża w ostatnich 400 px przed przyklejeniem napisu. Ustawienie 74 px w panelach zostaje (to punkt docelowy).
+- **Piotr: nie chce żadnych kodowych overridów** - override i plik `LocationsCatchUp.tsx` usunięte tego samego dnia. Kreska Herda
+  znów jedzie równo z górną krawędzią obrazka. Efekt „dogonienia” bez kodu wymagałby Scroll Transform (wbudowany efekt Framera).
 
 ### 2026-12-05 · Locations v2: kreska Herda niżej, staje równo z obrazkiem mapy - ✅
 - Piotr: zanim napis się zatrzyma, kreska Herda (i wszystko pod nią) ma być ok. 100 px niżej, a w chwili zatrzymania napisu -

@@ -44,6 +44,7 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
   „po”, i powiedz Piotrowi, że cofnięcie jest w historii wersji Framera.
 - CMS: kolekcje **Works** (28 prac) i **Exhibitions** (18 wystaw) — ID pól w `docs/framer-map.md`.
   Prace na Home są nadal wpięte ręcznie na canvasie (nie z CMS).
+- **Bez kodowych overridów** (prośba Piotra, 2026-12-05) - efekty robić wbudowanymi narzędziami Framera.
 - Skill Framera **`ewa-brand`** trzyma zasady marki dla AI we Framerze — aktualizuj go razem z design-system.md.
 
 ## Kluczowe fakty (skrót — szczegóły w docs/)
