@@ -141,7 +141,11 @@ tło Paper, z-index 3, szer. 100%) z nagłówkiem `EV2r4GEit` „Explore the loc
 zatrzymuje się na ekranie) →
 **locations columns** `XHQkFNV25` (siatka 2 × 1fr, gap 60 / DL 40, wiersz Fit):
 - **map cell** `oUpno2_3l` (wys. **stała 2560 px** = wysokość kolumny paneli 5 × 400 + 5 × 80 + 160; przy 1fr komórka się nie rozciągała i mapa uciekała w górę - poprawka 2026-12-04; po zmianie paneli przeliczyć) → **map (sticky)** `m7iphpxtT` (top **209 px** = 59 pasek + 64 + 38 nagłówek + 48) = instancja
-  **locations-map** `eHWZ5ikVw` + tekst `ARNhncnYi` „Open all locations in Google Maps ↗” (Caption Muted, **bez linku - TODO**).
+  **locations-map** `eHWZ5ikVw` + **pasek postępu** `HC5fvfZga` (od 2026-12-05 zamiast tekstu „Open all locations in Google Maps ↗”):
+  komponent kodu **ShowcaseProgress** `1SxRVjhFgB5Qf1i6uBW3` (moduł z komponentu Sticky Scroll `p8DPn7ZwE`, wzór: `AWyWnwly0`),
+  szer. 100%, wys. 24; Section IDs `loc-step-herd,loc-step-sloneczny,loc-step-klos,loc-step-pelzacze` (4 odcinki = 4 prace, intro = pusty
+  pasek), Fill Night, Track Night 12%, grubość 3, gap 6, Align to **Viewport 50%** (= próg 0,5 przełączania mapy). Kliknięcie odcinka
+  przewija do pracy. Liczy środki ramek kroków - po zmianie kroków nic nie trzeba w nim zmieniać, o ile elementId zostaną.
 - **panels cell** `XRtfobDCW` (stack pionowy, gap **80**) = 5 paneli `<article>` (wys. **400**, tło Paper, kreska górna 1 px Night 35%,
   padding górny 6, clip, **sticky**): intro „Across Europe” `gkEbC9PVm` (top 209) · Herd `aPUEmQnxm` (209 - zakrywa intro w całości) ·
   Słoneczny Stwór `tCQImhyVj` (257) · Kłos `hJHZHAWFl` (305) · Pełzacze `pu0RlKxAL` (353; dół 753 - mieści się na ekranie ok. 800 px) + hold spacer `x1rp5SuoI` (160).

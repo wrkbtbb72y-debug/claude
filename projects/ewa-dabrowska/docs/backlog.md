@@ -61,7 +61,7 @@
 
 - [ ] **Locations (/prace):** grafiki lokalizacji dla Słonecznego Stwora, Kłosa i Pełzaczy (teraz placeholder Herd) - podmienić fill
   warstw „map image (zoomed)” w komponencie locations-map.
-- [ ] **Locations:** link „Open all locations in Google Maps” - wgrać `content/mapa-prac.kml` do Google My Maps i podać URL.
+- [x] ~~**Locations:** link „Open all locations in Google Maps”~~ - zastąpiony paskiem postępu (2026-12-05). Mapa My Maps (`content/mapa-prac.kml`) może wrócić gdzie indziej, np. w Exhibitions.
 - [ ] **Locations:** sprawdzić w Preview wjeżdżanie paneli, zakładki 48 px i moment zmiany mapy (kroki scrolla).
 - [ ] **Locations:** zaakceptować copy panelu „Across Europe” (propozycja).
 - [ ] **Locations:** Słoneczny Stwór - opis, Context, Material, link See more; Kłos - opis, rok, Context, Material (od artystki).
