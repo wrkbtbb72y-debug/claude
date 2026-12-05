@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations: Desktop dopasowany do Desktop Large - ✅
+- Piotr: mniejszy Desktop ma wyglądać jak większy (panele po lewej, mapa po prawej, „Discover the art on site” zamiast nagłówka i intro).
+- Ramka intro skrócona przez Piotra do 220 px - przeliczony sticky top (−51), żeby napis dalej zatrzymywał się razem z Herdem, oraz kroki scrolla.
+
 ### 2026-12-05 · Locations: wiersz tytułu „etykieta z mapy” we wszystkich panelach - ✅
 - Piotr: miejsce na prawo od tytułu w każdym panelu (jak w Herd), ale ładniej. Wybrał wariant „Etykieta z mapy”: numer 01-04 +
   tytuł po lewej, miejsce wersalikami z rozstrzeleniem po prawej - jak podpisy krajów na rycinie mapy. Wszystko na jednej linii bazowej.
