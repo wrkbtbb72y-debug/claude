@@ -147,6 +147,11 @@ padding-bottom intro = 40 − gap, sticky top intro = 209 − gap − 220. **Des
 map cell 2180. **DL:** gap **0** (zmiana Piotra) → padding 40, top −11, kroki 0-470-870-1270-1670-1980, map cell 1980.
 Zmiana gapu na danym breakpoincie = przeliczyć: padding i top intro, kroki (Herd = 220 + gap + 250, dalej co 400 + gap), map cell
 (220 + 4 × 400 + 5 × gap + 160).
+**AKTUALNE LICZBY (2026-12-05, najpóźniej - mają pierwszeństwo przed akapitami niżej):** odstęp napis ↔ kreska Herda **28 px**;
+gap panels cell **0 na obu breakpointach**; intro: wys. 220, padding dolny 28 (= 28 − gap), sticky top −11 (= 209 − gap − 220);
+komórki (panels / map) **1980**; kroki 0-470 · 470-870 · 870-1270 · 1270-1670 · 1670-1980; tor paska wys. 1505 (= 219 + 1980 − 694);
+tory paneli: top 0 / 220 / 620 / 1020 / 1420, wys. = 1980 − top − (753 − dół po zadokowaniu; intro 209, Herd 609, Sł 657, Kł 705, Pe 753).
+Inny odstęp: padding dolny intro = odstęp − gap (gap 0 → padding = odstęp); nic więcej nie trzeba ruszać.
 **Równe odjechanie na końcu (2026-12-05):** każdy element sticky siedzi we własnym **torze** (absolute ramka), który kończy się tak, by
 wszystkie odkleiły się w tej samej chwili - gdy dół stosu (Pełzacze 353 + 400 = **linia 753 px**) dojdzie do końca toru:
 - tory w panels cell (stała wys. Desktop 2180 / DL 1980, hold spacer usunięty): intro `z64AqGzOX`, Herd `kQkuqwux1`, Słoneczny `gXJd_p6IZ`,

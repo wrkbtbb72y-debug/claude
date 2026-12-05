@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations: odstęp napis ↔ kreska Herda 28 px - ✅
+- Prośba Piotra (było 40). Na Desktopie gap paneli 40 nie pozwalał zejść niżej, więc gap 0 jak na DL; 28 px daje padding dolny intro.
+  Teraz oba breakpointy mają te same liczby (komórka 1980, kroki, tory).
+
 ### 2026-12-05 · Locations: na końcu cała sekcja odjeżdża w górę równo - ✅
 - Piotr: po ostatnim panelu cała sekcja ma iść w górę równo (wcześniej pasek, napis, mapa i panele odklejały się w różnych chwilach).
 - Sticky odkleja się, gdy koniec rodzica dojdzie do dołu elementu - więc każdy element dostał własny tor zakończony tak, by
