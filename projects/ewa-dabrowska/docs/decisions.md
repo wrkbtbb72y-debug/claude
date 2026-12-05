@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations: intro uproszczone do ramki + napisu - ✅
+- Piotr: usunąć zbędne warstwy i ułożyć intro tak, by łatwo zmieniać odstęp do Herda bez psucia scrolla.
+- Ramka intro → sam napis (sticky). Odstęp do Herda = padding dolny ramki (wysokość ramki stała, więc nic się nie przesuwa).
+  Napis zmieniony na h2 (nagłówek sekcji; stary h2 jest ukryty). Copy „Across Europe” przeniesione do framer-map.md.
+
 ### 2026-12-05 · Locations: bez mapy Europy - od razu zdjęcie pierwszej pracy - ✅
 - Piotr: nie pokazywać mapy Europy, zaczynać od zdjęcia Herda. Wariant Europa zostaje w komponencie (nieużywany).
 
