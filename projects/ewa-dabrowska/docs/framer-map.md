@@ -140,7 +140,16 @@ scope gap 160 · nagłówek `i0L3QGfV3`/`EV2r4GEit` ukryty · kolumny: **panele 
 intro wrapper `xvWgkvsMi` **wys. 220, sticky top −51** (= 209 − 40 − 220) z intro bez kreski, padding górny 40, tekst
 „Discover the art on site”, body ukryte (copy „Across Europe” zostaje w ukrytym body) · kroki 0-510 · 510-950 · 950-1390 · 1390-1830 ·
 1830-2180 · map cell **2180** (= 220 + 4 × 400 + 5 × 40 + 160). Różni się tylko padding pod numerem/miejscem (8 Desktop / 4 DL).
-Po zmianie wysokości wrappera: sticky top = 209 − 40 − wysokość, i przeliczyć kroki + map cell.
+**Intro (uproszczone 2026-12-05):** `xvWgkvsMi` „intro” (wys. 220, sticky top −51, padding 0) → od razu tekst `Pr9Tc9qUF`
+„Discover the art on site” (Intro Quote, **h2**, sticky top 249). Panel `gkEbC9PVm` i ukryte body („Across Europe”) usunięte.
+**Pokrętła (co zmieniać, żeby nie zepsuć scrolla):**
+- Odstęp napis ↔ Herd w chwili pchania i po zatrzymaniu = **padding dolny ramki intro** + 40 (gap kolumny). Zmieniaj tylko padding -
+  wysokość ramki zostaje 220, więc Herd, kroki scrolla i mapa się nie przesuwają. Uwaga: padding + wys. napisu musi być < 220.
+- Gdzie napis stoi przed pchaniem = **sticky top napisu** (249). Też niezależne od reszty.
+- Jak długo napis stoi, zanim przyjedzie Herd = **wysokość ramki intro** (220). Ta zmiana WYMAGA przeliczenia: sticky top ramki =
+  209 − 40 − wysokość, kroki scrolla (+ różnica) i map cell (+ różnica).
+Copy usuniętego intro (do ewentualnego użycia): „Ewa Dąbrowska’s land art lives outside the gallery – in forests, on mountain slopes and in
+open landscape. Her works stand in different places across Europe, from Normandy to the Polish-Belarusian border.” + „Scroll to follow the map ↓”.
 Mapa **bez widoku Europy** (2026-12-05): instancja `eHWZ5ikVw` ma wariant bazowy Herd (`$control__variant` `CRwtLsTMG`), a krok
 `G5tw2uf7h` (intro) też → Herd. Wariant Europa `jB8gRQKFB` zostaje w komponencie, nieużywany.
 `locations` `zkj25_yK3` → **pin scope** `ArwMxZLqo` (wys. auto, gap 0) = view-switch-bar `ctJt45Zkj` (sticky top 0; kreska
