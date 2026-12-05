@@ -5,7 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-05 · Locations v2: Herd staje 100 px scrolla po napisie (wariant 2) - ✅
+### 2026-12-05 · Locations v2: dogonienie Scroll Transformem, start poza ekranem - 🟡 do sprawdzenia w Preview
+- Piotr: prawa kolumna ma zaczynać ruch, zanim pojawi się na ekranie, żeby nie było widać startu. To wymaga ruchu innego niż
+  scroll, więc (bez kodu) Scroll Transform na prawej kolumnie: y 100 → 0 w 10 krokach po 10 px, od ok. 960 px przed chwilą
+  przyklejenia napisu do tej chwili. Panele wróciły do startu 74 px (Herd staje razem z napisem, równo z obrazkiem).
+- Ryzyko: wcześniej Scroll Transform w tym projekcie bywał skokowy - małe kroki (10 px) + tween mają to wygładzić.
+
+### 2026-12-05 · Locations v2: Herd staje 100 px scrolla po napisie (wariant 2) - ✅ (zastąpione wyżej)
 - Wybór Piotra spośród opcji bez kodu (Scroll Speed odrzucony: działa bez końca, więc przyklejone panele dalej by się przesuwały).
 - Panele startują 100 px pod górną krawędzią obrazka; napis z mapą stają pierwsze, Herd dojeżdża jeszcze 100 px scrolla i staje
   równo z obrazkiem. Czysto sticky, płynnie; komórki 1934, reszta wzorów w framer-map.md.
