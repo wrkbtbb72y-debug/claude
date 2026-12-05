@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations: wiersz tytułu „etykieta z mapy” we wszystkich panelach - ✅
+- Piotr: miejsce na prawo od tytułu w każdym panelu (jak w Herd), ale ładniej. Wybrał wariant „Etykieta z mapy”: numer 01-04 +
+  tytuł po lewej, miejsce wersalikami z rozstrzeleniem po prawej - jak podpisy krajów na rycinie mapy. Wszystko na jednej linii bazowej.
+- Bez nowego presetu: numer i miejsce = Footer Label (Diatype 12, wersaliki, 0,1em), tytuł = Intro Quote 2 Piotra; tytuł wrócił do h3 na DL.
+- Odrzucone: spis treści z kropkami, miejsce + współrzędne.
+
 ### 2026-12-05 · Locations (Desktop Large): napis „Discover the art on site” pchany przez Herd - ✅
 - Piotr: napis ma ruszyć w górę razem z panelem Herd, gdy ten podjedzie na ok. 40 px, i zatrzymać się razem z nim (zamiast być zakrywany).
 - Sposób natywny: intro w sticky ramce o ujemnym top - koniec ramki pcha napis, a sama ramka dokuje w chwili, gdy Herd dokuje.
