@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Przycisk „See on Map” bez ramki i paddingu - ✅
+- Prośba Piotra. Ramka i padding usunięte; tło przezroczyste (wcześniej domyślne białe). Hover z ciemnym tłem bez paddingu wyglądałby
+  jak zaznaczenie, więc zamieniony na przygaszenie (opacity 0,6). Title row DL nadal 53 px.
+
 ### 2026-12-05 · Przycisk „See on Map”: font jak „See more” + strzałka → - ✅
 - Prośba Piotra. Preset links zamiast Footer Label (bez wersalików), po prawej cienka strzałka `arrow-right` z istniejącego zestawu ikon.
   Padding pionowy 6 → 4, żeby title row na DL został 53 px (inaczej trzeba by przeliczyć zakładkę 52 i tory).
