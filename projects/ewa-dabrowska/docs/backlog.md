@@ -7,6 +7,8 @@
 
 ## P0 — przed publikacją
 
+- [ ] **Link do mapy Słonecznego Stwora** - przycisk „See on Map” (`SrR4aksza`) i „See more” w panelu Locations nie mają linku.
+      Kandydat z works.csv: https://maps.app.goo.gl/QPedJZPHeYAULs4K9 - do potwierdzenia przez Piotra / artystkę.
 - [ ] **Licencje fontów.** ABC Diatype i ABC Arizona Mix Condensed są w wersjach
       *Trial / Unlicensed Trial* — nie wolno ich używać na produkcji. Opcje: kupić licencje
       webowe (Dinamo) albo podmienić na zamienniki (np. grotesk: Inter / Geist; condensed

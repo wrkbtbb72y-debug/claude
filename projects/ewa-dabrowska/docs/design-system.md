@@ -108,6 +108,7 @@ ABC Arizona Mix Condensed **Unlicensed Trial**, Syne, Inter.
 | nav-primary-button | `pB54bUj0P` | Variant 1, Active (Mouse Enter / Leave), Hidden (napis schowany pod kreską — zamknięte menu) | Link w otwartym menu; hover: tło `wipe` wjeżdża od dołu, tekst zmienia kolor na krawędzi (zob. decisions.md 2026-11-21). Zmienne: Text color, Hover text color (2026-11-29) |
 | ArtworkMorph404 (kod) | `ArtworkMorph404.tsx` | - | Strona 404: liniowy rysunek pracy (biała kreska), przejście „Splot” w rytmie stop-motion. Podpis i pasek są natywne (lista CMS na stronie 404) (2026-12-01) |
 | work-image-reveal | `JdB4oBX5E` | Rest, Hover | Zdjęcie pracy w liście Works: na hover okienko rośnie o 6 px (boki i dół) i odsłania przycięte krawędzie (2026-11-29) |
+| See on Map button | `M68gw_bsx` | Rest `doaRjGe1r`, Hover `hd3UgTN7H` | Przycisk w wierszu tytułu paneli Locations: ramka 1 px Night, padding 6/12, napis preset Footer Label (`kR_5Nins1`) w Night; hover: tło Night, napis Paper, 0,3 s. Zmienne: Label `xrc2Id0qp` (domyślnie „See on Map”), Link `HDSdN7Gq_` (nowa karta). Link ustawia się w instancji - Framer nie przyjmuje `link` na samej instancji (2026-12-05) |
 
 Zewnętrzne: **Lenis** (smooth scroll), **Video** (np. „wszechkarmicielka-video”),
 override **withLinksAfterSection**.

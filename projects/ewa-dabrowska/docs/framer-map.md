@@ -224,7 +224,11 @@ zatrzymuje się na ekranie) →
   **Kreski title row na DL (2026-12-05):** zamiast borderu góra/dół - dwie ramki **line top** / **line bottom** (absolute, piny L/R,
   top 0 / bottom 0, wys. 1 px, wypełnienie rgba(27,27,27,0.35), pointer-events none), na Desktopie ukryte. ID (primary): Herd
   `Bggr33x2F`/`UE9gw_0qR`, Słoneczny `p6RJnVgBb`/`BObMEyk4T`, Kłos `RGTggXRgi`/`WlO1L9SuV`, Pełzacze `guk1G7K_d`/`Ann0z03Ba`
-  (na DL z prefiksem `VtETNlscV`). Title row na DL ma padding 12/0/12/0. Na Desktopie kreska nadal jest borderem górnym panelu. Numer i miejsce w ramkach z paddingiem dolnym 8 (Desktop) / 4 (DL) - wyrównanie do linii
+  (na DL z prefiksem `VtETNlscV`). Title row na DL ma padding 12/0/12/0.
+  **Od 2026-12-05: zamiast „place (baseline pad)” (miejsce, np. „Rouen · France”) przycisk See on Map** - instancja komponentu
+  `M68gw_bsx` w każdym title row: Herd `SNfrMhsbU`, Słoneczny `SrR4aksza` (**bez linku - TODO**), Kłos `Fo6kOsxFH`, Pełzacze `YU3EDvVLQ`;
+  linki jak w „See more” (Herd Hge4oNXQEpN2Xp3t6, Kłos eXRniHEhnmW9D6Xd7, Pełzacze goo.gl/maps/b5okjDdMF94xfB3w5), aria-label
+  „See <praca> on the map (opens Google Maps)”. Ramki place usunięte (miejsce zostaje w faktach „Place”). Wys. title row DL bez zmian (53). Na Desktopie kreska nadal jest borderem górnym panelu. Numer i miejsce w ramkach z paddingiem dolnym 8 (Desktop) / 4 (DL) - wyrównanie do linii
   bazowej tytułu (tekst nie przyjmuje paddingu). Wiersze: Herd `mxoSsqs42`, Słoneczny `TbIlSftHK`, Kłos `VyAB_6EGk`, Pełzacze `tIHxBRA0e`.
   → body (opis Body 2 Instrument, fakty 2 × 2, See more).
   **Opis = jedno krótkie zdanie, wpisane ręcznie (nie z CMS), od 2026-12-05** - teksty: Herd `wMZoH0dEM`, Słoneczny `gh1KpZgYe`,
