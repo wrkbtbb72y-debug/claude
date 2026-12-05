@@ -150,7 +150,11 @@ zatrzymuje się na ekranie) →
   padding górny 6, clip, **sticky**): intro „Across Europe” `gkEbC9PVm` (top 209) · Herd `aPUEmQnxm` (209 - zakrywa intro w całości) ·
   Słoneczny Stwór `tCQImhyVj` (257) · Kłos `hJHZHAWFl` (305) · Pełzacze `pu0RlKxAL` (353; dół 753 - mieści się na ekranie ok. 800 px) + hold spacer `x1rp5SuoI` (160).
   Krok **48 px** = widoczna „zakładka” poprzedniego panelu: tylko kreska + tytuł (miejsce jest pod tytułem, już schowane).
-  Panel pracy: tytuł (Intro Quote h3) → body (miejsce Caption Muted, opis Body 2 Instrument, fakty 2 × 2, See more).
+  Panel pracy (od 2026-12-05): **title row** (stack poziomy, space-between, wyrównanie do dołu) = lewa grupa [numer „01-04”
+  (Footer Label `kR_5Nins1`, Muted, aria-hidden) + tytuł (**Intro Quote 2** `mVilCLhVZ`, Night, h3)] · po prawej miejsce (Footer Label,
+  wersaliki, Muted, np. „Rouen · France”). Numer i miejsce w ramkach z paddingiem dolnym 8 (Desktop) / 4 (DL) - wyrównanie do linii
+  bazowej tytułu (tekst nie przyjmuje paddingu). Wiersze: Herd `mxoSsqs42`, Słoneczny `TbIlSftHK`, Kłos `VyAB_6EGk`, Pełzacze `tIHxBRA0e`.
+  → body (opis Body 2 Instrument, fakty 2 × 2, See more).
   Bez klikania i rozwijania (decyzja Piotra).
 - Kroki scrolla (absolute w panels cell, szer. 1 px, elementId + scroll target): `G5tw2uf7h` europe 0-730 · `cVWohg5tf` herd 730-1210 ·
   `VqdUDRWHT` sloneczny 1210-1690 · `wMIkFpklt` klos 1690-2170 · `GcYjlYxfj` pelzacze 2170-2560. Granica = naturalny top panelu + 250 px.

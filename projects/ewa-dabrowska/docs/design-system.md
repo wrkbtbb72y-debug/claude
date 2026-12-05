@@ -60,6 +60,7 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 | tytuły stron małe | `xWS0oOXIb` | Instrument Sans 400 | 18 | 140% | Etykieta „Projects” na Works |
 | Body 2 Instrument | `pHLTmOCkW` | Instrument Serif 400 | 18 / 16 | 140% | Podtytuł hero (biel 60%) |
 | Intro Quote | `DNPvqvyeg` | ABC Arizona Mix Condensed 300 | 34 / 30 / 24 | 120% | Intro, cytat w About |
+| Intro Quote 2 | `mVilCLhVZ` | ABC Arizona Mix Condensed 300 | 24 (≥ 1440) / 30 (810-1439) / 24 | 120% / 140% / 120% | Tytuły prac w panelach Locations na `/prace` (preset Piotra, 2026-12) |
 | Practice Title | `oiJIGsspQ` | ABC Arizona Mix Condensed 300 | 24 / 22 | 120% | Pozycje listy Practice |
 | Contact Email | `nwEhFmtSs` | Instrument Serif 400 | 56 / 36 / 30 | 1.15em | E-mail w stopce |
 | Heading 2 | `OlIghTzTc` | ABC Diatype 400 | 18 / 16 / 15 | 100% | „Get in touch” |
@@ -70,7 +71,7 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 | links | `sAkSZeyYk` | ABC Diatype 300 | 14 | 145% | Linki („Read more”, social) |
 | footer small | `VPJZTLXqN` | ABC Diatype 300 | 14 / 13 | — | Stopka |
 | Footer Serif Link | `SWavLCqEk` | Instrument Serif 400, wersaliki, odstęp 0,02em | 20 / 16 (<810) | 100% | Instagram / Facebook w dolnym pasie stopki B |
-| Footer Label | `kR_5Nins1` | ABC Diatype 400, wersaliki, odstęp 0,1em | 12 | 16px | Nagłówek „Language” w stopce B |
+| Footer Label | `kR_5Nins1` | ABC Diatype 400, wersaliki, odstęp 0,1em | 12 | 16px | Nagłówek „Language” w stopce B; też numer i miejsce w wierszu tytułu paneli Locations na `/prace` (Muted) |
 | Footer CTA | `t2HF7paQi` | ABC Diatype 400, wersaliki, odstęp 0,08em | 14 | 18px | „Back to top” w stopce B |
 | Footer Lang | `FwhSbH8Q3` | ABC Diatype 300, odstęp 0,06em | 14 | 20px | PL i „/” w stopce B (kolor: czerń 55% / 35% na warstwie) |
 | Footer Lang Active | `h5rnQvd1j` | ABC Diatype 400, odstęp 0,06em, podkreślenie 1px, odstęp 4px | 14 | 20px | Aktywny język (EN) w stopce B |
