@@ -228,7 +228,11 @@ zatrzymuje się na ekranie) →
   **Od 2026-12-05: zamiast „place (baseline pad)” (miejsce, np. „Rouen · France”) przycisk See on Map** - instancja komponentu
   `M68gw_bsx` w każdym title row: Herd `SNfrMhsbU`, Słoneczny `SrR4aksza` (**bez linku - TODO**), Kłos `Fo6kOsxFH`, Pełzacze `YU3EDvVLQ`;
   linki jak w „See more” (Herd Hge4oNXQEpN2Xp3t6, Kłos eXRniHEhnmW9D6Xd7, Pełzacze goo.gl/maps/b5okjDdMF94xfB3w5), aria-label
-  „See <praca> on the map (opens Google Maps)”. Ramki place usunięte (miejsce zostaje w faktach „Place”). Wys. title row DL bez zmian (53). Na Desktopie kreska nadal jest borderem górnym panelu. Numer i miejsce w ramkach z paddingiem dolnym 8 (Desktop) / 4 (DL) - wyrównanie do linii
+  „See <praca> on the map (opens Google Maps)”. Ramki place usunięte (miejsce zostaje w faktach „Place”). Wys. title row DL bez zmian (53).
+  **Panele DL wg wzoru Herda (2026-12-05, ustawienia Piotra):** body padding górny 20, w faktach tylko Place i Material (Year i Context
+  ukryte na DL), linia dolna title row Night 20%. **Zdjęcie pracy pod opisem** (tylko DL, na Desktopie ukryte): ramka 1fr × 160 px,
+  zdjęcie = Cover image z CMS Works (wpisane ręcznie, nie podpięte), alt z CMS: Herd `vucdWyJnj` (kadr Y 78%), Słoneczny `FI6lcNCA4`
+  (środek), Kłos `CVWLWKDDF` (Y 82%), Pełzacze `NTNq4fKis` (środek). Treść panelu mieści się w 400 px (See more ok. 360 px). Na Desktopie kreska nadal jest borderem górnym panelu. Numer i miejsce w ramkach z paddingiem dolnym 8 (Desktop) / 4 (DL) - wyrównanie do linii
   bazowej tytułu (tekst nie przyjmuje paddingu). Wiersze: Herd `mxoSsqs42`, Słoneczny `TbIlSftHK`, Kłos `VyAB_6EGk`, Pełzacze `tIHxBRA0e`.
   → body (opis Body 2 Instrument, fakty 2 × 2, See more).
   **Opis = jedno krótkie zdanie, wpisane ręcznie (nie z CMS), od 2026-12-05** - teksty: Herd `wMZoH0dEM`, Słoneczny `gh1KpZgYe`,
