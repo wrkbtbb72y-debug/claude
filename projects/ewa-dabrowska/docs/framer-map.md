@@ -157,11 +157,7 @@ starą; **stara `zkj25_yK3` jest ukryta na obu breakpointach** (kopia zapasowa, 
   mapy zaczyna się zawsze 74 px pod górą nagłówka. **Po prawej panels cell `tqTgTFNJP`** (wys. 1834): tory paneli absolute,
   topy **74/474/874/1274** (kreska Herda startuje 74 px niżej niż nagłówek), panele Herd `jfuYlBznC` / Słoneczny `Qe0COnD_9` /
   Kłos `olpF8bsDy` / Pełzacze `bzvj3WE7p` - sticky **209/257/305/353** (nachodzą, zakładka 48 px); wys. torów 1616/1264/912/560.
-  Nagłówek i Herd stają w tej samej chwili, kreska Herda równo z górną krawędzią obrazka (209 = 135 + 74).
-  **Dogonienie (override `withLocationsCatchUp`, plik kodu `LocationsCatchUp.tsx`, na panels cell `tqTgTFNJP`):** prawa kolumna
-  jest przesunięta o **100 px w dół** i na ostatnich **400 px scrolla** przed przyklejeniem nagłówka podjeżdża do 0 (jedzie
-  szybciej niż lewa), więc kreska Herda spotyka górę obrazka dokładnie w chwili zatrzymania napisu. Stałe w pliku: OFFSET 100,
-  RANGE 400, STICKY_TOP 135 (musi = sticky top lewej kolumny). Działa tylko w Preview / na stronie, canvas pokazuje stan bez przesunięcia. Kroki `AOVndfGRj` 0-324 · `r2Rjn2W_P` 324-724 · `C3r41AmYO` 724-1124 · `ouBRa_Xx2` 1124-1524 · `qlUifjf2U` 1524-1834.
+  Nagłówek i Herd stają w tej samej chwili, kreska Herda równo z górną krawędzią obrazka (209 = 135 + 74). Kroki `AOVndfGRj` 0-324 · `r2Rjn2W_P` 324-724 · `C3r41AmYO` 724-1124 · `ouBRa_Xx2` 1124-1524 · `qlUifjf2U` 1524-1834.
 - Wzory (G = wys. nagłówka ok. 46 + 28 + 544 = 618; linia odklejenia B = 753): sticky lewej kolumny T = B − G = 135;
   D = 46 + 28 = 74 (przesunięcie paneli); top toru i = D + 400·i, sticky panelu i = T + D + 48·i; wys. komórek H = 1216 + G;
   tor panelu i = H − top − (B − (sticky + 400)); krok o = 250 + (209 − T); tor paska = 219 + H − (B − 59).
