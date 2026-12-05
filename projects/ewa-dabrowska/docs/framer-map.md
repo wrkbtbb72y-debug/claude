@@ -196,6 +196,8 @@ zatrzymuje się na ekranie) →
   wersaliki, Muted, np. „Rouen · France”). Numer i miejsce w ramkach z paddingiem dolnym 8 (Desktop) / 4 (DL) - wyrównanie do linii
   bazowej tytułu (tekst nie przyjmuje paddingu). Wiersze: Herd `mxoSsqs42`, Słoneczny `TbIlSftHK`, Kłos `VyAB_6EGk`, Pełzacze `tIHxBRA0e`.
   → body (opis Body 2 Instrument, fakty 2 × 2, See more).
+  **Opis = jedno krótkie zdanie, wpisane ręcznie (nie z CMS), od 2026-12-05** - teksty: Herd `wMZoH0dEM`, Słoneczny `gh1KpZgYe`,
+  Kłos `g3O1f9_le`, Pełzacze `FDrwmyJ4O` (DL: prefiks `VtETNlscV`). Dawne długie opisy - w decisions.md (2026-12-05).
   Bez klikania i rozwijania (decyzja Piotra).
 - Kroki scrolla (absolute w panels cell, szer. 1 px, elementId + scroll target): `G5tw2uf7h` europe 0-730 · `cVWohg5tf` herd 730-1210 ·
   `VqdUDRWHT` sloneczny 1210-1690 · `wMIkFpklt` klos 1690-2170 · `GcYjlYxfj` pelzacze 2170-2560. Granica = naturalny top panelu + 250 px.
