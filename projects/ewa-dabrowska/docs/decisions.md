@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations: na końcu cała sekcja odjeżdża w górę równo - ✅
+- Piotr: po ostatnim panelu cała sekcja ma iść w górę równo (wcześniej pasek, napis, mapa i panele odklejały się w różnych chwilach).
+- Sticky odkleja się, gdy koniec rodzica dojdzie do dołu elementu - więc każdy element dostał własny tor zakończony tak, by
+  wszystkie doły wypadały na wspólnej linii 753 px. Natywnie, bez efektów scrolla.
+
 ### 2026-12-05 · Locations: stały odstęp 40 px między napisem a Herdem - ✅
 - Piotr: gdy Herd dojedzie na 40 px do „Discover the art on site”, odstęp ma się już nie zmieniać.
 - Przyczyna: na DL gap paneli zmieniony na 0, a przyklejanie liczone dla 40 - napis stawał za wcześnie. Teraz padding dolny intro
