@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations: pasek postępu pod mapą zamiast linku do Google Maps - ✅
+- Piotr: zamiast „Open all locations in Google Maps ↗” pasek postępu jak w komponencie Sticky Scroll (ShowcaseProgress).
+- 4 odcinki = 4 prace (intro „Across Europe” to pusty pasek), wypełnienie liczone od kroków scrolla, więc pasek i mapa zmieniają się razem.
+- Uwaga: na Desktop Large Piotr przebudował sekcję ręcznie (nagłówek „Discover the art on site”, mapa po prawej, intro ukryte).
+  Kroki scrolla są tam nadal liczone z panelem intro, więc mapa i pasek mogą przełączać się o jeden panel później - do sprawdzenia w Preview.
+
 ### 2026-12-04 · Locations v2: panele wjeżdżające na siebie zamiast rozwijanych rzędów - ✅
 - Piotr: przełączanie rzędów scrollem było nieintuicyjne (scroll nic nie przesuwał, a coś się nagle rozwijało). Zasada: tekst
   przesuwa się ze scrollem 1:1, mapa zmienia się jako skutek.
