@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations: „See the work” widoczny, ale nieaktywny - ✅
+- Prośba Piotra („pokaż przycisk, ale niech nie działa”): w każdym panelu oba przyciski. „See the work” bez linku (zwykły element,
+  nie link) i z aria-disabled, do czasu podstron prac. Wygląd hover zostaje (jest w komponencie). Zmienia wcześniejszą decyzję o ukryciu.
+
 ### 2026-12-05 · Locations: nowy układ treści paneli (tytuł → miejsce → opis → przyciski) - ✅
 - Prośba Piotra: w nagłówku sam tytuł, pod nim krótki opis, miejsce i dwa przyciski. Pokazane warianty na obrazkach; Piotr wybrał
   swój szkic dopracowany pod odstępy, **bez kreski** między opisem a przyciskami.

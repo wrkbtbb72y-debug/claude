@@ -67,8 +67,8 @@
 - [ ] **Locations:** sprawdzić w Preview wjeżdżanie paneli, zakładki 48 px i moment zmiany mapy (kroki scrolla).
 - [ ] **Locations:** zaakceptować copy panelu „Across Europe” (propozycja).
 - [ ] **Locations:** Słoneczny Stwór - opis, Context, Material, link See more; Kłos - opis, rok, Context, Material (od artystki).
-- [ ] **Locations - przyciski (2026-12-05):** „See the work” jest ukryty we wszystkich panelach - pokazać i podpiąć, gdy powstaną
-      podstrony prac. Słoneczny Stwór: brak przycisku „Open in Maps” (ramka actions `u3f5cY9CU` ukryta) - czeka na potwierdzony link mapy.
+- [ ] **Locations - przyciski (2026-12-05):** „See the work” jest widoczny, ale bez linku (nic nie robi) - podpiąć, gdy powstaną
+      podstrony prac, i zdjąć aria-disabled. Słoneczny Stwór: przycisk „Open in Maps” `D8gjC9XXP` ukryty - czeka na potwierdzony link mapy.
 
 - [ ] **Strona 404 - do akceptacji artystki (2026-12-01).** Podpisy są w CMS Works (pola „Title (EN)”,
       „Short text”). Proponowane tytuły EN: Sun Creature (Słoneczny Stwór), Rain Dance (Taniec deszczu),

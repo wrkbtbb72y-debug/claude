@@ -239,11 +239,11 @@ zatrzymuje się na ekranie) →
   **NOWY UKŁAD PANELI (2026-12-05, najpóźniej - ma pierwszeństwo przed opisem wyżej; oba breakpointy):** title row = sam tytuł
   (numery `index (baseline pad)` i See on Map ukryte) → body (padding górny 24, gap 32) = **place + description** (stack, gap 12:
   wiersz **place** = pinezka SVG 10×13 + Caption Muted, potem opis presetem Location Description `wBoR1y4qZ`, maks. 520) →
-  **actions** (stack poziomy, gap 12) = instancje **Panel button** `B9bIeqbcp`: „See the work” (Primary, **ukryty** do czasu podstron
-  prac) + „Open in Maps” (Secondary, link do Google Maps, aria-label „Open <praca> in Google Maps (opens in a new tab)”).
+  **actions** (stack poziomy, gap 12) = instancje **Panel button** `B9bIeqbcp`: „See the work” (Primary; od 2026-12-05 wieczorem **widoczny, ale bez
+  linku** - nic nie robi, aria-disabled; link po powstaniu podstron prac) + „Open in Maps” (Secondary, link do Google Maps, aria-label „Open <praca> in Google Maps (opens in a new tab)”).
   Fakty i stare „See more” ukryte na obu breakpointach (zostają jako zapas). ID: Herd place+desc `tk7EylrgV`, place `MXbdi5xLS`,
-  actions `juz6rifD1`, przyciski `okJ4OzP65` / `wQmPWxpxR`; Słoneczny `heHctcEVY` / `mATFgU8kC` / actions `u3f5cY9CU` (**ukryte -
-  brak linku mapy, TODO**) / `lKP8do0vT` / `D8gjC9XXP` (bez linku); Kłos `ll_xbFwbI` / `BdwaKia0I` / `HVYpeVuA0` / `M2b3bUkma` /
+  actions `juz6rifD1`, przyciski `okJ4OzP65` / `wQmPWxpxR`; Słoneczny `heHctcEVY` / `mATFgU8kC` / actions `u3f5cY9CU` / `lKP8do0vT` /
+  `D8gjC9XXP` (Open in Maps **ukryty - brak linku mapy, TODO**); Kłos `ll_xbFwbI` / `BdwaKia0I` / `HVYpeVuA0` / `M2b3bUkma` /
   `NnTi590X8`; Pełzacze `G2mniO1k3` / `Afljh2j3E` / `GCnW7HdyR` / `F6DM6O2Id` / `pRN9rUeh6`. Treść zajmuje ok. 250 px z 400.
   Title row DL nadal 53 px (zakładka 52 bez zmian). Miejsce w wierszu place to osobny tekst (skopiowany z faktu Place).
 - Kroki scrolla (absolute w panels cell, szer. 1 px, elementId + scroll target): `G5tw2uf7h` europe 0-730 · `cVWohg5tf` herd 730-1210 ·
