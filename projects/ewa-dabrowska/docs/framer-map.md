@@ -150,7 +150,8 @@ Zmiana gapu na danym breakpoincie = przeliczyć: padding i top intro, kroki (Her
 **Pokrętła (co zmieniać, żeby nie zepsuć scrolla):**
 - Odstęp napis ↔ Herd w chwili pchania i po zatrzymaniu = **padding dolny ramki intro** + 40 (gap kolumny). Zmieniaj tylko padding -
   wysokość ramki zostaje 220, więc Herd, kroki scrolla i mapa się nie przesuwają. Uwaga: padding + wys. napisu musi być < 220.
-- Gdzie napis stoi przed pchaniem = **sticky top napisu** (249). Też niezależne od reszty.
+- Gdzie napis stoi przed pchaniem = **sticky top napisu** = **219** (= 59 pasek + 160 gap scope, czyli jego naturalne miejsce).
+  Większa wartość niż naturalne miejsce = napis zjeżdża w dół na starcie (zgłoszone 2026-12-05). Po zmianie gapu scope lub paska przeliczyć.
 - Jak długo napis stoi, zanim przyjedzie Herd = **wysokość ramki intro** (220). Ta zmiana WYMAGA przeliczenia: sticky top ramki =
   209 − 40 − wysokość, kroki scrolla (+ różnica) i map cell (+ różnica).
 Copy usuniętego intro (do ewentualnego użycia): „Ewa Dąbrowska’s land art lives outside the gallery – in forests, on mountain slopes and in
