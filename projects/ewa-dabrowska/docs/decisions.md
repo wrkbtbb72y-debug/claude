@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-05 · Locations v2: kreski w title row jako ramki z wypełnieniem (DL) - ✅
+- Prośba Piotra: kreski nad i pod wierszem tytułu w każdym panelu zamiast bordera mają być ramkami 1 px z wypełnieniem
+  (ten sam kolor Night 35%). Wygląd bez zmian. Dotyczy Desktop Large - tylko tam title row miał border; na Desktopie kreska
+  jest borderem panelu (do zmiany, jeśli Piotr zechce).
+
 ### 2026-12-05 · Locations v2: prawa kolumna startuje 250 px niżej (zamiast 100) - ✅
 - Doprecyzowanie Piotra (screen ze strzałką nad Herdem): tylko prawa sekcja niżej, wyraźniej - opóźnienie 150 → **250 px**
   (+150 względem stanu sprzed zmian). Topy torów 324/…, komórki 2084, kroki +100, tor paska 1609. Lewa kolumna bez zmian.
