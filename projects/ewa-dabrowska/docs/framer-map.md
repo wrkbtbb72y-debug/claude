@@ -215,7 +215,11 @@ zatrzymuje się na ekranie) →
   Krok **48 px** = widoczna „zakładka” poprzedniego panelu: tylko kreska + tytuł (miejsce jest pod tytułem, już schowane).
   Panel pracy (od 2026-12-05): **title row** (stack poziomy, space-between, wyrównanie do dołu) = lewa grupa [numer „01-04”
   (Footer Label `kR_5Nins1`, Muted, aria-hidden) + tytuł (**Intro Quote 2** `mVilCLhVZ`, Night, h3)] · po prawej miejsce (Footer Label,
-  wersaliki, Muted, np. „Rouen · France”). Numer i miejsce w ramkach z paddingiem dolnym 8 (Desktop) / 4 (DL) - wyrównanie do linii
+  wersaliki, Muted, np. „Rouen · France”).
+  **Kreski title row na DL (2026-12-05):** zamiast borderu góra/dół - dwie ramki **line top** / **line bottom** (absolute, piny L/R,
+  top 0 / bottom 0, wys. 1 px, wypełnienie rgba(27,27,27,0.35), pointer-events none), na Desktopie ukryte. ID (primary): Herd
+  `Bggr33x2F`/`UE9gw_0qR`, Słoneczny `p6RJnVgBb`/`BObMEyk4T`, Kłos `RGTggXRgi`/`WlO1L9SuV`, Pełzacze `guk1G7K_d`/`Ann0z03Ba`
+  (na DL z prefiksem `VtETNlscV`). Title row na DL ma padding 12/0/12/0. Na Desktopie kreska nadal jest borderem górnym panelu. Numer i miejsce w ramkach z paddingiem dolnym 8 (Desktop) / 4 (DL) - wyrównanie do linii
   bazowej tytułu (tekst nie przyjmuje paddingu). Wiersze: Herd `mxoSsqs42`, Słoneczny `TbIlSftHK`, Kłos `VyAB_6EGk`, Pełzacze `tIHxBRA0e`.
   → body (opis Body 2 Instrument, fakty 2 × 2, See more).
   **Opis = jedno krótkie zdanie, wpisane ręcznie (nie z CMS), od 2026-12-05** - teksty: Herd `wMZoH0dEM`, Słoneczny `gh1KpZgYe`,
