@@ -150,6 +150,13 @@ padding-bottom intro = 40 − gap, sticky top intro = 209 − gap − 220. **Des
 map cell 2180. **DL:** gap **0** (zmiana Piotra) → padding 40, top −11, kroki 0-470-870-1270-1670-1980, map cell 1980.
 Zmiana gapu na danym breakpoincie = przeliczyć: padding i top intro, kroki (Herd = 220 + gap + 250, dalej co 400 + gap), map cell
 (220 + 4 × 400 + 5 × gap + 160).
+**ZATRZYMANIE 80 PX NIŻEJ (2026-12-06, najnowsze - ma pierwszeństwo przed liczbami niżej):** sticky lewej kolumny `kkhTRTX4e`
+**215** (było 135), więc linia odklejenia B = **833** (było 753). Sticky paneli Desktop **289/337/385/433**, DL **289/345/401/457**.
+Tor paska view-switch-bar `BcCcFn556` Desktop **1529**, DL **1505** (−80). Komórki i tory paneli bez zmian. Wszystkie kroki
+(pasek postępu i mapa) przesunięte o −80: pasek Desktop europe −815 · herd −215 · sł 387 · kł 739 · pe 1091 (wys. bez zmian);
+DL −815 · −215 · 379 · 723 · 1067; mapa Desktop −215 · 211 · 563 · 915, DL −215 · 207 · 551 · 895.
+⚠ Dół mapy z paskiem postępu wypada teraz na 833 px od góry ekranu, dół Pełzaczy na 833 (Desktop) / 857 (DL) - na niższych ekranach
+pasek postępu jest pod krawędzią. Zmiana T o x = +x do sticky wszystkich paneli i B, −x do toru view-switch-bar i topów wszystkich kroków.
 **WERSJA 2 SEKCJI LOCATIONS (2026-12-05, wieczór - OBECNIE WIDOCZNA):** kopia `uUDtekXyR` („locations v2”, #locations) stoi pod
 starą; **stara `zkj25_yK3` jest ukryta na obu breakpointach** (kopia zapasowa, opisy niżej dotyczą jej; jej kotwice przemianowane na
 `locations-old` i `old-loc-step-*`). Przywrócenie v1: pokazać `zkj25_yK3`, ukryć `uUDtekXyR` i oddać kotwice.

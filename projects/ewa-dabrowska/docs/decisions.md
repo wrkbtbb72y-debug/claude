@@ -1438,3 +1438,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Decyzja: pasek w szablonie ukryty, nowa instancja na stronie `/prace` (jak na Home: obok treści, z-index 9), z własnymi
   znacznikami na górze i dole works-main. Szczegóły i ID w `framer-map.md`.
 - Powód: prośba Piotra („brakuje footer-bar-fixed w stopce, z zachowaniem jak na stronie głównej”).
+
+## 2026-12-06 - Locations v2: sekcja zatrzymuje się 80 px niżej - ✅
+
+- Decyzja: nagłówek „Discover the art on site” z mapą staje 215 px od góry ekranu (było 135); panele, pasek view-switch-bar,
+  kroki paska postępu i mapy przesunięte zgodnie (liczby w `framer-map.md`).
+- Uwaga: dół mapy z paskiem postępu jest teraz 833 px od góry ekranu - na ekranach niższych niż ok. 840 px pasek jest niewidoczny.
+- Powód: prośba Piotra.
