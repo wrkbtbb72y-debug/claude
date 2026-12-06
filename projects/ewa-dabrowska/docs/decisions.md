@@ -1398,3 +1398,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   co 56 px (kreska na kresce), komórki skrócone do 2060 px, tory i kroki paska postępu przeliczone, żeby pasek i mapa nadal
   przełączały się w chwili dokowania. Liczby w `framer-map.md`. Desktop (< 1440) bez zmian.
 - Do sprawdzenia w Preview.
+
+## 2026-12-06 - Locations v2: opis prac groteskiem zamiast szeryfu - ✅
+
+- Decyzja: preset **Location Description** `wBoR1y4qZ` zmieniony z Instrument Serif 22/28 na **ABC Diatype 400, 16/24**
+  (odstęp liter 0). Szeryf zostaje tylko w tytułach paneli, więc opis nie konkuruje z tytułem.
+- Na Desktop Large opisy miały preset „Body 2 Instrument” `pHLTmOCkW` (ustawiony ręcznie przez Piotra) - przełączone na
+  Location Description; skrócone teksty Piotra na DL bez zmian. Sam preset Body 2 Instrument nie ruszany.
+- Powód: uwaga Piotra („opis prac chyba nie powinien być szeryfowy”).
