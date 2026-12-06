@@ -89,9 +89,13 @@ stoi tuż pod paskiem przełącznika.
 **gallery-tab (active)** `dF3USK9XW` (padding dolny 6 px) → „Gallery” `aquSvwxTG` + **active-underline** `leMVWhn0t`
 (SVG, absolute, piny lewo/prawo/dół 0, wys. 6 px - ten sam ręczny kształt co Read More Underline, kreska Night 1 px) ·
 „/” `eZHrZjQwj` · „List” `BvaIEMU6H`] + [**bar-line** `CYo_7I1Th` (jak `bar-line` na Home: 3 px, Night, maska SVG, opacity 36%,
-szerokość 100%)] → works-columns. Kreska znika od prawej do lewej przy starcie scrolla: Scroll Transform „onScrollTarget”,
-start strony scale 1 → gdy **intro** `Ygbxur3Y3` (elementId `works-intro`) dojdzie do góry ekranu scale 0; punkt
-odniesienia transformacji: lewa krawędź (0% / 50%). Docelowo przełącznik ma zmieniać widok Gallery ↔ List (lista prac jedna pod drugą).
+szerokość 100%)] → works-columns. ~~Kreska znikała przy scrollu przez Scroll Transform „onScrollTarget” (do 2026-12-06).~~
+**Od 2026-12-06 znikanie jest czasowe, nie zależy od postępu scrolla:** bar-line to instancja `kdzHMEysa` (opacity 36%, szer. 100%) komponentu
+**bar-line (switch)** `Yn0CURDxK` - warianty **Visible** `An3_Oc9g0` / **Hidden** `qoRKgkUG7` (warstwa **stroke** `bQoWJFRhU`: 3 px, Night,
+maska SVG, punkt odniesienia lewa krawędź; w Hidden scale 0, czyli zwija się od prawej do lewej), przejście tween **0,6 s**, ease
+[0.22, 1, 0.36, 1]. Na instancji Scroll Variant (onScrollTarget, próg 0, replay): znacznik **switch-line-show** `a0ur82k9g` (1 px,
+góra works-main) → Visible; znacznik **switch-line-hide** `HSDbncbhk` (1 px, 4 px pod dolną krawędzią pierwszego ekranu - w ramce
+`dlXeQwZRu` absolute, wys. 100vh, w works-main) → Hidden. Kreska zaczyna się chować po kilku px scrolla i wraca na samej górze. Docelowo przełącznik ma zmieniać widok Gallery ↔ List (lista prac jedna pod drugą).
 ⚠ Na Desktop Large po wstawieniu view-switch-bar trafił na koniec rodzica - przesunięty ręcznie (`tree.move` repliki) na górę.
 
 works-main → Content `kDTP4qNSL` → **intro** `Ygbxur3Y3` (etykieta „Projects” `Vebjbm86F`, preset „tytuły stron małe”; zdanie
