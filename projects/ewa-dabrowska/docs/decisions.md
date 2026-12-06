@@ -1520,3 +1520,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** usunięte ręcznie wpisane rozmiary (28 px) na Phone w cytacie About (`quote-text`) i w tekście intro („A multidisciplinary art…”, `Main text · difference`). Oba biorą teraz rozmiar z presetu Intro Quote (Phone 24 px). W projekcie nie ma już żadnego nadpisania rozmiaru na tekście z presetem.
 - Zostały celowe nadpisania koloru (stopka na jasnym tle, „My Journey”, „Practice”) i 9 warstw bez presetu (01-04, Menu / Contact / Legal, „Form follows words”, „View selected works”) - do decyzji Piotra.
 - **Powód:** prośba użytkownika - style mają działać na wszystkich breakpointach.
+
+## 2026-12-06 - Heavy Professionals: Heading 3 → Heading 2, Heading 4 → Heading 3
+
+- **Decyzja:** preset „Heading 3” (`XuT79LtD0`, Diatype 14 wersaliki: „Explore projects”, „My Journey”, „Back to top”) ma teraz tag **h2** i nazwę **Heading 2**. Preset „Heading 4” (`DjDtRUwix`, Diatype 12 wersaliki: „Practice”, „get in touch”, „Language”) ma tag **h3** i nazwę **Heading 3**. Warstwy tekstu dostały te same tagi na wszystkich breakpointach (18 warstw). Wygląd bez zmian.
+- Hierarchia nagłówków na Home: h1 → h2 → h3, bez przeskoku poziomu.
+- **Powód:** prośba użytkownika.
