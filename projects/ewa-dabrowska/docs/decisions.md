@@ -1465,3 +1465,17 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Decyzja: do Layout Template **Strona ze stopką** `S7IqzysRp` dodana instancja komponentu navi-top `ivAe2vpXt` (pierwsza warstwa breakpointu Desktop `s0jbmt45R`, absolute top/left/right 0, z-index 10). Ustawienia skopiowane 1:1 z paska, który leżał na `/prace` (`Cxpmcf8o_`: ciemne kolory Night / Night / Paper, padding 18 56, Line opacity 0,1, appear In View jak na Home). Pasek na stronie `/prace` usunięty, żeby nie było dwóch.
 - Powód: wymaganie KLIKA nr 11 (top-bar i footer w Layout Template) i jeden pasek dla kolejnych podstron.
 - Uwaga: szablon ma tylko breakpoint Desktop i ustawienia dla jasnych stron. Strona z ciemnym tłem albo Tablet / Phone będzie wymagać zmiennych szablonu lub breakpointów.
+
+## 2026-12-06 - Kopia strony Home w nowym projekcie Framer „Heavy Professionals”
+- Decyzja: strona Home (Desktop / Tablet / Phone) odbudowana 1:1 w osobnym projekcie Framer
+  https://framer.com/projects/Heavy-Professionals--1pgu05VffCG4txkvvbcD-HjCEN (strona Home `augiA20Il`;
+  breakpointy Desktop `WQLkyLRf1`, Tablet `pQ60RKsXo`, Phone `lMfzssFrB`). Projekt źródłowy bez zmian.
+- Przeniesione: 11 tokenów kolorów i 18 presetów tekstu (z progami breakpointów), wszystkie węzły z efektami
+  (appear, scroll transform, scroll variant), kotwice, alt-teksty, zdjęcia, custom code (overscroll), tytuł i opis SEO.
+  Komponenty navi-top, Footer Bar, Intro Subtext i Read More Underline są **lokalnymi kopiami** (nie linkami do projektu
+  źródłowego), Lenis i Video jako moduły zewnętrzne.
+- Framer nie ma kopiowania stron między projektami - kopia zrobiona skryptem (serializacja źródła + odbudowa węzeł po węźle),
+  więc ID węzłów w nowym projekcie są inne niż w `framer-map.md`.
+- Znane różnice do sprawdzenia w Preview: pasek „Explore projects” na canvasie nowego projektu jest czarny (w źródle biały,
+  choć żaden atrybut nie ma białego tła); na Phone cytat i „A multidisciplinary art…” mają 24 px z presetu zamiast 28 px
+  (Framer nie pozwala nadpisać rozmiaru przy presecie).
