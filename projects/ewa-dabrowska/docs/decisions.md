@@ -1389,5 +1389,5 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   próg przełączania mapy 0 zamiast 0,5. Liczby w `framer-map.md` („PASEK POSTĘPU = PANELE”).
 - Wcześniej: pierwsze ok. 260 px pasek był pusty, każdy odcinek spóźniał się o 60-110 px, a odcinek Pełzaczy zapełniał się dopiero po zniknięciu sekcji.
 - Odrzucone: wariant B (dłuższy postój Pełzaczy o 188 px, żeby ostatni odcinek był dłuższy).
-- Do sprawdzenia w Preview (canvas nie pokazuje sticky).
+- Sprawdzone przez Piotra w Preview (2026-12-06): działa, mapa zmienia się razem z paskiem.
 - Powód: prośba Piotra („pierwszy pasek powinien się zapełniać od samego początku, muszą korespondować z sekcjami”).
