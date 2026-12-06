@@ -1495,3 +1495,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** w projekcie „Heavy Professionals” komponent navi-top (`kXt1_NbzS`) ma jeden wariant „default” (`UM2pca82o`): tylko logo Ewa Dąbrowska i ikona hamburgera (zamknięta, bez akcji po kliknięciu).
 - **Usunięte:** wariant menu-closed, panel menu (work, nav-primary-button), przełącznik EN/PL, przycisk Go Back, warstwa 100vh, cienka linia pod paskiem, luźne szkice w komponencie, nieużywane zmienne (zostały: Navi-main-padding, Bar color, Menu color) oraz moduły work i nav-primary-button z Assets.
 - **Powód:** prośba użytkownika - na razie bez rozwijanego menu.
+
+## 2026-12-06 - Heavy Professionals: poprawki dołu hero i paska „Explore projects”
+
+- **Decyzja:** pasek „Explore projects” (`ZdUJ_Njfj`) dostał jawne tło `Paper` (w źródle nie ma tła, a mimo to na canvasie jest biały). Ikony w dole hero (strzałka w kółku, Facebook, Instagram) mają z powrotem kolor biały i grubość linii 1.5, a ikona Copy grubość 1.5, jak w źródle.
+- **Powód:** przy kopiowaniu ikony straciły ustawienia (były czarne, grubość 2), a pasek był czarny. Wcześniej opisana różnica „czarny pasek” jest tym samym zamknięta.
