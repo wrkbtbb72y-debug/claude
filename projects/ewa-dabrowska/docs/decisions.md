@@ -1533,3 +1533,14 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Przyczyna:** Back 6 i jego efekt Scroll Transform są w obu projektach identyczne. Różnił się trigger **„Trigger · photos exit”** (`v2ApLIm7d`, `depth-exit-range`): w oryginale (`hQgWpsbXb`) ma pin środkowy w procentach (API go nie pokazuje), więc zawsze leży tuż za końcem runwaya (330vh). Skrypt kopiujący wpisał `top: 2640px` (pomiar przy oknie 800 px). Przy wyższym oknie faza „exit” zaczynała się za wcześnie i nachodziła na fazę „pinned”, a w niej tylne zdjęcia jadą w dół (y z -1791 do -1296 px) - widać to na Back 6, bo jest wtedy jedynym widocznym.
 - **Decyzja:** w kopii trigger dostał `centerAnchorY: 115.15%` (bez top/bottom) - przy 800 px wygląda tak samo, a przy innej wysokości okna skaluje się jak w oryginale. Back 6 bez zmian. Projekt źródłowy nietknięty.
 - **Do sprawdzenia:** inne warstwy, które w oryginale nie mają pinu góra/dół (np. Back 5, Front 1, trigger „photos entry”), w kopii mają stałe px - przy oknie innym niż 800 px mogą lekko odbiegać od oryginału.
+
+## 2026-12-06 - `/prace`: działający przełącznik Gallery / List (wzór: Jacky Winter Gallery, widok listy) - 🟡 do sprawdzenia w Preview
+
+- **Decyzja:** przełączanie natywnie, bez kodu: zmienna strony **View** (parametr adresu `view`) + akcja Set Variable na zakładkach
+  + widoczność warstw z warunku. Jedna strona, więc intro, pasek i mapa zostają wspólne; lista ma własny adres `/prace?view=list`.
+- **Wiersz (wybór Piotra: „bogaty wiersz”):** miniatura 3:2 z lewej, tytuł Instrument Serif 28, pod nim miejsce · rok, z prawej kategoria
+  praktyki, status „Can visit” i kwadrat ze strzałką ↗ (jak u Jacky Winter). Kolejność jak w galerii (ręczna z CMS).
+- Odstępstwa od wzoru zgodne z marką: kreski w kolorze Line zamiast czarnych, status w prostokątnej ramce zamiast zaokrąglonej
+  szarej pigułki (bez zaokrągleń), strzałka w ramce 1 px zamiast szarego tła.
+- Status ukryty: pole Can visit jest puste we wszystkich pracach, a Framer pokazywał wtedy „On view” - nie pokazujemy niepewnych danych.
+- Strzałka na razie bez linku (wybór Piotra) - prace nie mają jeszcze podstron.

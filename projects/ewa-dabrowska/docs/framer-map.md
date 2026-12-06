@@ -67,7 +67,20 @@ Desktop Large 260/60/160 px, gap 40, Paper, z-index 5), bo przy szablonie breakp
 breakpointach. Sekcje **featured-tiles** `SjTZdp40g` (kafelki „Latest project” i „Projects map”) oraz **works-grid**
 `Wh3PMAP_y` zostały **usunięte** (prośba Piotra) - opis niżej jest historyczny. Pole CMS Works offset nie jest już nigdzie używane.
 
-**Przełącznik widoku (2026-11-30, na razie bez funkcji):** Content → ramka `US1iUm93C` (gap 10 / Desktop Large 40) →
+**Widok List (2026-12-06, działa):** zmienna strony **View** `gZoeqLUl3` (string, start „gallery”, parametr adresu `view` - więc
+`/prace?view=list` otwiera od razu listę). Klik w **gallery-tab** `dF3USK9XW` / **list-tab** `ykRHnUXyJ` (nowa ramka wokół „List”
+`BvaIEMU6H`, z własną kreską **active-underline** `I9C2xjhTd`) = akcja Set Variable (View = gallery / list). Kreski i widoki mają
+`visible` z warunku View = list (galeria: zaprzeczenie). **works-columns (parallax)** `AxDnxynVv` (+ replika DL) widoczne w Gallery;
+**works-list** `s3ZAx8Q9h` (lista CMS Works, htmlTag ul, filtr Show on Works = On, kolejność ręczna jak w CMS, padding dolny 240,
+ten sam Appear co kolumny) widoczna w List. Wiersz **work-row** `K3gjPpJap` (poziomy, gap 24, padding 20/0/48/0, kreska górna 1 px Line)
+= thumb `N37sQ8Fvw` (212 × 141, Cover image) + info `PIGuaeYhs` [Title `wy4Oxw7w9` (preset Works List Title, h3) + meta `k5Yrv0UdL`:
+Location `Iadhed_SN` · `JcFWBkwJr` · Year `jycpjfhru` (Caption, ukryte gdy puste)] + side `FQonh0puf` [Category `pv_NEIquR`
+(Caption, nazwa opcji) + **status** `AtjQe7jTl` (ramka 1 px Line, preset Works List Tag, tekst z pola Can visit: On view /
+No longer exists / Private location) - **ukryty**, bo pole jest puste we wszystkich pracach + **arrow** `UST2pXncf` (34 × 34, ramka 1 px,
+SVG ↗, na razie bez linku - ozdoba)].
+⚠ Puste pole opcji (Can visit) Framer czyta jak pierwszą opcję („Yes, on view”) - status włączyć dopiero po uzupełnieniu pola w każdej pracy.
+
+**Przełącznik widoku (2026-11-30; od 2026-12-06 działa - opis wyżej):** Content → ramka `US1iUm93C` (gap 10 / Desktop Large 40) →
 **view-switch-bar** `judKNvuP2` (stack pionowy, gap 12) = [**switch** `V28VRzDSy` (dodany przez Piotra; wyrównanie do góry):
 **gallery-tab (active)** `dF3USK9XW` (padding dolny 6 px) → „Gallery” `aquSvwxTG` + **active-underline** `leMVWhn0t`
 (SVG, absolute, piny lewo/prawo/dół 0, wys. 6 px - ten sam ręczny kształt co Read More Underline, kreska Night 1 px) ·

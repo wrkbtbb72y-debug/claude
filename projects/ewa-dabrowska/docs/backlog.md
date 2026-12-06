@@ -61,6 +61,10 @@
 
 ## P1 — fundamenty pod rozbudowę
 
+- [ ] **Widok List na `/prace` (2026-12-06):** uzupełnić w CMS pole **Can visit** we wszystkich pracach i wtedy włączyć
+      status w wierszu (`AtjQe7jTl`, teraz ukryty). Strzałka ↗ w wierszu (`UST2pXncf`) jest na razie ozdobą - podpiąć link,
+      gdy powstaną podstrony prac. Sprawdzić przełączanie Gallery / List w Preview.
+
 - [ ] **Locations (/prace):** grafiki lokalizacji dla ~~Słonecznego Stwora~~, ~~Kłosa~~ (✅ 2026-12-05) i Pełzaczy (teraz placeholder Herd) - podmienić fill
   warstw „map image (zoomed)” w komponencie locations-map.
 - [x] ~~**Locations:** link „Open all locations in Google Maps”~~ - zastąpiony paskiem postępu (2026-12-05). Mapa My Maps (`content/mapa-prac.kml`) może wrócić gdzie indziej, np. w Exhibitions.
