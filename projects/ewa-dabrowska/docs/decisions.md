@@ -1526,3 +1526,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** preset „Heading 3” (`XuT79LtD0`, Diatype 14 wersaliki: „Explore projects”, „My Journey”, „Back to top”) ma teraz tag **h2** i nazwę **Heading 2**. Preset „Heading 4” (`DjDtRUwix`, Diatype 12 wersaliki: „Practice”, „get in touch”, „Language”) ma tag **h3** i nazwę **Heading 3**. Warstwy tekstu dostały te same tagi na wszystkich breakpointach (18 warstw). Wygląd bez zmian.
 - Hierarchia nagłówków na Home: h1 → h2 → h3, bez przeskoku poziomu.
 - **Powód:** prośba użytkownika.
+
+## 2026-12-06 - Heavy Professionals: Back 6 „zjeżdżał w dół” przy scrollu - trigger „photos exit” na pinie procentowym
+
+- **Problem:** w kopii mały obrazek Back 6 (Duch sowy) w Pinned stage przy scrollu zostawał w tyle i zjeżdżał w dół względem tekstu; w oryginale nie.
+- **Przyczyna:** Back 6 i jego efekt Scroll Transform są w obu projektach identyczne. Różnił się trigger **„Trigger · photos exit”** (`v2ApLIm7d`, `depth-exit-range`): w oryginale (`hQgWpsbXb`) ma pin środkowy w procentach (API go nie pokazuje), więc zawsze leży tuż za końcem runwaya (330vh). Skrypt kopiujący wpisał `top: 2640px` (pomiar przy oknie 800 px). Przy wyższym oknie faza „exit” zaczynała się za wcześnie i nachodziła na fazę „pinned”, a w niej tylne zdjęcia jadą w dół (y z -1791 do -1296 px) - widać to na Back 6, bo jest wtedy jedynym widocznym.
+- **Decyzja:** w kopii trigger dostał `centerAnchorY: 115.15%` (bez top/bottom) - przy 800 px wygląda tak samo, a przy innej wysokości okna skaluje się jak w oryginale. Back 6 bez zmian. Projekt źródłowy nietknięty.
+- **Do sprawdzenia:** inne warstwy, które w oryginale nie mają pinu góra/dół (np. Back 5, Front 1, trigger „photos entry”), w kopii mają stałe px - przy oknie innym niż 800 px mogą lekko odbiegać od oryginału.
