@@ -150,6 +150,23 @@ padding-bottom intro = 40 − gap, sticky top intro = 209 − gap − 220. **Des
 map cell 2180. **DL:** gap **0** (zmiana Piotra) → padding 40, top −11, kroki 0-470-870-1270-1670-1980, map cell 1980.
 Zmiana gapu na danym breakpoincie = przeliczyć: padding i top intro, kroki (Herd = 220 + gap + 250, dalej co 400 + gap), map cell
 (220 + 4 × 400 + 5 × gap + 160).
+**WYŚRODKOWANIE NA EKRANIE (2026-12-06, wieczór - NAJNOWSZE, ma pierwszeństwo przed wszystkimi liczbami niżej):**
+Framer przyjmuje sticky top tylko w px, więc każdy przyklejany element siedzi w **przezroczystej ramce 100vh** (sticky top 0,
+stack pionowy wyśrodkowany) i ma pod sobą „travel” (ile px scrolla stoi). Lewa kolumna: map cell `vTcw8KoCv` (wys. auto) =
+box `odFqkuHSG` (100vh, w nim `kkhTRTX4e` heading + map, już nie sticky) + travel `WhAR4ztiK` **1466** (DL **1442**).
+Panele: tor (absolute, wys. auto) = box (100vh, pointer events none, padding góra/dół = przesunięcie) z panelem (relative,
+pointer events auto) + travel. Boxy Herd `WpOPHpYuv` · Sł `eden0KVj7` · Kł `lfAPEUVlT` · Pe `judZ8MI3J`; travel `jl6kfiBmd` ·
+`H55ZLP1oD` · `VR3pMm9dV` · `s_uXkKiw5`. **Desktop:** topy torów 250/602/954/1306, travel 1216/864/512/160, padding boxów
+[góra, dół] [0, 70] · [26, 0] · [122, 0] · [218, 0]. **DL:** topy 250/594/938/1282, travel 1192/848/504/160, padding [0, 70] · [42, 0] ·
+[154, 0] · [266, 0]. Siatka kolumn `e4irBJQft` wyrównana **do góry** (gridAlignment start - przy center prawa kolumna zjeżdżała
+o wartość zależną od ekranu). Tor view-switch-bar `BcCcFn556` **1744** / DL **1720**. Kroki paska i mapy +215 względem liczb niżej:
+pasek Desktop europe −600 · herd 0 · sł 602 · kł 954 · pe 1306, DL −600 · 0 · 594 · 938 · 1282 (wysokości bez zmian);
+mapa Desktop 0 · 426 · 778 · 1130, DL 0 · 422 · 766 · 1110.
+Wzory (blok lewy 618 px, zakładka z = 48 Desktop / 56 DL, R = 1466 / 1442 = scroll od przyklejenia do odklejenia):
+po przyklejeniu blok ma górę na 50vh − 309, panel i na 50vh − 235 + z·i; top toru i = stary top (324 + 400·i) − 74 − z·i;
+padding boxa: góra − dół = 2·z·i − 70; travel i = R − top toru i; tor paska = 278 + R; kroki: dokowanie panelu i = top jego toru.
+Momenty przełączania nie zależą od wysokości ekranu (pasek i mapa liczą od góry ekranu, a wszystko przykleja się przy górze boxa).
+Koszt: przed przyklejeniem nad nagłówkiem jest 50vh − 309 px pustego miejsca więcej, a po odklejeniu tyle samo pod mapą.
 **ZATRZYMANIE 80 PX NIŻEJ (2026-12-06, najnowsze - ma pierwszeństwo przed liczbami niżej):** sticky lewej kolumny `kkhTRTX4e`
 **215** (było 135), więc linia odklejenia B = **833** (było 753). Sticky paneli Desktop **289/337/385/433**, DL **289/345/401/457**.
 Tor paska view-switch-bar `BcCcFn556` Desktop **1529**, DL **1505** (−80). Komórki i tory paneli bez zmian. Wszystkie kroki
