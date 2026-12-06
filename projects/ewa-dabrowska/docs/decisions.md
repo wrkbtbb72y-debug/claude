@@ -1514,3 +1514,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Jak zachowany wygląd:** różnicę interlinii wyrównuje padding ramki heading-02 (`iRHoJAOY3`): Desktop 27,8 / dół 19,8 px, Phone 16,4 / 8,4 px. Na Tablecie (styl daje 100 px zamiast 92) ramka heading-02 ma skalę 0,92 (origin 50% / 100%), padding 14,2 / 15 / lewy 239,04 px, a animacja wejścia „& Sculpture” na Tablecie ma y 217,39 zamiast 200 (po skali daje te same 200 px ruchu). Położenie, odstęp między wierszami, opóźnienia (0,4 s / 0,52 s) i maska wysuwu bez zmian - sprawdzone na screenshotach i wymiarach wszystkich breakpointów.
 - **Uwaga:** zmieniając rozmiar Heading 1 na Tablecie, popraw też skalę heading-02 (rozmiar docelowy / rozmiar stylu).
 - **Powód:** prośba użytkownika - na Home ma być tylko jeden styl H1.
+
+## 2026-12-06 - Heavy Professionals: bez nadpisań rozmiaru tekstu
+
+- **Decyzja:** usunięte ręcznie wpisane rozmiary (28 px) na Phone w cytacie About (`quote-text`) i w tekście intro („A multidisciplinary art…”, `Main text · difference`). Oba biorą teraz rozmiar z presetu Intro Quote (Phone 24 px). W projekcie nie ma już żadnego nadpisania rozmiaru na tekście z presetem.
+- Zostały celowe nadpisania koloru (stopka na jasnym tle, „My Journey”, „Practice”) i 9 warstw bez presetu (01-04, Menu / Contact / Legal, „Form follows words”, „View selected works”) - do decyzji Piotra.
+- **Powód:** prośba użytkownika - style mają działać na wszystkich breakpointach.
