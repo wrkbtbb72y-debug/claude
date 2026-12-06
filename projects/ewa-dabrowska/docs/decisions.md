@@ -1500,3 +1500,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - **Decyzja:** pasek „Explore projects” (`ZdUJ_Njfj`) dostał jawne tło `Paper` (w źródle nie ma tła, a mimo to na canvasie jest biały). Ikony w dole hero (strzałka w kółku, Facebook, Instagram) mają z powrotem kolor biały i grubość linii 1.5, a ikona Copy grubość 1.5, jak w źródle.
 - **Powód:** przy kopiowaniu ikony straciły ustawienia (były czarne, grubość 2), a pasek był czarny. Wcześniej opisana różnica „czarny pasek” jest tym samym zamknięta.
+
+## 2026-12-06 - Heavy Professionals: usunięte pozostałości menu z Assets
+
+- **Decyzja:** usunięte nieużywane lokalne komponenty `work` i `nav-primary-button` oraz podlinkowany ze starego projektu `hamburger` (`bzEcPehYt9tzTo2NMJwx`). navi-top używa teraz lokalnego komponentu `hamburger` (`nK1yvWkfg`, folder Components/Navigation).
+- Lokalny hamburger uproszczony: jeden wariant „default” (`fEJ8oBQyR`, dwie kreski), bez akcji kliknięcia, jedna zmienna „Lines color” (domyślnie Paper, w navi-top podpięta pod „Bar color”). Wariant „closed” (kreski zlane w jedną) usunięty. Ze zmiennych navi-top usunięty „Menu color”; zostały Navi-main-padding i Bar color.
+- Moduły zewnętrzne „Video” (`yqETfAXHEk5IGikEXGg0`) i „Vector” (`wAW1a7NrlsyV2uBl0hxu`) nie są nigdzie użyte ani widoczne w Assets, ale zostały - mogą być zależnościami komponentu Video.
+- **Powód:** prośba użytkownika - bez pozostałości rozwijanego menu i z uporządkowanym panelem Assets.
