@@ -1554,7 +1554,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-06 - `/prace`: kreska pod przełącznikiem znika w czasie, a nie z postępem scrolla - 🟡 do sprawdzenia w Preview
 - **Decyzja:** zamiast Scroll Transform (wartość skali zależna od przewiniętej odległości) kreska jest komponentem z wariantami
   Visible / Hidden, a efekt Scroll Variant przełącza je znacznikami. Moment startu bez zmian (pierwsze px scrolla), wygląd bez zmian
-  (zwijanie od prawej do lewej), czas stały **0,6 s**.
+  (zwijanie od prawej do lewej), czas stały **0,6 s** → **0,9 s** (Piotr: „odrobinę wolniej”, ten sam dzień; Piotr potwierdził, że chowanie działa).
 - ❌ Pierwsza wersja nie działała (Piotr: „kreska nie zmienia się”): znacznik „hide” miał 1 px i leżał pod pierwszym ekranem.
   **Scroll Variant z progiem 0 traktuje znacznik jak zakres** - wariant jest aktywny, gdy górna krawędź ekranu jest wewnątrz
   znacznika (tak działają kroki mapy IN SITU), a nie gdy znacznik wejdzie w ekran. Poprawka: „show” = zakres 0-4 px,

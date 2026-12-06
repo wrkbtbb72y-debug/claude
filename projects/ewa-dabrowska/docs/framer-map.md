@@ -92,7 +92,7 @@ stoi tuż pod paskiem przełącznika.
 szerokość 100%)] → works-columns. ~~Kreska znikała przy scrollu przez Scroll Transform „onScrollTarget” (do 2026-12-06).~~
 **Od 2026-12-06 znikanie jest czasowe, nie zależy od postępu scrolla:** bar-line to instancja `kdzHMEysa` (opacity 36%, szer. 100%) komponentu
 **bar-line (switch)** `Yn0CURDxK` - warianty **Visible** `An3_Oc9g0` / **Hidden** `qoRKgkUG7` (warstwa **stroke** `bQoWJFRhU`: 3 px, Night,
-maska SVG, punkt odniesienia lewa krawędź; w Hidden scale 0, czyli zwija się od prawej do lewej), przejście tween **0,6 s**, ease
+maska SVG, punkt odniesienia lewa krawędź; w Hidden scale 0, czyli zwija się od prawej do lewej), przejście tween **0,9 s** (od 2026-12-06, było 0,6), ease
 [0.22, 1, 0.36, 1]. Na instancji Scroll Variant (onScrollTarget, próg 0, replay) z **zakresami** (absolute w works-main, szer. 1 px): **switch-line-show**
 `a0ur82k9g` (top 0, wys. 4 px) → Visible; **switch-line-hide** `HSDbncbhk` (top 4 px, bottom 0 - do końca works-main) → Hidden.
 Wariant jest aktywny, gdy górna krawędź ekranu jest w zakresie, więc kreska chowa się po 4 px scrolla i wraca na samej górze. Docelowo przełącznik ma zmieniać widok Gallery ↔ List (lista prac jedna pod drugą).
