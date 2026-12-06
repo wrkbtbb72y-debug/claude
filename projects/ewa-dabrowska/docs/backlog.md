@@ -154,8 +154,8 @@
 - [x] **CMS „Works”** (31 prac, 2026-11-15; strony listy i detail — jeszcze nie) wg schematu `content/works.csv` + strona listy `/work` i detail `/work/:slug` (zgodnie z brief.md).
 - [ ] **[KLIKA]** **Layout Template** z Nav Bar i stopką — warunek przed dodaniem kolejnych stron.
       🟡 2026-11-30: jest szablon **Strona ze stopką** `S7IqzysRp` (stopka + Footer Bar) na `/prace`. Zostało:
-      zamienić stopkę w komponent (teraz kopia ramki z Home), dodać do szablonu Nav Bar / navi-top (teraz pasek
-      `Cxpmcf8o_` leży na stronie), ewentualnie Tablet / Phone w szablonie, podpiąć kolejne podstrony.
+      zamienić stopkę w komponent (teraz kopia ramki z Home), ~~dodać do szablonu navi-top~~ (✅ 2026-12-06: `ivAe2vpXt`,
+      pasek ze strony `/prace` usunięty), ewentualnie Tablet / Phone w szablonie, podpiąć kolejne podstrony.
 - [x] **Tokeny kolorów** Ink / Paper / Line / Muted — dodane i podpięte w miejsce identycznych wartości na Home
       i w komponentach (24 miejsca) oraz w presecie Caption (2026-11-15).
 - [ ] **Strona Publications / Press** (ustalona nazwa; dawniej „Awards”).

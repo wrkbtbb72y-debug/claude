@@ -21,7 +21,7 @@ Na „Robocze” są też ramki z próbkami fontów do logo (2026-11-20): **Logo
 Design page: **Fonty — propozycje zamienników** `IC_Z5ffzI` — próbki darmowych fontów (2026-11-15).
 
 Layout Templates: **Strona ze stopką** `S7IqzysRp` (2026-11-30, na razie tylko `/prace`) - breakpoint Desktop `s0jbmt45R`
-(tło Paper, stack pionowy, overflow clip). Kolejność: Footer Bar `fHNtYtFs6` (fixed, z-index 9, pointer events none;
+(tło Paper, stack pionowy, overflow clip). Kolejność: **navi-top (szablon)** `ivAe2vpXt` (od 2026-12-06; instancja navi-top, absolute top/left/right 0, z-index 10, te same ustawienia co dawny pasek strony `Cxpmcf8o_`: Night / Night / Paper, padding 18 56, appear In View) → Footer Bar `fHNtYtFs6` (fixed, z-index 9, pointer events none;
 Scroll Target: `footer-bar-hide` → Desktop Hidden, `footer-revealed` → Desktop Visible) → znacznik **footer-bar-hide**
 `ZtGPXlvOI` (1 px) → treść strony (Placeholder `jZ_XwmrH4`) → znacznik **footer-revealed** `l75qHsNQe` (1 px, Paper,
 z-index 5) → **Footer** `QSxr6FIow` = kopia stopki z Home (sticky dół, 100vh, min 670 px, z-index 4).
@@ -56,7 +56,7 @@ Breakpointy (2026-12-04): Desktop `tGNBX0wX_` (≤ 1439 px, primary) i **Desktop
 **Od 2026-12-04 Desktop ma ten sam układ co Desktop Large** (paddingi, gapy, stacki, widoczność - zob. decisions.md), więc opisy
 „tylko Desktop Large” / „na Desktop ukryta” niżej są historyczne.
 
-Pasek: instancja `Cxpmcf8o_` komponentu navi-top (ciemne kolory przez zmienne; widoczna na obu breakpointach od 2026-12-04).
+Pasek: od 2026-12-06 pochodzi z szablonu (`ivAe2vpXt`, zob. Layout Templates). Dawna instancja na stronie `Cxpmcf8o_` usunięta.
 
 
 Od 2026-11-30 padding i tło przeszły z breakpointu do ramki **works-main** `W2sobAmNN` (Desktop 160/120 px,

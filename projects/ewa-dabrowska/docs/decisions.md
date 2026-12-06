@@ -1460,3 +1460,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Doprecyzowanie Piotra (szkic z czerwonymi kreskami): po zadokowaniu wszystkich paneli odstęp od linii pod „IN SITU” do kreski
   Herda ma być równy odstępowi od dołu przycisków Pełzaczy do dołu ekranu. Całość (z nagłówkiem i mapą) przesunięta w dół
   o 82 px (Desktop) / 68 px (DL) względem poprzedniego wyśrodkowania; działa na każdej wysokości ekranu. Liczby w `framer-map.md`.
+
+## 2026-12-06 - Górny pasek navi-top w szablonie „Strona ze stopką”
+- Decyzja: do Layout Template **Strona ze stopką** `S7IqzysRp` dodana instancja komponentu navi-top `ivAe2vpXt` (pierwsza warstwa breakpointu Desktop `s0jbmt45R`, absolute top/left/right 0, z-index 10). Ustawienia skopiowane 1:1 z paska, który leżał na `/prace` (`Cxpmcf8o_`: ciemne kolory Night / Night / Paper, padding 18 56, Line opacity 0,1, appear In View jak na Home). Pasek na stronie `/prace` usunięty, żeby nie było dwóch.
+- Powód: wymaganie KLIKA nr 11 (top-bar i footer w Layout Template) i jeden pasek dla kolejnych podstron.
+- Uwaga: szablon ma tylko breakpoint Desktop i ustawienia dla jasnych stron. Strona z ciemnym tłem albo Tablet / Phone będzie wymagać zmiennych szablonu lub breakpointów.
