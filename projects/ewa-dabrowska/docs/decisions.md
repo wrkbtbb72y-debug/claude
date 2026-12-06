@@ -1421,3 +1421,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   tylko opacity. Przejście między wariantami: tween 0,6 s ease-in-out [0.45, 0, 0.55, 1] (było 0,7 s z mocnym wyhamowaniem
   i zoomem 1,5 → 1,35).
 - Powód: Piotrowi nie podobało się dotychczasowe przenikanie („standardowe przenikanie na opacity”).
+
+## 2026-12-06 - Locations v2: mapa przełącza się wcześniej niż pasek - ✅
+
+- Problem (nagranie Piotra): ryciny zmieniały się dopiero po pełnym zadokowaniu panelu, a w połowie przenikania prześwitywała
+  mapa Europy (fill komponentu), więc czysta nowa rycina była widoczna jeszcze później.
+- Decyzja: mapa dostała własne kroki scrolla (`map-step-*`) - przełącza się w połowie drogi nadjeżdżającego panelu (ok. 175 px
+  wcześniej). Pasek postępu bez zmian (zostaje zgrany z dokowaniem, jak zatwierdził Piotr). W komponencie locations-map pod
+  rycinami biała warstwa underlay, żeby przy przenikaniu nie było widać mapy Europy.
+- Powód: Piotr („zdjęcia zmieniają się za późno”).
