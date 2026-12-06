@@ -1563,3 +1563,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Powód:** prośba Piotra - efekt ma trwać określony czas, a nie zależeć od scrolla.
 - Poprawka (ten sam dzień, Piotr: „kreska pojawia się ponownie z lekkim opóźnieniem”): zakres „show” 4 px → **30 px** (hide od 30 px).
   Przy 4 px wariant Visible włączał się dopiero na samym końcu wyhamowania płynnego scrolla (Lenis), stąd opóźnienie.
+
+## 2026-12-06 - Locations v2: +40 px między panelami w prawej kolumnie
+- **Decyzja:** odstęp między panelami Herd · Słoneczny Stwór · Kłos · Pełzacze zwiększony o 40 px (Desktop i DL). Przeliczone
+  tory, travel, lewa kolumna, tor paska view-switch-bar oraz kroki paska postępu i mapy, żeby momenty przełączania dalej
+  odpowiadały dokowaniu paneli. Pełzacze nadal stoją 160 px, wszystko odkleja się razem. Liczby w `framer-map.md`.
+- **Powód:** prośba Piotra - więcej powietrza między sekcjami w prawej kolumnie.
