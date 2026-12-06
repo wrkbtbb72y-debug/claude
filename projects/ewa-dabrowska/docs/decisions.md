@@ -1561,3 +1561,5 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   „hide” = zakres od 4 px do końca works-main (top 4, bottom 0).
 - Skali nie da się ustawić na samym wariancie komponentu - dlatego kreska siedzi w warstwie „stroke”.
 - **Powód:** prośba Piotra - efekt ma trwać określony czas, a nie zależeć od scrolla.
+- Poprawka (ten sam dzień, Piotr: „kreska pojawia się ponownie z lekkim opóźnieniem”): zakres „show” 4 px → **30 px** (hide od 30 px).
+  Przy 4 px wariant Visible włączał się dopiero na samym końcu wyhamowania płynnego scrolla (Lenis), stąd opóźnienie.
