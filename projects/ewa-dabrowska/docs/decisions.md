@@ -1555,7 +1555,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** zamiast Scroll Transform (wartość skali zależna od przewiniętej odległości) kreska jest komponentem z wariantami
   Visible / Hidden, a efekt Scroll Variant przełącza je znacznikami. Moment startu bez zmian (pierwsze px scrolla), wygląd bez zmian
   (zwijanie od prawej do lewej), czas stały **0,6 s**.
-- Znacznik „hide” leży tuż pod pierwszym ekranem (ramka 100vh), więc wchodzi w widok po kilku px scrolla - Scroll Variant reaguje
-  na wejście znacznika w ekran (jak Footer Bar).
+- ❌ Pierwsza wersja nie działała (Piotr: „kreska nie zmienia się”): znacznik „hide” miał 1 px i leżał pod pierwszym ekranem.
+  **Scroll Variant z progiem 0 traktuje znacznik jak zakres** - wariant jest aktywny, gdy górna krawędź ekranu jest wewnątrz
+  znacznika (tak działają kroki mapy IN SITU), a nie gdy znacznik wejdzie w ekran. Poprawka: „show” = zakres 0-4 px,
+  „hide” = zakres od 4 px do końca works-main (top 4, bottom 0).
 - Skali nie da się ustawić na samym wariancie komponentu - dlatego kreska siedzi w warstwie „stroke”.
 - **Powód:** prośba Piotra - efekt ma trwać określony czas, a nie zależeć od scrolla.
