@@ -1406,3 +1406,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Na Desktop Large opisy miały preset „Body 2 Instrument” `pHLTmOCkW` (ustawiony ręcznie przez Piotra) - przełączone na
   Location Description; skrócone teksty Piotra na DL bez zmian. Sam preset Body 2 Instrument nie ruszany.
 - Powód: uwaga Piotra („opis prac chyba nie powinien być szeryfowy”).
+
+## 2026-12-06 - Locations v2: miejsce pracy wyraźniejsze (wariant B) - ✅
+
+- Decyzja: miejsce pod tytułem panelu (np. „Zawoja, Poland”) presetem **Footer Label** `kR_5Nins1` (12 px, wersaliki,
+  rozstrzelenie 0,1em) w kolorze **Night 75%** `rgba(27,27,27,0.75)`; pinezka wypełniona tym samym kolorem (z białym środkiem).
+  Oba breakpointy. Wcześniej: Caption 14 px w kolorze Muted - za słabo widoczne.
+- Odrzucone: A (tylko ciemniejszy kolor), C (plakietka z ramką).
+- Powód: uwaga Piotra („ten element jest za słabo widoczny”); Piotr wybrał B, ale w kolorze Night 75% zamiast pełnej czerni.

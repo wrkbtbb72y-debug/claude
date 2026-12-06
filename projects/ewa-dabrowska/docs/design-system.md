@@ -72,7 +72,7 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 | links | `sAkSZeyYk` | ABC Diatype 300 | 14 | 145% | Linki („Read more”, social) |
 | footer small | `VPJZTLXqN` | ABC Diatype 300 | 14 / 13 | — | Stopka |
 | Footer Serif Link | `SWavLCqEk` | Instrument Serif 400, wersaliki, odstęp 0,02em | 20 / 16 (<810) | 100% | Instagram / Facebook w dolnym pasie stopki B |
-| Footer Label | `kR_5Nins1` | ABC Diatype 400, wersaliki, odstęp 0,1em | 12 | 16px | Nagłówek „Language” w stopce B; też numer i miejsce w wierszu tytułu paneli Locations na `/prace` (Muted) |
+| Footer Label | `kR_5Nins1` | ABC Diatype 400, wersaliki, odstęp 0,1em | 12 | 16px | Nagłówek „Language” w stopce B; też numer i miejsce w wierszu tytułu paneli Locations na `/prace` (Muted); od 2026-12-06 miejsce w panelach Locations (pod tytułem) w kolorze Night 75% `rgba(27,27,27,0.75)` |
 | Footer CTA | `t2HF7paQi` | ABC Diatype 400, wersaliki, odstęp 0,08em | 14 | 18px | „Back to top” w stopce B |
 | Footer Lang | `FwhSbH8Q3` | ABC Diatype 300, odstęp 0,06em | 14 | 20px | PL i „/” w stopce B (kolor: czerń 55% / 35% na warstwie) |
 | Footer Lang Active | `h5rnQvd1j` | ABC Diatype 400, odstęp 0,06em, podkreślenie 1px, odstęp 4px | 14 | 20px | Aktywny język (EN) w stopce B |
