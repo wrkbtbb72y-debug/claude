@@ -78,6 +78,9 @@ Location `Iadhed_SN` · `JcFWBkwJr` · Year `jycpjfhru` (Caption, ukryte gdy pus
 (Caption, nazwa opcji) + **status** `AtjQe7jTl` (ramka 1 px Line, preset Works List Tag, tekst z pola Can visit: On view /
 No longer exists / Private location) - **ukryty**, bo pole jest puste we wszystkich pracach + **arrow** `UST2pXncf` (34 × 34, ramka 1 px,
 SVG ↗, na razie bez linku - ozdoba)].
+**Odstęp (2026-12-06):** gap ramki `US1iUm93C` = 0 (było 60 na obu breakpointach); te 60 px to teraz górny padding
+**works-columns (parallax)** `AxDnxynVv` (padding 60/0/240/0, D i DL). works-list nie ma górnego paddingu - pierwsza kreska listy
+stoi tuż pod paskiem przełącznika.
 ⚠ Puste pole opcji (Can visit) Framer czyta jak pierwszą opcję („Yes, on view”) - status włączyć dopiero po uzupełnieniu pola w każdej pracy.
 
 **Przełącznik widoku (2026-11-30; od 2026-12-06 działa - opis wyżej):** Content → ramka `US1iUm93C` (gap 10 / Desktop Large 40) →
