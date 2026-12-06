@@ -150,6 +150,13 @@ padding-bottom intro = 40 − gap, sticky top intro = 209 − gap − 220. **Des
 map cell 2180. **DL:** gap **0** (zmiana Piotra) → padding 40, top −11, kroki 0-470-870-1270-1670-1980, map cell 1980.
 Zmiana gapu na danym breakpoincie = przeliczyć: padding i top intro, kroki (Herd = 220 + gap + 250, dalej co 400 + gap), map cell
 (220 + 4 × 400 + 5 × gap + 160).
+**WYŚRODKOWANIE WEDŁUG SZKICU PIOTRA (2026-12-06, najnowsze - zmienia tylko paddingi boxów z akapitu niżej):** po zadokowaniu
+wszystkich paneli odstęp linia pod „IN SITU” (59 px) → kreska Herda = odstęp dół przycisków Pełzaczy → dół ekranu. Dół przycisków
+= 220 px (Desktop) / 225 px (DL) pod kreską panelu. Kreska Herda po przyklejeniu: 50vh − (3·z + b − 59)/2 = 50vh − 152,5 (Desktop) /
+50vh − 167 (DL), czyli o 82 / 68 px niżej niż wyśrodkowanie bloku. Padding boxów (tylko góra, dół 0): lewy `odFqkuHSG` **164** / DL **136**;
+panele Herd · Sł · Kł · Pe Desktop **94 · 190 · 286 · 382**, DL **66 · 178 · 290 · 402**. Kroki i tory bez zmian (momenty przyklejenia
+się nie zmieniły). Zmiana wysokości treści panelu (b) lub zakładki (z) = przeliczyć paddingi: lewy = 2Δ, panel i = 2Δ − 70 + 2·z·i,
+Δ = 235 − (3·z + b − 59)/2.
 **WYŚRODKOWANIE NA EKRANIE (2026-12-06, wieczór - NAJNOWSZE, ma pierwszeństwo przed wszystkimi liczbami niżej):**
 Framer przyjmuje sticky top tylko w px, więc każdy przyklejany element siedzi w **przezroczystej ramce 100vh** (sticky top 0,
 stack pionowy wyśrodkowany) i ma pod sobą „travel” (ile px scrolla stoi). Lewa kolumna: map cell `vTcw8KoCv` (wys. auto) =
