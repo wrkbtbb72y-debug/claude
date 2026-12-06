@@ -188,6 +188,12 @@ starą; **stara `zkj25_yK3` jest ukryta na obu breakpointach** (kopia zapasowa, 
   odklejenie przy cellTop = 753 − wys. komórki (Desktop −1331, DL −1319). Top kroku = −cellTop jego początku, wys. = do następnego
   dokowania. Europe (600 px przed herdem) tylko zapewnia pusty pasek przed sekcją. Odcinek Pełzaczy jest krótki (160 px postoju) -
   wariant B (dłuższy postój o 188 px) odrzucony. Po zmianie sticky, torów lub wys. komórki przeliczyć kroki.
+- **MAPA MA WŁASNE KROKI (2026-12-06, mają pierwszeństwo dla mapy):** mapa przełącza się w połowie drogi nadjeżdżającego panelu
+  (= dokowanie − połowa odstępu między dokowaniami), pasek postępu dalej na krokach wyżej. Kroki mapy (absolute w panels cell,
+  scroll target, elementId `map-step-*`), [top, wys.] **Desktop:** herd `jngzksnWl` [−135, 426] · słoneczny `wttwhTCYl` [291, 352] ·
+  kłos `KvHTsg5c_` [643, 352] · pełzacze `LsdVMzDx8` [995, 336]. **DL:** [−135, 422] · [287, 344] · [631, 344] · [975, 332].
+  Sekcje Scroll Variant mapy: `AOVndfGRj` (europe) → Herd, potem 4 kroki mapy. Po przeliczeniu kroków paska przeliczyć też te
+  (top = dokowanie − 176 Desktop / − 172 DL; ostatni kończy się na odklejeniu).
 
 **AKTUALNE LICZBY (2026-12-05, najpóźniej - mają pierwszeństwo przed akapitami niżej):** odstęp napis ↔ kreska Herda **28 px**;
 gap panels cell **0 na obu breakpointach**; intro: wys. 220, padding dolny 28 (= 28 − gap), sticky top −11 (= 209 − gap − 220);
@@ -277,7 +283,7 @@ a treść musi się w niej zmieścić (opis maks. ok. 4 linijki). Canvas nie rys
 aria-label zależny od wariantu; przejście tween **0,6 s ease-in-out [0.45, 0, 0.55, 1]**, do 2026-12-06 0,7 s [0.22, 1, 0.36, 1]): warianty **Europe** `jB8gRQKFB` · Herd `CRwtLsTMG` ·
 Słoneczny Stwór `z5ApnhHfu` · Kłos `hgFg8xvvu` · Pełzacze `SdtxCziOL`. Warstwy absolute „map image (zoomed)”: Herd `eGJ5ubBK1`,
 Słoneczny `z992V9brE`, Kłos `Njz9HZH4f`, Pełzacze `rmK4CRaPb` (wszystkie na razie = rycina Herd, punkt 53% / 45%); domyślnie opacity 0,
-scale **1,35 zawsze** → w swoim wariancie opacity 1 (od 2026-12-06 samo przenikanie opacity; wcześniej nieaktywne miały scale 1,5 i był „zoom”). Podmiana grafiki = fill jednej warstwy.
+scale **1,35 zawsze** → w swoim wariancie opacity 1 (od 2026-12-06 samo przenikanie opacity; wcześniej nieaktywne miały scale 1,5 i był „zoom”). Podmiana grafiki = fill jednej warstwy. Pod rycinami (pierwsze dziecko) warstwa **underlay** `eZZ4s_1JF` (Paper, 100%) - przy przenikaniu nie prześwituje mapa Europy (2026-12-06); przez nią wariant Europe na canvasie jest biały.
 Komponent **locations-explorer** (wersja 1 z rozwijanymi rzędami) usunięty.
 Mapa Europy: skrypt `tools/map-europe.py`, plik w `content/mapy/`.
 
