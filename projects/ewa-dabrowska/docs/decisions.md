@@ -1544,3 +1544,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   szarej pigułki (bez zaokrągleń), strzałka w ramce 1 px zamiast szarego tła.
 - Status ukryty: pole Can visit jest puste we wszystkich pracach, a Framer pokazywał wtedy „On view” - nie pokazujemy niepewnych danych.
 - Strzałka na razie bez linku (wybór Piotra) - prace nie mają jeszcze podstron.
+
+## 2026-12-06 - `/prace` widok List: pierwszy wiersz bez górnej kreski - ✅
+- **Decyzja:** obramowanie górne wiersza zamienione na osobną warstwę 1 px (`uJiwaRaKP`) z widocznością z warunku Item Index > 1
+  (zmienna listy CMS `s3ZAx8Q9h`). Samego obramowania nie da się podpiąć pod warunek, warstwę tak.
+- ⚠ Item Index we Framerze liczy od **1** (warunek > 0 nie ukrywał pierwszej kreski - sprawdzone zrzutem).
+- **Powód:** prośba Piotra - po usunięciu odstępu pod przełącznikiem pierwsza kreska dublowała się z kreską paska.
