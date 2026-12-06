@@ -30,7 +30,10 @@ Odsłanianie jak na Home: treść strony musi mieć własne nieprzezroczyste tł
 ⚠ Stopka w szablonie to **kopia** (zwykła ramka), nie komponent - zmiany w stopce Home (`NMyUr1YCD`) trzeba
 powtórzyć tutaj. Linter pokazuje ostrzeżenie o nachodzeniu footer-top / footer-bottom (-358 px) - to pomiar canvasu
 szablonu, screenshot stopki jest poprawny.
-Na screenshocie strony stopki nie widać (siedzi przyklejona pod treścią) - to normalne. Skill Framera: **`ewa-brand`** `QIgqMpnwt` (on-demand).
+Na screenshocie strony stopki nie widać (siedzi przyklejona pod treścią) - to normalne. **Od 2026-12-06 Footer Bar szablonu `fHNtYtFs6` jest ukryty** (na `/prace` się nie
+pokazywał) - pasek siedzi na stronie `/prace` jak na Home: instancja **footer-bar-fixed** `gPF9VAHTu` w breakpoincie (fixed, top 0,
+z-index 9, pointer events none; Scroll Target: znacznik `vhcO8vegF` (`#works-bar-hide`, absolute na górze works-main) → Hidden,
+znacznik `ZRXD_ROjH` (`#works-footer-revealed`, absolute na dole works-main) → Visible). Znaczniki szablonu zostają (kotwica Back to top). Skill Framera: **`ewa-brand`** `QIgqMpnwt` (on-demand).
 
 ## CMS (od 2026-11-15)
 
