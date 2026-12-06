@@ -1430,3 +1430,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   wcześniej). Pasek postępu bez zmian (zostaje zgrany z dokowaniem, jak zatwierdził Piotr). W komponencie locations-map pod
   rycinami biała warstwa underlay, żeby przy przenikaniu nie było widać mapy Europy.
 - Powód: Piotr („zdjęcia zmieniają się za późno”).
+
+## 2026-12-06 - `/prace`: Footer Bar przeniesiony z szablonu na stronę - 🟡 do sprawdzenia w Preview
+
+- Problem: wysuwany pasek (footer-bar-fixed) nie pokazywał się na `/prace` przy stopce, choć jego ustawienia w szablonie
+  „Strona ze stopką” były takie jak na Home.
+- Decyzja: pasek w szablonie ukryty, nowa instancja na stronie `/prace` (jak na Home: obok treści, z-index 9), z własnymi
+  znacznikami na górze i dole works-main. Szczegóły i ID w `framer-map.md`.
+- Powód: prośba Piotra („brakuje footer-bar-fixed w stopce, z zachowaniem jak na stronie głównej”).
