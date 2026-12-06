@@ -1391,3 +1391,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Odrzucone: wariant B (dłuższy postój Pełzaczy o 188 px, żeby ostatni odcinek był dłuższy).
 - Sprawdzone przez Piotra w Preview (2026-12-06): działa, mapa zmienia się razem z paskiem.
 - Powód: prośba Piotra („pierwszy pasek powinien się zapełniać od samego początku, muszą korespondować z sekcjami”).
+
+## 2026-12-06 - Locations v2: zatrzymania paneli dopasowane do wyższych nagłówków (DL) - ✅
+
+- Piotr zwiększył padding nagłówków paneli na Desktop Large (12 → 14 px, nagłówek 57 px). Kolejne panele zatrzymują się teraz
+  co 56 px (kreska na kresce), komórki skrócone do 2060 px, tory i kroki paska postępu przeliczone, żeby pasek i mapa nadal
+  przełączały się w chwili dokowania. Liczby w `framer-map.md`. Desktop (< 1440) bez zmian.
+- Do sprawdzenia w Preview.
