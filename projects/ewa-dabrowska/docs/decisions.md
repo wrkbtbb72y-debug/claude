@@ -1505,5 +1505,5 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - **Decyzja:** usunięte nieużywane lokalne komponenty `work` i `nav-primary-button` oraz podlinkowany ze starego projektu `hamburger` (`bzEcPehYt9tzTo2NMJwx`). navi-top używa teraz lokalnego komponentu `hamburger` (`nK1yvWkfg`, folder Components/Navigation).
 - Lokalny hamburger uproszczony: jeden wariant „default” (`fEJ8oBQyR`, dwie kreski), bez akcji kliknięcia, jedna zmienna „Lines color” (domyślnie Paper, w navi-top podpięta pod „Bar color”). Wariant „closed” (kreski zlane w jedną) usunięty. Ze zmiennych navi-top usunięty „Menu color”; zostały Navi-main-padding i Bar color.
-- Moduły zewnętrzne „Video” (`yqETfAXHEk5IGikEXGg0`) i „Vector” (`wAW1a7NrlsyV2uBl0hxu`) nie są nigdzie użyte ani widoczne w Assets, ale zostały - mogą być zależnościami komponentu Video.
+- Nieużywane moduły zewnętrzne „Video” (`yqETfAXHEk5IGikEXGg0`, duplikat) i „Vector” (`wAW1a7NrlsyV2uBl0hxu`) usunięte na prośbę użytkownika. Wideo w stopce używa drugiego modułu Video (`lRDHiNWNVWmE0lqtoVHP`, folder „Smooth scroll & Video”) i działa dalej.
 - **Powód:** prośba użytkownika - bez pozostałości rozwijanego menu i z uporządkowanym panelem Assets.
