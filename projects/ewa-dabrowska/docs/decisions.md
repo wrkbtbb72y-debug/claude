@@ -1431,7 +1431,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   rycinami biała warstwa underlay, żeby przy przenikaniu nie było widać mapy Europy.
 - Powód: Piotr („zdjęcia zmieniają się za późno”).
 
-## 2026-12-06 - `/prace`: Footer Bar przeniesiony z szablonu na stronę - 🟡 do sprawdzenia w Preview
+## 2026-12-06 - `/prace`: Footer Bar przeniesiony z szablonu na stronę - ✅ (Piotr sprawdził w Preview: pasek się wysuwa)
 
 - Problem: wysuwany pasek (footer-bar-fixed) nie pokazywał się na `/prace` przy stopce, choć jego ustawienia w szablonie
   „Strona ze stopką” były takie jak na Home.
