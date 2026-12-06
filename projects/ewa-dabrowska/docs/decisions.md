@@ -1479,3 +1479,13 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Znane różnice do sprawdzenia w Preview: pasek „Explore projects” na canvasie nowego projektu jest czarny (w źródle biały,
   choć żaden atrybut nie ma białego tła); na Phone cytat i „A multidisciplinary art…” mają 24 px z presetu zamiast 28 px
   (Framer nie pozwala nadpisać rozmiaru przy presecie).
+
+## 2026-12-06 - Heavy Professionals: porządek w panelu Assets
+- Foldery: **Components** (Navigation: navi-top, hamburger, nav-primary-button, work · Home: Intro Subtext, Read More Underline ·
+  Footer: Footer Bar · Smooth scroll & Video: Lenis, Video), **Text Styles** (Headings · Body · About · Footer), **Link Styles**,
+  **Colors** (Ink, Paper, Night, Line, Muted), **Icons**.
+- Usunięte jako nieużywane: kolory Black, Card Straw / Lichen / Clay / Stone, 404 black; style tekstu „Heading 1” i „Heading 1b”
+  (przyszły razem z komponentami); linki do 4 komponentów ze starego projektu, które zastąpiły lokalne kopie; puste foldery
+  Framer, darkroom.engineering i Workspace.
+- hamburger, nav-primary-button i work (wewnątrz navi-top) zostają linkami do projektu źródłowego - Framer nie pozwala
+  odłączyć instancji zagnieżdżonych w komponencie. Odłączyć można ręcznie w edytorze (Unlink), jeśli projekt ma być w pełni niezależny.
