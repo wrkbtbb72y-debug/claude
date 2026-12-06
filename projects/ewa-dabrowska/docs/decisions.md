@@ -1507,3 +1507,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Lokalny hamburger uproszczony: jeden wariant „default” (`fEJ8oBQyR`, dwie kreski), bez akcji kliknięcia, jedna zmienna „Lines color” (domyślnie Paper, w navi-top podpięta pod „Bar color”). Wariant „closed” (kreski zlane w jedną) usunięty. Ze zmiennych navi-top usunięty „Menu color”; zostały Navi-main-padding i Bar color.
 - Nieużywane moduły zewnętrzne „Video” (`yqETfAXHEk5IGikEXGg0`, duplikat) i „Vector” (`wAW1a7NrlsyV2uBl0hxu`) usunięte na prośbę użytkownika. Wideo w stopce używa drugiego modułu Video (`lRDHiNWNVWmE0lqtoVHP`, folder „Smooth scroll & Video”) i działa dalej.
 - **Powód:** prośba użytkownika - bez pozostałości rozwijanego menu i z uporządkowanym panelem Assets.
+
+## 2026-12-06 - Heavy Professionals: jeden styl H1 w hero
+
+- **Decyzja:** oba wiersze hasła hero („Land-Art” i „& Sculpture”) używają jednego stylu **Heading 1** (`M58DMX1xc`, dawniej „Heading 1 Narrow”: Instrument Serif 132 / 100 / 56, interlinia 80%). Styl „Heading 1 Wide” (`IEICTtYkw`, interlinia 110%, tablet 92 px) usunięty - nic go już nie używało.
+- **Jak zachowany wygląd:** różnicę interlinii wyrównuje padding ramki heading-02 (`iRHoJAOY3`): Desktop 27,8 / dół 19,8 px, Phone 16,4 / 8,4 px. Na Tablecie (styl daje 100 px zamiast 92) ramka heading-02 ma skalę 0,92 (origin 50% / 100%), padding 14,2 / 15 / lewy 239,04 px, a animacja wejścia „& Sculpture” na Tablecie ma y 217,39 zamiast 200 (po skali daje te same 200 px ruchu). Położenie, odstęp między wierszami, opóźnienia (0,4 s / 0,52 s) i maska wysuwu bez zmian - sprawdzone na screenshotach i wymiarach wszystkich breakpointów.
+- **Uwaga:** zmieniając rozmiar Heading 1 na Tablecie, popraw też skalę heading-02 (rozmiar docelowy / rozmiar stylu).
+- **Powód:** prośba użytkownika - na Home ma być tylko jeden styl H1.
