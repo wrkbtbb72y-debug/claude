@@ -163,6 +163,10 @@ starą; **stara `zkj25_yK3` jest ukryta na obu breakpointach** (kopia zapasowa, 
   tory DL 1604/1256/908/560; krok pelzacze DL 1774-2072 (298); tor paska DL 1597. Linia odklejenia B = 753 bez zmian (lewa kolumna).
   Wzór: H = 753 − sticky Pełzaczy + D + 1360; tor i = H − top − (753 − sticky − 400). Desktop bez zmian (48 px, 2084).
   Zmiana wysokości title row na DL (padding, preset) = przeliczyć zakładkę (= wys. title row − 1).
+  **DL od 2026-12-06 (najnowsze, mają pierwszeństwo):** Piotr zwiększył padding title row 12 → **14** → title row 57 px, zakładka **56**.
+  Sticky paneli DL **209/265/321/377**; komórki (panels i map) DL **2060**; tory DL **1592/1248/904/560**; tor paska DL **1585**;
+  kroki paska DL: europe [−735, 600] · herd [−135, 594] · słoneczny [459, 344] · kłos [803, 344] · pełzacze [1147, 160]
+  (dokowania −459 / −803 / −1147, odklejenie −1307). Desktop bez zmian (title row bez paddingu, zakładka 48).
   **Po prawej panels cell `tqTgTFNJP`** (wys. **1934**): tory paneli absolute,
   topy **174/574/974/1374** (kreska Herda startuje 100 px pod górną krawędzią obrazka), panele Herd `jfuYlBznC` / Słoneczny
   `Qe0COnD_9` / Kłos `olpF8bsDy` / Pełzacze `bzvj3WE7p` - sticky **209/257/305/353** (nachodzą, zakładka 48 px); wys. torów
