@@ -1414,3 +1414,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   Oba breakpointy. Wcześniej: Caption 14 px w kolorze Muted - za słabo widoczne.
 - Odrzucone: A (tylko ciemniejszy kolor), C (plakietka z ramką).
 - Powód: uwaga Piotra („ten element jest za słabo widoczny”); Piotr wybrał B, ale w kolorze Night 75% zamiast pełnej czerni.
+
+## 2026-12-06 - Locations v2: zdjęcia w lewej kolumnie przenikają się tylko na opacity - ✅
+
+- Decyzja: w komponencie locations-map `zr0N96A40` wszystkie warstwy rycin mają stałe scale 1,35 (kadr jak dotąd), zmienia się
+  tylko opacity. Przejście między wariantami: tween 0,6 s ease-in-out [0.45, 0, 0.55, 1] (było 0,7 s z mocnym wyhamowaniem
+  i zoomem 1,5 → 1,35).
+- Powód: Piotrowi nie podobało się dotychczasowe przenikanie („standardowe przenikanie na opacity”).

@@ -274,10 +274,10 @@ zatrzymuje się na ekranie) →
 a treść musi się w niej zmieścić (opis maks. ok. 4 linijki). Canvas nie rysuje sticky - oceniać w Preview.
 
 **Komponent locations-map** `zr0N96A40` (szer. 600, Fit Image, fill = mapa Europy `locations-europe-map-mono@2x.jpg`, clip, role img,
-aria-label zależny od wariantu; przejście tween 0,7 s [0.22, 1, 0.36, 1]): warianty **Europe** `jB8gRQKFB` · Herd `CRwtLsTMG` ·
+aria-label zależny od wariantu; przejście tween **0,6 s ease-in-out [0.45, 0, 0.55, 1]**, do 2026-12-06 0,7 s [0.22, 1, 0.36, 1]): warianty **Europe** `jB8gRQKFB` · Herd `CRwtLsTMG` ·
 Słoneczny Stwór `z5ApnhHfu` · Kłos `hgFg8xvvu` · Pełzacze `SdtxCziOL`. Warstwy absolute „map image (zoomed)”: Herd `eGJ5ubBK1`,
 Słoneczny `z992V9brE`, Kłos `Njz9HZH4f`, Pełzacze `rmK4CRaPb` (wszystkie na razie = rycina Herd, punkt 53% / 45%); domyślnie opacity 0,
-scale 1,5 → w swoim wariancie opacity 1, scale 1,35 (przenikanie z lekkim „zoomem”). Podmiana grafiki = fill jednej warstwy.
+scale **1,35 zawsze** → w swoim wariancie opacity 1 (od 2026-12-06 samo przenikanie opacity; wcześniej nieaktywne miały scale 1,5 i był „zoom”). Podmiana grafiki = fill jednej warstwy.
 Komponent **locations-explorer** (wersja 1 z rozwijanymi rzędami) usunięty.
 Mapa Europy: skrypt `tools/map-europe.py`, plik w `content/mapy/`.
 
