@@ -11,6 +11,8 @@
 | Works | `qW27uWrNS` | `/prace` | w projekcie | **Strona ze stopką** `S7IqzysRp` (od 2026-11-30) |
 | 404 | `nmeRmMMOt` | `/404` | w projekcie (2026-12-01) | brak (bez stopki) |
 
+Kopia Home (2026-12-06) w osobnym projekcie **Heavy Professionals** (`1pgu05VffCG4txkvvbcD`) - inne ID węzłów, szczegóły w `decisions.md`.
+
 Design page (brudnopis): **Robocze** `juyxNVARq` — wersje robocze stopki, About,
 „work-grid — B Index”, sticky-icon, read-more.
 
