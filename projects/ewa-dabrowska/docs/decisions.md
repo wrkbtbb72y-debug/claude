@@ -1489,3 +1489,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   Framer, darkroom.engineering i Workspace.
 - hamburger, nav-primary-button i work (wewnątrz navi-top) zostają linkami do projektu źródłowego - Framer nie pozwala
   odłączyć instancji zagnieżdżonych w komponencie. Odłączyć można ręcznie w edytorze (Unlink), jeśli projekt ma być w pełni niezależny.
+
+## 2026-12-06 - Heavy Professionals: top-bar bez rozwijanego menu
+
+- **Decyzja:** w projekcie „Heavy Professionals” komponent navi-top (`kXt1_NbzS`) ma jeden wariant „default” (`UM2pca82o`): tylko logo Ewa Dąbrowska i ikona hamburgera (zamknięta, bez akcji po kliknięciu).
+- **Usunięte:** wariant menu-closed, panel menu (work, nav-primary-button), przełącznik EN/PL, przycisk Go Back, warstwa 100vh, cienka linia pod paskiem, luźne szkice w komponencie, nieużywane zmienne (zostały: Navi-main-padding, Bar color, Menu color) oraz moduły work i nav-primary-button z Assets.
+- **Powód:** prośba użytkownika - na razie bez rozwijanego menu.
