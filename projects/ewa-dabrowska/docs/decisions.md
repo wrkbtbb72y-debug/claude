@@ -1550,3 +1550,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   (zmienna listy CMS `s3ZAx8Q9h`). Samego obramowania nie da się podpiąć pod warunek, warstwę tak.
 - ⚠ Item Index we Framerze liczy od **1** (warunek > 0 nie ukrywał pierwszej kreski - sprawdzone zrzutem).
 - **Powód:** prośba Piotra - po usunięciu odstępu pod przełącznikiem pierwsza kreska dublowała się z kreską paska.
+
+## 2026-12-06 - `/prace`: kreska pod przełącznikiem znika w czasie, a nie z postępem scrolla - 🟡 do sprawdzenia w Preview
+- **Decyzja:** zamiast Scroll Transform (wartość skali zależna od przewiniętej odległości) kreska jest komponentem z wariantami
+  Visible / Hidden, a efekt Scroll Variant przełącza je znacznikami. Moment startu bez zmian (pierwsze px scrolla), wygląd bez zmian
+  (zwijanie od prawej do lewej), czas stały **0,6 s**.
+- Znacznik „hide” leży tuż pod pierwszym ekranem (ramka 100vh), więc wchodzi w widok po kilku px scrolla - Scroll Variant reaguje
+  na wejście znacznika w ekran (jak Footer Bar).
+- Skali nie da się ustawić na samym wariancie komponentu - dlatego kreska siedzi w warstwie „stroke”.
+- **Powód:** prośba Piotra - efekt ma trwać określony czas, a nie zależeć od scrolla.
