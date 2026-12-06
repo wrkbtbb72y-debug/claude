@@ -181,6 +181,13 @@ wszystkich paneli odstęp linia pod „IN SITU” (59 px) → kreska Herda = ods
 panele Herd · Sł · Kł · Pe Desktop **94 · 190 · 286 · 382**, DL **66 · 178 · 290 · 402**. Kroki i tory bez zmian (momenty przyklejenia
 się nie zmieniły). Zmiana wysokości treści panelu (b) lub zakładki (z) = przeliczyć paddingi: lewy = 2Δ, panel i = 2Δ − 70 + 2·z·i,
 Δ = 235 − (3·z + b − 59)/2.
+**+40 PX MIĘDZY PANELAMI (2026-12-06, późny wieczór - NAJNOWSZE, ma pierwszeństwo przed liczbami niżej):** odstęp między
+kolejnymi panelami w panels cell `tqTgTFNJP` większy o 40 px (panel i przesunięty o 40·i). **Desktop:** topy torów 250/642/1034/1426,
+travel 1336/944/552/160, lewy travel `WhAR4ztiK` **1586**, tor paska `BcCcFn556` **1864**, komórka **2204**; kroki paska [top, wys.]
+europe bez zmian · herd [0, 642] · sł [642, 392] · kł [1034, 392] · pe [1426, 160]; mapa [0, 466] · [466, 392] · [858, 392] · [1250, 336].
+**DL:** topy 250/634/1018/1402, travel 1312/928/544/160, lewy travel **1562**, tor paska **1840**, komórka **2180**; pasek [0, 634] ·
+[634, 384] · [1018, 384] · [1402, 160]; mapa [0, 462] · [462, 384] · [846, 384] · [1230, 332]. Boxy paneli (padding) bez zmian.
+R = 1586 / 1562 we wzorach niżej; ogólnie: +x odstępu = top toru i +x·i, travel i −x·i + 3x, R/tor paska/komórka +3x.
 **WYŚRODKOWANIE NA EKRANIE (2026-12-06, wieczór - NAJNOWSZE, ma pierwszeństwo przed wszystkimi liczbami niżej):**
 Framer przyjmuje sticky top tylko w px, więc każdy przyklejany element siedzi w **przezroczystej ramce 100vh** (sticky top 0,
 stack pionowy wyśrodkowany) i ma pod sobą „travel” (ile px scrolla stoi). Lewa kolumna: map cell `vTcw8KoCv` (wys. auto) =
