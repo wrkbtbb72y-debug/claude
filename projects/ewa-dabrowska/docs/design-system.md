@@ -59,7 +59,7 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 | Body | `nwB15h86E` | Instrument Serif 400 | 48 (≥ 1473) / 40 (< 1473) | 120% | Zdanie intro na Works (h1) |
 | tytuły stron małe | `xWS0oOXIb` | Instrument Sans 400 | 18 | 140% | Etykieta „Projects” na Works |
 | Body 2 Instrument | `pHLTmOCkW` | Instrument Serif 400 | 18 / 16 | 140% | Podtytuł hero (biel 60%) |
-| Location Description | `wBoR1y4qZ` | Instrument Serif 400 | 22 | 28px | Krótki opis pracy w panelach Locations na `/prace` (Night, maks. szer. 520 px; 2026-12-05) |
+| Location Description | `wBoR1y4qZ` | ABC Diatype 400 (do 2026-12-06 Instrument Serif 22/28) | 16 | 24px | Krótki opis pracy w panelach Locations na `/prace`, oba breakpointy (Night, maks. szer. 520 px; 2026-12-05) |
 | Intro Quote | `DNPvqvyeg` | ABC Arizona Mix Condensed 300 | 34 / 30 / 24 | 120% | Intro, cytat w About |
 | Intro Quote 2 | `mVilCLhVZ` | ABC Arizona Mix Condensed 300 | 24 (≥ 1440) / 30 (810-1439) / 24 | 120% / 140% / 120% | Tytuły prac w panelach Locations na `/prace` (preset Piotra, 2026-12) |
 | Practice Title | `oiJIGsspQ` | ABC Arizona Mix Condensed 300 | 24 / 22 | 120% | Pozycje listy Practice |
