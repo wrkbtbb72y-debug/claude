@@ -1454,3 +1454,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Momenty przełączania paska postępu i mapy zostały takie same względem przewijania i nie zależą od wysokości ekranu.
 - Koszt: przed przyklejeniem i po odklejeniu jest więcej pustego miejsca (pół ekranu minus ok. 309 px).
 - Powód: prośba Piotra („cała zawartość sekcji wyśrodkowana względem wysokości ekranu”).
+
+## 2026-12-06 - Locations v2: wyśrodkowanie według szkicu (kreska Herda ↔ przyciski Pełzaczy) - 🟡 do sprawdzenia w Preview
+
+- Doprecyzowanie Piotra (szkic z czerwonymi kreskami): po zadokowaniu wszystkich paneli odstęp od linii pod „IN SITU” do kreski
+  Herda ma być równy odstępowi od dołu przycisków Pełzaczy do dołu ekranu. Całość (z nagłówkiem i mapą) przesunięta w dół
+  o 82 px (Desktop) / 68 px (DL) względem poprzedniego wyśrodkowania; działa na każdej wysokości ekranu. Liczby w `framer-map.md`.
