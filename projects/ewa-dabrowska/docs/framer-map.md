@@ -72,7 +72,8 @@ breakpointach. Sekcje **featured-tiles** `SjTZdp40g` (kafelki „Latest project�
 `BvaIEMU6H`, z własną kreską **active-underline** `I9C2xjhTd`) = akcja Set Variable (View = gallery / list). Kreski i widoki mają
 `visible` z warunku View = list (galeria: zaprzeczenie). **works-columns (parallax)** `AxDnxynVv` (+ replika DL) widoczne w Gallery;
 **works-list** `s3ZAx8Q9h` (lista CMS Works, htmlTag ul, filtr Show on Works = On, kolejność ręczna jak w CMS, padding dolny 240,
-ten sam Appear co kolumny) widoczna w List. Wiersz **work-row** `K3gjPpJap` (poziomy, gap 24, padding 20/0/48/0, kreska górna 1 px Line)
+ten sam Appear co kolumny) widoczna w List. Wiersz **work-row** `K3gjPpJap` (poziomy, gap 24, padding 20/0/48/0; kreska górna = warstwa **top-line** `uJiwaRaKP`: absolute, góra/lewo/prawo 0, wys. 1 px, Line,
+widoczna gdy **Item Index > 1** - Framer numeruje od 1, więc pierwszy wiersz jest bez kreski, 2026-12-06)
 = thumb `N37sQ8Fvw` (212 × 141, Cover image) + info `PIGuaeYhs` [Title `wy4Oxw7w9` (preset Works List Title, h3) + meta `k5Yrv0UdL`:
 Location `Iadhed_SN` · `JcFWBkwJr` · Year `jycpjfhru` (Caption, ukryte gdy puste)] + side `FQonh0puf` [Category `pv_NEIquR`
 (Caption, nazwa opcji) + **status** `AtjQe7jTl` (ramka 1 px Line, preset Works List Tag, tekst z pola Can visit: On view /
