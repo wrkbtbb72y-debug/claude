@@ -69,6 +69,8 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 | Heading 4 | `ZFoPtf4uS` | ABC Diatype 400 | 14 | 140% | Małe nagłówki („Practice”) |
 | Meta | `jlhfHVuRU` | ABC Diatype 400 | 15 | 140% | Metadane |
 | Caption | `q8a80OhDX` | ABC Diatype 400 | 14 | 140% | Podpisy pod zdjęciami prac |
+| Works List Title | `EApgtYZg5` | Instrument Serif 400 | 28 | 110% | Tytuły prac w widoku List na `/prace` (h3, Night; 2026-12-06) |
+| Works List Tag | `UBsXkQBV9` | ABC Diatype 400, wersaliki, 0,08em | 12 | 140% | Status w wierszu listy (Can visit; Night; 2026-12-06) |
 | links | `sAkSZeyYk` | ABC Diatype 300 | 14 | 145% | Linki („Read more”, social) |
 | footer small | `VPJZTLXqN` | ABC Diatype 300 | 14 / 13 | — | Stopka |
 | Footer Serif Link | `SWavLCqEk` | Instrument Serif 400, wersaliki, odstęp 0,02em | 20 / 16 (<810) | 100% | Instagram / Facebook w dolnym pasie stopki B |
