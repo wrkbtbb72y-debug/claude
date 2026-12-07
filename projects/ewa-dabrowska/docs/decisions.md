@@ -1647,3 +1647,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-07 - Locations v2: jeszcze +20 px między panelami (Desktop i DL)
 - **Decyzja:** odstęp/scroll między dokowaniem paneli kolejne +20 px (razem +120 px tego dnia). Liczby w `framer-map.md`.
 - **Powód:** prośba Piotra.
+
+## 2026-12-07 - Locations v2: body panelu 16, place + description gap 24
+- **Decyzja:** w każdym panelu (Desktop i DL) body padding górny 16, gap miejsca i opisu 24; paddingi boxów +16, żeby blok został wyśrodkowany.
+- **Powód:** prośba Piotra.

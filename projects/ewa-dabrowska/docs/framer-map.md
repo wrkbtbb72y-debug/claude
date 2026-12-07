@@ -175,6 +175,9 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+**BODY 16 / GAP 24 (2026-12-07, NAJNOWSZE dla paddingów boxów, oba breakpointy):** w panelach body padding górny **16** (było 40),
+„place + description” gap **24** (było 16) → treść pod kreską niższa o 16 px (b −16), więc wszystkie boxy +16 (Δ +8).
+Desktop: lewy **93,6**, panele **23,6 · 147,2 · 270,8 · 394,4**. DL: lewy **136**, panele **66 · 180,8 · 295,6 · 410,4**.
 **+20 PX MIĘDZY PANELAMI, CZWARTY RAZ (2026-12-07, NAJNOWSZE dla torów i kroków, oba breakpointy):** dokowania co 512 (Desktop) / 504 (DL).
 **Desktop:** topy torów 100/612/1124/1636, travel 1696/1184/672/160, R `WhAR4ztiK` **1796**, panels cell **2414**, tor paska **1955**;
 pasek herd [0, 612] · sł [612, 512] · kł [1124, 512] · pe [1636, 160]; mapa [0, 436] · [436, 512] · [948, 512] · [1460, 336].
