@@ -1609,3 +1609,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   padding sekcji 100, padding scope 100, opóźnienie Herda 100 (było 250), przeliczone tory, tor paska, kroki paska postępu i mapy.
   Pasek bez tła, panele w kolorze tła jak na DL (inaczej na nowym tle widać było białe prostokąty). Wygląd paneli (kreski, fakty) bez zmian.
 - **Powód:** prośba Piotra - „dostosuj do zmian breakpoint Desktop”.
+
+## 2026-12-07 - Locations v2: porządki w warstwach
+- **Decyzja:** usunięte warstwy ukryte na obu breakpointach (Sticky Scroll pod sekcją; w panelach numer, See on Map, fakty, See more)
+  i zbędna ramka „index + title”. Wygląd bez zmian (zrzuty przed/po Desktop i DL). Treść faktów zapisana w `framer-map.md`.
+- **Powód:** prośba Piotra - usunąć stare i zdublowane warstwy z sekcji Locations.

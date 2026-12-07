@@ -175,6 +175,12 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+**PORZĄDKI (2026-12-07):** stara sekcja v1 `zkj25_yK3` już nie istnieje (usunięta przez Piotra; opisy v1 niżej są historyczne).
+Usunięte ukryte warstwy: instancja „Sticky Scroll” `N8Jai4frC` pod scope (komponent `p8DPn7ZwE` zostaje, ma inne instancje) oraz w każdym
+panelu: numer „index (baseline pad)”, „see-on-map”, „facts”, „see-more” i ramka „index + title” (tytuł przeniesiony prosto do „title row”).
+Panel = title row (tytuł + kreski absolute) + body (place + description, actions). Treść usuniętych faktów:
+Herd - Rouen, France · 2024 · La Forêt Monumentale festival · Twisted branches; Słoneczny Stwór - Warsaw, Poland · 2026 · TODO · TODO;
+Kłos - Polish-Belarusian border · TODO · TODO · TODO; Pełzacze - Zawoja, Poland · 2021 · Land Art Festival in Zawoja · Sawmill offcut sticks.
 **DESKTOP = DL (2026-12-07, NAJNOWSZE dla Desktop - ma pierwszeństwo przed liczbami Desktop niżej):** schodki po 100 px jak na DL.
 `main` `Oy88vd5im` padding **0**; boczne 60 px na works-main `W2sobAmNN` (0 60) i na sekcji `uUDtekXyR` (padding **100 60 120 60**,
 fill **rgba(224, 219, 210, 0.4)**, tło na całą szerokość). Scope `yghm4yJDr` padding górny **100**. Pasek `YZFuy_tcm` bez fill, panele
