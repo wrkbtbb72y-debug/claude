@@ -2135,6 +2135,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - [ ] Zdecydować, czy na tablecie tytuł sekcji i opis mają mieć te same rozmiary fontu co na
       Desktop Primary (28/20 px zamiast 26/18 px — wymaga zmiany presetów, wpływa na całą stronę).
 - [ ] Uzupełnić brief (pola TODO powyżej).
+- [ ] Figma: komponent „Checkbox” ze stanami (pusty, zaznaczony, błąd, nieaktywny) wg wzoru `11052:82072` i podmiana 12 zgód w rejestracji na instancje - użytkownik: „tak, później” (2026-12-07).
 - [ ] Figma: „Section heading” - tekst tytułu Hug (długie tytuły wychodzą poza ramkę na Mobile); poprawić w komponencie na Fill + zawijanie? (wpis 2026-12-07)
 - [ ] Figma: nagłówki z kreską nieobjęte podmianą na „Section heading” (wpis 2026-12-07, punkty 1-4; stare makiety pomijamy) - wrócić później.
 - [ ] Figma: podstrony z przyciskiem „Powrót” między okruszkami a tytułem (13 makiet, wpis 2026-12-07) - jak
