@@ -192,6 +192,28 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   (kolekcja `ieFZEvO29`; 4 / 3 / 2 / 1 kolumny, odstęp 16); „Pagination section”. Zmienna strony „Stan
   Wyszukiwania” (`RzifO176z`): 0 = przed wyszukaniem (start), 1 = po wyszukaniu (blok „Wynik wyszukiwania”
   `gX5UFBu0f` i tytuł „Pozostałe”).
+- **Formularz rejestracyjny - krok 1** (`kkxZgyyC9`, `/form-rejestracyjny`, szkic/draft) - przeniesiony z Figmy
+  2026-12-07 (makiety oryginału: DL `10925:72022`, DS `10925:72442`, Tablet `10925:72532`, Mobile `10925:72622`).
+  Breakpointy: **Desktop Large** `guf2H9ij8` (primary, ≥1440), **Desktop Small** `aaGOxvvO_` (1024-1439), **Tablet**
+  `gdb5X2Sxj` (810-1023), **Mobile** `H5_cuACY1` (<810). Układ: „Pasek gov.pl” `rCydBXRcm` + „Navi” `qeZLWlYhT` (White BG)
+  → sekcja „Section / Rejestracja” `ZueiB1EIv` (tło #F6F6F6) z ramką „Rejestracja / zawartość” `uv_YmIBsz` (maks. 1720,
+  padding 20/60/140/60, DS 36/140, T 16/120, M 16/100; odstęp nagłówek → treść 60/60/48/40) → „Footer desktop” `h3nZgxbBo`.
+  „Nagłówek strony” `vpu0Dxyq1` (odstęp 80, T/M 60): okruszki „Strona główna / Rejestracja” (preset Breadcrumbs, link „/”
+  z nowym presetem linku **„Breadcrumbs link”** `BmDFMKITm`: #656766, hover #1A1A1A + podkreślenie) + instancja „tytuł sekcji”
+  `Kphr6TQjb` („Zarejestruj się”, bez „Zobacz wszystkie”; wariant 1440 / Tablet / Phone). „Treść” `MmxFp3nPG` (poziomo,
+  odstęp 80/48; T/M pionowo 40/32): „Kroki rejestracji” `Zl6mhefzb` (320 / 260 / pełna szerokość; stepper pionowy na
+  wszystkich breakpointach) i karta „Formularz” `bxnxy5NBH` (biała, ramka 1 px #1A1A1A 20 %, padding 64/48/40/24, odstęp
+  56/48/48/40): grupy „Dane osobowe” / „Dane kontaktowe” (śródtytuł H3 = preset „Wypoczynek” + kreska 1 px #1A1A1A,
+  „* Pole obowiązkowe” Body 6 Footer), pola 2 kolumny (na Mobile 1 kolumna, „Pusta kolumna” ukryta), zgody (checkboksy
+  20 px), przyciski. **Pola i checkboksy to ramki (makieta), nie działające pola formularza** - jak w /moje-konto.
+  Etykiety Table Bold, pole 48 px (ramka #E5E5E5, placeholder Button Thin #656766), ikony Lucide („Info”, „Eye Off”).
+  Linki „Zaloguj się”, „Regulaminem”, „zasady RODO” → `/moje-konto` (tymczasowo, jak inne linki logowania; brak stron
+  logowania / regulaminu / RODO), preset „In-body Link”.
+- **Komponent „Przycisk CTA 46 px”** (`bT8q02SAV`, Framer, 2026-12-07; odpowiednik Figmy `10090:448`): warianty
+  **Primary** `FSVM0NTh_` (#1A1A1A, tekst biały) i **Secondary** `X7KKMspUI` (białe, ramka 1 px #1A1A1A) + hover
+  (Primary #333333, Secondary #F6F6F6 - kolory hover dobrane przez Claude, do akceptacji); 46 px, padding 0/32,
+  preset Button, właściwość tekstowa „Etykieta” (`ajNnhJcjL`). Użyty na rejestracji („Anuluj” / „Dalej”, 200 px;
+  na Mobile po połowie szerokości).
 - Presety tekstu są responsywne (sloty `medium` ≥1024, `small` ≥768): np. „Nazwy sekcji”
   `onFkvs54B` 28→26 px, „Body 1 - tekst długi L” `qho9AhWr_` 20→18 px na tablecie.
 
@@ -1964,6 +1986,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   logowania były już poprawne. Uwaga: ramki `10925:78361` już nie ma (makiety leżą wprost na stronie
   „formularz rejestracyjny”).
 
+- 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
+  oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
+  1 breakpoint 1200) - szczegóły i ID w „Struktura strony”. Nowe elementy systemu: komponent „Przycisk CTA 46 px”
+  i preset linku „Breadcrumbs link”. Nawigacja / stopka / tytuł jako instancje istniejących komponentów. Zmiany od
+  razu w głównej wersji Framera (bez brancha), strona nieopublikowana.
+
 - 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
   i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
   AA 4,5:1, AAA 7:1) na zdjęciu bez nakładki. Pomiar tła pod tekstem (kratki 2-4 px): Desktop Large i Tablet - najgorzej
@@ -2019,6 +2047,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   na wklejone wzorce (`swapComponent` po nazwie zestawu i wariancie).
 
 ## Do zrobienia
+
+- [ ] Framer, rejestracja krok 1 (`kkxZgyyC9`): akceptacja; do decyzji - kolory hover „Przycisk CTA 46 px”, cele linków
+      „Zaloguj się” / „Regulaminem” / „zasady RODO” (teraz `/moje-konto`), czy pola mają być prawdziwym formularzem
+      (inputy Framera), nazwa strony (teraz „Page”) i adres (`/form-rejestracyjny` vs np. `/rejestracja`).
+      Potem kroki 2 i 3. W tekście podpowiedzi hasła dodany przecinek przed „jak i” (w Figmie go nie ma).
 
 - [ ] Kopia robocza: po wklejeniu przez użytkownika strony „- KOMPONENTY - nowe (robocze)” przepiąć instancje na
       makietach kopii (zdalne i z usuniętych stron) na wklejone wzorce; sprawdzić zrzuty.
