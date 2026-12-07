@@ -2081,6 +2081,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   padding boczny jak strona, góra/dół 60 / 60 / 48 / 40; DL `11101:12934`, DS `11101:12936`, T `11101:12938`, M
   `11101:12940`) z formularzem bez ramki i tła (szerokość na siatce jak wyżej, padding 0) oraz **„Section / Nie masz
   konta”** (szara, góra 120 / 120 / 100 / 80, dół 140 / 140 / 120 / 100; `11101:12935` / `12937` / `12939` / `12941`).
+  **Poprawka (użytkownik: „minus paddingi”):** białe tło nie od krawędzi do krawędzi, tylko **na szerokość kolumny treści**
+  (bez paddingów bocznych strony: 1320 / 952 / 778 / 358). Sekcja „Formularz logowania” szara, bez paddingu góra/dół;
+  w niej biała karta „Formularz logowania” Fill, bez ramki, padding 48 / 48 / 40 / 24; pola i przycisk w karcie mają
+  szerokość z siatki (650 / 486 / 579,5; Mobile Fill).
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
