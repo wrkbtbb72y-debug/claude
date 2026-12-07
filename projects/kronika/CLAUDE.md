@@ -218,6 +218,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   okruszków do górnej krawędzi nagłówka (tytuł strony lub tytuł sekcji z kreską pod spodem, np. „Nagłówek” na
   logowaniu `10249:39769`): Desktop Large i Desktop Small **80 px**, Tablet i Mobile **60 px** (w makietach = odstęp
   auto layoutu między okruszkami a nagłówkiem). Zastępuje wcześniejsze 48 px na Mobile.
+- **Nagłówek strony / sekcji z kreską - zawsze instancja (stała zasada użytkownika, 2026-12-07):** każdy tytuł strony
+  lub sekcji z kreską pod spodem (wzór: „Wybierz sposób logowania” na logowaniu `10249:39769`) = **instancja zestawu
+  „Section heading”** `3350:38625` (strona „- KOMPONENTY - nowe (robocze)”), nigdy ręczna ramka tekst + linia. Wariant
+  „Property 1” wg breakpointu (Desktop Large `3350:38624` / Desktop Small `3350:38637` / Tablet `3350:38626` / Mobile
+  `3350:38634`), szerokość Fill, treść = tytuł makiety (nadpisanie tekstu „Heading / …”); opcjonalnie „Link tekstowy”
+  („Zobacz wszystkie”) i „Strzałki”. Styl tytułu z komponentu (H2 - Nazwy sekcji danego breakpointu).
 
 - **Stan Disabled / nieaktywny przycisku = krycie 50 %** całego elementu (bez zmiany kolorów).
   Dotyczy wszystkich przycisków, także przełączników (np. „Przełącznik widoku” Kafelki / Lista).
@@ -1893,6 +1899,17 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   **Do decyzji:** 13 podstron z przyciskiem „Powrót” między okruszkami a tytułem (Moje konto: zmiana hasła / e-mail,
   usuwanie konta - 12; Zarządzanie użytkownikami - 1): okruszki → „Powrót” 28 px (Usuwanie konta DL 40), „Powrót” →
   tytuł 52 px, czyli okruszki → tytuł ok. 116-128 px. Nie ruszane.
+- 2026-12-07 - **Figma (ORYGINAŁ): ręczne nagłówki z kreską → instancje „Section heading”** (zasada wyżej). Zamienione
+  **29** tytułów stron (tekst 24-32 px + linia): „7. Moje konto” 17 (zmiana hasła / e-mail, usuwanie konta - 4 breakpointy
+  + dodatkowa makieta „Usuwanie konta”; „Moje konto” - 4 breakpointy), „0. Panel logowania” 1 („Moje konto” DL),
+  „8. Zarządzanie użytkownikami” 1, „9. Zarządzanie obiektami” 3 (DL), „O Portalu” 6 (Tablet / Mobile: „Portal
+  KRONIK@”, „Cyfrowa archiwizacja”, „Dowiedz się więcej”), „Instytucje” 1 (Tablet „Instytucje partnerskie”). Zmiana
+  wyglądu: na Desktop Large tytuł 32 → 28 px (styl H2 komponentu), Mobile 26 → 24 px; wysokość nagłówka mniejsza o 5-11 px.
+  **Nie ruszane (do decyzji):** (1) „Zarządzanie obiektami” DS / Tablet / Mobile / DL `7904:49600` - w wierszu tytułu
+  jest przycisk „Dodaj obiekt”, którego komponent nie obsługuje; (2) śródtytuły 20-24 px z kreską (m.in. „Dane
+  użytkownika”, „Zmiana hasła” na Mojim koncie, „Nie masz jeszcze konta?” na roboczym logowaniu); (3) nagłówki grup
+  H3 w formularzu rejestracji („Dane osobowe”, „Dane kontaktowe”) i we wzorniku pola formularza; (4) „Wynik
+  wyszukiwania” na Instytucjach (22 px, 3 elementy); (5) stare makiety (OLD MOBILE / OLD TABLET, 1920, „Group …”).
 
 - 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
   i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
@@ -2014,6 +2031,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - [ ] Zdecydować, czy na tablecie tytuł sekcji i opis mają mieć te same rozmiary fontu co na
       Desktop Primary (28/20 px zamiast 26/18 px — wymaga zmiany presetów, wpływa na całą stronę).
 - [ ] Uzupełnić brief (pola TODO powyżej).
+- [ ] Figma: nagłówki z kreską nieobjęte podmianą na „Section heading” (wpis 2026-12-07, punkty 1-5) - decyzja.
 - [ ] Figma: podstrony z przyciskiem „Powrót” między okruszkami a tytułem (13 makiet, wpis 2026-12-07) - jak
       stosować zasadę okruszki → nagłówek 80 / 60. Propozycja Claude: usunąć „Powrót” (dubluje okruszki i „Anuluj”)
       i dać okruszki → tytuł 80 / 60; alternatywa: okruszki → 20 → „Powrót” → 80 / 60 → tytuł. Wrócić później (użytkownik).
