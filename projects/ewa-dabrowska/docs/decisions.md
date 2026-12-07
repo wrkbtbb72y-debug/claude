@@ -1618,3 +1618,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-07 - Locations v2: jeszcze +40 px między panelami (Desktop i DL)
 - **Decyzja:** odstęp/scroll między dokowaniem paneli kolejne +40 px (razem +100 px tego dnia). Liczby w `framer-map.md`.
 - **Powód:** prośba Piotra.
+
+## 2026-12-07 - Locations v2 (DL): title row padding 14 → 16
+- **Decyzja:** padding górny i dolny title row w panelach na Desktop Large 16 px. Zakładka 56 → 60 px, przeliczone paddingi boxów
+  (lewy 120, panele 50/170/290/410), żeby dokowanie kreska na kresce i wyśrodkowanie według szkicu się utrzymały. Desktop bez zmian (0).
+- **Powód:** prośba Piotra.

@@ -175,6 +175,9 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+**TITLE ROW DL 16 PX (2026-12-07, najnowsze dla paddingów boxów DL):** padding title row na DL 14 → **16** (góra i dół; Desktop 0),
+title row 61 px, zakładka z = **60**, b = **229**. Wzór wyśrodkowania (Δ = 235 − (3·z + b − 59)/2 = 60): lewy box `odFqkuHSG` DL **120**,
+panele Herd · Sł · Kł · Pe DL **50 · 170 · 290 · 410**. Tory i kroki bez zmian.
 **+40 PX MIĘDZY PANELAMI, TRZECI RAZ (2026-12-07, NAJNOWSZE - liczby tu mają pierwszeństwo przed wszystkimi niżej, oba breakpointy):**
 dokowania co 492 (Desktop) / 484 (DL); padding scope 100 i opóźnienie Herda 100 na obu.
 **Desktop:** topy torów 100/592/1084/1576, travel 1636/1144/652/160, R `WhAR4ztiK` **1736**, panels cell **2354**, tor paska **1895**;
