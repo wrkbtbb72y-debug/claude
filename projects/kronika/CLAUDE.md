@@ -1944,6 +1944,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   z komponentu z kopii roboczej (zdalnego) na lokalny zestaw „Pole formularza” `10365:1726` (ramka „Pole formularza -
   wzornik” `10366:1527`) tym samym wariantem; właściwości (etykiety, placeholdery, wymagane, ikona info) i wysokości bez
   zmian, sprawdzone automatycznie i na screenshotach. Zdalnych „Pole formularza” w tej ramce już nie ma.
+- 2026-12-07 - **Kolor w „Section heading” `3350:38625` i „Section subheading” `11016:20254`** (prośba użytkownika): tekst
+  tytułu i kreska we wszystkich 4 wariantach obu zestawów = #1A1A1A (wcześniej tytuł #000000 poza DL headingu, kreska
+  #333333 poza DL headingu). 123 instancje bez nadpisanego koloru - przejęły zmianę. Brak zmiennej/stylu koloru #1A1A1A
+  w pliku - kolor wpisany wprost.
 
 - 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
   i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
