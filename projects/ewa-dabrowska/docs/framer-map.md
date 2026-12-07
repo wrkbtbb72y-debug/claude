@@ -175,6 +175,11 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+**PANELE UJEDNOLICONE (2026-12-07, NAJNOWSZE dla wyglądu paneli i paddingów boxów Desktop):** panele na Desktop jak na DL: bez ramki
+i bez paddingu, „line top” widoczna (kreska u góry title row), body padding górny 40, „place + description” gap 16. **„line bottom”
+ukryta na obu breakpointach** (Piotr nie chce dolnej kreski). Zakładka z = wys. title row − 1: Desktop 62,8 − 1 = **61,8**, DL **57,4**
+(kolejny panel kładzie swoją górną kreskę na ostatnim pikselu title row poprzedniego). Desktop: b = 266, Δ = 38,8 → lewy box **77,6**,
+panele **7,6 · 131,2 · 254,8 · 378,4**. DL bez zmian (120; 50 · 164,8 · 279,6 · 394,4).
 **TITLE ROW DESKTOP 16 PX (2026-12-07, najnowsze dla paddingów boxów Desktop):** title row na Desktop też padding **16** (góra i dół).
 Desktop: panel ma ramkę górną 1 px i padding górny 6, tytuł Intro Quote 2 w slocie medium (810-1439) = 22 px × 140 % = 30,8 px →
 title row 62,8, zakładka z = 1 + 6 + 62,8 = **69,8** (kolejny panel kryje się równo pod dolną krawędzią title row; było 48).
