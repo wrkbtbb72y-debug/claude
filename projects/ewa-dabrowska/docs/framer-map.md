@@ -415,6 +415,8 @@ zatrzymuje się na ekranie) →
   `D8gjC9XXP` (Open in Maps **ukryty - brak linku mapy, TODO**); Kłos `ll_xbFwbI` / `BdwaKia0I` / `HVYpeVuA0` / `M2b3bUkma` /
   `NnTi590X8`; Pełzacze `G2mniO1k3` / `Afljh2j3E` / `GCnW7HdyR` / `F6DM6O2Id` / `pRN9rUeh6`. Treść zajmuje ok. 250 px z 400.
   Title row DL nadal 53 px (zakładka 52 bez zmian). Miejsce w wierszu place to osobny tekst (skopiowany z faktu Place).
+  **2026-12-07: przyciski „Open in Maps” usunięte ze wszystkich 4 paneli (prośba Piotra)** - w actions zostaje tylko „See the work”; ID przycisków
+  Open in Maps wyżej są nieaktualne. Link do mapy ma teraz tylko Herd (cały wiersz place+desc). Linki map Kłosa i Pełzaczy - w works.csv.
 - Kroki scrolla (absolute w panels cell, szer. 1 px, elementId + scroll target): `G5tw2uf7h` europe 0-730 · `cVWohg5tf` herd 730-1210 ·
   `VqdUDRWHT` sloneczny 1210-1690 · `wMIkFpklt` klos 1690-2170 · `GcYjlYxfj` pelzacze 2170-2560. Granica = naturalny top panelu + 250 px.
   Instancja mapy: Scroll Variant onScrollTarget, threshold 0,5, krok → wariant.

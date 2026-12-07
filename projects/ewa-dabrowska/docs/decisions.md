@@ -1735,3 +1735,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-07 - Herd: opis miejsca podkreślony i klikalny (Google Maps)
 - **Decyzja:** w panelu Herd (`/prace`) cały wiersz „place + description” (`tk7EylrgV`) jest linkiem do Google Maps (maps.app.goo.gl/Hge4oNXQEpN2Xp3t6, nowa karta, aria-label „Open Herd location in Google Maps (opens in a new tab)”). Tekst („Open field in Rouen, France”; na Desktop Large nadpisany zdaniem „A herd of nine wild boars…”) podkreślony nowym presetem Location Description Underline `tdp5QUrnQ` (podkreślenie 1 px, odstęp 4 px) - preset bazowy blokuje podkreślenie inline.
 - **Powód:** prośba Piotra. Pozostałe panele bez zmian (do decyzji, czy zrobić tak samo).
+
+## 2026-12-07 - Usunięte przyciski „Open in Maps” w panelach Locations
+- **Decyzja:** przyciski „Open in Maps” (Panel button Secondary) usunięte ze wszystkich paneli na `/prace` (Herd, Słoneczny Stwór - był ukryty, Kłos, Pełzacze), oba breakpointy. Zostaje „See the work”.
+- **Powód:** prośba Piotra. Herd prowadzi do mapy przez podkreślony opis miejsca; Kłos i Pełzacze na razie bez linku do mapy (adresy w `content/works.csv`).
