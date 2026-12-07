@@ -2088,6 +2088,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   `11052:82737` na DL krok 1). Wszystkie 12 makiet: kroki 2-3 (ramka „Kroki rejestracji”, 32 → 20), DS krok 1
   `11052:82738` (była bez auto layoutu - teraz pionowy, gap 20), Mobile krok 1 - nowa ramka „Licznik i stepper”
   `11116:12934` (gap 20; odstęp do „Masz już konto?” zostaje 32); DL / Tablet krok 1 miały już 20.
+- 2026-12-07 - **Karta obok nawigacji bocznej odsunięta 20 px od góry (DL i DS)** (prośba użytkownika, wzór jego ramki
+  `11113:84991` na DL krok 1). Karty kroków 1-3 na DL/DS w ramkach „Karta - odsunięcie 20” (padding góra 20, Fill):
+  DS krok 1 `11117:12934`, DL krok 2 `11117:12935`, DS krok 2 `11117:12936`, DL krok 3 `11117:12937`, DS krok 3
+  `11117:12938`. Tablet i Mobile bez zmian (tam nawigacja nad treścią).
   **Tego samego dnia: białe tło formularza na całą szerokość** (prośba użytkownika). Makiety mają teraz 3 sekcje pod
   nawigacją: „Section / Login” (szara, okruszki + tytuł, dół 60), **„Section / Formularz logowania”** (biała, pełna szerokość,
   padding boczny jak strona, góra/dół 60 / 60 / 48 / 40; DL `11101:12934`, DS `11101:12936`, T `11101:12938`, M
