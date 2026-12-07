@@ -142,6 +142,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   makiety: właściwości tekstowe „Poziom 1-4”, przełączniki „Pokaż poziom 3” (domyślnie wł.) i „Pokaż poziom 4” (wył.).
   Styl tekstu wszystkich tekstów instancji = „Breadcrumbs” z grupy breakpointu (Duży desktop / Desktop 1024 - 15 px,
   Tablet / Mobile - 14 px). Wygląd: odstęp 8, „KRONIK@” (poziom 1) #656766, reszta i „/” #1A1A1A, 400.
+  **Położenie (użytkownik, 2026-12-07):** okruszki zawsze **na górze swojej sekcji**, górna krawędź **20 px** od górnej
+  krawędzi sekcji - na wszystkich makietach i breakpointach. Sekcja zaczyna się tuż pod nawigacją (odstęp 0), a 20 px
+  to jej padding górny (jak „Section / Login”: nawigacja → sekcja, padding 20).
   Dotyczy okruszków na jasnym tle; wersja na zdjęciu / ciemnym tle (hero) jeszcze nie ma komponentu (do decyzji).
   Makiety w kopii roboczej (np. rejestracja) mają jeszcze okruszki jako ramki - po przeniesieniu do oryginału podmienić.
 - **Ikony w Figmie:** wszystkie ikony w przyciskach bierz **wyłącznie** z kolekcji na stronie
@@ -1852,6 +1855,13 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   jako wektory, odstęp 4) i „Pomoc Nowe” 12 (białe teksty, odstęp 6). Nie przeszukiwano starych stron („16.07 - Mockups
   - All”, „1. Main - …”, „1. Główna - testy 2”). Na stronach „1. Główna 2.0”, „2. O Portalu”, „3. Zasoby/Obiekty”,
   „5. Instytucje”, „NAWIGACJA I/II” okruszków nie ma.
+
+- 2026-12-07 - **Figma (ORYGINAŁ, prośba użytkownika): okruszki 20 px od góry sekcji** - wszystkie 35 instancji
+  „Breadcrumbs”. Było: „Content wrapper” bez paddingu i odstęp 24 px (Moje konto: zmiana hasła / e-mail, usuwanie
+  konta; Zarządzanie użytkownikami) lub 20 px (Moje konto - główna, Zarządzanie obiektami, „Moje konto” na stronie
+  logowania) od ramki z nawigacją; Mobile - padding 16; „Section / Login” w „robocze” - padding 48. Teraz: odstęp
+  między nawigacją a sekcją 0, padding górny sekcji 20 (makiety z odstępem 24 / 16 / 48 przesunęły się w górę o 4 / -4 /
+  28 px). Logowanie (aktualne 4 breakpointy) i rejestracja miały już 20 - bez zmian.
 
 - 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
   i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
