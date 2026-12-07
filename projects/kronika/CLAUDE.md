@@ -214,6 +214,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   górnej krawędzi sekcji: **Tło=Jasne - 20 px** (sekcja tuż pod nawigacją, odstęp 0; 20 px = padding górny sekcji),
   **Tło=Ciemne (na zdjęciu / ciemnym tle, hero) - 24 px**. Szczegóły komponentu: zasada „Breadcrumbs (okruszki)
   w Figmie” wyżej.
+- **Odstęp okruszków od nagłówka strony - zawsze (stała zasada użytkownika, 2026-12-07):** od dolnej krawędzi
+  okruszków do górnej krawędzi nagłówka (tytuł strony lub tytuł sekcji z kreską pod spodem, np. „Nagłówek” na
+  logowaniu `10249:39769`): Desktop Large i Desktop Small **80 px**, Tablet i Mobile **60 px** (w makietach = odstęp
+  auto layoutu między okruszkami a nagłówkiem). Zastępuje wcześniejsze 48 px na Mobile.
 
 - **Stan Disabled / nieaktywny przycisku = krycie 50 %** całego elementu (bez zmiany kolorów).
   Dotyczy wszystkich przycisków, także przełączników (np. „Przełącznik widoku” Kafelki / Lista).
@@ -1882,6 +1886,13 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   i na zdjęciu / ciemnym tle (hero).” Instancje Tło=Ciemne: „4. Zasoby/Kolekcje” 12 („KRONIK@ / Zasoby / Kolekcje
   publiczne”; wcześniej ramki „Breadcrumb” z ukośnikami-wektorami 18 px i odstępem 4) i „Pomoc Nowe” 12 („KRONIK@ /
   Pomoc”; wcześniej odstęp 6). Odstęp od góry hero 24 px bez zmian.
+- 2026-12-07 - **Figma (ORYGINAŁ): odstęp okruszki → nagłówek 80 / 80 / 60 / 60** (zasada w „Stałe zasady
+  projektowe”). Sprawdzone wszystkie 35 jasnych okruszków. Poprawione: „0. Panel logowania” Mobile (`10249:39941`)
+  48 → 60; „9. Zarządzanie obiektami” Tablet (`7716:16453`) 80 → 60. Reszta już zgodna (Moje konto - główna, Zarządzanie
+  obiektami, logowanie, rejestracja). Pominięta robocza makieta logowania (`6132:86620`, nagłówek w karcie, bez kreski).
+  **Do decyzji:** 13 podstron z przyciskiem „Powrót” między okruszkami a tytułem (Moje konto: zmiana hasła / e-mail,
+  usuwanie konta - 12; Zarządzanie użytkownikami - 1): okruszki → „Powrót” 28 px (Usuwanie konta DL 40), „Powrót” →
+  tytuł 52 px, czyli okruszki → tytuł ok. 116-128 px. Nie ruszane.
 
 - 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
   i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
@@ -2003,6 +2014,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - [ ] Zdecydować, czy na tablecie tytuł sekcji i opis mają mieć te same rozmiary fontu co na
       Desktop Primary (28/20 px zamiast 26/18 px — wymaga zmiany presetów, wpływa na całą stronę).
 - [ ] Uzupełnić brief (pola TODO powyżej).
+- [ ] Figma: podstrony z przyciskiem „Powrót” między okruszkami a tytułem (13 makiet, wpis 2026-12-07) - jak
+      stosować zasadę okruszki → nagłówek 80 / 60.
 - [ ] „Lista obiektów”: ustalić kolejność filtrów (obecnie Kategoria, Instytucja, Data
       publikacji, Autor, Więcej).
 - [ ] „Lista obiektów”: akceptacja makiety Desktop Large i wariantu wyników wyszukiwania;
