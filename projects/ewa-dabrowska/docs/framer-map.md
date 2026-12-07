@@ -178,6 +178,9 @@ prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-1
 ~~**PANELE 50% WOLNIEJ (2026-12-07)**~~ - wycofane tego samego dnia (zob. decisions.md): efekty Scroll Transform z paneli
 i 8 znaczników `slow-start-*` / `slow-end-*` usunięte, ruch paneli = sam sticky jak niżej.
 
+**KRESKI TITLE ROW (2026-12-07, oba breakpointy):** „line top” w title row paneli (`Bggr33x2F`, `p6RJnVgBb`, `RGTggXRgi`, `guk1G7K_d`)
+= token **Night** przy kryciu warstwy **0,1** (jak kreska paska navi-top na `/prace`; było rgba(27,27,27,0.35)). „line bottom” dalej ukryte.
+
 **BODY 16 / GAP 24 (2026-12-07, NAJNOWSZE dla paddingów boxów, oba breakpointy):** w panelach body padding górny **16** (było 40),
 „place + description” gap **24** (było 16) → treść pod kreską niższa o 16 px (b −16), więc wszystkie boxy +16 (Δ +8).
 Desktop: lewy **93,6**, panele **23,6 · 147,2 · 270,8 · 394,4**. DL: lewy **136**, panele **66 · 180,8 · 295,6 · 410,4**.
