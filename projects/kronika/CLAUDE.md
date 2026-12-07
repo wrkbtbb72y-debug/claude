@@ -250,6 +250,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   okruszków do górnej krawędzi nagłówka (tytuł strony lub tytuł sekcji z kreską pod spodem, np. „Nagłówek” na
   logowaniu `10249:39769`): Desktop Large i Desktop Small **80 px**, Tablet i Mobile **60 px** (w makietach = odstęp
   auto layoutu między okruszkami a nagłówkiem). Zastępuje wcześniejsze 48 px na Mobile.
+- **Odstęp kreski „Section heading” od treści pod nią - zawsze (stała zasada użytkownika, 2026-12-07):** od kreski
+  pod tytułem sekcji / strony do górnej krawędzi następnego elementu: Desktop Large i Desktop Small **40 px**, Tablet
+  **36 px**, Mobile **32 px** (w makietach = odstęp auto layoutu po „Section heading”, a gdy nagłówek kończy sekcję -
+  dolny padding tej sekcji).
 - **Nagłówek strony / sekcji z kreską - zawsze instancja (stała zasada użytkownika, 2026-12-07):** każdy tytuł strony
   lub sekcji z kreską pod spodem (wzór: „Wybierz sposób logowania” na logowaniu `10249:39769`) = **instancja zestawu
   „Section heading”** `3350:38625` (strona „- KOMPONENTY - nowe (robocze)”), nigdy ręczna ramka tekst + linia. Wariant
@@ -2087,6 +2091,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   szerokość z siatki (650 / 486 / 579,5; Mobile Fill).
   **Potem (prośba użytkownika): na desktopach białe tło na 8 kolumn** - karta DL **873,33**, DS **628** (wyrównana do
   lewej); pola i przycisk w środku bez zmian (650 / 486). Tablet i Mobile: tło na całą kolumnę treści (778 / 358).
+- 2026-12-07 - **Nowa zasada: kreska „Section heading” → następny element 40 / 40 / 36 / 32** (użytkownik). Zastosowana
+  na wszystkich 28 nagłówkach makiet strony „formularz rejestracyjny” (rejestracja kroki 1-3, logowanie, logowanie
+  formularzem): było 60 (tytuły stron DL/DS i wszędzie na logowaniu), 48 (Tablet rejestracja), 40 („Nie masz jeszcze
+  konta?” i Mobile rejestracja). Logowanie formularzem: odstęp = dolny padding „Section / Login”.
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
