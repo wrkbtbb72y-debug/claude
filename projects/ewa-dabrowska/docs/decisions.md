@@ -1701,3 +1701,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** na stronie `/projects` (`Fpug2BJ7t`) dodana instancja navi-top **top-bar** (`wKkClCKKJ`, wariant „Navi black” `X9aezXAzQ`): pierwsza warstwa breakpointu Desktop, absolute top/left/right 0, z-index 10. Padding jak na Home: Desktop 18 / 56, Tablet 18 / 20, Phone 12. Animacja wejścia jak na Home (In View, y −40, 0,4 s, także przy wyjściu).
 - Pasek leży bezpośrednio na stronie (jak na Home), nie w Layout Template - w tym projekcie szablonów jeszcze nie ma.
 - **Powód:** prośba Piotra.
+
+## 2026-12-07 - Heavy Professionals: wysuwanie paska tylko na Home
+
+- **Decyzja:** animacja wysuwania paska po załadowaniu strony ma działać tylko na Home. Wariant **Navi white** (`UM2pca82o`, używany na Home) zachowuje efekt Appear „On Load” (y −60, 1 s, opóźnienie 1,6 s - zgrane z hasłem hero). Z wariantu **Navi black** (`X9aezXAzQ`) ten efekt usunięty, a pasek na `/projects` (`wKkClCKKJ`) nie ma już własnego efektu „In View”.
+- **Zasada:** Home = „Navi white” z animacją; podstrony = „Navi black”, bez animacji. Gdyby podstrona potrzebowała jasnego paska, wysunie się (bo „Navi white” ma animację) - wtedy trzeba dodać trzeci wariant bez efektu.
+- **Powód:** prośba Piotra.
