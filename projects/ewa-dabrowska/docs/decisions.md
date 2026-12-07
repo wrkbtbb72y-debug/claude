@@ -1665,3 +1665,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Wniosek:** spowolnienie bez kodu przy zachowaniu kolejności wymaga, żeby przesunięcie było mniejsze od odstępu między panelami,
   a panel był poza ekranem przed startem zwalniania. Przy 50% i oknie ~900 px to odstęp ok. 1150 px między panelami (zamiast 512),
   czyli sekcja dłuższa o ok. 1900 px scrolla. Przy obecnych odstępach żaden stopień spowolnienia tym sposobem nie zadziała czysto.
+
+## 2026-12-07 - Locations v2: kreski nad tytułami paneli jak kreska paska nawigacji
+- **Decyzja:** górne kreski title row w 4 panelach (Desktop i DL): kolor Night, krycie 10% (było Night 35% w kolorze).
+- **Powód:** prośba Piotra - ten sam odcień co kreska paska navi-top.
