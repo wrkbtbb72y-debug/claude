@@ -1957,6 +1957,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   na Mobile przycisk na całą szerokość. Okruszki 20 px od góry, okruszki → tytuł 80/60. Na Mobile kroku 3 długi tytuł
   strony zawija się (nadpisanie w instancji: tekst Fill + zawijanie) - komponent „Section heading” ma tekst Hug i długie
   tytuły wychodzą poza ramkę; do decyzji, czy poprawić w komponencie (jak w „Section subheading”).
+- 2026-12-07 - **Rejestracja: bez przerwy między treścią a stopką** (zgłoszenie użytkownika: zbędne 23 / 13 / 1 px).
+  12 makiet rejestracji (kroki 1-3 × 4 breakpointy) miało stopkę ustawioną ręcznie (bez auto layoutu) z przerwą
+  23 (DL krok 1), 9 (DL kroki 2-3), 13 (DS, Tablet), 1 px (Mobile). Teraz jak logowanie: pionowy auto layout,
+  kolejność nawigacja → sekcja → stopka, odstęp 0, wysokość Hug - przerwa nie wróci po zmianach treści. Makiety
+  logowania były już poprawne. Uwaga: ramki `10925:78361` już nie ma (makiety leżą wprost na stronie
+  „formularz rejestracyjny”).
 
 - 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
   i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
