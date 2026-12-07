@@ -67,6 +67,9 @@ Desktop Large 260/60/160 px, gap 40, Paper, z-index 5), bo przy szablonie breakp
 breakpointach. Sekcje **featured-tiles** `SjTZdp40g` (kafelki „Latest project” i „Projects map”) oraz **works-grid**
 `Wh3PMAP_y` zostały **usunięte** (prośba Piotra) - opis niżej jest historyczny. Pole CMS Works offset nie jest już nigdzie używane.
 
+**Przełącznik = „Grid / List” (2026-12-07):** tekst `aquSvwxTG` „Gallery” → **„Grid”** (oba breakpointy; nazwy ramek i wartość
+zmiennej View = „gallery” bez zmian). Na DL tekst „List” `BvaIEMU6H` miał stałą szerokość 58,5 px - teraz auto, więc kreski
+(przypięte lewo/prawo 0 do zakładki) mają dokładnie szerokość napisów.
 **Widok List (2026-12-06, działa):** zmienna strony **View** `gZoeqLUl3` (string, start „gallery”, parametr adresu `view` - więc
 `/prace?view=list` otwiera od razu listę). Klik w **gallery-tab** `dF3USK9XW` / **list-tab** `ykRHnUXyJ` (nowa ramka wokół „List”
 `BvaIEMU6H`, z własną kreską **active-underline** `I9C2xjhTd`) = akcja Set Variable (View = gallery / list). Kreski i widoki mają
@@ -177,6 +180,9 @@ prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-1
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
 ~~**PANELE 50% WOLNIEJ (2026-12-07)**~~ - wycofane tego samego dnia (zob. decisions.md): efekty Scroll Transform z paneli
 i 8 znaczników `slow-start-*` / `slow-end-*` usunięte, ruch paneli = sam sticky jak niżej.
+
+**KRESKI TITLE ROW (2026-12-07, oba breakpointy):** „line top” w title row paneli (`Bggr33x2F`, `p6RJnVgBb`, `RGTggXRgi`, `guk1G7K_d`)
+= token **Night** przy kryciu warstwy **0,1** (jak kreska paska navi-top na `/prace`; było rgba(27,27,27,0.35)). „line bottom” dalej ukryte.
 
 **BODY 16 / GAP 24 (2026-12-07, NAJNOWSZE dla paddingów boxów, oba breakpointy):** w panelach body padding górny **16** (było 40),
 „place + description” gap **24** (było 16) → treść pod kreską niższa o 16 px (b −16), więc wszystkie boxy +16 (Δ +8).

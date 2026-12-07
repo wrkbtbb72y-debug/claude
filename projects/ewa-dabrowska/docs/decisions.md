@@ -1665,3 +1665,52 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Wniosek:** spowolnienie bez kodu przy zachowaniu kolejności wymaga, żeby przesunięcie było mniejsze od odstępu między panelami,
   a panel był poza ekranem przed startem zwalniania. Przy 50% i oknie ~900 px to odstęp ok. 1150 px między panelami (zamiast 512),
   czyli sekcja dłuższa o ok. 1900 px scrolla. Przy obecnych odstępach żaden stopień spowolnienia tym sposobem nie zadziała czysto.
+
+## 2026-12-07 - Locations v2: kreski nad tytułami paneli jak kreska paska nawigacji
+- **Decyzja:** górne kreski title row w 4 panelach (Desktop i DL): kolor Night, krycie 10% (było Night 35% w kolorze).
+- **Powód:** prośba Piotra - ten sam odcień co kreska paska navi-top.
+
+## 2026-12-07 - `/prace`: przełącznik „Grid / List” zamiast „Gallery / List”
+- **Decyzja:** etykieta „Gallery” → „Grid” (równa długość nazw, symetryczny przełącznik). Kreska pod aktywną opcją = szerokość napisu
+  (na DL usunięta stała szerokość 58,5 px tekstu „List”). Zmienna View dalej przyjmuje „gallery” / „list” (`?view=list` działa).
+- **Powód:** prośba Piotra.
+
+## 2026-12-07 - Heavy Professionals: nowa podstrona `/projects` z samym intro
+
+- **Decyzja:** w projekcie „Heavy Professionals” powstała strona **Projects** (`Fpug2BJ7t`, ścieżka `/projects`; breakpointy Desktop `ZjEaaStc1`, Tablet `eVsIWaTfQ`, Phone `oDR5W1m24`). Na razie ma tylko intro przeniesione ze strony Works w Ewa Dąbrowska Official (węzeł `Ygbxur3Y3`): etykieta „Projects” + zdanie „My projects reflect my dedication to timelessness, beauty and the enrichment of everyday life.”. Projekt źródłowy tylko czytany, bez zmian.
+- **Budowa:** `main` (`xOk9Itpre`, padding boczny 60 / 24 / 16) → `intro` (`S26bLNKJM`, section, 70vh, na Phone 60vh, padding górny 80, max 1400, kotwica `projects-intro`) → `intro-text` (gap 12) → label (preset **Heading 2** `XuT79LtD0`, kolor Night) i statement (h1, nowy preset **Intro Statement** `aeeNpzBDf`: Instrument Serif 48 / 40 / 32 px, interlinia 120%, max 773 px, wyśrodkowany, kolor Night). Tło strony Paper.
+- Nowy preset, bo w tym projekcie nie ma odpowiednika presetu „Body” ze źródła (Instrument Serif 48/40). Na Desktopie (1200) zdanie łamie się na 3 linie, w źródle (40 px przy szerokości < 1473) na 2.
+- **Do zrobienia:** strona nie ma jeszcze top-bara ani stopki (prośba: „na razie samo intro”) i nie jest podlinkowana z Home.
+- **Powód:** prośba Piotra.
+
+## 2026-12-07 - Heavy Professionals: wariant „Navi black” paska górnego
+
+- **Decyzja:** komponent navi-top (`kXt1_NbzS`) ma drugi wariant **Navi black** (`X9aezXAzQ`, obok wariantu głównego „Navi white” `UM2pca82o`). Różni się tylko kolorem: logo (`X9aezXAzQCyqmIFAYB`) i kreski hamburgera (`X9aezXAzQM6zZu2sto`, zmienna „Lines color”) mają kolor **Night** (#1B1B1B) zamiast zmiennej „Bar color”. Układ, padding i animacja wejścia dziedziczone z „Navi white”.
+- Uwaga: w wariancie Navi black właściwość „Bar color” instancji nie zmienia koloru (kolor jest wpisany na stałe w wariancie).
+- **Powód:** prośba Piotra - pasek na jasne strony (np. `/projects`). Na razie żadna instancja nie używa tego wariantu.
+
+## 2026-12-07 - Heavy Professionals: kreska pod paskiem navi-top wraca (oba warianty)
+
+- **Decyzja:** w komponencie navi-top (`kXt1_NbzS`) dodana dolna kreska jak w Ewa Dąbrowska Official (wariant menu-closed, `navi-line-wrap`): ramka `navi-line-wrap` (`ErEdWOD9N`, absolute na dole ramki `navi`, padding boczny 24 px) z kreską `Navi-line` (`nfJXqgJk7`, 3 px, maska z odręcznie rysowanej linii SVG skopiowanej ze źródła). Kolor: w „Navi white” zmienna **Bar color**, w „Navi black” stały **Night** (`X9aezXAzQnfJXqgJk7`). Krycie z nowej zmiennej komponentu **Line opacity** (domyślnie 0,1, jak w źródle).
+- Różnica wobec źródła: zamiast dwóch pustych ramek o szerokości 0 i zmiennej „Line inset” jest zwykły padding 24 px (Framer zgłaszał ostrzeżenia o zerowej szerokości). Wygląd ten sam.
+- Odwraca to częściowo decyzję „top-bar bez rozwijanego menu” (2026-12-06), w której cienką linię pod paskiem usunięto.
+- **Powód:** prośba Piotra.
+
+## 2026-12-07 - Heavy Professionals: pasek Navi black na `/projects`
+
+- **Decyzja:** na stronie `/projects` (`Fpug2BJ7t`) dodana instancja navi-top **top-bar** (`wKkClCKKJ`, wariant „Navi black” `X9aezXAzQ`): pierwsza warstwa breakpointu Desktop, absolute top/left/right 0, z-index 10. Padding jak na Home: Desktop 18 / 56, Tablet 18 / 20, Phone 12. Animacja wejścia jak na Home (In View, y −40, 0,4 s, także przy wyjściu).
+- Pasek leży bezpośrednio na stronie (jak na Home), nie w Layout Template - w tym projekcie szablonów jeszcze nie ma.
+- **Powód:** prośba Piotra.
+
+## 2026-12-07 - Heavy Professionals: wysuwanie paska tylko na Home
+
+- **Decyzja:** animacja wysuwania paska po załadowaniu strony ma działać tylko na Home. Wariant **Navi white** (`UM2pca82o`, używany na Home) zachowuje efekt Appear „On Load” (y −60, 1 s, opóźnienie 1,6 s - zgrane z hasłem hero). Z wariantu **Navi black** (`X9aezXAzQ`) ten efekt usunięty, a pasek na `/projects` (`wKkClCKKJ`) nie ma już własnego efektu „In View”.
+- **Zasada:** Home = „Navi white” z animacją; podstrony = „Navi black”, bez animacji. Gdyby podstrona potrzebowała jasnego paska, wysunie się (bo „Navi white” ma animację) - wtedy trzeba dodać trzeci wariant bez efektu.
+- **Powód:** prośba Piotra.
+
+## 2026-12-07 - Heavy Professionals: pasek stopki w stacku stopki (Home)
+
+- **Decyzja:** pasek stopki (komponent Footer Bar `nF0tJCDj3`) nie jest już przypięty `fixed` do góry okna z efektem przewijania (zmiana wariantu Hidden/Visible na znaczniku `footer-revealed-marker`). Nowa instancja `footer-bar` (`DzU_jFctR`) jest pierwszym dzieckiem sekcji `Footer` (`Ov5Codofq`), nad `footer-top`, i odsłania się razem ze stopką. Warianty: Desktop/Tablet „Desktop Visible”, Phone „Phone Visible”. Stary `footer-bar-fixed` (`PXEcU5ZrW`) usunięty.
+- **Korekta układu:** padding górny `footer-top` zmniejszony o wysokość paska: Desktop 120 → 52, Tablet 60 → 24, Phone 64 → 16.
+- **Zostało:** warianty „Hidden” w komponencie i znacznik `footer-revealed-marker` (`joioBQhKQ`) nie są już używane - można je usunąć. Brak animacji wysunięcia paska (można dodać Appear „In View”).
+- **Powód:** prośba Piotra - prostsza konstrukcja, pasek związany z sekcją.
