@@ -22,7 +22,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   - Wyjątek tylko na wyraźną prośbę użytkownika w danej sesji (np. krótka zmiana komponentu na „Buttons”
     w oryginale, gdy przeniesienie komponentów z kopii psuje powiązania instancji).
   - **Każda zmiana w kopii → wpis w `docs/przeniesienia.md`** (data, opis, gdzie w kopii, dokąd w oryginale,
-    status) i znacznik w kopii: zmienione ramki w sekcji „🟡 DO PRZENIESIENIA” (po przeniesieniu sekcję usuwamy).
+    status). **W Figmie nic nie oznaczamy** - bez sekcji „🟡 DO PRZENIESIENIA” ani innych znaczników (decyzja użytkownika
+    2026-12-07: „nie oznaczaj sekcją, pamiętaj po prostu”); jedynym zapisem jest `docs/przeniesienia.md`.
   - **Na początku każdej sesji o Kronice** pokaż użytkownikowi listę pozycji „do przeniesienia”. Gdy użytkownik
     powie „przeniesione” (albo sprawdzisz odczytem oryginału, że jest), odhacz pozycję.
   - **Nową kopię robimy tylko, gdy lista jest pusta** (oryginał zmieniają inni, kopia się starzeje). Po
@@ -1846,8 +1847,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   breakpointy po akceptacji.
 
 - 2026-12-07 - **Figma (kopia robocza), rejestracja krok 1: Desktop Small / Tablet / Mobile** (prośba użytkownika,
-  makieta Desktop Large `12034:7923`). Strona „formularz rejestracyjny” (`12034:7878`), sekcja „🟡 DO PRZENIESIENIA -
-  rejestracja krok 1…” `12047:9233`: **Desktop Small** `12047:5526` (x 3600), **Tablet** `12047:6779` (x 4724),
+  makieta Desktop Large `12034:7923`). Strona „formularz rejestracyjny” (`12034:7878`), luzem na stronie (sekcja-znacznik usunięta
+  na prośbę użytkownika): **Desktop Small** `12047:5526` (x 3600), **Tablet** `12047:6779` (x 4724),
   **Mobile** `12047:8010` (x 5634), y −8082. Nawigacja, „Section heading” i „Footer desktop” w wariancie breakpointu,
   style H3 / Body 3 z grupy breakpointu, okruszki 15 / 14 / 14 px, stopka bez odstępu nad sobą (na DL jest 10 px - nie
   ruszano). „Section / Rejestracja”: padding 20/36/140/36, 20/16/120/16, 20/16/100/16; odstęp nagłówek → treść

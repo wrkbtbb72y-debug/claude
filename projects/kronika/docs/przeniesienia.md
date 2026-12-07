@@ -1,6 +1,7 @@
 # Kronika - lista przeniesień (kopia robocza → oryginał w Figmie)
 
-Zasada opisana w `../CLAUDE.md` (sekcja „Figma - praca na KOPII ROBOCZEJ”). Claude dopisuje tu każdą zmianę
+Zasada opisana w `../CLAUDE.md` (sekcja „Figma - praca na KOPII ROBOCZEJ”). W Figmie zmian nie oznaczamy
+(bez sekcji „🟡 DO PRZENIESIENIA”) - ta lista jest jedynym zapisem. Claude dopisuje tu każdą zmianę
 zrobioną w kopii roboczej. Użytkownik przenosi ją do oryginału (kopiuj / wklej) i mówi „przeniesione”, wtedy
 pozycja dostaje `[x]`.
 
@@ -58,8 +59,7 @@ pozycja dostaje `[x]`.
       na komponenty oryginału.
 
 - [ ] 2026-12-07 - **Rejestracja krok 1 „Formularz rejestracyjny”: Desktop Small, Tablet i Mobile** (kopie makiety
-      Desktop Large `12034:7923`). Kopia: strona „formularz rejestracyjny” (`12034:7878`), sekcja „🟡 DO PRZENIESIENIA -
-      rejestracja krok 1 (Desktop Small / Tablet / Mobile)” `12047:9233` z ramkami „Desktop Small” `12047:5526`,
+      Desktop Large `12034:7923`). Kopia: strona „formularz rejestracyjny” (`12034:7878`), ramki „Desktop Small” `12047:5526`,
       „Tablet” `12047:6779`, „Mobile” `12047:8010` (w rzędzie na prawo od Desktop Large, odstęp 100).
       Oryginał: strona „formularz rejestracyjny” (`10327:55568`), wkleić obok makiety kroku 1 Desktop Large.
       Uwagi: instancje „Podwójna nawigacja”, „Section heading”, „Footer desktop”, „Pole formularza”, „Przycisk CTA 46 px”
