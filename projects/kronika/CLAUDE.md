@@ -2015,7 +2015,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
       Desktop Primary (28/20 px zamiast 26/18 px — wymaga zmiany presetów, wpływa na całą stronę).
 - [ ] Uzupełnić brief (pola TODO powyżej).
 - [ ] Figma: podstrony z przyciskiem „Powrót” między okruszkami a tytułem (13 makiet, wpis 2026-12-07) - jak
-      stosować zasadę okruszki → nagłówek 80 / 60.
+      stosować zasadę okruszki → nagłówek 80 / 60. Propozycja Claude: usunąć „Powrót” (dubluje okruszki i „Anuluj”)
+      i dać okruszki → tytuł 80 / 60; alternatywa: okruszki → 20 → „Powrót” → 80 / 60 → tytuł. Wrócić później (użytkownik).
 - [ ] „Lista obiektów”: ustalić kolejność filtrów (obecnie Kategoria, Instytucja, Data
       publikacji, Autor, Więcej).
 - [ ] „Lista obiektów”: akceptacja makiety Desktop Large i wariantu wyników wyszukiwania;
