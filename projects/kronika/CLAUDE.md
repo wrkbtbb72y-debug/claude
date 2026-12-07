@@ -2007,6 +2007,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „Wiersz / …” (Imię i nazwisko, Nazwa użytkownika z „Pustą kolumną”, Email, Hasło, Kontakt) na DL, DS i Tablecie -
   15 wierszy; pola Fill, więc szersze o 2 px (DL 385, DS 263, Tablet 338). Mobile bez zmian (pola jedno pod drugim,
   odstęp pionowy 24); wzornik „Pole formularza - wzornik” (48) bez zmian.
+- 2026-12-07 - **Rejestracja krok 1: odstęp pionowy między rzędami pól 24 → 28 px** (prośba użytkownika). Na DL
+  użytkownik sam owinął 4 rzędy „Dane osobowe” w ramkę „Frame 427320013” `11052:82080`
+  (w „Pola”, nad infoboksem) - tej ramce odstęp 28; taka sama ramka dodana na DS `11072:10699`, Tablecie `11072:10700`
+  i Mobile `11072:10701`. Odstęp rzędy → infoboks hasła zostaje **24** („Pola” g24). „Pola” w „Dane kontaktowe”
+  (1 rząd) 28. Mobile: pola jedno pod drugim w rzędzie też 28 (każde pole to osobny „rząd”).
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
