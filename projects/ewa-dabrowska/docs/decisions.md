@@ -1674,3 +1674,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** etykieta „Gallery” → „Grid” (równa długość nazw, symetryczny przełącznik). Kreska pod aktywną opcją = szerokość napisu
   (na DL usunięta stała szerokość 58,5 px tekstu „List”). Zmienna View dalej przyjmuje „gallery” / „list” (`?view=list` działa).
 - **Powód:** prośba Piotra.
+
+## 2026-12-07 - Heavy Professionals: nowa podstrona `/projects` z samym intro
+
+- **Decyzja:** w projekcie „Heavy Professionals” powstała strona **Projects** (`Fpug2BJ7t`, ścieżka `/projects`; breakpointy Desktop `ZjEaaStc1`, Tablet `eVsIWaTfQ`, Phone `oDR5W1m24`). Na razie ma tylko intro przeniesione ze strony Works w Ewa Dąbrowska Official (węzeł `Ygbxur3Y3`): etykieta „Projects” + zdanie „My projects reflect my dedication to timelessness, beauty and the enrichment of everyday life.”. Projekt źródłowy tylko czytany, bez zmian.
+- **Budowa:** `main` (`xOk9Itpre`, padding boczny 60 / 24 / 16) → `intro` (`S26bLNKJM`, section, 70vh, na Phone 60vh, padding górny 80, max 1400, kotwica `projects-intro`) → `intro-text` (gap 12) → label (preset **Heading 2** `XuT79LtD0`, kolor Night) i statement (h1, nowy preset **Intro Statement** `aeeNpzBDf`: Instrument Serif 48 / 40 / 32 px, interlinia 120%, max 773 px, wyśrodkowany, kolor Night). Tło strony Paper.
+- Nowy preset, bo w tym projekcie nie ma odpowiednika presetu „Body” ze źródła (Instrument Serif 48/40). Na Desktopie (1200) zdanie łamie się na 3 linie, w źródle (40 px przy szerokości < 1473) na 2.
+- **Do zrobienia:** strona nie ma jeszcze top-bara ani stopki (prośba: „na razie samo intro”) i nie jest podlinkowana z Home.
+- **Powód:** prośba Piotra.
