@@ -1857,7 +1857,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   48), karta formularza padding 48, odstęp grup 48, pola w 2 kolumnach. **Tablet:** stepper i „Masz już konto?” nad
   kartą (odstęp 40), karta na całą szerokość, padding 40, pola w 2 kolumnach. **Mobile:** jak Tablet, odstęp 32, karta
   padding 24, odstęp grup 40, **pola w 1 kolumnie** (wiersze pionowe, odstęp 24, „Pusta kolumna” ukryta), „Anuluj”
-  i „Dalej” obok siebie po połowie szerokości. Uwaga: sekcji „🟡 DO PRZENIESIENIA - rejestracja krok 2 i 3” `12041:2913`
+  i „Dalej” obok siebie po połowie szerokości. **Stepper na Tablecie i Mobile poziomo** (prośba użytkownika, ten sam dzień):
+  Tablet - kroki w jednej linii (znacznik + etykieta obok, odstęp 16), między nimi poziome łączniki 1 px #1A1A1A 20 %
+  (Fill); Mobile - rząd „Znaczniki” `12051:7313` (znaczniki 32 px + łączniki Fill, odstęp 8) i pod nim rząd
+  „Etykiety” `12051:7314` (odstęp 8, etykiety 110 px z zawijaniem: lewa do lewej, środkowa wyśrodkowana, prawa do
+  prawej - każda pod swoim znacznikiem). Zasada na kolejne kroki rejestracji: na Tablecie i Mobile stepper poziomo. Uwaga: sekcji „🟡 DO PRZENIESIENIA - rejestracja krok 2 i 3” `12041:2913`
   już nie ma na stronie (ramki kroków 2 i 3 leżą luzem nad krokiem 1) - zmienił użytkownik. Kroki 2 i 3 nadal tylko DL.
 
 ## Do zrobienia

@@ -60,7 +60,7 @@ pozycja dostaje `[x]`.
 
 - [ ] 2026-12-07 - **Rejestracja krok 1 „Formularz rejestracyjny”: Desktop Small, Tablet i Mobile** (kopie makiety
       Desktop Large `12034:7923`). Kopia: strona „formularz rejestracyjny” (`12034:7878`), ramki „Desktop Small” `12047:5526`,
-      „Tablet” `12047:6779`, „Mobile” `12047:8010` (w rzędzie na prawo od Desktop Large, odstęp 48).
+      „Tablet” `12047:6779`, „Mobile” `12047:8010` (w rzędzie na prawo od Desktop Large, odstęp 48). Na Tablecie i Mobile stepper poziomo.
       Oryginał: strona „formularz rejestracyjny” (`10327:55568`), wkleić obok makiety kroku 1 Desktop Large.
       Uwagi: instancje „Podwójna nawigacja”, „Section heading”, „Footer desktop”, „Pole formularza”, „Przycisk CTA 46 px”
       i ikon lucide - po wklejeniu sprawdzić, czy wskazują na komponenty oryginału.
