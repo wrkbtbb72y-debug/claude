@@ -1651,3 +1651,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-07 - Locations v2: body panelu 16, place + description gap 24
 - **Decyzja:** w każdym panelu (Desktop i DL) body padding górny 16, gap miejsca i opisu 24; paddingi boxów +16, żeby blok został wyśrodkowany.
 - **Powód:** prośba Piotra.
+
+## 2026-12-07 - Locations v2: panele dojeżdżają o 50% wolniej (Scroll Transform) - 🟡 do sprawdzenia w Preview
+- **Decyzja:** zamiast przebudowy torów kompensujący Scroll Transform na każdym panelu: y −700 → 0 na ostatnich 1400 px scrolla
+  przed dokowaniem (znaczniki `slow-start-*` / `slow-end-*`). Dokowanie, mapa i pasek postępu bez zmian; obecny mechanizm sticky zostaje,
+  więc wycofanie = usunięcie efektu i znaczników.
+- **Powód:** prośba Piotra (wariant 2, „wolniej o 50%”). Scroll Speed odrzucony (działa też po zadokowaniu).
+- **Ryzyko:** Scroll Transform na `/prace` bywał wcześniej skokowy; na Home (ten sam typ, znaczniki + interpolacja) działa płynnie.
+  Przy bardzo wysokim oknie (> ok. 1100 px) panel może wjechać na dół ekranu jeszcze z pełną prędkością i zwolnić dopiero w kadrze.

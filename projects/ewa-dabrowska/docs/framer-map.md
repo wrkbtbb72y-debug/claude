@@ -175,6 +175,15 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+**PANELE 50% WOLNIEJ (2026-12-07, NAJNOWSZE dla ruchu paneli, oba breakpointy):** tory, boxy sticky i kroki mapy/paska bez zmian
+(panele dokują w tych samych miejscach). Każdy panel (`jfuYlBznC`, `Qe0COnD_9`, `olpF8bsDy`, `bzvj3WE7p`) ma Scroll Transform
+„onScrollTarget”, viewport **start**: y **−700 px** przy znaczniku startu → **0** przy znaczniku dokowania (liniowo między nimi),
+czyli przez ostatnie **1400 px** scrolla przed dokowaniem panel jedzie z połową prędkości. Znaczniki (absolute w panels cell, 1 × 1 px):
+start = top toru − 1400, dok = top toru (DL własne topy): herd `oXXHaJtM0` / `mt6LLKamV`, słoneczny `Gau5yGzDV` / `wffhV17lk`,
+kłos `G5hSBPDSW` / `xtPjL_v5P`, pełzacze `posfN2KCz` / `XSLyVtwu4` (elementId `slow-start-*` / `slow-end-*`).
+Przy zmianie topów torów („+x między panelami”) przesuń też oba znaczniki danego panelu o to samo. Wycofanie = usunąć efekt z 4 paneli
+i 8 znaczników. Uwaga: przy połowie prędkości odstępy między jadącymi panelami na ekranie też są o połowę mniejsze.
+
 **BODY 16 / GAP 24 (2026-12-07, NAJNOWSZE dla paddingów boxów, oba breakpointy):** w panelach body padding górny **16** (było 40),
 „place + description” gap **24** (było 16) → treść pod kreską niższa o 16 px (b −16), więc wszystkie boxy +16 (Δ +8).
 Desktop: lewy **93,6**, panele **23,6 · 147,2 · 270,8 · 394,4**. DL: lewy **136**, panele **66 · 180,8 · 295,6 · 410,4**.
