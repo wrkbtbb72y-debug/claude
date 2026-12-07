@@ -1987,6 +1987,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „formularz rejestracyjny”).
 - 2026-12-07 - **Rejestracja krok 1: odstęp między zgodami (checkboxy) 16 px** (prośba użytkownika). Ramka „Zgody”
   DL `10925:72091` 20 → 16; DS `10925:72511`, Tablet `10925:72601`, Mobile `10925:72691` miały już 16.
+- 2026-12-07 - **Rejestracja krok 1: tekst w infoboksie „Podpowiedź / Hasło” w stylu „Body 4 Thin”** (prośba
+  użytkownika; 15 px / 400 / 150 %, kolor #656766 bez zmian). DL `10925:72079` już miał ten styl; DS `10925:72499`,
+  Tablet `10925:72589`, Mobile `10925:72679` - zmiana z „Body 6 Footer” (13 px). Infoboksy wyższe (makiety Hug).
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
