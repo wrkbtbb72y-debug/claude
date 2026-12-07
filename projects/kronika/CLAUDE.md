@@ -2012,6 +2012,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   (w „Pola”, nad infoboksem) - tej ramce odstęp 28; taka sama ramka dodana na DS `11072:10699`, Tablecie `11072:10700`
   i Mobile `11072:10701`. Odstęp rzędy → infoboks hasła zostaje **24** („Pola” g24). „Pola” w „Dane kontaktowe”
   (1 rząd) 28. Mobile: pola jedno pod drugim w rzędzie też 28 (każde pole to osobny „rząd”).
+- 2026-12-07 - **Rejestracja krok 3: nowy tekst karty** (prośba użytkownika, ze zrzutu; na DL zmienił sam): śródtytuł
+  „Witamy w portalu KRONIK@”, lista w trybie rozkazującym („Twórz kolekcje…”, „Dodawaj interesujące adnotacje…”,
+  „Poznawaj bliżej zasoby…”, „Miej wpływ na rozwój portalu…”). Przeniesione 1:1 z DL na DS / Tablet / Mobile.
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
