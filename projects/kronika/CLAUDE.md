@@ -2078,8 +2078,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Mobile pełna szerokość. W karcie: „Pole obowiązkowe”, pola = instancje „Pole formularza” z rejestracji (odstęp 28, przy
   nazwie użytkownika bez ikony info), link „Zapomniałeś hasła?” (kopia stylu linku „Regulaminem”), przycisk CTA Primary
   „Zaloguj się” (200 px, Mobile Fill; padding nad 16). Sekcja „Nie masz jeszcze konta?” zostawiona jak na logowaniu.
-  Do decyzji: „Zapomniałeś hasła?” (forma męska z obecnej strony) → np. „Nie pamiętasz hasła?”; literówka „w pełnim”
-  w „Nie masz jeszcze konta?” (też na ekranie logowania).
+  Do decyzji: „Zapomniałeś hasła?” (forma męska z obecnej strony) → np. „Nie pamiętasz hasła?”. Literówka „w pełnim”
+  w „Nie masz jeszcze konta?” **poprawiona na „w pełni”** (prośba użytkownika, 8 tekstów: logowanie i logowanie
+  formularzem, 4 breakpointy).
   **Tego samego dnia: białe tło formularza na całą szerokość** (prośba użytkownika). Makiety mają teraz 3 sekcje pod
   nawigacją: „Section / Login” (szara, okruszki + tytuł, dół 60), **„Section / Formularz logowania”** (biała, pełna szerokość,
   padding boczny jak strona, góra/dół 60 / 60 / 48 / 40; DL `11101:12934`, DS `11101:12936`, T `11101:12938`, M
