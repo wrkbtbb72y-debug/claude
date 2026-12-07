@@ -2111,8 +2111,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Rejestracja krok 1: Tablet `10925:72563`, Mobile `10925:72653` - ramka pozioma, **odstęp 12** (użytkownik: „jak w jednej
   linii, to gap 12”), wyrównanie do linii bazowej.
   DL `10925:72053` i DS `10925:72473` - pytanie i link jeden pod drugim (odstęp 4), jak wcześniej.
-- 2026-12-07 - **Białe karty na Tablecie: padding boczny 40 → 28** (prośba użytkownika, wzór `10925:72566`). Rejestracja
-  krok 1 `10925:72566`, krok 2 `11037:9191`, krok 3 `11037:12606`, logowanie formularzem `11097:11940`; góra/dół 40 bez zmian.
+- 2026-12-07 - **Białe karty na Tablecie: padding 32 ze wszystkich stron** (najpierw boczny 28, potem decyzja użytkownika:
+  32 wszędzie; skala kart DL/DS 48 → Tablet 32 → Mobile 24). Rejestracja krok 1 `10925:72566`, krok 2 `11037:9191`,
+  krok 3 `11037:12606`, logowanie formularzem `11097:11940`.
   **Tego samego dnia: białe tło formularza na całą szerokość** (prośba użytkownika). Makiety mają teraz 3 sekcje pod
   nawigacją: „Section / Login” (szara, okruszki + tytuł, dół 60), **„Section / Formularz logowania”** (biała, pełna szerokość,
   padding boczny jak strona, góra/dół 60 / 60 / 48 / 40; DL `11101:12934`, DS `11101:12936`, T `11101:12938`, M
