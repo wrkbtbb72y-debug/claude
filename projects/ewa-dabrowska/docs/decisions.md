@@ -1695,3 +1695,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Różnica wobec źródła: zamiast dwóch pustych ramek o szerokości 0 i zmiennej „Line inset” jest zwykły padding 24 px (Framer zgłaszał ostrzeżenia o zerowej szerokości). Wygląd ten sam.
 - Odwraca to częściowo decyzję „top-bar bez rozwijanego menu” (2026-12-06), w której cienką linię pod paskiem usunięto.
 - **Powód:** prośba Piotra.
+
+## 2026-12-07 - Heavy Professionals: pasek Navi black na `/projects`
+
+- **Decyzja:** na stronie `/projects` (`Fpug2BJ7t`) dodana instancja navi-top **top-bar** (`wKkClCKKJ`, wariant „Navi black” `X9aezXAzQ`): pierwsza warstwa breakpointu Desktop, absolute top/left/right 0, z-index 10. Padding jak na Home: Desktop 18 / 56, Tablet 18 / 20, Phone 12. Animacja wejścia jak na Home (In View, y −40, 0,4 s, także przy wyjściu).
+- Pasek leży bezpośrednio na stronie (jak na Home), nie w Layout Template - w tym projekcie szablonów jeszcze nie ma.
+- **Powód:** prośba Piotra.
