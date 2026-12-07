@@ -175,6 +175,13 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+**DL: RÓWNE ODCINKI 100 PX (2026-12-07, NAJNOWSZE dla Desktop Large, ma pierwszeństwo przed liczbami DL niżej):** padding górny scope
+`yghm4yJDr` na DL **100** (zmiana Piotra; Desktop 219) = scroll od zatrzymania paska do zatrzymania lewej kolumny. Opóźnienie Herda też
+**100** (było 250) = scroll od zatrzymania lewej kolumny do zatrzymania Herda. DL: topy torów paneli **100/484/868/1252**, travel bez zmian
+1312/928/544/160, R = lewy travel `WhAR4ztiK` **1412**, panels cell **2030**, tor paska `BcCcFn556` **1571** (= padding scope + 59 + R);
+kroki paska herd [0, 484] · sł [484, 384] · kł [868, 384] · pe [1252, 160] (europe bez zmian); mapa [0, 312] · [312, 384] · [696, 384] · [1080, 332].
+Ogólnie: tor paska = padding scope + 59 + R (przy zmianie paddingu scope zawsze przeliczyć tor paska). Zmiana opóźnienia Herda o x: topy torów,
+R, panels cell, tor paska, topy kroków (poza pierwszymi) o x; pierwszy krok paska i mapy krótszy/dłuższy o x.
 **⚠ Od 2026-12-05 Desktop = Desktop Large** (układ Piotra; wartości z tego akapitu mają pierwszeństwo przed opisem niżej):
 scope gap 160 · stary nagłówek `i0L3QGfV3`/`EV2r4GEit` „Explore the locations…” **usunięty** (2026-12-05) · kolumny: **panele po lewej, mapa po prawej**, gap 40 · panels cell gap 40 ·
 intro wrapper `xvWgkvsMi` **wys. 220, sticky top −51** (= 209 − 40 − 220) z intro bez kreski, padding górny 40, tekst
