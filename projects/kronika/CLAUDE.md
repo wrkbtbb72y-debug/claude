@@ -1997,6 +1997,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   propozycja 1 z 3). Tekst „Hasło musi składać się…” na 4 breakpointach (`10925:72079`, `72499`, `72589`, `72679`)
   #656766 → **#1A1A1A** na tle #F6F6F6: kontrast 5,4:1 → ok. 16:1. Tło bez zmian (biel dałaby tylko 5,8:1).
   Odrzucone: białe tło + ramka (za podobne do pól), niebieskie tło #EAF0FB + #173EA3 (nowy kolor spoza palety).
+- 2026-12-07 - **Rejestracja: checkboxy zgód wg wzoru użytkownika** `11052:82072` (luźna ramka „checkbox” na stronie
+  „formularz rejestracyjny”): kwadrat 20 × 20, białe tło, ramka **1 px #A6A6A6** (inside, było #1A1A1A 60 %), etykieta
+  **„Body 4 Thin”** (15 px / 400, było Body 3 16 px; na DS/T/M styl zdalny z kopii), odstęp 12, wyśrodkowanie w pionie.
+  Zmienione wszystkie 12 ramek „Zgoda / …” (13 lat, Regulamin, RODO × 4 breakpointy). Kolory bez zmian: tekst #1A1A1A
+  (we wzorze #1B1B1B - zostawione #1A1A1A wg zasady kolorów), linki #173EA3 z podkreśleniem, gwiazdka #9A1C31.
+  Checkbox nie jest komponentem (ani wzór, ani makiety) - do decyzji, czy zrobić komponent ze stanami.
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
