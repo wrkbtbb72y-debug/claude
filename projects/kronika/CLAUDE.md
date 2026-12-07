@@ -254,6 +254,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   pod tytułem sekcji / strony do górnej krawędzi następnego elementu: Desktop Large i Desktop Small **40 px**, Tablet
   **36 px**, Mobile **32 px** (w makietach = odstęp auto layoutu po „Section heading”, a gdy nagłówek kończy sekcję -
   dolny padding tej sekcji).
+  **To samo pod „Section subheading”** (użytkownik, 2026-12-07): kreska śródtytułu → następny element 40 / 40 / 36 / 32.
 - **Nagłówek strony / sekcji z kreską - zawsze instancja (stała zasada użytkownika, 2026-12-07):** każdy tytuł strony
   lub sekcji z kreską pod spodem (wzór: „Wybierz sposób logowania” na logowaniu `10249:39769`) = **instancja zestawu
   „Section heading”** `3350:38625` (strona „- KOMPONENTY - nowe (robocze)”), nigdy ręczna ramka tekst + linia. Wariant
@@ -2092,6 +2093,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   `11113:84991` na DL krok 1). Karty kroków 1-3 na DL/DS w ramkach „Karta - odsunięcie 20” (padding góra 20, Fill):
   DS krok 1 `11117:12934`, DL krok 2 `11117:12935`, DS krok 2 `11117:12936`, DL krok 3 `11117:12937`, DS krok 3
   `11117:12938`. Tablet i Mobile bez zmian (tam nawigacja nad treścią).
+- 2026-12-07 - **Odstęp pod „Section subheading” 40 / 40 / 36 / 32** (prośba użytkownika: jak pod Section heading).
+  16 śródtytułów na stronie „formularz rejestracyjny”: „Dane osobowe” / „Dane kontaktowe” → „* Pole obowiązkowe”
+  (było 12; odstęp „Pole obowiązkowe” → pola zostaje 32), „Dziękujemy za rejestrację” / „Witamy w portalu KRONIK@” →
+  treść (było 24).
   **Tego samego dnia: białe tło formularza na całą szerokość** (prośba użytkownika). Makiety mają teraz 3 sekcje pod
   nawigacją: „Section / Login” (szara, okruszki + tytuł, dół 60), **„Section / Formularz logowania”** (biała, pełna szerokość,
   padding boczny jak strona, góra/dół 60 / 60 / 48 / 40; DL `11101:12934`, DS `11101:12936`, T `11101:12938`, M
