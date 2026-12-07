@@ -2054,6 +2054,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - 2026-12-07 - **Rejestracja: padding białej karty na DL 64 → 48** (użytkownik: „64 wydaje się za duży”). Karty kroków
   1-3 na Desktop Large (`10925:72056`, `10925:72142`, `10925:72181`) mają teraz 48 ze wszystkich stron, jak na Desktop
   Small. Pozostałe bez zmian: DS 48, Tablet 40, Mobile 24.
+- 2026-12-07 - **Rejestracja: ikony w kartach kroków 2 i 3: 40 → 32 px** (prośba użytkownika). lucide/mail-check
+  (krok 2) i lucide/circle-check (krok 3) na wszystkich 4 breakpointach (8 ikon); grubość linii bez zmian (2).
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
