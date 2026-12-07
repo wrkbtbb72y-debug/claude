@@ -234,9 +234,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   **4 kolumny**, odstęp **16**, margines 16. Style siatek w Figmie (oryginał): „Siatka/Desktop Large - 12 kolumn”,
   „Siatka/Desktop Small - 12 kolumn”, „Siatka/Tablet - 8 kolumn”, „Siatka/Mobile - 4 kolumny” - przypisywać do ramki
   makiety. Szerokość elementu = n kolumn + (n − 1) odstępów (np. DL 3 kolumny = 315, DS 3 kolumny = 223, DS 4 = 304).
-  **Układ „nawigacja boczna + treść”** (np. stepper rejestracji): nawigacja **3 kolumny**, **1 kolumna pusta**, treść
-  **8 kolumn** (DL 315 / odstęp 131,67 / 873,33; DS 223 / 101 / 628); na Tablecie i Mobile nawigacja nad treścią,
-  treść na całą szerokość.
+  **Układ „nawigacja boczna + treść”** (np. stepper rejestracji): nawigacja **3 kolumny**, treść **9 kolumn**, między
+  nimi zwykły odstęp siatki **20** (DL 315 / 20 / 985; DS 223 / 20 / 709); na Tablecie i Mobile nawigacja nad treścią,
+  treść na całą szerokość. (Zmiana 2026-12-07: najpierw było 3 + 1 pusta + 8 - użytkownik: odstęp za duży, wybrał 3 + 9.)
 - **Odstęp ostatniej sekcji od stopki - zawsze (stała zasada użytkownika, 2026-11-26):** od dolnej krawędzi treści
   ostatniej sekcji strony do stopki: Desktop Large **140 px**, Desktop Small **140 px**, Tablet **120 px**,
   Mobile **100 px** (w makietach = dolny padding ostatniej sekcji, stopka bez odstępu nad sobą).
@@ -2032,6 +2032,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   kroki 1-3: DL stepper 320 → **315**, odstęp 80 → **131,67**, karta 920 → **873,33**; DS stepper 260 → **223**,
   odstęp 48 → **101**, karta 644 → **628**. Przy okazji: ramka rzędów „Frame 427320013” na DL miała szerokość Hug
   (790) i wystawała z karty - teraz Fill. Wcześniejsze 320 / 260 nie wynikały z żadnej zasady (ustawione na oko).
+- 2026-12-07 - **Rejestracja: układ 3 + 9 zamiast 3 + 1 + 8** (użytkownik: odstęp nawigacja boczna → treść za duży;
+  wybrany wariant A z trzech: A 3 + 9, B 4 + 8, odstęp spoza siatki). Kroki 1-3 DL i DS: odstęp **20**, karta DL
+  **985**, DS **709** (stepper bez zmian 315 / 223). Zasada w „Stałe zasady projektowe” zaktualizowana.
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
