@@ -1614,3 +1614,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** usunięte warstwy ukryte na obu breakpointach (Sticky Scroll pod sekcją; w panelach numer, See on Map, fakty, See more)
   i zbędna ramka „index + title”. Wygląd bez zmian (zrzuty przed/po Desktop i DL). Treść faktów zapisana w `framer-map.md`.
 - **Powód:** prośba Piotra - usunąć stare i zdublowane warstwy z sekcji Locations.
+
+## 2026-12-07 - Locations v2: jeszcze +40 px między panelami (Desktop i DL)
+- **Decyzja:** odstęp/scroll między dokowaniem paneli kolejne +40 px (razem +100 px tego dnia). Liczby w `framer-map.md`.
+- **Powód:** prośba Piotra.

@@ -175,6 +175,12 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+**+40 PX MIĘDZY PANELAMI, TRZECI RAZ (2026-12-07, NAJNOWSZE - liczby tu mają pierwszeństwo przed wszystkimi niżej, oba breakpointy):**
+dokowania co 492 (Desktop) / 484 (DL); padding scope 100 i opóźnienie Herda 100 na obu.
+**Desktop:** topy torów 100/592/1084/1576, travel 1636/1144/652/160, R `WhAR4ztiK` **1736**, panels cell **2354**, tor paska **1895**;
+pasek herd [0, 592] · sł [592, 492] · kł [1084, 492] · pe [1576, 160]; mapa [0, 416] · [416, 492] · [908, 492] · [1400, 336].
+**DL:** topy 100/584/1068/1552, travel 1612/1128/644/160, R **1712**, panels cell **2330**, tor paska **1871**;
+pasek [0, 584] · [584, 484] · [1068, 484] · [1552, 160]; mapa [0, 412] · [412, 484] · [896, 484] · [1380, 332].
 **PORZĄDKI (2026-12-07):** stara sekcja v1 `zkj25_yK3` już nie istnieje (usunięta przez Piotra; opisy v1 niżej są historyczne).
 Usunięte ukryte warstwy: instancja „Sticky Scroll” `N8Jai4frC` pod scope (komponent `p8DPn7ZwE` zostaje, ma inne instancje) oraz w każdym
 panelu: numer „index (baseline pad)”, „see-on-map”, „facts”, „see-more” i ramka „index + title” (tytuł przeniesiony prosto do „title row”).
