@@ -1633,3 +1633,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** w komponencie Panel button `B9bIeqbcp` wariant Secondary `jSgQVP0Op` ma przezroczyste tło (było Paper); ramka Night 1 px
   i hover (tło Night, napis Paper) bez zmian. Wariant używany tylko przez 4 przyciski „Open in Maps” w sekcji Locations.
 - **Powód:** prośba Piotra - na tle sekcji (Card Straw 40%) przyciski miały białe prostokąty.
+
+## 2026-12-07 - Locations v2 (Desktop): title row padding 16
+- **Decyzja:** title row na Desktop padding 16 (jak DL). Zakładka 48 → 69,8 px, paddingi boxów przeliczone wzorem wyśrodkowania
+  (lewy 66,6; panele Herd z paddingiem dolnym 3,4, dalej 136,2 / 275,8 / 415,4). Liczby w `framer-map.md`.
+- **Powód:** prośba Piotra.

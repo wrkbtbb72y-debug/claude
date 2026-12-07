@@ -175,6 +175,11 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+**TITLE ROW DESKTOP 16 PX (2026-12-07, najnowsze dla paddingów boxów Desktop):** title row na Desktop też padding **16** (góra i dół).
+Desktop: panel ma ramkę górną 1 px i padding górny 6, tytuł Intro Quote 2 w slocie medium (810-1439) = 22 px × 140 % = 30,8 px →
+title row 62,8, zakładka z = 1 + 6 + 62,8 = **69,8** (kolejny panel kryje się równo pod dolną krawędzią title row; było 48).
+Wyśrodkowanie wg szkicu (b = 221 + 32 = 253, Δ = 33,3): lewy box `odFqkuHSG` **66,6**; panele [góra, dół] Herd **[0, 3,4]** ·
+Sł **[136,2, 0]** · Kł **[275,8, 0]** · Pe **[415,4, 0]**. Tory i kroki bez zmian.
 **TITLE ROW DL 16 PX (2026-12-07, najnowsze dla paddingów boxów DL):** padding title row na DL 14 → **16** (góra i dół; Desktop 0).
 Tytuł panelu = preset **Intro Quote 2**, na DL 22 px × 120 % = 26,4 px, kreski „line top/bottom” absolute w title row (top 0 / bottom 0),
 więc title row = 32 + 26,4 = **58,4 px**, zakładka z = **57,4** (wys. title row − 1; liczby z = 56/60 w starszych notatkach były błędne).
