@@ -1739,3 +1739,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-07 - Usunięte przyciski „Open in Maps” w panelach Locations
 - **Decyzja:** przyciski „Open in Maps” (Panel button Secondary) usunięte ze wszystkich paneli na `/prace` (Herd, Słoneczny Stwór - był ukryty, Kłos, Pełzacze), oba breakpointy. Zostaje „See the work”.
 - **Powód:** prośba Piotra. Herd prowadzi do mapy przez podkreślony opis miejsca; Kłos i Pełzacze na razie bez linku do mapy (adresy w `content/works.csv`).
+- **Poprawka (tego samego dnia, Piotr: „wysuwa się bez wcześniejszego opóźnienia”):** próg override'u 120 px → **4 px** od końca strony. Przy 120 px animacja startowała jeszcze w trakcie przewijania, za treścią strony. Teraz rusza dopiero na samym dole, z opóźnieniem 0,25 s z wariantu Visible (sprawdzone na żywej stronie).
