@@ -7,6 +7,7 @@ skillami. Ten plik zawiera tylko spis projektów i zasady wspólne dla wszystkic
 **Język rozmowy z Claude:** polski. W swoich tekstach (odpowiedzi, notatki i opisy w Figmie/Framerze, notatki
 w repo) **nie używaj długich myślników „—”** - pisz zwykły łącznik „-” (prośba użytkownika, 2026-11-23).
 Półpauza w zakresach lat w treściach stron (niżej) bez zmian.
+**Zwięzłość:** odpowiedzi krótsze, ta sama treść - bez wstępów, powtórzeń i lania wody (prośba użytkownika, 2026-12-07).
 
 ## Na start każdej sesji
 
