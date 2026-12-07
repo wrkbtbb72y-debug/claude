@@ -1623,3 +1623,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** padding górny i dolny title row w panelach na Desktop Large 16 px. Zakładka 56 → 60 px, przeliczone paddingi boxów
   (lewy 120, panele 50/170/290/410), żeby dokowanie kreska na kresce i wyśrodkowanie według szkicu się utrzymały. Desktop bez zmian (0).
 - **Powód:** prośba Piotra.
+
+## 2026-12-07 - Locations v2 (DL): dokowanie paneli pod nową wysokością nagłówka
+- **Decyzja:** kolejne panele stają co 57,4 px (title row 58,4 px = 16 + 26,4 + 16, kreska na kresce), paddingi boxów 50 / 164,8 / 279,6 / 394,4.
+  Poprzednie przeliczenie zakładało title row 61 px (nieaktualny rozmiar tytułu w notatkach).
+- **Powód:** prośba Piotra - miejsce zatrzymania paneli dopasowane do nowej wysokości nagłówków.
