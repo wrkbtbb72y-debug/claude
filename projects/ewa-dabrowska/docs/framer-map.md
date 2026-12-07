@@ -175,6 +175,11 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+**+20 PX MIĘDZY PANELAMI (2026-12-07, NAJNOWSZE - liczby tu mają pierwszeństwo, oba breakpointy):** dokowania co 452 (Desktop) / 444 (DL).
+**Desktop:** topy torów 250/702/1154/1606, travel 1516/1064/612/160, R `WhAR4ztiK` **1766**, panels cell **2384**, tor paska **2044**;
+pasek herd [0, 702] · sł [702, 452] · kł [1154, 452] · pe [1606, 160]; mapa [0, 526] · [526, 452] · [978, 452] · [1430, 336].
+**DL:** topy 100/544/988/1432, travel 1492/1048/604/160, R **1592**, panels cell **2210**, tor paska **1751**;
+pasek [0, 544] · [544, 444] · [988, 444] · [1432, 160]; mapa [0, 372] · [372, 444] · [816, 444] · [1260, 332].
 **+40 PX MIĘDZY PANELAMI, DRUGI RAZ (2026-12-07, NAJNOWSZE - liczby tu mają pierwszeństwo, oba breakpointy):** dokowania co 432 (Desktop) / 424 (DL).
 **Desktop:** topy torów 250/682/1114/1546, travel 1456/1024/592/160, R `WhAR4ztiK` **1706**, panels cell **2324**, tor paska **1984**;
 pasek herd [0, 682] · sł [682, 432] · kł [1114, 432] · pe [1546, 160]; mapa [0, 506] · [506, 432] · [938, 432] · [1370, 336].

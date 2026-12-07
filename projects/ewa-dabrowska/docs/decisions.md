@@ -1599,3 +1599,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** odstęp (i scroll) między dokowaniem kolejnych paneli w prawej kolumnie +40 px na obu breakpointach. Przeliczone tory,
   travel, lewa kolumna, panels cell, tor paska oraz kroki paska postępu i mapy; Pełzacze dalej stoją 160 px, wszystko odkleja się razem.
 - **Powód:** prośba Piotra - większy odstęp/tor między elementami w prawej kolumnie.
+
+## 2026-12-07 - Locations v2: jeszcze +20 px między panelami (Desktop i DL)
+- **Decyzja:** odstęp/scroll między dokowaniem paneli kolejne +20 px (razem +60 px tego dnia). Przeliczenie jak wyżej, liczby w `framer-map.md`.
+- **Powód:** prośba Piotra.
