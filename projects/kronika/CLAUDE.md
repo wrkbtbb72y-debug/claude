@@ -2051,6 +2051,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - 2026-12-07 - **„KROK X z 3” - małe „z”** (prośba użytkownika). W 12 tekstach licznika kroków litera „z” ma
   nadpisaną wielkość liter „oryginalna” (reszta tekstu dalej w stylu „Uppercase S”, wersaliki). Uwaga: Figma odpina
   styl od samej litery „z” (parametry fontu te same); ponowne przypięcie stylu przywróci wielkie „Z”.
+- 2026-12-07 - **Rejestracja: padding białej karty na DL 64 → 48** (użytkownik: „64 wydaje się za duży”). Karty kroków
+  1-3 na Desktop Large (`10925:72056`, `10925:72142`, `10925:72181`) mają teraz 48 ze wszystkich stron, jak na Desktop
+  Small. Pozostałe bez zmian: DS 48, Tablet 40, Mobile 24.
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
