@@ -1589,3 +1589,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   i kroki paska postępu i mapy; liczby w `framer-map.md`). Tor paska poprawiony też pod nowy padding (wcześniej liczony dla 219).
   Desktop bez zmian (219 / 250).
 - **Powód:** prośba Piotra - ten sam dystans między zatrzymaniem paska i lewej kolumny oraz lewej i prawej kolumny.
+
+## 2026-12-07 - Locations v2 (Desktop Large): efekt schodkowy wjazdu sekcji
+- **Decyzja:** padding górny sekcji `locations v2` na DL 0 → 100 px. Tło sekcji dojeżdża do góry ekranu, potem po 100 px pasek
+  view-switch-bar (jedzie razem z sekcją) staje, po kolejnych 100 px staje lewa kolumna, po kolejnych 100 px Herd. Bez kodu, tylko padding.
+- **Powód:** prośba Piotra - schodkowe dojeżdżanie elementów sekcji z równym odcinkiem X.
