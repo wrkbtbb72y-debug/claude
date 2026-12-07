@@ -2108,7 +2108,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   40 px (przyciski obu opcji na DS nie są już w jednej linii). Bez zmian (już 40): opcje logowania, link „Zapomniałeś
   hasła?” → „Zaloguj się”, kreska nad „Anuluj / Dalej” w rejestracji (padding 40).
 - 2026-12-07 - **„Masz już konto? Zaloguj się” w jednej linii tylko na Tablecie i Mobile** (prośba użytkownika).
-  Rejestracja krok 1: Tablet `10925:72563`, Mobile `10925:72653` - ramka pozioma, odstęp 6, wyrównanie do linii bazowej.
+  Rejestracja krok 1: Tablet `10925:72563`, Mobile `10925:72653` - ramka pozioma, **odstęp 12** (użytkownik: „jak w jednej
+  linii, to gap 12”), wyrównanie do linii bazowej.
   DL `10925:72053` i DS `10925:72473` - pytanie i link jeden pod drugim (odstęp 4), jak wcześniej.
   **Tego samego dnia: białe tło formularza na całą szerokość** (prośba użytkownika). Makiety mają teraz 3 sekcje pod
   nawigacją: „Section / Login” (szara, okruszki + tytuł, dół 60), **„Section / Formularz logowania”** (biała, pełna szerokość,
