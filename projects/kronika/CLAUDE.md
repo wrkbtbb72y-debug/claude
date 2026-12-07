@@ -1939,6 +1939,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   (d) Okruszki z poprzedniego wpisu: styl „Breadcrumbs” wg breakpointu faktycznie przypisany dopiero teraz (pierwsza próba
   z ID stylu bez końcowego przecinka zdejmowała styl). **Uwaga techniczna:** ID stylu brać z `getLocalTextStylesAsync()`
   (`style.id` ma na końcu „,”), nie wpisywać ręcznie.
+- 2026-12-07 - **Rejestracja/logowanie: „Pole formularza” podpięte pod lokalny komponent** (prośba użytkownika, punkt 6
+  audytu). 36 instancji w ramce `10925:78361` (24 Tekst/Domyślny, 8 Hasło/Domyślny, 4 Tekst/Tylko do odczytu) przełączone
+  z komponentu z kopii roboczej (zdalnego) na lokalny zestaw „Pole formularza” `10365:1726` (ramka „Pole formularza -
+  wzornik” `10366:1527`) tym samym wariantem; właściwości (etykiety, placeholdery, wymagane, ikona info) i wysokości bez
+  zmian, sprawdzone automatycznie i na screenshotach. Zdalnych „Pole formularza” w tej ramce już nie ma.
 
 - 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
   i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
@@ -2060,7 +2065,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - [ ] Zdecydować, czy na tablecie tytuł sekcji i opis mają mieć te same rozmiary fontu co na
       Desktop Primary (28/20 px zamiast 26/18 px — wymaga zmiany presetów, wpływa na całą stronę).
 - [ ] Uzupełnić brief (pola TODO powyżej).
-- [ ] Figma, rejestracja/logowanie (audyt 2026-12-07): kroki 2-3 w DS/T/M, „Pole formularza” → lokalny komponent.
+- [ ] Figma, rejestracja/logowanie (audyt 2026-12-07): kroki 2-3 w DS/T/M.
 - [ ] Figma: nagłówki z kreską nieobjęte podmianą na „Section heading” (wpis 2026-12-07, punkty 1-4; stare makiety pomijamy) - wrócić później.
 - [ ] Figma: podstrony z przyciskiem „Powrót” między okruszkami a tytułem (13 makiet, wpis 2026-12-07) - jak
       stosować zasadę okruszki → nagłówek 80 / 60. Propozycja Claude: usunąć „Powrót” (dubluje okruszki i „Anuluj”)
