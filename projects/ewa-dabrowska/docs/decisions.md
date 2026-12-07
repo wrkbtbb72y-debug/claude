@@ -1707,3 +1707,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** animacja wysuwania paska po załadowaniu strony ma działać tylko na Home. Wariant **Navi white** (`UM2pca82o`, używany na Home) zachowuje efekt Appear „On Load” (y −60, 1 s, opóźnienie 1,6 s - zgrane z hasłem hero). Z wariantu **Navi black** (`X9aezXAzQ`) ten efekt usunięty, a pasek na `/projects` (`wKkClCKKJ`) nie ma już własnego efektu „In View”.
 - **Zasada:** Home = „Navi white” z animacją; podstrony = „Navi black”, bez animacji. Gdyby podstrona potrzebowała jasnego paska, wysunie się (bo „Navi white” ma animację) - wtedy trzeba dodać trzeci wariant bez efektu.
 - **Powód:** prośba Piotra.
+
+## 2026-12-07 - Heavy Professionals: pasek stopki w stacku stopki (Home)
+
+- **Decyzja:** pasek stopki (komponent Footer Bar `nF0tJCDj3`) nie jest już przypięty `fixed` do góry okna z efektem przewijania (zmiana wariantu Hidden/Visible na znaczniku `footer-revealed-marker`). Nowa instancja `footer-bar` (`DzU_jFctR`) jest pierwszym dzieckiem sekcji `Footer` (`Ov5Codofq`), nad `footer-top`, i odsłania się razem ze stopką. Warianty: Desktop/Tablet „Desktop Visible”, Phone „Phone Visible”. Stary `footer-bar-fixed` (`PXEcU5ZrW`) usunięty.
+- **Korekta układu:** padding górny `footer-top` zmniejszony o wysokość paska: Desktop 120 → 52, Tablet 60 → 24, Phone 64 → 16.
+- **Zostało:** warianty „Hidden” w komponencie i znacznik `footer-revealed-marker` (`joioBQhKQ`) nie są już używane - można je usunąć. Brak animacji wysunięcia paska (można dodać Appear „In View”).
+- **Powód:** prośba Piotra - prostsza konstrukcja, pasek związany z sekcją.
