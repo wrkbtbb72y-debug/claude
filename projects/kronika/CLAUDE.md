@@ -209,6 +209,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - **Odstęp ostatniej sekcji od stopki - zawsze (stała zasada użytkownika, 2026-11-26):** od dolnej krawędzi treści
   ostatniej sekcji strony do stopki: Desktop Large **140 px**, Desktop Small **140 px**, Tablet **120 px**,
   Mobile **100 px** (w makietach = dolny padding ostatniej sekcji, stopka bez odstępu nad sobą).
+- **Okruszki (breadcrumbs) - zawsze (stała zasada użytkownika, 2026-12-07):** na górze swojej sekcji, jako instancja
+  zestawu „Breadcrumbs” `10954:1660`, na wszystkich makietach i breakpointach. Odstęp górnej krawędzi okruszków od
+  górnej krawędzi sekcji: **Tło=Jasne - 20 px** (sekcja tuż pod nawigacją, odstęp 0; 20 px = padding górny sekcji),
+  **Tło=Ciemne (na zdjęciu / ciemnym tle, hero) - 24 px**. Szczegóły komponentu: zasada „Breadcrumbs (okruszki)
+  w Figmie” wyżej.
 
 - **Stan Disabled / nieaktywny przycisku = krycie 50 %** całego elementu (bez zmiany kolorów).
   Dotyczy wszystkich przycisków, także przełączników (np. „Przełącznik widoku” Kafelki / Lista).
