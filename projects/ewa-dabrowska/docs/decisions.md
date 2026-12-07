@@ -1638,3 +1638,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** title row na Desktop padding 16 (jak DL). Zakładka 48 → 69,8 px, paddingi boxów przeliczone wzorem wyśrodkowania
   (lewy 66,6; panele Herd z paddingiem dolnym 3,4, dalej 136,2 / 275,8 / 415,4). Liczby w `framer-map.md`.
 - **Powód:** prośba Piotra.
+
+## 2026-12-07 - Locations v2: panele na Desktop jak na DL, bez dolnej kreski
+- **Decyzja:** panele na Desktop dostały wygląd z DL (kreska u góry title row zamiast ramki panelu, bez paddingu 6, body 40, gap 16).
+  Dolna kreska title row ukryta na obu breakpointach. Desktop: przeliczone paddingi boxów (lewy 77,6; panele 7,6 / 131,2 / 254,8 / 378,4).
+- **Powód:** prośba Piotra.
