@@ -1993,6 +1993,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - 2026-12-07 - **Rejestracja: cyfry w kwadratach steppera (ramki „Znacznik”) w stylu „Table Bold”** (14 px / 500;
   prośba użytkownika, wzór `10925:72037`). Wszystkie 20 cyfr na stronie „formularz rejestracyjny” (krok 1 i krok 2,
   4 breakpointy; krok 3 ma same ikony check) - zmiana z „Body 4 Bold” (15 px). Kwadraty bez zmian (32 × 32).
+- 2026-12-07 - **Rejestracja: infoboks hasła - tekst #1A1A1A** (zgłoszenie użytkownika: za mały kontrast; wybrana
+  propozycja 1 z 3). Tekst „Hasło musi składać się…” na 4 breakpointach (`10925:72079`, `72499`, `72589`, `72679`)
+  #656766 → **#1A1A1A** na tle #F6F6F6: kontrast 5,4:1 → ok. 16:1. Tło bez zmian (biel dałaby tylko 5,8:1).
+  Odrzucone: białe tło + ramka (za podobne do pól), niebieskie tło #EAF0FB + #173EA3 (nowy kolor spoza palety).
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
