@@ -175,6 +175,11 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+**+40 PX MIĘDZY PANELAMI, DRUGI RAZ (2026-12-07, NAJNOWSZE - liczby tu mają pierwszeństwo, oba breakpointy):** dokowania co 432 (Desktop) / 424 (DL).
+**Desktop:** topy torów 250/682/1114/1546, travel 1456/1024/592/160, R `WhAR4ztiK` **1706**, panels cell **2324**, tor paska **1984**;
+pasek herd [0, 682] · sł [682, 432] · kł [1114, 432] · pe [1546, 160]; mapa [0, 506] · [506, 432] · [938, 432] · [1370, 336].
+**DL:** topy 100/524/948/1372, travel 1432/1008/584/160, R **1532**, panels cell **2150**, tor paska **1691**;
+pasek [0, 524] · [524, 424] · [948, 424] · [1372, 160]; mapa [0, 352] · [352, 424] · [776, 424] · [1200, 332].
 **DL: RÓWNE ODCINKI 100 PX (2026-12-07, NAJNOWSZE dla Desktop Large, ma pierwszeństwo przed liczbami DL niżej):** padding górny scope
 `yghm4yJDr` na DL **100** (zmiana Piotra; Desktop 219) = scroll od zatrzymania paska do zatrzymania lewej kolumny. Opóźnienie Herda też
 **100** (było 250) = scroll od zatrzymania lewej kolumny do zatrzymania Herda. DL: topy torów paneli **100/484/868/1252**, travel bez zmian
