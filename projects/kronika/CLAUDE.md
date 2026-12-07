@@ -2081,6 +2081,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Do decyzji: „Zapomniałeś hasła?” (forma męska z obecnej strony) → np. „Nie pamiętasz hasła?”. Literówka „w pełnim”
   w „Nie masz jeszcze konta?” **poprawiona na „w pełni”** (prośba użytkownika, 8 tekstów: logowanie i logowanie
   formularzem, 4 breakpointy).
+- 2026-12-07 - **„Krok X z 3” zwykłą pisownią** (użytkownik: „KROK - pisz wszędzie normalnie Krok”). 12 liczników kroków:
+  tekst „Krok 1 z 3” itd., styl „Uppercase S” (wersaliki) → **„Table Thin”** (14/400), kolor #656766 bez zmian. Zastępuje
+  wcześniejsze nadpisanie małego „z”.
   **Tego samego dnia: białe tło formularza na całą szerokość** (prośba użytkownika). Makiety mają teraz 3 sekcje pod
   nawigacją: „Section / Login” (szara, okruszki + tytuł, dół 60), **„Section / Formularz logowania”** (biała, pełna szerokość,
   padding boczny jak strona, góra/dół 60 / 60 / 48 / 40; DL `11101:12934`, DS `11101:12936`, T `11101:12938`, M
