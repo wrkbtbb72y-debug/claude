@@ -1985,6 +1985,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   kolejność nawigacja → sekcja → stopka, odstęp 0, wysokość Hug - przerwa nie wróci po zmianach treści. Makiety
   logowania były już poprawne. Uwaga: ramki `10925:78361` już nie ma (makiety leżą wprost na stronie
   „formularz rejestracyjny”).
+- 2026-12-07 - **Rejestracja krok 1: odstęp między zgodami (checkboxy) 16 px** (prośba użytkownika). Ramka „Zgody”
+  DL `10925:72091` 20 → 16; DS `10925:72511`, Tablet `10925:72601`, Mobile `10925:72691` miały już 16.
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
