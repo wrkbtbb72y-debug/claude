@@ -1575,3 +1575,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   tło, z-index 5 i overflow clip, a w środku stoją obok siebie works-main i locations v2 (obie `<section>`). Znaczniki stopki i kreski
   view-switch-bar przeniesione do main, żeby dalej obejmowały całość. Wygląd bez zmian (zrzut przed i po).
 - **Powód:** prośba Piotra - sekcje mają być osobnymi stackami; przy okazji jeden `<main>` na stronie i sekcje jako `<section>` (KLIKA #19).
+
+## 2026-12-07 - Locations v2: pasek postępu bez własnych odstępów, padding na stacku
+- **Decyzja:** instancja ShowcaseProgress siedzi w slocie 3 px (absolute, wyśrodkowana na slocie) wewnątrz stacku z paddingiem 10/11 px.
+  Wygląd i wysokość „map + progress” bez zmian (zrzuty przed/po, pasek w tym samym miejscu co do piksela).
+- **Powód:** prośba Piotra - odstępy nad i pod paskiem mają należeć do osobnego stacku, nie do komponentu. Komponent jest zewnętrzny
+  i ma `minHeight: 24` w kodzie, więc bez edycji kodu (zasada: bez kodu) jedyna droga to slot o wysokości paska.
