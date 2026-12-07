@@ -2076,6 +2076,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „Zaloguj się” (200 px, Mobile Fill; padding nad 16). Sekcja „Nie masz jeszcze konta?” zostawiona jak na logowaniu.
   Do decyzji: „Zapomniałeś hasła?” (forma męska z obecnej strony) → np. „Nie pamiętasz hasła?”; literówka „w pełnim”
   w „Nie masz jeszcze konta?” (też na ekranie logowania).
+  **Tego samego dnia: białe tło formularza na całą szerokość** (prośba użytkownika). Makiety mają teraz 3 sekcje pod
+  nawigacją: „Section / Login” (szara, okruszki + tytuł, dół 60), **„Section / Formularz logowania”** (biała, pełna szerokość,
+  padding boczny jak strona, góra/dół 60 / 60 / 48 / 40; DL `11101:12934`, DS `11101:12936`, T `11101:12938`, M
+  `11101:12940`) z formularzem bez ramki i tła (szerokość na siatce jak wyżej, padding 0) oraz **„Section / Nie masz
+  konta”** (szara, góra 120 / 120 / 100 / 80, dół 140 / 140 / 120 / 100; `11101:12935` / `12937` / `12939` / `12941`).
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
