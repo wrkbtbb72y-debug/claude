@@ -145,6 +145,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   **Położenie (użytkownik, 2026-12-07):** okruszki zawsze **na górze swojej sekcji**, górna krawędź **20 px** od górnej
   krawędzi sekcji - na wszystkich makietach i breakpointach. Sekcja zaczyna się tuż pod nawigacją (odstęp 0), a 20 px
   to jej padding górny (jak „Section / Login”: nawigacja → sekcja, padding 20).
+  **Wyjątek - wariant ciemny (na zdjęciu / hero, białe okruszki):** odstęp górny **24 px** od góry sekcji hero
+  (użytkownik, 2026-12-07, wzór: hero „Przeglądaj kolekcje”).
   Dotyczy okruszków na jasnym tle; wersja na zdjęciu / ciemnym tle (hero) jeszcze nie ma komponentu (do decyzji).
   Makiety w kopii roboczej (np. rejestracja) mają jeszcze okruszki jako ramki - po przeniesieniu do oryginału podmienić.
 - **Ikony w Figmie:** wszystkie ikony w przyciskach bierz **wyłącznie** z kolekcji na stronie
@@ -1862,6 +1864,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   logowania) od ramki z nawigacją; Mobile - padding 16; „Section / Login” w „robocze” - padding 48. Teraz: odstęp
   między nawigacją a sekcją 0, padding górny sekcji 20 (makiety z odstępem 24 / 16 / 48 przesunęły się w górę o 4 / -4 /
   28 px). Logowanie (aktualne 4 breakpointy) i rejestracja miały już 20 - bez zmian.
+- 2026-12-07 - **Figma (ORYGINAŁ): ciemne okruszki 24 px od góry hero** (zasada wyżej). „4. Zasoby/Kolekcje” - wszystkie
+  12 już miały 24 (padding „Section / Hero”). „Pomoc Nowe” - 9 miało 24; 3 tablety (ramki „inside” `7893:2935`,
+  `7896:5673`, `7897:7777`) padding 32 → 24. Hero ma stałą wysokość i treść wyśrodkowaną w pionie, więc tytuł
+  i opis na tych tabletach przesunęły się o ok. 4 px w górę.
 
 - 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
   i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
