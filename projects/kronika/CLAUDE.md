@@ -1910,6 +1910,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   użytkownika”, „Zmiana hasła” na Mojim koncie, „Nie masz jeszcze konta?” na roboczym logowaniu); (3) nagłówki grup
   H3 w formularzu rejestracji („Dane osobowe”, „Dane kontaktowe”) i we wzorniku pola formularza; (4) „Wynik
   wyszukiwania” na Instytucjach (22 px, 3 elementy); (5) stare makiety (OLD MOBILE / OLD TABLET, 1920, „Group …”).
+  Decyzja użytkownika (ten sam dzień): **stare makiety pomijamy** (nie podmieniamy); punkty 1-4 - wrócić później.
 
 - 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
   i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
@@ -2031,7 +2032,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - [ ] Zdecydować, czy na tablecie tytuł sekcji i opis mają mieć te same rozmiary fontu co na
       Desktop Primary (28/20 px zamiast 26/18 px — wymaga zmiany presetów, wpływa na całą stronę).
 - [ ] Uzupełnić brief (pola TODO powyżej).
-- [ ] Figma: nagłówki z kreską nieobjęte podmianą na „Section heading” (wpis 2026-12-07, punkty 1-5) - decyzja.
+- [ ] Figma: nagłówki z kreską nieobjęte podmianą na „Section heading” (wpis 2026-12-07, punkty 1-4; stare makiety pomijamy) - wrócić później.
 - [ ] Figma: podstrony z przyciskiem „Powrót” między okruszkami a tytułem (13 makiet, wpis 2026-12-07) - jak
       stosować zasadę okruszki → nagłówek 80 / 60. Propozycja Claude: usunąć „Powrót” (dubluje okruszki i „Anuluj”)
       i dać okruszki → tytuł 80 / 60; alternatywa: okruszki → 20 → „Powrót” → 80 / 60 → tytuł. Wrócić później (użytkownik).
