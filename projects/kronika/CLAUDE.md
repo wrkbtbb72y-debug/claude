@@ -1948,6 +1948,15 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   tytułu i kreska we wszystkich 4 wariantach obu zestawów = #1A1A1A (wcześniej tytuł #000000 poza DL headingu, kreska
   #333333 poza DL headingu). 123 instancje bez nadpisanego koloru - przejęły zmianę. Brak zmiennej/stylu koloru #1A1A1A
   w pliku - kolor wpisany wprost.
+- 2026-12-07 - **Rejestracja: kroki 2 i 3 w Desktop Small / Tablet / Mobile** (prośba użytkownika, punkt 3 audytu; ORYGINAŁ,
+  ramka `10925:78361`). 6 nowych makiet w rzędach kroków DL (krok 3: y 0, krok 2: y 2483; x 1488 / 2560 / 3418):
+  DS krok 2 `11037:8001`, T krok 2 `11037:9164`, M krok 2 `11037:10298`, DS krok 3 `11037:11424`, T krok 3 `11037:12579`,
+  M krok 3 `11037:13721`. Zbudowane z DL danego kroku; nawigacja, stopka, marginesy i odstępy sekcji, układ „Treść”
+  (DS obok siebie, gap 48, kroki 260 px; T/M jedno pod drugim, gap 40/32) wzięte z kroku 1 tego breakpointu. Karta:
+  padding 48/40/24, gap 40/40/32. Warianty „Section heading” / „Section subheading” i style tekstu wg breakpointu;
+  na Mobile przycisk na całą szerokość. Okruszki 20 px od góry, okruszki → tytuł 80/60. Na Mobile kroku 3 długi tytuł
+  strony zawija się (nadpisanie w instancji: tekst Fill + zawijanie) - komponent „Section heading” ma tekst Hug i długie
+  tytuły wychodzą poza ramkę; do decyzji, czy poprawić w komponencie (jak w „Section subheading”).
 
 - 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
   i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
@@ -2069,7 +2078,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - [ ] Zdecydować, czy na tablecie tytuł sekcji i opis mają mieć te same rozmiary fontu co na
       Desktop Primary (28/20 px zamiast 26/18 px — wymaga zmiany presetów, wpływa na całą stronę).
 - [ ] Uzupełnić brief (pola TODO powyżej).
-- [ ] Figma, rejestracja/logowanie (audyt 2026-12-07): kroki 2-3 w DS/T/M.
+- [ ] Figma: „Section heading” - tekst tytułu Hug (długie tytuły wychodzą poza ramkę na Mobile); poprawić w komponencie na Fill + zawijanie? (wpis 2026-12-07)
 - [ ] Figma: nagłówki z kreską nieobjęte podmianą na „Section heading” (wpis 2026-12-07, punkty 1-4; stare makiety pomijamy) - wrócić później.
 - [ ] Figma: podstrony z przyciskiem „Powrót” między okruszkami a tytułem (13 makiet, wpis 2026-12-07) - jak
       stosować zasadę okruszki → nagłówek 80 / 60. Propozycja Claude: usunąć „Powrót” (dubluje okruszki i „Anuluj”)
