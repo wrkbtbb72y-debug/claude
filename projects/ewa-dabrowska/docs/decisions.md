@@ -1682,3 +1682,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Nowy preset, bo w tym projekcie nie ma odpowiednika presetu „Body” ze źródła (Instrument Serif 48/40). Na Desktopie (1200) zdanie łamie się na 3 linie, w źródle (40 px przy szerokości < 1473) na 2.
 - **Do zrobienia:** strona nie ma jeszcze top-bara ani stopki (prośba: „na razie samo intro”) i nie jest podlinkowana z Home.
 - **Powód:** prośba Piotra.
+
+## 2026-12-07 - Heavy Professionals: wariant „Navi black” paska górnego
+
+- **Decyzja:** komponent navi-top (`kXt1_NbzS`) ma drugi wariant **Navi black** (`X9aezXAzQ`, obok wariantu głównego „Navi white” `UM2pca82o`). Różni się tylko kolorem: logo (`X9aezXAzQCyqmIFAYB`) i kreski hamburgera (`X9aezXAzQM6zZu2sto`, zmienna „Lines color”) mają kolor **Night** (#1B1B1B) zamiast zmiennej „Bar color”. Układ, padding i animacja wejścia dziedziczone z „Navi white”.
+- Uwaga: w wariancie Navi black właściwość „Bar color” instancji nie zmienia koloru (kolor jest wpisany na stałe w wariancie).
+- **Powód:** prośba Piotra - pasek na jasne strony (np. `/projects`). Na razie żadna instancja nie używa tego wariantu.
