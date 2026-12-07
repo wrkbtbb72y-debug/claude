@@ -234,11 +234,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   **4 kolumny**, odstęp **16**, margines 16. Style siatek w Figmie (oryginał): „Siatka/Desktop Large - 12 kolumn”,
   „Siatka/Desktop Small - 12 kolumn”, „Siatka/Tablet - 8 kolumn”, „Siatka/Mobile - 4 kolumny” - przypisywać do ramki
   makiety (kolor kolumn czerwony, krycie 4 % - zmiana użytkownika z 8 %, 2026-12-07). Szerokość elementu = n kolumn + (n − 1) odstępów (np. DL 3 kolumny = 315, DS 3 kolumny = 223, DS 4 = 304).
-  **Układ „nawigacja boczna + treść”** (np. stepper rejestracji): nawigacja **4 kolumny**, treść **8 kolumn**, między
-  nimi zwykły odstęp siatki **20** (DL 426,67 / 20 / 873,33; DS 304 / 20 / 628); na Tablecie i Mobile nawigacja nad
-  treścią, treść na całą szerokość. **Zawartość nawigacji bocznej ma szerokość 3 kolumn** (DL 315, DS 223) - ramka
-  nawigacji ma prawy padding = 1 kolumna + odstęp (DL 111,67, DS 81), elementy w środku Fill; czwarta kolumna to
-  oddech przed treścią. (2026-12-07 sprawdzone po kolei 3 + 1 pusta + 8 i 3 + 9 - ostatecznie użytkownik: 4 + 8.)
+  **Układ „nawigacja boczna + treść”** (np. stepper rejestracji): nawigacja **3 kolumny**, treść **9 kolumn**, między
+  nimi zwykły odstęp siatki **20** (DL 315 / 20 / 985; DS 223 / 20 / 709); ramka nawigacji bez prawego paddingu,
+  elementy w środku Fill; na Tablecie i Mobile nawigacja nad treścią, treść na całą szerokość. (2026-12-07 sprawdzone
+  po kolei 3 + 1 pusta + 8, 3 + 9, 4 + 8 z zawartością na 3 kolumny - ostatecznie użytkownik: **3 + 9**.)
 - **Odstęp ostatniej sekcji od stopki - zawsze (stała zasada użytkownika, 2026-11-26):** od dolnej krawędzi treści
   ostatniej sekcji strony do stopki: Desktop Large **140 px**, Desktop Small **140 px**, Tablet **120 px**,
   Mobile **100 px** (w makietach = dolny padding ostatniej sekcji, stopka bez odstępu nad sobą).
@@ -2041,6 +2040,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   1-3 DL i DS: stepper DL **426,67**, DS **304**; odstęp **20**; karta DL **873,33**, DS **628**. Zasada zaktualizowana.
   Tego samego dnia (prośba użytkownika): zawartość „Kroki rejestracji” (stepper, kreska, „Masz już konto?”) na szerokość
   **3 kolumn** - prawy padding ramki DL 111,67 / DS 81; kreska pod stepperem DL 315, DS 223.
+- 2026-12-07 - **Rejestracja: nawigacja boczna na 3 kolumny** (użytkownik: „nie na cztery, a na trzy kolumny”).
+  „Kroki rejestracji” w krokach 1-3: DL 426,67 → **315** (`10925:72033`, `10925:72123`, `10925:72162`), DS 304 → **223**
+  (`10925:72453`, `11037:8009`, `11037:11432`), prawy padding → 0; karta (Fill) DL **985**, DS **709**. Zasada zaktualizowana.
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
