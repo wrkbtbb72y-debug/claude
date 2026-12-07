@@ -1845,6 +1845,19 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   ostatnie zdanie jako 4. punkt listy (na zrzucie bez strzałki). Tylko Desktop Large, jak krok 1 - pozostałe
   breakpointy po akceptacji.
 
+- 2026-12-07 - **Figma (kopia robocza), rejestracja krok 1: Desktop Small / Tablet / Mobile** (prośba użytkownika,
+  makieta Desktop Large `12034:7923`). Strona „formularz rejestracyjny” (`12034:7878`), sekcja „🟡 DO PRZENIESIENIA -
+  rejestracja krok 1…” `12047:9233`: **Desktop Small** `12047:5526` (x 3600), **Tablet** `12047:6779` (x 4724),
+  **Mobile** `12047:8010` (x 5634), y −8082. Nawigacja, „Section heading” i „Footer desktop” w wariancie breakpointu,
+  style H3 / Body 3 z grupy breakpointu, okruszki 15 / 14 / 14 px, stopka bez odstępu nad sobą (na DL jest 10 px - nie
+  ruszano). „Section / Rejestracja”: padding 20/36/140/36, 20/16/120/16, 20/16/100/16; odstęp nagłówek → treść
+  60 / 48 / 40; okruszki → tytuł 80 / 60 / 48. **Desktop Small:** układ jak DL (stepper po lewej **260 px**, odstęp
+  48), karta formularza padding 48, odstęp grup 48, pola w 2 kolumnach. **Tablet:** stepper i „Masz już konto?” nad
+  kartą (odstęp 40), karta na całą szerokość, padding 40, pola w 2 kolumnach. **Mobile:** jak Tablet, odstęp 32, karta
+  padding 24, odstęp grup 40, **pola w 1 kolumnie** (wiersze pionowe, odstęp 24, „Pusta kolumna” ukryta), „Anuluj”
+  i „Dalej” obok siebie po połowie szerokości. Uwaga: sekcji „🟡 DO PRZENIESIENIA - rejestracja krok 2 i 3” `12041:2913`
+  już nie ma na stronie (ramki kroków 2 i 3 leżą luzem nad krokiem 1) - zmienił użytkownik. Kroki 2 i 3 nadal tylko DL.
+
 ## Do zrobienia
 
 - [ ] Rejestracja krok 2 (`12041:1605`) i krok 3 (`12041:2247`): akceptacja makiet i poprawek treści; potem
