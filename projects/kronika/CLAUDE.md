@@ -2059,6 +2059,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - 2026-12-07 - **Rejestracja Mobile krok 3: tytuł „Twoje konto / zostało aktywowane!”** (prośba użytkownika: „zostało”
   w drugiej linii). W instancji „Section heading” makiety `11037:13721` spacja po „konto” zamieniona na twarde łamanie
   linii (U+2028). We Framerze przy wdrożeniu: łamanie tylko na Mobile (np. `<br>` widoczny < 810 px).
+- 2026-12-07 - **Logowanie: dwie opcje logowania na siatce** (prośba użytkownika, sekcja `10925:72218`). Układ
+  **5 + 2 + 5** na desktopach (opcje po 5 kolumn, linia podziału w środku odstępu między kolumną 6 i 7) i **3 + 2 + 3** na
+  Tablecie (linia między kolumną 4 i 5): kolumny opcji Fill, odstęp wiersza = połowa wolnego miejsca. DL 538,33 / 121,17 /
+  linia / 121,17 / 538,33, przyciski **4 kolumny = 406,67**; DS 385 / 90,5 / linia / 90,5 / 385, przyciski Fill; Tablet
+  281,75 / 106,75 / linia / 106,75 / 281,75, przyciski Fill. Mobile bez zmian (opcje jedna pod drugą na pełne 4 kolumny).
+  Wiersze: DL `10925:72218`, DS `10925:72277`, Tablet `10925:72336`.
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
