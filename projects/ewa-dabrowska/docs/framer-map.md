@@ -180,6 +180,9 @@ prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-1
 **100** (było 250) = scroll od zatrzymania lewej kolumny do zatrzymania Herda. DL: topy torów paneli **100/484/868/1252**, travel bez zmian
 1312/928/544/160, R = lewy travel `WhAR4ztiK` **1412**, panels cell **2030**, tor paska `BcCcFn556` **1571** (= padding scope + 59 + R);
 kroki paska herd [0, 484] · sł [484, 384] · kł [868, 384] · pe [1252, 160] (europe bez zmian); mapa [0, 312] · [312, 384] · [696, 384] · [1080, 332].
+**Schodki (2026-12-07):** sekcja `uUDtekXyR` na DL ma padding górny **100** (tło sekcji = fill Card Straw 40% dojeżdża do góry ekranu 100 px
+przed paskiem). Kolejność na DL, każdy odcinek X = 100 px scrolla: tło → pasek staje → lewa kolumna staje → Herd staje. Zmiana X = padding sekcji,
+padding scope, opóźnienie Herda (wzory niżej). Desktop: sekcja bez fill i bez paddingu górnego.
 Ogólnie: tor paska = padding scope + 59 + R (przy zmianie paddingu scope zawsze przeliczyć tor paska). Zmiana opóźnienia Herda o x: topy torów,
 R, panels cell, tor paska, topy kroków (poza pierwszymi) o x; pierwszy krok paska i mapy krótszy/dłuższy o x.
 **⚠ Od 2026-12-05 Desktop = Desktop Large** (układ Piotra; wartości z tego akapitu mają pierwszeństwo przed opisem niżej):
