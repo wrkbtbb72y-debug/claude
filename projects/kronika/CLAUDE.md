@@ -136,18 +136,19 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   instancją usuniętego lub innego komponentu. Po zmianach w komponentach na „Buttons” (np. gdy zestaw dostanie
   nowe ID) sprawdzić, czy instancje na makietach nadal wskazują na „Buttons”, i w razie potrzeby przepiąć je
   (`swapComponent` + ponowne ustawienie właściwości).
-- **Breadcrumbs (okruszki) w Figmie - zasada (użytkownik, 2026-12-07):** komponent **„Breadcrumbs”** `10941:44992`
-  (oryginał, strona „Buttons”, „Specyfikacja przycisków” → „Sekcja – Breadcrumbs” → grupa „Na jasnym tle”). **Od teraz
-  na wszystkich makietach okruszki = instancja tego komponentu** (nie zwykła ramka z tekstami), z treścią dopasowaną do
-  makiety: właściwości tekstowe „Poziom 1-4”, przełączniki „Pokaż poziom 3” (domyślnie wł.) i „Pokaż poziom 4” (wył.).
+- **Breadcrumbs (okruszki) w Figmie - zasada (użytkownik, 2026-12-07):** zestaw komponentów **„Breadcrumbs”**
+  `10954:1660` (oryginał, strona „Buttons”, „Specyfikacja przycisków” → „Sekcja – Breadcrumbs” → „Grupa - Komponent
+  Breadcrumbs” `10954:1650`), właściwość **Tło = Jasne** `10941:44992` / **Ciemne** `10954:1652`. **Na wszystkich
+  makietach okruszki = instancja tego zestawu** (nie zwykła ramka z tekstami), z treścią dopasowaną do makiety:
+  właściwości tekstowe „Poziom 1-4”, przełączniki „Pokaż poziom 3” (domyślnie wł.) i „Pokaż poziom 4” (wył.).
   Styl tekstu wszystkich tekstów instancji = „Breadcrumbs” z grupy breakpointu (Duży desktop / Desktop 1024 - 15 px,
-  Tablet / Mobile - 14 px). Wygląd: odstęp 8, „KRONIK@” (poziom 1) #656766, reszta i „/” #1A1A1A, 400.
-  **Położenie (użytkownik, 2026-12-07):** okruszki zawsze **na górze swojej sekcji**, górna krawędź **20 px** od górnej
-  krawędzi sekcji - na wszystkich makietach i breakpointach. Sekcja zaczyna się tuż pod nawigacją (odstęp 0), a 20 px
-  to jej padding górny (jak „Section / Login”: nawigacja → sekcja, padding 20).
-  **Wyjątek - wariant ciemny (na zdjęciu / hero, białe okruszki):** odstęp górny **24 px** od góry sekcji hero
-  (użytkownik, 2026-12-07, wzór: hero „Przeglądaj kolekcje”).
-  Dotyczy okruszków na jasnym tle; wersja na zdjęciu / ciemnym tle (hero) jeszcze nie ma komponentu (do decyzji).
+  Tablet / Mobile - 14 px). Wygląd: odstęp 8, „/” jako tekst, 400; Jasne: „KRONIK@” #656766, reszta #1A1A1A;
+  Ciemne (na zdjęciu / ciemnym tle, hero): wszystko #FFFFFF.
+  **Położenie (użytkownik, 2026-12-07):** okruszki zawsze **na górze swojej sekcji**. **Jasne: 20 px** od górnej
+  krawędzi sekcji - sekcja zaczyna się tuż pod nawigacją (odstęp 0), a 20 px to jej padding górny (jak „Section /
+  Login”). **Ciemne: 24 px** od góry sekcji hero (wzór: hero „Przeglądaj kolekcje”). Wszystkie makiety i breakpointy.
+  Zestaw na stronie Buttons ma tło dzielone (góra biała, dół #222222, gradient z twardym przejściem) tylko po to, żeby
+  oba warianty były widoczne - tło nie jest częścią komponentu.
   Makiety w kopii roboczej (np. rejestracja) mają jeszcze okruszki jako ramki - po przeniesieniu do oryginału podmienić.
 - **Ikony w Figmie:** wszystkie ikony w przyciskach bierz **wyłącznie** z kolekcji na stronie
   „- ICONS LUCIDE” (`31:782`, ramka „Lucide Icons” `39:784`, nazwy `lucide/<nazwa>`) —
@@ -1868,6 +1869,14 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   12 już miały 24 (padding „Section / Hero”). „Pomoc Nowe” - 9 miało 24; 3 tablety (ramki „inside” `7893:2935`,
   `7896:5673`, `7897:7777`) padding 32 → 24. Hero ma stałą wysokość i treść wyśrodkowaną w pionie, więc tytuł
   i opis na tych tabletach przesunęły się o ok. 4 px w górę.
+- 2026-12-07 - **Figma (ORYGINAŁ, prośba użytkownika): wariant ciemny okruszków i podmiana 24 białych okruszków.**
+  Komponent „Breadcrumbs” zamieniony w zestaw `10954:1660` (Tło=Jasne `10941:44992` - 35 dotychczasowych instancji
+  zostało podpiętych z treścią; Tło=Ciemne `10954:1652` - kopia z białymi tekstami). W „Sekcja – Breadcrumbs” stare
+  podglądy (grupy „Na zdjęciu (hero)” i „Na jasnym tle”, z podpisami „breadcrumbs” / „Zarządzanie obiektami”) usunięte;
+  zamiast nich grupa z zestawem i podpisem; opis sekcji: „Ścieżka na górze sekcji strony. Dwa warianty: na jasnym tle
+  i na zdjęciu / ciemnym tle (hero).” Instancje Tło=Ciemne: „4. Zasoby/Kolekcje” 12 („KRONIK@ / Zasoby / Kolekcje
+  publiczne”; wcześniej ramki „Breadcrumb” z ukośnikami-wektorami 18 px i odstępem 4) i „Pomoc Nowe” 12 („KRONIK@ /
+  Pomoc”; wcześniej odstęp 6). Odstęp od góry hero 24 px bez zmian.
 
 - 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
   i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
@@ -1989,8 +1998,6 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - [ ] Zdecydować, czy na tablecie tytuł sekcji i opis mają mieć te same rozmiary fontu co na
       Desktop Primary (28/20 px zamiast 26/18 px — wymaga zmiany presetów, wpływa na całą stronę).
 - [ ] Uzupełnić brief (pola TODO powyżej).
-- [ ] Figma: okruszki na zdjęciu / ciemnym tle („4. Zasoby/Kolekcje” 12, „Pomoc Nowe” 12) - do decyzji, czy dodać do
-      komponentu „Breadcrumbs” `10941:44992` wariant ciemny i podmienić je na instancje.
 - [ ] „Lista obiektów”: ustalić kolejność filtrów (obecnie Kategoria, Instytucja, Data
       publikacji, Autor, Więcej).
 - [ ] „Lista obiektów”: akceptacja makiety Desktop Large i wariantu wyników wyszukiwania;
