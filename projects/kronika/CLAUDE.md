@@ -1824,8 +1824,13 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   **przeniesiona z tabeli „Przyciski – przegląd”** (`8347:118332`, była między „Przycisk Panel” a „Strona: Home · hero”)
   **na koniec listy „Przyciski – specyfikacja”** (`8475:125989`, w ramce „Specyfikacja przycisków” `8578:129842`), po
   „Sekcja – Fonty”, z nowym szarym separatorem `10937:1405`. Ramka dostała pionowy auto layout (odstęp 0) i szerokość
-  Fill (1173 px), wiersze też Fill; wygląd wierszy (styl tabeli przeglądu: kolumna „Opis” 340 + „Podgląd”) bez zmian.
-  Nic do przeniesienia (ramki nie ma w kopii roboczej).
+  Fill (1173 px). Nic do przeniesienia (ramki nie ma w kopii roboczej).
+  Ten sam dzień (prośba użytkownika): **przebudowana na wzór reszty listy** (jak sekcja „Linki”) i przemianowana na
+  **„Sekcja – Breadcrumbs”** `10925:31045` (poziomy auto layout, odstęp 48): „Opis” `10938:1405` (240 px, odstęp 8) -
+  tytuł „Breadcrumbs” 20/500 #1A1A1A + opis 13/450 #737373 „Ścieżka nad nagłówkiem strony. Dwa warianty: na zdjęciu
+  (hero) i na jasnym tle.”; „Warianty” `10938:1407` (odstęp 40) z grupami „Na zdjęciu (hero)” `10938:1408` i „Na jasnym
+  tle” `10938:1410` (tytuł grupy 13/500 #1A1A1A, odstęp 8, pod nim dotychczasowy podgląd: `8347:118584`, `8347:118627`,
+  bez zmian w środku). Stare wiersze tabeli (`8347:118564`, `8347:118566`, `8347:118621`) usunięte.
 
 - 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
   i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
