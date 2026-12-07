@@ -2084,6 +2084,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - 2026-12-07 - **„Krok X z 3” zwykłą pisownią** (użytkownik: „KROK - pisz wszędzie normalnie Krok”). 12 liczników kroków:
   tekst „Krok 1 z 3” itd., styl „Uppercase S” (wersaliki) → **„Table Thin”** (14/400), kolor #656766 bez zmian. Zastępuje
   wcześniejsze nadpisanie małego „z”.
+- 2026-12-07 - **Nawigacja boczna: licznik „Krok X z 3” → stepper odstęp 20** (prośba użytkownika, wzór jego ramki
+  `11052:82737` na DL krok 1). Wszystkie 12 makiet: kroki 2-3 (ramka „Kroki rejestracji”, 32 → 20), DS krok 1
+  `11052:82738` (była bez auto layoutu - teraz pionowy, gap 20), Mobile krok 1 - nowa ramka „Licznik i stepper”
+  `11116:12934` (gap 20; odstęp do „Masz już konto?” zostaje 32); DL / Tablet krok 1 miały już 20.
   **Tego samego dnia: białe tło formularza na całą szerokość** (prośba użytkownika). Makiety mają teraz 3 sekcje pod
   nawigacją: „Section / Login” (szara, okruszki + tytuł, dół 60), **„Section / Formularz logowania”** (biała, pełna szerokość,
   padding boczny jak strona, góra/dół 60 / 60 / 48 / 40; DL `11101:12934`, DS `11101:12936`, T `11101:12938`, M
