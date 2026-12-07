@@ -2043,6 +2043,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - 2026-12-07 - **Rejestracja: nawigacja boczna na 3 kolumny** (użytkownik: „nie na cztery, a na trzy kolumny”).
   „Kroki rejestracji” w krokach 1-3: DL 426,67 → **315** (`10925:72033`, `10925:72123`, `10925:72162`), DS 304 → **223**
   (`10925:72453`, `11037:8009`, `11037:11432`), prawy padding → 0; karta (Fill) DL **985**, DS **709**. Zasada zaktualizowana.
+- 2026-12-07 - **Rejestracja: teksty opisowe w nawigacji bocznej = Body 3 breakpointu** (prośba użytkownika, wzór
+  `10925:72035`). W 12 ramkach „Kroki rejestracji” etykiety kroków oraz „Masz już konto?” / „Zaloguj się” (44 teksty) →
+  „Body 3” z grupy breakpointu (DL/DS 16, T/M 15, 350); kolory i podkreślenie linku zachowane. Aktywny krok nie jest już
+  pogrubiony (było Body 4 Bold) - wyróżnia go czarny kwadrat z cyfrą i ciemny kolor (jak w wersji użytkownika na DL).
+  Bez zmian: „KROK X Z 3” (Uppercase S) i cyfry (Table Bold).
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
