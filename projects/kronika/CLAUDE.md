@@ -2097,6 +2097,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   16 śródtytułów na stronie „formularz rejestracyjny”: „Dane osobowe” / „Dane kontaktowe” → „* Pole obowiązkowe”
   (było 12; odstęp „Pole obowiązkowe” → pola zostaje 32), „Dziękujemy za rejestrację” / „Witamy w portalu KRONIK@” →
   treść (było 24).
+- 2026-12-07 - **Ikony nad „Section subheading” w kartach kroków 2 i 3: krycie 80 %** (prośba użytkownika; 8 ikon
+  lucide/mail-check i lucide/circle-check, 4 breakpointy; krycie na instancji).
   **Tego samego dnia: białe tło formularza na całą szerokość** (prośba użytkownika). Makiety mają teraz 3 sekcje pod
   nawigacją: „Section / Login” (szara, okruszki + tytuł, dół 60), **„Section / Formularz logowania”** (biała, pełna szerokość,
   padding boczny jak strona, góra/dół 60 / 60 / 48 / 40; DL `11101:12934`, DS `11101:12936`, T `11101:12938`, M
