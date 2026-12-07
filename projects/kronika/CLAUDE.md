@@ -1857,13 +1857,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   48), karta formularza padding 48, odstęp grup 48, pola w 2 kolumnach. **Tablet:** stepper i „Masz już konto?” nad
   kartą (odstęp 40), karta na całą szerokość, padding 40, pola w 2 kolumnach. **Mobile:** jak Tablet, odstęp 32, karta
   padding 24, odstęp grup 40, **pola w 1 kolumnie** (wiersze pionowe, odstęp 24, „Pusta kolumna” ukryta), „Anuluj”
-  i „Dalej” obok siebie po połowie szerokości. **Stepper na Tablecie i Mobile poziomo, etykiety pod znacznikami** (prośby użytkownika, ten sam
-  dzień; wzór ze zrzutu użytkownika): w „Stepper” (pionowo, odstęp 12) rząd **„Znaczniki”** (znaczniki 32 px + poziome
-  łączniki 1 px #1A1A1A 20 % Fill, odstęp 8, padding prawy = szerokość etykiety − 32) i pod nim rząd **„Etykiety”**
-  (Space between, etykiety o równej stałej szerokości, wyrównane do lewej) - każda etykieta zaczyna się dokładnie pod
-  lewą krawędzią swojego znacznika. Szerokość etykiety: Tablet **180** (`12052:7313` / `12052:7314`, bez zawijania),
-  Mobile **110** (`12051:7313` / `12051:7314`, zawijanie na 2 linie). Zasada na kolejne kroki rejestracji: na
-  Tablecie i Mobile stepper w tym układzie. Uwaga: sekcji „🟡 DO PRZENIESIENIA - rejestracja krok 2 i 3” `12041:2913`
+  i „Dalej” obok siebie po połowie szerokości. Stepper na Tablecie i Mobile był na chwilę poziomy (najpierw w linii,
+  potem z etykietami pod znacznikami wg zrzutu użytkownika), ale **ostatecznie decyzja użytkownika: pionowo, jak na
+  desktopie** (Stepper Tablet `12053:7313`, Mobile `12053:7330` - kopie z Desktop Small). Zasada na kolejne kroki
+  rejestracji: stepper pionowy na wszystkich breakpointach. Uwaga: sekcji „🟡 DO PRZENIESIENIA - rejestracja krok 2 i 3” `12041:2913`
   już nie ma na stronie (ramki kroków 2 i 3 leżą luzem nad krokiem 1) - zmienił użytkownik. Kroki 2 i 3 nadal tylko DL.
 
 ## Do zrobienia
