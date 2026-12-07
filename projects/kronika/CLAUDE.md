@@ -2065,6 +2065,17 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   linia / 121,17 / 538,33, przyciski **4 kolumny = 406,67**; DS 385 / 90,5 / linia / 90,5 / 385, przyciski Fill; Tablet
   281,75 / 106,75 / linia / 106,75 / 281,75, przyciski Fill. Mobile bez zmian (opcje jedna pod drugą na pełne 4 kolumny).
   Wiersze: DL `10925:72218`, DS `10925:72277`, Tablet `10925:72336`.
+- 2026-12-07 - **Nowy widok: „Logowanie formularzem”** (prośba użytkownika; odpowiednik https://kronika.gov.pl/login/form:
+  „Zaloguj się”, „* Pole obowiązkowe”, Nazwa użytkownika *, Hasło * z ikoną oka, „Zapomniałeś hasła?”, przycisk „Zaloguj
+  się”). Rząd 4 makiet pod logowaniem (y 260): DL `11097:10699`, DS `11097:11130`, Tablet `11097:11556`, Mobile
+  `11097:11969` - kopie makiet logowania; okruszki „Strona główna / Logowanie / Formularz”, tytuł „Zaloguj się przez
+  formularz” (jak opcja na ekranie wyboru), zamiast dwóch opcji biała karta **„Formularz logowania”** (styl karty
+  rejestracji, padding 48/48/40/24, odstęp 24) na siatce: DL **6 kolumn = 650**, DS **6 = 486**, Tablet **6 z 8 = 579,5**,
+  Mobile pełna szerokość. W karcie: „Pole obowiązkowe”, pola = instancje „Pole formularza” z rejestracji (odstęp 28, przy
+  nazwie użytkownika bez ikony info), link „Zapomniałeś hasła?” (kopia stylu linku „Regulaminem”), przycisk CTA Primary
+  „Zaloguj się” (200 px, Mobile Fill; padding nad 16). Sekcja „Nie masz jeszcze konta?” zostawiona jak na logowaniu.
+  Do decyzji: „Zapomniałeś hasła?” (forma męska z obecnej strony) → np. „Nie pamiętasz hasła?”; literówka „w pełnim”
+  w „Nie masz jeszcze konta?” (też na ekranie logowania).
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
