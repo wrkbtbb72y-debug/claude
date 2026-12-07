@@ -185,7 +185,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 - **Zawsze 4 breakpointy (stała zasada użytkownika, 2026-11-26):** każdą makietę w tym projekcie robimy
   w czterech wersjach - **Desktop Large (1440)**, **Desktop Small (1024)**, **Tablet (810)** i **Mobile (390)**.
-  Gdy użytkownik da makietę jednego breakpointu, pozostałe robimy jako kopie obok (w rzędzie na prawo, odstęp 100)
+  Gdy użytkownik da makietę jednego breakpointu, pozostałe robimy jako kopie obok (w rzędzie na prawo, w kolejności DL, DS, Tablet, Mobile, wyrównane do góry,
+  **odstęp 48 px** - stała zasada użytkownika 2026-12-07, wcześniej 100)
   z wariantami komponentów danego breakpointu („Podwójna nawigacja” Breakpoint, „Footer desktop” Property 1,
   „Section heading” Property 1), stylami tekstu z grupy breakpointu („Desktop 1024–1439” / „Tablet 768–1023” /
   „Mobile ≤767”).
@@ -1848,8 +1849,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 - 2026-12-07 - **Figma (kopia robocza), rejestracja krok 1: Desktop Small / Tablet / Mobile** (prośba użytkownika,
   makieta Desktop Large `12034:7923`). Strona „formularz rejestracyjny” (`12034:7878`), luzem na stronie (sekcja-znacznik usunięta
-  na prośbę użytkownika): **Desktop Small** `12047:5526` (x 3600), **Tablet** `12047:6779` (x 4724),
-  **Mobile** `12047:8010` (x 5634), y −8082. Nawigacja, „Section heading” i „Footer desktop” w wariancie breakpointu,
+  na prośbę użytkownika): **Desktop Small** `12047:5526` (x 3548), **Tablet** `12047:6779` (x 4620),
+  **Mobile** `12047:8010` (x 5478; odstępy 48), y −8082. Nawigacja, „Section heading” i „Footer desktop” w wariancie breakpointu,
   style H3 / Body 3 z grupy breakpointu, okruszki 15 / 14 / 14 px, stopka bez odstępu nad sobą (na DL jest 10 px - nie
   ruszano). „Section / Rejestracja”: padding 20/36/140/36, 20/16/120/16, 20/16/100/16; odstęp nagłówek → treść
   60 / 48 / 40; okruszki → tytuł 80 / 60 / 48. **Desktop Small:** układ jak DL (stepper po lewej **260 px**, odstęp
