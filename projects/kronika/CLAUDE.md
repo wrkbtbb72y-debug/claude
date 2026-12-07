@@ -233,7 +233,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   odstęp **20**, margines 36 (kolumna 61 px w treści 952); Tablet **8 kolumn**, odstęp **16**, margines 16; Mobile
   **4 kolumny**, odstęp **16**, margines 16. Style siatek w Figmie (oryginał): „Siatka/Desktop Large - 12 kolumn”,
   „Siatka/Desktop Small - 12 kolumn”, „Siatka/Tablet - 8 kolumn”, „Siatka/Mobile - 4 kolumny” - przypisywać do ramki
-  makiety. Szerokość elementu = n kolumn + (n − 1) odstępów (np. DL 3 kolumny = 315, DS 3 kolumny = 223, DS 4 = 304).
+  makiety (kolor kolumn czerwony, krycie 4 % - zmiana użytkownika z 8 %, 2026-12-07). Szerokość elementu = n kolumn + (n − 1) odstępów (np. DL 3 kolumny = 315, DS 3 kolumny = 223, DS 4 = 304).
   **Układ „nawigacja boczna + treść”** (np. stepper rejestracji): nawigacja **4 kolumny**, treść **8 kolumn**, między
   nimi zwykły odstęp siatki **20** (DL 426,67 / 20 / 873,33; DS 304 / 20 / 628); na Tablecie i Mobile nawigacja nad
   treścią, treść na całą szerokość. **Zawartość nawigacji bocznej ma szerokość 3 kolumn** (DL 315, DS 223) - ramka
