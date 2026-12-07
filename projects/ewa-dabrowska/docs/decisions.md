@@ -1688,3 +1688,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** komponent navi-top (`kXt1_NbzS`) ma drugi wariant **Navi black** (`X9aezXAzQ`, obok wariantu głównego „Navi white” `UM2pca82o`). Różni się tylko kolorem: logo (`X9aezXAzQCyqmIFAYB`) i kreski hamburgera (`X9aezXAzQM6zZu2sto`, zmienna „Lines color”) mają kolor **Night** (#1B1B1B) zamiast zmiennej „Bar color”. Układ, padding i animacja wejścia dziedziczone z „Navi white”.
 - Uwaga: w wariancie Navi black właściwość „Bar color” instancji nie zmienia koloru (kolor jest wpisany na stałe w wariancie).
 - **Powód:** prośba Piotra - pasek na jasne strony (np. `/projects`). Na razie żadna instancja nie używa tego wariantu.
+
+## 2026-12-07 - Heavy Professionals: kreska pod paskiem navi-top wraca (oba warianty)
+
+- **Decyzja:** w komponencie navi-top (`kXt1_NbzS`) dodana dolna kreska jak w Ewa Dąbrowska Official (wariant menu-closed, `navi-line-wrap`): ramka `navi-line-wrap` (`ErEdWOD9N`, absolute na dole ramki `navi`, padding boczny 24 px) z kreską `Navi-line` (`nfJXqgJk7`, 3 px, maska z odręcznie rysowanej linii SVG skopiowanej ze źródła). Kolor: w „Navi white” zmienna **Bar color**, w „Navi black” stały **Night** (`X9aezXAzQnfJXqgJk7`). Krycie z nowej zmiennej komponentu **Line opacity** (domyślnie 0,1, jak w źródle).
+- Różnica wobec źródła: zamiast dwóch pustych ramek o szerokości 0 i zmiennej „Line inset” jest zwykły padding 24 px (Framer zgłaszał ostrzeżenia o zerowej szerokości). Wygląd ten sam.
+- Odwraca to częściowo decyzję „top-bar bez rozwijanego menu” (2026-12-06), w której cienką linię pod paskiem usunięto.
+- **Powód:** prośba Piotra.
