@@ -255,6 +255,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   **36 px**, Mobile **32 px** (w makietach = odstęp auto layoutu po „Section heading”, a gdy nagłówek kończy sekcję -
   dolny padding tej sekcji).
   **To samo pod „Section subheading”** (użytkownik, 2026-12-07): kreska śródtytułu → następny element 40 / 40 / 36 / 32.
+- **Odstęp nad przyciskiem - zawsze 40 px (stała zasada użytkownika, 2026-12-07):** między dowolnym elementem (tekst,
+  lista, link, pola, kreska) a przyciskiem pod nim **40 px** na wszystkich breakpointach.
 - **Nagłówek strony / sekcji z kreską - zawsze instancja (stała zasada użytkownika, 2026-12-07):** każdy tytuł strony
   lub sekcji z kreską pod spodem (wzór: „Wybierz sposób logowania” na logowaniu `10249:39769`) = **instancja zestawu
   „Section heading”** `3350:38625` (strona „- KOMPONENTY - nowe (robocze)”), nigdy ręczna ramka tekst + linia. Wariant
@@ -2099,6 +2101,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   treść (było 24).
 - 2026-12-07 - **Ikony nad „Section subheading” w kartach kroków 2 i 3: krycie 80 %** (prośba użytkownika; 8 ikon
   lucide/mail-check i lucide/circle-check, 4 breakpointy; krycie na instancji).
+- 2026-12-07 - **Nowa zasada: element → przycisk 40 px** zastosowana na stronie „formularz rejestracyjny”: karty kroków 2
+  i 3 (ramki użytkownika „Frame 4273200xx” `11052:82740`-`82747` - część była bez auto layoutu - teraz pionowe, gap 40);
+  „Nie masz jeszcze konta?” tekst → „Zarejestruj się” 32 → 40 (logowanie i logowanie formularzem, 8×); DS opcja
+  „Zaloguj się przez formularz” `10925:72307` - było rozłożenie space-between (przycisk na dole, 65 px), teraz do góry,
+  40 px (przyciski obu opcji na DS nie są już w jednej linii). Bez zmian (już 40): opcje logowania, link „Zapomniałeś
+  hasła?” → „Zaloguj się”, kreska nad „Anuluj / Dalej” w rejestracji (padding 40).
   **Tego samego dnia: białe tło formularza na całą szerokość** (prośba użytkownika). Makiety mają teraz 3 sekcje pod
   nawigacją: „Section / Login” (szara, okruszki + tytuł, dół 60), **„Section / Formularz logowania”** (biała, pełna szerokość,
   padding boczny jak strona, góra/dół 60 / 60 / 48 / 40; DL `11101:12934`, DS `11101:12936`, T `11101:12938`, M
