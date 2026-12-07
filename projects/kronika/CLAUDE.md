@@ -228,6 +228,15 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „Mobile ≤767”).
 - **Paddingi boczne - zawsze (stała zasada użytkownika, 2026-11-26):** Desktop Large **60 px**, Desktop Small
   **36 px**, Tablet **16 px**, Mobile **16 px** (lewy i prawy, w każdej sekcji z treścią na każdej makiecie).
+- **Siatka kolumn - zawsze (stała zasada użytkownika, 2026-12-07):** szerokości elementów układamy na siatce:
+  Desktop Large **12 kolumn**, odstęp **20**, margines 60 (kolumna 91,67 px w treści 1320); Desktop Small **12 kolumn**,
+  odstęp **20**, margines 36 (kolumna 61 px w treści 952); Tablet **8 kolumn**, odstęp **16**, margines 16; Mobile
+  **4 kolumny**, odstęp **16**, margines 16. Style siatek w Figmie (oryginał): „Siatka/Desktop Large - 12 kolumn”,
+  „Siatka/Desktop Small - 12 kolumn”, „Siatka/Tablet - 8 kolumn”, „Siatka/Mobile - 4 kolumny” - przypisywać do ramki
+  makiety. Szerokość elementu = n kolumn + (n − 1) odstępów (np. DL 3 kolumny = 315, DS 3 kolumny = 223, DS 4 = 304).
+  **Układ „nawigacja boczna + treść”** (np. stepper rejestracji): nawigacja **3 kolumny**, **1 kolumna pusta**, treść
+  **8 kolumn** (DL 315 / odstęp 131,67 / 873,33; DS 223 / 101 / 628); na Tablecie i Mobile nawigacja nad treścią,
+  treść na całą szerokość.
 - **Odstęp ostatniej sekcji od stopki - zawsze (stała zasada użytkownika, 2026-11-26):** od dolnej krawędzi treści
   ostatniej sekcji strony do stopki: Desktop Large **140 px**, Desktop Small **140 px**, Tablet **120 px**,
   Mobile **100 px** (w makietach = dolny padding ostatniej sekcji, stopka bez odstępu nad sobą).
@@ -2015,6 +2024,14 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - 2026-12-07 - **Rejestracja krok 3: nowy tekst karty** (prośba użytkownika, ze zrzutu; na DL zmienił sam): śródtytuł
   „Witamy w portalu KRONIK@”, lista w trybie rozkazującym („Twórz kolekcje…”, „Dodawaj interesujące adnotacje…”,
   „Poznawaj bliżej zasoby…”, „Miej wpływ na rozwój portalu…”). Przeniesione 1:1 z DL na DS / Tablet / Mobile.
+- 2026-12-07 - **Siatka kolumn wprowadzona** (pytanie użytkownika o 320 / 260 px steppera; propozycja Claude
+  zaakceptowana: 12 / 12 / 8 / 4 kolumny, odstęp 20 / 20 / 16 / 16, układ boczny 3 + 1 + 8 - zasada w „Stałe zasady
+  projektowe”). Uzasadnienie: Home już pasuje (karty „Nasze Zasoby” DL 315 = 3 kol., DS 304 = 4 kol., kafelki DS 223 =
+  3 kol.). W Figmie (oryginał) 4 nowe style siatek (ID: DL `S:af15e833…`, DS `S:ae7e92a7…`, T `S:94e77725…`,
+  M `S:bf03db11…`), przypisane do 16 makiet strony „formularz rejestracyjny” (rejestracja i logowanie). Rejestracja
+  kroki 1-3: DL stepper 320 → **315**, odstęp 80 → **131,67**, karta 920 → **873,33**; DS stepper 260 → **223**,
+  odstęp 48 → **101**, karta 644 → **628**. Przy okazji: ramka rzędów „Frame 427320013” na DL miała szerokość Hug
+  (790) i wystawała z karty - teraz Fill. Wcześniejsze 320 / 260 nie wynikały z żadnej zasady (ustawione na oko).
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
