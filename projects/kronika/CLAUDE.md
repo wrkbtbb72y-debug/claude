@@ -1990,6 +1990,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - 2026-12-07 - **Rejestracja krok 1: tekst w infoboksie „Podpowiedź / Hasło” w stylu „Body 4 Thin”** (prośba
   użytkownika; 15 px / 400 / 150 %, kolor #656766 bez zmian). DL `10925:72079` już miał ten styl; DS `10925:72499`,
   Tablet `10925:72589`, Mobile `10925:72679` - zmiana z „Body 6 Footer” (13 px). Infoboksy wyższe (makiety Hug).
+- 2026-12-07 - **Rejestracja: cyfry w kwadratach steppera (ramki „Znacznik”) w stylu „Table Bold”** (14 px / 500;
+  prośba użytkownika, wzór `10925:72037`). Wszystkie 20 cyfr na stronie „formularz rejestracyjny” (krok 1 i krok 2,
+  4 breakpointy; krok 3 ma same ikony check) - zmiana z „Body 4 Bold” (15 px). Kwadraty bez zmian (32 × 32).
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
