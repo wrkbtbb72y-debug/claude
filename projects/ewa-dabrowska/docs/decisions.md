@@ -1594,3 +1594,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** padding górny sekcji `locations v2` na DL 0 → 100 px. Tło sekcji dojeżdża do góry ekranu, potem po 100 px pasek
   view-switch-bar (jedzie razem z sekcją) staje, po kolejnych 100 px staje lewa kolumna, po kolejnych 100 px Herd. Bez kodu, tylko padding.
 - **Powód:** prośba Piotra - schodkowe dojeżdżanie elementów sekcji z równym odcinkiem X.
+
+## 2026-12-07 - Locations v2: kolejne +40 px między panelami (Desktop i DL)
+- **Decyzja:** odstęp (i scroll) między dokowaniem kolejnych paneli w prawej kolumnie +40 px na obu breakpointach. Przeliczone tory,
+  travel, lewa kolumna, panels cell, tor paska oraz kroki paska postępu i mapy; Pełzacze dalej stoją 160 px, wszystko odkleja się razem.
+- **Powód:** prośba Piotra - większy odstęp/tor między elementami w prawej kolumnie.
