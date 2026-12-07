@@ -1863,7 +1863,20 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   rejestracji: stepper pionowy na wszystkich breakpointach. Uwaga: sekcji „🟡 DO PRZENIESIENIA - rejestracja krok 2 i 3” `12041:2913`
   już nie ma na stronie (ramki kroków 2 i 3 leżą luzem nad krokiem 1) - zmienił użytkownik. Kroki 2 i 3 nadal tylko DL.
 
+- 2026-12-07 - **Komponenty w kopii roboczej - stan (odczyt)**: na stronie „formularz rejestracyjny” w kopii instancje
+  wskazują na **komponenty zdalne** (np. „Section heading” `12031:5647`, „Podwójna nawigacja” `12034:7880`, „Footer
+  desktop” `12031:3791`, „Przycisk CTA 46 px” `12034:7898`, ikony lucide) albo na **wzorce z usuniętych stron**
+  (np. „Section heading” `3350:38625`, „Category label” `8675:4398`, „Footer desktop” `3380:47610`). Lokalne są tylko
+  „Pole formularza” i część przycisków na „Buttons”. Użytkownik chce w kopii te same komponenty co w oryginale
+  (strona „- KOMPONENTY - nowe (robocze)” `5892:42898`). **Ograniczenie:** API Figmy nie kopiuje węzłów między
+  plikami, a komponenty oryginału są nieopublikowane (np. „Section heading” `UNPUBLISHED`), więc import po kluczu
+  nie działa - stronę kopiuje użytkownik ręcznie (Ctrl+C / Ctrl+V), potem Claude przepina instancje na makietach kopii
+  na wklejone wzorce (`swapComponent` po nazwie zestawu i wariancie).
+
 ## Do zrobienia
+
+- [ ] Kopia robocza: po wklejeniu przez użytkownika strony „- KOMPONENTY - nowe (robocze)” przepiąć instancje na
+      makietach kopii (zdalne i z usuniętych stron) na wklejone wzorce; sprawdzić zrzuty.
 
 - [ ] Rejestracja krok 2 (`12041:1605`) i krok 3 (`12041:2247`): akceptacja makiet i poprawek treści; potem
       Desktop Small / Tablet / Mobile (razem z krokiem 1). Do decyzji: czy nagłówek strony ma się zmieniać z krokiem
