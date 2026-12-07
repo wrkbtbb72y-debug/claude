@@ -1643,3 +1643,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** panele na Desktop dostały wygląd z DL (kreska u góry title row zamiast ramki panelu, bez paddingu 6, body 40, gap 16).
   Dolna kreska title row ukryta na obu breakpointach. Desktop: przeliczone paddingi boxów (lewy 77,6; panele 7,6 / 131,2 / 254,8 / 378,4).
 - **Powód:** prośba Piotra.
+
+## 2026-12-07 - Locations v2: jeszcze +20 px między panelami (Desktop i DL)
+- **Decyzja:** odstęp/scroll między dokowaniem paneli kolejne +20 px (razem +120 px tego dnia). Liczby w `framer-map.md`.
+- **Powód:** prośba Piotra.
