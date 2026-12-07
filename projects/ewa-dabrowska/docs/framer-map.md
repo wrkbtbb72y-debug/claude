@@ -175,6 +175,11 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+**+20 PX MIĘDZY PANELAMI, CZWARTY RAZ (2026-12-07, NAJNOWSZE dla torów i kroków, oba breakpointy):** dokowania co 512 (Desktop) / 504 (DL).
+**Desktop:** topy torów 100/612/1124/1636, travel 1696/1184/672/160, R `WhAR4ztiK` **1796**, panels cell **2414**, tor paska **1955**;
+pasek herd [0, 612] · sł [612, 512] · kł [1124, 512] · pe [1636, 160]; mapa [0, 436] · [436, 512] · [948, 512] · [1460, 336].
+**DL:** topy 100/604/1108/1612, travel 1672/1168/664/160, R **1772**, panels cell **2390**, tor paska **1931**;
+pasek [0, 604] · [604, 504] · [1108, 504] · [1612, 160]; mapa [0, 432] · [432, 504] · [936, 504] · [1440, 332].
 **PANELE UJEDNOLICONE (2026-12-07, NAJNOWSZE dla wyglądu paneli i paddingów boxów Desktop):** panele na Desktop jak na DL: bez ramki
 i bez paddingu, „line top” widoczna (kreska u góry title row), body padding górny 40, „place + description” gap 16. **„line bottom”
 ukryta na obu breakpointach** (Piotr nie chce dolnej kreski). Zakładka z = wys. title row − 1: Desktop 62,8 − 1 = **61,8**, DL **57,4**
