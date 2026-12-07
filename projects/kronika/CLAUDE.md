@@ -1921,6 +1921,15 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   navi”). Zmienione tylko: nazwa, opis, styl tytułu (H3 zamiast H2), przykładowy tekst „Dane użytkownika”. Instancji na
   makietach jeszcze nie ma - śródtytuły (Moje konto 20 px bez stylu; rejestracja „Dane osobowe” H3 + „Pole obowiązkowe”)
   do podmiany później (punkty 2-3 wyżej).
+- 2026-12-07 - **Audyt zasad na makietach rejestracji i logowania** (ORYGINAŁ, ramka `10925:78361` na „formularz
+  rejestracyjny”, 10 makiet). Zgodne: marginesy, nav/stopka, okruszki 20 px od góry sekcji, tytuły jako „Section heading”,
+  style tekstu, przyciski CTA, ikony lucide. **Poprawione od razu** (zgoda użytkownika): 10 ręcznych okruszków zamienionych
+  na instancje „Breadcrumbs” (Jasne; treść „Strona główna / Rejestracja” lub „/ Logowanie”, styl tekstu wg breakpointu;
+  nowe ID 11024:8723-8795) i odstęp okruszki → tytuł na Mobile 48 → 60 (rejestracja `10925:72626`, logowanie
+  `10925:72387`). **Zostaje do decyzji:** kroki 2 i 3 tylko w DL; śródtytuły „Dane osobowe” / „Dane kontaktowe” i nagłówki
+  kroków 2-3 ręczne zamiast „Section subheading”; tekst „Na Twój adres e-mail…” (krok 2) bez stylu; 36 instancji „Pole
+  formularza” podpiętych do komponentu z kopii roboczej (zdalnego), nie do lokalnego `10365:1726`; „Section heading” ma
+  kolor tytułu #000000 zamiast #1A1A1A (uwaga do komponentu).
 
 - 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
   i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
@@ -2042,6 +2051,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - [ ] Zdecydować, czy na tablecie tytuł sekcji i opis mają mieć te same rozmiary fontu co na
       Desktop Primary (28/20 px zamiast 26/18 px — wymaga zmiany presetów, wpływa na całą stronę).
 - [ ] Uzupełnić brief (pola TODO powyżej).
+- [ ] Figma, rejestracja/logowanie (audyt 2026-12-07): kroki 2-3 w DS/T/M, „Pole formularza” → lokalny komponent, styl tekstu w kroku 2, śródtytuły → „Section subheading”.
 - [ ] Figma: nagłówki z kreską nieobjęte podmianą na „Section heading” (wpis 2026-12-07, punkty 1-4; stare makiety pomijamy) - wrócić później.
 - [ ] Figma: podstrony z przyciskiem „Powrót” między okruszkami a tytułem (13 makiet, wpis 2026-12-07) - jak
       stosować zasadę okruszki → nagłówek 80 / 60. Propozycja Claude: usunąć „Powrót” (dubluje okruszki i „Anuluj”)
