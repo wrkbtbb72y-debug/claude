@@ -236,7 +236,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   makiety. Szerokość elementu = n kolumn + (n − 1) odstępów (np. DL 3 kolumny = 315, DS 3 kolumny = 223, DS 4 = 304).
   **Układ „nawigacja boczna + treść”** (np. stepper rejestracji): nawigacja **4 kolumny**, treść **8 kolumn**, między
   nimi zwykły odstęp siatki **20** (DL 426,67 / 20 / 873,33; DS 304 / 20 / 628); na Tablecie i Mobile nawigacja nad
-  treścią, treść na całą szerokość. (2026-12-07 sprawdzone po kolei 3 + 1 pusta + 8 i 3 + 9 - ostatecznie użytkownik: 4 + 8.)
+  treścią, treść na całą szerokość. **Zawartość nawigacji bocznej ma szerokość 3 kolumn** (DL 315, DS 223) - ramka
+  nawigacji ma prawy padding = 1 kolumna + odstęp (DL 111,67, DS 81), elementy w środku Fill; czwarta kolumna to
+  oddech przed treścią. (2026-12-07 sprawdzone po kolei 3 + 1 pusta + 8 i 3 + 9 - ostatecznie użytkownik: 4 + 8.)
 - **Odstęp ostatniej sekcji od stopki - zawsze (stała zasada użytkownika, 2026-11-26):** od dolnej krawędzi treści
   ostatniej sekcji strony do stopki: Desktop Large **140 px**, Desktop Small **140 px**, Tablet **120 px**,
   Mobile **100 px** (w makietach = dolny padding ostatniej sekcji, stopka bez odstępu nad sobą).
@@ -2037,6 +2039,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   **985**, DS **709** (stepper bez zmian 315 / 223). Zasada w „Stałe zasady projektowe” zaktualizowana.
 - 2026-12-07 - **Rejestracja: ostatecznie układ 4 + 8** (użytkownik po obejrzeniu 3 + 9: „to już lepiej 4 + 8”). Kroki
   1-3 DL i DS: stepper DL **426,67**, DS **304**; odstęp **20**; karta DL **873,33**, DS **628**. Zasada zaktualizowana.
+  Tego samego dnia (prośba użytkownika): zawartość „Kroki rejestracji” (stepper, kreska, „Masz już konto?”) na szerokość
+  **3 kolumn** - prawy padding ramki DL 111,67 / DS 81; kreska pod stepperem DL 315, DS 223.
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
