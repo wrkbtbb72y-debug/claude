@@ -99,6 +99,13 @@ Wariant jest aktywny, gdy górna krawędź ekranu jest w zakresie, więc kreska 
 (Było 4 px - kreska wracała z opóźnieniem, bo Lenis wolno dojeżdża do samej góry.) Docelowo przełącznik ma zmieniać widok Gallery ↔ List (lista prac jedna pod drugą).
 ⚠ Na Desktop Large po wstawieniu view-switch-bar trafił na koniec rodzica - przesunięty ręcznie (`tree.move` repliki) na górę.
 
+**PASEK POSTĘPU W OSOBNYM STACKU (2026-12-07):** w „map + progress” `JEK042XTf` pod mapą stoi **locations progress stack (padding)**
+`BMYCsATIj` (stack pionowy, padding **10 / 0 / 11 / 0**, oba breakpointy) → **progress bar slot** `YXXyXhCO9` (wys. **3 px** = grubość
+paska, overflow visible) → instancja **locations progress (4 works)** `u6M9VYNG_` (absolute, left/right 0, top **−10,5 px**, wys. 24).
+Komponent ShowcaseProgress to moduł **zewnętrzny** (`1SxRVjhFgB5Qf1i6uBW3`) z wpisanym w kodzie `minHeight: 24` i paskiem
+wyśrodkowanym, więc nie da się go zmniejszyć do 3 px - slot udaje pasek, a odstępy robi padding stacku. Klikalne przyciski
+odcinków zostają 24 px (wygodniej trafić). Zmiana grubości paska (Thickness) = wys. slotu i top instancji = −(24 − grubość)/2.
+Lokalny plik `ShowcaseProgress.tsx` (3 inne użycia) bez zmian.
 **STRUKTURA OD 2026-12-07 (ma pierwszeństwo przed opisami niżej):** breakpoint → **main** `Oy88vd5im` (`<main>`, stack pionowy, gap 0,
 padding 0/60/0/60 na obu breakpointach, Paper, z-index 5, overflow clip, pierwszy w breakpoincie) z dziećmi: **works-main** `W2sobAmNN`
 (teraz `<section>`, padding 0) → **locations (OLD v1, ukryta)** `zkj25_yK3` → **locations v2** `uUDtekXyR` (`<section>`) + znaczniki
