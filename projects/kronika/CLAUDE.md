@@ -2048,6 +2048,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „Body 3” z grupy breakpointu (DL/DS 16, T/M 15, 350); kolory i podkreślenie linku zachowane. Aktywny krok nie jest już
   pogrubiony (było Body 4 Bold) - wyróżnia go czarny kwadrat z cyfrą i ciemny kolor (jak w wersji użytkownika na DL).
   Bez zmian: „KROK X Z 3” (Uppercase S) i cyfry (Table Bold).
+- 2026-12-07 - **„KROK X z 3” - małe „z”** (prośba użytkownika). W 12 tekstach licznika kroków litera „z” ma
+  nadpisaną wielkość liter „oryginalna” (reszta tekstu dalej w stylu „Uppercase S”, wersaliki). Uwaga: Figma odpina
+  styl od samej litery „z” (parametry fontu te same); ponowne przypięcie stylu przywróci wielkie „Z”.
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
