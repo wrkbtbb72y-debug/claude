@@ -224,6 +224,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „Property 1” wg breakpointu (Desktop Large `3350:38624` / Desktop Small `3350:38637` / Tablet `3350:38626` / Mobile
   `3350:38634`), szerokość Fill, treść = tytuł makiety (nadpisanie tekstu „Heading / …”); opcjonalnie „Link tekstowy”
   („Zobacz wszystkie”) i „Strzałki”. Styl tytułu z komponentu (H2 - Nazwy sekcji danego breakpointu).
+  **Nagłówek drugiego rzędu (śródtytuł z kreską)** = zestaw **„Section subheading”** `11016:20254` (ta sama strona,
+  pod „Section heading”; użytkownik, 2026-12-07): kopia budowy „Section heading” (link tekstowy / strzałki, odstęp 8,
+  kreska), tytuł w stylu **„H3 - Wypoczynek”** breakpointu (22 / 22 / 20 / 18 px); warianty DL `11016:20255`, DS
+  `11016:20263`, Tablet `11016:20271`, Mobile `11016:20279`.
 
 - **Stan Disabled / nieaktywny przycisku = krycie 50 %** całego elementu (bez zmiany kolorów).
   Dotyczy wszystkich przycisków, także przełączników (np. „Przełącznik widoku” Kafelki / Lista).
@@ -1911,6 +1915,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   H3 w formularzu rejestracji („Dane osobowe”, „Dane kontaktowe”) i we wzorniku pola formularza; (4) „Wynik
   wyszukiwania” na Instytucjach (22 px, 3 elementy); (5) stare makiety (OLD MOBILE / OLD TABLET, 1920, „Group …”).
   Decyzja użytkownika (ten sam dzień): **stare makiety pomijamy** (nie podmieniamy); punkty 1-4 - wrócić później.
+- 2026-12-07 - **Figma (ORYGINAŁ): nowy zestaw „Section subheading”** `11016:20254` (prośba użytkownika: nagłówek
+  drugiego rzędu, podobny do „Section heading”) - klon „Section heading” `3350:38625` na „- KOMPONENTY - nowe
+  (robocze)”, ramka „komponenty”, x 8974, y 2935 (pod „Section heading”, poniżej luźnych „Zobacz wszystkie” / „arrows
+  navi”). Zmienione tylko: nazwa, opis, styl tytułu (H3 zamiast H2), przykładowy tekst „Dane użytkownika”. Instancji na
+  makietach jeszcze nie ma - śródtytuły (Moje konto 20 px bez stylu; rejestracja „Dane osobowe” H3 + „Pole obowiązkowe”)
+  do podmiany później (punkty 2-3 wyżej).
 
 - 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
   i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
