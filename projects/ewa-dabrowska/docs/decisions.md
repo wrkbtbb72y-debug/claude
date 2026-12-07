@@ -1581,3 +1581,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   Wygląd i wysokość „map + progress” bez zmian (zrzuty przed/po, pasek w tym samym miejscu co do piksela).
 - **Powód:** prośba Piotra - odstępy nad i pod paskiem mają należeć do osobnego stacku, nie do komponentu. Komponent jest zewnętrzny
   i ma `minHeight: 24` w kodzie, więc bez edycji kodu (zasada: bez kodu) jedyna droga to slot o wysokości paska.
+
+## 2026-12-07 - Locations v2 (Desktop Large): równe odcinki pasek → lewa kolumna → Herd
+- **Decyzja:** Piotr zmniejszył padding górny scope na DL do 100 px (napis z mapą staje 100 px scrolla po pasku view-switch-bar).
+  Opóźnienie Herda względem lewej kolumny skrócone z 250 do 100 px, żeby oba odcinki były równe. Pozostałe panele przesunięte razem
+  z Herdem, postoje paneli bez zmian, wszystko dalej odkleja się razem (przeliczone travel lewej kolumny, panels cell, tor paska
+  i kroki paska postępu i mapy; liczby w `framer-map.md`). Tor paska poprawiony też pod nowy padding (wcześniej liczony dla 219).
+  Desktop bez zmian (219 / 250).
+- **Powód:** prośba Piotra - ten sam dystans między zatrzymaniem paska i lewej kolumny oraz lewej i prawej kolumny.
