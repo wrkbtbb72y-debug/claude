@@ -175,6 +175,70 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+~~**PANELE 50% WOLNIEJ (2026-12-07)**~~ - wycofane tego samego dnia (zob. decisions.md): efekty Scroll Transform z paneli
+i 8 znaczników `slow-start-*` / `slow-end-*` usunięte, ruch paneli = sam sticky jak niżej.
+
+**BODY 16 / GAP 24 (2026-12-07, NAJNOWSZE dla paddingów boxów, oba breakpointy):** w panelach body padding górny **16** (było 40),
+„place + description” gap **24** (było 16) → treść pod kreską niższa o 16 px (b −16), więc wszystkie boxy +16 (Δ +8).
+Desktop: lewy **93,6**, panele **23,6 · 147,2 · 270,8 · 394,4**. DL: lewy **136**, panele **66 · 180,8 · 295,6 · 410,4**.
+**+20 PX MIĘDZY PANELAMI, CZWARTY RAZ (2026-12-07, NAJNOWSZE dla torów i kroków, oba breakpointy):** dokowania co 512 (Desktop) / 504 (DL).
+**Desktop:** topy torów 100/612/1124/1636, travel 1696/1184/672/160, R `WhAR4ztiK` **1796**, panels cell **2414**, tor paska **1955**;
+pasek herd [0, 612] · sł [612, 512] · kł [1124, 512] · pe [1636, 160]; mapa [0, 436] · [436, 512] · [948, 512] · [1460, 336].
+**DL:** topy 100/604/1108/1612, travel 1672/1168/664/160, R **1772**, panels cell **2390**, tor paska **1931**;
+pasek [0, 604] · [604, 504] · [1108, 504] · [1612, 160]; mapa [0, 432] · [432, 504] · [936, 504] · [1440, 332].
+**PANELE UJEDNOLICONE (2026-12-07, NAJNOWSZE dla wyglądu paneli i paddingów boxów Desktop):** panele na Desktop jak na DL: bez ramki
+i bez paddingu, „line top” widoczna (kreska u góry title row), body padding górny 40, „place + description” gap 16. **„line bottom”
+ukryta na obu breakpointach** (Piotr nie chce dolnej kreski). Zakładka z = wys. title row − 1: Desktop 62,8 − 1 = **61,8**, DL **57,4**
+(kolejny panel kładzie swoją górną kreskę na ostatnim pikselu title row poprzedniego). Desktop: b = 266, Δ = 38,8 → lewy box **77,6**,
+panele **7,6 · 131,2 · 254,8 · 378,4**. DL bez zmian (120; 50 · 164,8 · 279,6 · 394,4).
+**TITLE ROW DESKTOP 16 PX (2026-12-07, najnowsze dla paddingów boxów Desktop):** title row na Desktop też padding **16** (góra i dół).
+Desktop: panel ma ramkę górną 1 px i padding górny 6, tytuł Intro Quote 2 w slocie medium (810-1439) = 22 px × 140 % = 30,8 px →
+title row 62,8, zakładka z = 1 + 6 + 62,8 = **69,8** (kolejny panel kryje się równo pod dolną krawędzią title row; było 48).
+Wyśrodkowanie wg szkicu (b = 221 + 32 = 253, Δ = 33,3): lewy box `odFqkuHSG` **66,6**; panele [góra, dół] Herd **[0, 3,4]** ·
+Sł **[136,2, 0]** · Kł **[275,8, 0]** · Pe **[415,4, 0]**. Tory i kroki bez zmian.
+**TITLE ROW DL 16 PX (2026-12-07, najnowsze dla paddingów boxów DL):** padding title row na DL 14 → **16** (góra i dół; Desktop 0).
+Tytuł panelu = preset **Intro Quote 2**, na DL 22 px × 120 % = 26,4 px, kreski „line top/bottom” absolute w title row (top 0 / bottom 0),
+więc title row = 32 + 26,4 = **58,4 px**, zakładka z = **57,4** (wys. title row − 1; liczby z = 56/60 w starszych notatkach były błędne).
+Paddingi boxów DL: lewy `odFqkuHSG` **120**, panele Herd · Sł · Kł · Pe **50 · 164,8 · 279,6 · 394,4** (krok 2·z; Herd i lewy zostawione
+po wcześniejszym przeliczeniu, b nie zostało zmierzone). Zmiana paddingu title row lub presetu tytułu = przeliczyć z i paddingi paneli.
+**+40 PX MIĘDZY PANELAMI, TRZECI RAZ (2026-12-07, NAJNOWSZE - liczby tu mają pierwszeństwo przed wszystkimi niżej, oba breakpointy):**
+dokowania co 492 (Desktop) / 484 (DL); padding scope 100 i opóźnienie Herda 100 na obu.
+**Desktop:** topy torów 100/592/1084/1576, travel 1636/1144/652/160, R `WhAR4ztiK` **1736**, panels cell **2354**, tor paska **1895**;
+pasek herd [0, 592] · sł [592, 492] · kł [1084, 492] · pe [1576, 160]; mapa [0, 416] · [416, 492] · [908, 492] · [1400, 336].
+**DL:** topy 100/584/1068/1552, travel 1612/1128/644/160, R **1712**, panels cell **2330**, tor paska **1871**;
+pasek [0, 584] · [584, 484] · [1068, 484] · [1552, 160]; mapa [0, 412] · [412, 484] · [896, 484] · [1380, 332].
+**PORZĄDKI (2026-12-07):** stara sekcja v1 `zkj25_yK3` już nie istnieje (usunięta przez Piotra; opisy v1 niżej są historyczne).
+Usunięte ukryte warstwy: instancja „Sticky Scroll” `N8Jai4frC` pod scope (komponent `p8DPn7ZwE` zostaje, ma inne instancje) oraz w każdym
+panelu: numer „index (baseline pad)”, „see-on-map”, „facts”, „see-more” i ramka „index + title” (tytuł przeniesiony prosto do „title row”).
+Panel = title row (tytuł + kreski absolute) + body (place + description, actions). Treść usuniętych faktów:
+Herd - Rouen, France · 2024 · La Forêt Monumentale festival · Twisted branches; Słoneczny Stwór - Warsaw, Poland · 2026 · TODO · TODO;
+Kłos - Polish-Belarusian border · TODO · TODO · TODO; Pełzacze - Zawoja, Poland · 2021 · Land Art Festival in Zawoja · Sawmill offcut sticks.
+**DESKTOP = DL (2026-12-07, NAJNOWSZE dla Desktop - ma pierwszeństwo przed liczbami Desktop niżej):** schodki po 100 px jak na DL.
+`main` `Oy88vd5im` padding **0**; boczne 60 px na works-main `W2sobAmNN` (0 60) i na sekcji `uUDtekXyR` (padding **100 60 120 60**,
+fill **rgba(224, 219, 210, 0.4)**, tło na całą szerokość). Scope `yghm4yJDr` padding górny **100**. Pasek `YZFuy_tcm` bez fill, panele
+fill rgb(242, 241, 237) (jak DL). Desktop: topy torów **100/552/1004/1456**, travel 1516/1064/612/160, R **1616**, panels cell **2234**,
+tor paska **1775**; pasek herd [0, 552] · sł [552, 452] · kł [1004, 452] · pe [1456, 160]; mapa [0, 376] · [376, 452] · [828, 452] · [1280, 336].
+Różnice Desktop/DL, które zostały: wygląd paneli (kreski górna/dolna, fakty Year/Context/Material, ramka) i paddingi boxów.
+**+20 PX MIĘDZY PANELAMI (2026-12-07, NAJNOWSZE - liczby tu mają pierwszeństwo, oba breakpointy):** dokowania co 452 (Desktop) / 444 (DL).
+**Desktop:** topy torów 250/702/1154/1606, travel 1516/1064/612/160, R `WhAR4ztiK` **1766**, panels cell **2384**, tor paska **2044**;
+pasek herd [0, 702] · sł [702, 452] · kł [1154, 452] · pe [1606, 160]; mapa [0, 526] · [526, 452] · [978, 452] · [1430, 336].
+**DL:** topy 100/544/988/1432, travel 1492/1048/604/160, R **1592**, panels cell **2210**, tor paska **1751**;
+pasek [0, 544] · [544, 444] · [988, 444] · [1432, 160]; mapa [0, 372] · [372, 444] · [816, 444] · [1260, 332].
+**+40 PX MIĘDZY PANELAMI, DRUGI RAZ (2026-12-07, NAJNOWSZE - liczby tu mają pierwszeństwo, oba breakpointy):** dokowania co 432 (Desktop) / 424 (DL).
+**Desktop:** topy torów 250/682/1114/1546, travel 1456/1024/592/160, R `WhAR4ztiK` **1706**, panels cell **2324**, tor paska **1984**;
+pasek herd [0, 682] · sł [682, 432] · kł [1114, 432] · pe [1546, 160]; mapa [0, 506] · [506, 432] · [938, 432] · [1370, 336].
+**DL:** topy 100/524/948/1372, travel 1432/1008/584/160, R **1532**, panels cell **2150**, tor paska **1691**;
+pasek [0, 524] · [524, 424] · [948, 424] · [1372, 160]; mapa [0, 352] · [352, 424] · [776, 424] · [1200, 332].
+**DL: RÓWNE ODCINKI 100 PX (2026-12-07, NAJNOWSZE dla Desktop Large, ma pierwszeństwo przed liczbami DL niżej):** padding górny scope
+`yghm4yJDr` na DL **100** (zmiana Piotra; Desktop 219) = scroll od zatrzymania paska do zatrzymania lewej kolumny. Opóźnienie Herda też
+**100** (było 250) = scroll od zatrzymania lewej kolumny do zatrzymania Herda. DL: topy torów paneli **100/484/868/1252**, travel bez zmian
+1312/928/544/160, R = lewy travel `WhAR4ztiK` **1412**, panels cell **2030**, tor paska `BcCcFn556` **1571** (= padding scope + 59 + R);
+kroki paska herd [0, 484] · sł [484, 384] · kł [868, 384] · pe [1252, 160] (europe bez zmian); mapa [0, 312] · [312, 384] · [696, 384] · [1080, 332].
+**Schodki (2026-12-07):** sekcja `uUDtekXyR` na DL ma padding górny **100** (tło sekcji = fill Card Straw 40% dojeżdża do góry ekranu 100 px
+przed paskiem). Kolejność na DL, każdy odcinek X = 100 px scrolla: tło → pasek staje → lewa kolumna staje → Herd staje. Zmiana X = padding sekcji,
+padding scope, opóźnienie Herda (wzory niżej). Desktop: sekcja bez fill i bez paddingu górnego.
+Ogólnie: tor paska = padding scope + 59 + R (przy zmianie paddingu scope zawsze przeliczyć tor paska). Zmiana opóźnienia Herda o x: topy torów,
+R, panels cell, tor paska, topy kroków (poza pierwszymi) o x; pierwszy krok paska i mapy krótszy/dłuższy o x.
 **⚠ Od 2026-12-05 Desktop = Desktop Large** (układ Piotra; wartości z tego akapitu mają pierwszeństwo przed opisem niżej):
 scope gap 160 · stary nagłówek `i0L3QGfV3`/`EV2r4GEit` „Explore the locations…” **usunięty** (2026-12-05) · kolumny: **panele po lewej, mapa po prawej**, gap 40 · panels cell gap 40 ·
 intro wrapper `xvWgkvsMi` **wys. 220, sticky top −51** (= 209 − 40 − 220) z intro bez kreski, padding górny 40, tekst

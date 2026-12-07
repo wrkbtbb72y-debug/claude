@@ -1581,3 +1581,87 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   Wygląd i wysokość „map + progress” bez zmian (zrzuty przed/po, pasek w tym samym miejscu co do piksela).
 - **Powód:** prośba Piotra - odstępy nad i pod paskiem mają należeć do osobnego stacku, nie do komponentu. Komponent jest zewnętrzny
   i ma `minHeight: 24` w kodzie, więc bez edycji kodu (zasada: bez kodu) jedyna droga to slot o wysokości paska.
+
+## 2026-12-07 - Locations v2 (Desktop Large): równe odcinki pasek → lewa kolumna → Herd
+- **Decyzja:** Piotr zmniejszył padding górny scope na DL do 100 px (napis z mapą staje 100 px scrolla po pasku view-switch-bar).
+  Opóźnienie Herda względem lewej kolumny skrócone z 250 do 100 px, żeby oba odcinki były równe. Pozostałe panele przesunięte razem
+  z Herdem, postoje paneli bez zmian, wszystko dalej odkleja się razem (przeliczone travel lewej kolumny, panels cell, tor paska
+  i kroki paska postępu i mapy; liczby w `framer-map.md`). Tor paska poprawiony też pod nowy padding (wcześniej liczony dla 219).
+  Desktop bez zmian (219 / 250).
+- **Powód:** prośba Piotra - ten sam dystans między zatrzymaniem paska i lewej kolumny oraz lewej i prawej kolumny.
+
+## 2026-12-07 - Locations v2 (Desktop Large): efekt schodkowy wjazdu sekcji
+- **Decyzja:** padding górny sekcji `locations v2` na DL 0 → 100 px. Tło sekcji dojeżdża do góry ekranu, potem po 100 px pasek
+  view-switch-bar (jedzie razem z sekcją) staje, po kolejnych 100 px staje lewa kolumna, po kolejnych 100 px Herd. Bez kodu, tylko padding.
+- **Powód:** prośba Piotra - schodkowe dojeżdżanie elementów sekcji z równym odcinkiem X.
+
+## 2026-12-07 - Locations v2: kolejne +40 px między panelami (Desktop i DL)
+- **Decyzja:** odstęp (i scroll) między dokowaniem kolejnych paneli w prawej kolumnie +40 px na obu breakpointach. Przeliczone tory,
+  travel, lewa kolumna, panels cell, tor paska oraz kroki paska postępu i mapy; Pełzacze dalej stoją 160 px, wszystko odkleja się razem.
+- **Powód:** prośba Piotra - większy odstęp/tor między elementami w prawej kolumnie.
+
+## 2026-12-07 - Locations v2: jeszcze +20 px między panelami (Desktop i DL)
+- **Decyzja:** odstęp/scroll między dokowaniem paneli kolejne +20 px (razem +60 px tego dnia). Przeliczenie jak wyżej, liczby w `framer-map.md`.
+- **Powód:** prośba Piotra.
+
+## 2026-12-07 - Locations v2: Desktop dostosowany do Desktop Large (schodki)
+- **Decyzja:** na Desktop to samo co na DL: tło sekcji (Card Straw 40%) na całą szerokość (boczne 60 px przeniesione z `main` do sekcji),
+  padding sekcji 100, padding scope 100, opóźnienie Herda 100 (było 250), przeliczone tory, tor paska, kroki paska postępu i mapy.
+  Pasek bez tła, panele w kolorze tła jak na DL (inaczej na nowym tle widać było białe prostokąty). Wygląd paneli (kreski, fakty) bez zmian.
+- **Powód:** prośba Piotra - „dostosuj do zmian breakpoint Desktop”.
+
+## 2026-12-07 - Locations v2: porządki w warstwach
+- **Decyzja:** usunięte warstwy ukryte na obu breakpointach (Sticky Scroll pod sekcją; w panelach numer, See on Map, fakty, See more)
+  i zbędna ramka „index + title”. Wygląd bez zmian (zrzuty przed/po Desktop i DL). Treść faktów zapisana w `framer-map.md`.
+- **Powód:** prośba Piotra - usunąć stare i zdublowane warstwy z sekcji Locations.
+
+## 2026-12-07 - Locations v2: jeszcze +40 px między panelami (Desktop i DL)
+- **Decyzja:** odstęp/scroll między dokowaniem paneli kolejne +40 px (razem +100 px tego dnia). Liczby w `framer-map.md`.
+- **Powód:** prośba Piotra.
+
+## 2026-12-07 - Locations v2 (DL): title row padding 14 → 16
+- **Decyzja:** padding górny i dolny title row w panelach na Desktop Large 16 px. Zakładka 56 → 60 px, przeliczone paddingi boxów
+  (lewy 120, panele 50/170/290/410), żeby dokowanie kreska na kresce i wyśrodkowanie według szkicu się utrzymały. Desktop bez zmian (0).
+- **Powód:** prośba Piotra.
+
+## 2026-12-07 - Locations v2 (DL): dokowanie paneli pod nową wysokością nagłówka
+- **Decyzja:** kolejne panele stają co 57,4 px (title row 58,4 px = 16 + 26,4 + 16, kreska na kresce), paddingi boxów 50 / 164,8 / 279,6 / 394,4.
+  Poprzednie przeliczenie zakładało title row 61 px (nieaktualny rozmiar tytułu w notatkach).
+- **Powód:** prośba Piotra - miejsce zatrzymania paneli dopasowane do nowej wysokości nagłówków.
+
+## 2026-12-07 - Panel button: wariant Secondary („Open in Maps”) bez tła
+- **Decyzja:** w komponencie Panel button `B9bIeqbcp` wariant Secondary `jSgQVP0Op` ma przezroczyste tło (było Paper); ramka Night 1 px
+  i hover (tło Night, napis Paper) bez zmian. Wariant używany tylko przez 4 przyciski „Open in Maps” w sekcji Locations.
+- **Powód:** prośba Piotra - na tle sekcji (Card Straw 40%) przyciski miały białe prostokąty.
+
+## 2026-12-07 - Locations v2 (Desktop): title row padding 16
+- **Decyzja:** title row na Desktop padding 16 (jak DL). Zakładka 48 → 69,8 px, paddingi boxów przeliczone wzorem wyśrodkowania
+  (lewy 66,6; panele Herd z paddingiem dolnym 3,4, dalej 136,2 / 275,8 / 415,4). Liczby w `framer-map.md`.
+- **Powód:** prośba Piotra.
+
+## 2026-12-07 - Locations v2: panele na Desktop jak na DL, bez dolnej kreski
+- **Decyzja:** panele na Desktop dostały wygląd z DL (kreska u góry title row zamiast ramki panelu, bez paddingu 6, body 40, gap 16).
+  Dolna kreska title row ukryta na obu breakpointach. Desktop: przeliczone paddingi boxów (lewy 77,6; panele 7,6 / 131,2 / 254,8 / 378,4).
+- **Powód:** prośba Piotra.
+
+## 2026-12-07 - Locations v2: jeszcze +20 px między panelami (Desktop i DL)
+- **Decyzja:** odstęp/scroll między dokowaniem paneli kolejne +20 px (razem +120 px tego dnia). Liczby w `framer-map.md`.
+- **Powód:** prośba Piotra.
+
+## 2026-12-07 - Locations v2: body panelu 16, place + description gap 24
+- **Decyzja:** w każdym panelu (Desktop i DL) body padding górny 16, gap miejsca i opisu 24; paddingi boxów +16, żeby blok został wyśrodkowany.
+- **Powód:** prośba Piotra.
+
+## 2026-12-07 - Locations v2: panele dojeżdżają o 50% wolniej (Scroll Transform) - ❌ wycofane
+- **Decyzja:** zamiast przebudowy torów kompensujący Scroll Transform na każdym panelu: y −700 → 0 na ostatnich 1400 px scrolla
+  przed dokowaniem (znaczniki `slow-start-*` / `slow-end-*`). Dokowanie, mapa i pasek postępu bez zmian; obecny mechanizm sticky zostaje,
+  więc wycofanie = usunięcie efektu i znaczników.
+- **Powód:** prośba Piotra (wariant 2, „wolniej o 50%”). Scroll Speed odrzucony (działa też po zadokowaniu).
+- **Ryzyko:** Scroll Transform na `/prace` bywał wcześniej skokowy; na Home (ten sam typ, znaczniki + interpolacja) działa płynnie.
+  Przy bardzo wysokim oknie (> ok. 1100 px) panel może wjechać na dół ekranu jeszcze z pełną prędkością i zwolnić dopiero w kadrze.
+- **Wynik (nagranie Piotra, ten sam dzień):** nie działa - kolejność paneli się rozsypała (np. Słoneczny Stwór pojawiał się nad Herdem
+  i wjeżdżał od góry). Przyczyna: przesunięcie −700 px jest większe niż odstęp między dokowaniami (512 / 504 px), więc każdy
+  kolejny panel, zanim zaczął zwalniać, wisiał **nad** poprzednim. Efekt i znaczniki usunięte, stan sprzed zmiany przywrócony.
+- **Wniosek:** spowolnienie bez kodu przy zachowaniu kolejności wymaga, żeby przesunięcie było mniejsze od odstępu między panelami,
+  a panel był poza ekranem przed startem zwalniania. Przy 50% i oknie ~900 px to odstęp ok. 1150 px między panelami (zamiast 512),
+  czyli sekcja dłuższa o ok. 1900 px scrolla. Przy obecnych odstępach żaden stopień spowolnienia tym sposobem nie zadziała czysto.
