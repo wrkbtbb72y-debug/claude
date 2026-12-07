@@ -136,6 +136,14 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   instancją usuniętego lub innego komponentu. Po zmianach w komponentach na „Buttons” (np. gdy zestaw dostanie
   nowe ID) sprawdzić, czy instancje na makietach nadal wskazują na „Buttons”, i w razie potrzeby przepiąć je
   (`swapComponent` + ponowne ustawienie właściwości).
+- **Breadcrumbs (okruszki) w Figmie - zasada (użytkownik, 2026-12-07):** komponent **„Breadcrumbs”** `10941:44992`
+  (oryginał, strona „Buttons”, „Specyfikacja przycisków” → „Sekcja – Breadcrumbs” → grupa „Na jasnym tle”). **Od teraz
+  na wszystkich makietach okruszki = instancja tego komponentu** (nie zwykła ramka z tekstami), z treścią dopasowaną do
+  makiety: właściwości tekstowe „Poziom 1-4”, przełączniki „Pokaż poziom 3” (domyślnie wł.) i „Pokaż poziom 4” (wył.).
+  Styl tekstu wszystkich tekstów instancji = „Breadcrumbs” z grupy breakpointu (Duży desktop / Desktop 1024 - 15 px,
+  Tablet / Mobile - 14 px). Wygląd: odstęp 8, „KRONIK@” (poziom 1) #656766, reszta i „/” #1A1A1A, 400.
+  Dotyczy okruszków na jasnym tle; wersja na zdjęciu / ciemnym tle (hero) jeszcze nie ma komponentu (do decyzji).
+  Makiety w kopii roboczej (np. rejestracja) mają jeszcze okruszki jako ramki - po przeniesieniu do oryginału podmienić.
 - **Ikony w Figmie:** wszystkie ikony w przyciskach bierz **wyłącznie** z kolekcji na stronie
   „- ICONS LUCIDE” (`31:782`, ramka „Lucide Icons” `39:784`, nazwy `lucide/<nazwa>`) —
   polecenie użytkownika, 2026-11-16.
@@ -1832,6 +1840,19 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   tle” `10938:1410` (tytuł grupy 13/500 #1A1A1A, odstęp 8, pod nim dotychczasowy podgląd: `8347:118584`, `8347:118627`,
   bez zmian w środku). Stare wiersze tabeli (`8347:118564`, `8347:118566`, `8347:118621`) usunięte.
 
+- 2026-12-07 - **Figma (ORYGINAŁ, prośba użytkownika): komponent „Breadcrumbs” `10941:44992` i podmiana okruszków na
+  makietach** (zasada „Breadcrumbs (okruszki) w Figmie” wyżej). Komponent zrobiony z ramki `8351:120641` (podgląd
+  „Na jasnym tle” w „Sekcja – Breadcrumbs”, miejsce bez zmian): warstwy „Poziom 1-4” / „Separator 2-4”, dodany ukryty
+  4. poziom, „/” dostały styl Breadcrumbs (wygląd bez zmian). **35 okruszków na jasnym tle zamienionych na instancje**
+  (te same teksty, styl tekstu wg breakpointu): „7. Moje konto” 16, „9. Zarządzanie obiektami” 7, „8. Zarządzanie
+  użytkownikami” 1, „0. Panel logowania” 9 (w tym 5 w ramce „robocze”), „formularz rejestracyjny” 2. Zmiana wyglądu
+  przy okazji: wcześniej odstęp 6 i pierwszy poziom #767676; na logowaniu i rejestracji („Strona główna / …”) było
+  500, odstęp 8, #767676 / #222222 - teraz wszędzie wygląd komponentu.
+  **Nie ruszane** (inny wygląd - białe na zdjęciu/ciemnym tle): „4. Zasoby/Kolekcje” 12 (ramki „Breadcrumb”, ukośniki
+  jako wektory, odstęp 4) i „Pomoc Nowe” 12 (białe teksty, odstęp 6). Nie przeszukiwano starych stron („16.07 - Mockups
+  - All”, „1. Main - …”, „1. Główna - testy 2”). Na stronach „1. Główna 2.0”, „2. O Portalu”, „3. Zasoby/Obiekty”,
+  „5. Instytucje”, „NAWIGACJA I/II” okruszków nie ma.
+
 - 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
   i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
   AA 4,5:1, AAA 7:1) na zdjęciu bez nakładki. Pomiar tła pod tekstem (kratki 2-4 px): Desktop Large i Tablet - najgorzej
@@ -1952,6 +1973,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - [ ] Zdecydować, czy na tablecie tytuł sekcji i opis mają mieć te same rozmiary fontu co na
       Desktop Primary (28/20 px zamiast 26/18 px — wymaga zmiany presetów, wpływa na całą stronę).
 - [ ] Uzupełnić brief (pola TODO powyżej).
+- [ ] Figma: okruszki na zdjęciu / ciemnym tle („4. Zasoby/Kolekcje” 12, „Pomoc Nowe” 12) - do decyzji, czy dodać do
+      komponentu „Breadcrumbs” `10941:44992` wariant ciemny i podmienić je na instancje.
 - [ ] „Lista obiektów”: ustalić kolejność filtrów (obecnie Kategoria, Instytucja, Data
       publikacji, Autor, Więcej).
 - [ ] „Lista obiektów”: akceptacja makiety Desktop Large i wariantu wyników wyszukiwania;
