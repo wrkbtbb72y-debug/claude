@@ -2085,6 +2085,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   (bez paddingów bocznych strony: 1320 / 952 / 778 / 358). Sekcja „Formularz logowania” szara, bez paddingu góra/dół;
   w niej biała karta „Formularz logowania” Fill, bez ramki, padding 48 / 48 / 40 / 24; pola i przycisk w karcie mają
   szerokość z siatki (650 / 486 / 579,5; Mobile Fill).
+  **Potem (prośba użytkownika): na desktopach białe tło na 8 kolumn** - karta DL **873,33**, DS **628** (wyrównana do
+  lewej); pola i przycisk w środku bez zmian (650 / 486). Tablet i Mobile: tło na całą kolumnę treści (778 / 358).
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
