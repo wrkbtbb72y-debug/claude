@@ -2003,6 +2003,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Zmienione wszystkie 12 ramek „Zgoda / …” (13 lat, Regulamin, RODO × 4 breakpointy). Kolory bez zmian: tekst #1A1A1A
   (we wzorze #1B1B1B - zostawione #1A1A1A wg zasady kolorów), linki #173EA3 z podkreśleniem, gwiazdka #9A1C31.
   Checkbox nie jest komponentem (ani wzór, ani makiety) - do decyzji, czy zrobić komponent ze stanami.
+- 2026-12-07 - **Rejestracja krok 1: odstęp poziomy między polami formularza 24 → 20 px** (prośba użytkownika). Ramki
+  „Wiersz / …” (Imię i nazwisko, Nazwa użytkownika z „Pustą kolumną”, Email, Hasło, Kontakt) na DL, DS i Tablecie -
+  15 wierszy; pola Fill, więc szersze o 2 px (DL 385, DS 263, Tablet 338). Mobile bez zmian (pola jedno pod drugim,
+  odstęp pionowy 24); wzornik „Pole formularza - wzornik” (48) bez zmian.
 
 - 2026-12-07 - **Framer: rejestracja krok 1 przeniesiona z Figmy (4 breakpointy)** (prośba użytkownika; makieta
   oryginału `10925:72022` + DS/Tablet/Mobile z tej samej strony). Strona `kkxZgyyC9` (`/form-rejestracyjny`, była pusta,
