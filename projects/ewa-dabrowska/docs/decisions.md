@@ -1603,3 +1603,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-07 - Locations v2: jeszcze +20 px między panelami (Desktop i DL)
 - **Decyzja:** odstęp/scroll między dokowaniem paneli kolejne +20 px (razem +60 px tego dnia). Przeliczenie jak wyżej, liczby w `framer-map.md`.
 - **Powód:** prośba Piotra.
+
+## 2026-12-07 - Locations v2: Desktop dostosowany do Desktop Large (schodki)
+- **Decyzja:** na Desktop to samo co na DL: tło sekcji (Card Straw 40%) na całą szerokość (boczne 60 px przeniesione z `main` do sekcji),
+  padding sekcji 100, padding scope 100, opóźnienie Herda 100 (było 250), przeliczone tory, tor paska, kroki paska postępu i mapy.
+  Pasek bez tła, panele w kolorze tła jak na DL (inaczej na nowym tle widać było białe prostokąty). Wygląd paneli (kreski, fakty) bez zmian.
+- **Powód:** prośba Piotra - „dostosuj do zmian breakpoint Desktop”.

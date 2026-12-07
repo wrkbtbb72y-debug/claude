@@ -175,6 +175,12 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+**DESKTOP = DL (2026-12-07, NAJNOWSZE dla Desktop - ma pierwszeństwo przed liczbami Desktop niżej):** schodki po 100 px jak na DL.
+`main` `Oy88vd5im` padding **0**; boczne 60 px na works-main `W2sobAmNN` (0 60) i na sekcji `uUDtekXyR` (padding **100 60 120 60**,
+fill **rgba(224, 219, 210, 0.4)**, tło na całą szerokość). Scope `yghm4yJDr` padding górny **100**. Pasek `YZFuy_tcm` bez fill, panele
+fill rgb(242, 241, 237) (jak DL). Desktop: topy torów **100/552/1004/1456**, travel 1516/1064/612/160, R **1616**, panels cell **2234**,
+tor paska **1775**; pasek herd [0, 552] · sł [552, 452] · kł [1004, 452] · pe [1456, 160]; mapa [0, 376] · [376, 452] · [828, 452] · [1280, 336].
+Różnice Desktop/DL, które zostały: wygląd paneli (kreski górna/dolna, fakty Year/Context/Material, ramka) i paddingi boxów.
 **+20 PX MIĘDZY PANELAMI (2026-12-07, NAJNOWSZE - liczby tu mają pierwszeństwo, oba breakpointy):** dokowania co 452 (Desktop) / 444 (DL).
 **Desktop:** topy torów 250/702/1154/1606, travel 1516/1064/612/160, R `WhAR4ztiK` **1766**, panels cell **2384**, tor paska **2044**;
 pasek herd [0, 702] · sł [702, 452] · kł [1154, 452] · pe [1606, 160]; mapa [0, 526] · [526, 452] · [978, 452] · [1430, 336].
