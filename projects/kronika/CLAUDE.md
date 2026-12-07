@@ -1819,6 +1819,14 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
     użytkownika, `10830:1417`). Dotyczy też 68 instancji na „5. Instytucje” i „NAWIGACJA I”. Zasada: Focus = stan
     Domyślny + pierścień. „Link zewnętrzny z ikoną” nadal podkreślony we wszystkich stanach.
 
+- 2026-12-07 - **Figma (ORYGINAŁ, prośba użytkownika z linkiem do oryginału): strona „Buttons”, ramka „breadcrumbs”**
+  `10925:31045` (3 wiersze: nagłówek grupy „Breadcrumbs”, „Breadcrumbs na zdjęciu (hero)”, „Breadcrumbs na jasnym tle”)
+  **przeniesiona z tabeli „Przyciski – przegląd”** (`8347:118332`, była między „Przycisk Panel” a „Strona: Home · hero”)
+  **na koniec listy „Przyciski – specyfikacja”** (`8475:125989`, w ramce „Specyfikacja przycisków” `8578:129842`), po
+  „Sekcja – Fonty”, z nowym szarym separatorem `10937:1405`. Ramka dostała pionowy auto layout (odstęp 0) i szerokość
+  Fill (1173 px), wiersze też Fill; wygląd wierszy (styl tabeli przeglądu: kolumna „Opis” 340 + „Podgląd”) bez zmian.
+  Nic do przeniesienia (ramki nie ma w kopii roboczej).
+
 - 2026-12-04 - **Audyt kontrastu Hero (kopia robocza, tylko odczyt)**: biały nagłówek „Otwarte Zasoby Polskiej Nauki
   i Kultury” (30-38 px/400 = duży tekst, próg AA 3:1, AAA 4,5:1) i „Wyszukiwanie zaawansowane” (15 px/450 = zwykły tekst,
   AA 4,5:1, AAA 7:1) na zdjęciu bez nakładki. Pomiar tła pod tekstem (kratki 2-4 px): Desktop Large i Tablet - najgorzej
