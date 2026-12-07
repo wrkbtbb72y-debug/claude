@@ -1569,3 +1569,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   tory, travel, lewa kolumna, tor paska view-switch-bar oraz kroki paska postępu i mapy, żeby momenty przełączania dalej
   odpowiadały dokowaniu paneli. Pełzacze nadal stoją 160 px, wszystko odkleja się razem. Liczby w `framer-map.md`.
 - **Powód:** prośba Piotra - więcej powietrza między sekcjami w prawej kolumnie.
+
+## 2026-12-07 - /prace: wspólny stack main dla works-main i locations v2
+- **Decyzja:** locations v2 wyjęte z Content/works-main. Nowa ramka **main** `Oy88vd5im` (`<main>`) przejęła boczny padding 60,
+  tło, z-index 5 i overflow clip, a w środku stoją obok siebie works-main i locations v2 (obie `<section>`). Znaczniki stopki i kreski
+  view-switch-bar przeniesione do main, żeby dalej obejmowały całość. Wygląd bez zmian (zrzut przed i po).
+- **Powód:** prośba Piotra - sekcje mają być osobnymi stackami; przy okazji jeden `<main>` na stronie i sekcje jako `<section>` (KLIKA #19).

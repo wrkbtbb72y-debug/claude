@@ -28,7 +28,7 @@ Scroll Target: `footer-bar-hide` → Desktop Hidden, `footer-revealed` → Deskt
 `ZtGPXlvOI` (1 px) → treść strony (Placeholder `jZ_XwmrH4`) → znacznik **footer-revealed** `l75qHsNQe` (1 px, Paper,
 z-index 5) → **Footer** `QSxr6FIow` = kopia stopki z Home (sticky dół, 100vh, min 670 px, z-index 4).
 Odsłanianie jak na Home: treść strony musi mieć własne nieprzezroczyste tło i z-index > 4 (na `/prace`: ramka
-**works-main** `W2sobAmNN`, `<main>`, Paper, z-index 5). „Back to top” `d0rsFhg6Z` → `/prace#footer-bar-hide`.
+**main** `Oy88vd5im`, `<main>`, Paper, z-index 5, overflow clip). „Back to top” `d0rsFhg6Z` → `/prace#footer-bar-hide`.
 ⚠ Stopka w szablonie to **kopia** (zwykła ramka), nie komponent - zmiany w stopce Home (`NMyUr1YCD`) trzeba
 powtórzyć tutaj. Linter pokazuje ostrzeżenie o nachodzeniu footer-top / footer-bottom (-358 px) - to pomiar canvasu
 szablonu, screenshot stopki jest poprawny.
@@ -99,6 +99,12 @@ Wariant jest aktywny, gdy górna krawędź ekranu jest w zakresie, więc kreska 
 (Było 4 px - kreska wracała z opóźnieniem, bo Lenis wolno dojeżdża do samej góry.) Docelowo przełącznik ma zmieniać widok Gallery ↔ List (lista prac jedna pod drugą).
 ⚠ Na Desktop Large po wstawieniu view-switch-bar trafił na koniec rodzica - przesunięty ręcznie (`tree.move` repliki) na górę.
 
+**STRUKTURA OD 2026-12-07 (ma pierwszeństwo przed opisami niżej):** breakpoint → **main** `Oy88vd5im` (`<main>`, stack pionowy, gap 0,
+padding 0/60/0/60 na obu breakpointach, Paper, z-index 5, overflow clip, pierwszy w breakpoincie) z dziećmi: **works-main** `W2sobAmNN`
+(teraz `<section>`, padding 0) → **locations (OLD v1, ukryta)** `zkj25_yK3` → **locations v2** `uUDtekXyR` (`<section>`) + znaczniki
+`vhcO8vegF` · `ZRXD_ROjH` · `a0ur82k9g` · `HSDbncbhk` (absolute, przeniesione z works-main do main, więc dalej obejmują całą treść
+nad stopką). Content `kDTP4qNSL` = intro + `US1iUm93C` (galeria/lista). Gdzie niżej jest „absolute w works-main” dla tych znaczników,
+czytaj „w main”. ⚠ Na Desktop Large nowa ramka trafiła na koniec breakpointu - przesunięta `tree.move` repliki na górę.
 works-main → Content `kDTP4qNSL` → **intro** `Ygbxur3Y3` (etykieta „Projects” `Vebjbm86F`, preset „tytuły stron małe”; zdanie
 `mW2GzglC8` „My projects reflect…”, preset Body, **h1**; na obu breakpointach tak samo od 2026-11-29) →
 **featured-tiles** `SjTZdp40g` (2 kafelki w rzędzie, gap 70 px / Desktop Large 20 px - jak kolumny siatki):
