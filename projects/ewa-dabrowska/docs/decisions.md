@@ -1669,3 +1669,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-07 - Locations v2: kreski nad tytułami paneli jak kreska paska nawigacji
 - **Decyzja:** górne kreski title row w 4 panelach (Desktop i DL): kolor Night, krycie 10% (było Night 35% w kolorze).
 - **Powód:** prośba Piotra - ten sam odcień co kreska paska navi-top.
+
+## 2026-12-07 - `/prace`: przełącznik „Grid / List” zamiast „Gallery / List”
+- **Decyzja:** etykieta „Gallery” → „Grid” (równa długość nazw, symetryczny przełącznik). Kreska pod aktywną opcją = szerokość napisu
+  (na DL usunięta stała szerokość 58,5 px tekstu „List”). Zmienna View dalej przyjmuje „gallery” / „list” (`?view=list` działa).
+- **Powód:** prośba Piotra.

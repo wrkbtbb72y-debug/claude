@@ -67,6 +67,9 @@ Desktop Large 260/60/160 px, gap 40, Paper, z-index 5), bo przy szablonie breakp
 breakpointach. Sekcje **featured-tiles** `SjTZdp40g` (kafelki „Latest project” i „Projects map”) oraz **works-grid**
 `Wh3PMAP_y` zostały **usunięte** (prośba Piotra) - opis niżej jest historyczny. Pole CMS Works offset nie jest już nigdzie używane.
 
+**Przełącznik = „Grid / List” (2026-12-07):** tekst `aquSvwxTG` „Gallery” → **„Grid”** (oba breakpointy; nazwy ramek i wartość
+zmiennej View = „gallery” bez zmian). Na DL tekst „List” `BvaIEMU6H` miał stałą szerokość 58,5 px - teraz auto, więc kreski
+(przypięte lewo/prawo 0 do zakładki) mają dokładnie szerokość napisów.
 **Widok List (2026-12-06, działa):** zmienna strony **View** `gZoeqLUl3` (string, start „gallery”, parametr adresu `view` - więc
 `/prace?view=list` otwiera od razu listę). Klik w **gallery-tab** `dF3USK9XW` / **list-tab** `ykRHnUXyJ` (nowa ramka wokół „List”
 `BvaIEMU6H`, z własną kreską **active-underline** `I9C2xjhTd`) = akcja Set Variable (View = gallery / list). Kreski i widoki mają
