@@ -74,6 +74,8 @@ Kolor sekcji wg wzoru z dashboardu operatora (niebieski = pierwsza sekcja, morsk
 Liczby są **przykładowe** (spójne sumy: weryfikacje 12 486, korekty 3 742). Opisy raportów - robocze, do potwierdzenia.
 Opis „Niedopełnienie obowiązków” zatwierdzony (2026-12-08): „Podmioty bez wymaganego sprawozdania” (w obu dashboardach MC).
 Nagłówek listy kategorii „Czego dotyczy weryfikacja” → **„Powody weryfikacji”** (2026-12-08, wszystkie ramki MC i plansze).
+Lista powodów (wszystkie ramki MC i plansze, 2026-12-08): zamiast „liczba · %” dwie kolumny jak w legendach statusów - liczba
+Lato Bold 14 `#052C65`, % Regular 14 `#495057` wyrównany do prawej (szer. 36, odstęp 8); wiersze bez pasków: padding 8/8.
 
 ## Zmiany wg uwag Ani (2026-12-08)
 
