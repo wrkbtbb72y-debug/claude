@@ -176,4 +176,4 @@
 - [ ] Porządek w design page „Robocze”.
 - [x] Framer project skill **`ewa-brand`** z zasadami marki i listą kotwic scrolla (2026-11-15).
 - [x] Pole **Gallery** w CMS Works uzupełnione zdjęciami z Google Drive (2026-12-08, 26 zdjęć w 14 pracach, alt po angielsku, bez duplikatów okładki).
-- [ ] Gallery - brak dodatkowych zdjęć: Płanetnik, Płomyki, Zwierzę, Liście, Rekonstrukcja drzewa, Wirowanie, Singers from Cered, Nowy gatunek, Ślad, Billboard (na Drive tylko zdjęcie okładki); Słoneczny Stwór i Kłos (pliki na Drive > 10 MB - connector ich nie pobiera; wgrać ręcznie lub podać mniejsze).
+- [ ] Gallery - brak dodatkowych zdjęć: Płanetnik, Płomyki, Zwierzę, Liście, Rekonstrukcja drzewa, Wirowanie, Singers from Cered, Nowy gatunek, Ślad, Billboard (na Drive tylko zdjęcie okładki); Kłos (pliki na Drive > 10 MB - connector ich nie pobiera; wrzucić mniejsze do czatu). Słoneczny Stwór uzupełniony 2026-12-08 (5 zdjęć z czatu).
