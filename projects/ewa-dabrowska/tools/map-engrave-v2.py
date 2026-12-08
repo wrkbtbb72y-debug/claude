@@ -438,6 +438,8 @@ ink = np.maximum(ink, (np.abs(yy - hz[None, :]) < 1.6) * 0.9)
 ink = np.where(house_d, glyph_ink, ink)
 if os.environ.get('LAYER') == 'tree-shadows':                      # osobna warstwa: same kreski cienia na koronach drzew
     ink = np.where(cu, cshade, 0).astype(np.float32)
+if os.environ.get('DUMP'):                                          # maska koron do dalszych narzędzi (map-add-shadows)
+    np.save(os.environ['DUMP'], cu)
 # lekka perspektywa powietrzna
 ink *= (0.72 + 0.28 * land_t) * land + sky
 
