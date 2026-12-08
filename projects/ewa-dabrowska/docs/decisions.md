@@ -14,6 +14,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Korony (prośba Piotra): nieregularny zarys (losowe harmoniczne + drobne kłaczki liści), korony zlewają się w kępy - wspólny
   obrys kępy, granice między koronami tylko przerywane (w dali rzadziej), obrys grubszy bliżej widza.
 - Korony większe (przy dolnej krawędzi ok. 4x), na pierwszym planie (dolne ~60% lądu) prześwity między drzewami domknięte.
+- Las zaznaczony przez Piotra na czerwono (maska `content/mapy/masks/herd2-forest.png`, lewy i prawy masyw): korony w stylu
+  pierwszego planu w całym obszarze - z tyłu tylko odrobinę mniejsze (ok. 3/4) i odrobinę cieńszą kreską, bez prześwitów.
 - Domy w oddali (9): miejsca odczytane ze zrzutu (`FAR_HOUSES`), w ich okienkach te same płaszczyzny ze zdjęcia, tło dali bez zmian.
 - Wiadukt: droga NAD torami - pomost z krawędziami i ścianą czołową rysowany na końcu, tory pod spodem (preset herd2).
 - Korony: im bliżej, tym większe - przy dolnej krawędzi ok. 3x (wygładzanie i odstęp wierzchołków rosną z odległością).
