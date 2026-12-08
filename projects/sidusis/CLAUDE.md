@@ -201,6 +201,7 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 
 ## Do zrobienia
 
+- Dashboard Ministerstwa Cyfryzacji - wymagania i otwarte pytania w `dashboard-mc.md` (zbieranie ustaleń, 2026-12-08).
 - Wybrać kierunek kolorystyczny („kolor” A + C albo „B+D”), potem przenieść na tablet 810 i mobile 390.
 
 
