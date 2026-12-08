@@ -121,7 +121,8 @@ Sekcje jedna pod drugą na pełną szerokość: Weryfikacje danych → Korekty d
 
 Plansza `9486:238` (pod planszą `9477:238`): karta „Wszystkie weryfikacje” w 4 wersjach, każda z sumą 12 486 (Bold 32/40) na górze:
 A - gruby pasek proporcji (16 px) + legenda-lista; B - osobny pasek dla każdego statusu; C - siatka 10 × 10 (1 kwadrat = 1%)
-+ legenda obok; D - etapy procesu (3 kafelki ze strzałkami) + cienki pasek proporcji. Wybór - TODO.
++ legenda obok; D - etapy procesu (3 kafelki ze strzałkami) + cienki pasek proporcji; E (`9490:238`) - półokrąg 280 × 140
+(otwór 66%, suma w środku u dołu) + legenda-lista. Wybór - TODO.
 
 ## Otwarte pytania (TODO)
 
