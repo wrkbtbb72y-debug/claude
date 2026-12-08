@@ -267,7 +267,7 @@ built_d = ndi.binary_dilation((built & ~corridor & ~vz) | (vz & hcol & (rm < 0.3
 # korony nieregularne (obrys z losowych harmonicznych + drobne „kłaczki” liści) i zlewające się: wspólny obrys całej kępy,
 # granice między koronami tylko przerywane i tylko po stronie cienia - jak kępy listowia na rycinie
 rs = np.random.RandomState(7)
-clab = np.zeros((h, w), np.int32); cshade = np.zeros((h, w), np.float32); clit = np.full((h, w), -9, np.float32)
+clab = np.zeros((h, w), np.int32); cshade = np.zeros((h, w), np.float32)
 for i in np.argsort(cy):
     if area[i] < 12 or not np.isfinite(cy[i]): continue
     rad = np.sqrt(area[i] / np.pi) * (1.18 + 0.45 * ct[int(cy[i]), int(cx[i])])
@@ -292,7 +292,6 @@ for i in np.argsort(cy):
     hl = (np.abs(((dd / pp) % 1) - 0.5) * pp) < 0.75
     clab[y0:y1, x0:x1][m] = i + 1
     cshade[y0:y1, x0:x1][m] = ((lit > thr) & hl)[m] * 0.7
-    clit[y0:y1, x0:x1][m] = (lit - thr)[m]                      # > 0 = strona korony w cieniu
 cu = (ndi.gaussian_filter((clab > 0).astype(np.float32), 1.0) > 0.5) & (trees_d & ~built_d)
 holes = ndi.binary_fill_holes(cu) & ~cu
 lab_, n_ = ndi.label(holes); hs_ = ndi.sum(holes, lab_, range(1, n_ + 1))
@@ -437,27 +436,6 @@ skyl = np.clip(0.9 - np.abs(((yy / 9) % 1) - 0.5) * 9, 0, 1)
 ink = np.maximum(ink, skyl * sky * np.clip(1 - (hz[None, :] - yy) / (hmin * 0.9 + 1), 0, 1) * 0.35)
 ink = np.maximum(ink, (np.abs(yy - hz[None, :]) < 1.6) * 0.9)
 ink = np.where(house_d, glyph_ink, ink)
-# głębokie cienie tam, gdzie zdjęcie jest najciemniejsze - ale wpisane w rysunek: w koronie tylko jej strona w cieniu
-# (granica cienia idzie po kształcie korony, im ciemniej, tym większa część korony), w lukach między koronami ciemna krzyżówka
-# do samych obrysów koron. Bez dróg, domów i torów.
-Ld = ndi.gaussian_filter(Ls, 5.0)
-q1, q2 = np.percentile(Ld[land], 2), np.percentile(Ld[land], 12)
-deep_s = np.clip((q2 - Ld) / (q2 - q1), 0, 1) * land
-deep_s *= ~ndi.binary_dilation(mainroad | corridor | hmask | (rm > 0.3), iterations=3)
-core = clean(deep_s > 0.15, 2, 2, 500)
-deep_s = ndi.gaussian_filter(deep_s * ndi.binary_dilation(core, iterations=6), 4.0)
-cl_ = np.where(cu, clab, 0)
-nlab = int(cl_.max()) + 1
-dv = np.zeros(nlab); dv[1:] = ndi.mean(deep_s, cl_, np.arange(1, nlab)) if nlab > 1 else 0
-dvc = np.nan_to_num(dv)[cl_] * cu                                   # ciemność całej korony (jedna wartość na koronę)
-shd = cu & (clit > -np.minimum(1.0 * dvc, 0.55)) & (dvc > 0.12)   # cień na stronie korony, nigdy cała korona                       # cień rośnie od zacienionej strony korony
-gap = land & ~cu & (deep_s > 0.2) & (land_t > 0.12) & ~ndi.binary_dilation(mainroad | corridor | hmask | (rm > 0.3), iterations=2)
-dper = 3.4 + 2.6 * land_t
-k1 = np.where(shd, np.clip(0.9 + dvc * 0.9, 0, 1.5), 0) + np.where(gap, np.clip(deep_s * 1.6, 0, 1.3), 0)
-k2 = np.where(shd, np.clip((dvc - 0.45) * 1.6, 0, 0.8), 0) + np.where(gap, np.clip((deep_s - 0.25) * 2.4, 0, 1.3), 0)
-dh = np.maximum(hatch(-45, dper, k1), hatch(45, dper * 1.3, k2) * 0.85)   # kierunek jak cieniowanie koron, krzyżówka tylko w najgłębszym
-ink = np.where(shd | gap, np.maximum(ink * 0.6, dh), ink)   # w cieniu kreska cienia zastępuje jasny podkład
-ink = np.maximum(ink, outer * ow * (shd | gap | ndi.binary_dilation(shd, iterations=3)))   # obrysy koron nad cieniem
 # lekka perspektywa powietrzna
 ink *= (0.72 + 0.28 * land_t) * land + sky
 

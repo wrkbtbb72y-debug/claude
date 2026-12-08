@@ -24,7 +24,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   W masce las wszędzie (też jasne polany w lewym górnym rogu).
 - Obrys koron cieńszy płynnie (nie skokami): ok. 4 px z przodu -> ok. 2,2 px z tyłu (@2x), linie między koronami proporcjonalnie;
   im dalej, tym jaśniejszy obrys i tym więcej tonalnego kreskowania ze zdjęcia w koronach - korony przechodzą płynnie w krajobraz.
-- Głębokie cienie (prośba Piotra): miejsca jak najciemniejsze ~12% lądu na zdjęciu, ale wpisane w rysunek - w każdej koronie
+- (Cofnięte na prośbę Piotra - wszystkie dodatkowe cienie usunięte, wersja sprzed cieni.) Głębokie cienie: miejsca jak najciemniejsze ~12% lądu na zdjęciu, ale wpisane w rysunek - w każdej koronie
   tylko jej strona w cieniu (granica po kształcie korony, im ciemniej, tym większa część, nigdy cała), w lukach między koronami
   do samych obrysów; kreska w kierunku cieniowania koron, gęstsza i grubsza, krzyżówka tylko w najgłębszych. Bez dróg, domów, torów.
   (Pierwsza wersja - plamy krzyżówki w poprzek koron - odrzucona: „muszą naturalnie pasować do układu elementów”.)
