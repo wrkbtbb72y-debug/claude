@@ -36,7 +36,7 @@ def hatch(ang, per, hw):
     q = np.abs(((dd / per) % 1) - 0.5) * per
     return np.clip(hw - q + 0.5, 0, 1)
 per = 8.0
-ink = np.maximum(hatch(45, per, t * 3.2), hatch(-45, per * 1.15, np.clip((t - 0.6) * 4, 0, 1.6)) * 0.7)
+ink = hatch(-45, per, t * 3.4)                                    # ta sama kreska „\\” co cienie koron w tej okolicy; głębiej = grubsza
 ink = cv2.resize(ink, (W, H), interpolation=cv2.INTER_AREA) * 0.62
 inkc = np.array([27, 27, 27]) / 255
 out = np.minimum(img, img * (1 - ink[..., None]) + inkc * ink[..., None])
