@@ -97,6 +97,8 @@ Sekcje jedna pod drugą na pełną szerokość: Weryfikacje danych → Korekty d
 - Weryfikacje w jednym rzędzie 3 kart (`9472:255`): „Liczba weryfikacji”, „Statusy weryfikacji”, nowa karta
   **„Poprawność i zakres weryfikacji”** `9472:369` = dawne 2 karty w jednej: pytanie „Czy informacje na internet.gov.pl są
   poprawne?” (pasek + legenda w linii), separator, „Czego dotyczy weryfikacja” (4 paski). Ta karta (Hug) wyznacza wysokość rzędu.
+- „Czego dotyczy weryfikacja” (`9472:371`) bez pasków (prośba użytkownika, 2026-12-08): lista z kreskami `#D7D7D7` między
+  wierszami, padding 10/10; nazwa + „liczba · %”. Etykiety skrócone ręcznie przez użytkownika.
 - Korekty: 2 karty w siatce 3 kolumn (trzecie miejsce puste).
 - Raporty: jedna karta na pełną szerokość, 6 wierszy w 2 rzędach po 3 (szer. 392, równa wysokość 109, auto layout z zawijaniem).
 
