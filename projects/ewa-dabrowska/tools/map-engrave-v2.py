@@ -441,7 +441,7 @@ ink = np.where(house_d, glyph_ink, ink)
 # (granica cienia idzie po kształcie korony, im ciemniej, tym większa część korony), w lukach między koronami ciemna krzyżówka
 # do samych obrysów koron. Bez dróg, domów i torów.
 Ld = ndi.gaussian_filter(Ls, 5.0)
-q1, q2 = np.percentile(Ld[land], 2), np.percentile(Ld[land], 12)
+q1, q2 = np.percentile(Ld[land], 2), np.percentile(Ld[land], 17)
 deep_s = np.clip((q2 - Ld) / (q2 - q1), 0, 1) * land
 deep_s *= ~ndi.binary_dilation(mainroad | corridor | hmask | (rm > 0.3), iterations=3)
 core = clean(deep_s > 0.15, 2, 2, 500)
@@ -450,13 +450,21 @@ cl_ = np.where(cu, clab, 0)
 nlab = int(cl_.max()) + 1
 dv = np.zeros(nlab); dv[1:] = ndi.mean(deep_s, cl_, np.arange(1, nlab)) if nlab > 1 else 0
 dvc = np.nan_to_num(dv)[cl_] * cu                                   # ciemność całej korony (jedna wartość na koronę)
-shd = cu & (clit > -np.minimum(1.0 * dvc, 0.55)) & (dvc > 0.12)   # cień na stronie korony, nigdy cała korona                       # cień rośnie od zacienionej strony korony
-gap = land & ~cu & (deep_s > 0.2) & (land_t > 0.12) & ~ndi.binary_dilation(mainroad | corridor | hmask | (rm > 0.3), iterations=2)
-dper = 3.4 + 2.6 * land_t
-k1 = np.where(shd, np.clip(0.9 + dvc * 0.9, 0, 1.5), 0) + np.where(gap, np.clip(deep_s * 1.6, 0, 1.3), 0)
-k2 = np.where(shd, np.clip((dvc - 0.45) * 1.6, 0, 0.8), 0) + np.where(gap, np.clip((deep_s - 0.25) * 2.4, 0, 1.3), 0)
-dh = np.maximum(hatch(-45, dper, k1), hatch(45, dper * 1.3, k2) * 0.85)   # kierunek jak cieniowanie koron, krzyżówka tylko w najgłębszym
-ink = np.where(shd | gap, np.maximum(ink * 0.6, dh), ink)   # w cieniu kreska cienia zastępuje jasny podkład
+# ciemność: pół z korony (kształt), pół z płynnej mapy zdjęcia - sąsiednie korony przechodzą w siebie stopniowo
+dmix = np.where(cu, 0.5 * dvc + 0.5 * deep_s, deep_s)
+dmix = np.where(cu, ndi.gaussian_filter(dmix, 6.0), dmix)
+# ton cienia w koronie: płynnie od strony jasnej (0) do zacienionej (1), granica przesuwa się z ciemnością
+tsh = np.clip((clit + 0.15 + 1.1 * dmix) / 0.55, 0, 1) * np.clip(dmix * 1.6, 0, 1)
+tsh = np.where(cu, ndi.gaussian_filter(tsh, 1.5), 0)
+tgap = np.where(land & ~cu & (land_t > 0.12), np.clip(deep_s * 1.4, 0, 1), 0)
+tgap *= ~ndi.binary_dilation(mainroad | corridor | hmask | (rm > 0.3), iterations=2)
+tt = np.maximum(tsh, tgap)
+shd = tsh > 0.05; gap = tgap > 0.05
+dper = 4.4 + 3.2 * land_t
+dh = np.maximum(hatch(-45, dper, tt * 1.9),                      # kreska w kierunku cieniowania koron, grubieje płynnie
+                hatch(45, dper * 1.15, np.clip((tt - 0.5) * 2.6, 0, 1.3)) * 0.85)   # krzyżówka narasta tylko w najgłębszych
+ink = np.where(shd | gap, np.maximum(ink * (1 - 0.6 * np.clip(tt * 2, 0, 1)), dh), ink)
+ink = np.maximum(ink, outer * ow)                               # obrysy koron zawsze na wierzchu
 ink = np.maximum(ink, outer * ow * (shd | gap | ndi.binary_dilation(shd, iterations=3)))   # obrysy koron nad cieniem
 # lekka perspektywa powietrzna
 ink *= (0.72 + 0.28 * land_t) * land + sky
