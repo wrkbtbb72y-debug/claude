@@ -65,7 +65,7 @@
       status w wierszu (`AtjQe7jTl`, teraz ukryty). Strzałka ↗ w wierszu (`UST2pXncf`) jest na razie ozdobą - podpiąć link,
       gdy powstaną podstrony prac. Sprawdzić przełączanie Gallery / List w Preview.
 
-- [ ] **Locations (/prace):** grafiki lokalizacji dla ~~Słonecznego Stwora~~, ~~Kłosa~~ (✅ 2026-12-05) i Pełzaczy (teraz placeholder Herd) - podmienić fill
+- [ ] **Locations (/prace):** grafiki lokalizacji dla ~~Słonecznego Stwora~~, ~~Kłosa~~ (✅ 2026-12-05) i Pełzaczy (teraz placeholder: drugie ujęcie Herd bez znacznika, 2026-12-08) - podmienić fill
   warstw „map image (zoomed)” w komponencie locations-map.
 - [x] ~~**Locations:** link „Open all locations in Google Maps”~~ - zastąpiony paskiem postępu (2026-12-05). Mapa My Maps (`content/mapa-prac.kml`) może wrócić gdzie indziej, np. w Exhibitions.
 - [ ] **Locations:** sprawdzić w Preview wjeżdżanie paneli, zakładki 48 px i moment zmiany mapy (kroki scrolla).

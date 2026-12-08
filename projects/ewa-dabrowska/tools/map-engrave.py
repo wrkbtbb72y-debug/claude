@@ -10,6 +10,9 @@ Do dostosowania przy nowym miejscu (wartości w pikselach zrzutu):
   - położenie znacznika (x, y w zrzucie) - 4. argument.
 Kłos (2026-12-05) - z maską Bugu (6. argument; maska z floodFill po pyrMeanShift od punktów na rzece, przycięta korytarzem):
   python3 -I map-engrave.py klos.webp out.jpg 0,250,1792,1370 603,822 "<prostokąty z napisami>" ../content/mapy/masks/klos-water.png
+Herd - drugie ujęcie (2026-12-08, warstwa Pełzaczy jako placeholder). "-" w miejscu znacznika = bez znacznika; 6. argument "-" = bez
+maski wody; 7. = maska zabudowy. Zrzut miał niebieski odcień - przed skryptem balans bieli R x1,08, B x0,86:
+  python3 -I map-engrave.py herd2-wb.png out.jpg 240,170,1320,845 - "752,448,812,490;522,628,550,655;650,643,676,670;1008,650,1130,680" - ../content/mapy/masks/herd2-village.png
 Od 2026-12-05 rozpoznaje też wodę (poziome kreski, gęstsze ku horyzontowi) i suchą łąkę (pasy jak trawa).
 Wynik ma 2x rozdzielczość zrzutu (3000 px dla zrzutu 1500 px). Wymaga: numpy, scipy, scikit-image, opencv-python-headless, pillow.
 """
@@ -30,7 +33,8 @@ src=cv2.inpaint(src,mask,9,cv2.INPAINT_TELEA)
 CX0,CY0,CX1,CY1=0,330,W,330+int(W/1.6)
 if len(sys.argv)>3: CX0,CY0,CX1,CY1=(int(v) for v in sys.argv[3].split(','))
 MX,MY=800,752
-if len(sys.argv)>4: MX,MY=(int(v) for v in sys.argv[4].split(','))
+NOMARK=len(sys.argv)>4 and sys.argv[4]=='-'  # "-" = bez znacznika
+if len(sys.argv)>4 and not NOMARK: MX,MY=(int(v) for v in sys.argv[4].split(','))
 img=src[CY0:CY1,CX0:CX1].astype(float)/255
 S=2
 img=cv2.resize(img,((CX1-CX0)*S,(CY1-CY0)*S),interpolation=cv2.INTER_CUBIC)
@@ -54,7 +58,7 @@ water=(texture<0.035)&((smh[...,0]>0.8)|(smh[...,0]<0.07))&(smh[...,1]<0.2)&(smh
 water=ndi.binary_opening(water,iterations=3); water=ndi.binary_closing(water,iterations=6)
 lab_,n_=ndi.label(water); sz=ndi.sum(water,lab_,range(1,n_+1)); water=np.isin(lab_,1+np.where(sz>0.01*water.size)[0])
 water=ndi.binary_fill_holes(water)
-if len(sys.argv)>6:  # gotowa maska wody (PNG w rozmiarze zrzutu, biały = woda) - gdy kolor rzeki nie odróżnia się od łąk
+if len(sys.argv)>6 and sys.argv[6]!='-':  # gotowa maska wody (PNG w rozmiarze zrzutu, biały = woda) - gdy kolor rzeki nie odróżnia się od łąk
     wm=np.asarray(Image.open(sys.argv[6]).convert('L'))[CY0:CY1,CX0:CX1]>127
     water=cv2.resize(wm.astype(np.uint8),(w,h),interpolation=cv2.INTER_NEAREST)>0
 meadow=(smh[...,0]>0.07)&(smh[...,0]<0.2)&(smh[...,1]>0.1)&(smh[...,1]<0.4)&(smh[...,2]>0.5)&(texture<0.06)&~water
@@ -67,6 +71,17 @@ grass=(grass|(smooth&~water&~((sat<0.12)&(Ls>0.55)&~green)))
 trees=veg&~grass&(texture>0.03)
 trees=ndi.binary_opening(trees,iterations=2); trees=ndi.binary_closing(trees,iterations=4)
 road=(sat<0.12)&(Ls>0.55)&~green
+if len(sys.argv)>7:  # maska zabudowy (PNG w rozmiarze zrzutu, biały = wieś): tylko ciemne drzewa, ogródki jako trawa, domy z konturem
+    vm=np.asarray(Image.open(sys.argv[7]).convert('L'))[CY0:CY1,CX0:CX1]>127
+    vm=cv2.resize(vm.astype(np.uint8),(w,h),interpolation=cv2.INTER_NEAREST)>0
+    trees=trees&~(vm&~ndi.binary_opening(Ls<0.40,iterations=3))
+    grass=grass|(vm&green&~trees&~roof)
+    slate=vm&~green&(sat<0.18)&(Ls>0.36)&(Ls<0.62)  # szare dachy (łupek)
+    house=vm&~trees&~green&(((Ls>0.70)&(sat<0.22))|roof|slate)
+    house=ndi.binary_opening(house,iterations=1)
+    lab_,n_=ndi.label(house); sz=ndi.sum(house,lab_,range(1,n_+1)); house=np.isin(lab_,1+np.where((sz>40)&(sz<6000))[0])  # bez długich pasów drogi
+    grass=grass&~house
+else: house=slate=np.zeros((h,w),bool)
 yy,xx=np.mgrid[0:h,0:w]
 def hatch(angle,period,width,jit=0,seed=1):
     t=np.deg2rad(angle); d=xx*np.cos(t)+yy*np.sin(t)
@@ -94,6 +109,12 @@ ink=np.maximum(ink,rb2*0.9)
 # road edges crisp
 rb=segmentation.find_boundaries(ndi.binary_opening(road,iterations=3),mode='inner')
 ink=np.maximum(ink,ndi.binary_dilation(rb)*0.7)
+# domy z maski zabudowy: papier, dach kreskowany, wyraźny kontur
+if house.any():
+    ink[house]=0
+    ink=np.maximum(ink,hatch(60,4,1.3)*(house&roof)*0.7)
+    ink=np.maximum(ink,hatch(-60,5,1.3)*(house&slate)*0.6)
+    hb=segmentation.find_boundaries(house,mode='inner'); ink=np.maximum(ink,ndi.binary_dilation(hb)*1.0)
 
 # --- crowns stamped on top (painter's order, top to bottom) ---
 rs=np.random.RandomState(7)
@@ -139,6 +160,7 @@ noise=ndi.gaussian_filter(np.random.RandomState(2).randn(h,w),1.0)*0.008
 base=paper+noise[...,None]
 out=base*(1-ink[...,None])+inkc*ink[...,None]
 
+out_nomark=out.copy()
 # shield marker at the work location
 mx,my=(MX-CX0)*S,(MY-CY0)*S
 sw,sh_=72,86
@@ -152,5 +174,6 @@ out[shield]=shcol*0.9+out[shield]*0.1
 sh2=shield&(hatch(70,5,1.5)>0.5)&(lx>mx)
 out[sh2]=out[sh2]*0.75
 out[sedge]=np.array([27,27,27])/255
+if NOMARK: out=out_nomark
 o=np.clip(out,0,1)
 Image.fromarray((o*255).astype(np.uint8)).save(sys.argv[2],quality=92)
