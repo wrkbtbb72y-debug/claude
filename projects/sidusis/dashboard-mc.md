@@ -73,6 +73,7 @@ Kolor sekcji wg wzoru z dashboardu operatora (niebieski = pierwsza sekcja, morsk
 
 Liczby są **przykładowe** (spójne sumy: weryfikacje 12 486, korekty 3 742). Opisy raportów - robocze, do potwierdzenia.
 Statusy korekt (2026-12-08, suma % = 100): Nowa 58 (2%), Odebrana 74 (2%), W toku 129 (3%), Zamknięta 3 481 (93%) - we wszystkich ramkach.
+Poprawność w wariancie „sekcje pod sobą” (`9470:1126`, 2026-12-08): tak 5 993 (48%), nie 6 010 (48%), nie wiem 483 (4%). Pozostałe ramki mają jeszcze 17 / 79 / 4.
 Opis „Niedopełnienie obowiązków” zatwierdzony (2026-12-08): „Podmioty bez wymaganego sprawozdania” (w obu dashboardach MC).
 Nagłówek listy kategorii „Czego dotyczy weryfikacja” → **„Powody weryfikacji”** (2026-12-08, wszystkie ramki MC i plansze).
 Lista powodów (wszystkie ramki MC i plansze, 2026-12-08): zamiast „liczba · %” dwie kolumny jak w legendach statusów - liczba
