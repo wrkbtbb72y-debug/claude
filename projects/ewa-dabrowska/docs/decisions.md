@@ -9,6 +9,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Trawniki wokół domów: żółtozielona, jasna zieleń przy zabudowie = trawa (korony w zrzucie są niebieskozielone, ciemniejsze).
 - Domy: próba ze „znakami domów” (jednolity symbol domu w miejscu każdego wykrytego) **odrzucona przez Piotra** - „wcześniej były
   lepsze”. Zostaje rysowanie płaszczyznami ze zdjęcia (felzenszwalb, cienki obrys); dodane tylko białe fasady.
+- Prawa wieś: 27 najważniejszych domów odrysowanych ręcznie ze zrzutu (`TRACED_HOUSES` w skrypcie) - wielokąty ścian (białe),
+  połaci w słońcu (rzadka kreska) i w cieniu (gęsta), gruba sylweta domu. Prośba Piotra: tam domy zlewały się z drzewami.
 - Domy w oddali (9): miejsca odczytane ze zrzutu (`FAR_HOUSES`), w ich okienkach te same płaszczyzny ze zdjęcia, tło dali bez zmian.
 - Wiadukt: droga NAD torami - pomost z krawędziami i ścianą czołową rysowany na końcu, tory pod spodem (preset herd2).
 - Korony: im bliżej, tym większe - przy dolnej krawędzi ok. 3x (wygładzanie i odstęp wierzchołków rosną z odległością).
