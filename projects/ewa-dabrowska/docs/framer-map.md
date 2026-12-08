@@ -178,6 +178,12 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+**OPÓŹNIENIE HERDA 200 PX (2026-12-08, NAJNOWSZE dla torów i kroków, oba breakpointy):** top toru Herda `PUli_GAW7` **200** (było 100) -
+panel Herd jedzie 100 px dłużej, zanim stanie (prośba Piotra: więcej drogi od góry mapy do wiersza „Rouen, France”). Travel paneli bez zmian.
+**Desktop:** topy torów 200/712/1224/1736, R `WhAR4ztiK` **1896**, panels cell **2514**, tor paska `BcCcFn556` **2055**;
+pasek herd [0, 712] · sł [712, 512] · kł [1224, 512] · pe [1736, 160]; mapa [0, 536] · [536, 512] · [1048, 512] · [1560, 336].
+**DL:** topy 200/704/1208/1712, R **1872**, panels cell **2490**, tor paska **2031**;
+pasek [0, 704] · [704, 504] · [1208, 504] · [1712, 160]; mapa [0, 532] · [532, 504] · [1036, 504] · [1540, 332].
 **PANELE WG MAKIETY FIGMA (2026-12-08, NAJNOWSZE dla wyglądu paneli i paddingów boxów, oba breakpointy):** układ z Figma `698:50`.
 Title row (padding **19 / 16 / 20 / 16**, boki 16 od 2026-12-08, wyrównanie center, wys. 64,2) = pinezka 18×23 + miejsce presetem **Location Place Link** `WzheUA53C`
 (Diatype 18 / 140 %, podkreślenie 1 px, odstęp 4), gap 16: Herd „Rouen, France” (cały wiersz `tk7EylrgV` = link Maps), Sł „Warsaw, Poland”

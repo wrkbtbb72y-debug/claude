@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-08 · /prace IN SITU: opóźnienie Herda 100 → 200 px (oba breakpointy) - ✅
+- Prośba Piotra: większy odstęp między górą mapy a górą wiersza „Rouen, France” (panel Herd), żeby przy scrollu w dół panel
+  musiał pokonać dłuższą drogę, zanim się zatrzyma. Opóźnienie Herda +100 px wg wzoru z `framer-map.md` (tory, R, komórka,
+  tor paska i kroki przesunięte o 100; travel paneli bez zmian). Cofnięcie: historia wersji Framera albo −100 tymi samymi wzorami.
+
 ### 2026-12-08 · Rycina Herd v2 (pełny kadr) - poprawki Piotra (4 obszary + korony, fasady) - 🟡 (czeka na ocenę, nie we Framerze)
 - Trawniki wokół domów: żółtozielona, jasna zieleń przy zabudowie = trawa (korony w zrzucie są niebieskozielone, ciemniejsze).
 - Domy: próba ze „znakami domów” (jednolity symbol domu w miejscu każdego wykrytego) **odrzucona przez Piotra** - „wcześniej były
