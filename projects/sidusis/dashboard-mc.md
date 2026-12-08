@@ -66,7 +66,7 @@ Ramka **„Desktop Large - Ministerstwo Cyfryzacji”** `9464:166` na stronie �
 - Kolumna 3 `9464:495`: sekcja **„Raporty”** (ikona `file-lines`), karta „Dostępne raporty” `9464:501` - 6 instancji
   „Dashboard / Wiersz raportu” `9359:343` (wysokość Fill, równe wiersze).
 
-Kolory statusów (wspólne dla weryfikacji i korekt): Nowe/Nowa `#0052A5`, W weryfikacji/W toku `#B86E00`,
+Kolory statusów (wspólne dla weryfikacji i korekt): Nowe/Nowa `#0052A5`, W weryfikacji/W toku `#D07816`,
 Odebrana `#6E4BB5`, Zamknięte/Zamknięta `#A7B1BC` (od 2026-12-08, było `#6C757D` - za ciężkie w wykresach kołowych).
 Poprawność: tak `#4C9F6B`, nie `#D96A98` (róż), nie wiem `#B8C2CC` (od 2026-12-08, było zielony `#027D06` / czerwony `#C4161C`).
 Kolor sekcji wg wzoru z dashboardu operatora (niebieski = pierwsza sekcja, morski = druga).
@@ -74,6 +74,7 @@ Kolor sekcji wg wzoru z dashboardu operatora (niebieski = pierwsza sekcja, morsk
 Liczby są **przykładowe** (spójne sumy: weryfikacje 12 486, korekty 3 742). Opisy raportów - robocze, do potwierdzenia.
 Statusy korekt (2026-12-08, suma % = 100): Nowa 58 (2%), Odebrana 74 (2%), W toku 129 (3%), Zamknięta 3 481 (93%) - we wszystkich ramkach.
 Poprawność w wariancie „sekcje pod sobą” (`9470:1126`, 2026-12-08): tak 5 993 (48%), nie 6 010 (48%), nie wiem 483 (4%). Pozostałe ramki mają jeszcze 17 / 79 / 4.
+Kolor statusu „W weryfikacji / W toku”: `#B86E00` → **`#D07816`** (jaśniejszy, bardziej pomarańczowy; kontrast z bielą ok. 3,3:1), 2026-12-08, wszystkie ramki MC.
 Opis „Niedopełnienie obowiązków” zatwierdzony (2026-12-08): „Podmioty bez wymaganego sprawozdania” (w obu dashboardach MC).
 Nagłówek listy kategorii „Czego dotyczy weryfikacja” → **„Powody weryfikacji”** (2026-12-08, wszystkie ramki MC i plansze).
 Lista powodów (wszystkie ramki MC i plansze, 2026-12-08): zamiast „liczba · %” dwie kolumny jak w legendach statusów - liczba
