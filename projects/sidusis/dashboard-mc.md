@@ -67,13 +67,25 @@ Ramka **„Desktop Large - Ministerstwo Cyfryzacji”** `9464:166` na stronie �
   „Dashboard / Wiersz raportu” `9359:343` (wysokość Fill, równe wiersze).
 
 Kolory statusów (wspólne dla weryfikacji i korekt): Nowe/Nowa `#0052A5`, W weryfikacji/W toku `#B86E00`,
-Odebrana `#6E4BB5`, Zamknięte/Zamknięta `#6C757D`. Poprawność: tak `#027D06`, nie `#C4161C`, nie wiem `#6C757D`.
+Odebrana `#6E4BB5`, Zamknięte/Zamknięta `#A7B1BC` (od 2026-12-08, było `#6C757D` - za ciężkie w wykresach kołowych).
+Poprawność: tak `#4C9F6B`, nie `#D96A98` (róż), nie wiem `#B8C2CC` (od 2026-12-08, było zielony `#027D06` / czerwony `#C4161C`).
 Kolor sekcji wg wzoru z dashboardu operatora (niebieski = pierwsza sekcja, morski = druga).
 
 Liczby są **przykładowe** (spójne sumy: weryfikacje 12 486, korekty 3 742). Opisy raportów - robocze, do potwierdzenia.
+
+## Zmiany wg uwag Ani (2026-12-08)
+
+- Poprawność tak/nie: bez czerwonego („wali po oczach”) - „nie” różowe, kolory złagodzone.
+- Statusy weryfikacji i korekt: wykres kołowy (donut 136 px, otwór 68%, suma w środku) + legenda z liczbą i %.
+  Ania prosiła o korekty; weryfikacje zmienione tak samo dla spójności.
+- „W ostatnich 5 dniach” (obie karty liczników): pod liczbą pasek skumulowany ze statusami + legenda z liczbami
+  (przykład: weryfikacje 118 / 71 / 25, korekty 41 / 22 / 25 / 8). Karty liczników mają wysokość Hug.
+- Zgłoszenia: brak danych - prawdopodobnie to te same weryfikacje (strony Figmy „Zarządzanie zgłoszeniem weryfikacji danych”).
+  Osobna sekcja dopiero po informacji, czym jest zgłoszenie, jakie ma statusy i pola.
 
 ## Otwarte pytania (TODO)
 
 1. Nawigacja w nagłówku skopiowana od operatora („Dla Operatora” itd.) - jakie menu ma rola MC?
 2. Opisy raportów (szczególnie „Statystyki instytucji”, „Punkty adresowe”) - do potwierdzenia.
 3. Tablet 810 i mobile 390 - później.
+4. Zgłoszenia - czym są, statusy, pola (do osobnej sekcji?).
