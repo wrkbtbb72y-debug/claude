@@ -10,6 +10,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   musiał pokonać dłuższą drogę, zanim się zatrzyma. Opóźnienie Herda +100 px wg wzoru z `framer-map.md` (tory, R, komórka,
   tor paska i kroki przesunięte o 100; travel paneli bez zmian). Cofnięcie: historia wersji Framera albo −100 tymi samymi wzorami.
 
+### 2026-12-08 · Herd v2 (wersja Piotra 2000 × 1296) - cienie w środku kadru wzdłuż jego czerwonych pociągnięć
+- Na obrazie przysłanym przez Piotra (jego wersja ryciny) dodane cienie: drogi pod drzewami, wyspy ronda, wiadukt, tory.
+  Miękki pas wokół pociągnięć, kreska w kierunku cieniowania koron, krzyżówka tylko w środku, nierówny brzeg.
+- Skrypt `tools/map-add-shadows.py`, maska `content/mapy/masks/herd2-edit-shadow-strokes.png`; pliki
+  `content/mapy/location-herd-v2-edit-shadows.png` i `-layer.png` (same cienie, przezroczyste tło).
+
 ### 2026-12-08 · Herd v2 - osobna warstwa „same cienie koron” (kreski) - na prośbę Piotra
 - `LAYER=tree-shadows python3 -I tools/map-engrave-v2.py ...` -> tylko kreski cienia na koronach drzew, ten sam kadr.
 - Pliki: `content/mapy/location-herd-v2-tree-shadows.png` (1500 × 972), `@2x` (3000 × 1944), `-transparent@2x` (przezroczyste tło).
