@@ -23,6 +23,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   tylko jej strona w cieniu (granica po kształcie korony, im ciemniej, tym większa część, nigdy cała), w lukach między koronami
   do samych obrysów; kreska w kierunku cieniowania koron, gęstsza i grubsza, krzyżówka tylko w najgłębszych. Bez dróg, domów, torów.
   (Pierwsza wersja - plamy krzyżówki w poprzek koron - odrzucona: „muszą naturalnie pasować do układu elementów”.)
+- Cienie stopniowane (prośba Piotra): ton cienia ciągły - kreska grubieje płynnie od jasnej strony korony do zacienionej,
+  ciemność mieszana z sąsiednimi koronami (bez skoków jasna / ciemna korona), krzyżówka narasta tylko w najgłębszych;
+  obszar cieni trochę większy (~17% najciemniejszego lądu), obrysy koron zawsze nad cieniem.
 - Domy w oddali (9): miejsca odczytane ze zrzutu (`FAR_HOUSES`), w ich okienkach te same płaszczyzny ze zdjęcia, tło dali bez zmian.
 - Wiadukt: droga NAD torami - pomost z krawędziami i ścianą czołową rysowany na końcu, tory pod spodem (preset herd2).
 - Korony: im bliżej, tym większe - przy dolnej krawędzi ok. 3x (wygładzanie i odstęp wierzchołków rosną z odległością).
