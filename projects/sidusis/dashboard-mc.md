@@ -90,6 +90,16 @@ Liczby są **przykładowe** (spójne sumy: weryfikacje 12 486, korekty 3 742). O
   (weryfikacje: Nowe / W weryfikacji / Zamknięte od dołu; korekty: Nowa / Odebrana / W toku / Zamknięta od dołu,
   dni korekt 22 / 20 / 20 / 18 / 16 = 96). Skala słupków osobna dla każdej karty (najwyższy dzień = 80 px).
 
+## Wariant „sekcje pod sobą” (2026-12-08)
+
+Ramka **„Desktop Large - Ministerstwo Cyfryzacji - sekcje pod sobą”** `9472:202` (x 15475, y -29962) - kopia `9464:166`.
+Sekcje jedna pod drugą na pełną szerokość: Weryfikacje danych → Korekty danych → Raporty (na końcu).
+- Weryfikacje w jednym rzędzie 3 kart (`9472:255`): „Liczba weryfikacji”, „Statusy weryfikacji”, nowa karta
+  **„Poprawność i zakres weryfikacji”** `9472:369` = dawne 2 karty w jednej: pytanie „Czy informacje na internet.gov.pl są
+  poprawne?” (pasek + legenda w linii), separator, „Czego dotyczy weryfikacja” (4 paski). Ta karta (Hug) wyznacza wysokość rzędu.
+- Korekty: 2 karty w siatce 3 kolumn (trzecie miejsce puste).
+- Raporty: jedna karta na pełną szerokość, 6 wierszy w 2 rzędach po 3 (szer. 392, równa wysokość 109, auto layout z zawijaniem).
+
 ## Otwarte pytania (TODO)
 
 1. Nawigacja w nagłówku skopiowana od operatora („Dla Operatora” itd.) - jakie menu ma rola MC?
