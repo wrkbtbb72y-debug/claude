@@ -1749,3 +1749,13 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **PL/EN przy dole bloku z mailem (Tablet, Phone L):** w `top 1` dodana ramka **`top 1 row`** (`tkssleGjp`) z `info-center` i `footer-language [B]` w środku (przeniesienie zachowało nadpisania breakpointów). Desktop / Tablet landscape / Phone S: ramka pionowa, wypełnia wysokość (wygląd bez zmian). Tablet i Phone L: `top 1` pionowy z rozkładem center (wyśrodkowanie w pionie), `top 1 row` poziomy z wyrównaniem do dołu (end), gap 24 / 12. Sprawdzone na żywej stronie: dół PL/EN = dół `info-center`, blok wyśrodkowany w wolnej wysokości.
 - **Phone S - video w oryginalnych proporcjach:** `top 2 video` na Phone S (`WqXfnilYrQ0Moqf32B`) proporcje 16:9 → **3:2** (oryginał pliku 1200×800), bez przycinania. Tablet i Phone L zostają 16:9. Sprawdzone: 430×932, 390×844, 375×667 - mieści się (375×667: stopka 3 px wyższa niż ekran, jak wcześniej).
 - **Uzupełnienie (2026-12-07):** na Desktop Large opis Herda zmieniony z „A herd of nine wild boars twisted from branches.” na „Open field in Rouen, France” - tak jak na Desktopie (prośba Piotra).
+
+## 2026-12-08 - Makieta sekcji Locations w Figmie (2 stany, Desktop 1200)
+
+- **Gdzie:** Figma „E.D. Web”, strona **Projekty** (`695:2`): „Locations - stan 1 (Herd → Słoneczny Stwór)” `697:15`
+  i „Locations - stan 2 (lista, Pełzacze)” `697:69`; lokalne komponenty w ramce „Locations - komponenty” `697:2`
+  (Panel button / Primary `697:9`, Location row / Collapsed `697:13`, ikony pinezek).
+- **Skąd:** odtworzone ze screenów strony od Piotra (Framer był w tej sesji nieosiągalny przez MCP).
+- **Zastępstwa:** fonty ABC (Diatype, Arizona Mix Condensed) nie są dostępne dla API Figmy - w makiecie
+  Instrument Sans (zamiast Diatype) i Instrument Serif (zamiast Arizona). Podmiana: Figma desktop → Replace fonts.
+  Mapa Herd wycięta ze screena (niska rozdzielczość) - do podmiany na `location-herd` z Framera.
