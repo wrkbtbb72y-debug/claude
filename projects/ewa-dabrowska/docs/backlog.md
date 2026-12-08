@@ -175,3 +175,4 @@
 - [ ] Wydajność: rozmiary zdjęć i wideo (Bandwidth), `prefers-reduced-motion` dla efektów scrolla.
 - [ ] Porządek w design page „Robocze”.
 - [x] Framer project skill **`ewa-brand`** z zasadami marki i listą kotwic scrolla (2026-11-15).
+- [ ] Uzupełnić pole **Gallery** w CMS Works (2-3 dodatkowe zdjęcia na pracę, z alt-tekstem) - lista prac na /prace pokazuje okładkę + do 3 zdjęć z galerii (2026-12-08).
