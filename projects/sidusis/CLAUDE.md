@@ -105,6 +105,7 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 | `9433:1034` | „Desktop Large” operatora (stan 2026-12-08; strona przebudowana przez użytkownika - część starszych ID z tej tabeli już nie istnieje), Tablet `9398:838`, Mobile `9398:1045` |
 | `9464:166` | „Desktop Large - Ministerstwo Cyfryzacji” (2026-12-08) - dashboard MC, szczegóły w `dashboard-mc.md` |
 | `9472:202` | „Desktop Large - Ministerstwo Cyfryzacji - sekcje pod sobą” (2026-12-08) - wariant dashboardu MC, szczegóły w `dashboard-mc.md` |
+| `9509:238` | „DL” - dashboard MC (pastel A, ujednolicony z operatorem); tablet „Tablet - MC” `9521:310`, mobile „Mobile - MC” `9521:767` (2026-12-08) |
 | `9359:338` | „Komponenty - dashboard operatora” (pod ekranem, y ≈ 3500): „Dashboard / Skrót” `9359:339`, „Dashboard / Wiersz raportu” `9359:343` |
 
 ## Styl - wg strony dev (zrzut `9356:20363`), obowiązuje od 2026-12-03
@@ -204,7 +205,7 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 
 ## Do zrobienia
 
-- Dashboard Ministerstwa Cyfryzacji - wersja 1 (desktop) gotowa, otwarte pytania w `dashboard-mc.md`; potem tablet 810 i mobile 390.
+- Dashboard Ministerstwa Cyfryzacji - desktop, tablet i mobile gotowe („DL” `9509:238`), otwarte pytania w `dashboard-mc.md`.
 - Wybrać kierunek kolorystyczny („kolor” A + C albo „B+D”), potem przenieść na tablet 810 i mobile 390.
 
 

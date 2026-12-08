@@ -166,9 +166,19 @@ Ujednolicone z „Desktop Large” operatora `9433:1034`:
 Świadomie zostaje: daty na osi 12/16 (brak odpowiednika u operatora), szary `#495057` dla procentów (tekst drugorzędny).
 Pozostałe ramki MC (`9472:202`, `9509:599`, `9464:166`) - bez tych poprawek.
 
+## Tablet 810 i mobile 390 (2026-12-08, z „DL” `9509:238`)
+
+- „Tablet - MC” `9521:310` (x 11253, dolna krawędź równo z „DL”), „Mobile - MC” `9521:767` (x 12085).
+- Nagłówek (logo + dzwonek + menu) i stopka skopiowane z tabletu/mobile operatora (`9398:838`, `9398:1045`).
+- Tablet: margines 56, karty po 2 w rzędzie (337), karta „Statystyki” pod nimi na całą szerokość - poprawność i powody
+  obok siebie; korekty 2 karty w rzędzie; raporty po 2 w rzędzie. Sekcje co 48, stopka 80 pod treścią.
+- Mobile: margines 16, wszystkie karty w jednej kolumnie (odstęp 16), sekcje co 16 jak u operatora, powitanie 28/36,
+  raporty w jednej kolumnie. Legendy wykresów 5 dni zawijane (korekty: „Zamknięta” w drugiej linii).
+- Paski proporcji przeskalowane do nowej szerokości (stałe szerokości segmentów).
+
 ## Otwarte pytania (TODO)
 
 1. Nawigacja w nagłówku skopiowana od operatora („Dla Operatora” itd.) - jakie menu ma rola MC?
 2. Opisy raportów (szczególnie „Statystyki instytucji”, „Punkty adresowe”) - do potwierdzenia.
-3. Tablet 810 i mobile 390 - później.
+3. Tablet 810 i mobile 390 - zrobione dla „DL” (pastel A), patrz wyżej.
 4. Zgłoszenia - czym są, statusy, pola (do osobnej sekcji?).
