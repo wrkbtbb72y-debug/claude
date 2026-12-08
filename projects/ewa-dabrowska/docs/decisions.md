@@ -16,6 +16,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Teraz: pociągnięcia = tylko okolica; kształt cienia = sylweta dużych kęp koron przesunięta od światła (lewa-góra, jak
   cieniowanie koron), pada tylko na ziemię obok (droga, wyspy, tory), wygasa ku końcowi i poza wskazaną okolicą.
   Maska koron z `DUMP=cu.npy python3 -I tools/map-engrave-v2.py ...`.
+  Kreska cieni w tym samym kierunku co cieniowanie koron w okolicy („\\”, zmierzone na obrazie), bez krzyżówki - głębiej = grubsza linia.
 - Skrypt `tools/map-add-shadows.py`, maska `content/mapy/masks/herd2-edit-shadow-strokes.png`; pliki
   `content/mapy/location-herd-v2-edit-shadows.png` i `-layer.png` (same cienie, przezroczyste tło).
 
