@@ -1761,3 +1761,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   Mapa Herd wycięta ze screena (niska rozdzielczość) - do podmiany na `location-herd` z Framera.
 - **Uzupełnienie (2026-12-08):** przycisk to teraz zestaw wariantów **Panel button** `703:42`: Type=Primary `697:9` (czarne tło)
   i Type=Secondary `703:38` (ramka 1 px Night, bez tła, tekst i strzałka Night). Przycisk w panelu Pełzacze (`698:62`, ramka `698:21`) = Secondary.
+- **Framer wg makiety (2026-12-08):** kolumna paneli (`tqTgTFNJP`) przebudowana według Figma `698:50` na Desktop i Desktop Large:
+  w wierszu tytułu pinezka + podkreślone miejsce, pod nim tytuł, krótki opis i przycisk Secondary. Miejsca i opis Pełzaczy z makiety;
+  krótsze opisy pozostałych prac do akceptacji Piotra. Herd dostał z powrotem opis „A herd of nine wild boars twisted from branches.”.
+  Offsety sticky przeliczone (z 63,2). Szczegóły i ID: framer-map.md.

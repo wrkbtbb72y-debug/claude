@@ -178,6 +178,15 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+**PANELE WG MAKIETY FIGMA (2026-12-08, NAJNOWSZE dla wyglądu paneli i paddingów boxów, oba breakpointy):** układ z Figma `698:50`.
+Title row (padding **19 / 12 / 20 / 12**, wyrównanie center, wys. 64,2) = pinezka 18×23 + miejsce presetem **Location Place Link** `WzheUA53C`
+(Diatype 18 / 140 %, podkreślenie 1 px, odstęp 4), gap 16: Herd „Rouen, France” (cały wiersz `tk7EylrgV` = link Maps), Sł „Warsaw, Poland”
+(`mATFgU8kC`, bez linku - TODO), Kł „Bug Meadow, Poland” (`BdwaKia0I`, link z CMS `eXRniHE…` - do sprawdzenia, CMS ma przy Kłosie Location
+„Zawoja, Poland”), Pe „Zawoja, Poland” (`Afljh2j3E`, link z CMS). Kreska „line top” widoczna też u Herda (0,1). Body padding **21 / 0 / 0 / 16**,
+gap 32: grupa „title + description” (gap 8; tytuł Intro Quote 2 + opis Location Description; u Herda nowa grupa `MMioeFrrI`, opis `BOgkfHWLt`)
+→ actions z Panel button w wariancie **Secondary** (`jSgQVP0Op`). Opisy na DL mają własne nadpisania (Sł, Kł - teksty Piotra).
+Zakładka z = **63,2**; b (kreska → dół przycisku) Desktop **220** / DL **215,6**. Boxy: Desktop lewy **119,4**, panele **49,4 · 175,8 · 302,2 ·
+428,6**; DL lewy **123,8**, panele **53,8 · 180,2 · 306,6 · 433**. Wzór: k = 3z + b − 59, lewy = 470 − k, panel i = 400 − k + 2·z·i.
 ~~**PANELE 50% WOLNIEJ (2026-12-07)**~~ - wycofane tego samego dnia (zob. decisions.md): efekty Scroll Transform z paneli
 i 8 znaczników `slow-start-*` / `slow-end-*` usunięte, ruch paneli = sam sticky jak niżej.
 
