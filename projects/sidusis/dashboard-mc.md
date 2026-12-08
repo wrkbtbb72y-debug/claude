@@ -80,6 +80,7 @@ Liczby są **przykładowe** (spójne sumy: weryfikacje 12 486, korekty 3 742). O
   Ania prosiła o korekty; weryfikacje zmienione tak samo dla spójności.
 - „W ostatnich 5 dniach” (obie karty liczników): pod liczbą pasek skumulowany ze statusami + legenda z liczbami
   (przykład: weryfikacje 118 / 71 / 25, korekty 41 / 22 / 25 / 8). Karty liczników mają wysokość Hug.
+- Statusy weryfikacji - nowe proporcje (prośba użytkownika): Nowe 3 022 (24%), W weryfikacji 3 246 (26%), Zamknięte 6 218 (50%).
 - Zgłoszenia: brak danych - prawdopodobnie to te same weryfikacje (strony Figmy „Zarządzanie zgłoszeniem weryfikacji danych”).
   Osobna sekcja dopiero po informacji, czym jest zgłoszenie, jakie ma statusy i pola.
 
