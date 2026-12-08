@@ -231,8 +231,16 @@ ink[corridor] = hatch(52, 4.0, 0.6)[corridor] * 0.35   # tłuczeń: jasne kresko
 ink = np.maximum(ink, railink * 1.0)
 
 # --- korony drzew (watershed) ---
-grow = 1.0 + 3.2 * land_t ** 1.4                    # korony bliżej widza większe: przy dolnej krawędzi ok. 4x
-sig = (2.0 + 6.0 * land_t) * grow
+# obszar lasu „jak pierwszy plan” (zaznaczony przez Piotra): korony prawie tak duże jak z przodu, tylko odrobinę mniejsze
+# i odrobinę cieńszą kreską ku tyłowi; ct = „odległość” używana tylko do koron
+FOREST = {'herd2': 'herd2-forest.png'}.get(sys.argv[5] if len(sys.argv) > 5 else 'herd2')
+import os
+fpath = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'mapy', 'masks', FOREST) if FOREST else ''
+zone = (cv2.resize(np.asarray(Image.open(fpath).convert('L')), (w, h), interpolation=cv2.INTER_NEAREST) > 127) & land if fpath and os.path.exists(fpath) else np.zeros((h, w), bool)
+ct = np.where(zone, 0.75 + 0.15 * land_t, land_t)
+cfar = far & ~zone
+grow = 1.0 + 3.2 * ct ** 1.4                    # korony bliżej widza większe: przy dolnej krawędzi ok. 4x
+sig = (2.0 + 6.0 * ct) * grow
 Lw = np.zeros_like(Ls)
 qs = np.round(sig / 1.5) * 1.5
 for q in np.unique(qs):
@@ -244,15 +252,15 @@ for m in np.unique(md):
     band = md == m
     pk = feature.peak_local_max(np.where(band & trees, Lw, 0), min_distance=int(m), exclude_border=False)
     peaks[pk[:, 0], pk[:, 1]] = True
-markers, _ = ndi.label(peaks & trees & ~far)
-crowns = segmentation.watershed(-Lw, markers, mask=trees & ~far)
+markers, _ = ndi.label(peaks & trees & ~cfar)
+crowns = segmentation.watershed(-Lw, markers, mask=trees & ~cfar)
 ids = np.arange(1, crowns.max() + 1)
 ones = np.ones_like(Ls)
 area = ndi.sum(ones, crowns, ids)
 cy, cx = np.array(ndi.center_of_mass(ones, crowns, ids)).T
 mdark = ndi.mean(dark, crowns, ids)
 trees_d = ndi.binary_dilation(trees, iterations=3)
-front = land_t > 0.40                                # pierwszy plan: korony domykają prześwity
+front = (land_t > 0.40) | zone                                # pierwszy plan: korony domykają prześwity
 trees_d |= front & ndi.binary_dilation(trees, iterations=12) & ~ndi.binary_dilation(railvis, iterations=2)
 built_d = ndi.binary_dilation((built & ~corridor & ~vz) | (vz & hcol & (rm < 0.3)), iterations=2)
 # korony nieregularne (obrys z losowych harmonicznych + drobne „kłaczki” liści) i zlewające się: wspólny obrys całej kępy,
@@ -261,7 +269,7 @@ rs = np.random.RandomState(7)
 clab = np.zeros((h, w), np.int32); cshade = np.zeros((h, w), np.float32)
 for i in np.argsort(cy):
     if area[i] < 12 or not np.isfinite(cy[i]): continue
-    rad = np.sqrt(area[i] / np.pi) * (1.18 + 0.45 * land_t[int(cy[i]), int(cx[i])])
+    rad = np.sqrt(area[i] / np.pi) * (1.18 + 0.45 * ct[int(cy[i]), int(cx[i])])
     px, py = cx[i], cy[i]
     R = int(rad * 1.6) + 3
     y0, y1 = max(0, int(py) - R), min(h, int(py) + R); x0, x1 = max(0, int(px) - R), min(w, int(px) + R)
@@ -279,7 +287,7 @@ for i in np.argsort(cy):
     lit = (lx - px) / rad * 0.45 + (ly - py) / rad * 0.9 + 0.12 * np.cos(3 * th_ + i)   # cień też nieregularny
     thr = 0.75 - 1.3 * mdark[i]
     dd = (lx - ly) * 0.7071
-    pp = 3.2 + 1.8 * land_t[int(py), int(px)] + min(rad / 12, 2.5)
+    pp = 3.2 + 1.8 * ct[int(py), int(px)] + min(rad / 12, 2.5)
     hl = (np.abs(((dd / pp) % 1) - 0.5) * pp) < 0.75
     clab[y0:y1, x0:x1][m] = i + 1
     cshade[y0:y1, x0:x1][m] = ((lit > thr) & hl)[m] * 0.7
@@ -290,13 +298,13 @@ cu |= np.isin(lab_, 1 + np.where(hs_ < 300)[0])                     # bez drobny
 cu |= ndi.binary_closing(cu, iterations=5) & front & trees_d & ~built_d   # z przodu prawie bez prześwitów
 clab = np.where(cu & (clab == 0), ndi.grey_dilation(clab, size=11), clab)
 clab = np.where(cu, ndi.grey_dilation(clab, size=3) * (clab == 0) + clab, 0)
-ew = np.where(land_t > 0.6, 4, np.where(land_t > 0.35, 3, 2))       # grubszy obrys bliżej widza
+ew = np.where(ct > 0.84, 4, np.where(ct > 0.35, 3, 2))               # grubszy obrys bliżej widza, w lesie z tyłu odrobinę cieńszy
 outer = np.zeros((h, w), bool)
 for it in (2, 3, 4):
     outer |= (ew == it) & cu & ~ndi.binary_erosion(cu, iterations=it)
 bnd_ = segmentation.find_boundaries(clab, mode='thick') & cu & ~outer   # granice między koronami
-bnd_ = ndi.binary_dilation(bnd_, iterations=1, mask=(land_t > 0.45) & cu) | bnd_
-brk = ndi.gaussian_filter(np.random.RandomState(5).randn(h, w), 2.5) > (0.25 - 0.45 * land_t)   # przerwy: kępy się zlewają (w dali bardziej)
+bnd_ = ndi.binary_dilation(bnd_, iterations=1, mask=(ct > 0.45) & cu) | bnd_
+brk = ndi.gaussian_filter(np.random.RandomState(5).randn(h, w), 2.5) > (0.25 - 0.45 * ct)   # przerwy: kępy się zlewają (w dali bardziej)
 inner = bnd_ & brk
 ink[cu] = cshade[cu]
 ink = np.maximum(ink, outer * 0.95)
@@ -394,7 +402,7 @@ Lb = cv2.bilateralFilter((L * 255).astype(np.uint8), 7, 25, 5).astype(np.float32
 D = ndi.gaussian_filter(Lb, 1.1) - ndi.gaussian_filter(Lb, 1.9)
 near_built = ndi.binary_dilation(built & ~corridor, iterations=3)
 edge = np.clip((-D - 0.010) / 0.02, 0, 1) * land * np.maximum((near_built & ~trees) | far, hmask * 0.3)
-ink = np.maximum(ink, edge * 0.6)
+ink = np.maximum(ink, edge * 0.6 * ~(cu & zone))          # w lesie z maski bez kropek na koronach
 
 # wiadukt: droga NAD torami - pomost (jasna jezdnia z krawędziami) i ściana czołowa, tory pod spodem
 if BRIDGE_Y:
@@ -416,7 +424,7 @@ if BRIDGE_Y:
 
 # kontury wzgórz w oddali (duża skala), mocniejsze ku horyzontowi
 D2 = ndi.gaussian_filter(Lb, 2.5) - ndi.gaussian_filter(Lb, 4.5)
-ink = np.maximum(ink, np.clip((-D2 - 0.008) / 0.02, 0, 1) * land * (1 - land_t) ** 3 * 0.7)
+ink = np.maximum(ink, np.clip((-D2 - 0.008) / 0.02, 0, 1) * land * (1 - land_t) ** 3 * 0.7 * ~(cu & zone))
 # niebo: poziome kreski, mocniejsze przy horyzoncie; linia horyzontu
 skyl = np.clip(0.9 - np.abs(((yy / 9) % 1) - 0.5) * 9, 0, 1)
 ink = np.maximum(ink, skyl * sky * np.clip(1 - (hz[None, :] - yy) / (hmin * 0.9 + 1), 0, 1) * 0.35)
