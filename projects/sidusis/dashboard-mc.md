@@ -117,6 +117,12 @@ Sekcje jedna pod drugą na pełną szerokość: Weryfikacje danych → Korekty d
 - Korekty: 2 karty w siatce 3 kolumn (trzecie miejsce puste).
 - Raporty: jedna karta na pełną szerokość, 6 wierszy w 2 rzędach po 3 (szer. 392, równa wysokość 109, auto layout z zawijaniem).
 
+## Alternatywy dla wykresu kołowego (2026-12-08)
+
+Plansza `9486:238` (pod planszą `9477:238`): karta „Wszystkie weryfikacje” w 4 wersjach, każda z sumą 12 486 (Bold 32/40) na górze:
+A - gruby pasek proporcji (16 px) + legenda-lista; B - osobny pasek dla każdego statusu; C - siatka 10 × 10 (1 kwadrat = 1%)
++ legenda obok; D - etapy procesu (3 kafelki ze strzałkami) + cienki pasek proporcji. Wybór - TODO.
+
 ## Otwarte pytania (TODO)
 
 1. Nawigacja w nagłówku skopiowana od operatora („Dla Operatora” itd.) - jakie menu ma rola MC?
