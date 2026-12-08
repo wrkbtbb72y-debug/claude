@@ -104,6 +104,7 @@ Sekcje jedna pod drugą na pełną szerokość: Weryfikacje danych → Korekty d
   jak przy statusach); 2 **„Ostatnie 5 dni”** `9472:256` = 214 + większy wykres słupkowy na całą szerokość karty (słupki 44 px,
   max 112 px); 3 **„Czego dotyczy weryfikacja”** `9472:369` = sama lista (padding wierszy 14). Usunięty osobny licznik
   „12 486 wszystkich weryfikacji” - suma jest w środku wykresu kołowego. Najwyższa karta (1) Hug, pozostałe Fill.
+- Plansza `9477:238` (x 17115, na prawo od wariantu) - porównanie rzędu weryfikacji: „Poprzednio” (odtworzony) i „Teraz” (kopia).
 - Korekty: 2 karty w siatce 3 kolumn (trzecie miejsce puste).
 - Raporty: jedna karta na pełną szerokość, 6 wierszy w 2 rzędach po 3 (szer. 392, równa wysokość 109, auto layout z zawijaniem).
 
