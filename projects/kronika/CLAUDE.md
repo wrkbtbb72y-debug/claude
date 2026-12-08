@@ -2190,7 +2190,27 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   nie działa - stronę kopiuje użytkownik ręcznie (Ctrl+C / Ctrl+V), potem Claude przepina instancje na makietach kopii
   na wklejone wzorce (`swapComponent` po nazwie zestawu i wariancie).
 
+- 2026-12-08 - **Strona „- KOMPONENTY - nowe (robocze)” `5892:42898` uporządkowana w ORYGINALE** (wyjątek od pracy na
+  kopii - zgoda użytkownika w sesji; strony nie ma w kopii). Komponenty i instancje bez zmian (tylko przeniesione).
+  Stara ramka „komponenty” `10925:41068`, ramka stopki `11201:4271` i stare napisy / paski (PASEK GOV, NAWIGACJA KRONIK@,
+  TOOLTIPS, FOOTER, „baza - puste breakpointy”, „nagłówki sekcji”) usunięte. Teraz 6 ramek grup (biała karta, tytuł
+  96 px + opis, każda pozycja z etykietą: nazwa 32 px + opis 20 px, Aspekta, bez styli), w 2 kolumnach (odstęp 240):
+  **lewa** - „1. Nawigacja” `11204:4106` (Podwójna nawigacja, Navi Kronika, gov_top_bar, logo Kronika, menu),
+  „2. Nagłówki sekcji” `11204:4125` (Section heading, Section subheading, luźne instancje „Zobacz wszystkie” i „arrows
+  navi”), „4. Etykiety, statusy i drobne elementy” `11204:4156` (Category label, Badge / Status, „Frame” = checkbox,
+  przykład tooltipa); **prawa** - „3. Stopka” `11204:4134` (Footer desktop), „5. Szablony stron - puste breakpointy”
+  `11204:4166` (4 ramki „Baza”), „6. Do sprawdzenia - możliwie nieaktualne” `11204:4189` (tło #FFF8E6): „Navi” `228:15765`,
+  „Navi FAQ” `2329:64`, 4 luźne ramki „Pagination section”, luźna instancja Navi Kronika `6791:39708`, ramka „Anna
+  Sobczak” `7724:24876`, ikony „Creative Commons” / „Attribution”. Nowe komponenty dokładać do właściwej grupy jako
+  „Pozycja - <nazwa>” (etykieta + komponent).
+
 ## Do zrobienia
+
+- [ ] „- KOMPONENTY - nowe (robocze)”, grupa „6. Do sprawdzenia” (2026-12-08) - decyzje użytkownika: stara „Navi”
+      `228:15765` nadal użyta na „7. Moje konto” (17) i „formularz rejestracyjny” (2) - przepiąć na Navi Kronika /
+      Podwójną nawigację?; „Navi FAQ” tylko na „16.07 - Mockups - All” - usunąć?; luźne ramki paginacji, instancja Navi
+      Kronika, ramka „Anna Sobczak”, ikony CC - usunąć?; nazwa komponentu „Frame” (checkbox, wariant „Variant2”
+      nieużywany) do poprawy; „logo Kronika” wariant „Default” nieużywany.
 
 - [ ] Framer, rejestracja krok 1 (`kkxZgyyC9`): akceptacja; do decyzji - kolory hover „Przycisk CTA 46 px”, cele linków
       „Zaloguj się” / „Regulaminem” / „zasady RODO” (teraz `/moje-konto`), czy pola mają być prawdziwym formularzem
