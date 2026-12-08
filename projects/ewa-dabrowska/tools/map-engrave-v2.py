@@ -14,7 +14,7 @@ W odróżnieniu od map-engrave.py kształty bierze wprost ze zdjęcia:
     połać, ogródek - każda płaskim tonem kreskowania, bryły domów z mocnym obrysem,
   - uliczki z presetu (ROADS, odczytane ze zrzutu): czysty pas z dwiema krawędziami, zasłaniany przez korony,
   - fasady zawsze białe; domy w oddali w okienkach z listy FAR_HOUSES; wiadukt drogowy nad torami z presetu;
-    korony bliżej widza większe (dół ok. 3x). (Znaki domów zamiast płaszczyzn - odrzucone, 2026-12-08.)
+    korony bliżej widza większe (dół ok. 3x), nieregularne i zlewające się w kępy. (Znaki domów zamiast płaszczyzn - odrzucone, 2026-12-08.)
 Paleta strony: papier #F4F4F3, tusz Night #1B1B1B (rozjaśniony).
 
 Użycie: python3 -I map-engrave-v2.py <zrzut> <wynik.png|jpg> [prostokąty do wymazania "x0,y0,x1,y1;..."] [skala wyjścia=1]
@@ -282,31 +282,50 @@ cy, cx = np.array(ndi.center_of_mass(ones, crowns, ids)).T
 mdark = ndi.mean(dark, crowns, ids)
 trees_d = ndi.binary_dilation(trees, iterations=3)
 built_d = ndi.binary_dilation((built & ~corridor & ~vz) | (vz & hcol & (rm < 0.3)), iterations=2)
+# korony nieregularne (obrys z losowych harmonicznych + drobne „kłaczki” liści) i zlewające się: wspólny obrys całej kępy,
+# granice między koronami tylko przerywane i tylko po stronie cienia - jak kępy listowia na rycinie
 rs = np.random.RandomState(7)
+clab = np.zeros((h, w), np.int32); cshade = np.zeros((h, w), np.float32)
 for i in np.argsort(cy):
     if area[i] < 12 or not np.isfinite(cy[i]): continue
-    rad = np.sqrt(area[i] / np.pi) * 1.08
+    rad = np.sqrt(area[i] / np.pi) * 1.18
     px, py = cx[i], cy[i]
-    R = int(rad * 1.5) + 3
+    R = int(rad * 1.6) + 3
     y0, y1 = max(0, int(py) - R), min(h, int(py) + R); x0, x1 = max(0, int(px) - R), min(w, int(px) + R)
     ly, lx = np.mgrid[y0:y1, x0:x1]
-    m = np.zeros(ly.shape, bool)
-    for k in range(5):
-        a_ = rs.uniform(0, 2 * np.pi); d = rad * 0.4 if k else 0
-        m |= ((lx - (px + np.cos(a_) * d)) ** 2 + ((ly - (py + np.sin(a_) * d * 0.8)) / 0.9) ** 2) < (rad * (0.72 if k else 0.85)) ** 2
+    th_ = np.arctan2((ly - py) / 0.9, lx - px); rr_ = np.hypot(lx - px, (ly - py) / 0.9)
+    rb = np.ones_like(th_)
+    for k, amp in ((2, 0.13), (3, 0.10), (5, 0.07)):                 # nieregularny zarys korony
+        rb += amp * rs.uniform(0.5, 1.0) * np.cos(k * th_ + rs.uniform(0, 2 * np.pi))
+    nl = int(np.clip(rad / 2.2, 7, 16))                               # kłaczki liści na brzegu
+    rb += 0.05 * np.abs(np.cos(nl / 2 * th_ + rs.uniform(0, np.pi)))
+    m = rr_ < rad * 0.82 * rb
     m &= trees_d[y0:y1, x0:x1] & ~built_d[y0:y1, x0:x1]
-    m = ndi.binary_fill_holes(m)                       # bez dziur po żółtych koronach (kolorem jak trawa)
+    m = ndi.binary_fill_holes(m)
     if not m.any(): continue
-    edge_ = m & ~ndi.binary_erosion(m, iterations=3 if rad > 28 else 2 if rad > 10 else 1)
-    lit = (lx - px) / rad * 0.45 + (ly - py) / rad * 0.9
-    thr = 0.75 - 1.3 * mdark[i]                       # ciemniejsza korona -> większa część w cieniu
+    lit = (lx - px) / rad * 0.45 + (ly - py) / rad * 0.9 + 0.12 * np.cos(3 * th_ + i)   # cień też nieregularny
+    thr = 0.75 - 1.3 * mdark[i]
     dd = (lx - ly) * 0.7071
     pp = 3.2 + 1.8 * land_t[int(py), int(px)] + min(rad / 12, 2.5)
     hl = (np.abs(((dd / pp) % 1) - 0.5) * pp) < 0.75
-    local = np.zeros(ly.shape, np.float32)
-    local[m & (lit > thr) & hl] = 0.7
-    local[edge_] = 0.95
-    sub = ink[y0:y1, x0:x1]; sub[m] = local[m]
+    clab[y0:y1, x0:x1][m] = i + 1
+    cshade[y0:y1, x0:x1][m] = ((lit > thr) & hl)[m] * 0.7
+cu = (ndi.gaussian_filter((clab > 0).astype(np.float32), 1.0) > 0.5) & (trees_d & ~built_d)
+holes = ndi.binary_fill_holes(cu) & ~cu
+lab_, n_ = ndi.label(holes); hs_ = ndi.sum(holes, lab_, range(1, n_ + 1))
+cu |= np.isin(lab_, 1 + np.where(hs_ < 300)[0])                     # bez drobnych dziurek w koronach
+clab = np.where(cu, ndi.grey_dilation(clab, size=3) * (clab == 0) + clab, 0)
+ew = np.where(land_t > 0.6, 4, np.where(land_t > 0.35, 3, 2))       # grubszy obrys bliżej widza
+outer = np.zeros((h, w), bool)
+for it in (2, 3, 4):
+    outer |= (ew == it) & cu & ~ndi.binary_erosion(cu, iterations=it)
+bnd_ = segmentation.find_boundaries(clab, mode='thick') & cu & ~outer   # granice między koronami
+bnd_ = ndi.binary_dilation(bnd_, iterations=1, mask=(land_t > 0.45) & cu) | bnd_
+brk = ndi.gaussian_filter(np.random.RandomState(5).randn(h, w), 2.5) > (0.25 - 0.45 * land_t)   # przerwy: kępy się zlewają (w dali bardziej)
+inner = bnd_ & brk
+ink[cu] = cshade[cu]
+ink = np.maximum(ink, outer * 0.95)
+ink = np.maximum(ink, inner * 0.75)
 
 # strefa zabudowy: zdjęcie dzielone na płaszczyzny (felzenszwalb) - ściana, połać dachu, uliczka, ogródek - każda
 # płaszczyzna płaskim tonem kreskowania, granice o wyraźnym kontraście obrysowane. Tak domy i drogi mają kształty ze zdjęcia.
