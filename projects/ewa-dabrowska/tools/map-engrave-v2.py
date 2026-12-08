@@ -436,6 +436,8 @@ skyl = np.clip(0.9 - np.abs(((yy / 9) % 1) - 0.5) * 9, 0, 1)
 ink = np.maximum(ink, skyl * sky * np.clip(1 - (hz[None, :] - yy) / (hmin * 0.9 + 1), 0, 1) * 0.35)
 ink = np.maximum(ink, (np.abs(yy - hz[None, :]) < 1.6) * 0.9)
 ink = np.where(house_d, glyph_ink, ink)
+if os.environ.get('LAYER') == 'tree-shadows':                      # osobna warstwa: same kreski cienia na koronach drzew
+    ink = np.where(cu, cshade, 0).astype(np.float32)
 # lekka perspektywa powietrzna
 ink *= (0.72 + 0.28 * land_t) * land + sky
 
