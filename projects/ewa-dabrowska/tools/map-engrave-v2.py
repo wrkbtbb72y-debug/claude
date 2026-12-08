@@ -436,6 +436,16 @@ skyl = np.clip(0.9 - np.abs(((yy / 9) % 1) - 0.5) * 9, 0, 1)
 ink = np.maximum(ink, skyl * sky * np.clip(1 - (hz[None, :] - yy) / (hmin * 0.9 + 1), 0, 1) * 0.35)
 ink = np.maximum(ink, (np.abs(yy - hz[None, :]) < 1.6) * 0.9)
 ink = np.where(house_d, glyph_ink, ink)
+# głębokie cienie: najciemniejsze miejsca zdjęcia (ok. 12% lądu) - gęsta krzyżówka, płynne brzegi; bez dróg, domów i torów
+Ld = ndi.gaussian_filter(Ls, 5.0)
+q1, q2 = np.percentile(Ld[land], 2), np.percentile(Ld[land], 10)
+deep_s = np.clip((q2 - Ld) / (q2 - q1), 0, 1) * land
+deep_s *= ~ndi.binary_dilation(mainroad | corridor | hmask | (rm > 0.3), iterations=3)
+core = clean(deep_s > 0.15, 2, 2, 500)                       # tylko spójne, większe kieszenie cienia (bez cętek liści)
+deep_s = ndi.gaussian_filter(deep_s * ndi.binary_dilation(core, iterations=4), 2.5)
+dper = 3.2 + 1.8 * land_t
+dh = np.maximum(hatch(-38, dper, np.clip(deep_s * 1.5, 0, 1.25)), hatch(52, dper, np.clip((deep_s - 0.3) * 2.0, 0, 1.25)))
+ink = np.maximum(ink, dh * 0.95)
 # lekka perspektywa powietrzna
 ink *= (0.72 + 0.28 * land_t) * land + sky
 
