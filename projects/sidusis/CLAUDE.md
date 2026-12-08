@@ -104,6 +104,7 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 | `9411:1000` | „Komponenty - wariant B+D” (1640, 3888, na prawo od „kolory2”): ikony FA Free `fa-solid / …` (6 szt.) i „Dashboard / Wiersz raportu z ikoną” `9411:1020` (instance swap „Ikona”) |
 | `9433:1034` | „Desktop Large” operatora (stan 2026-12-08; strona przebudowana przez użytkownika - część starszych ID z tej tabeli już nie istnieje), Tablet `9398:838`, Mobile `9398:1045` |
 | `9464:166` | „Desktop Large - Ministerstwo Cyfryzacji” (2026-12-08) - dashboard MC, szczegóły w `dashboard-mc.md` |
+| `9472:202` | „Desktop Large - Ministerstwo Cyfryzacji - sekcje pod sobą” (2026-12-08) - wariant dashboardu MC, szczegóły w `dashboard-mc.md` |
 | `9359:338` | „Komponenty - dashboard operatora” (pod ekranem, y ≈ 3500): „Dashboard / Skrót” `9359:339`, „Dashboard / Wiersz raportu” `9359:343` |
 
 ## Styl - wg strony dev (zrzut `9356:20363`), obowiązuje od 2026-12-03
