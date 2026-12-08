@@ -124,6 +124,13 @@ A - gruby pasek proporcji (16 px) + legenda-lista; B - osobny pasek dla każdego
 + legenda obok; D - etapy procesu (3 kafelki ze strzałkami) + cienki pasek proporcji; E (`9490:238`) - półokrąg 280 × 140
 (otwór 66%, suma w środku u dołu) + legenda-lista. Wybór - TODO.
 
+## Korekty dopasowane do weryfikacji (2026-12-08, wariant „sekcje pod sobą”)
+
+Użytkownik sam przebudował rząd weryfikacji (`9470:1040`): półokrąg „Wszystkie weryfikacje”, „Ostatnie 5 dni”, „Zgłoszenia”
+(poprawność + powody). Sekcja korekt (`9472:396`) przebudowana z kopii tych kart - nowy rząd `9495:238`:
+„Wszystkie korekty” `9495:239` (półokrąg, 4 statusy, „3 742 korekt łącznie”, legenda-lista) i „Ostatnie 5 dni” `9495:266`
+(ikona w kolorach sekcji `#00786B` / `#DDF1EE`, 96 korekt, słupki z 4 statusami, legenda w linii). Trzecie miejsce puste.
+
 ## Otwarte pytania (TODO)
 
 1. Nawigacja w nagłówku skopiowana od operatora („Dla Operatora” itd.) - jakie menu ma rola MC?
