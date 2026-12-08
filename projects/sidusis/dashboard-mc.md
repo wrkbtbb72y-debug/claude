@@ -153,6 +153,19 @@ Dwie kopie `9472:202` (na prawo od dotychczasowych ramek), zmienione tylko kolor
 
 Uwaga: pastele mają kontrast z bielą poniżej 3:1 - akceptowalne, bo każda wartość ma etykietę z liczbą. Wybór - TODO.
 
+## Spójność z dashboardem operatora (2026-12-08, na `9509:238`)
+
+Ujednolicone z „Desktop Large” operatora `9433:1034`:
+- Etykiety legend (wykresy 5 dni, korekty): Regular 15/16 → Regular 14/20.
+- Liczby poprawności (tak/nie/nie wiem): Bold 14/24 → Bold 16/24, jak pozostałe liczby w legendach.
+- Śródtytuły („Poprawność danych…”, „Powody weryfikacji”): Bold 15/22 → Bold 16/24 (styl operatora; cofa wcześniejsze 15 px).
+- Podtytuł powitania: „Ministerstwo Cyfryzacji” Bold, reszta Regular 16/24 - jak u operatora.
+- Ramki „Statystyki” `9509:319`, `9509:469`: padding górny 32 → 24, odstęp 26 → 24.
+- Ramki `9509:292`, `9509:375`: SPACE_BETWEEN → wyrównanie do góry (stałe odstępy).
+- Lista raportów: odstępy 20 → 16 (poziomo i pionowo), kafelki równej szerokości.
+Świadomie zostaje: daty na osi 12/16 (brak odpowiednika u operatora), szary `#495057` dla procentów (tekst drugorzędny).
+Pozostałe ramki MC (`9472:202`, `9509:599`, `9464:166`) - bez tych poprawek.
+
 ## Otwarte pytania (TODO)
 
 1. Nawigacja w nagłówku skopiowana od operatora („Dla Operatora” itd.) - jakie menu ma rola MC?
