@@ -239,6 +239,7 @@ fpath = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content'
 zone = (cv2.resize(np.asarray(Image.open(fpath).convert('L')), (w, h), interpolation=cv2.INTER_NEAREST) > 127) & land if fpath and os.path.exists(fpath) else np.zeros((h, w), bool)
 ct = np.where(zone, 0.75 + 0.15 * land_t, land_t)
 cfar = far & ~zone
+trees |= zone & land & ~built & ~vz & ~corridor & ~ndi.binary_dilation(paved, iterations=2)   # w masce lasu: las wszędzie (też jasne polany na zboczach)
 grow = 1.0 + 3.2 * ct ** 1.4                    # korony bliżej widza większe: przy dolnej krawędzi ok. 4x
 sig = (2.0 + 6.0 * ct) * grow
 Lw = np.zeros_like(Ls)
@@ -298,7 +299,8 @@ cu |= np.isin(lab_, 1 + np.where(hs_ < 300)[0])                     # bez drobny
 cu |= ndi.binary_closing(cu, iterations=5) & front & trees_d & ~built_d   # z przodu prawie bez prześwitów
 clab = np.where(cu & (clab == 0), ndi.grey_dilation(clab, size=11), clab)
 clab = np.where(cu, ndi.grey_dilation(clab, size=3) * (clab == 0) + clab, 0)
-ew = np.where(ct > 0.84, 4, np.where(ct > 0.35, 3, 2))               # grubszy obrys bliżej widza, w lesie z tyłu odrobinę cieńszy
+ew = np.where(zone, np.where(land_t > 0.72, 4, np.where(land_t > 0.40, 3, 2)),   # w lesie z maski: przód 4, środek 3, tył 2
+              np.where(ct > 0.6, 4, np.where(ct > 0.35, 3, 2)))
 outer = np.zeros((h, w), bool)
 for it in (2, 3, 4):
     outer |= (ew == it) & cu & ~ndi.binary_erosion(cu, iterations=it)
@@ -307,8 +309,9 @@ bnd_ = ndi.binary_dilation(bnd_, iterations=1, mask=(ct > 0.45) & cu) | bnd_
 brk = ndi.gaussian_filter(np.random.RandomState(5).randn(h, w), 2.5) > (0.25 - 0.45 * ct)   # przerwy: kępy się zlewają (w dali bardziej)
 inner = bnd_ & brk
 ink[cu] = cshade[cu]
-ink = np.maximum(ink, outer * 0.95)
-ink = np.maximum(ink, inner * 0.75)
+ow = np.where(zone & (land_t <= 0.72), np.where(land_t > 0.40, 0.82, 0.72), 0.95)   # środek i tył odrobinę jaśniej
+ink = np.maximum(ink, outer * ow)
+ink = np.maximum(ink, inner * 0.75 * ow / 0.95)
 
 # strefa zabudowy: zdjęcie dzielone na płaszczyzny (felzenszwalb) - ściana, połać dachu, uliczka, ogródek - każda
 # płaszczyzna płaskim tonem kreskowania, granice o wyraźnym kontraście obrysowane. Tak domy i drogi mają kształty ze zdjęcia.

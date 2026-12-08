@@ -16,6 +16,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Korony większe (przy dolnej krawędzi ok. 4x), na pierwszym planie (dolne ~60% lądu) prześwity między drzewami domknięte.
 - Las zaznaczony przez Piotra na czerwono (maska `content/mapy/masks/herd2-forest.png`, lewy i prawy masyw): korony w stylu
   pierwszego planu w całym obszarze - z tyłu tylko odrobinę mniejsze (ok. 3/4) i odrobinę cieńszą kreską, bez prześwitów.
+  W masce las wszędzie (też jasne polany w lewym górnym rogu); obrys koron: przód 4 px, środek wysokości 3 px, tył 2 px (@2x), środek i tył jaśniej.
 - Domy w oddali (9): miejsca odczytane ze zrzutu (`FAR_HOUSES`), w ich okienkach te same płaszczyzny ze zdjęcia, tło dali bez zmian.
 - Wiadukt: droga NAD torami - pomost z krawędziami i ścianą czołową rysowany na końcu, tory pod spodem (preset herd2).
 - Korony: im bliżej, tym większe - przy dolnej krawędzi ok. 3x (wygładzanie i odstęp wierzchołków rosną z odległością).
