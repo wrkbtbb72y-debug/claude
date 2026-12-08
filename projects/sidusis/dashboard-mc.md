@@ -76,6 +76,7 @@ Opis „Niedopełnienie obowiązków” zatwierdzony (2026-12-08): „Podmioty b
 Nagłówek listy kategorii „Czego dotyczy weryfikacja” → **„Powody weryfikacji”** (2026-12-08, wszystkie ramki MC i plansze).
 Lista powodów (wszystkie ramki MC i plansze, 2026-12-08): zamiast „liczba · %” dwie kolumny jak w legendach statusów - liczba
 Lato Bold 14 `#052C65`, % Regular 14 `#495057` wyrównany do prawej (szer. 36, odstęp 8); wiersze bez pasków: padding 8/8.
+Śródtytuły w kartach (np. „Poprawność danych w Internet.gov.pl”, „Powody weryfikacji” pod tytułem karty): Lato Bold **15/22** (było 14/20), 2026-12-08.
 
 ## Zmiany wg uwag Ani (2026-12-08)
 
