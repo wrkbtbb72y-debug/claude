@@ -14,7 +14,7 @@ W odróżnieniu od map-engrave.py kształty bierze wprost ze zdjęcia:
     połać, ogródek - każda płaskim tonem kreskowania, bryły domów z mocnym obrysem,
   - uliczki z presetu (ROADS, odczytane ze zrzutu): czysty pas z dwiema krawędziami, zasłaniany przez korony,
   - fasady zawsze białe; domy w oddali w okienkach z listy FAR_HOUSES; wiadukt drogowy nad torami z presetu;
-    korony bliżej widza większe (dół ok. 3x), nieregularne i zlewające się w kępy. (Znaki domów zamiast płaszczyzn - odrzucone, 2026-12-08.)
+    korony bliżej widza większe (dół ok. 4x, z przodu bez prześwitów), nieregularne i zlewające się w kępy. (Znaki domów zamiast płaszczyzn - odrzucone, 2026-12-08.)
 Paleta strony: papier #F4F4F3, tusz Night #1B1B1B (rozjaśniony).
 
 Użycie: python3 -I map-engrave-v2.py <zrzut> <wynik.png|jpg> [prostokąty do wymazania "x0,y0,x1,y1;..."] [skala wyjścia=1]
@@ -231,14 +231,14 @@ ink[corridor] = hatch(52, 4.0, 0.6)[corridor] * 0.35   # tłuczeń: jasne kresko
 ink = np.maximum(ink, railink * 1.0)
 
 # --- korony drzew (watershed) ---
-grow = 1.0 + 2.2 * land_t ** 1.6                    # korony bliżej widza większe: przy dolnej krawędzi ok. 3x
+grow = 1.0 + 3.2 * land_t ** 1.4                    # korony bliżej widza większe: przy dolnej krawędzi ok. 4x
 sig = (2.0 + 6.0 * land_t) * grow
 Lw = np.zeros_like(Ls)
 qs = np.round(sig / 1.5) * 1.5
 for q in np.unique(qs):
     band = qs == q
     Lw[band] = ndi.gaussian_filter(Ls, max(q, 1.5))[band]
-md = (np.round(np.clip(sig * 1.7, 4, 48) / 3) * 3).astype(int)
+md = (np.round(np.clip(sig * 1.7, 4, 64) / 3) * 3).astype(int)
 peaks = np.zeros((h, w), bool)
 for m in np.unique(md):
     band = md == m
@@ -252,6 +252,8 @@ area = ndi.sum(ones, crowns, ids)
 cy, cx = np.array(ndi.center_of_mass(ones, crowns, ids)).T
 mdark = ndi.mean(dark, crowns, ids)
 trees_d = ndi.binary_dilation(trees, iterations=3)
+front = land_t > 0.40                                # pierwszy plan: korony domykają prześwity
+trees_d |= front & ndi.binary_dilation(trees, iterations=12) & ~ndi.binary_dilation(railvis, iterations=2)
 built_d = ndi.binary_dilation((built & ~corridor & ~vz) | (vz & hcol & (rm < 0.3)), iterations=2)
 # korony nieregularne (obrys z losowych harmonicznych + drobne „kłaczki” liści) i zlewające się: wspólny obrys całej kępy,
 # granice między koronami tylko przerywane i tylko po stronie cienia - jak kępy listowia na rycinie
@@ -259,7 +261,7 @@ rs = np.random.RandomState(7)
 clab = np.zeros((h, w), np.int32); cshade = np.zeros((h, w), np.float32)
 for i in np.argsort(cy):
     if area[i] < 12 or not np.isfinite(cy[i]): continue
-    rad = np.sqrt(area[i] / np.pi) * 1.18
+    rad = np.sqrt(area[i] / np.pi) * (1.18 + 0.45 * land_t[int(cy[i]), int(cx[i])])
     px, py = cx[i], cy[i]
     R = int(rad * 1.6) + 3
     y0, y1 = max(0, int(py) - R), min(h, int(py) + R); x0, x1 = max(0, int(px) - R), min(w, int(px) + R)
@@ -285,6 +287,8 @@ cu = (ndi.gaussian_filter((clab > 0).astype(np.float32), 1.0) > 0.5) & (trees_d 
 holes = ndi.binary_fill_holes(cu) & ~cu
 lab_, n_ = ndi.label(holes); hs_ = ndi.sum(holes, lab_, range(1, n_ + 1))
 cu |= np.isin(lab_, 1 + np.where(hs_ < 300)[0])                     # bez drobnych dziurek w koronach
+cu |= ndi.binary_closing(cu, iterations=5) & front & trees_d & ~built_d   # z przodu prawie bez prześwitów
+clab = np.where(cu & (clab == 0), ndi.grey_dilation(clab, size=11), clab)
 clab = np.where(cu, ndi.grey_dilation(clab, size=3) * (clab == 0) + clab, 0)
 ew = np.where(land_t > 0.6, 4, np.where(land_t > 0.35, 3, 2))       # grubszy obrys bliżej widza
 outer = np.zeros((h, w), bool)
