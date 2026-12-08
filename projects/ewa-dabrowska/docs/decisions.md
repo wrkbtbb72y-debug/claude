@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-08 · Rycina Herd v2 - pełny kadr, wierna zdjęciu (nowy skrypt) - 🟡 (czeka na ocenę Piotra, nie wstawiona do Framera)
+- Uwaga Piotra do pierwszej wersji: nie odwzorowuje kształtów i topografii, ucina widok. Ma mieć wymiary zrzutu, bez przycinania,
+  z niebem, horyzontem, wzgórzami, polami, domami, mniejszymi drogami i czytelną linią kolejową częściowo zasłoniętą drzewami.
+- Nowy skrypt `tools/map-engrave-v2.py`: korony drzew w miejscu i wielkości prawdziwych koron (watershed), domy i drogi z masek
+  koloru, pola pasami, niebo kreskami + linia horyzontu, tory rysowane z linii prowadzącej odczytanej ze zrzutu, pod koronami.
+- Pliki: `content/mapy/location-herd-v2-full-map-mono.png` (1500 × 972) i `@2x` (3000 × 1944). We Framerze nadal pierwsza wersja.
+
 ### 2026-12-08 · Locations: placeholder Pełzaczy = drugie ujęcie miejsca Herd, bez znacznika - ✅
 - Prośba Piotra: nowa rycina z jego zrzutu 3D Google Maps (to samo miejsce co Herd, Pont de la Mort, inne ujęcie) w stylu
   „map image (zoomed)”, na razie bez znaczników. Podmieniona na warstwie `rmK4CRaPb` (Pełzacze), punkt 50% / 45%.
