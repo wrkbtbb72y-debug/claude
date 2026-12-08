@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-08 · Rycina Herd v2 (pełny kadr) - poprawki Piotra (4 obszary + korony, fasady) - 🟡 (czeka na ocenę, nie we Framerze)
+- Trawniki wokół domów: żółtozielona, jasna zieleń przy zabudowie = trawa (korony w zrzucie są niebieskozielone, ciemniejsze).
+- Domy: każdy wykryty dom (miejsce, wielkość, kierunek ze zdjęcia, zlepione rozdzielone watershedem) rysowany znakiem domu -
+  biała ściana frontowa z oknami + dach dwuspadowy kreskowany (dachówka / łupek), gruby obrys. Fasady zawsze białe.
+  Bez znaków przy głównej drodze, torach i poniżej y = 480 (rondo z instalacją, nasyp).
+- Domy w oddali (9) odczytane ze zrzutu ręcznie (`FAR_HOUSES`) - za małe i za szare na wykrycie kolorem.
+- Wiadukt: droga NAD torami - pomost z krawędziami i ścianą czołową rysowany na końcu, tory pod spodem (preset herd2).
+- Korony: im bliżej, tym większe - przy dolnej krawędzi ok. 3x (wygładzanie i odstęp wierzchołków rosną z odległością).
+
 ### 2026-12-08 · Rycina Herd v2 (pełny kadr) - domy z uliczkami czytelne - 🟡 (czeka na ocenę Piotra, nie wstawiona do Framera)
 - Piotr przysłał bliższy zrzut - to **wycinek tego samego zdjęcia** (nie nowy widok), pokazujący, gdzie mają być widać domy
   razem z drogami przy nich. Wycinek = oryginał od (171, 1) w skali 0,642 (dopasowanie wzorcem).
