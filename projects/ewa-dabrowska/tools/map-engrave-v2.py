@@ -12,7 +12,9 @@ W odróżnieniu od map-engrave.py kształty bierze wprost ze zdjęcia:
   - kontury dalekich wzgórz: DoG w dużej skali, mocniejszy ku horyzontowi,
   - strefa zabudowy (domy + ogródki, od Herd v3): bez stempli koron; zdjęcie dzielone na płaszczyzny (felzenszwalb) - ściana,
     połać, ogródek - każda płaskim tonem kreskowania, bryły domów z mocnym obrysem,
-  - uliczki z presetu (ROADS, odczytane ze zrzutu): czysty pas z dwiema krawędziami, zasłaniany przez korony.
+  - uliczki z presetu (ROADS, odczytane ze zrzutu): czysty pas z dwiema krawędziami, zasłaniany przez korony,
+  - domy: znak domu (ściana frontowa + dach dwuspadowy) w miejscu, wielkości i kierunku każdego domu ze zdjęcia;
+    domy w oddali z listy FAR_HOUSES; wiadukt drogowy nad torami z presetu; korony bliżej widza większe (dół ok. 3x).
 Paleta strony: papier #F4F4F3, tusz Night #1B1B1B (rozjaśniony).
 
 Użycie: python3 -I map-engrave-v2.py <zrzut> <wynik.png|jpg> [prostokąty do wymazania "x0,y0,x1,y1;..."] [skala wyjścia=1]
@@ -31,12 +33,14 @@ from scipy import ndimage as ndi
 from skimage import color, segmentation, feature
 
 # linie kolejowe (środek korytarza, piksele zrzutu); odcinki pod lasem też - zasłonią je korony
-# preset = 5. argument: (linie, mnożnik szerokości torów, zakres y wiaduktu albo None)
+# preset = 5. argument: (linie, mnożnik szerokości torów, wiadukt drogowy nad torami (oś, szerokość, ściana czołowa) albo None,
+#                       uliczki)
 PRESETS = {'herd2': ([
     [(815, 980), (871, 900), (940, 800), (975, 750), (1015, 690), (1056, 630), (1110, 590), (1200, 530),
      (1290, 470), (1350, 430), (1375, 410), (1398, 382), (1415, 355), (1428, 330), (1435, 300), (1432, 275),
      (1420, 250), (1402, 225), (1380, 205), (1340, 188)],
-], 1.0, (635, 700),
+], 1.0, ([(875, 640), (910, 647), (960, 653), (1010, 661), (1036, 666)], 24,
+                    [(950, 667), (1011, 676), (1009, 692), (952, 685)]),
               # uliczki przy domach (te same co w herd3, przeliczone: herd3 = wycinek herd2 od (171, 1) w skali 1 / 0,642)
               [
                ([(815, 332), (852, 330), (884, 334), (916, 341), (961, 350), (1006, 353), (1057, 357), (1102, 364), (1137, 370)], 7.1),
@@ -59,6 +63,11 @@ PRESETS = {'herd2': ([
                ([(660, 312), (672, 345), (683, 378), (693, 415), (695, 440), (660, 480), (600, 520), (540, 555), (480, 590), (415, 622)], 15)]),
 }
 RAIL, RAIL_W, BRIDGE_Y, ROADS = PRESETS[sys.argv[5] if len(sys.argv) > 5 else 'herd2']
+# domy w oddali - za małe i za szare, żeby je wykryć kolorem; odczytane ze zrzutu: (x, y, szerokość, dach p / g)
+FAR_HOUSES = {'herd2': [(368, 115, 24, 'g'), (387, 120, 14, 'g'), (415, 126, 24, 'g'), (485, 125, 10, 'p'), (530, 126, 15, 'g'),
+                        (565, 133, 30, 'g'), (588, 133, 14, 'p'), (608, 131, 18, 'p'), (637, 128, 21, 'g')]}.get(
+    sys.argv[5] if len(sys.argv) > 5 else 'herd2', [])
+HOUSE_MAX_Y = {'herd2': 480}.get(sys.argv[5] if len(sys.argv) > 5 else 'herd2', 10 ** 6)   # niżej w kadrze nie ma domów (rondo z instalacją, nasyp torów)
 
 src = np.asarray(Image.open(sys.argv[1]).convert('RGB')).astype(np.float32)
 H0, W0, _ = src.shape
@@ -106,6 +115,24 @@ def clean(m, o=1, c=1, minsz=0):
         m = np.isin(lab_, 1 + np.where(sz >= minsz)[0])
     return m
 
+def catmull(pts, n=12):
+    P = np.array(pts, np.float32) * S
+    P = np.vstack([P[0], P, P[-1]]); out = []
+    for i in range(1, len(P) - 2):
+        p0, p1, p2, p3 = P[i - 1], P[i], P[i + 1], P[i + 2]
+        for t in np.linspace(0, 1, n, endpoint=False):
+            out.append(0.5 * ((2 * p1) + (-p0 + p2) * t + (2 * p0 - 5 * p1 + 4 * p2 - p3) * t * t + (-p0 + 3 * p1 - 3 * p2 + p3) * t ** 3))
+    out.append(P[-2]); return np.array(out)
+rm = np.zeros((h, w), np.float32); re = np.zeros((h, w), np.float32)
+if ROADS:
+    rmask = np.zeros((h * 2, w * 2), np.uint8); redge = np.zeros((h * 2, w * 2), np.uint8)
+    for line, wd in ROADS:
+        C = catmull(line) * 2
+        cv2.polylines(redge, [np.round(C).astype(np.int32)], False, 255, thickness=int(wd * S * 2 + 5), lineType=cv2.LINE_AA)
+        cv2.polylines(rmask, [np.round(C).astype(np.int32)], False, 255, thickness=int(wd * S * 2 - 3), lineType=cv2.LINE_AA)
+    rm = cv2.resize(rmask, (w, h), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
+    re = cv2.resize(redge, (w, h), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
+
 # --- klasy terenu ---
 paved = land & (sat < 0.20) & (Ls > 0.74)                           # ściany domów, jasne drogi
 paved |= land & (sat < 0.12) & (Ls > 0.55)                          # szare drogi, chodniki
@@ -122,25 +149,43 @@ built = paved | slate | redroof
 veg = land & ~built
 smooth = tex < 0.024
 far = land_t < 0.10                                                  # dal przy horyzoncie: pola vs las po samej jasności
-lawn = (hue > 0.12) & (hue < 0.50) & (sat > 0.38)                   # trawa: żywa, nasycona zieleń; las w zrzucie 3D jest szarozielony (sat < 0.33)
+lawn = (hue > 0.12) & (hue < 0.50) & (sat > 0.38) & (Ls > 0.45)    # trawa: żywa, nasycona zieleń
 field = clean(veg & ((smooth & (Ls > 0.40) & lawn) | ((tex < 0.04) & (Ls > 0.52) & lawn) | (far & (Ls > 0.47))), 2, 3, 300)   # trawa, ogródki, łąki, pola
 village = ndi.binary_dilation(slate | redroof, iterations=30)       # ogródki: jasna, żywa zieleń przy domach to trawa, nie las
 field |= clean(veg & village & smooth & (Ls > 0.50) & (hue > 0.12) & (hue < 0.50) & (sat > 0.25), 2, 2, 200)
+# trawniki wokół domów: żółtozielone i jasne (korony w zrzucie 3D są niebieskozielone i ciemniejsze) - tylko blisko zabudowy,
+# bo w lesie oświetlone korony mają podobny kolor
+yard = ndi.binary_dilation(clean(slate | redroof, 0, 0, 250), iterations=80)
+field |= clean(veg & yard & (hue > 0.12) & (hue < 0.37) & (Ls > 0.44), 2, 3, 300)
 trees = clean(veg & ~field, 2, 2, 60)
 # strefa zabudowy: domy + ogródki + uliczki między nimi. Tu rycina idzie wprost za tonem zdjęcia (kształty domów i dróg),
 # korony tylko dla wyraźnych, ciemnych drzew - reszta zieleni to ogródki
 bld = clean(built & ~far, 1, 0, 60)
 vz = ndi.binary_closing(ndi.binary_dilation(bld, iterations=14), iterations=16)
 vz = clean(ndi.binary_fill_holes(vz) & land & ~far, 0, 0, 6000)
-vz_tree = clean(vz & trees & (dark > 0.68) & (tex > 0.03), 3, 2, 900)
-trees &= ~vz | vz_tree
-garden = vz & veg & ~trees
+green = (hue > 0.12) & (hue < 0.5) & (sat > 0.15)
+hcol = (((hue > 0.88) | (hue < 0.08)) & (sat > 0.12) & (Ls > 0.45)) | ((Ls > 0.62) & (sat < 0.25)) \
+     | ((hue > 0.62) & (hue < 0.88) & (sat > 0.06) & (sat < 0.38) & (Ls > 0.40) & (Ls < 0.72))   # dachówka, biel ścian, łupek
+vz_tree = clean(vz & veg & (Ls < 0.42) & ~((Ls > 0.62) & (sat < 0.25)), 2, 2, 150)          # ciemna zieleń przy domach = drzewa (korony)
+trees = (trees & ~vz) | vz_tree
+garden = vz & ~vz_tree & ~hcol & ~clean(paved & ~far, 0, 0, 4000)                                      # jasna zieleń przy domach = trawniki, ogródki
 
 def hatch(angle, period, halfw):
     t = np.deg2rad(angle)
     d = xx * np.cos(t) + yy * np.sin(t)
     m = np.abs(((d / period) % 1) - 0.5) * period
     return np.clip(halfw - m + 0.5, 0, 1)
+
+def smooth_mask(m, sg=1.2):
+    return ndi.gaussian_filter(m.astype(np.float32), sg) > 0.5
+def outline(m, eps, k, thick=2):
+    cnts, _ = cv2.findContours(m.astype(np.uint8), cv2.RETR_LIST, cv2.CHAIN_APPROX_NONE)
+    tmp = np.zeros((h * 2, w * 2), np.uint8)
+    for c in cnts:
+        if cv2.contourArea(c) < 25: continue
+        a = cv2.approxPolyDP(c, eps, True)
+        cv2.polylines(tmp, [a * 2], True, 255, thickness=thick * 2, lineType=cv2.LINE_AA)
+    return cv2.resize(tmp, (w, h), interpolation=cv2.INTER_AREA).astype(np.float32) / 255 * k
 
 per = 4.0 + 4.5 * land_t                     # kreskowanie gęstsze ku horyzontowi
 ink = np.zeros((h, w), np.float32)
@@ -153,14 +198,6 @@ ink = np.maximum(ink, np.maximum(t1 * 0.7, t2 * 0.6) * trees)
 ink = np.maximum(ink, hatch(8, per * 1.3, 0.25 + dark * 0.8) * field * 0.5)
 ink = np.maximum(ink, segmentation.find_boundaries(field, mode='inner') * 0.55)
 # linia kolejowa: korytarz (tłuczeń), dwa tory, podkłady - pod koronami drzew
-def catmull(pts, n=12):
-    P = np.array(pts, np.float32) * S
-    P = np.vstack([P[0], P, P[-1]]); out = []
-    for i in range(1, len(P) - 2):
-        p0, p1, p2, p3 = P[i - 1], P[i], P[i + 1], P[i + 2]
-        for t in np.linspace(0, 1, n, endpoint=False):
-            out.append(0.5 * ((2 * p1) + (-p0 + p2) * t + (2 * p0 - 5 * p1 + 4 * p2 - p3) * t * t + (-p0 + 3 * p1 - 3 * p2 + p3) * t ** 3))
-    out.append(P[-2]); return np.array(out)
 railink = np.zeros((h, w), np.float32); corridor = np.zeros((h, w), np.uint8)
 for line in RAIL:
     C = catmull(line)
@@ -189,18 +226,18 @@ for line in RAIL:
 corridor = corridor.astype(bool) & land
 railvis = clean(corridor & ((hue > 0.6) | (hue < 0.12) | (sat < 0.12)), 1, 2, 80)   # odsłonięty tłuczeń / cień na torach - tu bez koron
 trees &= ~railvis
-bridge = (corridor & paved & (yy > BRIDGE_Y[0] * S) & (yy < BRIDGE_Y[1] * S)) if BRIDGE_Y else np.zeros((h, w), bool)   # wiadukt nad torami
-railink *= ~ndi.binary_dilation(bridge, iterations=2)
 ink[corridor] = hatch(52, 4.0, 0.6)[corridor] * 0.35   # tłuczeń: jasne kreskowanie
 ink = np.maximum(ink, railink * 1.0)
 
 # --- korony drzew (watershed) ---
-sig = 2.0 + 6.0 * land_t
+grow = 1.0 + 2.2 * land_t ** 1.6                    # korony bliżej widza większe: przy dolnej krawędzi ok. 3x
+sig = (2.0 + 6.0 * land_t) * grow
 Lw = np.zeros_like(Ls)
-for s_lo, s_hi in [(0, 3.0), (3.0, 4.5), (4.5, 6.2), (6.2, 9)]:
-    band = (sig >= s_lo) & (sig < s_hi)
-    Lw[band] = ndi.gaussian_filter(Ls, (s_lo + s_hi) / 2)[band]
-md = np.clip(sig * 1.7, 4, 14).astype(int)
+qs = np.round(sig / 1.5) * 1.5
+for q in np.unique(qs):
+    band = qs == q
+    Lw[band] = ndi.gaussian_filter(Ls, max(q, 1.5))[band]
+md = (np.round(np.clip(sig * 1.7, 4, 48) / 3) * 3).astype(int)
 peaks = np.zeros((h, w), bool)
 for m in np.unique(md):
     band = md == m
@@ -214,7 +251,7 @@ area = ndi.sum(ones, crowns, ids)
 cy, cx = np.array(ndi.center_of_mass(ones, crowns, ids)).T
 mdark = ndi.mean(dark, crowns, ids)
 trees_d = ndi.binary_dilation(trees, iterations=3)
-built_d = ndi.binary_dilation(built & ~corridor, iterations=1)
+built_d = ndi.binary_dilation((built & ~corridor & ~vz) | (vz & hcol & (rm < 0.3)), iterations=2)
 rs = np.random.RandomState(7)
 for i in np.argsort(cy):
     if area[i] < 12 or not np.isfinite(cy[i]): continue
@@ -228,91 +265,143 @@ for i in np.argsort(cy):
         a_ = rs.uniform(0, 2 * np.pi); d = rad * 0.4 if k else 0
         m |= ((lx - (px + np.cos(a_) * d)) ** 2 + ((ly - (py + np.sin(a_) * d * 0.8)) / 0.9) ** 2) < (rad * (0.72 if k else 0.85)) ** 2
     m &= trees_d[y0:y1, x0:x1] & ~built_d[y0:y1, x0:x1]
+    m = ndi.binary_fill_holes(m)                       # bez dziur po żółtych koronach (kolorem jak trawa)
     if not m.any(): continue
-    edge_ = m & ~ndi.binary_erosion(m, iterations=2 if rad > 10 else 1)
+    edge_ = m & ~ndi.binary_erosion(m, iterations=3 if rad > 28 else 2 if rad > 10 else 1)
     lit = (lx - px) / rad * 0.45 + (ly - py) / rad * 0.9
     thr = 0.75 - 1.3 * mdark[i]                       # ciemniejsza korona -> większa część w cieniu
     dd = (lx - ly) * 0.7071
-    pp = 3.2 + 1.8 * land_t[int(py), int(px)]
+    pp = 3.2 + 1.8 * land_t[int(py), int(px)] + min(rad / 12, 2.5)
     hl = (np.abs(((dd / pp) % 1) - 0.5) * pp) < 0.75
     local = np.zeros(ly.shape, np.float32)
     local[m & (lit > thr) & hl] = 0.7
     local[edge_] = 0.95
     sub = ink[y0:y1, x0:x1]; sub[m] = local[m]
 
-# strefa zabudowy: zdjęcie dzielone na płaszczyzny (felzenszwalb) - ściana, połać dachu, uliczka, ogródek - każda
-# płaszczyzna płaskim tonem kreskowania, granice o wyraźnym kontraście obrysowane. Tak domy i drogi mają kształty ze zdjęcia.
-vzz = vz & ~corridor
-ys_, xs_ = np.where(vzz)
+# strefa zabudowy: domy = wszystko niezielone poza drogami; ściany białe, dachy kreskowane, gruby obrys bryły.
+# Trawniki prawie puste (rzadka pozioma kreska tylko w cieniu), drzewa = korony (wyżej).
+mainroad = clean(paved & ~far, 0, 0, 4000)                          # duże ciągłe jasne płaty = główna droga, rondo
+okv = vz & land & ~corridor & ~vz_tree & (rm < 0.3) & ~mainroad
+pinkp = clean(okv & ((hue > 0.88) | (hue < 0.08)) & (sat > 0.12) & (Ls > 0.45), 1, 1, 40)        # połać w słońcu (dachówka)
+greyp = clean(okv & (hue > 0.60) & (hue < 0.88) & (sat > 0.06) & (sat < 0.38) & (Ls > 0.40) & (Ls < 0.72) & ~pinkp, 1, 1, 40)  # połać w cieniu / łupek
+wallp = clean(okv & (Ls > 0.62) & (sat < 0.25) & ~pinkp & ~greyp, 1, 1, 30)                        # ściany
+# Każdy dom: płat dachówki / łupku / ściany -> rozdzielenie zlepionych domów (watershed po odległości) -> prostokąt
+# (miejsce, wielkość, kierunek ze zdjęcia) -> znak domu: biała ściana frontowa z oknami + dach dwuspadowy, gruby obrys.
+hb = clean(pinkp | greyp | wallp, 0, 2, 0)
+hb = ndi.binary_fill_holes(hb)
+dist = ndi.distance_transform_edt(hb)
+pk = feature.peak_local_max(dist, min_distance=9, threshold_abs=3.5, labels=ndi.label(hb)[0], exclude_border=False)
+mk = np.zeros((h, w), np.int32); mk[pk[:, 0], pk[:, 1]] = np.arange(1, len(pk) + 1)
+hseg = segmentation.watershed(-dist, mk, mask=hb)
+wallH = np.zeros((h, w), np.uint8); roofP = np.zeros((h, w), np.uint8); roofG = np.zeros((h, w), np.uint8)
+edges4 = np.zeros((h * 2, w * 2), np.uint8); win4 = np.zeros((h * 2, w * 2), np.uint8)
+def house_glyph(cx_, cy_, rw, rh, ang, pink, avoid=True, win=True):
+    """znak domu: ściana frontowa (dolne 42%) + dach dwuspadowy, w miejscu, wielkości i kierunku domu ze zdjęcia"""
+    t = np.deg2rad(ang); ux = np.array([np.cos(t), np.sin(t)]); uy = np.array([-np.sin(t), np.cos(t)])
+    c0 = np.array([cx_, cy_]); hw, hh = rw / 2, rh / 2
+    yw = hh - rh * 0.42
+    P = lambda x, y: c0 + ux * x + uy * y
+    wall = np.array([P(-hw, yw), P(hw, yw), P(hw, hh), P(-hw, hh)])
+    inset = rw * 0.12
+    roof = np.array([P(-hw - rw * 0.03, yw), P(-hw + inset, -hh), P(hw - inset, -hh), P(hw + rw * 0.03, yw)])
+    fp = np.zeros((h, w), np.uint8)
+    fp = cv2.fillPoly(fp, [np.round(np.array([wall[0], roof[1], roof[2], wall[1], wall[2], wall[3]])).astype(np.int32)], 1).astype(bool)
+    if avoid and (taken[fp] > 0).mean() > 0.35: return
+    taken[fp] = 1
+    cv2.fillPoly(wallH, [np.round(wall).astype(np.int32)], 1)
+    cv2.fillPoly(roofP if pink else roofG, [np.round(roof).astype(np.int32)], 1)
+    for poly in (wall, roof):
+        cv2.polylines(edges4, [np.round(poly * 2).astype(np.int32)], True, 255, thickness=5 if rw > 30 else 3, lineType=cv2.LINE_AA)
+    if not win: return
+    nwin = 2 if rw < 40 else 3
+    for i_ in range(nwin):
+        wx = -hw + rw * (i_ + 0.5) / nwin; wy = (yw + hh) / 2
+        q = np.array([P(wx - rw * 0.05, wy - rh * 0.07), P(wx + rw * 0.05, wy - rh * 0.07), P(wx + rw * 0.05, wy + rh * 0.07), P(wx - rw * 0.05, wy + rh * 0.07)])
+        cv2.fillPoly(win4, [np.round(q * 2).astype(np.int32)], 255, lineType=cv2.LINE_AA)
+near_main = ndi.binary_dilation(mainroad, iterations=24) | ndi.binary_dilation(corridor, iterations=40)
+if BRIDGE_Y:
+    bb = np.zeros((h, w), np.uint8)
+    cv2.polylines(bb, [np.round(np.array(BRIDGE_Y[0]) * S).astype(np.int32)], False, 1, thickness=int(BRIDGE_Y[1] * S * 6))
+    near_main |= bb.astype(bool)
+objs = ndi.find_objects(hseg)
+areas = ndi.sum(np.ones((h, w)), hseg, np.arange(1, len(objs) + 1))
+taken = np.zeros((h, w), np.uint8)
+for k_ in np.argsort(-areas) + 1:                      # od największych; znak nie wchodzi na już narysowany dom
+    sl_ = objs[k_ - 1]
+    if sl_ is None: continue
+    sub = hseg[sl_] == k_
+    ar = sub.sum()
+    if ar < 300 or ar > 9000: continue
+    ys2, xs2 = np.nonzero(sub); ys2 = ys2 + sl_[0].start; xs2 = xs2 + sl_[1].start
+    if near_main[ys2, xs2].mean() > 0.4 or ys2.mean() > HOUSE_MAX_Y * S: continue        # barierki, krawężniki przy głównej drodze i wiadukcie - to nie domy
+    (cx_, cy_), (rw, rh), ang = cv2.minAreaRect(np.stack([xs2, ys2], 1).astype(np.float32))
+    if rw < rh: rw, rh, ang = rh, rw, ang + 90
+    ang = ((ang + 90) % 180) - 90
+    ang = float(np.clip(ang, -35, 35))
+    rw = max(rw, 14); rh = float(np.clip(rh, rw * 0.55, rw * 1.1))
+    pinkness = pinkp[ys2, xs2].mean(); greyness = greyp[ys2, xs2].mean()
+    house_glyph(cx_, cy_, rw, rh, ang, pinkness >= greyness, avoid=True)
+for fx, fy, fw_, fr_ in FAR_HOUSES:                      # domy w oddali
+    house_glyph(fx * S, fy * S, fw_ * S, fw_ * S * 0.8, 0.0, fr_ == 'p', avoid=False, win=False)
+wallH, roofP, roofG = wallH.astype(bool), roofP.astype(bool), roofG.astype(bool)
+roofP &= ~wallH; roofG &= ~wallH
+house = wallH | roofP | roofG
+hedge = cv2.resize(edges4, (w, h), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
+hwin = cv2.resize(win4, (w, h), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
+gdark = np.clip((0.50 - Ls) / 0.2, 0, 1)
+ink[garden] = (hatch(8, 6.0, gdark * 1.0) * 0.4)[garden]
+ink[ndi.binary_dilation(house, iterations=1)] = 0
+ink = np.maximum(ink, hatch(60, 3.0, 0.7) * roofP * 0.65)              # dachówka w słońcu
+ink = np.maximum(ink, hatch(-60, 2.8, 1.1) * roofG * 0.8)              # połać w cieniu / łupek
+ink = np.maximum(ink, np.maximum(hedge, hwin * 0.7))
+mr = smooth_mask(mainroad & ~corridor, 2.0)               # główna droga i rondo: czysty pas z krawędzią
+ink[mr] = np.minimum(ink[mr], 0.0)
+ink = np.maximum(ink, hatch(-20, 8.0, 0.5) * mr * 0.2)
+ink = np.maximum(ink, outline(mr, 1.5, 0.9))
+house_d = ndi.binary_dilation(house, iterations=1)
+glyph_ink = ink.copy()                                   # znaki domów odświeżone na końcu (bez kresek tła na ścianach)
 hmask = np.zeros((h, w), bool)
-if len(ys_):
-    by0, by1, bx0, bx1 = ys_.min(), ys_.max() + 1, xs_.min(), xs_.max() + 1
-    seg = np.zeros((h, w), np.int32)
-    seg[by0:by1, bx0:bx1] = segmentation.felzenszwalb(sm[by0:by1, bx0:bx1], scale=60, sigma=0.7, min_size=30) + 1
-    seg[~vzz] = 0
-    sid = np.arange(seg.max() + 1)
-    mL = ndi.mean(Ls, seg, sid); mS = ndi.mean(sat, seg, sid); mH = ndi.median(hue, seg, sid)
-    mL_, mS_, mH_ = mL[seg], mS[seg], mH[seg]
-    isveg = (mH_ > 0.13) & (mH_ < 0.5) & (mS_ > 0.17) & ~built
-    isveg &= ~vz_tree
-    tone = np.clip((0.70 - mL_) / 0.40, 0, 1)                     # 0 = biel (ściany w słońcu, jasne drogi), 1 = cień
-    pink = ((mH_ > 0.9) | (mH_ < 0.08)) & (mS_ > 0.2) & ~isveg     # połacie w słońcu (różowe dachówki)
-    tone = np.where(pink, np.clip(tone, 0.35, 0.6), tone)
-    pv_ = 4.0 + 1.5 * land_t
-    roofl = hatch(60, pv_ * 0.85, tone * 1.6) * 0.75               # połacie, drogi w cieniu: kreska 60°
-    deep = hatch(-30, pv_ * 0.85, np.clip(tone - 0.55, 0, 1) * 2.6) * 0.7
-    grass = hatch(8, pv_ * 1.4, np.clip(tone - 0.25, 0, 1) * 1.2) * 0.4   # ogródki: rzadkie poziome pasy, jasne trawniki puste
-    vink = np.where(isveg, np.maximum(grass, deep * 0.8), np.maximum(roofl, deep))
-    bnd = segmentation.find_boundaries(seg, mode='inner') & vzz
-    # obrysy tylko tam, gdzie płaszczyzny różnią się tonem albo klasą (nie w środku jednolitej trawy)
-    Lmx = ndi.maximum_filter(mL_, 3); Lmn = ndi.minimum_filter(np.where(vzz, mL_, 9), 3)
-    vmx = ndi.maximum_filter(isveg.astype(np.uint8), 3) != ndi.minimum_filter(isveg.astype(np.uint8), 3)
-    bnd &= (((Lmx - Lmn) > 0.07) & ~isveg) | vmx
-    vink = np.maximum(vink, bnd * 0.85)
-    gz = vzz & ~vz_tree
-    hmask = vzz & ~isveg & ~vz_tree & (mL_ > 0.3)                 # bryły domów (i drogi) - do mocnego obrysu niżej
-    ink[gz] = vink[gz]
-    built &= ~vz                                                  # domy w strefie już narysowane
+built &= ~vz
 
 # uliczki z presetu: pas bez kreskowania + dwie krawędzie; drzewa (korony) zasłaniają je jak na zdjęciu
 if ROADS:
-    rmask = np.zeros((h * 2, w * 2), np.uint8); redge = np.zeros((h * 2, w * 2), np.uint8)
-    for line, wd in ROADS:
-        C = catmull(line) * 2
-        cv2.polylines(redge, [np.round(C).astype(np.int32)], False, 255, thickness=int(wd * S * 2 + 5), lineType=cv2.LINE_AA)
-        cv2.polylines(rmask, [np.round(C).astype(np.int32)], False, 255, thickness=int(wd * S * 2 - 3), lineType=cv2.LINE_AA)
-    rm = cv2.resize(rmask, (w, h), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
-    re = cv2.resize(redge, (w, h), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
     rim = np.clip(re - rm, 0, 1)
-    occl = ndi.binary_dilation(trees & ~vz | vz_tree, iterations=1)
-    keep = ~occl
+    keep = ~ndi.binary_dilation((trees & ~vz) | vz_tree, iterations=1)
     ink = np.where(keep, ink * (1 - np.maximum(rm, rim)) + rim * 0.85, ink)
 
 # zabudowa: maski wygładzone i obrysowane czystymi wielokątami (domy, dachy, drogi), dachy kreskowane
-def smooth_mask(m, sg=1.2):
-    return ndi.gaussian_filter(m.astype(np.float32), sg) > 0.5
-def outline(m, eps, k, thick=2):
-    cnts, _ = cv2.findContours(m.astype(np.uint8), cv2.RETR_LIST, cv2.CHAIN_APPROX_NONE)
-    tmp = np.zeros((h * 2, w * 2), np.uint8)
-    for c in cnts:
-        if cv2.contourArea(c) < 25: continue
-        a = cv2.approxPolyDP(c, eps, True)
-        cv2.polylines(tmp, [a * 2], True, 255, thickness=thick * 2, lineType=cv2.LINE_AA)
-    return cv2.resize(tmp, (w, h), interpolation=cv2.INTER_AREA).astype(np.float32) / 255 * k
-pv, sl, rr = (smooth_mask(m_ & ~corridor & ~vz) for m_ in (paved, slate, redroof))
+pv = smooth_mask(clean(paved & ~corridor & ~vz & ~trees, 0, 0, 600))   # poza wsią: tylko drogi (domy są w strefie zabudowy)
+sl = rr = np.zeros((h, w), bool)
 roofs = sl | rr
 ink[(pv | roofs)] = 0
 ink = np.maximum(ink, hatch(60, 3.6, 1.1) * rr * 0.6)
 ink = np.maximum(ink, hatch(-60, 3.4, 1.3) * sl * 0.7)
 ink = np.maximum(ink, outline(pv, 1.2, 0.8))                 # drogi i ściany: gładkie krawędzie
 ink = np.maximum(ink, outline(roofs, 2.0, 0.95))            # dachy: proste wielokąty
-ink = np.maximum(ink, outline(clean(hmask, 1, 1, 60), 1.6, 0.9))   # domy w strefie zabudowy: wyraźna sylweta
 # drobne kontury tylko przy zabudowie i w dali (kalenice, okna, krawężniki) - bez szumu w ogródkach
 Lb = cv2.bilateralFilter((L * 255).astype(np.uint8), 7, 25, 5).astype(np.float32) / 255
 D = ndi.gaussian_filter(Lb, 1.1) - ndi.gaussian_filter(Lb, 1.9)
 near_built = ndi.binary_dilation(built & ~corridor, iterations=3)
-edge = np.clip((-D - 0.010) / 0.02, 0, 1) * land * np.maximum((near_built & ~trees) | far, (vz & ~trees) * 0.5)
+edge = np.clip((-D - 0.010) / 0.02, 0, 1) * land * np.maximum((near_built & ~trees) | far, house * 0.35)
 ink = np.maximum(ink, edge * 0.6)
+
+# wiadukt: droga NAD torami - pomost (jasna jezdnia z krawędziami) i ściana czołowa, tory pod spodem
+if BRIDGE_Y:
+    bl, bw, bface = BRIDGE_Y
+    C = catmull(bl) * 2
+    dm = np.zeros((h * 2, w * 2), np.uint8); de = np.zeros((h * 2, w * 2), np.uint8); fm = np.zeros((h * 2, w * 2), np.uint8)
+    cv2.polylines(de, [np.round(C).astype(np.int32)], False, 255, thickness=int(bw * S * 2 + 6), lineType=cv2.LINE_AA)
+    cv2.polylines(dm, [np.round(C).astype(np.int32)], False, 255, thickness=int(bw * S * 2 - 2), lineType=cv2.LINE_AA)
+    cv2.fillPoly(fm, [np.round(np.array(bface) * S * 2).astype(np.int32)], 255, lineType=cv2.LINE_AA)
+    dm, de, fm = (cv2.resize(m_, (w, h), interpolation=cv2.INTER_AREA).astype(np.float32) / 255 for m_ in (dm, de, fm))
+    fm = np.clip(fm - de, 0, 1)
+    x0b = (bl[1][0] - 5) * S                                                   # lewy koniec przechodzi w drogę: bez krawędzi poprzecznej
+    de = np.where(xx < x0b, 0, de); dm = np.where(xx < x0b, 0, dm)
+    ink = ink * (1 - np.maximum(de, fm))
+    ink = np.maximum(ink, np.clip(de - dm, 0, 1) * 1.0)                          # krawędzie / balustrady
+    ink = np.maximum(ink, hatch(90, 3.0, 0.8) * fm * 0.55)                        # ściana czołowa w cieniu
+    ink = np.maximum(ink, outline(fm > 0.5, 1.0, 0.9))
+    ink = np.maximum(ink, hatch(-20, 7.0, 0.5) * dm * 0.25)                       # jezdnia: delikatny pas
 
 # kontury wzgórz w oddali (duża skala), mocniejsze ku horyzontowi
 D2 = ndi.gaussian_filter(Lb, 2.5) - ndi.gaussian_filter(Lb, 4.5)
@@ -321,6 +410,7 @@ ink = np.maximum(ink, np.clip((-D2 - 0.008) / 0.02, 0, 1) * land * (1 - land_t) 
 skyl = np.clip(0.9 - np.abs(((yy / 9) % 1) - 0.5) * 9, 0, 1)
 ink = np.maximum(ink, skyl * sky * np.clip(1 - (hz[None, :] - yy) / (hmin * 0.9 + 1), 0, 1) * 0.35)
 ink = np.maximum(ink, (np.abs(yy - hz[None, :]) < 1.6) * 0.9)
+ink = np.where(house_d, glyph_ink, ink)
 # lekka perspektywa powietrzna
 ink *= (0.72 + 0.28 * land_t) * land + sky
 
