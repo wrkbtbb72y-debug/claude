@@ -86,7 +86,9 @@ Liczby są **przykładowe** (spójne sumy: weryfikacje 12 486, korekty 3 742). O
 
 - Plansza porównawcza `9468:202` (x 14315, y -29962, na prawo od dashboardu MC): karta „Liczba weryfikacji”
   A - jeden pasek skumulowany (obecny), B - 5 słupków dzień po dniu (26.11-30.11), każdy podzielony na statusy,
-  suma nad słupkiem, data pod nim (dane przykładowe zgodne z 118 / 71 / 25). Wybór - TODO (użytkownik / Ania).
+  suma nad słupkiem, data pod nim (dane przykładowe zgodne z 118 / 71 / 25). Wybrany **B** (2026-12-08) - wdrożony w obu kartach liczników na dashboardzie
+  (weryfikacje: Nowe / W weryfikacji / Zamknięte od dołu; korekty: Nowa / Odebrana / W toku / Zamknięta od dołu,
+  dni korekt 22 / 20 / 20 / 18 / 16 = 96). Skala słupków osobna dla każdej karty (najwyższy dzień = 80 px).
 
 ## Otwarte pytania (TODO)
 
