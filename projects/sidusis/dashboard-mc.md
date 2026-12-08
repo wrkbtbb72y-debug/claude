@@ -75,6 +75,7 @@ Liczby są **przykładowe** (spójne sumy: weryfikacje 12 486, korekty 3 742). O
 Statusy korekt (2026-12-08, suma % = 100): Nowa 58 (2%), Odebrana 74 (2%), W toku 129 (3%), Zamknięta 3 481 (93%) - we wszystkich ramkach.
 Poprawność w wariancie „sekcje pod sobą” (`9470:1126`, 2026-12-08): tak 5 993 (48%), nie 6 010 (48%), nie wiem 483 (4%). Pozostałe ramki mają jeszcze 17 / 79 / 4.
 Kolor statusu „W weryfikacji / W toku”: `#B86E00` → **`#D07816`** (jaśniejszy, bardziej pomarańczowy; kontrast z bielą ok. 3,3:1), 2026-12-08, wszystkie ramki MC.
+Statusy korekt w wariancie „sekcje pod sobą” (`9495:239`, 2026-12-08): Nowa 524 (14%), Odebrana 449 (12%), W toku 748 (20%), Zamknięta 2 021 (54%); legenda przebudowana od nowa (`9501:238`). Pierwszy dashboard ma jeszcze 58 / 74 / 129 / 3 481.
 Opis „Niedopełnienie obowiązków” zatwierdzony (2026-12-08): „Podmioty bez wymaganego sprawozdania” (w obu dashboardach MC).
 Nagłówek listy kategorii „Czego dotyczy weryfikacja” → **„Powody weryfikacji”** (2026-12-08, wszystkie ramki MC i plansze).
 Lista powodów (wszystkie ramki MC i plansze, 2026-12-08): zamiast „liczba · %” dwie kolumny jak w legendach statusów - liczba
