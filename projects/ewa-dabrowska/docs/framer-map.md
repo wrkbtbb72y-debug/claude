@@ -410,11 +410,13 @@ zatrzymuje się na ekranie) →
   wiersz **place** = pinezka SVG 10×13 (od 2026-12-06 wypełniona, Night 75%) + Footer Label `kR_5Nins1` w Night 75% (wersaliki; do 2026-12-06 Caption Muted), potem opis presetem Location Description `wBoR1y4qZ`, maks. 520) →
   **actions** (stack poziomy, gap 12) = instancje **Panel button** `B9bIeqbcp`: „See the work” (Primary; od 2026-12-05 wieczorem **widoczny, ale bez
   linku** - nic nie robi, aria-disabled; link po powstaniu podstron prac) + „Open in Maps” (Secondary, link do Google Maps, aria-label „Open <praca> in Google Maps (opens in a new tab)”).
-  Fakty i stare „See more” ukryte na obu breakpointach (zostają jako zapas). ID: Herd place+desc `tk7EylrgV`, place `MXbdi5xLS`,
+  Fakty i stare „See more” ukryte na obu breakpointach (zostają jako zapas). ID: Herd place+desc `tk7EylrgV` (od 2026-12-07 cały wiersz jest linkiem do Google Maps; szer. auto, maks. 560 px na ramce, tekst bez maxWidth i textWrap - inaczej Framer liczył ramce ok. 42 px Hge4oNXQEpN2Xp3t6, nowa karta, aria-label; tekst `N13Q4msyE` presetem Location Description Underline `tdp5QUrnQ`, oba breakpointy; od 2026-12-07 na DL też „Open field in Rouen, France” - wcześniejsze nadpisanie „A herd of nine wild boars…” zastąpione), place `MXbdi5xLS`,
   actions `juz6rifD1`, przyciski `okJ4OzP65` / `wQmPWxpxR`; Słoneczny `heHctcEVY` / `mATFgU8kC` / actions `u3f5cY9CU` / `lKP8do0vT` /
   `D8gjC9XXP` (Open in Maps **ukryty - brak linku mapy, TODO**); Kłos `ll_xbFwbI` / `BdwaKia0I` / `HVYpeVuA0` / `M2b3bUkma` /
   `NnTi590X8`; Pełzacze `G2mniO1k3` / `Afljh2j3E` / `GCnW7HdyR` / `F6DM6O2Id` / `pRN9rUeh6`. Treść zajmuje ok. 250 px z 400.
   Title row DL nadal 53 px (zakładka 52 bez zmian). Miejsce w wierszu place to osobny tekst (skopiowany z faktu Place).
+  **2026-12-07: przyciski „Open in Maps” usunięte ze wszystkich 4 paneli (prośba Piotra)** - w actions zostaje tylko „See the work”; ID przycisków
+  Open in Maps wyżej są nieaktualne. Link do mapy ma teraz tylko Herd (cały wiersz place+desc). Linki map Kłosa i Pełzaczy - w works.csv.
 - Kroki scrolla (absolute w panels cell, szer. 1 px, elementId + scroll target): `G5tw2uf7h` europe 0-730 · `cVWohg5tf` herd 730-1210 ·
   `VqdUDRWHT` sloneczny 1210-1690 · `wMIkFpklt` klos 1690-2170 · `GcYjlYxfj` pelzacze 2170-2560. Granica = naturalny top panelu + 250 px.
   Instancja mapy: Scroll Variant onScrollTarget, threshold 0,5, krok → wariant.
