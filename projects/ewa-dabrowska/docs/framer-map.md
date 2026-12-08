@@ -179,7 +179,7 @@ prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-1
 
 **Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
 **PANELE WG MAKIETY FIGMA (2026-12-08, NAJNOWSZE dla wyglądu paneli i paddingów boxów, oba breakpointy):** układ z Figma `698:50`.
-Title row (padding **19 / 12 / 20 / 12**, wyrównanie center, wys. 64,2) = pinezka 18×23 + miejsce presetem **Location Place Link** `WzheUA53C`
+Title row (padding **19 / 16 / 20 / 16**, boki 16 od 2026-12-08, wyrównanie center, wys. 64,2) = pinezka 18×23 + miejsce presetem **Location Place Link** `WzheUA53C`
 (Diatype 18 / 140 %, podkreślenie 1 px, odstęp 4), gap 16: Herd „Rouen, France” (cały wiersz `tk7EylrgV` = link Maps), Sł „Warsaw, Poland”
 (`mATFgU8kC`, bez linku - TODO), Kł „Bug Meadow, Poland” (`BdwaKia0I`, link z CMS `eXRniHE…` - do sprawdzenia, CMS ma przy Kłosie Location
 „Zawoja, Poland”), Pe „Zawoja, Poland” (`Afljh2j3E`, link z CMS). Kreska „line top” widoczna też u Herda (0,1). Body padding **21 / 0 / 0 / 16**,

@@ -1765,3 +1765,6 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   w wierszu tytułu pinezka + podkreślone miejsce, pod nim tytuł, krótki opis i przycisk Secondary. Miejsca i opis Pełzaczy z makiety;
   krótsze opisy pozostałych prac do akceptacji Piotra. Herd dostał z powrotem opis „A herd of nine wild boars twisted from branches.”.
   Offsety sticky przeliczone (z 63,2). Szczegóły i ID: framer-map.md.
+- **Uzupełnienie (2026-12-08):** title row paneli - boczne paddingi 16 px (było 12). Zatwierdzone krótkie opisy (oba breakpointy):
+  Herd „Wild boars twisted from branches in an open field.”, Słoneczny Stwór „A work on the meadows by the Vistula river.”,
+  Kłos „A work on a riverside meadow by the Bug.”.
