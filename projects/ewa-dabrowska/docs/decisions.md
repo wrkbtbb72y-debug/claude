@@ -1835,3 +1835,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Uzupełnienie (2026-12-08):** title row paneli - boczne paddingi 16 px (było 12). Zatwierdzone krótkie opisy (oba breakpointy):
   Herd „Wild boars twisted from branches in an open field.”, Słoneczny Stwór „A work on the meadows by the Vistula river.”,
   Kłos „A work on a riverside meadow by the Bug.”.
+- **2026-12-08 - mapa Herd w sekcji Locations:** warstwa `eGJ5ubBK1` (komponent mapy, wariant Herd) dostała finalną grafikę Piotra z czerwoną pinezką (`content/mapy/location-herd-v2-final-map.jpg`, 2000 × 1296), punkt odniesienia 51% / 44% (środek pinezki). Pozostałe warstwy bez zmian.
