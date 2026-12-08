@@ -1759,3 +1759,5 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Zastępstwa:** fonty ABC (Diatype, Arizona Mix Condensed) nie są dostępne dla API Figmy - w makiecie
   Instrument Sans (zamiast Diatype) i Instrument Serif (zamiast Arizona). Podmiana: Figma desktop → Replace fonts.
   Mapa Herd wycięta ze screena (niska rozdzielczość) - do podmiany na `location-herd` z Framera.
+- **Uzupełnienie (2026-12-08):** przycisk to teraz zestaw wariantów **Panel button** `703:42`: Type=Primary `697:9` (czarne tło)
+  i Type=Secondary `703:38` (ramka 1 px Night, bez tła, tekst i strzałka Night). Przycisk w panelu Pełzacze (`698:62`, ramka `698:21`) = Secondary.
