@@ -12,7 +12,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ### 2026-12-08 · Herd v2 (wersja Piotra 2000 × 1296) - cienie w środku kadru wzdłuż jego czerwonych pociągnięć
 - Na obrazie przysłanym przez Piotra (jego wersja ryciny) dodane cienie: drogi pod drzewami, wyspy ronda, wiadukt, tory.
-  Miękki pas wokół pociągnięć, kreska w kierunku cieniowania koron, krzyżówka tylko w środku, nierówny brzeg.
+  Pierwsza wersja (cień dokładnie wzdłuż pociągnięć) odrzucona - „nie dokładnie tak jak namazałem, ma wyglądać naturalnie”.
+  Teraz: pociągnięcia = tylko okolica; kształt cienia = sylweta dużych kęp koron przesunięta od światła (lewa-góra, jak
+  cieniowanie koron), pada tylko na ziemię obok (droga, wyspy, tory), wygasa ku końcowi i poza wskazaną okolicą.
+  Maska koron z `DUMP=cu.npy python3 -I tools/map-engrave-v2.py ...`.
 - Skrypt `tools/map-add-shadows.py`, maska `content/mapy/masks/herd2-edit-shadow-strokes.png`; pliki
   `content/mapy/location-herd-v2-edit-shadows.png` i `-layer.png` (same cienie, przezroczyste tło).
 

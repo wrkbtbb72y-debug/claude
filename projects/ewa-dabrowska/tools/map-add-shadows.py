@@ -1,32 +1,45 @@
-"""Dodaje miękkie, kreskowane cienie wzdłuż pociągnięć z maski (2026-12-08, Herd v2, prośba Piotra).
-Użycie: python3 -I map-add-shadows.py <obraz> <maska pociągnięć (biel = cień)> <wynik.png> <warstwa-przezroczysta.png>
-"""
+"""Cienie rzucane przez korony (2026-12-08, Herd v2, prośba Piotra): kształt cienia = sylweta korony przesunięta od światła
+(światło z lewej-góry, jak cieniowanie koron), padający tylko na ziemię obok (droga, trawa, tory); pociągnięcia z maski
+wskazują tylko OKOLICĘ - cień wygasa płynnie poza nią.
+Użycie: python3 -I map-add-shadows.py <obraz> <maska pociągnięć> <maska koron .npy> <wynik.png> <warstwa.png>"""
 import sys, numpy as np, cv2
 from PIL import Image
 from scipy import ndimage as ndi
 img = np.asarray(Image.open(sys.argv[1]).convert('RGB')).astype(np.float32) / 255
-M = np.asarray(Image.open(sys.argv[2]).convert('L')).astype(np.float32) / 255
-H, W = M.shape; S = 2
-m = cv2.resize(M, (W * S, H * S), interpolation=cv2.INTER_LINEAR) > 0.5
-h, w = m.shape
+H, W = img.shape[:2]; S = 2; h, w = H * S, W * S
+M = cv2.resize(np.asarray(Image.open(sys.argv[2]).convert('L')), (w, h), interpolation=cv2.INTER_LINEAR) > 127
+cu = cv2.resize(np.load(sys.argv[3]).astype(np.uint8), (w, h), interpolation=cv2.INTER_NEAREST).astype(bool)
 yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
-# cień: miękki pas wokół pociągnięć, najciemniejszy w środku, wygasa na końcach i brzegach
-d = ndi.distance_transform_edt(~m)
-core = ndi.gaussian_filter(m.astype(np.float32), 6)
-t = np.clip(1 - d / 22, 0, 1) ** 1.3 * np.clip(core * 3.5 + 0.25, 0, 1)
-t = ndi.gaussian_filter(t, 3)
-nz = ndi.gaussian_filter(np.random.RandomState(3).randn(h, w), 8)        # nierówny brzeg, jak listowie
-t = np.clip(t + nz * 0.35 * (t > 0.05), 0, 1)
+# okolica wskazana przez Piotra: szeroka, miękka
+zone = ndi.gaussian_filter(ndi.binary_dilation(M, iterations=45).astype(np.float32), 22)
+zone = np.clip(zone * 1.6, 0, 1)
+# cień rzucony: sylweta korony przesuwana w dół-w prawo; bliżej korony ciemniej (półcień ku końcowi)
+cast = np.zeros((h, w), np.float32)
+L = 80; ux, uy = 0.6, 0.8
+lab_, n_ = ndi.label(cu); sz_ = ndi.sum(cu, lab_, range(1, n_ + 1))
+big = np.isin(lab_, 1 + np.where(sz_ > 6000)[0])                   # cień rzucają tylko większe kępy (bez prążków od krzaczków)
+cuf = big.astype(np.float32)
+for k in range(1, L):
+    sh = ndi.shift(cuf, (k * uy, k * ux), order=0, mode='constant')
+    cast = np.maximum(cast, sh * (1 - (k / L) ** 2.2))
+cast *= ~cu                                                          # tylko na ziemi obok koron
+cast = ndi.gaussian_filter(cast, 4.0)
+nz = ndi.gaussian_filter(np.random.RandomState(3).randn(h, w), 10)  # nierówny brzeg (prześwity w listowiu)
+cast = np.clip(cast + nz * 0.25 * (cast > 0.05), 0, 1) * ~cu
+# cień własny korony po stronie od cienia, łagodnie przy brzegu (łączy koronę z rzuconym cieniem)
+din = ndi.distance_transform_edt(cu)
+edge_br = cu & (ndi.shift(cuf, (-10, -7), order=0) < 0.5)          # brzeg korony od strony dół-prawo
+self_s = np.where(edge_br, np.clip(1 - din / 26, 0, 1), 0) * 0.75
+t = np.maximum(cast, ndi.gaussian_filter(self_s, 2)) * zone
 def hatch(ang, per, hw):
     a = np.deg2rad(ang); dd = xx * np.cos(a) + yy * np.sin(a)
     q = np.abs(((dd / per) % 1) - 0.5) * per
     return np.clip(hw - q + 0.5, 0, 1)
 per = 8.0
-ink = np.maximum(hatch(45, per, t * 2.2),                             # kreska w kierunku cieniowania koron
-                 hatch(-45, per * 1.15, np.clip((t - 0.65) * 4, 0, 1.6)) * 0.7)   # krzyżówka tylko w najgłębszym
-ink = cv2.resize(ink, (W, H), interpolation=cv2.INTER_AREA) * 0.5
-paper, inkc = np.array([244, 244, 243]) / 255, np.array([27, 27, 27]) / 255
+ink = np.maximum(hatch(45, per, t * 3.2), hatch(-45, per * 1.15, np.clip((t - 0.6) * 4, 0, 1.6)) * 0.7)
+ink = cv2.resize(ink, (W, H), interpolation=cv2.INTER_AREA) * 0.62
+inkc = np.array([27, 27, 27]) / 255
 out = np.minimum(img, img * (1 - ink[..., None]) + inkc * ink[..., None])
-Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8)).save(sys.argv[3])
+Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8)).save(sys.argv[4])
 lay = np.zeros((H, W, 4), np.uint8); lay[..., :3] = 27; lay[..., 3] = (ink * 255).astype(np.uint8)
-Image.fromarray(lay).save(sys.argv[4])
+Image.fromarray(lay).save(sys.argv[5])
