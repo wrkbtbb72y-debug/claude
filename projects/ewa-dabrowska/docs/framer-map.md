@@ -85,6 +85,10 @@ SVG ↗, na razie bez linku - ozdoba)].
 **Odstęp (2026-12-06):** gap ramki `US1iUm93C` = 0 (było 60 na obu breakpointach); te 60 px to teraz górny padding
 **works-columns (parallax)** `AxDnxynVv` (padding 60/0/240/0, D i DL). works-list nie ma górnego paddingu - pierwsza kreska listy
 stoi tuż pod paskiem przełącznika.
+**Wiersz listy wg inspiracji (2026-12-08, NAJNOWSZE dla work-row):** kolejność: info (tytuł + miejsce · rok, 1fr) → side/kategoria `FQonh0puf` (1fr, do lewej)
+→ **photos** `oyWICd9pY` (poziomo, gap 8, do prawej) = thumb `N37sQ8Fvw` (Cover image, kwadrat 128 × 128, DL 144) + **gallery tile** `xr54_1UhG`
+(128 / DL 144, Repeat po polu **Gallery** `NYI0ZAt_H` z limitem 3, fill = pole Image `MWuM94tbI`). Gallery jest dziś puste we wszystkich pracach,
+więc widać tylko okładkę - po uzupełnieniu galerii wiersz pokaże do 4 zdjęć. Strzałka `UST2pXncf` ukryta. Padding wiersza 20/0/20/0 (było 20/0/48/0).
 ⚠ Puste pole opcji (Can visit) Framer czyta jak pierwszą opcję („Yes, on view”) - status włączyć dopiero po uzupełnieniu pola w każdej pracy.
 
 **Przełącznik widoku (2026-11-30; od 2026-12-06 działa - opis wyżej):** Content → ramka `US1iUm93C` (gap 10 / Desktop Large 40) →
