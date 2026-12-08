@@ -99,6 +99,11 @@ Sekcje jedna pod drugą na pełną szerokość: Weryfikacje danych → Korekty d
   poprawne?” (pasek + legenda w linii), separator, „Czego dotyczy weryfikacja” (4 paski). Ta karta (Hug) wyznacza wysokość rzędu.
 - „Czego dotyczy weryfikacja” (`9472:371`) bez pasków (prośba użytkownika, 2026-12-08): lista z kreskami `#D7D7D7` między
   wierszami, padding 10/10; nazwa + „liczba · %”. Etykiety skrócone ręcznie przez użytkownika.
+- 2026-12-08 - rząd weryfikacji przełożony dla równomiernego wypełnienia (prośba użytkownika): 1 **„Wszystkie weryfikacje”**
+  `9472:319` = wykres kołowy statusów + kreska + „Czy informacje na internet.gov.pl są poprawne?” (pasek + legenda w 3 wierszach
+  jak przy statusach); 2 **„Ostatnie 5 dni”** `9472:256` = 214 + większy wykres słupkowy na całą szerokość karty (słupki 44 px,
+  max 112 px); 3 **„Czego dotyczy weryfikacja”** `9472:369` = sama lista (padding wierszy 14). Usunięty osobny licznik
+  „12 486 wszystkich weryfikacji” - suma jest w środku wykresu kołowego. Najwyższa karta (1) Hug, pozostałe Fill.
 - Korekty: 2 karty w siatce 3 kolumn (trzecie miejsce puste).
 - Raporty: jedna karta na pełną szerokość, 6 wierszy w 2 rzędach po 3 (szer. 392, równa wysokość 109, auto layout z zawijaniem).
 
