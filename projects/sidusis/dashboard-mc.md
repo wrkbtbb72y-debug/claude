@@ -84,6 +84,10 @@ Liczby są **przykładowe** (spójne sumy: weryfikacje 12 486, korekty 3 742). O
 - Zgłoszenia: brak danych - prawdopodobnie to te same weryfikacje (strony Figmy „Zarządzanie zgłoszeniem weryfikacji danych”).
   Osobna sekcja dopiero po informacji, czym jest zgłoszenie, jakie ma statusy i pola.
 
+- Plansza porównawcza `9468:202` (x 14315, y -29962, na prawo od dashboardu MC): karta „Liczba weryfikacji”
+  A - jeden pasek skumulowany (obecny), B - 5 słupków dzień po dniu (26.11-30.11), każdy podzielony na statusy,
+  suma nad słupkiem, data pod nim (dane przykładowe zgodne z 118 / 71 / 25). Wybór - TODO (użytkownik / Ania).
+
 ## Otwarte pytania (TODO)
 
 1. Nawigacja w nagłówku skopiowana od operatora („Dla Operatora” itd.) - jakie menu ma rola MC?
