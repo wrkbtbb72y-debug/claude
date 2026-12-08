@@ -131,6 +131,8 @@ Użytkownik sam przebudował rząd weryfikacji (`9470:1040`): półokrąg „Wsz
 (poprawność + powody). Sekcja korekt (`9472:396`) przebudowana z kopii tych kart - nowy rząd `9495:238`:
 „Wszystkie korekty” `9495:239` (półokrąg, 4 statusy, „3 742 korekt łącznie”, legenda-lista) i „Ostatnie 5 dni” `9495:266`
 (ikona w kolorach sekcji `#00786B` / `#DDF1EE`, 96 korekt, słupki z 4 statusami, legenda w linii). Trzecie miejsce puste.
+„Wszystkie korekty” - półokrąg zamieniony na wykres liniowy (prośba użytkownika): suma 3 742 Bold 32/40 na górze, każdy status
+w wierszu (kropka, nazwa, liczba, %) z paskiem 8 px pod spodem (długość = udział w całości, tor `#E3E9F2`), kreski między wierszami.
 
 ## Otwarte pytania (TODO)
 
