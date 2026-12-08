@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-08 · Locations: placeholder Pełzaczy = drugie ujęcie miejsca Herd, bez znacznika - ✅
+- Prośba Piotra: nowa rycina z jego zrzutu 3D Google Maps (to samo miejsce co Herd, Pont de la Mort, inne ujęcie) w stylu
+  „map image (zoomed)”, na razie bez znaczników. Podmieniona na warstwie `rmK4CRaPb` (Pełzacze), punkt 50% / 45%.
+- Plik `content/mapy/location-herd-v2-map-mono@2x.jpg`, skrypt `tools/map-engrave.py` (nowe opcje: bez znacznika, maska zabudowy
+  `content/mapy/masks/herd2-village.png` - domy obrysowane, ogródki jako trawa). Zrzut z niebieskim odcieniem - balans bieli przed skryptem.
+- Ujęcie jest szersze niż pierwsze, więc domy są mniejsze i mniej czytelne niż na rycinie Herd.
+
 ### 2026-12-05 · Locations: „See the work” widoczny, ale nieaktywny - ✅
 - Prośba Piotra („pokaż przycisk, ale niech nie działa”): w każdym panelu oba przyciski. „See the work” bez linku (zwykły element,
   nie link) i z aria-disabled, do czasu podstron prac. Wygląd hover zostaje (jest w komponencie). Zmienia wcześniejszą decyzję o ukryciu.
