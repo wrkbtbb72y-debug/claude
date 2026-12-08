@@ -77,6 +77,7 @@ Nagłówek listy kategorii „Czego dotyczy weryfikacja” → **„Powody weryf
 Lista powodów (wszystkie ramki MC i plansze, 2026-12-08): zamiast „liczba · %” dwie kolumny jak w legendach statusów - liczba
 Lato Bold 14 `#052C65`, % Regular 14 `#495057` wyrównany do prawej (szer. 36, odstęp 8); wiersze bez pasków: padding 8/8.
 Śródtytuły w kartach (np. „Poprawność danych w Internet.gov.pl”, „Powody weryfikacji” pod tytułem karty): Lato Bold **15/22** (było 14/20), 2026-12-08.
+Wariant C, poprawność (tak / nie / nie wiem, `9478:390`): liczby jak w legendzie statusów - liczba Bold 16/24 `#052C65`, obok % Regular 14/20 `#495057` (odstęp 8, linia bazowa), 2026-12-08.
 
 ## Zmiany wg uwag Ani (2026-12-08)
 
