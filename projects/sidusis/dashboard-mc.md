@@ -137,6 +137,22 @@ Użytkownik sam przebudował rząd weryfikacji (`9470:1040`): półokrąg „Wsz
 „Wszystkie korekty” - zamiast półokręgu styl wariantu A z planszy `9486:238` (decyzja użytkownika, paski per wiersz cofnięte):
 suma 3 742 Bold 32/40, jeden pasek proporcji 16 px (promień 8, odstęp 2, min. 4 px na segment), legenda-lista z kreskami.
 
+## Pastelowe kolory wykresów - propozycje (2026-12-08)
+
+Dwie kopie `9472:202` (na prawo od dotychczasowych ramek), zmienione tylko kolory wykresów (kropki, paski, słupki, łuki):
+
+| Rola | Obecny | Pastel A (jasny) `9509:238` | Pastel B (średni) `9509:599` |
+|---|---|---|---|
+| Nowe / Nowa | `#0052A5` | `#7FA8DB` | `#5B8FD6` |
+| W weryfikacji / W toku | `#D07816` | `#F2B26B` | `#EE9B45` |
+| Odebrana | `#6E4BB5` | `#A99BD8` | `#9580D0` |
+| Zamknięte / Zamknięta | `#A7B1BC` | `#D5DBE2` | `#C3CBD4` |
+| tak | `#4C9F6B` | `#93CFA5` | `#6DBB86` |
+| nie | `#D96A98` | `#F0A3C0` | `#E688AE` |
+| nie wiem | `#B8C2CC` | `#E1E5EA` | `#CDD4DB` |
+
+Uwaga: pastele mają kontrast z bielą poniżej 3:1 - akceptowalne, bo każda wartość ma etykietę z liczbą. Wybór - TODO.
+
 ## Otwarte pytania (TODO)
 
 1. Nawigacja w nagłówku skopiowana od operatora („Dla Operatora” itd.) - jakie menu ma rola MC?
