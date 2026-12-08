@@ -5,13 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-08 · Rycina Herd v3 - bliższe ujęcie, czytelne domy z uliczkami - 🟡 (czeka na ocenę Piotra, nie wstawiona do Framera)
-- Nowy zrzut Piotra (bliżej, 2000 × 883) i prośba: mają być widać domy razem z drogami przy nich.
-- `tools/map-engrave-v2.py`, preset `herd3`: „strefa zabudowy” (domy + ogródki) bez stempli koron - zdjęcie dzielone na płaszczyzny
-  (ściany, połacie, ogródki) rysowane płaskim tonem kreskowania z obrysem; uliczki prawej i lewej wsi odrysowane ze zrzutu
-  (kolorem nie da się ich odróżnić od szarych dachów) jako czyste pasy z krawędziami, zasłaniane przez drzewa jak na zdjęciu;
-  trawa rozpoznawana po nasyceniu (żywa zieleń) - las w zrzucie 3D jest szarozielony.
-- Pliki: `content/mapy/location-herd-v3-map-mono.png` (2000 × 883) i `@2x` (4000 × 1766).
+### 2026-12-08 · Rycina Herd v2 (pełny kadr) - domy z uliczkami czytelne - 🟡 (czeka na ocenę Piotra, nie wstawiona do Framera)
+- Piotr przysłał bliższy zrzut - to **wycinek tego samego zdjęcia** (nie nowy widok), pokazujący, gdzie mają być widać domy
+  razem z drogami przy nich. Wycinek = oryginał od (171, 1) w skali 0,642 (dopasowanie wzorcem).
+- `tools/map-engrave-v2.py`: „strefa zabudowy” (domy + ogródki) bez stempli koron - zdjęcie dzielone na płaszczyzny (ściany,
+  połacie, ogródki) rysowane płaskim tonem kreskowania z obrysem; uliczki obu wsi odrysowane ze zrzutu (kolorem nie da się ich
+  odróżnić od szarych dachów) jako czyste pasy z krawędziami, zasłaniane przez drzewa; trawa rozpoznawana po nasyceniu.
+- Pliki `content/mapy/location-herd-v2-full-map-mono.png` i `@2x` podmienione. Preset `herd3` w skrypcie zostaje
+  (render samego wycinka), ale jego pliki usunięte - to było nieporozumienie.
 
 ### 2026-12-08 · Rycina Herd v2 - pełny kadr, wierna zdjęciu (nowy skrypt) - 🟡 (czeka na ocenę Piotra, nie wstawiona do Framera)
 - Uwaga Piotra do pierwszej wersji: nie odwzorowuje kształtów i topografii, ucina widok. Ma mieć wymiary zrzutu, bez przycinania,
