@@ -2204,7 +2204,37 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Sobczak” `7724:24876`, ikony „Creative Commons” / „Attribution”. Nowe komponenty dokładać do właściwej grupy jako
   „Pozycja - <nazwa>” (etykieta + komponent).
 
+- 2026-12-08 - **Figma (ORYGINAŁ, prośba użytkownika z linkami do oryginału): wzornik „Alerty i powiadomienia”**
+  `11227:14594` na stronie „formularz rejestracyjny” (x 3761, y 7139 - pod „Pole formularza - wzornik” `10366:1527`, ten sam
+  styl ramki: biała, padding 80, odstęp 64, nagłówek H1, sekcje H3 + kreska, zestawy w fioletowej przerywanej ramce).
+  Status w ramce: „Propozycja do akceptacji”. Zawartość: (1) zestaw **„Alert”** `11227:14668` - Typ = Neutralny / Informacja /
+  Sukces / Ostrzeżenie / Błąd (720 px, w makietach Fill), właściwości Tytuł, Treść, Pokaż tytuł / akcję / zamknięcie, akcja =
+  instancja „Link” `7110:79296` (wystawiona); (2) **„Baner systemowy”** `11228:14652` - Informacja / Ostrzeżenie / Błąd (1440,
+  padding 14/60, dolna kreska w kolorze typu); (3) **„Toast”** `11228:14687` - Sukces / Informacja / Błąd (400, tło #1A1A1A,
+  biały tekst i ikony, cień 0/8/24 16 %); (4) tabela „Typy alertu - kiedy używać” (kolory, ikona, kiedy / kiedy nie, przykład
+  jako instancja); (5) „Zasady” (anatomia, wymiary, kolory, typografia i ikony, zachowanie, dostępność, treść, który komponent,
+  mapowanie istniejących elementów).
+  **Charakter:** płaskie, bez zaokrągleń i cienia (jak pola formularza), pasek 3 px po lewej + tło 6 % koloru typu, tekst zawsze
+  #1A1A1A, kolor tylko w pasku i ikonie. Styl: tytuł Body 4 Bold, treść Body 4 Thin (wszystkie breakpointy). Padding 16/16/16/20,
+  ikona → treść 12, tytuł → treść 4, treść → akcja 8. Ikony Lucide: info (Neutralny, Informacja), circle-check, triangle-alert,
+  circle-alert. **Kolory:** Neutralny #1A1A1A / #F6F6F6, Informacja #173EA3 / #F1F3F9, Sukces #15682D (zmienna „OK”, podpięta) /
+  #F1F6F2, Ostrzeżenie **#9A5200** (nowy - #E38519 z makiety ma kontrast 2,8:1) / #F9F5F0, Błąd #9A1C31 (zmienna „Kronika Red”,
+  podpięta) / #F9F1F3. Pozostałe kolory wpisane wprost (brak zmiennych - do decyzji).
+  Uwaga techniczna: domyślna wartość właściwości tekstowej jest wspólna dla całego zestawu - różne treści przykładowe tylko
+  w instancjach.
+  **Ramka zbiorcza alertów użytkownika** `11217:37982` (ta sama strona, x 2650): dodana kopia niebieskiego infoboksu wymagań hasła
+  z „7. Moje konto” (`3971:41081`, biała, ramka #B0D0F9, ikona #2E7DD1) jako `11225:14589`. Przeszukane strony: Moje konto,
+  Zarządzanie obiektami / użytkownikami, Kolekcje, Obiekty, Instytucje, Pomoc, Panel logowania, formularz rejestracyjny, Główna 2.0,
+  KOMPONENTY, Buttons, O Portalu, ERROR PAGES - innych alertów nie ma (poza „Footer legal / notice block” w stopce i komunikatami
+  pól formularza). We Framerze jest ramka informacyjna „Zarejestruj konto” na Kolekcjach (`wa_CqtzF1`) - kandydat na Alert Informacja.
+  Nic do przeniesienia (praca w oryginale).
+
 ## Do zrobienia
+
+- [ ] Wzornik „Alerty i powiadomienia” (`11227:14594`, 2026-12-08): akceptacja zakresu typów i stylu. Do decyzji: kolor
+      Ostrzeżenia #9A5200; zmienne kolorów (np. „Feedback/<typ>/Akcent” i „…/Tło”) zamiast wpisanych wartości; czy toast ma mieć
+      kolorowy akcent; miejsce komponentów w pliku (strona „- KOMPONENTY - nowe (robocze)”?); potem podmiana istniejących
+      infoboksów (rejestracja, Moje konto - 2 warianty „Password requirements”) na instancje „Alert” i wdrożenie we Framerze.
 
 - [ ] „- KOMPONENTY - nowe (robocze)”, grupa „6. Do sprawdzenia” (2026-12-08) - decyzje użytkownika: stara „Navi”
       `228:15765` nadal użyta na „7. Moje konto” (17) i „formularz rejestracyjny” (2) - przepiąć na Navi Kronika /
