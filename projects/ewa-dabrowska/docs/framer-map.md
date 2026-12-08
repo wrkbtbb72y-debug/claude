@@ -188,7 +188,7 @@ pasek [0, 704] · [704, 504] · [1208, 504] · [1712, 160]; mapa [0, 532] · [53
 Title row (padding **19 / 16 / 20 / 16**, boki 16 od 2026-12-08, wyrównanie center, wys. 64,2) = pinezka 18×23 + miejsce presetem **Location Place Link** `WzheUA53C`
 (Diatype 18 / 140 %, podkreślenie 1 px, odstęp 4), gap 16: Herd „Rouen, France” (cały wiersz `tk7EylrgV` = link Maps), Sł „Warsaw, Poland”
 (`mATFgU8kC`, bez linku - TODO), Kł „Bug Meadow, Poland” (`BdwaKia0I`, link z CMS `eXRniHE…` - do sprawdzenia, CMS ma przy Kłosie Location
-„Zawoja, Poland”), Pe „Zawoja, Poland” (`Afljh2j3E`, link z CMS). Kreska „line top” widoczna też u Herda (0,1). Body padding **21 / 0 / 0 / 16**,
+„Zawoja, Poland”), Pe „Zawoja, Poland” (`Afljh2j3E`, link z CMS). Kreska „line top” widoczna też u Herda (0,1). Body padding **21 / 0 / 0 / 20** (lewy 20 od 2026-12-08, było 16),
 gap 32: grupa „title + description” (gap 8; tytuł Intro Quote 2 + opis Location Description; u Herda nowa grupa `MMioeFrrI`, opis `BOgkfHWLt`)
 → actions z Panel button w wariancie **Secondary** (`jSgQVP0Op`). Opisy na DL mają własne nadpisania (Sł, Kł - teksty Piotra).
 Zakładka z = **63,2**; b (kreska → dół przycisku) Desktop **220** / DL **215,6**. Boxy: Desktop lewy **119,4**, panele **49,4 · 175,8 · 302,2 ·
