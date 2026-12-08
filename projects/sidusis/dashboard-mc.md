@@ -105,6 +105,9 @@ Sekcje jedna pod drugą na pełną szerokość: Weryfikacje danych → Korekty d
   max 112 px); 3 **„Czego dotyczy weryfikacja”** `9472:369` = sama lista (padding wierszy 14). Usunięty osobny licznik
   „12 486 wszystkich weryfikacji” - suma jest w środku wykresu kołowego. Najwyższa karta (1) Hug, pozostałe Fill.
 - Plansza `9477:238` (x 17115, na prawo od wariantu) - porównanie rzędu weryfikacji: „Poprzednio” (odtworzony) i „Teraz” (kopia).
+- Na planszy `9477:238` wariant C (rząd `9478:241`): 1 „Wszystkie weryfikacje” = tylko statusy - wykres kołowy 184 px
+  (suma 28/36 w środku), legenda pod spodem jako lista z kreskami (16/24); 2 bez zmian; 3 **„Odpowiedzi w zgłoszeniach”** =
+  poprawność (pasek + 3 kolumny: etykieta, % Bold 20, liczba 12) + kreska + „Czego dotyczy weryfikacja”. Wybór - TODO.
 - Korekty: 2 karty w siatce 3 kolumn (trzecie miejsce puste).
 - Raporty: jedna karta na pełną szerokość, 6 wierszy w 2 rzędach po 3 (szer. 392, równa wysokość 109, auto layout z zawijaniem).
 
