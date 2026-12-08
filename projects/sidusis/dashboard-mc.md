@@ -1,7 +1,7 @@
 # Dashboard Ministerstwa Cyfryzacji (MC) - zebrane wymagania
 
-Drugi dashboard (obok dashboardu operatora, „Dashboard 2.0” `9381:23429`) dla użytkownika z roli
-**Ministerstwo Cyfryzacji**. Stan: **zbieranie ustaleń** (2026-12-08), nic jeszcze nie zrobione w Figmie.
+Drugi dashboard (obok dashboardu operatora, „Desktop Large” `9433:1034`) dla użytkownika z roli
+**Ministerstwo Cyfryzacji**. Stan: **pierwsza wersja Desktop 1440** w Figmie (2026-12-08).
 
 ## Źródła
 
@@ -42,15 +42,38 @@ Drugi dashboard (obok dashboardu operatora, „Dashboard 2.0” `9381:23429`) dl
   - inna sprawa
 - (pomysł Claude) formularz ma pole „Wybierz dostawcę usług” - możliwy ranking operatorów wg liczby weryfikacji.
 
+## Odpowiedzi użytkownika (2026-12-08)
+
+- Kolejność statusów korekt: Nowa → Odebrana → W toku → Zamknięta - OK.
+- „Ostatnie 5 dni” (kalendarzowe/robocze) i to, czy MC obsługuje weryfikacje - nieistotne dla makiety.
+- Statystyki z pól weryfikacji (poprawność, kategoria) - **tak**, bez rankingu operatorów.
+- Punkty adresowe - **tak**. „Niedopełnienie obowiązków” - **sam link** do raportu.
+- Filtry - **nie**. Kolory - do zaproponowania przez Claude. Miejsce: strona „dashboard”, na razie **tylko desktop 1440**.
+- Bez odpowiedzi: czy „zgłoszenia” = weryfikacje - przyjęto, że tak (modal „Zmiana statusu” mówi o „autorze zgłoszenia”).
+
+## Wersja 1 w Figmie (2026-12-08)
+
+Ramka **„Desktop Large - Ministerstwo Cyfryzacji”** `9464:166` na stronie „dashboard” (x 12675, y -29962), kopia
+„Desktop Large” operatora `9433:1034` (nagłówek, tło, stopka bez zmian). Treść `9464:207`, siatka `9464:360`:
+
+- Kolumny 1-2 `9464:361`:
+  - Sekcja **„Weryfikacje danych”** `9464:362` (ikona `clipboard-check`, niebieski `#0052A5` / `#DCECFB`):
+    „Liczba weryfikacji” (wszystkich / w ostatnich 5 dniach), „Statusy weryfikacji” (lista z kropkami),
+    „Poprawność informacji” (pasek proporcji tak/nie/nie wiem + legenda z liczbą i %),
+    „Czego dotyczy weryfikacja” (4 kategorie jako paski poziome, malejąco, „Inna sprawa” na końcu).
+  - Sekcja **„Korekty danych”** `9464:452` (ikona `pen-to-square`, morski `#00786B` / `#DDF1EE`):
+    „Liczba korekt”, „Statusy korekt” (4).
+- Kolumna 3 `9464:495`: sekcja **„Raporty”** (ikona `file-lines`), karta „Dostępne raporty” `9464:501` - 6 instancji
+  „Dashboard / Wiersz raportu” `9359:343` (wysokość Fill, równe wiersze).
+
+Kolory statusów (wspólne dla weryfikacji i korekt): Nowe/Nowa `#0052A5`, W weryfikacji/W toku `#B86E00`,
+Odebrana `#6E4BB5`, Zamknięte/Zamknięta `#6C757D`. Poprawność: tak `#027D06`, nie `#C4161C`, nie wiem `#6C757D`.
+Kolor sekcji wg wzoru z dashboardu operatora (niebieski = pierwsza sekcja, morski = druga).
+
+Liczby są **przykładowe** (spójne sumy: weryfikacje 12 486, korekty 3 742). Opisy raportów - robocze, do potwierdzenia.
+
 ## Otwarte pytania (TODO)
 
-1. „Zgłoszenia” = weryfikacje (modal mówi „autor zgłoszenia”), czy osobny obiekt?
-2. Korekty - kto je składa i kto zmienia status; kolejność statusów.
-3. „Ostatnie 5 dni” - kalendarzowe czy robocze; stałe czy z wyborem okresu?
-4. Statystyki z pól weryfikacji (poprawność, kategoria) - wchodzą?
-5. Punkty adresowe - wchodzą?
-6. „Niedopełnienie obowiązków” - tylko link do raportu, czy też licznik na dashboardzie (np. liczba operatorów bez sprawozdania)?
-7. Czy MC tylko przegląda, czy też obsługuje weryfikacje (kolejka „do obsłużenia”, skróty)?
-8. Filtry (województwo / gmina / operator / okres)?
-9. Kierunek kolorystyczny - ten sam co dla operatora (wybór „kolor” A + C vs „B+D” wciąż otwarty)?
-10. Miejsce w Figmie i breakpointy (domyślnie strona „dashboard”, 1440 / 810 / 390).
+1. Nawigacja w nagłówku skopiowana od operatora („Dla Operatora” itd.) - jakie menu ma rola MC?
+2. Opisy raportów (szczególnie „Statystyki instytucji”, „Punkty adresowe”) - do potwierdzenia.
+3. Tablet 810 i mobile 390 - później.
