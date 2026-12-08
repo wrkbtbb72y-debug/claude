@@ -176,6 +176,8 @@ Pozostałe ramki MC (`9472:202`, `9509:599`, `9464:166`) - bez tych poprawek.
   raporty w jednej kolumnie. Legendy wykresów 5 dni zawijane (korekty: „Zamknięta” w drugiej linii).
 - Paski proporcji przeskalowane do nowej szerokości (stałe szerokości segmentów).
 
+Powód „Błędne dane o dostępie do Internetu” skrócony do „Błędne dane o dostępie” (2026-12-08, wszystkie ramki).
+
 ## Otwarte pytania (TODO)
 
 1. Nawigacja w nagłówku skopiowana od operatora („Dla Operatora” itd.) - jakie menu ma rola MC?
