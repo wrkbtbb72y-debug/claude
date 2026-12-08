@@ -72,6 +72,7 @@ Poprawność: tak `#4C9F6B`, nie `#D96A98` (róż), nie wiem `#B8C2CC` (od 2026-
 Kolor sekcji wg wzoru z dashboardu operatora (niebieski = pierwsza sekcja, morski = druga).
 
 Liczby są **przykładowe** (spójne sumy: weryfikacje 12 486, korekty 3 742). Opisy raportów - robocze, do potwierdzenia.
+Opis „Niedopełnienie obowiązków” zatwierdzony (2026-12-08): „Podmioty bez wymaganego sprawozdania” (w obu dashboardach MC).
 
 ## Zmiany wg uwag Ani (2026-12-08)
 
