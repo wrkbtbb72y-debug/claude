@@ -19,6 +19,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   W masce las wszędzie (też jasne polany w lewym górnym rogu).
 - Obrys koron cieńszy płynnie (nie skokami): ok. 4 px z przodu -> ok. 2,2 px z tyłu (@2x), linie między koronami proporcjonalnie;
   im dalej, tym jaśniejszy obrys i tym więcej tonalnego kreskowania ze zdjęcia w koronach - korony przechodzą płynnie w krajobraz.
+- Głębokie cienie (prośba Piotra): najciemniejsze ~10% lądu na zdjęciu (wygładzone, tylko spójne kieszenie) - gęsta krzyżówka; bez dróg, domów i torów.
 - Domy w oddali (9): miejsca odczytane ze zrzutu (`FAR_HOUSES`), w ich okienkach te same płaszczyzny ze zdjęcia, tło dali bez zmian.
 - Wiadukt: droga NAD torami - pomost z krawędziami i ścianą czołową rysowany na końcu, tory pod spodem (preset herd2).
 - Korony: im bliżej, tym większe - przy dolnej krawędzi ok. 3x (wygładzanie i odstęp wierzchołków rosną z odległością).
