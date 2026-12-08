@@ -299,19 +299,22 @@ cu |= np.isin(lab_, 1 + np.where(hs_ < 300)[0])                     # bez drobny
 cu |= ndi.binary_closing(cu, iterations=5) & front & trees_d & ~built_d   # z przodu prawie bez prześwitów
 clab = np.where(cu & (clab == 0), ndi.grey_dilation(clab, size=11), clab)
 clab = np.where(cu, ndi.grey_dilation(clab, size=3) * (clab == 0) + clab, 0)
-ew = np.where(zone, np.where(land_t > 0.72, 4, np.where(land_t > 0.40, 3, 2)),   # w lesie z maski: przód 4, środek 3, tył 2
-              np.where(ct > 0.6, 4, np.where(ct > 0.35, 3, 2)))
-outer = np.zeros((h, w), bool)
-for it in (2, 3, 4):
-    outer |= (ew == it) & cu & ~ndi.binary_erosion(cu, iterations=it)
-bnd_ = segmentation.find_boundaries(clab, mode='thick') & cu & ~outer   # granice między koronami
-bnd_ = ndi.binary_dilation(bnd_, iterations=1, mask=(ct > 0.45) & cu) | bnd_
-brk = ndi.gaussian_filter(np.random.RandomState(5).randn(h, w), 2.5) > (0.25 - 0.45 * ct)   # przerwy: kępy się zlewają (w dali bardziej)
-inner = bnd_ & brk
-ink[cu] = cshade[cu]
-ow = np.where(zone & (land_t <= 0.72), np.where(land_t > 0.40, 0.82, 0.72), 0.95)   # środek i tył odrobinę jaśniej
+# obrys koron o płynnie zmiennej grubości (z odległości od brzegu, z antyaliasingiem): przód ok. 4 px, ku tyłowi płynnie cieńszy
+lt = np.where(zone, land_t, ct)
+wid = 2.2 + 1.9 * lt                                                # grubość obrysu zewnętrznego (px przy 2x)
+dist_in = ndi.distance_transform_edt(cu)
+outer = np.clip(wid - dist_in + 0.5, 0, 1) * cu
+bl = segmentation.find_boundaries(clab, mode='inner') & cu & (dist_in > wid)   # granice między koronami
+dB = ndi.distance_transform_edt(~bl)
+inner = np.clip(wid * 0.42 - dB + 0.5, 0, 1) * cu * (dist_in > wid * 0.6)
+nz = ndi.gaussian_filter(np.random.RandomState(5).randn(h, w), 2.5)
+inner *= np.clip((nz - (0.25 - 0.45 * ct)) * 5, 0, 1)                # przerwy z miękkimi końcami: kępy się zlewają
+# ton koron łączy się z krajobrazem: im dalej, tym więcej tonalnego kreskowania ze zdjęcia w koronie (jak las w dali)
+far_tone = hatch(52, per, np.clip((dark - 0.32) * 0.55 * per, 0, None)) * 0.38 * np.clip((0.65 - lt) / 0.65, 0, 1) ** 1.3
+ink[cu] = np.maximum(cshade, far_tone)[cu]
+ow = np.where(zone, 0.82 + 0.13 * lt, 0.95)                          # obrys płynnie jaśniejszy ku tyłowi
 ink = np.maximum(ink, outer * ow)
-ink = np.maximum(ink, inner * 0.75 * ow / 0.95)
+ink = np.maximum(ink, inner * 0.85 * ow / 0.95)
 
 # strefa zabudowy: zdjęcie dzielone na płaszczyzny (felzenszwalb) - ściana, połać dachu, uliczka, ogródek - każda
 # płaszczyzna płaskim tonem kreskowania, granice o wyraźnym kontraście obrysowane. Tak domy i drogi mają kształty ze zdjęcia.
