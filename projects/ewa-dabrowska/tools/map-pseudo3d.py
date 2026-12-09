@@ -4,7 +4,8 @@ Drzewa dostają wysokość (kopuły koron z grudkami), są "wyciągane" w górę
 (im bliżej dołu kadru, tym wyższe), oświetlone z lewej-góry, z cieniem rzuconym w prawo-dół.
 Brzegi rzeki dostają widoczną skarpę (ląd wyżej niż woda). Napisy i ikony Google wymazane.
 
-Użycie: python3 -I map-pseudo3d.py src.jpg out.png [horyzont_y=78]
+Użycie: python3 -I map-pseudo3d.py src.jpg out.png [maska_wody.png] [horyzont_y=78]
+Maska wody (biała = rzeka) od Piotra ma pierwszeństwo przed automatyczną; rzeka jest wtedy jasna i nic jej nie zasłania.
 Wynik jest bazą dla map-engrave-v2.py (rycina).
 """
 import sys
@@ -14,7 +15,8 @@ import scipy.ndimage as ndi
 from PIL import Image
 
 src = np.asarray(Image.open(sys.argv[1]).convert('RGB')).astype(np.float32)
-HZ = float(sys.argv[3]) if len(sys.argv) > 3 else 78.0
+WMASK = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3] else None
+HZ = float(sys.argv[4]) if len(sys.argv) > 4 else 78.0
 h, w, _ = src.shape
 yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
 
@@ -50,6 +52,17 @@ cv2.polylines(band, [np.array([(1100, 365), (1180, 420), (1270, 470), (1370, 510
 loose = (loc_std < 10) & (G - R > 15) & (B - R > 25) & (L > 55) & (L < 140)
 wat |= ndi.binary_opening(loose & (band > 0), iterations=1)
 wat = ndi.binary_fill_holes(ndi.binary_closing(wat, iterations=6))
+if WMASK:                                       # pełne koryto zaznaczone przez Piotra
+    wat = np.asarray(Image.open(WMASK).convert('L')) > 127
+    tb = np.zeros((h, w), bool)
+    tb[box] = True                              # przerwy w cienkiej nitce rzeki pod napisami Google -> domknąć
+    wat |= ndi.binary_closing(wat, iterations=8) & tb
+    e = 14                                      # maska nie dochodzi do krawędzi kadru -> przedłużyć ostatnie pewne rzędy/kolumny
+    wat[h - e:] |= wat[h - e - 1][None, :]
+    wat[:, w - e:] |= wat[:, w - e - 1][:, None]
+    grow = loose & ndi.binary_dilation(wat, iterations=25) & ~sky   # skrawki wody tuż przy masce (np. pod ikoną Google)
+    lg, _ = ndi.label(grow | wat)
+    wat = np.isin(lg, np.unique(lg[wat]))
 land = ~wat & ~sky
 
 ref = ndi.percentile_filter(ndi.zoom(L, 0.25, order=1), 70, size=15)
@@ -107,19 +120,18 @@ for k in range(1, 60):
     shadow = np.maximum(shadow, (sh > k * slope).astype(np.float32))
 shadow = ndi.gaussian_filter(shadow, 1.0)
 base *= (1 - 0.42 * shadow * land)[..., None]
-base[wat] *= (1 - 0.30 * shadow[wat])[..., None]
 
-# skarpa: daleki brzeg (ląd nad wodą w kadrze) "zwisa" nad wodą o kilka px, ciemniejsza ziemia z jasnym rantem
+# skarpa: daleki brzeg (ląd nad wodą w kadrze) - pas ziemi na lądzie tuż nad wodą (woda nie jest zasłaniana)
 bankH = 1 + 7 * s
 bank = np.zeros((h, w), bool)
 for k in range(1, 9):
     sh = np.zeros((h, w), bool)
-    sh[k:] = land[:-k]
-    bank |= sh & wat & (k <= bankH)
+    sh[:-k] = wat[k:]
+    bank |= sh & land & (k <= bankH)
 earth = np.array([118, 108, 92], np.float32)
 bt = np.clip(ndi.gaussian_filter(bank.astype(np.float32), 0.8), 0, 1)
 base = base * (1 - bt[..., None] * 0.85) + (earth * (0.80 + 0.25 * blob(1.0)[..., None] * 0.3)) * bt[..., None] * 0.85
-rim = land & ndi.binary_dilation(bank, iterations=1) & ~bank
+rim = land & ndi.binary_dilation(bank, iterations=1) & ~bank & ~ndi.binary_dilation(wat, iterations=1)
 base[rim] = base[rim] * 0.85 + 255 * 0.15
 
 # --- wyciąganie drzew w górę (malarz: od horyzontu do dołu, bliższe zasłaniają dalsze)
@@ -145,6 +157,8 @@ for y in range(int(HZ), h):
     cc = crown[y, cols]
     for k in range(0, Kmax):
         m = hc >= k
+        if k:
+            m &= ~wat[max(y - k, 0), cols]                             # korony nie zasłaniają rzeki
         if not m.any():
             break
         yk = y - k
@@ -161,6 +175,9 @@ for y in range(int(HZ), h):
         out[yk, c] = col
 
 out[~sky] *= np.array([1.14, 1.0, 0.82])     # zdjęcie ma silną niebieską dominantę (niebo bez zmian)
+# rzeka jasna i w pełni widoczna: blady, chłodny szary z lekką fakturą
+pale = np.array([200, 210, 212], np.float32) * (1 + 0.025 * ndi.gaussian_filter(rs.randn(h, w), (1.5, 12))[..., None] / 0.05)
+out[wat] = (0.80 * pale + 0.20 * out)[wat]
 Image.fromarray(out.clip(0, 255).astype(np.uint8)).save(sys.argv[2])
 np.save(sys.argv[2].rsplit('.', 1)[0] + '-water.npy', wat)
 print('ok', H.max(), tree.mean(), wat.mean())
