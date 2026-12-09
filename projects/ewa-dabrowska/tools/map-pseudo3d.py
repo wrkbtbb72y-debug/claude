@@ -4,7 +4,9 @@ Drzewa dostają wysokość (kopuły koron z grudkami), są "wyciągane" w górę
 (im bliżej dołu kadru, tym wyższe), oświetlone z lewej-góry, z cieniem rzuconym w prawo-dół.
 Brzegi rzeki dostają widoczną skarpę (ląd wyżej niż woda). Napisy i ikony Google wymazane.
 
-Użycie: python3 -I map-pseudo3d.py src.jpg out.png [maska_wody.png] [horyzont_y=78] [maska_ścieżek.png]
+Użycie: python3 -I map-pseudo3d.py src.jpg out.png [maska_wody.png] [horyzont_y=78] [maska_ścieżek.png] [profil=klos|gory]
+Profil gory (Pełzacze, zrzut z Google Earth już oczyszczony): bez wody i napisów, niebo po kolorze (spójne z górną krawędzią),
+perspektywa od horyzont_y (np. podnóże gór), drzewa wyżej - na zboczach drobna faktura koron.
 Maska wody (biała = rzeka) od Piotra ma pierwszeństwo przed automatyczną; rzeka jest wtedy jasna i nic jej nie zasłania.
 Wynik jest bazą dla map-engrave-v2.py (rycina).
 """
@@ -17,7 +19,8 @@ from PIL import Image
 src = np.asarray(Image.open(sys.argv[1]).convert('RGB')).astype(np.float32)
 WMASK = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3] else None
 HZ = float(sys.argv[4]) if len(sys.argv) > 4 and sys.argv[4] else 78.0
-PMASK = sys.argv[5] if len(sys.argv) > 5 else None   # ścieżki, których korony nie mogą zasłonić (Kłos)
+PMASK = sys.argv[5] if len(sys.argv) > 5 and sys.argv[5] else None   # ścieżki, których korony nie mogą zasłonić (Kłos)
+PROF = sys.argv[6] if len(sys.argv) > 6 else 'klos'
 h, w, _ = src.shape
 yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
 
@@ -29,6 +32,8 @@ txt[box] = ((B > 170) & (B - R > 40))[box]
 txt = ndi.binary_dilation(txt, iterations=4)
 txt[1020:1095, 1960:] = True
 img = cv2.inpaint(src.clip(0, 255).astype(np.uint8), txt.astype(np.uint8), 7, cv2.INPAINT_TELEA).astype(np.float32)
+if PROF == 'gory':
+    img = src.copy()
 R, G, B = img[..., 0], img[..., 1], img[..., 2]
 L = img.mean(2)
 
@@ -64,6 +69,12 @@ if WMASK:                                       # pełne koryto zaznaczone przez
     grow = loose & ndi.binary_dilation(wat, iterations=25) & ~sky   # skrawki wody tuż przy masce (np. pod ikoną Google)
     lg, _ = ndi.label(grow | wat)
     wat = np.isin(lg, np.unique(lg[wat]))
+if PROF == 'gory':                              # niebo: gładki błękit połączony z górną krawędzią; bez wody
+    sk = (B - R > 45) & (B > 100) & (loc_std < 5)
+    ls_, _ = ndi.label(sk)
+    sky = np.isin(ls_, np.unique(ls_[0][ls_[0] > 0]))
+    sky = ndi.binary_fill_holes(ndi.binary_closing(sky, iterations=2))
+    wat = np.zeros((h, w), bool)
 land = ~wat & ~sky
 
 ref = ndi.percentile_filter(ndi.zoom(L, 0.25, order=1), 70, size=15)
@@ -74,6 +85,10 @@ tree = ndi.binary_closing(tree, iterations=1) & land
 
 # --- perspektywa: wysokość obiektu w px rośnie liniowo od horyzontu do dołu kadru
 s = np.clip((yy - HZ) / (h - HZ), 0, 1)
+if PROF == 'gory':                               # bez pojedynczych ciemnych plamek trawy na bliskiej łące
+    lt, nt = ndi.label(tree)
+    szt = ndi.sum(tree, lt, range(1, nt + 1))
+    tree &= ~(np.isin(lt, 1 + np.where(szt < 40)[0]) & (s > 0.2))
 rs = np.random.RandomState(5)
 
 
@@ -94,6 +109,8 @@ Hmax = 2.5 + 40 * s
 var = np.clip(0.80 + 0.22 * bump, 0.45, 1.25)         # grudki na wierzchu koron (skala korony)
 H = tree * edge * np.minimum(Hmax * var, 1.0 + 2.6 * wid * (0.5 + s))
 H = ndi.gaussian_filter(H, 0.6) * tree
+if PROF == 'gory':                               # korony przecięte dolną krawędzią kadru nie maleją ku niej (bez pasów)
+    H[h - 8:] = np.maximum(H[h - 8:], H[h - 9][None, :] * tree[h - 8:])
 if PMASK:                                   # drzewa tuż pod ścieżką niższe: korona kończy się przed ścieżką (ścieżka widoczna)
     pth = ndi.binary_dilation(np.asarray(Image.open(PMASK).convert('L')) > 127, iterations=2)
     up = np.full(w, 1e6, np.float32)
@@ -156,35 +173,45 @@ leaf = 0.6 * blob(1.8) + 0.4 * blob(0.8)          # kępki liści, izotropowe (b
 Hsm = ndi.gaussian_filter(H, 2.5)
 gxs = np.gradient(Hsm, axis=1) / np.maximum(Hmax, 1) * 8
 sides = np.clip(0.88 + 0.35 * gxs, 0.55, 1.25)          # bok zwrócony w lewo (do światła) jaśniejszy
+if PROF == 'gory':                               # gradient przy dolnej krawędzi kadru jest jednostronny -> ciemna linia
+    crown[h - 4:] = crown[h - 5]
 Hs = np.round(H).astype(int)
 Kmax = int(Hs.max()) + 1
-for y in range(int(HZ), h):
-    row = Hs[y]
+yend = h if PROF == 'klos' else h + Kmax          # gory: wirtualne rzędy pod kadrem - przy dolnej krawędzi widać wierzchy koron, nie pasy podstaw
+for y in range(int(HZ) if PROF == 'klos' else 0, yend):
+    y0 = y if y < h else max(2 * h - 2 - y, 0)        # pod kadrem: rzędy odbite lustrzanie (korony zmienne jak wyżej)
+    row = Hs[y0]
     cols = np.nonzero(row > 0)[0]
     if cols.size == 0:
         continue
     hc = row[cols]
-    cc = crown[y, cols]
+    cc = crown[y0, cols]
     for k in range(0, Kmax):
         m = hc >= k
         if k:
-            m &= ~wat[max(y - k, 0), cols]                             # korony nie zasłaniają rzeki
+            m &= ~wat[min(max(y - k, 0), h - 1), cols]                 # korony nie zasłaniają rzeki
         if not m.any():
             break
         yk = y - k
         if yk < 0:
             break
+        if yk >= h:
+            continue
         c = cols[m]
         q = k / np.maximum(hc[m], 1)                                 # 0 = podstawa, 1 = czubek
         f = 0.50 + 0.50 * q ** 0.6                                   # dół korony w cieniu, czubek w świetle
         side = dark_g + (lit_g - dark_g) * np.clip(0.50 + 0.30 * leaf[yk, c], 0, 1.1)[:, None]
-        side = side * sides[y, c][:, None]
+        side = side * sides[y0, c][:, None]
         top = cc[m]
         wt = np.clip((q - 0.80) / 0.20, 0, 1)[:, None]               # wierzch = tekstura zdjęcia, bok = faktura liści
         col = (side * (1 - wt) + top * wt) * (f * (1 + 0.20 * leaf[yk, c]))[:, None]
         out[yk, c] = col
         tdraw[yk, c] = True
 
+if PROF == 'gory':                               # zbocza w dali: rzeźba terenu ze zdjęcia zostaje, korony tylko jako drobna faktura
+    wf = (np.clip(1 - s / 0.35, 0, 1) * 0.75 * land)[..., None]
+    far = img * (0.80 + 0.30 * np.clip(shade, 0.6, 1.3))[..., None] * 1.08
+    out = out * (1 - wf) + far * wf
 out[~sky] *= np.array([1.14, 1.0, 0.82])     # zdjęcie ma silną niebieską dominantę (niebo bez zmian)
 # rzeka jasna i w pełni widoczna: blady, chłodny szary z lekką fakturą
 pale = np.array([200, 210, 212], np.float32) * (1 + 0.025 * ndi.gaussian_filter(rs.randn(h, w), (1.5, 12))[..., None] / 0.05)

@@ -24,6 +24,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   zegar „1985”, „Image © 2026 Airbus / Landsat / Copernicus”, logo Google Earth, data i wysokość punktu widzenia, ramka okna.
   Niebo wypełnione gładko (inpaint), trawa i las klonowane z sąsiedztwa, żeby nie było rozmytych plam.
   Plik `content/mapy/masks/pelzacze-src.jpg` (2000 × 1124). Założenie: to następna sekcja, Pełzacze - do potwierdzenia.
+- Baza 3D (prośba Piotra, jak przy Kłosie): `tools/map-pseudo3d.py` z profilem `gory` (6. argument; horyzont_y = 430 = podnóże
+  gór): bez wody i napisów, niebo po kolorze, kępy drzew na hali wyciągnięte w górę z cieniem w prawo-dół, na zboczach rzeźba
+  terenu ze zdjęcia zostaje (korony tylko jako faktura), przy dolnej krawędzi kadru wierzchy koron zamiast pasów podstaw.
+  Wynik `content/mapy/masks/pelzacze-base-3d.jpg` + maski `pelzacze-trees.png`, `pelzacze-shadow.png`.
 
 ### 2026-12-09 · Kłos: baza 3D i rycina (pogranicze, Bug) - ✅ (wariant bez znikania wstawiony do Framera)
 - Prośba Piotra: obrazek do następnej sekcji (Kłos). Jego zrzut to płaska mapa satelitarna nałożona na perspektywę, nie model 3D,
