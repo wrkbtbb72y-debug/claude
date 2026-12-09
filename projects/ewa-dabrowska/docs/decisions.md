@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-09 · Locations: nowa grafika Herda (pierwsza mapa sekcji) - ✅
+- Prośba Piotra: podmiana grafiki w warstwie `eGJ5ubBK1` (komponent locations-map, wariant Herd) na jego nowy plik z czerwoną pinezką.
+- Plik `content/mapy/location-herd-v3-final-map.jpg` (2000 × 1296), punkt kadru 50% / 50% (pinezka). Cofnięcie: historia wersji Framera.
+
 ### 2026-12-08 · /prace IN SITU: opóźnienie Herda 100 → 200 px (oba breakpointy) - ✅
 - Prośba Piotra: większy odstęp między górą mapy a górą wiersza „Rouen, France” (panel Herd), żeby przy scrollu w dół panel
   musiał pokonać dłuższą drogę, zanim się zatrzyma. Opóźnienie Herda +100 px wg wzoru z `framer-map.md` (tory, R, komórka,
