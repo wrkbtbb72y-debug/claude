@@ -652,7 +652,7 @@ if EXTRA.get('farforest'):                                           # ciemny la
     ffk = ffm * np.where(top, ndi.gaussian_filter(cov.astype(np.float32), 0.7), 1) * ~ndi.binary_dilation(trees, iterations=2)  # korony z bazy 3D na wierzchu
     gap = ffm * top * (1 - ndi.gaussian_filter(cov.astype(np.float32), 1.5))
     ink = ink * (1 - 0.8 * gap)
-    ink = ink * (1 - ffk) + fft * ffk * 0.85
+    ink = ink * (1 - ffk) + fft * ffk * 0.62
 
 if EXTRA.get('midforest'):                                           # las nad rzeką w środkowej części kadru (Kłos): ciemniejszy jak las
     y0m, y1m, y2m = [v * S for v in EXTRA['midforest']]              # pod horyzontem - cieniowane strony koron i szczeliny między nimi
