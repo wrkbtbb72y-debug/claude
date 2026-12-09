@@ -52,9 +52,18 @@ Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · **Strona 404 (
 `VzrrcKmZt` · Venue `N7AuqP9nD` · City `p75Rs9FWW` · Country `qQ9KgIhrq` · Type `VtyAOyIX1` (Solo,
 Group, International, Festival, Open-air) · Link `mM2hTlwr3`.
 
-## Strona Works `/prace` `qW27uWrNS` (dawniej `/works`; Layout Template „Strona ze stopką” od 2026-11-30) (breakpointy Desktop `tGNBX0wX_` i Desktop Large `VtETNlscV`)
+## Strona Works `/prace` `qW27uWrNS` (dawniej `/works`; Layout Template „Strona ze stopką” od 2026-11-30) (breakpointy Desktop `tGNBX0wX_`, Desktop Large `VtETNlscV`, Tablet `cLh1ptabp`, Phone `kp7q3ZJFG`)
 
 Breakpointy (2026-12-04): Desktop `tGNBX0wX_` (≤ 1439 px, primary) i **Desktop Large Primary** `VtETNlscV` (≥ 1440 px, replika).
+**Tablet i Phone (2026-12-09):** Tablet `cLh1ptabp` (810-1199) i Phone `kp7q3ZJFG` (≤ 809), repliki Desktopu; Desktop teraz 1200-1439.
+Nadpisania: works-main `W2sobAmNN` padding boczny T 32 / P 20. **Phone:** works-columns `AxDnxynVv` = grid 2 kolumny (gap 40/16, padding 32/0/120/0),
+kolumny gap 48 i **bez paralaksy** (`parallaxEffect` null). Lista (widok List): T - zdjęcia 88 px, kategoria `FQonh0puf` 150 px;
+P - wiersz `K3gjPpJap` pionowo (gap 12): tytuł/miejsce/rok → kategoria → zdjęcia 76 px.
+⚠ Sekcja Locations `uUDtekXyR` na Phone **jeszcze niedopasowana** (sztywne px animacji sticky - mapa i panele obok siebie, tekst ucięty).
+**Szablon „Strona ze stopką” `S7IqzysRp`:** breakpointy Desktop `s0jbmt45R` (≥ 1200), Tablet `r4Oz1sLKw`, Phone `L27YAYNom`.
+navi-top `ivAe2vpXt` jak na Home (T padding 18/20; P 12, Line inset 16, Arrow scale 0,7, Back gap 2, pozostałe kontrolki z Home Phone).
+Stopka: footer-top `M_fSPXRNs` padding T 120/32/60/32, P 100/20/40/20; P: `iduELNPQG` pionowo (gap 40), wideo `IbZmjEP2u` 320 px wys.,
+email-row z zawijaniem; footer-bottom `ekLgvhKcb` boki T 32 / P 20; meta `aZCflgMmK` T space-between, P pionowo (gap 8).
 **Od 2026-12-04 Desktop ma ten sam układ co Desktop Large** (paddingi, gapy, stacki, widoczność - zob. decisions.md), więc opisy
 „tylko Desktop Large” / „na Desktop ukryta” niżej są historyczne.
 

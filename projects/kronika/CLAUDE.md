@@ -136,6 +136,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   instancją usuniętego lub innego komponentu. Po zmianach w komponentach na „Buttons” (np. gdy zestaw dostanie
   nowe ID) sprawdzić, czy instancje na makietach nadal wskazują na „Buttons”, i w razie potrzeby przepiąć je
   (`swapComponent` + ponowne ustawienie właściwości).
+  **Wymiary z treści (użytkownik, 2026-12-09):** komponenty przycisków mają szerokość i wysokość **Hug** - instancja
+  ustawiona w auto layoucie na Hug dostaje poprawne wymiary z paddingów ze „Specyfikacji przycisków” (46 px: padding 32
+  po bokach; 44 px z ikoną: 16 / 4 / 12). W makietach nie nadawać instancjom stałej szerokości; wyjątek: Mobile - Fill.
 - **Breadcrumbs (okruszki) w Figmie - zasada (użytkownik, 2026-12-07):** zestaw komponentów **„Breadcrumbs”**
   `10954:1660` (oryginał, strona „Buttons”, „Specyfikacja przycisków” → „Sekcja – Breadcrumbs” → „Grupa - Komponent
   Breadcrumbs” `10954:1650`), właściwość **Tło = Jasne** `10941:44992` / **Ciemne** `10954:1652`. **Na wszystkich
@@ -211,7 +214,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   logowania / regulaminu / RODO), preset „In-body Link”.
 - **Komponent „Przycisk CTA 46 px”** (`bT8q02SAV`, Framer, 2026-12-07; odpowiednik Figmy `10090:448`): warianty
   **Primary** `FSVM0NTh_` (#1A1A1A, tekst biały) i **Secondary** `X7KKMspUI` (białe, ramka 1 px #1A1A1A) + hover
-  (Primary #333333, Secondary #F6F6F6 - kolory hover dobrane przez Claude, do akceptacji); 46 px, padding 0/32,
+  (Primary #333333, Secondary #F6F6F6 - kolory hover dobrane przez Claude, do akceptacji); 46 px, padding 0/32
+  (Figma od 2026-12-09: Hug, padding 15,5/32 - instancje bez stałej szerokości, poza Mobile),
   preset Button, właściwość tekstowa „Etykieta” (`ajNnhJcjL`). Użyty na rejestracji („Anuluj” / „Dalej”, 200 px;
   na Mobile po połowie szerokości).
 - Presety tekstu są responsywne (sloty `medium` ≥1024, `small` ≥768): np. „Nazwy sekcji”
@@ -219,6 +223,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 ## Stałe zasady projektowe (Figma)
 
+- **Ogonki liter nie mogą być przycinane (stała zasada użytkownika, 2026-12-09; zasada ogólna w głównym `CLAUDE.md`):** ramka z tekstem nie może mieć włączonego
+  „Clip content”, jeśli dolne ogonki (ę, j, y, p, g) wychodzą poza nią. Dotyczy zwłaszcza komponentu „Link” (styl Button Thin,
+  interlinia 15 px przy 15 px - ogonki wystają ok. 2 px poniżej ramki tekstu). Przy nowych ramkach z tekstem wyłączać przycinanie
+  albo dać tekstowi interlinię ≥ 120 %; po zmianie sprawdzać screenshotem w powiększeniu.
 - **Zawsze 4 breakpointy (stała zasada użytkownika, 2026-11-26):** każdą makietę w tym projekcie robimy
   w czterech wersjach - **Desktop Large (1440)**, **Desktop Small (1024)**, **Tablet (810)** i **Mobile (390)**.
   Gdy użytkownik da makietę jednego breakpointu, pozostałe robimy jako kopie obok (w rzędzie na prawo, w kolejności DL, DS, Tablet, Mobile, wyrównane do góry,
@@ -291,6 +299,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „Color 3” (`dppKln7gC`, domyślnie #1A1A1A) - w instancjach ustawiamy kolor: „Czytaj więcej” / „Zobacz
   wszystkie” = #173EA3, „Strona instytucji” = #1A1A1A. „Zobacz wszystkie” w komponencie „tytuł sekcji”
   (`Ry_ugVwNR` + warianty) ma #173EA3 wpisany w tekst. Wariant hover „Mobile” zostaje z tokenem „Kronika Blue Hover”.
+- **Strony-nagłówki kategorii w panelu „Pages” (decyzja użytkownika, 2026-12-09):** Figma nie pozwala stylować
+  nazw stron, więc nagłówek = kreska „▍” + pogrubione litery Unicode (Mathematical Sans-Serif Bold, U+1D5D4…;
+  „Ó” = pogrubione O + U+0301, „Ł” zostaje zwykłe - brak pogrubionego odpowiednika). Pierwsza: oryginał
+  `10925:60649` „▍𝗦𝗧𝗥𝗢𝗡𝗬 𝗣𝗨𝗕𝗟𝗜𝗖𝗭𝗡𝗘 𝗚Ł𝗢́𝗪𝗡𝗘 - 𝗖𝗜𝗘𝗠𝗡𝗬 𝗛𝗘𝗔𝗗𝗘𝗥” (zmiana w oryginale na prośbę użytkownika).
+  Druga: `11257:59176` „▍𝗦𝗧𝗥𝗢𝗡𝗬 𝗣𝗨𝗕𝗟𝗜𝗖𝗭𝗡𝗘 𝗣𝗢𝗕𝗢𝗖𝗭𝗡𝗘” (było „STRONY PUBLICZNE poboczne”, ujednolicone do
+  wersalików). Wada: wyszukiwarka stron nie znajdzie ich po zwykłym tekście.
 
 ## Ustalenia i decyzje
 
@@ -2229,7 +2243,125 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   pól formularza). We Framerze jest ramka informacyjna „Zarejestruj konto” na Kolekcjach (`wa_CqtzF1`) - kandydat na Alert Informacja.
   Nic do przeniesienia (praca w oryginale).
 
+- 2026-12-09 - **Figma (ORYGINAŁ, link użytkownika do oryginału): pola tekstowe 48 → 42 px** (prośba użytkownika). Wzornik
+  „Pole formularza - wzornik” leży teraz na stronie **„7. Moje konto”** jako ramka `11243:47824` (w kopii roboczej go nie ma).
+  W zestawie „Pole formularza” `10365:1726` (16 wariantów: Tekst / Hasło × 8 stanów) ramka „Pole” (FIXED) 48 → **42**;
+  komponenty 76 → 70 (Błąd 104 → 98). 60 instancji przejęło zmianę (rejestracja krok 1 × 4 breakpointy, logowanie
+  formularzem × 4, przykłady we wzorniku); makiety Hug, więc niższe. Nadpisań wysokości „Pole” w instancjach nie było.
+  Napis „46 px wysokości” na górze wzornika (`11243:47825`) bez zmian - do decyzji użytkownika.
+  Nic do przeniesienia (praca w oryginale).
+
+- 2026-12-09 - **Figma (kopia robocza): wzornik „Pole formularza” - sekcja „Przypadki użycia (na wzór GOV.UK)”** (prośba
+  użytkownika: porównanie z GOV.UK Design System + nowe przypadki). Użytkownik wkleił wzornik do kopii na stronę „Page 9”
+  (`12082:2`, ramka `12082:4`, zestaw `12082:12`; sekcja „Stany” ukryta). Nowa sekcja `12084:14` przed „Stany”, w stylu
+  tabeli „Stany” (przypadek / opis / przykład): (1) **pytanie nad polem** - obecna etykieta Table Bold 14 vs propozycja A
+  **H4 - Nagłówki** vs B **Body 2** (do decyzji); (2) **szerokość wg liczby znaków** - szerokość = n × 9,1 px (cyfra
+  Button Thin) + 32 px: 20 → 214, 10 → 123, 5 → 78, 4 → 69, 3 → 60, 2 → 51; (3) **pytanie z podpowiedzią** - podpowiedź
+  Body 4 Thin #656766 między pytaniem a polem (odstępy 4 / 8); (4) **pole z jednostką** i (5) **prefiks / sufiks** - szary
+  blok #F6F6F6, ramka #E5E5E5, Button Thin, padding 0/12, 42 px, wspólna krawędź z polem (odstęp −1). Przykłady to
+  instancje komponentu (bez placeholderów, jak GOV.UK). Wpis w `docs/przeniesienia.md`.
+  Do decyzji: styl pytania (A/B), czy tekst pomocniczy w komponencie przenieść nad pole, czy prefiks/sufiks zrobić komponentem.
+- 2026-12-09 - **Figma (kopia robocza): „Pole formularza” - ikona błędu w polu po prawej** (prośba użytkownika, wzór ze
+  zrzutu: ikona w środku pola). Warianty Błąd (Tekst `12082:55`, Hasło `12082:145`): lucide/circle-alert przeniesiona
+  z komunikatu do ramki „Pole”, 20 px (jak check w Poprawne), w Haśle przed okiem; komunikat pod polem sam tekst.
+  Wpis w `docs/przeniesienia.md`.
+- 2026-12-09 - **Decyzja użytkownika: pytanie nad polem (etykieta jako pełne pytanie) w stylu „Body 4 Thin”** (15 px / 400,
+  #1A1A1A, gwiazdka Kronika Red). W kopii wiersz „Pytanie nad polem” `12084:64`: jeden przykład, propozycje A (H4) i B (Body 2)
+  usunięte, opis zaktualizowany. Wiersz „Pytanie z podpowiedzią” `12084:192` ma jeszcze pytanie w H4 - do ujednolicenia, jeśli
+  użytkownik potwierdzi.
+- 2026-12-09 - Sekcja „Przypadki użycia” `12084:14` (kopia): **kolumna opisów usunięta** (prośba użytkownika) - zostały
+  kolumny Przypadek i Przykład. Specyfikacja przypadków (wymiary, kolory, odstępy) jest tylko w notatkach wyżej.
+- 2026-12-09 - **Figma (ORYGINAŁ, prośba użytkownika z linkiem do oryginału): „Pole formularza - przypadki użycia”**
+  `11261:14657` na stronie „formularz rejestracyjny” (x 5841, y 8438; na prawo od wzornika alertów `11227:14594`, pod ramką
+  „stara kronika” - na wysokości alertów nie było miejsca). Ramka w stylu wzorników (biała, padding 80, odstęp 64, status
+  „Propozycja do akceptacji”, H1 + opis), w środku sekcja „Przypadki użycia” odbudowana 1:1 z kopii (API nie kopiuje między
+  plikami) na instancjach zestawu oryginału `10365:1726`. Ikona błędu w polu (zmiana z kopii) w oryginale jeszcze nie zrobiona.
+- 2026-12-09 - **Figma (ORYGINAŁ): wzornik „Pole formularza” `11243:47824` przeniesiony z „7. Moje konto” na stronę
+  „formularz rejestracyjny”** (decyzja użytkownika: „całe przenieś”, obok wzornika alertów) - x 5841, y 8438 (na prawo od
+  alertów `11227:14594`, pod „stara kronika”). Wzornik = kopia robocza: ikona błędu w polu (warianty Błąd zestawu `10365:1726`),
+  sekcja „Przypadki użycia” `11261:14662` przed ukrytą „Stany” (osobna ramka `11261:14657` usunięta), opis Błędu w „Stany”.
+  71 instancji zestawu nadal podpiętych (27 we wzorniku, 36 rejestracja, 8 logowanie).
+- 2026-12-09 - **Kopia robocza: wzornik „Pole formularza” `12082:4` usunięty** (prośba użytkownika - przeniesiony do
+  oryginału). Pusta strona „Page 9” (`12082:2`) też usunięta (prośba użytkownika). Instancji tego zestawu poza wzornikiem w kopii nie było.
+- 2026-12-09 - **Figma (ORYGINAŁ): „Alert” `11227:14668` - warianty 720 → 760 px** (prośba użytkownika: przykładowa treść
+  „Treść komunikatu: jedno lub dwa krótkie zdania…” w jednej linii; tekst 631 px, pole treści teraz 657). Warianty 132 → 109 px
+  wysokości. 5 instancji w tabeli „Typy” (`11229:14640` itd.) ma nadpisaną szerokość 720 i własne treści - bez zmian.
+- 2026-12-09 - **Figma (ORYGINAŁ): „Baner systemowy” `11228:14652` - 1440 → 1320 px (szerokość kolumny treści DL),
+  padding boczny 60 → 16** (prośba użytkownika: „za szerokie, padding za duży - standardowy”; 16 jak w „Alercie”, góra/dół
+  14 bez zmian). Instancji brak.
+- 2026-12-09 - **Figma (ORYGINAŁ): 2 makiety „Kontekst komunikatów”** (prośba użytkownika: zobaczyć alerty w kontekście),
+  strona „formularz rejestracyjny”, y 10700, pod wzornikiem pola formularza, z opisem nad każdą:
+  (1) `11266:14732` (x 5841) - kopia rejestracji krok 1 DL `10925:72022`: **baner systemowy Informacja** pod nawigacją
+  (pierwszy w „Section / Rejestracja”, Fill 1320), **Alert Błąd** na górze karty formularza („Popraw 2 pola w formularzu”, bez
+  akcji i zamknięcia, Fill), pola wypełnione, „Powtórz email” i „Hasło” w stanie Błąd; (2) `11266:15339` (x 7401) - kopia
+  logowania formularzem DL `11097:10699`: **Alert Sukces** nad polami („Konto zostało aktywowane”, z zamknięciem, odstęp 24)
+  + **Toast Informacja** „Wylogowano z konta.” (absolutnie, prawy dolny róg pierwszego ekranu: 60 od prawej, 24 od dołu 900 px).
+  Oryginalne makiety bez zmian. Uwaga: w rejestracji alert ma nad sobą odstęp karty 56 (reguła mówi 24) - do decyzji.
+- 2026-12-09 - **Figma (ORYGINAŁ): ikona zamykania lucide/x 20 → 16 px** we wszystkich wariantach „Alert” (5), „Baner
+  systemowy” (3) i „Toast” (3) - prośba użytkownika („za duża, zmień wszędzie”). Ramka „Zamknij” zostaje 20 × 22 (ikona
+  wyśrodkowana), obrys 2. Instancje przejęły zmianę; tekst „Anatomia” w „Zasadach” zaktualizowany.
+- 2026-12-09 - **Figma (ORYGINAŁ): infoboks hasła w rejestracji → instancja „Alert” Neutralny** (prośba użytkownika; zgodnie
+  z „Zasadami” wzornika alertów). Ramki „Podpowiedź / Hasło” zastąpione instancjami „Alert / Hasło” (bez tytułu, akcji
+  i zamknięcia, ta sama treść, Fill): DL `11269:15982`, DS `11269:15995`, Tablet `11269:16008`, Mobile `11269:16021`
+  i makieta kontekstu `11269:16034`. Stara ramka w zbiorczej „Frame 427320026” (`11216:23177`) zostawiona jako „przed”.
+  Kopia robocza nadal ma stary infoboks (komponentu Alert w kopii nie ma) - przy przenoszeniu rejestracji z kopii podmienić.
+- 2026-12-09 - **Figma (ORYGINAŁ): przycięte ogonki w linkach komunikatów** (zgłoszenie użytkownika: „Więcej informacji”).
+  „Clip content” wyłączone w ramkach „Akcja” wszystkich wariantów „Alert” (5) i „Baner systemowy” (3) oraz w „Nagłówek” wzornika
+  pola formularza `11243:47826`. Audyt strony „formularz rejestracyjny” (1476 tekstów): innych przypadków z ciasną interlinią brak;
+  graniczne (ok. 0,5 px, interlinia 120 %) w „Heading row” komponentów „Section heading” / „Section subheading” - nie ruszane.
+  Duże ramki „Content wrapper” w „Moje konto” (Tablet `11113:90613`, DS `11113:91056`) - link „Zasady RODO” (14/16) przy dolnej
+  krawędzi, możliwe przycięcie ok. 0,7 px; nie zmieniane (wyłączenie przycinania całej ramki mogłoby odsłonić inne elementy).
+- 2026-12-09 - **Figma (ORYGINAŁ): „3a. Toast - propozycje alternatywnego wyglądu (do wyboru)”** `11274:16017` we wzorniku
+  alertów `11227:14594`, pod sekcją „Toast” (prośba użytkownika). Zwykłe ramki (nie komponenty), po 3 typy (Sukces, Informacja,
+  Błąd) z treściami pasującymi do typu: **A** jasny z paskiem jak Alert (biel, cień, pasek 3 px + ikona w kolorze typu, akcja
+  link #173EA3); **B** ciemny w jednej linii (#1A1A1A, ikony w jaśniejszych odcieniach #6CCB8A / #9DB2F2 / #FF8FA0, akcja
+  w linii + separator); **C** pełne tło w kolorze typu, biały tekst. Komponent „Toast” `11228:14687` bez zmian - po wyborze
+  przebudować go wg wybranej propozycji.
+- 2026-12-09 - Użytkownikowi podoba się **oryginalny czarny toast**, ale jest za bardzo podobny do czarnego przycisku CTA.
+  Dodana sekcja **„3b. Toast ciemny - jak odróżnić go od przycisku”** `11287:18578` (pod 3a). Każda wersja stoi obok przycisku
+  „Zaloguj się” (`10090:440`), po 3 typy. Wersje: **0** obecny; **D1** pasek 4 px z lewej + ikona w jaśniejszym odcieniu koloru typu
+  (#6CCB8A / #9DB2F2 / #FF8FA0) - rekomendacja; **D2** etykieta Uppercase S z nazwą typu nad treścią; **D3** pasek czasu 3 px na dole;
+  **D4** grafit #2E2E2E + rogi 6 px (mniej spójne, bo w systemie wszystko ma ostre rogi). Czeka na wybór. Przy okazji wyłączone
+  przycinanie ramek „Treść” w komponencie „Toast” (`11228:14661` / `14671` / `14681`), zgodnie z zasadą o ogonkach.
+- 2026-12-09 - **Decyzja: Toast zostaje w obecnym wyglądzie** (czarne tło #1A1A1A, biała ikona i tekst, cień) - decyzja
+  użytkownika. Sekcje propozycji 3a `11274:16017` i 3b `11287:18578` usunięte ze wzornika alertów. Komponent `11228:14687`
+  bez zmian (poza wyłączonym przycinaniem ramek „Treść”).
+- 2026-12-09 - **Audyt kontrastu WCAG 2.2 AA: Alert, Baner, Toast** - wszystko spełnia wymagania. Tekst #1A1A1A na tłach
+  alertów 15,7-16,1:1, link #173EA3 8,4-8,6:1 (wymóg 4,5:1). Ikony i paski typu (wymóg 3:1): Informacja 8,4, Sukces 6,3,
+  Ostrzeżenie #9A5200 5,4 (najniższy), Błąd 7,3. Toast: biel na #1A1A1A 17,4:1. Uwagi bez niezgodności: przycisk „X” 20×22
+  (przy wdrożeniu obszar kliknięcia ≥ 24×24); link akcji bez podkreślenia (OK, bo stoi osobno, nie w zdaniu);
+  akcja w toaście („Cofnij”) różni się od treści tylko grubością; toast błędu nie powinien znikać sam (WCAG 2.2.1).
+
+- 2026-12-09 - **Figma (ORYGINAŁ, link użytkownika do oryginału): przyciski na stronie „1. formularz rejestracyjny”
+  zgodne ze stroną „Buttons”** (prośba użytkownika: „padding boczny za duży”; instancje z Hug mają same dostawać
+  poprawne wymiary). (1) Zestaw **„Przycisk CTA 46 px”** `10090:448` (4 warianty): szerokość i wysokość **Hug**, padding
+  **15,5 / 32** (wysokość 46 z treści, jak „Anuluj / Zapisz” w „Specyfikacji przycisków” - 46 px, padding 32), ramka
+  Secondary poza layoutem (`strokesIncludedInLayout` wył., było 48 px przy Hug). Opis w tabeli „Nowe przyciski” i opis
+  zestawu zaktualizowane. Wcześniej warianty miały stałe 280 px, a instancje ręczne 200 / 240 / 340 / 407 px lub Fill.
+  (2) **41 instancji** na stronie: na makietach DL / DS / Tablet (rejestracja kroki 1-3, logowanie, logowanie formularzem,
+  2 makiety „Kontekst komunikatów”, luźna instancja `11257:60126`) szerokość **Hug**; na **Mobile zostaje Fill** (decyzja
+  z 2026-12-07: przyciski na pełną szerokość / po połowie) - 4 instancje Mobile z logowania straciły Fill przy zmianie
+  komponentu, przywrócone. (3) Nowy zestaw **„Przycisk z ikoną 44 px”** `11287:18952` (Stan = Domyślny `11287:18927` /
+  Hover `11287:18931`; wzór: „Zmień hasło” w „Specyfikacji przycisków” → Wysokość 44 px): Secondary, białe tło, ramka 1 px
+  #1A1A1A 80 %, hover tło #1A1A1A 6 %, styl Button, ikona lucide/arrow-up-right 20 px (z biblioteki, jak ikony na
+  „- ICONS LUCIDE”), padding 12 / 12 / 12 / 16, odstęp 4, Hug; właściwość tekstowa „Etykieta”. Leży w tabeli „Nowe
+  przyciski” w nowej sekcji **„Strona: Moje konto”** (`11287:18935`, wiersz `11287:18938`). (4) Makiety **„Moje konto”**
+  na tej stronie (DL `11113:91260`, DS `11113:90710`, Tablet `11113:90598`, Mobile `11113:91152`): 20 zwykłych ramek →
+  instancje: „ANULUJ” / „ZAPISZ” (40 px, wersaliki) → CTA 46 px Secondary „Anuluj” / Primary „Zapisz”; „Zmień hasło”,
+  „Usuń konto”, „Zmień adres e-mail” (41 px) → „Przycisk z ikoną 44 px”.
+  **Nie zmieniane:** luźna ramka „Primary” „Usuń konto” `11257:60123` obok luźnej instancji CTA (wygląda na roboczy wzór
+  użytkownika); linki w treści zdań („Zaloguj się”, „Regulaminem”, „zasady RODO”) i samodzielne linki „Zapomniałeś hasła?”,
+  „Regulamin” / „Zasady RODO” (Moje konto) - zwykłe teksty, nie instancje „Link”; propozycje toastów (zwykłe ramki
+  z założenia); przyciski wewnątrz komponentów (nawigacja, stopka). Framer bez zmian (komponent `bT8q02SAV` ma stałe
+  200 px). Nic do przeniesienia (praca w oryginale).
+
 ## Do zrobienia
+
+- [ ] Figma, „1. formularz rejestracyjny” (2026-12-09): do decyzji - samodzielne linki „Zapomniałeś hasła?” (logowanie
+      formularzem ×4 + „Kontekst komunikatów” ×1) zamienić na instancje „Link” `10830:1415`?; usunąć luźną ramkę
+      „Primary” `11257:60123` i instancję `11257:60126`?; Framer - „Przycisk CTA 46 px” (`bT8q02SAV`) też na szerokość
+      z treści (padding 32) zamiast 200 px? (Makiety „Moje konto” użytkownik usunął z tej strony 2026-12-09 - komponent
+      „Przycisk z ikoną 44 px” `11287:18952` nie ma teraz instancji.)
 
 - [ ] Wzornik „Alerty i powiadomienia” (`11227:14594`, 2026-12-08): akceptacja zakresu typów i stylu. Do decyzji: kolor
       Ostrzeżenia #9A5200; zmienne kolorów (np. „Feedback/<typ>/Akcent” i „…/Tło”) zamiast wpisanych wartości; czy toast ma mieć
