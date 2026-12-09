@@ -77,7 +77,7 @@ FAR_HOUSES = {'herd2': [(368, 115, 24, 'g'), (387, 120, 14, 'g'), (415, 126, 24,
 
 # dodatki per preset (Słoneczny Stwór v2, 2026-12-09): maska wody, sucha łąka, słupy energetyczne, wygląd po retuszu Piotra
 # słup: (x, y podstawy, y wierzchołka, pół szerokości u podstawy, [(y poprzeczki, pół długości), ...]) w px zrzutu
-EXTRA = {'sloneczny2': dict(water='sloneczny2-water.png', meadow=True, look=True, sky_raw=True, skyline=True, field_angle=-40, meadow_line=((370, 290), (920, 1296)), pylons=[
+EXTRA = {'sloneczny2': dict(water='sloneczny2-water.png', meadow=True, look=True, sky_raw=True, skyline=True, focus=True, field_angle=-40, meadow_line=((370, 290), (920, 1296)), pylons=[
     (495, 1225, 1022, 20, [(1030, 58), (1060, 62), (1090, 56)]),
     (715, 1220, 1012, 20, [(1020, 56), (1046, 60), (1072, 55)]),
     (385, 680, 557, 9, [(565, 24), (585, 26)]),
@@ -262,7 +262,7 @@ if mshadow.any():                                                    # cienie rz
     ink = np.maximum(ink, hatch(-40, 3.0, 1.0) * ndi.gaussian_filter(mshadow.astype(np.float32), 1.2) * 0.8)
 ink = np.maximum(ink, segmentation.find_boundaries(field, mode='inner') * 0.55)
 if wat.any():                                                        # woda: poziome kreski przerywane, gęstsze ku horyzontowi
-    pw = 6.0 + 8.0 * land_t                                          # rzadziej i jaśniej (prośba Piotra: jaśniejsze tło rzeki)
+    pw = 10.0 + 12.0 * land_t                                        # rzadziej i jaśniej (prośby Piotra: jaśniejsze tło rzeki)
     wl = np.clip(0.75 - np.abs(((yy / pw) % 1) - 0.5) * pw, 0, 1)
     wn = ndi.gaussian_filter(np.random.RandomState(11).randn(h, w), (1.0, 14))
     wl *= np.clip((wn + 0.15 + 0.5 * dark) * 4, 0, 1)
@@ -507,8 +507,11 @@ if EXTRA.get('skyline'):                                             # wieżowce
     hzb = ndi.gaussian_filter1d(ndi.maximum_filter1d(hz, 1001), 60)   # prawdziwy horyzont (niska zabudowa)
     tow = land & (yy < hzb[None, :] - 1.5)                           # to, co wystaje ponad horyzont
     ink = np.where(tow, np.maximum(hatch(0, 3.6, 0.55) * 0.35 * dark + 0.04, edge * 0.5), ink)   # elewacje: pionowa kreska
-    ink = np.maximum(ink, outline(smooth_mask(tow, 1.0), 1.0, 0.8))
-    ink = np.maximum(ink, (np.abs(yy - hzb[None, :]) < 1.6) * 0.9 * ~tow)
+    tc = ndi.binary_dilation(tow.any(0), iterations=4)[None, :]       # kolumny z wieżowcami: tam bez linii horyzontu
+    tol = outline(smooth_mask(tow, 1.0), 1.0, 0.8) * ~(tc & (yy > hzb[None, :] - 4))   # obrys bez dolnej krawędzi
+    ink = np.maximum(ink, tol)
+    ink = np.maximum(ink, (np.abs(yy - hzb[None, :]) < 1.6) * 0.9 * ~tow * ~tc)
+    ink = np.where(tow.any(0)[None, :] & (yy > hzb[None, :] - 3) & (yy < hzb[None, :] + 7), 0, ink)   # podstawa wieżowca: biała przerwa zamiast kreski
 else:
     ink = np.maximum(ink, (np.abs(yy - hz[None, :]) < 1.6) * 0.9)
 ink = np.where(house_d, glyph_ink, ink)
@@ -544,6 +547,16 @@ if os.environ.get('LAYER') == 'tree-shadows':                      # osobna wars
     ink = np.where(cu, cshade, 0).astype(np.float32)
 if os.environ.get('DUMP'):                                          # maska koron do dalszych narzędzi (map-add-shadows)
     np.save(os.environ['DUMP'], cu)
+if EXTRA.get('focus'):                                               # szczegółowość maleje od środka ku brzegom (jak szkic):
+    # środek bez zmian; dalej najpierw znika kreskowanie (płatami), potem linie słabną i się rwą, w narożnikach prawie pusto
+    rr = np.hypot((xx - w / 2) / (w / 2), (yy - h / 2) / (h / 2))   # 0 środek, 1 środek krawędzi, ~1,41 narożnik
+    ft = np.clip((rr - 0.62) / (1.45 - 0.62), 0, 1) ** 1.4
+    blot = ndi.gaussian_filter(np.random.RandomState(21).randn(h, w), 18); blot /= blot.std()
+    blot2 = ndi.gaussian_filter(np.random.RandomState(22).randn(h, w), 3); blot2 /= blot2.std()
+    keep_t = np.clip((blot * 0.40 + 1.0 - 1.9 * ft) * 14, 0, 1)      # kreskowanie (ton): płaty o ostrych brzegach (kreski się urywają)
+    keep_l = np.clip((blot2 * 0.30 + 1.15 - 1.4 * ft) * 14, 0, 1) * (1 - 0.15 * ft)   # linie rwą się dopiero przy krawędziach
+    isline = np.clip((ink - 0.72) / 0.12, 0, 1)
+    ink = ink * (isline * keep_l + (1 - isline) * keep_t)
 # lekka perspektywa powietrzna
 ink *= (0.72 + 0.28 * land_t) * land + sky
 
