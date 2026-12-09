@@ -295,6 +295,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „Color 3” (`dppKln7gC`, domyślnie #1A1A1A) - w instancjach ustawiamy kolor: „Czytaj więcej” / „Zobacz
   wszystkie” = #173EA3, „Strona instytucji” = #1A1A1A. „Zobacz wszystkie” w komponencie „tytuł sekcji”
   (`Ry_ugVwNR` + warianty) ma #173EA3 wpisany w tekst. Wariant hover „Mobile” zostaje z tokenem „Kronika Blue Hover”.
+- **Strony-nagłówki kategorii w panelu „Pages” (decyzja użytkownika, 2026-12-09):** Figma nie pozwala stylować
+  nazw stron, więc nagłówek = kreska „▍” + pogrubione litery Unicode (Mathematical Sans-Serif Bold, U+1D5D4…;
+  „Ó” = pogrubione O + U+0301, „Ł” zostaje zwykłe - brak pogrubionego odpowiednika). Pierwsza: oryginał
+  `10925:60649` „▍𝗦𝗧𝗥𝗢𝗡𝗬 𝗣𝗨𝗕𝗟𝗜𝗖𝗭𝗡𝗘 𝗚Ł𝗢́𝗪𝗡𝗘 - 𝗖𝗜𝗘𝗠𝗡𝗬 𝗛𝗘𝗔𝗗𝗘𝗥” (zmiana w oryginale na prośbę użytkownika).
+  Wada: wyszukiwarka stron nie znajdzie jej po zwykłym tekście. „STRONY PUBLICZNE poboczne” (`11257:59176`) jeszcze
+  w starym zapisie.
 
 ## Ustalenia i decyzje
 
