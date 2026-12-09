@@ -70,7 +70,9 @@ pozycja dostaje `[x]`.
       Kopia: strona „Buttons”, ramka „Propozycja - Link w stopce” `12097:1403`, zestaw `12097:1412`.
       Oryginał: strona „Buttons”, „Specyfikacja przycisków” → sekcja „Linki” (`8578:129398`) - dodać trzecią grupę
       „W stopce - na jasnym tle” (opis grupy + zestaw + podpisy stanów, jak grupy „Link” i „Link zewnętrzny z ikoną”).
-      Uwagi: potem w stopce (`3380:47610`) podmienić 4 linki z kolumny „Informacje” na instancje. Styl tekstu w zestawie:
+      Uwagi: potem w stopce (`3380:47610`) podmienić 4 linki z kolumny „Informacje” na instancje, a w kolumnie
+      „Kontakt” rozdzielić „Infolinia: +48 222 500 110” na tekst „Infolinia:” + instancję z numerem (odstęp 4; wzór:
+      przykład „Kontakt” `12099:1408` w ramce kopii). Styl tekstu w zestawie:
       Body 3 z grupy „Duży desktop” - na Tablecie i Mobile w instancjach ustawić Body 3 z grupy breakpointu.
 
 ## Przeniesione
