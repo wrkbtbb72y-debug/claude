@@ -5,6 +5,15 @@
 >
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
+## Strona projektu `/prace/:slug` (2026-12-09)
+
+- [ ] Uzupełnić w CMS: **Portrait image** (pionowe zdjęcie; dziś wszędzie Cover przycięty do 4:5), **Gallery** (12 prac bez zdjęć - galeria się nie pokazuje; pełny układ potrzebuje 6-7 zdjęć), **Description** (pusty we wszystkich - pokazuje się Short text; 10 prac nie ma ani jednego), wybrać **Gallery row 4** (Pair / Wide).
+- [ ] Sprawdzić w Preview: sticky zdjęcia, odsłanianie stopki, alt-teksty zdjęć z galerii (pochodzą z CMS).
+- [ ] SEO strony: tytuł / opis z pól CMS (Settings strony) - KLIKA #16 dla podstron.
+- [ ] Podpiąć „See the work” w panelach Locations i stronę 404 do stron projektów; ewentualnie nawigacja Previous / Next.
+- [ ] Rozważyć pasek stopki (footer-bar-fixed) jak na `/prace`.
+- [ ] Opis (Description, rich text): brak stylu dla H1/H2 w tekście - dodać, gdy opisy będą miały nagłówki.
+
 ## P0 — przed publikacją
 
 - [ ] **Link do mapy Słonecznego Stwora** - przycisk „See on Map” (`SrR4aksza`) i „See more” w panelu Locations nie mają linku.

@@ -10,6 +10,7 @@
 | Home | `OQp6lSols` | `/` | opublikowana w projekcie | brak |
 | Works | `qW27uWrNS` | `/prace` | w projekcie | **Strona ze stopką** `S7IqzysRp` (od 2026-11-30) |
 | 404 | `nmeRmMMOt` | `/404` | w projekcie (2026-12-01) | brak (bez stopki) |
+| Work (detail CMS) | `yInKXqgKX` | `/prace/:slug` (Works) | w projekcie (2026-12-09) | **Strona ze stopką** `S7IqzysRp` |
 
 Kopia Home (2026-12-06) w osobnym projekcie **Heavy Professionals** (`1pgu05VffCG4txkvvbcD`) - inne ID węzłów, szczegóły w `decisions.md`.
 
@@ -46,7 +47,7 @@ Featured on Home `tG4628spA` · **Show on Works** `c4VVHNZrN` (Toggle, domyślni
 Cover image `DxHd9Q0PN` · Gallery `NYI0ZAt_H` · Description `NM5SrvrVs` (puste) · Materials `iGwXHAKjU` ·
 Dimensions `SSPzrvI4E` · Context `c28BHMS4b` · Collaborators `ZUuWu0sXo` · Location `CkNmLthkp` ·
 Country `GYOtKiSnZ` · Can visit `bP3XnnkGZ` (puste) · Google Maps `rzQH2k1i0` · Video `Dy1n8eRUL` ·
-Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · **Strona 404 (2026-12-01):** Title (EN) `zjoWU01jl` · Short text `KKaauZv8E` · Previous work `qxkq52G0f` / Next work `qXdUyc1fB` (referencje, kolejność rysunków, w kółko) · 404 no. `QxpxN6Wd9` · Key `GDF5fMUOd` (string = slug; do filtrów i Set Variable). · Works column `a4BoxkOG2` (enum 1-4 - kolumna na `/works`, Desktop Large) · Works offset `LJMNedZO8` (enum Top / Nudge / Middle / Bottom - przesunięcie zdjęcia w dół na `/works`, Desktop Large) · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`) · Column `CUp2nDYZa` (Left / Right - kolumna na `/works-2`).
+Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · **Strona projektu (2026-12-09):** Portrait image `ikLx1sS0n` (pionowe zdjęcie sticky; puste = Cover image przycięty do 4:5) · Gallery row 4 `hZlGt0IVA` (enum: Pair (no gap) `RyvnqRM5M` - domyślnie / Wide `Xa3lCc0ug`). · **Strona 404 (2026-12-01):** Title (EN) `zjoWU01jl` · Short text `KKaauZv8E` · Previous work `qxkq52G0f` / Next work `qXdUyc1fB` (referencje, kolejność rysunków, w kółko) · 404 no. `QxpxN6Wd9` · Key `GDF5fMUOd` (string = slug; do filtrów i Set Variable). · Works column `a4BoxkOG2` (enum 1-4 - kolumna na `/works`, Desktop Large) · Works offset `LJMNedZO8` (enum Top / Nudge / Middle / Bottom - przesunięcie zdjęcia w dół na `/works`, Desktop Large) · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`) · Column `CUp2nDYZa` (Left / Right - kolumna na `/works-2`).
 
 **Exhibitions** `T6szg68Z3` — 18 wystaw. Pola: Title `rqF5Iwx_r` · Slug `eiaa4zvBL` · Year (number)
 `VzrrcKmZt` · Venue `N7AuqP9nD` · City `p75Rs9FWW` · Country `qQ9KgIhrq` · Type `VtyAOyIX1` (Solo,
@@ -589,6 +590,34 @@ i dał mapie 2fr - zamienione na siatkę, bo stack z 2fr przesuwał tekst o 20 p
 **Ruch zdjęć w kadrze przez Scroll Section - wycofany (2026-11-30).** Próba: 10 wspólnych triggerów na stronie
 (40 px × 80vh) + pola Scroll Section w komponencie. ⚠ API Framera nie potrafi ustawić pól typu Scroll Section na instancjach,
 więc wymagałoby to 40 ręcznych wyborów - Piotr zrezygnował. Triggery, pola i warstwa photo-motion usunięte; karta jak przed próbą.
+
+## Strona projektu (CMS detail) `/prace/:slug` `yInKXqgKX` (2026-12-09)
+
+Jeden szablon dla każdej pracy z CMS Works. Layout Template „Strona ze stopką”. Breakpointy: Desktop `ddxWRc9Cd` (≥ 1200),
+Tablet `sZnlski7S`, Phone `wMODcGpod`. Linki do strony: kafelki `work` w 4 kolumnach `/prace` (`pIn6duqwv`, `ZWba08DsQ`,
+`Mp1nhJUBF`, `ztrgj6rWq`) i wiersz listy `K3gjPpJap` (href `/prace/:jkOY2Zimh` + Slug).
+
+Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się odsłania; padding 0/60, T 32, P 20, clip) → **Content**
+`Tw5HsUPnx` (maxWidth 1520) →
+- **hero** `hFsFyiCrl` (`<header>`, 70vh / T 60vh / P 55vh, padding górny 80 / P 60, wyśrodkowany, bez eyebrow jak intro `/prace`):
+  tytuł `FIslEIve2` = **Title (EN)** (preset Body, h1, Night) + materiał `ePoX3o1JS` = Materials (preset „tytuły stron małe”, Muted, ukryty gdy pusty).
+- **details** `ZKMl3KJ_P` (`<section>`, poziomo, 2 × 1fr, gap 24, wyrównanie do góry; P: pionowo, gap 40):
+  - **media column** `k6NEuoSOd` (wys. 100% wiersza) → **media (sticky)** `eTf5VOODb` (sticky top 100 px; P: relative) →
+    `ZV6Xuofby` Portrait image (widoczny gdy ustawiony) / `KrpWyhxhS` Cover image (gdy Portrait pusty); proporcje 4:5, maxHeight 80vh.
+    Sticky: zdjęcie stoi, prawa kolumna jedzie; gdy dojedzie do końca, obie kolumny idą w górę razem.
+  - **info** `NArklHyna` (gap 56 / T i P 40): description `JiYY5yzR6` [Description rich text `lfKNjrYVf` (gdy ustawiony) albo Short text
+    `gTdLWIFuZ` w `x8_HTIqAC` (gdy Description pusty)] → **facts** `ko5TZZG55` (gap 24; każdy fakt: etykieta Footer Label Muted + wartość
+    Location Description Night, ukryty gdy pole puste): Original title `xxOjQLt_X`, Year `iSGGzYiKS`, Location + Country `eFmjG5XFj`,
+    Materials `bzXsEXTiN`, Dimensions `g28_wzyJN`, Context `sqjGaUiTn`, Collaborators `Ht3qmqNaz` → **links** `p9AXlNHaS` (Panel button
+    Secondary: „Open in Maps” `iWquOIvCo` = Google Maps, „Watch the video” `kioMK27ik` = Video; ukryte gdy puste) → **credits** `bkdpHVnWs`
+    („Photography” + Photo credit, Caption).
+- **gallery** `wTZSs5_Jr` (`<section>`, gap 24 / P 16, padding 160/0/200 · T 120/160 · P 100/120; ukryta, gdy Gallery puste). Zdjęcia =
+  Repeat po polu Gallery z offset/limit (fill = pole Image `MWuM94tbI`), każdy rząd ukryty, gdy zdjęć za mało:
+  rząd 1 `YHuvYZSin` (zdj. 1, 3:2, cała szerokość) → rząd 2 `U_Na1iaxG` (zdj. 2-3, siatka 2 kol., gap 24, 4:5) →
+  **gdy Gallery row 4 = Wide** `f5MrGV4Qa`: rząd 4 `twznFQDRt` (zdj. 4, 3:2) + rząd 5 `FMA37XvsJ` (zdj. 5-6, gap 24) ·
+  **gdy Pair (domyślnie)** `s89qIuVXu`: rząd 4 `ro4nbX5Vy` (zdj. 4-5, siatka 2 kol., **gap 0**) + rząd 5 `Y9LdrG6Ew` (zdj. 6-7, gap 24).
+  Rzędy z parą to siatki 2-kolumnowe, więc pojedyncze zdjęcie zostaje na pół szerokości. Phone: rzędy 2 i 5 w 1 kolumnie, para bez gapu zostaje obok siebie.
+- Lenis `nxlRdNrnq` jak na `/prace`. Brak footer-bar-fixed (pasek stopki) - na razie tylko na `/prace`.
 
 ## Strona Works (2 kolumny) `/works-2` `dPD4WNbb7` (kopia `/works`, 2026-11-28; tylko Desktop `jrGG2Rt6v`)
 
