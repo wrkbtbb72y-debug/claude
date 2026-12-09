@@ -26,6 +26,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   (podstawowy) wszystkie pinezki uniesione o 6% i opacity 0, w swoim wariancie pozycja docelowa i opacity 1. Pozycje: Herd 50 / 51,5%,
   Słoneczny 52 / 50%, Kłos 48 / 53%, Pełzacze 52 / 53,5% (wcześniej do ±4%). Zastępuje zasadę „pinezki bez nadpisań w wariantach”.
   Ocena ruchu tylko w Preview (canvas nie animuje).
+- Piotr: niech spadają bliżej siebie -> rozrzut ±1%: Herd 50 / 51,5%, Słoneczny 51 / 50,5%, Kłos 49 / 52,5%, Pełzacze 51 / 52,5%.
 
 ### 2026-12-09 · Słoneczny Stwór: ciemniejsze kontury wieżowców na rycinie - ✅
 - Prośba Piotra: wieżowce na horyzoncie trochę ciemniej. Maska sylwetek nad linią horyzontu (y ≤ 121; obrysy domknięte, niebo
