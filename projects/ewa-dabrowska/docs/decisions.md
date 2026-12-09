@@ -28,6 +28,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   gór): bez wody i napisów, niebo po kolorze, kępy drzew na hali wyciągnięte w górę z cieniem w prawo-dół, na zboczach rzeźba
   terenu ze zdjęcia zostaje (korony tylko jako faktura), przy dolnej krawędzi kadru wierzchy koron zamiast pasów podstaw.
   Wynik `content/mapy/masks/pelzacze-base-3d.jpg` + maski `pelzacze-trees.png`, `pelzacze-shadow.png`.
+- Dalsza praca na grafice Piotra (`pelzacze-base-3d-piotr.jpg`, 2000 × 1296 - jego wersja bazy). Poprawka Piotra: wzgórze na
+  pierwszym planie (pod jego czerwoną linią = górny obrys zbocza, maska `pelzacze-hill.png`) jaśniejsze niż zadrzewione pasmo
+  w tle: krzywa rozjaśniająca cienie (gamma 0,72) głównie na ciemnym lesie, łąki prawie bez zmian, krawędź miękka 3 px.
+  Mediana jasności tuż pod linią 47 -> 76 (pasmo nad linią 42). Wynik nadpisał `pelzacze-base-3d.jpg`. Maski drzew/cieni
+  są jeszcze z mojej bazy 2000 × 1124 - przed ryciną do przeliczenia na wymiar grafiki Piotra.
 
 ### 2026-12-09 · Kłos: baza 3D i rycina (pogranicze, Bug) - ✅ (wariant bez znikania wstawiony do Framera)
 - Prośba Piotra: obrazek do następnej sekcji (Kłos). Jego zrzut to płaska mapa satelitarna nałożona na perspektywę, nie model 3D,
