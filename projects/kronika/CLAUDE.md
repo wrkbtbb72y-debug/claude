@@ -2367,6 +2367,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   podpięte warianty - dlatego „Tekst” jest podpięty tylko pod Domyślny i Focus, Hover bez podpięcia (tak samo jest
   w zestawie „Link” `10830:1415` w oryginale). Stopka (`3380:47610`, „- KOMPONENTY - nowe (robocze)”) jest tylko
   w oryginale - teksty linków podpiąć pod zestaw po przeniesieniu.
+  Ten sam dzień (decyzja użytkownika): **numer infolinii „+48 222 500 110” też jest „Linkiem w stopce”** (link `tel:`).
+  Linkiem jest sam numer, „Infolinia:” zostaje zwykłym tekstem (Body 3, #1A1A1A), odstęp 4. W kopii przykład dostał
+  kolumnę „Kontakt” (`12099:1408`, instancja numeru `12099:1412`) obok „Informacji” (ramka „Przykład - stopka” `12099:1407`).
+  W oryginale tekst „Infolinia: +48 222 500 110” (`6545:44599`) to jeden tekst - po przeniesieniu rozdzielić na tekst
+  + instancję.
 
 ## Do zrobienia
 
@@ -2480,5 +2485,5 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
       „Buttons” (zasada „Przyciski w Figmie”). Do decyzji: opis sekcji „Tertiary”
       („Aktualnie tylko na dole Hero…”) - zaktualizować, bo sekcja obejmuje też filtry i tabele?
 - [ ] Figma: stopka „Footer desktop” (`3380:47610`) - po przeniesieniu zestawu „Link w stopce” podmienić 4 linki
-      z kolumny „Informacje” na instancje (wszystkie warianty stopki). Do decyzji: czy „Infolinia: +48…”
-      i „e-mail: kronik@…” też mają być klikalne (tel: / mailto:) z tymi samymi stanami (pytanie z 2026-12-09).
+      z kolumny „Informacje” i numer infolinii (rozdzielić „Infolinia:” + instancja z numerem) na instancje (wszystkie
+      warianty stopki). Do decyzji: czy „e-mail: kronik@…” też ma być linkiem (mailto:) z tymi samymi stanami.
