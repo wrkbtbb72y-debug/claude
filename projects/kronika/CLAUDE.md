@@ -2229,6 +2229,14 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   pól formularza). We Framerze jest ramka informacyjna „Zarejestruj konto” na Kolekcjach (`wa_CqtzF1`) - kandydat na Alert Informacja.
   Nic do przeniesienia (praca w oryginale).
 
+- 2026-12-09 - **Figma (ORYGINAŁ, link użytkownika do oryginału): pola tekstowe 48 → 42 px** (prośba użytkownika). Wzornik
+  „Pole formularza - wzornik” leży teraz na stronie **„7. Moje konto”** jako ramka `11243:47824` (w kopii roboczej go nie ma).
+  W zestawie „Pole formularza” `10365:1726` (16 wariantów: Tekst / Hasło × 8 stanów) ramka „Pole” (FIXED) 48 → **42**;
+  komponenty 76 → 70 (Błąd 104 → 98). 60 instancji przejęło zmianę (rejestracja krok 1 × 4 breakpointy, logowanie
+  formularzem × 4, przykłady we wzorniku); makiety Hug, więc niższe. Nadpisań wysokości „Pole” w instancjach nie było.
+  Napis „46 px wysokości” na górze wzornika (`11243:47825`) bez zmian - do decyzji użytkownika.
+  Nic do przeniesienia (praca w oryginale).
+
 ## Do zrobienia
 
 - [ ] Wzornik „Alerty i powiadomienia” (`11227:14594`, 2026-12-08): akceptacja zakresu typów i stylu. Do decyzji: kolor
