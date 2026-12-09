@@ -2326,6 +2326,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - 2026-12-09 - **Decyzja: Toast zostaje w obecnym wyglądzie** (czarne tło #1A1A1A, biała ikona i tekst, cień) - decyzja
   użytkownika. Sekcje propozycji 3a `11274:16017` i 3b `11287:18578` usunięte ze wzornika alertów. Komponent `11228:14687`
   bez zmian (poza wyłączonym przycinaniem ramek „Treść”).
+- 2026-12-09 - **Audyt kontrastu WCAG 2.2 AA: Alert, Baner, Toast** - wszystko spełnia wymagania. Tekst #1A1A1A na tłach
+  alertów 15,7-16,1:1, link #173EA3 8,4-8,6:1 (wymóg 4,5:1). Ikony i paski typu (wymóg 3:1): Informacja 8,4, Sukces 6,3,
+  Ostrzeżenie #9A5200 5,4 (najniższy), Błąd 7,3. Toast: biel na #1A1A1A 17,4:1. Uwagi bez niezgodności: przycisk „X” 20×22
+  (przy wdrożeniu obszar kliknięcia ≥ 24×24); link akcji bez podkreślenia (OK, bo stoi osobno, nie w zdaniu);
+  akcja w toaście („Cofnij”) różni się od treści tylko grubością; toast błędu nie powinien znikać sam (WCAG 2.2.1).
 
 - 2026-12-09 - **Figma (ORYGINAŁ, link użytkownika do oryginału): przyciski na stronie „1. formularz rejestracyjny”
   zgodne ze stroną „Buttons”** (prośba użytkownika: „padding boczny za duży”; instancje z Hug mają same dostawać
