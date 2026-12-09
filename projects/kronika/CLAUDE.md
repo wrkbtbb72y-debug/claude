@@ -299,8 +299,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   nazw stron, więc nagłówek = kreska „▍” + pogrubione litery Unicode (Mathematical Sans-Serif Bold, U+1D5D4…;
   „Ó” = pogrubione O + U+0301, „Ł” zostaje zwykłe - brak pogrubionego odpowiednika). Pierwsza: oryginał
   `10925:60649` „▍𝗦𝗧𝗥𝗢𝗡𝗬 𝗣𝗨𝗕𝗟𝗜𝗖𝗭𝗡𝗘 𝗚Ł𝗢́𝗪𝗡𝗘 - 𝗖𝗜𝗘𝗠𝗡𝗬 𝗛𝗘𝗔𝗗𝗘𝗥” (zmiana w oryginale na prośbę użytkownika).
-  Wada: wyszukiwarka stron nie znajdzie jej po zwykłym tekście. „STRONY PUBLICZNE poboczne” (`11257:59176`) jeszcze
-  w starym zapisie.
+  Druga: `11257:59176` „▍𝗦𝗧𝗥𝗢𝗡𝗬 𝗣𝗨𝗕𝗟𝗜𝗖𝗭𝗡𝗘 𝗣𝗢𝗕𝗢𝗖𝗭𝗡𝗘” (było „STRONY PUBLICZNE poboczne”, ujednolicone do
+  wersalików). Wada: wyszukiwarka stron nie znajdzie ich po zwykłym tekście.
 
 ## Ustalenia i decyzje
 
