@@ -46,6 +46,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Poprawka Piotra: ciemny pas lasu pod horyzontem nie jako plama kreskowania, tylko z koron - w masce `klos-farforest.png`
   gęsto upakowane korony (mniejsze ku horyzontowi, bliższe zasłaniają dalsze), z obrysem, oświetlone z lewej-góry, cieniowana
   strona i szczeliny między koronami kreskowane gęsto. Korony z bazy 3D zostają na wierzchu.
+- Poprawki Piotra: między horyzontem a dalekim lasem jasny prześwit (u góry pasa tylko sylwetka koron, `GAP` w bloku
+  `farforest`); wąski, prawie poziomy odcinek rzeki przy horyzoncie poszerzony ok. 2× w `klos-water.png` (rzędy 150-200,
+  x < 1010) i połączony w miejscu przerwy; baza 3D i maski odświeżone.
 
 ### 2026-12-09 · Rycina Słonecznego Stwora v2 w stylu Herda v4 - ✅ (wstawiona do Framera)
 - Prośba Piotra: z jego zrzutu 3D (Łąki Golędzinowskie, Wisła, panorama Warszawy) rycina na tej samej zasadzie i w tym samym

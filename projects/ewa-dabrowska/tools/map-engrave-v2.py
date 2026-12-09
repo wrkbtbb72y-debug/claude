@@ -609,7 +609,8 @@ if EXTRA.get('farforest'):                                           # ciemny la
     rad = lambda y: 6.0 + 10.0 * np.clip((y - y0b) / max(y1b - y0b, 1), 0, 1)
     rng = np.random.default_rng(11)
     crowns_ff = []
-    y = float(y0b - 2)
+    GAP = 16                                                         # jasny prześwit między horyzontem a lasem (px renderu)
+    y = float(y0b + GAP + 3)
     while y < y1b + 6:
         r = rad(y); x = rng.uniform(0, 1.2 * r)
         while x < w:
@@ -647,7 +648,10 @@ if EXTRA.get('farforest'):                                           # ciemny la
     fft = np.maximum(fft, np.clip(edge * 1.8, 0, 1) * 0.95)
     depth = np.clip((yy - y0b) / max(y1b - y0b, 1), 0, 1)
     fft *= 0.80 + 0.20 * depth
-    ffk = ffm * ~ndi.binary_dilation(trees, iterations=2)           # korony z bazy 3D zostają na wierzchu
+    top = yy < y0b + GAP + 2.5 * rad(y0b)                            # u góry pasa: tylko sylwetka koron, nad nią prześwit
+    ffk = ffm * np.where(top, ndi.gaussian_filter(cov.astype(np.float32), 0.7), 1) * ~ndi.binary_dilation(trees, iterations=2)  # korony z bazy 3D na wierzchu
+    gap = ffm * top * (1 - ndi.gaussian_filter(cov.astype(np.float32), 1.5))
+    ink = ink * (1 - 0.8 * gap)
     ink = ink * (1 - ffk) + fft * ffk * 0.85
 
 paper = np.array([244, 244, 243]) / 255; inkc = np.array([27, 27, 27]) / 255
