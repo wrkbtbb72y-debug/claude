@@ -21,12 +21,7 @@
 
 - [ ] **Link do mapy Słonecznego Stwora** - przycisk „See on Map” (`SrR4aksza`) i „See more” w panelu Locations nie mają linku.
       Kandydat z works.csv: https://maps.app.goo.gl/QPedJZPHeYAULs4K9 - do potwierdzenia przez Piotra / artystkę.
-- [ ] **Licencje fontów.** ABC Diatype (Arizona Mix Condensed już zastąpiony Instrument Serif, 2026-12-09) jest w wersji
-      *Trial / Unlicensed Trial* — nie wolno ich używać na produkcji. Opcje: kupić licencje
-      webowe (Dinamo) albo podmienić na zamienniki (np. grotesk: Inter / Geist; condensed
-      serif: Instrument Serif lub Google Fonts). Dotyczy 9 z 13 presetów.
-      ➡ 2026-11-15: próbki darmowych zamienników są we Framerze na design page
-      „Fonty — propozycje zamienników” (`IC_Z5ffzI`). **Decyzja Piotra** — style nie zostały zmienione.
+- [x] **Licencje fontów.** Zamknięte 2026-12-09: ABC Diatype → Instrument Sans, ABC Arizona Mix Condensed → Instrument Serif (oba Google Fonts). Fonty Trial zostają tylko na tablicy „Fonty - propozycje zamienników”.
 - [x] **SEO / metadane** — tytuł „Ewa Dąbrowska · Land Art & Sculpture” i opis ustawione (2026-11-15).
 - [ ] **[KLIKA]** **Obraz społecznościowy (OG) i favicon** — do dodania (potrzebny wybór zdjęcia / znak).
 - [x] **Alt-teksty** — 13 zdjęć prac i portret na Home mają opisy (2026-11-15); 6 grafik dekoracyjnych

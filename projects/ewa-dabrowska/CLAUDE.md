@@ -54,7 +54,7 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
   Image, znaczniki HTML, aria-label). Po zmianie we Framerze, która spełnia punkt, **zaktualizuj jego status**.
 - **Klimat:** ciemny, galeryjny, dużo powietrza; czerń `#000` + biel, akcent przez zdjęcia,
   nie przez kolor. Duża szeryfowa typografia (Instrument Serif) + techniczny grotesk
-  (ABC Diatype) do UI.
+  (Instrument Sans, do 2026-12-09 ABC Diatype) do UI.
 - **Struktura Home:** Hero „Land-Art & Sculpture” → pasek „Explore projects” (sticky) →
   Projects (rozsypane zdjęcia z efektami scrolla) → My Journey / About (cytat, portret,
   Practice 01–04) → footer reveal (kontakt, e-mail).
