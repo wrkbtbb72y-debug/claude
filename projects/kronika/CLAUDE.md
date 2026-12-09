@@ -2286,6 +2286,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - 2026-12-09 - **Figma (ORYGINAŁ): ikona zamykania lucide/x 20 → 16 px** we wszystkich wariantach „Alert” (5), „Baner
   systemowy” (3) i „Toast” (3) - prośba użytkownika („za duża, zmień wszędzie”). Ramka „Zamknij” zostaje 20 × 22 (ikona
   wyśrodkowana), obrys 2. Instancje przejęły zmianę; tekst „Anatomia” w „Zasadach” zaktualizowany.
+- 2026-12-09 - **Figma (ORYGINAŁ): infoboks hasła w rejestracji → instancja „Alert” Neutralny** (prośba użytkownika; zgodnie
+  z „Zasadami” wzornika alertów). Ramki „Podpowiedź / Hasło” zastąpione instancjami „Alert / Hasło” (bez tytułu, akcji
+  i zamknięcia, ta sama treść, Fill): DL `11269:15982`, DS `11269:15995`, Tablet `11269:16008`, Mobile `11269:16021`
+  i makieta kontekstu `11269:16034`. Stara ramka w zbiorczej „Frame 427320026” (`11216:23177`) zostawiona jako „przed”.
+  Kopia robocza nadal ma stary infoboks (komponentu Alert w kopii nie ma) - przy przenoszeniu rejestracji z kopii podmienić.
 
 ## Do zrobienia
 
