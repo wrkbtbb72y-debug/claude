@@ -64,6 +64,7 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 | Project Title | `o7_U9tmEL` | Instrument Serif 400, h1 (kopia Heading 1 Wide) | 88 / T 68 / P 44 | 110% | Tytuł strony projektu `/prace/:slug` (2026-12-09) |
 | Project Body | `w_4rPdT3N` | ABC Diatype 400 (kopia Location Description) | 20 (≥ 810) / 18 (Phone) | 26px / 24px | Opis i wartości faktów w kolumnie info strony projektu `/prace/:slug` (2026-12-09, skala wg inspiracji - strona wystawy) |
 | Project Label | `MR1vctVxN` | ABC Diatype 400, wersaliki, 0,08em (kopia Footer Label) | 14 | 18px | Etykiety faktów (Original title, Year…) na stronie projektu (2026-12-09) |
+| Back link | `WPEuto5sz` | ABC Diatype 400 (kopia links) | 15 na wszystkich breakpointach | 145% | Przyciski „Back” na /prace i stronach projektów (2026-12-09) |
 | Location Place Link | `WzheUA53C` | ABC Diatype 400 + podkreślenie 1 px, odstęp 4 px | 18 | 140% | Miejsce w wierszu tytułu paneli Locations na `/prace` (Night; 2026-12-08, wg makiety Figma) |
 | Intro Quote | `DNPvqvyeg` | ABC Arizona Mix Condensed 300 | 34 / 30 / 24 | 120% | Intro, cytat w About |
 | Intro Quote 2 | `mVilCLhVZ` | ABC Arizona Mix Condensed 300 | 24 (≥ 1440) / 30 (810-1439) / 24 | 120% / 140% / 120% | Tytuły prac w panelach Locations na `/prace` (preset Piotra, 2026-12) |

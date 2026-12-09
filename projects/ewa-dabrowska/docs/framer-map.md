@@ -131,8 +131,8 @@ nad stopką). Content `kDTP4qNSL` = intro + `US1iUm93C` (galeria/lista). Gdzie n
 czytaj „w main”. ⚠ Na Desktop Large nowa ramka trafiła na koniec breakpointu - przesunięta `tree.move` repliki na górę.
 works-main → Content `kDTP4qNSL` → **intro** `Ygbxur3Y3` (etykieta „Projects” `Vebjbm86F`, preset „tytuły stron małe”; zdanie
 `mW2GzglC8` „My projects reflect…”, preset Body, **h1**; na obu breakpointach tak samo od 2026-11-29) →
-  w intro też **back link** `h4LRU1kd_` (2026-12-09; absolute top 104 / left 0, pod paskiem nawigacji, stack poziomy, padding 4/0/10/34:
-  ręcznie rysowana strzałka SVG `O04a6y0ht` 44×14 (DL: left 14 - nadpisanie Piotra), absolute left 0 / top 13 - ogonek pod „Ba”, grot w lewo + tekst „Back” `snq03w9Kq` preset links `sAkSZeyYk`; link do Home `OQp6lSols`,
+  w Content (nad intro, bo intro ma clip) **back link** `h4LRU1kd_` (2026-12-09; absolute top 104, left −34 / T −28 / P −16 = napis równo z kolumną, strzałka wystaje w lewo; pod paskiem nawigacji, stack poziomy, padding 4/0/10/34 (T 28, P 16), preset **Back link** `WPEuto5sz` 15 px:
+  ręcznie rysowana strzałka SVG `O04a6y0ht` 44×14 (T 38×12, P 28×9), absolute left 0 / top 14 - ogonek pod „Ba”, grot w lewo + tekst „Back” `snq03w9Kq` (DL „Go Back”); link do Home `OQp6lSols`,
   hover opacity 0,6, aria-label „Back to home page”) →
 **featured-tiles** `SjTZdp40g` (2 kafelki w rzędzie, gap 70 px / Desktop Large 20 px - jak kolumny siatki):
   - `T5hvTE5Mc` **tile-latest** = lista CMS Works z filtrem Show on Works = On i limitem **1** (pierwsza praca wg ręcznej kolejności = najnowsza):
@@ -603,7 +603,7 @@ Tablet `sZnlski7S`, Phone `wMODcGpod`. Linki do strony: kafelki `work` w 4 kolum
 Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się odsłania; padding 0/60, T 32, P 20, clip) → **Content**
 `Tw5HsUPnx` (maxWidth 1520) →
 - **hero** `hFsFyiCrl` (`<header>`, 70vh / T 60vh / P 55vh, padding górny 80 / P 60, wyśrodkowany, bez eyebrow jak intro `/prace`):
-  - **back link** `uK7dwZtzi` (2026-12-09, kopia przycisku z /prace: absolute top 104 / left 0, strzałka `o4BdctAOa`, tekst „Back” `PqucQ8s0o`;
+  - **back link** `uK7dwZtzi` (2026-12-09, kopia przycisku z /prace, te same left/padding/rozmiary strzałki per breakpoint: absolute top 104, strzałka `o4BdctAOa`, tekst „Back” `PqucQ8s0o`;
     link do **/prace** `qW27uWrNS`, aria-label „Back to projects”)
   **Wejście napisów (2026-12-09, wersja 2):** tytuł `FIslEIve2` (preset **Project Title** `o7_U9tmEL` 88 / T 68 / P 44 px, h1; 2026-12-09 - przejściowo był Heading 1 Wide 132, wcześniej Body 48) w ramce **title mask (reveal)** `xcbMPC_Bs` (100%, maks. 1200, padding 16/0/16/0, overflow clip), materiał `ePoX3o1JS` w **materials mask (reveal)** `bZNGorhAg` (padding 4/0/4/0, clip, widoczna gdy Materials ustawione). Oba teksty: Appear On Mount, wysuwają się z dołu spod krawędzi maski (y 320 / 40 px → 0, 1 s / 0,9 s, ease [0.22,1,0.36,1], opóźnienie 0,2 / 0,4 s). Padding masek chroni ogonki liter. Gap hero 4 px (bo padding masek). Efekt liter usunięty.
   tytuł `FIslEIve2` = **Title (EN)** (preset Body, h1, Night) + materiał `ePoX3o1JS` = Materials (preset „tytuły stron małe”, Muted, ukryty gdy pusty).
