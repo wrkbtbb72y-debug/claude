@@ -27,6 +27,9 @@ Herd v3 (bliższe ujęcie, 2000 x 883):
 Słoneczny Stwór v2 (Łąki Golędzinowskie, zrzut 2000 x 1296, 2026-12-09) - woda z maski, sucha łąka, cienie samotnych drzew,
 słupy energetyczne kreską, wygląd jak po retuszu Piotra (preset + EXTRA['sloneczny2']); zrzut w content/mapy/masks/sloneczny2-src.jpg:
   python3 -I map-engrave-v2.py ../content/mapy/masks/sloneczny2-src.jpg out.png "" 1 sloneczny2
+Kłos (pogranicze, Bug, 2026-12-09) - najpierw baza 3D z płaskiej mapy (map-pseudo3d.py), potem rycina:
+  python3 -I map-pseudo3d.py ../content/mapy/masks/klos-src.jpg base.png ../content/mapy/masks/klos-water.png
+  python3 -I map-engrave-v2.py base.png out.png "" 1 klos
 Wymaga: numpy, scipy, opencv-python-headless, scikit-image, pillow.
 """
 import sys
@@ -66,6 +69,8 @@ PRESETS = {'herd2': ([
                ([(660, 312), (672, 345), (683, 378), (693, 415), (695, 440), (660, 480), (600, 520), (540, 555), (480, 590), (415, 622)], 15)]),
     # Słoneczny Stwór v2 - Łąki Golędzinowskie, Warszawa (2026-12-09): bez torów, uliczek i wiaduktu w presecie
     'sloneczny2': ([], 1.0, None, []),
+    # Kłos - pogranicze polsko-białoruskie, Bug (2026-12-09): baza z map-pseudo3d.py, bez torów i uliczek
+    'klos': ([], 1.0, None, []),
 }
 RAIL, RAIL_W, BRIDGE_Y, ROADS = PRESETS[sys.argv[5] if len(sys.argv) > 5 else 'herd2']
 # ręcznie odrysowane domy (wielokąty ścian i połaci) - mechanizm zostaje, lista pusta: Piotr odrzucił (2026-12-08)
@@ -83,7 +88,9 @@ EXTRA = {'sloneczny2': dict(water='sloneczny2-water.png', meadow=True, look=True
     (385, 680, 557, 9, [(565, 24), (585, 26)]),
     (498, 665, 547, 9, [(555, 24), (575, 26)]),
     (345, 482, 398, 6, [(405, 14), (419, 15)]),
-])}.get(sys.argv[5] if len(sys.argv) > 5 else 'herd2', {})
+]),
+    'klos': dict(water='klos-water-full.png', trees_mask='klos-trees.png', shadow_mask='klos-shadow.png', river_full=True, look=True, sky_raw=True, focus=True),
+}.get(sys.argv[5] if len(sys.argv) > 5 else 'herd2', {})
 PYL = EXTRA.get('pylons', [])
 
 src = np.asarray(Image.open(sys.argv[1]).convert('RGB')).astype(np.float32)
@@ -165,6 +172,8 @@ paved |= land & (sat < 0.12) & (Ls > 0.55)                          # szare drog
 slate = land & (hue > 0.5) & (hue < 0.8) & (sat > 0.06) & (sat < 0.34) & (Ls > 0.40) & (Ls < 0.74) & (tex < 0.035)  # łupek
 redroof = land & ((hue > 0.85) | (hue < 0.07)) & (sat > 0.15) & (Ls > 0.35)
 paved, redroof = clean(paved, 1, 1, 30), clean(redroof, 1, 1, 30)
+if EXTRA.get('trees_mask'):                                          # baza z map-pseudo3d.py: bez zabudowy (różowe pola to nie dachy)
+    slate[:] = False; redroof[:] = False
 slate = clean(slate, 1, 1, 40)
 lab_, n_ = ndi.label(slate)                                         # całe połacie łupku, które stykają się ze ścianą / drogą
 touch = ndi.maximum(ndi.binary_dilation(paved | redroof, iterations=3), lab_, range(1, n_ + 1))
@@ -220,6 +229,12 @@ if EXTRA.get('meadow'):                                             # samotne dr
         mshadow[slc] |= sh_
     mshadow = clean(mshadow & mz, 1, 1, 20)
     trees &= ~mshadow
+if EXTRA.get('trees_mask'):                                          # klasy wprost z bazy 3D: drzewa i cienie z map-pseudo3d.py
+    _ld = lambda fn: cv2.resize(np.asarray(Image.open(os.path.join(_mdir, fn)).convert('L')), (w, h), interpolation=cv2.INTER_LINEAR) > 127
+    trees = _ld(EXTRA['trees_mask']) & land & ~wat
+    field = veg & ~trees
+    mshadow = _ld(EXTRA['shadow_mask']) & field
+    mshadow = clean(mshadow, 1, 1, 20)
 # strefa zabudowy: domy + ogródki + uliczki między nimi. Tu rycina idzie wprost za tonem zdjęcia (kształty domów i dróg),
 # korony tylko dla wyraźnych, ciemnych drzew - reszta zieleni to ogródki
 bld = clean(built & ~far, 1, 0, 60)
@@ -516,7 +531,9 @@ else:
     ink = np.maximum(ink, (np.abs(yy - hz[None, :]) < 1.6) * 0.9)
 ink = np.where(house_d, glyph_ink, ink)
 if wat.any():                                                        # brzeg wody: czysta linia
-    ink = np.maximum(ink, outline(smooth_mask(wat, 2.0) & ~cu, 1.5, 0.75))
+    _wo = outline(smooth_mask(wat, 2.0) & ~cu, 1.5, 0.75)
+    _wo[:, :8] = 0; _wo[:, -8:] = 0; _wo[-8:] = 0
+    ink = np.maximum(ink, _wo)
 if PYL:                                                              # słupy energetyczne: kratownica nad koronami
     big = np.zeros((h * 4, w * 4), np.uint8); clr = np.zeros((h * 4, w * 4), np.uint8)
     Q = S * 4
@@ -561,6 +578,12 @@ if EXTRA.get('focus'):                                               # szczegó�
     keep_l = np.clip((blot2 * 0.35 + 1.1 - 1.55 * ft) * 6, 0, 1) * (1 - 0.30 * ft)
     isline = np.clip((ink - 0.72) / 0.12, 0, 1)
     ink = ink * (isline * keep_l + (1 - isline) * keep_t)
+if EXTRA.get('river_full'):                                          # rzeka w pełni widoczna (Kłos): ciągły brzeg na całej długości,
+    wcl = ndi.binary_closing(wat, iterations=3)                      # także cienka nitka przy horyzoncie - poza zanikaniem ku brzegom
+    wol = outline(smooth_mask(wcl, 1.0), 1.0, 0.85, thick=1) * (0.75 + 0.25 * land_t)
+    wol[:, :8] = 0; wol[:, -8:] = 0; wol[-8:] = 0                    # bez obrysu wzdłuż krawędzi kadru
+    ink = np.maximum(ink, wol)
+    ink[ndi.binary_erosion(wcl, iterations=2)] = np.minimum(ink, 0.30)[ndi.binary_erosion(wcl, iterations=2)]
 # lekka perspektywa powietrzna
 ink *= (0.72 + 0.28 * land_t) * land + sky
 

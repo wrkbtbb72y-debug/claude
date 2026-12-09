@@ -5,7 +5,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-09 · Kłos: baza 3D pod rycinę (pogranicze, Bug) - 🟡 (czeka na ocenę Piotra)
+### 2026-12-09 · Kłos: baza 3D i rycina (pogranicze, Bug) - 🟡 (rycina czeka na ocenę Piotra)
 - Prośba Piotra: obrazek do następnej sekcji (Kłos). Jego zrzut to płaska mapa satelitarna nałożona na perspektywę, nie model 3D,
   więc przed ryciną trzeba odtworzyć trójwymiarowość jak w poprzednich ujęciach z Google 3D.
 - Nowy skrypt `tools/map-pseudo3d.py`: maski wody i drzew; drzewa wyciągnięte w górę zgodnie z perspektywą (wysokość rośnie ku dołowi
@@ -15,6 +15,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Poprawka Piotra: pełne koryto Bugu zaznaczone przez niego na czerwono -> maska `content/mapy/masks/klos-water.png` (wyspa
   między ramionami zostaje lądem). Rzeka jasna (blady chłodny szary) i w pełni widoczna, także cienka nitka przy horyzoncie:
   korony, cienie i skarpy jej nie zasłaniają (skarpa rysowana po stronie lądu). Użycie: `map-pseudo3d.py src out maska.png`.
+- Rycina (Piotr zaakceptował bazę): `map-engrave-v2.py` z presetem `klos` - klasy terenu wprost z bazy (maski `klos-trees.png`,
+  `klos-shadow.png`, `klos-water-full.png` zapisuje `map-pseudo3d.py`), bo po kolorze łąki brały się za las; bez zabudowy (różowe pola
+  to nie dachy); wygląd jak Słoneczny Stwór (retusz Piotra, znikanie ku brzegom); rzeka jasna z ciągłym brzegiem na całej długości,
+  poza znikaniem (`river_full`), bez obrysu wzdłuż krawędzi kadru. Plik `content/mapy/location-klos-v2-map-mono.jpg` (2000 × 1296),
+  jeszcze nie we Framerze.
 
 ### 2026-12-09 · Rycina Słonecznego Stwora v2 w stylu Herda v4 - ✅ (wstawiona do Framera)
 - Prośba Piotra: z jego zrzutu 3D (Łąki Golędzinowskie, Wisła, panorama Warszawy) rycina na tej samej zasadzie i w tym samym
