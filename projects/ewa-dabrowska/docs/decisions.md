@@ -12,6 +12,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   kadru, wąskie krzaki niższe), zaokrąglone korony z fakturą liści, światło z lewej-góry, cień rzucony w prawo-dół, skarpy dalekich
   brzegów nad wodą, napisy Google wymazane, korekta niebieskiej dominanty. Źródło `content/mapy/masks/klos-src.jpg`,
   baza `content/mapy/masks/klos-base-3d.jpg`. Następny krok: rycina z bazy (`map-engrave-v2.py`).
+- Poprawka Piotra: pełne koryto Bugu zaznaczone przez niego na czerwono -> maska `content/mapy/masks/klos-water.png` (wyspa
+  między ramionami zostaje lądem). Rzeka jasna (blady chłodny szary) i w pełni widoczna, także cienka nitka przy horyzoncie:
+  korony, cienie i skarpy jej nie zasłaniają (skarpa rysowana po stronie lądu). Użycie: `map-pseudo3d.py src out maska.png`.
 
 ### 2026-12-09 · Rycina Słonecznego Stwora v2 w stylu Herda v4 - ✅ (wstawiona do Framera)
 - Prośba Piotra: z jego zrzutu 3D (Łąki Golędzinowskie, Wisła, panorama Warszawy) rycina na tej samej zasadzie i w tym samym
