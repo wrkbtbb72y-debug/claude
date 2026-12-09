@@ -19,6 +19,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Decyzja: nadpisanie warstwy Herda w wariancie Słoneczny zresetowane (dziedziczy v4 bez pinezki, 50% / 50%); pinezki przeniesione do środka swoich rycin
   (`HOYy3U6RO` → `eGJ5ubBK1`, `kcVMlwNRw` → `z992V9brE`), opacity 1 wszędzie, nadpisania w replikach wyczyszczone. Pozycja i wielkość bez zmian. Cofnięcie: historia wersji Framera.
 
+### 2026-12-09 · Pinezki na mapach /prace: „wbicie” zamiast skoku w bok - ✅
+- Problem (Piotr): przy zmianie zdjęcia pinezka skacze na boki (przez 0,6 s widać dwie w różnych miejscach), a stała pozycja wyglądałaby,
+  jakby się nie zmieniała. Wybrana opcja 1 z mniejszym rozrzutem.
+- Decyzja: stara pinezka unosi się i gaśnie, nowa spada z góry na swoje miejsce. Wariantami komponentu locations-map, bez kodu: w Europe
+  (podstawowy) wszystkie pinezki uniesione o 6% i opacity 0, w swoim wariancie pozycja docelowa i opacity 1. Pozycje: Herd 50 / 51,5%,
+  Słoneczny 52 / 50%, Kłos 48 / 53%, Pełzacze 52 / 53,5% (wcześniej do ±4%). Zastępuje zasadę „pinezki bez nadpisań w wariantach”.
+  Ocena ruchu tylko w Preview (canvas nie animuje).
+
 ### 2026-12-09 · Słoneczny Stwór: ciemniejsze kontury wieżowców na rycinie - ✅
 - Prośba Piotra: wieżowce na horyzoncie trochę ciemniej. Maska sylwetek nad linią horyzontu (y ≤ 121; obrysy domknięte, niebo
   wypełnione od góry; prawe wieże po kolumnach), w niej ton -22% i kreska dodatkowo -18%. Plik `content/mapy/location-sloneczny-v2-map-mono.jpg`
