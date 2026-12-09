@@ -61,9 +61,9 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 | Body 2 Instrument | `pHLTmOCkW` | Instrument Serif 400 | 18 / 16 | 140% | Podtytuł hero (biel 60%) |
 | Location Description | `wBoR1y4qZ` | Instrument Sans 400 (do 2026-12-06 Instrument Serif 22/28) | 16 | 24px | Krótki opis pracy w panelach Locations na `/prace`, oba breakpointy (Night, maks. szer. 520 px; 2026-12-05) |
 | Location Description Underline | `tdp5QUrnQ` | jak Location Description + podkreślenie 1 px, odstęp 4 px | 16 | 24px | Opis miejsca w panelu Herd na `/prace` (cały wiersz place+desc to link do Google Maps; 2026-12-07) |
-| Project Title | `o7_U9tmEL` | Instrument Serif 400, h1 (kopia Heading 1 Wide) | 88 / T 68 / P 44 | 110% | Tytuł strony projektu `/prace/:slug` (2026-12-09) |
-| Project Body | `w_4rPdT3N` | Instrument Sans 400 (kopia Location Description) | 20 (≥ 810) / 18 (Phone) | 26px / 24px | Opis i wartości faktów w kolumnie info strony projektu `/prace/:slug` (2026-12-09, skala wg inspiracji - strona wystawy) |
-| Project Label | `MR1vctVxN` | Instrument Sans 400, wersaliki, 0,08em (kopia Footer Label) | 14 | 18px | Etykiety faktów (Original title, Year…) na stronie projektu (2026-12-09) |
+| Project Title | `o7_U9tmEL` | Instrument Serif 400, h1 (kopia Heading 1 Wide) | 56 / T 46 / P 32 (od 2026-12-09, wcześniej 72 / 58 / 36) | 110% | Tytuł strony projektu `/prace/:slug` (2026-12-09) |
+| Project Body | `w_4rPdT3N` | Instrument Sans 400 (kopia Location Description) | 16 na wszystkich (od 2026-12-09, wcześniej 20 / 18) | 24px | Opis i wartości faktów w kolumnie info strony projektu `/prace/:slug` (2026-12-09, skala wg inspiracji - strona wystawy) |
+| Project Label | `MR1vctVxN` | Instrument Sans 400, wersaliki, 0,08em (kopia Footer Label) | 12 (od 2026-12-09, wcześniej 14) | 16px | Etykiety faktów (Original title, Year…) na stronie projektu (2026-12-09) |
 | Back link | `WPEuto5sz` | Instrument Sans 400 (kopia links) | 15 na wszystkich breakpointach | 145% | Przyciski „Back” na /prace i stronach projektów (2026-12-09) |
 | Location Place Link | `WzheUA53C` | Instrument Sans 400 + podkreślenie 1 px, odstęp 4 px | 18 | 140% | Miejsce w wierszu tytułu paneli Locations na `/prace` (Night; 2026-12-08, wg makiety Figma) |
 | Intro Quote | `DNPvqvyeg` | Instrument Serif 400 | 34 / 30 / 24 | 120% | Intro, cytat w About |
