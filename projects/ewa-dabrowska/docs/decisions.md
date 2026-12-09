@@ -43,6 +43,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   wpisane do presetu `klos` (ROADS: polilinie dosunięte do jasnych grzbietów na zdjęciu) - 5 wyraźnych dróg poszerzonych i 5 słabych
   ścieżek na łące dodanych; rysowane jako jasny pas z cienkimi brzegami. Droga wzdłuż lasu była zasłonięta przez korony: maska
   `content/mapy/masks/klos-paths.png` jako 5. argument `map-pseudo3d.py` obniża drzewa tuż pod ścieżką (baza i maski odświeżone).
+- Poprawka Piotra: ciemny pas lasu pod horyzontem nie jako plama kreskowania, tylko z koron - w masce `klos-farforest.png`
+  gęsto upakowane korony (mniejsze ku horyzontowi, bliższe zasłaniają dalsze), z obrysem, oświetlone z lewej-góry, cieniowana
+  strona i szczeliny między koronami kreskowane gęsto. Korony z bazy 3D zostają na wierzchu.
 
 ### 2026-12-09 · Rycina Słonecznego Stwora v2 w stylu Herda v4 - ✅ (wstawiona do Framera)
 - Prośba Piotra: z jego zrzutu 3D (Łąki Golędzinowskie, Wisła, panorama Warszawy) rycina na tej samej zasadzie i w tym samym
