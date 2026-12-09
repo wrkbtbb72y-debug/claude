@@ -2275,6 +2275,14 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - 2026-12-09 - **Figma (ORYGINAŁ): „Baner systemowy” `11228:14652` - 1440 → 1320 px (szerokość kolumny treści DL),
   padding boczny 60 → 16** (prośba użytkownika: „za szerokie, padding za duży - standardowy”; 16 jak w „Alercie”, góra/dół
   14 bez zmian). Instancji brak.
+- 2026-12-09 - **Figma (ORYGINAŁ): 2 makiety „Kontekst komunikatów”** (prośba użytkownika: zobaczyć alerty w kontekście),
+  strona „formularz rejestracyjny”, y 10700, pod wzornikiem pola formularza, z opisem nad każdą:
+  (1) `11266:14732` (x 5841) - kopia rejestracji krok 1 DL `10925:72022`: **baner systemowy Informacja** pod nawigacją
+  (pierwszy w „Section / Rejestracja”, Fill 1320), **Alert Błąd** na górze karty formularza („Popraw 2 pola w formularzu”, bez
+  akcji i zamknięcia, Fill), pola wypełnione, „Powtórz email” i „Hasło” w stanie Błąd; (2) `11266:15339` (x 7401) - kopia
+  logowania formularzem DL `11097:10699`: **Alert Sukces** nad polami („Konto zostało aktywowane”, z zamknięciem, odstęp 24)
+  + **Toast Informacja** „Wylogowano z konta.” (absolutnie, prawy dolny róg pierwszego ekranu: 60 od prawej, 24 od dołu 900 px).
+  Oryginalne makiety bez zmian. Uwaga: w rejestracji alert ma nad sobą odstęp karty 56 (reguła mówi 24) - do decyzji.
 
 ## Do zrobienia
 
