@@ -600,12 +600,55 @@ if EXTRA.get('river_full'):                                          # rzeka w p
     ink[ndi.binary_erosion(wcl, iterations=2)] = np.minimum(ink, 0.30)[ndi.binary_erosion(wcl, iterations=2)]
 # lekka perspektywa powietrzna
 ink *= (0.72 + 0.28 * land_t) * land + sky
-if EXTRA.get('farforest'):                                           # ciemny las tuż pod horyzontem (Kłos): gęste krzyżowe kreskowanie,
-    ffm = cv2.resize(np.asarray(Image.open(os.path.join(_mdir, EXTRA['farforest'])).convert('L')), (w, h),   # ciemniejszy pas, nie jasny
-                     interpolation=cv2.INTER_LINEAR).astype(np.float32) / 255
-    ffm = ndi.gaussian_filter(ffm, 1.5) * land
-    fft = np.maximum(hatch(52, 3.4, 1.0), hatch(-38, 4.2, 0.8) * 0.85) * (0.75 + 0.35 * dark)
-    ink = np.maximum(ink, ffm * fft * 0.70)
+if EXTRA.get('farforest'):                                           # ciemny las tuż pod horyzontem (Kłos): ciemniejszy pas zbudowany
+    ffm = cv2.resize(np.asarray(Image.open(os.path.join(_mdir, EXTRA['farforest'])).convert('L')), (w, h),   # z koron, nie z plamy:
+                     interpolation=cv2.INTER_LINEAR).astype(np.float32) / 255                                # gęsto upakowane korony
+    ffm = ndi.gaussian_filter(ffm, 1.5) * land                       # (mniejsze ku horyzontowi), obrysy, cieniowane strony, szczeliny
+    band = ffm > 0.2
+    bys = np.nonzero(band.any(1))[0]; y0b, y1b = bys.min(), bys.max()
+    rad = lambda y: 6.0 + 10.0 * np.clip((y - y0b) / max(y1b - y0b, 1), 0, 1)
+    rng = np.random.default_rng(11)
+    crowns_ff = []
+    y = float(y0b - 2)
+    while y < y1b + 6:
+        r = rad(y); x = rng.uniform(0, 1.2 * r)
+        while x < w:
+            cy = y + rng.normal(0, 0.25 * r)
+            if band[int(np.clip(cy, 0, h - 1)), int(min(x, w - 1))]:
+                crowns_ff.append((x + rng.normal(0, 0.2 * r), cy, r * rng.uniform(0.75, 1.3)))
+            x += r * rng.uniform(1.0, 1.5)
+        y += 0.5 * r
+    crowns_ff.sort(key=lambda c: c[1])                                  # od dalszych do bliższych (bliższe zasłaniają)
+    lab = np.zeros((h, w), np.int32); lam = np.zeros((h, w), np.float32)
+    lv = np.array([-0.55, -0.60, 0.58]); lv /= np.linalg.norm(lv)
+    for k, (cx, cy, r) in enumerate(crowns_ff, 1):
+        rx, ry = r, r * 0.78
+        xa, xb = int(max(cx - rx * 1.3, 0)), int(min(cx + rx * 1.3 + 1, w)); ya, yb = int(max(cy - ry * 1.3, 0)), int(min(cy + ry * 1.3 + 1, h))
+        if xa >= xb or ya >= yb: continue
+        dx = (xx[ya:yb, xa:xb] - cx) / rx; dy = (yy[ya:yb, xa:xb] - cy) / ry
+        rho = np.hypot(dx, dy); th = np.arctan2(dy, dx)
+        p1, p2 = rng.uniform(0, 6.3, 2)
+        ins = rho < 1 + 0.13 * np.sin(3 * th + p1) + 0.09 * np.sin(5 * th + p2)
+        nz = np.sqrt(np.clip(1 - rho ** 2, 0, 1))
+        sh = np.clip((dx * lv[0] + dy * lv[1] + nz * lv[2]) / np.sqrt(dx ** 2 + dy ** 2 + nz ** 2 + 1e-6), 0, 1)
+        lab[ya:yb, xa:xb][ins] = k; lam[ya:yb, xa:xb][ins] = sh[ins]
+    cov = lab > 0
+    crev = np.zeros((h, w), bool)                                    # szczelina: tylna korona tuż nad bliższą
+    for k in range(1, 5):
+        dn = np.roll(lab, -k, 0); crev |= cov & (dn > lab)
+    for k in range(1, 3):
+        rt = np.roll(lab, -k, 1); crev |= cov & (rt > lab)
+    tone = np.where(cov, np.clip((0.62 - lam) / 0.50, 0, 1), 1.0)
+    tone = np.where(crev, np.maximum(tone, 0.95), tone)
+    tone = ndi.gaussian_filter(tone, 0.6)
+    edge = cov & ((lab != np.roll(lab, 1, 0)) | (lab != np.roll(lab, 1, 1)) | (lab != np.roll(lab, -1, 1)))
+    edge = ndi.gaussian_filter(edge.astype(np.float32), 0.5)
+    fft = np.maximum(hatch(52, 4.0, np.clip(tone * 1.9 - 0.3, 0, 2.0)), hatch(-38, 4.6, np.clip(tone - 0.6, 0, 1) * 3.0) * 0.9)
+    fft = np.maximum(fft, np.clip(edge * 1.8, 0, 1) * 0.95)
+    depth = np.clip((yy - y0b) / max(y1b - y0b, 1), 0, 1)
+    fft *= 0.80 + 0.20 * depth
+    ffk = ffm * ~ndi.binary_dilation(trees, iterations=2)           # korony z bazy 3D zostają na wierzchu
+    ink = ink * (1 - ffk) + fft * ffk * 0.85
 
 paper = np.array([244, 244, 243]) / 255; inkc = np.array([27, 27, 27]) / 255
 ink = ink * 0.72
