@@ -32,7 +32,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   pierwszym planie (pod jego czerwoną linią = górny obrys zbocza, maska `pelzacze-hill.png`) jaśniejsze niż zadrzewione pasmo
   w tle: krzywa rozjaśniająca cienie (gamma 0,72) głównie na ciemnym lesie, łąki prawie bez zmian, krawędź miękka 3 px.
   Mediana jasności tuż pod linią 47 -> 76 (pasmo nad linią 42). Wynik nadpisał `pelzacze-base-3d.jpg`. Maski drzew/cieni
-  są jeszcze z mojej bazy 2000 × 1124 - przed ryciną do przeliczenia na wymiar grafiki Piotra.
+  były z mojej bazy 2000 × 1124 - przeliczone przy rycinie (niżej).
+- Rycina (prośba Piotra, styl jak poprzednie): `map-engrave-v2.py` z presetem `pelzacze` (6. argument `nofocus` = bez znikania).
+  Maski drzew i cieni przeliczone z mojej bazy na grafikę Piotra (skala 1,061 × 1,201 + przesunięcie, dopasowanie SIFT),
+  niebo z maski `pelzacze-sky.png` (ciemny błękit - progi jasności go nie łapią, nowa opcja `sky_mask`). Pasmo gór w tle
+  (`pelzacze-mount.png` = nad linią Piotra, na lewo od niej po krawędzi ciemnego lasu) jako las z gęsto upakowanych koron
+  jak daleki las Kłosa, ale ciemniejszy, z rzeźbą zboczy z bazy i bez prześwitu (`ff_gap=0`, `ff_relief`, `ff_tmin`, `ff_ink`);
+  wzgórze i las na pierwszym planie jasne, korony z obrysem. Polna droga przez halę z presetu (`ROADS_PELZACZE`, dociągnięta do
+  jasnej linii). Pliki: `content/mapy/location-pelzacze-v2-map-mono-no-fade.jpg` (główny) i `...-map-mono.jpg` (ze znikaniem
+  ku brzegom; pasmo gór nie znika). Jeszcze nie we Framerze.
 
 ### 2026-12-09 · Kłos: baza 3D i rycina (pogranicze, Bug) - ✅ (wariant bez znikania wstawiony do Framera)
 - Prośba Piotra: obrazek do następnej sekcji (Kłos). Jego zrzut to płaska mapa satelitarna nałożona na perspektywę, nie model 3D,
