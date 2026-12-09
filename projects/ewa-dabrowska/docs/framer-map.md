@@ -47,7 +47,7 @@ Featured on Home `tG4628spA` · **Show on Works** `c4VVHNZrN` (Toggle, domyślni
 Cover image `DxHd9Q0PN` · Gallery `NYI0ZAt_H` · Description `NM5SrvrVs` (puste) · Materials `iGwXHAKjU` ·
 Dimensions `SSPzrvI4E` · Context `c28BHMS4b` · Collaborators `ZUuWu0sXo` · Location `CkNmLthkp` ·
 Country `GYOtKiSnZ` · Can visit `bP3XnnkGZ` (puste) · Google Maps `rzQH2k1i0` · Video `Dy1n8eRUL` ·
-Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · **Strona projektu (2026-12-09):** Portrait image `ikLx1sS0n` (pionowe zdjęcie sticky; puste = Cover image przycięty do 4:5) · Gallery row 4 `hZlGt0IVA` (enum: Pair (no gap) `RyvnqRM5M` - domyślnie / Wide `Xa3lCc0ug`). · **Strona 404 (2026-12-01):** Title (EN) `zjoWU01jl` · Short text `KKaauZv8E` · Previous work `qxkq52G0f` / Next work `qXdUyc1fB` (referencje, kolejność rysunków, w kółko) · 404 no. `QxpxN6Wd9` · Key `GDF5fMUOd` (string = slug; do filtrów i Set Variable). · Works column `a4BoxkOG2` (enum 1-4 - kolumna na `/works`, Desktop Large) · Works offset `LJMNedZO8` (enum Top / Nudge / Middle / Bottom - przesunięcie zdjęcia w dół na `/works`, Desktop Large) · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`) · Column `CUp2nDYZa` (Left / Right - kolumna na `/works-2`).
+Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · **Strona projektu (2026-12-09):** Portrait image `ikLx1sS0n` (pionowe zdjęcie sticky; puste = Cover image przycięty do 4:5) · Gallery row 4 `hZlGt0IVA` (enum: Pair `RyvnqRM5M` (nazwa opcji w CMS nadal „no gap”, ale od 2026-12-09 para ma gap) - domyślnie / Wide `Xa3lCc0ug`). · **Strona 404 (2026-12-01):** Title (EN) `zjoWU01jl` · Short text `KKaauZv8E` · Previous work `qxkq52G0f` / Next work `qXdUyc1fB` (referencje, kolejność rysunków, w kółko) · 404 no. `QxpxN6Wd9` · Key `GDF5fMUOd` (string = slug; do filtrów i Set Variable). · Works column `a4BoxkOG2` (enum 1-4 - kolumna na `/works`, Desktop Large) · Works offset `LJMNedZO8` (enum Top / Nudge / Middle / Bottom - przesunięcie zdjęcia w dół na `/works`, Desktop Large) · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`) · Column `CUp2nDYZa` (Left / Right - kolumna na `/works-2`).
 
 **Exhibitions** `T6szg68Z3` — 18 wystaw. Pola: Title `rqF5Iwx_r` · Slug `eiaa4zvBL` · Year (number)
 `VzrrcKmZt` · Venue `N7AuqP9nD` · City `p75Rs9FWW` · Country `qQ9KgIhrq` · Type `VtyAOyIX1` (Solo,
@@ -616,8 +616,8 @@ Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się
   Repeat po polu Gallery z offset/limit (fill = pole Image `MWuM94tbI`), każdy rząd ukryty, gdy zdjęć za mało:
   rząd 1 `YHuvYZSin` (zdj. 1, 3:2, cała szerokość) → rząd 2 `U_Na1iaxG` (zdj. 2-3, siatka 2 kol., gap 24, 4:5) →
   **gdy Gallery row 4 = Wide** `f5MrGV4Qa`: rząd 4 `twznFQDRt` (zdj. 4, 3:2) + rząd 5 `FMA37XvsJ` (zdj. 5-6, gap 24) ·
-  **gdy Pair (domyślnie)** `s89qIuVXu`: rząd 4 `ro4nbX5Vy` (zdj. 4-5, siatka 2 kol., **gap 0**) + rząd 5 `Y9LdrG6Ew` (zdj. 6-7, gap 24).
-  Rzędy z parą to siatki 2-kolumnowe, więc pojedyncze zdjęcie zostaje na pół szerokości. Phone: rzędy 2 i 5 w 1 kolumnie, para bez gapu zostaje obok siebie.
+  **gdy Pair (domyślnie)** `s89qIuVXu`: rząd 4 `ro4nbX5Vy` (zdj. 4-5, siatka 2 kol., **gap 24 / P 16** od 2026-12-09, wcześniej 0) + rząd 5 `Y9LdrG6Ew` (zdj. 6-7, gap 24).
+  Rzędy z parą to siatki 2-kolumnowe, więc pojedyncze zdjęcie zostaje na pół szerokości. Phone: rzędy 2 i 5 w 1 kolumnie, para z rzędu 4 zostaje obok siebie.
 - Lenis `nxlRdNrnq` jak na `/prace`. Brak footer-bar-fixed (pasek stopki) - na razie tylko na `/prace`.
 
 **„See the work” w Locations (2026-12-09):** instancje Panel button `okJ4OzP65` (Herd → praca Stado `herd`), `lKP8do0vT` (Słoneczny Stwór),
