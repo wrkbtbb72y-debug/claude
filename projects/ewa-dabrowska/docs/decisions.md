@@ -56,6 +56,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Piotr: trochę za mocne -> złagodzone (k 1,05, `tone0=0.24`, `close=5`).
 - Piotr dopracował rycinę u siebie i to jest wersja docelowa: `content/mapy/location-pelzacze-v2-map-mono-no-fade.jpg` = jego
   plik (nie nadpisywać renderem ze skryptu; skrypt daje tylko punkt wyjścia).
+- Piotr: ciemne pasmo w tle miejscowo ciemniejsze (jedne miejsca w cieniu, inne nie, jak plamy na wzgórzu z przodu) ->
+  nakładka na jego plik `tools/map-mount-shade.py` (siła 0,40): nieregularne plamy cienia tylko w masce pasma (bez odsłoniętego
+  zbocza), układ z ciemniejszych miejsc zdjęcia + szum, ciemnieje głównie kreska (faktura koron zostaje). Oryginał Piotra
+  zachowany: `content/mapy/masks/pelzacze-final-piotr.jpg`; wynik nadpisał `location-pelzacze-v2-map-mono-no-fade.jpg`.
 
 ### 2026-12-09 · Kłos: baza 3D i rycina (pogranicze, Bug) - ✅ (wariant bez znikania wstawiony do Framera)
 - Prośba Piotra: obrazek do następnej sekcji (Kłos). Jego zrzut to płaska mapa satelitarna nałożona na perspektywę, nie model 3D,
