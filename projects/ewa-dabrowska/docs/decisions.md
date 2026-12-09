@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-09 · Locations: pinezka Herda osobno nad obrazkiem, spada 2 s po pojawieniu się mapy - ✅ (do sprawdzenia w Preview)
+- Prośba Piotra: rycina Herda bez pinezki (`location-herd-v4-map-no-pin.jpg`), znacznik #6A2210 jako osobna warstwa nad nią,
+  pojawia się 2 s po wejściu mapy w viewport i lekko spada na miejsce (appear effect: y −28 → 0, spring z lekkim odbiciem).
+- Tylko wariant Herd pokazuje pinezkę (w innych opacity 0, znika razem z przenikaniem 0,6 s). Ponowne wejście mapy w viewport
+  odtwarza animację (replay). Powrót do Herda scrollem w obrębie sekcji pokazuje pinezkę przenikaniem, bez spadania.
+
 ### 2026-12-09 · Locations: nowa grafika Herda (pierwsza mapa sekcji) - ✅
 - Prośba Piotra: podmiana grafiki w warstwie `eGJ5ubBK1` (komponent locations-map, wariant Herd) na jego nowy plik z czerwoną pinezką.
 - Plik `content/mapy/location-herd-v3-final-map.jpg` (2000 × 1296), punkt kadru 50% / 50% (pinezka). Cofnięcie: historia wersji Framera.
