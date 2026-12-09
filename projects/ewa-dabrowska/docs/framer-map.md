@@ -795,6 +795,8 @@ jKwXMbO36  Desktop Large Primary (fill #000, stack vertical)
    │    opacity 0,6 + y 40 px, 0,8 s, replay**) → `OtWRtM33I` typo („Land-Art” `wtN8N1EmL`,
    │    „& Sculpture” `CgUxjs80d`, podtytuł `L_PzTDChT`) + `cijhcPGBz` photo wrapper → `an78vYS_x` wycięta rzeźba;
    │    `X8NHQKNpW` scroll-arrow, `FxENfZO11` socials. Opis wyżej dotyczy starszej wersji Hero.
+   │    scroll-arrow (od 2026-12-09): ramka i ikona `fYi_YuEj7` biel 50% (`rgba(255,255,255,0.5)`, nadpisane też w
+   │    replikach T/P); ikona ma Loop: y 5 px, mirror, 1,1 s, ease [0.45,0,0.55,1], przerwa 0,3 s, pauza poza ekranem.
    ├─ a4blNq1t9  Projects-pasek sticky (59px) — vd9XkMmi0 „Explore projects”
    ├─ vwdTZARvA  Projects        #work (Scroll runway RPSCNyuOK)
    │    EBDMHlsbW intro „A multidisciplinary art…” · pky5JYXw5 Intro Subtext
@@ -807,8 +809,8 @@ jKwXMbO36  Desktop Large Primary (fill #000, stack vertical)
         │     DJOzTCWGP „Read more” + Dn5XeEUW7 Read More Underline
         └─ stopka NMyUr1YCD (wariant B od 2026-12-03, patrz niżej): XX1mW0A7e „Get in touch”, mTqFRSUk0 e-mail,
               top 1 SETKFSe4j → info-center IN6VeH1YT (info p8i5Uf8Wf) + footer-language [B] jwwXMPYLT,
-              footer-bottom [B] GNJ6uSyjs (Instagram · Back to top ogFx1u2l8 href „/” · Facebook; Site credits · ©),
-              footer-bottom [A klasyczna] mmWFoUaUR (ukryta: kolumny Menu / Contact / Legal, xCRqk8oKn Back to top)
+              footer-bottom [B] GNJ6uSyjs (Instagram · Back to top ogFx1u2l8 href `/#page-top`, smooth scroll · Facebook; Site credits · ©),
+              footer-bottom [A klasyczna] mmWFoUaUR (ukryta: kolumny Menu / Contact / Legal, xCRqk8oKn Back to top → `/#page-top`)
 ```
 
 ## Stopka: wariant B i powrót do klasycznej (od 2026-12-03)
@@ -849,6 +851,7 @@ Z-indeksy wewnątrz Main (np. sticky pasek About `sHRNN4Tvd` = 11) działają ty
 | `depth-entry-range`, `depth-pin-range`, `depth-exit-range` | `c5UF32hjk`, `NTao4VVko`, `hQgWpsbXb` | wejście / przypięcie / wyjście zdjęć |
 | `about` | `vJjOZlmbG` | sekcja About |
 | `footer-revealed` | `mHZutgMyh` | marker odsłonięcia stopki |
+| `page-top` | `QSnAf26g3` | marker na samej górze Main (absolute 1 × 1 px, top 0, pointer events none; od 2026-12-09) - cel „Back to top”. Hero (`hero`) jest sticky, więc nie nadaje się na cel przewijania do góry |
 
 Efekty na Desktop: 14 × appearEffect, 14 × styleTransformEffect.
 
