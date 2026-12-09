@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-09 · Locations: mniejsza pinezka na Tablet i Phone - ✅
+- Prośba Piotra. Pinezka miała stałe 36 × 49 px, a mapa na Tablet ma ok. 326 px, na Phone ok. 112 px szerokości, więc zasłaniała dużą część ryciny.
+- Decyzja: zmienna komponentu locations-map **Pin scale** (scale ramek pinezek, punkt odniesienia dół-środek, więc grot się nie przesuwa).
+  Tablet 0,65 (ok. 23 × 32 px - ta sama proporcja do mapy co na Desktop), Phone 0,45 (ok. 16 × 22 px - mniej by było nieczytelne). Desktop i DL bez zmian.
+- Uwaga: na Phone sekcja IN SITU nadal ma dwie kolumny, więc mapa jest bardzo mała (ok. 112 px) - do osobnego zajęcia się układem.
+
 ### 2026-12-09 · Locations: pinezki znikają i pojawiają się razem z ryciną (naprawa błędów) - ✅
 - Zgłoszenie Piotra (nagranie): przy przejściu Herd ↔ Słoneczny Stwór pojawiała się druga pinezka, obraz „podskakiwał”, pinezka nie zachowywała się jak część obrazka.
 - Przyczyny w komponencie locations-map `zr0N96A40`: (1) w wariancie Słoneczny Stwór warstwa Herda `eGJ5ubBK1` miała stare nadpisanie - rycinę v2 **z wtopioną pinezką**
