@@ -162,6 +162,7 @@ krawędzie, zdjęcie stoi w miejscu. ⚠ Rodzice instancji nie mogą mieć overf
 work-image-reveal: Rest = [media `OeDuFoBfQ` (sizer + window)] + [caption `Q2xrulhUm`: Title / Location / Year], gap = zmienna
 **Caption gap** `hjfT9U03e`. Hover: caption **translateX −6 px** (razem z lewą krawędzią ramki). Zmienne: Title `OnUeAxlvU`,
 Location `fFlV3KcZp`, Year `xxlernLLV`, Show location `HwtHYc8wU`, Location opacity `CFm_VXso2`, Show year `UKXgXnja2`.
+Domyślne wartości komponentu (od 2026-12-09, jak na stronie): Location opacity **0**, Show year **off**, Caption gap **24** - na canvasie komponentu widać sam tytuł.
 Instancja: Desktop - pola z CMS, Show location/year = isSet, gap 10; Desktop Large - gap 24, Location opacity 0, Show year off.
 ⚠ Kontrolki nowych zmiennych dają się ustawić na instancji dopiero w kolejnym programie - nie usuwaj starych podpisów,
 dopóki nowe nie są podpięte.
