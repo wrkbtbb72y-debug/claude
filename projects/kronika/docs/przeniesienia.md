@@ -65,6 +65,14 @@ pozycja dostaje `[x]`.
       Uwagi: instancje „Podwójna nawigacja”, „Section heading”, „Footer desktop”, „Pole formularza”, „Przycisk CTA 46 px”
       i ikon lucide - po wklejeniu sprawdzić, czy wskazują na komponenty oryginału.
 
+- [ ] 2026-12-09 - **Nowy zestaw „Link w stopce”** (linki do podstron w stopce; Domyślny / Hover - podkreślenie /
+      Focus - pierścień 2 px #173EA3 outside; Body 3, #1A1A1A; właściwość „Tekst”).
+      Kopia: strona „Buttons”, ramka „Propozycja - Link w stopce” `12097:1403`, zestaw `12097:1412`.
+      Oryginał: strona „Buttons”, „Specyfikacja przycisków” → sekcja „Linki” (`8578:129398`) - dodać trzecią grupę
+      „W stopce - na jasnym tle” (opis grupy + zestaw + podpisy stanów, jak grupy „Link” i „Link zewnętrzny z ikoną”).
+      Uwagi: potem w stopce (`3380:47610`) podmienić 4 linki z kolumny „Informacje” na instancje. Styl tekstu w zestawie:
+      Body 3 z grupy „Duży desktop” - na Tablecie i Mobile w instancjach ustawić Body 3 z grupy breakpointu.
+
 ## Przeniesione
 
 - [x] 2026-12-09 - **„Pole formularza”, stan Błąd (Tekst i Hasło): ikona wykrzyknika w polu po prawej** (jak ikona check

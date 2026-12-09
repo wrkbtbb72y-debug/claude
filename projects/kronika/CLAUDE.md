@@ -2355,6 +2355,19 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   z założenia); przyciski wewnątrz komponentów (nawigacja, stopka). Framer bez zmian (komponent `bT8q02SAV` ma stałe
   200 px). Nic do przeniesienia (praca w oryginale).
 
+- 2026-12-09 - **Linki w stopce (kolumna „Informacje”: Mapa strony, Regulamin, Polityka prywatności, Deklaracja
+  dostępności) - decyzja użytkownika:** to linki nawigacyjne (`<a>`), nie przyciski tertiary, ale stany działają jak
+  w Tertiary. **Domyślny:** Body 3, #1A1A1A, bez podkreślenia (jak teraz). **Hover:** podkreślenie, kolor bez zmian.
+  **Focus:** Domyślny + pierścień 2 px #173EA3, obrys outside, -2/-2, +4. Bez niebieskiego i bez stałego podkreślenia
+  (w kolumnie z nagłówkiem widać, że to linki; „zobacz na mapie” zostaje jedynym niebieskim linkiem w stopce).
+  Kopia robocza, strona „Buttons”: ramka **„Propozycja - Link w stopce”** `12097:1403` (pod „Propozycja - Wyczyść
+  filtry”) z zestawem **„Link w stopce”** `12097:1412` (Domyślny `12097:1406` / Hover `12097:1408` / Focus `12097:1410`),
+  właściwość tekstowa „Tekst”, podpisy stanów i przykład kolumny z 4 instancjami. Pozycja w `docs/przeniesienia.md`.
+  **Uwaga techniczna (Figma):** właściwość tekstowa podpięta pod kilka wariantów przenosi też podkreślenie na wszystkie
+  podpięte warianty - dlatego „Tekst” jest podpięty tylko pod Domyślny i Focus, Hover bez podpięcia (tak samo jest
+  w zestawie „Link” `10830:1415` w oryginale). Stopka (`3380:47610`, „- KOMPONENTY - nowe (robocze)”) jest tylko
+  w oryginale - teksty linków podpiąć pod zestaw po przeniesieniu.
+
 ## Do zrobienia
 
 - [ ] Figma, „1. formularz rejestracyjny” (2026-12-09): do decyzji - samodzielne linki „Zapomniałeś hasła?” (logowanie
@@ -2466,3 +2479,6 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - [ ] Figma: makiety Home - przycisk „Wyszukiwanie zaawansowane” podmienić na instancję zestawu `10824:1449` ze strony
       „Buttons” (zasada „Przyciski w Figmie”). Do decyzji: opis sekcji „Tertiary”
       („Aktualnie tylko na dole Hero…”) - zaktualizować, bo sekcja obejmuje też filtry i tabele?
+- [ ] Figma: stopka „Footer desktop” (`3380:47610`) - po przeniesieniu zestawu „Link w stopce” podmienić 4 linki
+      z kolumny „Informacje” na instancje (wszystkie warianty stopki). Do decyzji: czy „Infolinia: +48…”
+      i „e-mail: kronik@…” też mają być klikalne (tel: / mailto:) z tymi samymi stanami (pytanie z 2026-12-09).
