@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-09 · Locations: pinezka Herda bez animacji pojawiania się - ✅
+- Prośba Piotra: „na razie bez animacji”. Appear effect (spadanie po 0,5 s) usunięty z ramki `HOYy3U6RO`. Pinezka zmienia się tak jak
+  obrazek: przenika przy zmianie wariantu (0,6 s ease-in-out). Zastępuje wpis niżej o spadającej pinezce.
+
 ### 2026-12-09 · Locations: pinezka Herda osobno nad obrazkiem, spada 0,5 s po pojawieniu się mapy - ✅ (do sprawdzenia w Preview)
 - Prośba Piotra: rycina Herda bez pinezki (`location-herd-v4-map-no-pin.jpg`), znacznik #6A2210 jako osobna warstwa nad nią,
   pojawia się 0,5 s po wejściu mapy (najpierw było 2 s, Piotr skrócił) w viewport i lekko spada na miejsce (appear effect: y −28 → 0, spring z lekkim odbiciem).
