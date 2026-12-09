@@ -61,6 +61,26 @@
 
 ## P1 — fundamenty pod rozbudowę
 
+### Korekta mentorki KLIKA - Misja 8 (nagranie z 2026-12-04, spisane 2026-12-09)
+
+Źródło: https://supercut.ai/share/klika-digital-supercut/tZL3jDQBZLYB8v4KL2UjzD (7:37; od 1:00 ogólne uwagi do całej strony).
+Pochwały: układ, animacje z lekkim opóźnieniem, efekt na typografii, relacja zdjęć z typografią, rysowane strzałki
+i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
+
+- [ ] **Nawigacja widoczna przez cały scroll** (3:53-6:23, najważniejsza uwaga). Nav Bar znika przy scrollu i zastępuje go
+      pasek „Explore projects” - nie wiadomo, czy to nowa nawigacja / hamburger; nie da się przejść na podstronę ani
+      do kontaktu bez zjeżdżania na sam dół. Główna akcja (Contact) musi być dostępna w każdym momencie scrolla.
+- [ ] **Pasek „Explore projects” wygląda jak przycisk, a nie jest klikalny** (4:35-5:41). Albo zmienić wygląd (nie jak
+      przycisk), albo zrobić z niego wskaźnik sekcji, np. z boku: lista sekcji (Explore projects · My Journey …) z mikro
+      scrollbarem, podświetla bieżącą sekcję, klik przewija do sekcji.
+- [ ] **CTA w hero** (3:08-3:49). Dodać przycisk pod nagłówkiem / tekstem hero (np. „See works” lub „Contact”), najlepiej
+      dwa: jeden w nawigacji (zostaje przez cały scroll), drugi w hero. Zgodne z ustaleniami (CTA „Zobacz realizacje” + „Kontakt”).
+- [ ] **Strzałka scrolla w hero** (2:27-2:58): animowana (np. delikatne pulsowanie / ruch w dół) i mniej biała (szara),
+      bo teraz ma tę samą biel co nagłówek - mniej „in your face”, ale ruchem nadal zachęca do scrollowania.
+- [ ] **„Back to top” - płynne przewinięcie** (1:50-2:20) zamiast natychmiastowego skoku: szybkie, ale widoczne
+      przewinięcie całej strony, żeby było jasne, że wróciło się na górę. Bez kodowych overridów (ustawienie linku / Lenis).
+- [ ] (opcjonalnie, z części o 404, 0:20) Sun Creature na 404 mógłby reagować na kursor (np. patrzeć za myszą).
+
 - [ ] **Widok List na `/prace` (2026-12-06):** uzupełnić w CMS pole **Can visit** we wszystkich pracach i wtedy włączyć
       status w wierszu (`AtjQe7jTl`, teraz ukryty). Strzałka ↗ w wierszu (`UST2pXncf`) jest na razie ozdobą - podpiąć link,
       gdy powstaną podstrony prac. Sprawdzić przełączanie Gallery / List w Preview.
