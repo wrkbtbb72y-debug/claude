@@ -204,7 +204,7 @@ pasek herd [0, 712] · sł [712, 512] · kł [1224, 512] · pe [1736, 160]; mapa
 pasek [0, 704] · [704, 504] · [1208, 504] · [1712, 160]; mapa [0, 532] · [532, 504] · [1036, 504] · [1540, 332].
 **PANELE WG MAKIETY FIGMA (2026-12-08, NAJNOWSZE dla wyglądu paneli i paddingów boxów, oba breakpointy):** układ z Figma `698:50`.
 Title row (padding **19 / 16 / 20 / 16**, boki 16 od 2026-12-08, wyrównanie center, wys. 64,2) = pinezka 18×23 + miejsce presetem **Location Place Link** `WzheUA53C`
-(Diatype 18 / 140 %, podkreślenie 1 px, odstęp 4), gap 16: Herd „Rouen, France” (cały wiersz `tk7EylrgV` = link Maps), Sł „Warsaw, Poland”
+(Instrument Sans 17 / 140 % od 2026-12-09, wcześniej 18; podkreślenie 1 px, odstęp 4), gap 16: Herd „Rouen, France” (cały wiersz `tk7EylrgV` = link Maps), Sł „Warsaw, Poland”
 (`mATFgU8kC`, bez linku - TODO), Kł „Bug Meadow, Poland” (`BdwaKia0I`, link z CMS `eXRniHE…` - do sprawdzenia, CMS ma przy Kłosie Location
 „Zawoja, Poland”), Pe „Zawoja, Poland” (`Afljh2j3E`, link z CMS). Kreska „line top” widoczna też u Herda (0,1). Body padding **21 / 0 / 0 / 20** (lewy 20 od 2026-12-08, było 16),
 gap 32: grupa „title + description” (gap 8; tytuł Intro Quote 2 + opis Location Description; u Herda nowa grupa `MMioeFrrI`, opis `BOgkfHWLt`)
@@ -603,7 +603,7 @@ Tablet `sZnlski7S`, Phone `wMODcGpod`. Linki do strony: kafelki `work` w 4 kolum
 
 Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się odsłania; padding 0/60, T 32, P 20, clip) → **Content**
 `Tw5HsUPnx` (maxWidth 1520) →
-- **hero** `hFsFyiCrl` (`<header>`, 70vh / T 60vh / P 55vh, padding górny 80 / P 60, wyśrodkowany, bez eyebrow jak intro `/prace`):
+- **hero** `hFsFyiCrl` (`<header>`, 70vh / T 60vh / P 55vh, padding górny 80 / P 60, wyśrodkowany, bez eyebrow jak intro `/prace`; **bez maxWidth** od 2026-12-09 - wcześniej 1400 przy 1520 w Content, przez co na dużych ekranach „Go Back” odjeżdżał w prawo od kolumny):
   - **back link** `uK7dwZtzi` (2026-12-09, kopia przycisku z /prace, te same left/padding/rozmiary strzałki per breakpoint: absolute top 104, strzałka: ramka `el3EFlsIO` → wektor `De3Kr1X74` (shaft `H_igWa75V`, head `xaXvUakSf`), tekst „Go Back” `PqucQ8s0o`;
     link do **/prace** `qW27uWrNS`, aria-label „Back to projects”)
   **Wejście napisów (2026-12-09, wersja 2):** tytuł `FIslEIve2` (preset **Project Title** `o7_U9tmEL` 88 / T 68 / P 44 px, h1; 2026-12-09 - przejściowo był Heading 1 Wide 132, wcześniej Body 48) w ramce **title mask (reveal)** `xcbMPC_Bs` (100%, maks. 1200, padding 16/0/16/0, overflow clip), materiał `ePoX3o1JS` w **materials mask (reveal)** `bZNGorhAg` (padding 4/0/4/0, clip, widoczna gdy Materials ustawione). Oba teksty: Appear On Mount, wysuwają się z dołu spod krawędzi maski (y 320 / 40 px → 0, 1 s / 0,9 s, ease [0.22,1,0.36,1], opóźnienie **1,3 / 1,5 s** od 2026-12-09, wcześniej 0,2 / 0,4 - startują, gdy ciemna kurtyna odjedzie po przejściu z listy). Padding masek chroni ogonki liter.
@@ -618,11 +618,12 @@ Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się
     Sticky: zdjęcie stoi, prawa kolumna jedzie; gdy dojedzie do końca, obie kolumny idą w górę razem.
   - **info** `NArklHyna` (1fr, wys. **1fr** na D/T - rozciągnięta do wysokości wiersza; 100% nie działało, bo wiersz ma wys. auto; P auto; bez paddingu - kolumny równe) → **info content** `Znra4WYkQ` (**sticky top 100 px** na D/T od 2026-12-09, P relative; 100%, gap 56 / T i P 40; padding lewy 140 / T 100 / P 0 - odsuwa tekst, nie poszerza kolumny): description `JiYY5yzR6` [Description rich text `lfKNjrYVf` (gdy ustawiony) albo Short text
     `gTdLWIFuZ` w `x8_HTIqAC` (gdy Description pusty)] → **facts** `ko5TZZG55` (gap 32, w fakcie 4; od 2026-12-09 etykieta **Project Label** `MR1vctVxN` Muted + wartość
-    **Project Body** `w_4rPdT3N` Night; opis i Short text też Project Body, ukryty gdy pole puste): Original title `xxOjQLt_X`, Year `iSGGzYiKS`, Location + Country `eFmjG5XFj`,
-    Materials `bzXsEXTiN`, Dimensions `g28_wzyJN`, Context `sqjGaUiTn`, Collaborators `Ht3qmqNaz` → **links** `p9AXlNHaS` (Panel button
-    Secondary: „Open in Maps” `iWquOIvCo` = Google Maps, „Watch the video” `kioMK27ik` = Video; ukryte gdy puste) → **credits** `bkdpHVnWs`
+    **Project Body** `w_4rPdT3N` Night; opis i Short text też Project Body, ukryty gdy pole puste): Year `iSGGzYiKS`, Location + Country `eFmjG5XFj`,
+    Materials `bzXsEXTiN`, Dimensions `g28_wzyJN`, Context `sqjGaUiTn`, Collaborators `Ht3qmqNaz` → **links (maps)** `p9AXlNHaS` (widoczna, gdy Google Maps ustawione; Panel button
+    Secondary „Open in Maps” `iWquOIvCo`) → **links (video)** `gXYNDFWQQ` (widoczna, gdy Video ustawione; „Watch the video” `vKGAaK9eR`) - od 2026-12-09 dwie ramki, bo wspólna pusta ramka zostawała widoczna i dodawała 56 px odstępu pod faktami → **credits** `bkdpHVnWs`
     („Photography” + Photo credit, Caption).
-- **gallery** `wTZSs5_Jr` (`<section>`, gap 24 / P 16, padding 160/0/200 · T 120/160 · P 100/120; ukryta, gdy Gallery puste). Zdjęcia =
+- **gallery** `wTZSs5_Jr` (`<section>`, gap 24 / P 16, padding 240/0/100 · T 180/80 · P 140/60 (2026-12-09: góra ×1,5, dół o połowę mniejszy); ukryta, gdy Gallery puste). Zdjęcia =
+  - **statement** `Sdb9H9ANT` (2026-12-09, drugi w galerii, pod „row 1 - wide”): stack poziomy gap 24, padding 56/0/96 (T 40/0/72, P 32/0/56, P pionowo), widoczny gdy pole CMS **Short text** `KKaauZv8E` ustawione; lewa kolumna = spacer `pawfYeLzo` (P ukryty), prawa = tekst `Gx0FSHJGu` (preset Intro Quote `DNPvqvyeg`, Night) z polem Short text.
   Repeat po polu Gallery z offset/limit (fill = pole Image `MWuM94tbI`), każdy rząd ukryty, gdy zdjęć za mało:
   rząd 1 `YHuvYZSin` (zdj. 1, 3:2, cała szerokość) → rząd 2 `U_Na1iaxG` (zdj. 2-3, siatka 2 kol., gap 24, 4:5) →
   **gdy Gallery row 4 = Wide** `f5MrGV4Qa`: rząd 4 `twznFQDRt` (zdj. 4, 3:2) + rząd 5 `FMA37XvsJ` (zdj. 5-6, gap 24) ·
