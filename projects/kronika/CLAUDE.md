@@ -2350,9 +2350,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 ## Do zrobienia
 
 - [ ] Figma, „1. formularz rejestracyjny” (2026-12-09): do decyzji - samodzielne linki „Zapomniałeś hasła?” (logowanie
-      formularzem ×5) i „Regulamin” / „Zasady RODO” (Moje konto ×4) zamienić na instancje „Link” `10830:1415`?; usunąć
-      luźną ramkę „Primary” `11257:60123` i instancję `11257:60126`?; Framer - „Przycisk CTA 46 px” (`bT8q02SAV`) też
-      na szerokość z treści (padding 32) zamiast 200 px?
+      formularzem ×4 + „Kontekst komunikatów” ×1) zamienić na instancje „Link” `10830:1415`?; usunąć luźną ramkę
+      „Primary” `11257:60123` i instancję `11257:60126`?; Framer - „Przycisk CTA 46 px” (`bT8q02SAV`) też na szerokość
+      z treści (padding 32) zamiast 200 px? (Makiety „Moje konto” użytkownik usunął z tej strony 2026-12-09 - komponent
+      „Przycisk z ikoną 44 px” `11287:18952` nie ma teraz instancji.)
 
 - [ ] Wzornik „Alerty i powiadomienia” (`11227:14594`, 2026-12-08): akceptacja zakresu typów i stylu. Do decyzji: kolor
       Ostrzeżenia #9A5200; zmienne kolorów (np. „Feedback/<typ>/Akcent” i „…/Tło”) zamiast wpisanych wartości; czy toast ma mieć
