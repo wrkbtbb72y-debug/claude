@@ -204,7 +204,7 @@ pasek herd [0, 712] · sł [712, 512] · kł [1224, 512] · pe [1736, 160]; mapa
 pasek [0, 704] · [704, 504] · [1208, 504] · [1712, 160]; mapa [0, 532] · [532, 504] · [1036, 504] · [1540, 332].
 **PANELE WG MAKIETY FIGMA (2026-12-08, NAJNOWSZE dla wyglądu paneli i paddingów boxów, oba breakpointy):** układ z Figma `698:50`.
 Title row (padding **19 / 16 / 20 / 16**, boki 16 od 2026-12-08, wyrównanie center, wys. 64,2) = pinezka 18×23 + miejsce presetem **Location Place Link** `WzheUA53C`
-(Diatype 18 / 140 %, podkreślenie 1 px, odstęp 4), gap 16: Herd „Rouen, France” (cały wiersz `tk7EylrgV` = link Maps), Sł „Warsaw, Poland”
+(Instrument Sans 17 / 140 % od 2026-12-09, wcześniej 18; podkreślenie 1 px, odstęp 4), gap 16: Herd „Rouen, France” (cały wiersz `tk7EylrgV` = link Maps), Sł „Warsaw, Poland”
 (`mATFgU8kC`, bez linku - TODO), Kł „Bug Meadow, Poland” (`BdwaKia0I`, link z CMS `eXRniHE…` - do sprawdzenia, CMS ma przy Kłosie Location
 „Zawoja, Poland”), Pe „Zawoja, Poland” (`Afljh2j3E`, link z CMS). Kreska „line top” widoczna też u Herda (0,1). Body padding **21 / 0 / 0 / 20** (lewy 20 od 2026-12-08, było 16),
 gap 32: grupa „title + description” (gap 8; tytuł Intro Quote 2 + opis Location Description; u Herda nowa grupa `MMioeFrrI`, opis `BOgkfHWLt`)
