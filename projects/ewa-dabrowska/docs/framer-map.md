@@ -600,11 +600,11 @@ Tablet `sZnlski7S`, Phone `wMODcGpod`. Linki do strony: kafelki `work` w 4 kolum
 Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się odsłania; padding 0/60, T 32, P 20, clip) → **Content**
 `Tw5HsUPnx` (maxWidth 1520) →
 - **hero** `hFsFyiCrl` (`<header>`, 70vh / T 60vh / P 55vh, padding górny 80 / P 60, wyśrodkowany, bez eyebrow jak intro `/prace`):
-  **Wejście tytułu (2026-12-09):** tytuł `FIslEIve2` ma Text Effect On Mount, podział na litery, opacity 0 → 1, czas 0,01 s (litery „wskakują” bez przenikania), odstęp między literami 0,05 s, start po 0,15 s (po globalnym przenikaniu stron 0,2 s). Kolejność od lewej - losowej Framer nie ma.
+  **Wejście napisów (2026-12-09, wersja 2):** tytuł `FIslEIve2` w ramce **title mask (reveal)** `xcbMPC_Bs` (100%, maks. 900, padding 8/0/8/0, overflow clip), materiał `ePoX3o1JS` w **materials mask (reveal)** `bZNGorhAg` (padding 4/0/4/0, clip, widoczna gdy Materials ustawione). Oba teksty: Appear On Mount, wysuwają się z dołu spod krawędzi maski (y 160 / 40 px → 0, 1 s / 0,9 s, ease [0.22,1,0.36,1], opóźnienie 0,2 / 0,4 s). Padding masek chroni ogonki liter. Gap hero 4 px (bo padding masek). Efekt liter usunięty.
   tytuł `FIslEIve2` = **Title (EN)** (preset Body, h1, Night) + materiał `ePoX3o1JS` = Materials (preset „tytuły stron małe”, Muted, ukryty gdy pusty).
 - **details** `ZKMl3KJ_P` (`<section>`, poziomo, 2 × 1fr, gap 24, wyrównanie do góry; P: pionowo, gap 40):
   - **media column** `k6NEuoSOd` (wys. 100% wiersza) → **media (sticky)** `eTf5VOODb` (sticky top 100 px; P: relative) →
-    `ZV6Xuofby` Portrait image (widoczny gdy ustawiony) / `KrpWyhxhS` Cover image (gdy Portrait pusty); proporcje 4:5, maxHeight 80vh.
+    `ZV6Xuofby` Portrait image (widoczny gdy ustawiony; od 2026-12-09 wysokość Fit Image - całe zdjęcie w jego proporcjach, bez przycinania, bez maxHeight) / `KrpWyhxhS` Cover image (gdy Portrait pusty; proporcje 4:5, maxHeight 80vh).
     Sticky: zdjęcie stoi, prawa kolumna jedzie; gdy dojedzie do końca, obie kolumny idą w górę razem.
   - **info** `NArklHyna` (1fr, bez paddingu - kolumny równe) → **info content** `Znra4WYkQ` (100%, gap 56 / T i P 40; padding lewy 140 / T 100 / P 0 - odsuwa tekst, nie poszerza kolumny): description `JiYY5yzR6` [Description rich text `lfKNjrYVf` (gdy ustawiony) albo Short text
     `gTdLWIFuZ` w `x8_HTIqAC` (gdy Description pusty)] → **facts** `ko5TZZG55` (gap 24; każdy fakt: etykieta Footer Label Muted + wartość
