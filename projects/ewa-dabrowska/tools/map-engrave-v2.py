@@ -111,7 +111,7 @@ EXTRA = {'sloneczny2': dict(water='sloneczny2-water.png', meadow=True, look=True
 ]),
     # pasmo gór w tle jako las z koron (jak daleki las Kłosa, ale ciemniejszy i z rzeźbą zboczy); wzgórze pod linią Piotra jaśniejsze
     'pelzacze': dict(sky_mask='pelzacze-sky.png', trees_mask='pelzacze-trees.png', shadow_mask='pelzacze-shadow.png', farforest='pelzacze-mount.png',
-                     ff_gap=0, ff_rad=(9.0, 9.0), ff_tmin=0.30, ff_ink=0.85, ff_relief=2.5, ff_basefade=90,
+                     ff_gap=0, ff_rad=(9.0, 9.0), ff_tmin=0.30, ff_ink=0.85, ff_relief=2.5, ff_behind=(420, 0.6, 690), bare='pelzacze-bare.png', rock='pelzacze-rock.png',
                      depthforest=dict(mask='pelzacze-mount.png', span=650, gamma=1.15, k=1.0, field=0.45), look=True, sky_raw=True, focus=True),
     'klos': dict(water='klos-water-full.png', trees_mask='klos-trees.png', shadow_mask='klos-shadow.png', river_full=True, farforest='klos-farforest.png', midforest=(150, 470, 620), look=True, sky_raw=True, focus=True),
 }.get(sys.argv[5] if len(sys.argv) > 5 else 'herd2', {})
@@ -675,6 +675,27 @@ if EXTRA.get('farforest'):                                           # ciemny la
         ffk = ffk * (0.55 + 0.45 * np.clip(ndi.gaussian_filter(below.astype(np.float32), 3) / bf, 0, 1))
     gap = ffm * top * (1 - ndi.gaussian_filter(cov.astype(np.float32), 1.5))
     ink = ink * (1 - 0.8 * gap)
+    if EXTRA.get('ff_behind'):                                       # ciemniej tuż za wysokim wzgórzem z przodu (Pełzacze): im wyżej grzbiet
+        sp_, amt_, yref_ = EXTRA['ff_behind']                          # wzgórza, tym mocniej; przyciemnienie gaśnie w górę od jego krawędzi
+        mm_ = ffm > 0.5
+        yb_ = np.where(mm_.any(0), h - 1 - np.argmax(mm_[::-1], axis=0), 0).astype(np.float32)
+        yb_ = ndi.gaussian_filter1d(ndi.median_filter(yb_, 31), 15)
+        hw_ = np.clip((yref_ * S - yb_) / (150 * S), 0, 1)
+        dup = np.clip((yb_[None, :] - yy) / (sp_ * S), 0, 1)              # 0 przy krawędzi wzgórza, 1 daleko w górę
+        behind = (1 - dup) ** 1.6 * hw_[None, :] * mm_
+        fft = np.clip(fft * (1 + amt_ * behind) + amt_ * 0.5 * behind * hatch(-38, 3.4, 1.0), 0, 1)
+        ffk = np.maximum(ffk, ffm * behind * ~ndi.binary_dilation(trees, iterations=2))
+    if EXTRA.get('bare'):                                            # odsłonięte zbocze pod szczytem (Pełzacze): bez koron, jasne,
+        _ld2 = lambda f: cv2.resize(np.asarray(Image.open(os.path.join(_mdir, f)).convert('L')), (w, h), interpolation=cv2.INTER_LINEAR) > 127
+        bare = _ld2(EXTRA['bare']); rock = _ld2(EXTRA['rock']) & bare  # skała kreskowana z obrysem, reszta rzadkie kreski murawy
+        bs = ndi.gaussian_filter(bare.astype(np.float32), 2.0)
+        ffk = ffk * (1 - bs)
+        rk = smooth_mask(rock, 1.0)
+        rtone = np.clip((dark - 0.25) / 0.6, 0.15, 1)
+        bink = np.maximum(hatch(-55, 5.0, 0.30) * 0.30, hatch(-60, 3.0, rtone * 1.3) * rk * 0.75)
+        bink = np.maximum(bink, outline(rk, 1.0, 0.85, thick=1))
+        bink = np.maximum(bink, outline(smooth_mask(bare, 2.0), 1.5, 0.55, thick=1) * ~ndi.binary_dilation(sky, iterations=4))
+        ink = ink * (1 - bs) + bink * bs
     ink = ink * (1 - ffk) + fft * ffk * EXTRA.get('ff_ink', 0.62)
 
 if EXTRA.get('depthforest'):                                         # las przed pasmem (Pełzacze): ciemniejszy tuż pod pasmem, jaśnieje ku widzowi -
