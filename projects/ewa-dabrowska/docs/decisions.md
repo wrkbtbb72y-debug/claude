@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-09 · Kłos: baza 3D pod rycinę (pogranicze, Bug) - 🟡 (czeka na ocenę Piotra)
+- Prośba Piotra: obrazek do następnej sekcji (Kłos). Jego zrzut to płaska mapa satelitarna nałożona na perspektywę, nie model 3D,
+  więc przed ryciną trzeba odtworzyć trójwymiarowość jak w poprzednich ujęciach z Google 3D.
+- Nowy skrypt `tools/map-pseudo3d.py`: maski wody i drzew; drzewa wyciągnięte w górę zgodnie z perspektywą (wysokość rośnie ku dołowi
+  kadru, wąskie krzaki niższe), zaokrąglone korony z fakturą liści, światło z lewej-góry, cień rzucony w prawo-dół, skarpy dalekich
+  brzegów nad wodą, napisy Google wymazane, korekta niebieskiej dominanty. Źródło `content/mapy/masks/klos-src.jpg`,
+  baza `content/mapy/masks/klos-base-3d.jpg`. Następny krok: rycina z bazy (`map-engrave-v2.py`).
+
 ### 2026-12-09 · Rycina Słonecznego Stwora v2 w stylu Herda v4 - ✅ (wstawiona do Framera)
 - Prośba Piotra: z jego zrzutu 3D (Łąki Golędzinowskie, Wisła, panorama Warszawy) rycina na tej samej zasadzie i w tym samym
   stylu co Herd (wersja po jego retuszu, `location-herd-v4-map-no-pin.jpg`).
