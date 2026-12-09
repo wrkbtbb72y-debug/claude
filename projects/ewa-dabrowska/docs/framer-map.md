@@ -438,7 +438,7 @@ zatrzymuje się na ekranie) →
   (numery `index (baseline pad)` i See on Map ukryte) → body (padding górny 24, gap 32) = **place + description** (stack, gap 12:
   wiersz **place** = pinezka SVG 10×13 (od 2026-12-06 wypełniona, Night 75%) + Footer Label `kR_5Nins1` w Night 75% (wersaliki; do 2026-12-06 Caption Muted), potem opis presetem Location Description `wBoR1y4qZ`, maks. 520) →
   **actions** (stack poziomy, gap 12) = instancje **Panel button** `B9bIeqbcp`: „See the work” (Primary; od 2026-12-05 wieczorem **widoczny, ale bez
-  linku** - nic nie robi, aria-disabled; link po powstaniu podstron prac) + „Open in Maps” (Secondary, link do Google Maps, aria-label „Open <praca> in Google Maps (opens in a new tab)”).
+  linku** - nic nie robi, aria-disabled; link po powstaniu podstron prac) **[od 2026-12-09 podpięte - zob. niżej]** + „Open in Maps” (Secondary, link do Google Maps, aria-label „Open <praca> in Google Maps (opens in a new tab)”).
   Fakty i stare „See more” ukryte na obu breakpointach (zostają jako zapas). ID: Herd place+desc `tk7EylrgV` (od 2026-12-07 cały wiersz jest linkiem do Google Maps; szer. auto, maks. 560 px na ramce, tekst bez maxWidth i textWrap - inaczej Framer liczył ramce ok. 42 px Hge4oNXQEpN2Xp3t6, nowa karta, aria-label; tekst `N13Q4msyE` presetem Location Description Underline `tdp5QUrnQ`, oba breakpointy; od 2026-12-07 na DL też „Open field in Rouen, France” - wcześniejsze nadpisanie „A herd of nine wild boars…” zastąpione), place `MXbdi5xLS`,
   actions `juz6rifD1`, przyciski `okJ4OzP65` / `wQmPWxpxR`; Słoneczny `heHctcEVY` / `mATFgU8kC` / actions `u3f5cY9CU` / `lKP8do0vT` /
   `D8gjC9XXP` (Open in Maps **ukryty - brak linku mapy, TODO**); Kłos `ll_xbFwbI` / `BdwaKia0I` / `HVYpeVuA0` / `M2b3bUkma` /
@@ -618,6 +618,10 @@ Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się
   **gdy Pair (domyślnie)** `s89qIuVXu`: rząd 4 `ro4nbX5Vy` (zdj. 4-5, siatka 2 kol., **gap 0**) + rząd 5 `Y9LdrG6Ew` (zdj. 6-7, gap 24).
   Rzędy z parą to siatki 2-kolumnowe, więc pojedyncze zdjęcie zostaje na pół szerokości. Phone: rzędy 2 i 5 w 1 kolumnie, para bez gapu zostaje obok siebie.
 - Lenis `nxlRdNrnq` jak na `/prace`. Brak footer-bar-fixed (pasek stopki) - na razie tylko na `/prace`.
+
+**„See the work” w Locations (2026-12-09):** instancje Panel button `okJ4OzP65` (Herd → praca Stado `herd`), `lKP8do0vT` (Słoneczny Stwór),
+`M2b3bUkma` (Kłos), `F6DM6O2Id` (Pełzacze) linkują do strony projektu `/prace/:slug` (link na stałą pracę z CMS), w tej samej karcie
+(kontrolka New tab = Off), aria-disabled zdjęte. Repliki D Large / Tablet / Phone dziedziczą.
 
 ## Strona Works (2 kolumny) `/works-2` `dPD4WNbb7` (kopia `/works`, 2026-11-28; tylko Desktop `jrGG2Rt6v`)
 

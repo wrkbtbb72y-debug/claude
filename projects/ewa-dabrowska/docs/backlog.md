@@ -10,7 +10,9 @@
 - [ ] Uzupełnić w CMS: **Portrait image** (pionowe zdjęcie; dziś wszędzie Cover przycięty do 4:5), **Gallery** (12 prac bez zdjęć - galeria się nie pokazuje; pełny układ potrzebuje 6-7 zdjęć), **Description** (pusty we wszystkich - pokazuje się Short text; 10 prac nie ma ani jednego), wybrać **Gallery row 4** (Pair / Wide).
 - [ ] Sprawdzić w Preview: sticky zdjęcia, odsłanianie stopki, alt-teksty zdjęć z galerii (pochodzą z CMS).
 - [ ] SEO strony: tytuł / opis z pól CMS (Settings strony) - KLIKA #16 dla podstron.
-- [ ] Podpiąć „See the work” w panelach Locations i stronę 404 do stron projektów; ewentualnie nawigacja Previous / Next.
+- [x] ~~Podpiąć „See the work” w panelach Locations~~ (2026-12-09).
+- [ ] Strona 404 → strony projektów; ewentualnie nawigacja Previous / Next.
+- [ ] „See the work” ma strzałkę ↗ (sugeruje link zewnętrzny), choć otwiera stronę w tej samej karcie - do decyzji, czy zmienić ikonę.
 - [ ] Rozważyć pasek stopki (footer-bar-fixed) jak na `/prace`.
 - [ ] Opis (Description, rich text): brak stylu dla H1/H2 w tekście - dodać, gdy opisy będą miały nagłówki.
 
@@ -101,7 +103,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] **Locations:** zaakceptować copy panelu „Across Europe” (propozycja).
 - [ ] **Locations:** Słoneczny Stwór - opis, Context, Material, link See more; Kłos - opis, rok, Context, Material (od artystki).
 - [ ] **Locations - przyciski (2026-12-05):** „See the work” jest widoczny, ale bez linku (nic nie robi) - podpiąć, gdy powstaną
-      podstrony prac, i zdjąć aria-disabled. Słoneczny Stwór: przycisk „Open in Maps” `D8gjC9XXP` ukryty - czeka na potwierdzony link mapy.
+      podstrony prac, i zdjąć aria-disabled. **[2026-12-09: See the work podpięte]** Słoneczny Stwór: przycisk „Open in Maps” `D8gjC9XXP` ukryty - czeka na potwierdzony link mapy.
 
 - [ ] **Strona 404 - do akceptacji artystki (2026-12-01).** Podpisy są w CMS Works (pola „Title (EN)”,
       „Short text”). Proponowane tytuły EN: Sun Creature (Słoneczny Stwór), Rain Dance (Taniec deszczu),
