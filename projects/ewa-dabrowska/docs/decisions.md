@@ -51,6 +51,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   x < 1010) i połączony w miejscu przerwy; baza 3D i maski odświeżone.
 - Poprawka Piotra: dolna krawędź dalekiego lasu w środkowej, najwyższej części podniesiona (maska `klos-farforest.png` ucięta
   na y ≈ 139 ± 3 zamiast 149).
+- Poprawka Piotra: las nad rzeką w środkowej części kadru (po obu brzegach i na wyspie) ciemniejszy w stylu dalekiego lasu -
+  dodatkowe kreskowanie cieniowanych stron koron i szczelin między nimi, jasne wierzchy zostają (`midforest=(150, 470, 620)`:
+  pełna siła y 150-470, zanik do 620, do ok. 750 px od rzeki).
 
 ### 2026-12-09 · Rycina Słonecznego Stwora v2 w stylu Herda v4 - ✅ (wstawiona do Framera)
 - Prośba Piotra: z jego zrzutu 3D (Łąki Golędzinowskie, Wisła, panorama Warszawy) rycina na tej samej zasadzie i w tym samym
