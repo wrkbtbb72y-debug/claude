@@ -19,6 +19,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Decyzja: nadpisanie warstwy Herda w wariancie Słoneczny zresetowane (dziedziczy v4 bez pinezki, 50% / 50%); pinezki przeniesione do środka swoich rycin
   (`HOYy3U6RO` → `eGJ5ubBK1`, `kcVMlwNRw` → `z992V9brE`), opacity 1 wszędzie, nadpisania w replikach wyczyszczone. Pozycja i wielkość bez zmian. Cofnięcie: historia wersji Framera.
 
+### 2026-12-09 · Pełzacze (?): zrzut z Google Earth oczyszczony - 🟡 (czeka na dalsze kroki)
+- Prośba Piotra: z jego zrzutu (góry, hala z drogą, Google Earth) usunąć wszystkie napisy i znaczniki mapy: kompas i suwaki,
+  zegar „1985”, „Image © 2026 Airbus / Landsat / Copernicus”, logo Google Earth, data i wysokość punktu widzenia, ramka okna.
+  Niebo wypełnione gładko (inpaint), trawa i las klonowane z sąsiedztwa, żeby nie było rozmytych plam.
+  Plik `content/mapy/masks/pelzacze-src.jpg` (2000 × 1124). Założenie: to następna sekcja, Pełzacze - do potwierdzenia.
+
 ### 2026-12-09 · Kłos: baza 3D i rycina (pogranicze, Bug) - ✅ (wariant bez znikania wstawiony do Framera)
 - Prośba Piotra: obrazek do następnej sekcji (Kłos). Jego zrzut to płaska mapa satelitarna nałożona na perspektywę, nie model 3D,
   więc przed ryciną trzeba odtworzyć trójwymiarowość jak w poprzednich ujęciach z Google 3D.
