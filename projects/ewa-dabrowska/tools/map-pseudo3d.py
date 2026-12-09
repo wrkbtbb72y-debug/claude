@@ -4,7 +4,7 @@ Drzewa dostają wysokość (kopuły koron z grudkami), są "wyciągane" w górę
 (im bliżej dołu kadru, tym wyższe), oświetlone z lewej-góry, z cieniem rzuconym w prawo-dół.
 Brzegi rzeki dostają widoczną skarpę (ląd wyżej niż woda). Napisy i ikony Google wymazane.
 
-Użycie: python3 -I map-pseudo3d.py src.jpg out.png [maska_wody.png] [horyzont_y=78]
+Użycie: python3 -I map-pseudo3d.py src.jpg out.png [maska_wody.png] [horyzont_y=78] [maska_ścieżek.png]
 Maska wody (biała = rzeka) od Piotra ma pierwszeństwo przed automatyczną; rzeka jest wtedy jasna i nic jej nie zasłania.
 Wynik jest bazą dla map-engrave-v2.py (rycina).
 """
@@ -16,7 +16,8 @@ from PIL import Image
 
 src = np.asarray(Image.open(sys.argv[1]).convert('RGB')).astype(np.float32)
 WMASK = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3] else None
-HZ = float(sys.argv[4]) if len(sys.argv) > 4 else 78.0
+HZ = float(sys.argv[4]) if len(sys.argv) > 4 and sys.argv[4] else 78.0
+PMASK = sys.argv[5] if len(sys.argv) > 5 else None   # ścieżki, których korony nie mogą zasłonić (Kłos)
 h, w, _ = src.shape
 yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
 
@@ -93,6 +94,14 @@ Hmax = 2.5 + 40 * s
 var = np.clip(0.80 + 0.22 * bump, 0.45, 1.25)         # grudki na wierzchu koron (skala korony)
 H = tree * edge * np.minimum(Hmax * var, 1.0 + 2.6 * wid * (0.5 + s))
 H = ndi.gaussian_filter(H, 0.6) * tree
+if PMASK:                                   # drzewa tuż pod ścieżką niższe: korona kończy się przed ścieżką (ścieżka widoczna)
+    pth = ndi.binary_dilation(np.asarray(Image.open(PMASK).convert('L')) > 127, iterations=2)
+    up = np.full(w, 1e6, np.float32)
+    for y in range(h):                      # odległość w górę do najbliższej ścieżki w tej samej kolumnie
+        up = np.where(pth[y], 0, up + 1)
+        H[y] = np.minimum(H[y], np.maximum(up - 1.5, 0))
+    tree &= ~pth
+    H *= tree
 
 # --- oświetlenie koron (światło z lewej-góry, lekko z przodu)
 gy, gx = np.gradient(H / np.maximum(Hmax, 1) * 6)
