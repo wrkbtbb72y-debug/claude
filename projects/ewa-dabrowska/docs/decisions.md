@@ -14,9 +14,6 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   słupy energetyczne wymazane ze zdjęcia i narysowane kratownicą nad koronami, niebo wykrywane na surowych kolorach.
 - Wygląd jak po retuszu Piotra: miękkie rozjaśnienia koron od światła, lekki szary cień w najciemniejszych miejscach, drogi białe.
 - Plik `content/mapy/location-sloneczny-v2-map-mono.jpg` (2000 × 1296 jak Herd v4), bez pinezki.
-- Poprawka Piotra: jaśniejsze tło rzeki - kreski wody rzadsze (okres 6-14 px zamiast 3,4-9) i jaśniejsze (ok. połowa tuszu).
-- Poprawka Piotra: horyzont nie idzie po szczytach wieżowców - linia na wysokości niskiej zabudowy (max z szerokim oknem + wygładzenie),
-  przerwana za budynkami; wieżowce wystające ponad nią mają własny obrys i delikatną pionową kreskę elewacji (`skyline` w EXTRA).
 
 ### 2026-12-09 · Locations: pinezka Herda bez animacji pojawiania się - ✅
 - Prośba Piotra: „na razie bez animacji”. Appear effect (spadanie po 0,5 s) usunięty z ramki `HOYy3U6RO`. Pinezka zmienia się tak jak
@@ -1874,3 +1871,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **2026-12-09 - Tytuł „Homo empathicus / Karmiąca” → „Homo empathicus”** (prośba Piotra): w CMS Works (`jqBlA2800`) pola Title i Original title oraz alt-teksty okładki i Gallery; w `content/works.csv`. Slug `karmiaca` bez zmian.
 - **2026-12-09 - Lista prac: kategorie w jednej linii** (prośba Piotra): kategoria zmieniała położenie, bo ramka zdjęć miała szerokość „auto” (1-4 kafelki), a info i kategoria dzieliły resztę (1fr). Ramka zdjęć ma teraz stałą szerokość na 4 kafelki (wyrównanie do prawej). Tablet: kafelki 76 px, żeby tytuły („Wszechkarmicielka”) nie łamały się w środku słowa. Sprawdzone na zrzutach D / DL / T / P (widok List włączony tymczasowo przez wartość startową zmiennej View i przywrócony na „gallery”).
 - **2026-12-09 - Lista prac: hover wiersza jak w menu („kurtyna” od dołu)** (prośba Piotra): tło Ink wjeżdża od dołu (0,6 s, ta sama krzywa co hover linków w menu), napisy zmieniają kolor na krawędzi tła. Zrobione bez kodu: komponent `work-row curtain` z wariantami Rest / Active (Mouse Enter / Leave, jak `nav-primary-button`) + teksty wiersza w trybie mieszania Difference (zamiast kopii napisów, których w liście CMS nie da się nałożyć jak w menu). Kolor Ink zamiast Night, bo szary podpis (Muted) na Night byłby za słabo czytelny. Na Phone wyłączone (brak hovera na dotyku). Szczegóły i ID: framer-map.md.
+- **2026-12-09 - Kurtyna listy: kolor Night i pełna szerokość** (prośba Piotra, zastępuje „Kolor Ink zamiast Night” wyżej): tło kurtyny = Night jak w menu (szare podpisy na Night są ciemniejsze, ale Piotr wybrał zgodność z menu). Kurtyna wychodzi na boczne paddingi strony (−60 px Desktop / Desktop Large, −32 px Tablet), więc pas zajmuje całą szerokość ekranu; treść wiersza i kreski bez zmian.
