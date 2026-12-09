@@ -19,7 +19,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Decyzja: nadpisanie warstwy Herda w wariancie Słoneczny zresetowane (dziedziczy v4 bez pinezki, 50% / 50%); pinezki przeniesione do środka swoich rycin
   (`HOYy3U6RO` → `eGJ5ubBK1`, `kcVMlwNRw` → `z992V9brE`), opacity 1 wszędzie, nadpisania w replikach wyczyszczone. Pozycja i wielkość bez zmian. Cofnięcie: historia wersji Framera.
 
-### 2026-12-09 · Kłos: baza 3D i rycina (pogranicze, Bug) - 🟡 (rycina czeka na ocenę Piotra)
+### 2026-12-09 · Kłos: baza 3D i rycina (pogranicze, Bug) - ✅ (wariant bez znikania wstawiony do Framera)
 - Prośba Piotra: obrazek do następnej sekcji (Kłos). Jego zrzut to płaska mapa satelitarna nałożona na perspektywę, nie model 3D,
   więc przed ryciną trzeba odtworzyć trójwymiarowość jak w poprzednich ujęciach z Google 3D.
 - Nowy skrypt `tools/map-pseudo3d.py`: maski wody i drzew; drzewa wyciągnięte w górę zgodnie z perspektywą (wysokość rośnie ku dołowi
@@ -55,6 +55,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   dodatkowe kreskowanie cieniowanych stron koron i szczelin między nimi, jasne wierzchy zostają (`midforest=(150, 470, 620)`:
   pełna siła y 150-470, zanik do 620, do ok. 750 px od rzeki).
 - Poprawka Piotra: las pod horyzontem trochę rozjaśniony (siła tuszu 0.85 -> 0.62), żeby był jaśniejszy od lasu nad rzeką niżej.
+- Wstawione do Framera (prośba Piotra): wariant bez znikania jako fill warstwy `Njz9HZH4f` (komponent locations-map, wszystkie
+  warianty). Pinezki brak - miejsce pracy nieznane (TODO: zapytać Piotra). Wersja ze znikaniem nie ma poprawek po k4.
 
 ### 2026-12-09 · Rycina Słonecznego Stwora v2 w stylu Herda v4 - ✅ (wstawiona do Framera)
 - Prośba Piotra: z jego zrzutu 3D (Łąki Golędzinowskie, Wisła, panorama Warszawy) rycina na tej samej zasadzie i w tym samym
