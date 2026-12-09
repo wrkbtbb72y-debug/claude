@@ -619,8 +619,8 @@ Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się
   - **info** `NArklHyna` (1fr, wys. **1fr** na D/T - rozciągnięta do wysokości wiersza; 100% nie działało, bo wiersz ma wys. auto; P auto; bez paddingu - kolumny równe) → **info content** `Znra4WYkQ` (**sticky top 100 px** na D/T od 2026-12-09, P relative; 100%, gap 56 / T i P 40; padding lewy 140 / T 100 / P 0 - odsuwa tekst, nie poszerza kolumny): description `JiYY5yzR6` [Description rich text `lfKNjrYVf` (gdy ustawiony) albo Short text
     `gTdLWIFuZ` w `x8_HTIqAC` (gdy Description pusty)] → **facts** `ko5TZZG55` (gap 32, w fakcie 4; od 2026-12-09 etykieta **Project Label** `MR1vctVxN` Muted + wartość
     **Project Body** `w_4rPdT3N` Night; opis i Short text też Project Body, ukryty gdy pole puste): Year `iSGGzYiKS`, Location + Country `eFmjG5XFj`,
-    Materials `bzXsEXTiN`, Dimensions `g28_wzyJN`, Context `sqjGaUiTn`, Collaborators `Ht3qmqNaz` → **links** `p9AXlNHaS` (Panel button
-    Secondary: „Open in Maps” `iWquOIvCo` = Google Maps, „Watch the video” `kioMK27ik` = Video; ukryte gdy puste) → **credits** `bkdpHVnWs`
+    Materials `bzXsEXTiN`, Dimensions `g28_wzyJN`, Context `sqjGaUiTn`, Collaborators `Ht3qmqNaz` → **links (maps)** `p9AXlNHaS` (widoczna, gdy Google Maps ustawione; Panel button
+    Secondary „Open in Maps” `iWquOIvCo`) → **links (video)** `gXYNDFWQQ` (widoczna, gdy Video ustawione; „Watch the video” `vKGAaK9eR`) - od 2026-12-09 dwie ramki, bo wspólna pusta ramka zostawała widoczna i dodawała 56 px odstępu pod faktami → **credits** `bkdpHVnWs`
     („Photography” + Photo credit, Caption).
 - **gallery** `wTZSs5_Jr` (`<section>`, gap 24 / P 16, padding 160/0/100 · T 120/80 · P 100/60 (dół o połowę mniejszy od 2026-12-09); ukryta, gdy Gallery puste). Zdjęcia =
   Repeat po polu Gallery z offset/limit (fill = pole Image `MWuM94tbI`), każdy rząd ukryty, gdy zdjęć za mało:
