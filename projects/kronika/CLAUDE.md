@@ -2323,6 +2323,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   (#6CCB8A / #9DB2F2 / #FF8FA0) - rekomendacja; **D2** etykieta Uppercase S z nazwą typu nad treścią; **D3** pasek czasu 3 px na dole;
   **D4** grafit #2E2E2E + rogi 6 px (mniej spójne, bo w systemie wszystko ma ostre rogi). Czeka na wybór. Przy okazji wyłączone
   przycinanie ramek „Treść” w komponencie „Toast” (`11228:14661` / `14671` / `14681`), zgodnie z zasadą o ogonkach.
+- 2026-12-09 - **Decyzja: Toast zostaje w obecnym wyglądzie** (czarne tło #1A1A1A, biała ikona i tekst, cień) - decyzja
+  użytkownika. Sekcje propozycji 3a `11274:16017` i 3b `11287:18578` usunięte ze wzornika alertów. Komponent `11228:14687`
+  bez zmian (poza wyłączonym przycinaniem ramek „Treść”).
 
 - 2026-12-09 - **Figma (ORYGINAŁ, link użytkownika do oryginału): przyciski na stronie „1. formularz rejestracyjny”
   zgodne ze stroną „Buttons”** (prośba użytkownika: „padding boczny za duży”; instancje z Hug mają same dostawać
