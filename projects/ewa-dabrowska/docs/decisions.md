@@ -45,6 +45,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   jaśnieje na ok. 90 px (`ff_basefade`), las przed pasmem ma kreskowane cieniowane strony koron i szczeliny, najmocniej tuż pod
   pasmem i coraz słabiej ku widzowi (`depthforest`: zanik na ok. 650 px od dolnej krawędzi pasma), łąki pod pasmem z delikatnym,
   też gasnącym tonem kreskowania.
+- Poprawki Piotra: odsłonięta skała na najwyższym szczycie (lewy górny róg) widoczna - maska `pelzacze-rock.png` (brunatne
+  plamy ze zdjęcia), odsłonięte zbocze bez drzew trochę większe niż na zdjęciu (`pelzacze-bare.png`: skały połączone + pas pod
+  grzbietem, postrzępiony brzeg); skała kreskowana z obrysem, reszta jasna z rzadkimi kreskami. Ciemniej za najwyższą częścią
+  wzgórza z przodu, przyciemnienie gaśnie w górę od jego krawędzi (`ff_behind=(420, 0.6, 690)`; zastąpiło rozjaśnianie dolnego
+  skraju pasma `ff_basefade`).
 
 ### 2026-12-09 · Kłos: baza 3D i rycina (pogranicze, Bug) - ✅ (wariant bez znikania wstawiony do Framera)
 - Prośba Piotra: obrazek do następnej sekcji (Kłos). Jego zrzut to płaska mapa satelitarna nałożona na perspektywę, nie model 3D,
