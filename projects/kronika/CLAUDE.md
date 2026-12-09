@@ -219,6 +219,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 ## Stałe zasady projektowe (Figma)
 
+- **Ogonki liter nie mogą być przycinane (stała zasada użytkownika, 2026-12-09):** ramka z tekstem nie może mieć włączonego
+  „Clip content”, jeśli dolne ogonki (ę, j, y, p, g) wychodzą poza nią. Dotyczy zwłaszcza komponentu „Link” (styl Button Thin,
+  interlinia 15 px przy 15 px - ogonki wystają ok. 2 px poniżej ramki tekstu). Przy nowych ramkach z tekstem wyłączać przycinanie
+  albo dać tekstowi interlinię ≥ 120 %; po zmianie sprawdzać screenshotem w powiększeniu.
 - **Zawsze 4 breakpointy (stała zasada użytkownika, 2026-11-26):** każdą makietę w tym projekcie robimy
   w czterech wersjach - **Desktop Large (1440)**, **Desktop Small (1024)**, **Tablet (810)** i **Mobile (390)**.
   Gdy użytkownik da makietę jednego breakpointu, pozostałe robimy jako kopie obok (w rzędzie na prawo, w kolejności DL, DS, Tablet, Mobile, wyrównane do góry,
@@ -2291,6 +2295,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   i zamknięcia, ta sama treść, Fill): DL `11269:15982`, DS `11269:15995`, Tablet `11269:16008`, Mobile `11269:16021`
   i makieta kontekstu `11269:16034`. Stara ramka w zbiorczej „Frame 427320026” (`11216:23177`) zostawiona jako „przed”.
   Kopia robocza nadal ma stary infoboks (komponentu Alert w kopii nie ma) - przy przenoszeniu rejestracji z kopii podmienić.
+- 2026-12-09 - **Figma (ORYGINAŁ): przycięte ogonki w linkach komunikatów** (zgłoszenie użytkownika: „Więcej informacji”).
+  „Clip content” wyłączone w ramkach „Akcja” wszystkich wariantów „Alert” (5) i „Baner systemowy” (3) oraz w „Nagłówek” wzornika
+  pola formularza `11243:47826`. Audyt strony „formularz rejestracyjny” (1476 tekstów): innych przypadków z ciasną interlinią brak;
+  graniczne (ok. 0,5 px, interlinia 120 %) w „Heading row” komponentów „Section heading” / „Section subheading” - nie ruszane.
+  Duże ramki „Content wrapper” w „Moje konto” (Tablet `11113:90613`, DS `11113:91056`) - link „Zasady RODO” (14/16) przy dolnej
+  krawędzi, możliwe przycięcie ok. 0,7 px; nie zmieniane (wyłączenie przycinania całej ramki mogłoby odsłonić inne elementy).
 
 ## Do zrobienia
 
