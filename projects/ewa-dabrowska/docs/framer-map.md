@@ -623,6 +623,7 @@ Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się
     Secondary „Open in Maps” `iWquOIvCo`) → **links (video)** `gXYNDFWQQ` (widoczna, gdy Video ustawione; „Watch the video” `vKGAaK9eR`) - od 2026-12-09 dwie ramki, bo wspólna pusta ramka zostawała widoczna i dodawała 56 px odstępu pod faktami → **credits** `bkdpHVnWs`
     („Photography” + Photo credit, Caption).
 - **gallery** `wTZSs5_Jr` (`<section>`, gap 24 / P 16, padding 240/0/100 · T 180/80 · P 140/60 (2026-12-09: góra ×1,5, dół o połowę mniejszy); ukryta, gdy Gallery puste). Zdjęcia =
+  - **statement** `Sdb9H9ANT` (2026-12-09, drugi w galerii, pod „row 1 - wide”): stack poziomy gap 24, padding 56/0/96 (T 40/0/72, P 32/0/56, P pionowo), widoczny gdy pole CMS **Short text** `KKaauZv8E` ustawione; lewa kolumna = spacer `pawfYeLzo` (P ukryty), prawa = tekst `Gx0FSHJGu` (preset Intro Quote `DNPvqvyeg`, Night) z polem Short text.
   Repeat po polu Gallery z offset/limit (fill = pole Image `MWuM94tbI`), każdy rząd ukryty, gdy zdjęć za mało:
   rząd 1 `YHuvYZSin` (zdj. 1, 3:2, cała szerokość) → rząd 2 `U_Na1iaxG` (zdj. 2-3, siatka 2 kol., gap 24, 4:5) →
   **gdy Gallery row 4 = Wide** `f5MrGV4Qa`: rząd 4 `twznFQDRt` (zdj. 4, 3:2) + rząd 5 `FMA37XvsJ` (zdj. 5-6, gap 24) ·
