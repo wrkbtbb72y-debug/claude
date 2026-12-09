@@ -131,8 +131,8 @@ nad stopką). Content `kDTP4qNSL` = intro + `US1iUm93C` (galeria/lista). Gdzie n
 czytaj „w main”. ⚠ Na Desktop Large nowa ramka trafiła na koniec breakpointu - przesunięta `tree.move` repliki na górę.
 works-main → Content `kDTP4qNSL` → **intro** `Ygbxur3Y3` (etykieta „Projects” `Vebjbm86F`, preset „tytuły stron małe”; zdanie
 `mW2GzglC8` „My projects reflect…”, preset Body, **h1**; na obu breakpointach tak samo od 2026-11-29) →
-  w intro też **back link** `h4LRU1kd_` (2026-12-09; absolute top 104 / left 0, pod paskiem nawigacji, stack poziomy gap 8:
-  strzałka SVG `O04a6y0ht` 12×12 + tekst „Back” `snq03w9Kq` preset links `sAkSZeyYk`; link do Home `OQp6lSols`,
+  w intro też **back link** `h4LRU1kd_` (2026-12-09; absolute top 104 / left 0, pod paskiem nawigacji, stack poziomy, padding 4/0/10/34:
+  ręcznie rysowana strzałka SVG `O04a6y0ht` 52×14, absolute left 0 / top 13 - ogonek pod „Ba”, grot w lewo + tekst „Back” `snq03w9Kq` preset links `sAkSZeyYk`; link do Home `OQp6lSols`,
   hover opacity 0,6, aria-label „Back to home page”) →
 **featured-tiles** `SjTZdp40g` (2 kafelki w rzędzie, gap 70 px / Desktop Large 20 px - jak kolumny siatki):
   - `T5hvTE5Mc` **tile-latest** = lista CMS Works z filtrem Show on Works = On i limitem **1** (pierwsza praca wg ręcznej kolejności = najnowsza):
