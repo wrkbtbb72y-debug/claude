@@ -2255,6 +2255,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   #1A1A1A, gwiazdka Kronika Red). W kopii wiersz „Pytanie nad polem” `12084:64`: jeden przykład, propozycje A (H4) i B (Body 2)
   usunięte, opis zaktualizowany. Wiersz „Pytanie z podpowiedzią” `12084:192` ma jeszcze pytanie w H4 - do ujednolicenia, jeśli
   użytkownik potwierdzi.
+- 2026-12-09 - Sekcja „Przypadki użycia” `12084:14` (kopia): **kolumna opisów usunięta** (prośba użytkownika) - zostały
+  kolumny Przypadek i Przykład. Specyfikacja przypadków (wymiary, kolory, odstępy) jest tylko w notatkach wyżej.
 
 ## Do zrobienia
 
