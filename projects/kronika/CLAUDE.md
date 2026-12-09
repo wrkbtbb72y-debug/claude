@@ -2331,6 +2331,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Ostrzeżenie #9A5200 5,4 (najniższy), Błąd 7,3. Toast: biel na #1A1A1A 17,4:1. Uwagi bez niezgodności: przycisk „X” 20×22
   (przy wdrożeniu obszar kliknięcia ≥ 24×24); link akcji bez podkreślenia (OK, bo stoi osobno, nie w zdaniu);
   akcja w toaście („Cofnij”) różni się od treści tylko grubością; toast błędu nie powinien znikać sam (WCAG 2.2.1).
+- 2026-12-09 - **Obszar kliknięcia „X” 24×24** (WCAG 2.5.8) we wszystkich wariantach Alert, Baner i Toast: ramka „Zamknij”
+  24×24 (było 20×22), ikona lucide/x 16 px wyśrodkowana. Baner: dolny padding 14 → 13, żeby wysokość została 52 px
+  (tekst bez przesunięcia). Wysokości Alertu (109) i Toastu (86) bez zmian.
 
 - 2026-12-09 - **Figma (ORYGINAŁ, link użytkownika do oryginału): przyciski na stronie „1. formularz rejestracyjny”
   zgodne ze stroną „Buttons”** (prośba użytkownika: „padding boczny za duży”; instancje z Hug mają same dostawać
