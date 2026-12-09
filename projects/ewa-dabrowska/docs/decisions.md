@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-09 · Rycina Słonecznego Stwora v2 w stylu Herda v4 - 🟡 (czeka na ocenę Piotra, nie wstawiona do Framera)
+- Prośba Piotra: z jego zrzutu 3D (Łąki Golędzinowskie, Wisła, panorama Warszawy) rycina na tej samej zasadzie i w tym samym
+  stylu co Herd (wersja po jego retuszu, `location-herd-v4-map-no-pin.jpg`).
+- Skrypt `tools/map-engrave-v2.py`, preset `sloneczny2` + dodatki: Wisła z maski (`content/mapy/masks/sloneczny2-water.png`)
+  poziomymi przerywanymi kreskami, sucha skoszona łąka i zielony wał jako pola (tylko na prawo od muru wału - działki po lewej
+  zostają lasem), samotne drzewa na łące z osobnym cieniem rzuconym (gęsta kreska, bez obrysu), ścieżka na wale czysto biała,
+  słupy energetyczne wymazane ze zdjęcia i narysowane kratownicą nad koronami, niebo wykrywane na surowych kolorach.
+- Wygląd jak po retuszu Piotra: miękkie rozjaśnienia koron od światła, lekki szary cień w najciemniejszych miejscach, drogi białe.
+- Plik `content/mapy/location-sloneczny-v2-map-mono.jpg` (2000 × 1296 jak Herd v4), bez pinezki.
+
 ### 2026-12-09 · Locations: pinezka Herda bez animacji pojawiania się - ✅
 - Prośba Piotra: „na razie bez animacji”. Appear effect (spadanie po 0,5 s) usunięty z ramki `HOYy3U6RO`. Pinezka zmienia się tak jak
   obrazek: przenika przy zmianie wariantu (0,6 s ease-in-out). Zastępuje wpis niżej o spadającej pinezce.

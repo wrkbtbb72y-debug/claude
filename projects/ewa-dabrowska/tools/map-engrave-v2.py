@@ -24,6 +24,9 @@ Herd v2:
   python3 -I map-engrave-v2.py herd2.jpg out.png "752,448,812,490;522,628,550,655;650,643,676,670;1008,650,1130,680"
 Herd v3 (bliższe ujęcie, 2000 x 883):
   python3 -I map-engrave-v2.py herd3.webp out.png "908,700,952,757;945,733,986,754" 1 herd3
+Słoneczny Stwór v2 (Łąki Golędzinowskie, zrzut 2000 x 1296, 2026-12-09) - woda z maski, sucha łąka, cienie samotnych drzew,
+słupy energetyczne kreską, wygląd jak po retuszu Piotra (preset + EXTRA['sloneczny2']); zrzut w content/mapy/masks/sloneczny2-src.jpg:
+  python3 -I map-engrave-v2.py ../content/mapy/masks/sloneczny2-src.jpg out.png "" 1 sloneczny2
 Wymaga: numpy, scipy, opencv-python-headless, scikit-image, pillow.
 """
 import sys
@@ -61,6 +64,8 @@ PRESETS = {'herd2': ([
                ([(1505, 574), (1560, 575), (1620, 572), (1660, 575)], 10),
                # lewa wieś: uliczka z zakrętem
                ([(660, 312), (672, 345), (683, 378), (693, 415), (695, 440), (660, 480), (600, 520), (540, 555), (480, 590), (415, 622)], 15)]),
+    # Słoneczny Stwór v2 - Łąki Golędzinowskie, Warszawa (2026-12-09): bez torów, uliczek i wiaduktu w presecie
+    'sloneczny2': ([], 1.0, None, []),
 }
 RAIL, RAIL_W, BRIDGE_Y, ROADS = PRESETS[sys.argv[5] if len(sys.argv) > 5 else 'herd2']
 # ręcznie odrysowane domy (wielokąty ścian i połaci) - mechanizm zostaje, lista pusta: Piotr odrzucił (2026-12-08)
@@ -70,16 +75,32 @@ FAR_HOUSES = {'herd2': [(368, 115, 24, 'g'), (387, 120, 14, 'g'), (415, 126, 24,
                         (565, 133, 30, 'g'), (588, 133, 14, 'p'), (608, 131, 18, 'p'), (637, 128, 21, 'g')]}.get(
     sys.argv[5] if len(sys.argv) > 5 else 'herd2', [])
 
+# dodatki per preset (Słoneczny Stwór v2, 2026-12-09): maska wody, sucha łąka, słupy energetyczne, wygląd po retuszu Piotra
+# słup: (x, y podstawy, y wierzchołka, pół szerokości u podstawy, [(y poprzeczki, pół długości), ...]) w px zrzutu
+EXTRA = {'sloneczny2': dict(water='sloneczny2-water.png', meadow=True, look=True, sky_raw=True, field_angle=-40, meadow_line=((370, 290), (920, 1296)), pylons=[
+    (495, 1225, 1022, 20, [(1030, 58), (1060, 62), (1090, 56)]),
+    (715, 1220, 1012, 20, [(1020, 56), (1046, 60), (1072, 55)]),
+    (385, 680, 557, 9, [(565, 24), (585, 26)]),
+    (498, 665, 547, 9, [(555, 24), (575, 26)]),
+    (345, 482, 398, 6, [(405, 14), (419, 15)]),
+])}.get(sys.argv[5] if len(sys.argv) > 5 else 'herd2', {})
+PYL = EXTRA.get('pylons', [])
+
 src = np.asarray(Image.open(sys.argv[1]).convert('RGB')).astype(np.float32)
 H0, W0, _ = src.shape
 OUT_SCALE = float(sys.argv[4]) if len(sys.argv) > 4 else 1.0
 # balans bieli: zrzut 3D Google ma niebieski odcień (szare drogi wychodzą niebieskie)
+src_raw = np.clip(src, 0, 255).astype(np.uint8)
 src = np.clip(src * np.array([1.08, 1.0, 0.86], np.float32), 0, 255).astype(np.uint8)
 mask = np.zeros((H0, W0), np.uint8)
 if len(sys.argv) > 3 and sys.argv[3]:
     for r_ in sys.argv[3].split(';'):
         x0, y0, x1, y1 = (int(v) for v in r_.split(','))
         mask[y0:y1, x0:x1] = 255
+for px_, by_, ty_, bw_, arms_ in PYL:                                 # słupy: wymazane ze zdjęcia, rysowane kreską na końcu
+    cv2.fillPoly(mask, [np.array([(px_ - bw_ - 5, by_), (px_ + bw_ + 5, by_), (px_ + 5, ty_ - 4), (px_ - 5, ty_ - 4)], np.int32)], 255)
+    for ay_, al_ in arms_:
+        cv2.rectangle(mask, (px_ - al_ - 4, ay_ - 4), (px_ + al_ + 4, ay_ + 6), 255, -1)
 src = cv2.inpaint(src, mask, 7, cv2.INPAINT_TELEA)
 
 S = 2
@@ -95,7 +116,11 @@ r, g, b = sm[..., 0], sm[..., 1], sm[..., 2]
 tex = ndi.gaussian_filter(np.abs(L - ndi.gaussian_filter(L, 2)), 3)
 
 # --- niebo i horyzont ---
-skyc = (b > r) & (Ls > 0.72) & (tex < 0.02)
+if EXTRA.get('sky_raw'):                                             # niebo na surowych kolorach (balans bieli zabiera błękit przy horyzoncie)
+    _rw = cv2.resize(src_raw, (w, h), interpolation=cv2.INTER_CUBIC).astype(np.float32)
+    skyc = (_rw[..., 2] > _rw[..., 0] + 4) & (Ls > 0.72) & (tex < 0.02)
+else:
+    skyc = (b > r) & (Ls > 0.72) & (tex < 0.02)
 lab_, _ = ndi.label(skyc)
 sky = np.isin(lab_, np.unique(lab_[0][lab_[0] > 0]))
 sky = ndi.binary_closing(sky, iterations=3)
@@ -146,8 +171,18 @@ touch = ndi.maximum(ndi.binary_dilation(paved | redroof, iterations=3), lab_, ra
 szs = ndi.sum(slate, lab_, range(1, n_ + 1))
 slate = np.isin(lab_, 1 + np.where((touch > 0) & (szs < 20000))[0])
 paved &= ~slate; redroof &= ~paved
+import os
+_mdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'mapy', 'masks')
+wat = np.zeros((h, w), bool)
+if EXTRA.get('water'):                                               # woda z maski (floodFill po pyrMeanShift od punktów na rzece)
+    wat = cv2.resize(np.asarray(Image.open(os.path.join(_mdir, EXTRA['water'])).convert('L')), (w, h), interpolation=cv2.INTER_LINEAR) > 127
+    wat = smooth_w = ndi.gaussian_filter(wat.astype(np.float32), 2) > 0.5
+    wat &= land
+    paved &= ~wat; slate &= ~wat; redroof &= ~wat
+if EXTRA.get('meadow'):                                              # jasna betonowa ścieżka na wale (beżowa, nasycenie > 0,2)
+    paved |= clean(land & ~wat & (sat < 0.30) & (Ls > 0.86) & (tex < 0.05), 1, 2, 400)
 built = paved | slate | redroof
-veg = land & ~built
+veg = land & ~built & ~wat
 smooth = tex < 0.024
 far = land_t < 0.10                                                  # dal przy horyzoncie: pola vs las po samej jasności
 lawn = (hue > 0.12) & (hue < 0.50) & (sat > 0.38) & (Ls > 0.45)    # trawa: żywa, nasycona zieleń
@@ -158,7 +193,33 @@ field |= clean(veg & village & smooth & (Ls > 0.50) & (hue > 0.12) & (hue < 0.50
 # bo w lesie oświetlone korony mają podobny kolor
 yard = ndi.binary_dilation(clean(slate | redroof, 0, 0, 250), iterations=80)
 field |= clean(veg & yard & (hue > 0.12) & (hue < 0.37) & (Ls > 0.44), 2, 3, 300)
+if EXTRA.get('meadow'):                                             # sucha, skoszona łąka (słomkowa) i zielony wał: pola
+    dry = (hue > 0.06) & (hue < 0.17) & (sat > 0.20) & (Ls > 0.48)
+    levee = (hue > 0.15) & (hue < 0.33) & (sat > 0.22) & (Ls > 0.50) & (tex < 0.05)
+    mz = np.ones((h, w), bool)
+    if EXTRA.get('meadow_line'):                                     # łąka i wał tylko na prawo od tej linii (mur wału)
+        (ax_, ay_), (bx_, by_) = EXTRA['meadow_line']
+        mz = (xx / S) > ax_ + (bx_ - ax_) * ((yy / S) - ay_) / (by_ - ay_) - 6
+    field |= clean(veg & (dry | levee) & mz, 2, 3, 400)
 trees = clean(veg & ~field, 2, 2, 60)
+mshadow = np.zeros((h, w), bool)
+if EXTRA.get('meadow'):                                             # samotne drzewa na łące: dolna część ciemnej plamy = cień rzucony
+    lab_, n_ = ndi.label(trees)
+    ring = ndi.binary_dilation(trees, iterations=6) & ~trees
+    fr = ndi.mean(field, lab_ * 0 + ndi.grey_dilation(lab_, size=13) * ring, range(1, n_ + 1)) if n_ else []
+    sz = ndi.sum(trees, lab_, range(1, n_ + 1))
+    lone = np.isin(lab_, 1 + np.where((np.asarray(fr) > 0.6) & (sz < 60000))[0])
+    sl_ = ndi.find_objects(lab_)
+    for i_, slc in enumerate(sl_):
+        if slc is None or not lone[slc].any(): continue
+        one = (lab_[slc] == i_ + 1)
+        ys_, xs_ = np.where(one); y0_, y1_ = ys_.min(), ys_.max() + 1
+        ly_ = np.arange(slc[0].start, slc[0].stop)[:, None] - slc[0].start
+        lx_ = np.arange(slc[1].start, slc[1].stop)[None, :] - slc[1].start
+        sh_ = one & ((ly_ - y0_) - 0.35 * (lx_ - xs_.mean()) > 0.55 * (y1_ - y0_)) & (Ls[slc] < 0.32)
+        mshadow[slc] |= sh_
+    mshadow = clean(mshadow & mz, 1, 1, 20)
+    trees &= ~mshadow
 # strefa zabudowy: domy + ogródki + uliczki między nimi. Tu rycina idzie wprost za tonem zdjęcia (kształty domów i dróg),
 # korony tylko dla wyraźnych, ciemnych drzew - reszta zieleni to ogródki
 bld = clean(built & ~far, 1, 0, 60)
@@ -196,8 +257,16 @@ t1 = hatch(52, per, np.clip((dark - 0.32) * 0.55 * per, 0, None))
 t2 = hatch(-38, per * 1.2, np.clip((dark - 0.70) * 0.8 * per, 0, None))
 ink = np.maximum(ink, np.maximum(t1 * 0.7, t2 * 0.6) * trees)
 # pola i trawa: pasy (ton z jasności) + obrys miedz
-ink = np.maximum(ink, hatch(8, per * 1.3, 0.25 + dark * 0.8) * field * 0.5)
+ink = np.maximum(ink, hatch(EXTRA.get('field_angle', 8), per * 1.3, 0.25 + dark * 0.8) * field * 0.5)
+if mshadow.any():                                                    # cienie rzucone drzew na łące: gęsta kreska, bez obrysu
+    ink = np.maximum(ink, hatch(-40, 3.0, 1.0) * ndi.gaussian_filter(mshadow.astype(np.float32), 1.2) * 0.8)
 ink = np.maximum(ink, segmentation.find_boundaries(field, mode='inner') * 0.55)
+if wat.any():                                                        # woda: poziome kreski przerywane, gęstsze ku horyzontowi
+    pw = 3.4 + 5.5 * land_t
+    wl = np.clip(0.75 - np.abs(((yy / pw) % 1) - 0.5) * pw, 0, 1)
+    wn = ndi.gaussian_filter(np.random.RandomState(11).randn(h, w), (1.0, 14))
+    wl *= np.clip((wn + 0.15 + 0.5 * dark) * 4, 0, 1)
+    ink[wat] = (wl * (0.46 + 0.25 * dark))[wat]
 # linia kolejowa: korytarz (tłuczeń), dwa tory, podkłady - pod koronami drzew
 railink = np.zeros((h, w), np.float32); corridor = np.zeros((h, w), np.uint8)
 for line in RAIL:
@@ -260,9 +329,9 @@ ones = np.ones_like(Ls)
 area = ndi.sum(ones, crowns, ids)
 cy, cx = np.array(ndi.center_of_mass(ones, crowns, ids)).T
 mdark = ndi.mean(dark, crowns, ids)
-trees_d = ndi.binary_dilation(trees, iterations=3)
+trees_d = ndi.binary_dilation(trees, iterations=3) & ~wat
 front = (land_t > 0.40) | zone                                # pierwszy plan: korony domykają prześwity
-trees_d |= front & ndi.binary_dilation(trees, iterations=12) & ~ndi.binary_dilation(railvis, iterations=2)
+trees_d |= front & ndi.binary_dilation(trees, iterations=12) & ~ndi.binary_dilation(railvis, iterations=2) & ~wat
 built_d = ndi.binary_dilation((built & ~corridor & ~vz) | (vz & hcol & (rm < 0.3)), iterations=2)
 # korony nieregularne (obrys z losowych harmonicznych + drobne „kłaczki” liści) i zlewające się: wspólny obrys całej kępy,
 # granice między koronami tylko przerywane i tylko po stronie cienia - jak kępy listowia na rycinie
@@ -436,6 +505,34 @@ skyl = np.clip(0.9 - np.abs(((yy / 9) % 1) - 0.5) * 9, 0, 1)
 ink = np.maximum(ink, skyl * sky * np.clip(1 - (hz[None, :] - yy) / (hmin * 0.9 + 1), 0, 1) * 0.35)
 ink = np.maximum(ink, (np.abs(yy - hz[None, :]) < 1.6) * 0.9)
 ink = np.where(house_d, glyph_ink, ink)
+if wat.any():                                                        # brzeg wody: czysta linia
+    ink = np.maximum(ink, outline(smooth_mask(wat, 2.0) & ~cu, 1.5, 0.75))
+if PYL:                                                              # słupy energetyczne: kratownica nad koronami
+    big = np.zeros((h * 4, w * 4), np.uint8); clr = np.zeros((h * 4, w * 4), np.uint8)
+    Q = S * 4
+    def ln(a, b_, t):
+        cv2.line(big, (int(a[0] * Q), int(a[1] * Q)), (int(b_[0] * Q), int(b_[1] * Q)), 255, t, cv2.LINE_AA)
+    for px_, by_, ty_, bw_, arms_ in PYL:
+        hgt = by_ - ty_; tw_ = max(bw_ * 0.22, 1.6); t = int(round(4 * (1.4 + bw_ / 14)))   # grubość w px canvasu 8x
+        cv2.fillPoly(clr, [np.round(np.array([(px_ - bw_ - 2, by_), (px_ + bw_ + 2, by_), (px_ + tw_ + 2, ty_ - 2), (px_ - tw_ - 2, ty_ - 2)]) * Q).astype(np.int32)], 255)
+        X = lambda y_, sg: px_ + sg * (tw_ + (bw_ - tw_) * (y_ - ty_) / hgt)
+        ln((X(by_, -1), by_), (X(ty_, -1), ty_), t + 1); ln((X(by_, 1), by_), (X(ty_, 1), ty_), t + 1)
+        ln((X(ty_, -1), ty_), (X(ty_, 1), ty_), t)
+        ys = [ty_]; y_ = ty_
+        while y_ < by_ - 1:
+            y_ = min(by_, y_ + 2.2 * (tw_ + (bw_ - tw_) * (y_ - ty_) / hgt) + 2); ys.append(y_)
+        for ya, yb in zip(ys[:-1], ys[1:]):                          # kratownica: poprzeczki i krzyżulce
+            ln((X(yb, -1), yb), (X(yb, 1), yb), max(1, t - 2))
+            ln((X(ya, -1), ya), (X(yb, 1), yb), max(1, t - 2)); ln((X(ya, 1), ya), (X(yb, -1), yb), max(1, t - 2))
+        for ay_, al_ in arms_:                                       # poprzeczniki z izolatorami
+            xa, xb = X(ay_, -1), X(ay_, 1)
+            ln((px_ - al_, ay_), (px_ + al_, ay_), t)
+            ln((px_ - al_, ay_), (xa, ay_ + al_ * 0.22), max(1, t - 2)); ln((px_ + al_, ay_), (xb, ay_ + al_ * 0.22), max(1, t - 2))
+            for sg in (-1, 1):
+                ln((px_ + sg * al_ * 0.92, ay_), (px_ + sg * al_ * 0.92, ay_ + max(3, al_ * 0.12)), t)
+    dn = lambda a: cv2.resize(a, (w, h), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
+    ink = ink * (1 - dn(clr) * 0.85)
+    ink = np.maximum(ink, dn(big) * 1.0)
 if os.environ.get('LAYER') == 'tree-shadows':                      # osobna warstwa: same kreski cienia na koronach drzew
     ink = np.where(cu, cshade, 0).astype(np.float32)
 if os.environ.get('DUMP'):                                          # maska koron do dalszych narzędzi (map-add-shadows)
@@ -445,6 +542,16 @@ ink *= (0.72 + 0.28 * land_t) * land + sky
 
 paper = np.array([244, 244, 243]) / 255; inkc = np.array([27, 27, 27]) / 255
 ink = ink * 0.72
+if EXTRA.get('look'):                                                # jak po retuszu Piotra (Herd v4): miękkie rozjaśnienia
+    # koron od strony światła (lewa-góra), miękki szary cień tam, gdzie zdjęcie najciemniejsze, drogi czysto białe
+    cdist = ndi.distance_transform_edt(cu)
+    lift = ndi.gaussian_filter(((cdist > 6) & cu).astype(np.float32), 9)
+    litside = ndi.gaussian_filter(np.roll(np.roll(cu.astype(np.float32), 10, 0), 8, 1) * cu, 6)
+    glow = np.clip(lift * litside * 1.2 - 0.35, 0, 0.38)
+    ink = ink * (1 - glow * (1 - outer))
+    wash = ndi.gaussian_filter(np.clip((dark - 0.80) * 3, 0, 1) * land * ~wat, 8) * 0.10
+    ink = np.maximum(ink, wash)
+    ink = np.where(ndi.binary_erosion(pv | mr, iterations=3), ink * 0.15, ink)
 noise = ndi.gaussian_filter(np.random.RandomState(2).randn(h, w), 1.0) * 0.006
 out = (paper + noise[..., None]) * (1 - ink[..., None]) + inkc * ink[..., None]
 o = Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8))
