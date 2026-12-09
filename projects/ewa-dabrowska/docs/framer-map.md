@@ -600,6 +600,7 @@ Tablet `sZnlski7S`, Phone `wMODcGpod`. Linki do strony: kafelki `work` w 4 kolum
 Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się odsłania; padding 0/60, T 32, P 20, clip) → **Content**
 `Tw5HsUPnx` (maxWidth 1520) →
 - **hero** `hFsFyiCrl` (`<header>`, 70vh / T 60vh / P 55vh, padding górny 80 / P 60, wyśrodkowany, bez eyebrow jak intro `/prace`):
+  **Wejście tytułu (2026-12-09):** tytuł `FIslEIve2` ma Text Effect On Mount, podział na litery, opacity 0 → 1, czas 0,01 s (litery „wskakują” bez przenikania), odstęp między literami 0,05 s, start po 0,15 s (po globalnym przenikaniu stron 0,2 s). Kolejność od lewej - losowej Framer nie ma.
   tytuł `FIslEIve2` = **Title (EN)** (preset Body, h1, Night) + materiał `ePoX3o1JS` = Materials (preset „tytuły stron małe”, Muted, ukryty gdy pusty).
 - **details** `ZKMl3KJ_P` (`<section>`, poziomo, 2 × 1fr, gap 24, wyrównanie do góry; P: pionowo, gap 40):
   - **media column** `k6NEuoSOd` (wys. 100% wiersza) → **media (sticky)** `eTf5VOODb` (sticky top 100 px; P: relative) →
