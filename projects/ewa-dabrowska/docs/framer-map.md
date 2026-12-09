@@ -24,7 +24,7 @@ Na „Robocze” są też ramki z próbkami fontów do logo (2026-11-20): **Logo
 Design page: **Fonty — propozycje zamienników** `IC_Z5ffzI` — próbki darmowych fontów (2026-11-15).
 
 Layout Templates: **Strona ze stopką** `S7IqzysRp` (2026-11-30, na razie tylko `/prace`) - breakpoint Desktop `s0jbmt45R`
-(tło Paper, stack pionowy, overflow clip). Kolejność: **navi-top (szablon)** `ivAe2vpXt` (od 2026-12-06; instancja navi-top, absolute top/left/right 0, z-index 10, te same ustawienia co dawny pasek strony `Cxpmcf8o_`: Night / Night / Paper, padding 18 56, appear In View) → Footer Bar `fHNtYtFs6` (fixed, z-index 9, pointer events none;
+(tło Paper, stack pionowy, overflow clip). Kolejność: **navi-top (szablon)** `ivAe2vpXt` (od 2026-12-06; instancja navi-top, absolute top/left/right 0, z-index 10, te same ustawienia co dawny pasek strony `Cxpmcf8o_`: Night / Night / Paper, padding 18 56; **od 2026-12-09 bez appear** - wysuwa się tylko na Home) → Footer Bar `fHNtYtFs6` (fixed, z-index 9, pointer events none;
 Scroll Target: `footer-bar-hide` → Desktop Hidden, `footer-revealed` → Desktop Visible) → znacznik **footer-bar-hide**
 `ZtGPXlvOI` (1 px) → treść strony (Placeholder `jZ_XwmrH4`) → znacznik **footer-revealed** `l75qHsNQe` (1 px, Paper,
 z-index 5) → **Footer** `QSxr6FIow` = kopia stopki z Home (sticky dół, 100vh, min 670 px, z-index 4).
