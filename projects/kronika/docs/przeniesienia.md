@@ -68,6 +68,7 @@ pozycja dostaje `[x]`.
 - [ ] 2026-12-09 - **Wzornik „Pole formularza”: nowa sekcja „Przypadki użycia (na wzór GOV.UK)”** (5 przypadków:
       pytanie nad polem - obecna etykieta + propozycje A H4 / B Body 2; szerokość pola wg liczby znaków 20/10/5/4/3/2 - pola w stanie Wypełnione z przykładami „PL 12 1020 1026 0000”,
       „2024-05-12”, „12,50”, „2024”, „125”, „12” (dopisane 2026-12-09);
+      podpisy wariantów w „Pytanie nad polem” w stylu Body 4 Thin (prośba użytkownika);
       pytanie z podpowiedzią; pole z jednostką „cm”; prefiks „+48” oraz prefiks + sufiks „co … dni”).
       Kopia: strona „Page 9” (`12082:2`), ramka „Pole formularza - wzornik” `12082:4`, sekcja „Przypadki użycia” `12084:14`
       (między „Komponent” a ukrytą sekcją „Stany”). Oryginał: strona „7. Moje konto”, ramka `11243:47824` - wkleić sekcję
