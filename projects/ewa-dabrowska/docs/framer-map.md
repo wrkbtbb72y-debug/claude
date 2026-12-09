@@ -24,7 +24,7 @@ Na „Robocze” są też ramki z próbkami fontów do logo (2026-11-20): **Logo
 Design page: **Fonty — propozycje zamienników** `IC_Z5ffzI` — próbki darmowych fontów (2026-11-15).
 
 Layout Templates: **Strona ze stopką** `S7IqzysRp` (2026-11-30, na razie tylko `/prace`) - breakpoint Desktop `s0jbmt45R`
-(tło Paper, stack pionowy, overflow clip). Kolejność: **navi-top (szablon)** `ivAe2vpXt` (od 2026-12-06; instancja navi-top, absolute top/left/right 0, z-index 10, te same ustawienia co dawny pasek strony `Cxpmcf8o_`: Night / Night / Paper, padding 18 56; **od 2026-12-09 bez appear** - wysuwa się tylko na Home) → Footer Bar `fHNtYtFs6` (fixed, z-index 9, pointer events none;
+(tło Paper, stack pionowy, overflow clip). Kolejność: **navi-top (szablon)** `ivAe2vpXt` (od 2026-12-06; instancja navi-top, absolute top/left/right 0, z-index 10, te same ustawienia co dawny pasek strony `Cxpmcf8o_`: Night / Night / Paper, padding 18 56; **od 2026-12-09 bez appear**, a wariant menu-closed `lmfEqZApa` komponentu też bez appear - wysuwa się tylko na Home) → Footer Bar `fHNtYtFs6` (fixed, z-index 9, pointer events none;
 Scroll Target: `footer-bar-hide` → Desktop Hidden, `footer-revealed` → Desktop Visible) → znacznik **footer-bar-hide**
 `ZtGPXlvOI` (1 px) → treść strony (Placeholder `jZ_XwmrH4`) → znacznik **footer-revealed** `l75qHsNQe` (1 px, Paper,
 z-index 5) → **Footer** `QSxr6FIow` = kopia stopki z Home (sticky dół, 100vh, min 670 px, z-index 4).
@@ -132,7 +132,7 @@ czytaj „w main”. ⚠ Na Desktop Large nowa ramka trafiła na koniec breakpoi
 works-main → Content `kDTP4qNSL` → **intro** `Ygbxur3Y3` (etykieta „Projects” `Vebjbm86F`, preset „tytuły stron małe”; zdanie
 `mW2GzglC8` „My projects reflect…”, preset Body, **h1**; na obu breakpointach tak samo od 2026-11-29) →
   w Content (nad intro, bo intro ma clip) **back link** `h4LRU1kd_` (2026-12-09; absolute top 104, left −34 / T −28 / P −16 = napis równo z kolumną, strzałka wystaje w lewo; pod paskiem nawigacji, stack poziomy, padding 4/0/10/34 (T 28, P 16), preset **Back link** `WPEuto5sz` 15 px:
-  ręcznie rysowana strzałka SVG `O04a6y0ht` 32×14 (T 28×12, P 20×9), absolute left 6 (T 5, P 4) / top 14 - ogonek pod „Ba”, grot w lewo + tekst „Back” `snq03w9Kq` (DL „Go Back”); link do Home `OQp6lSols`,
+  ręcznie rysowana strzałka = **wektor Framera** (od 2026-12-09, kolor do zmiany w panelu: obrys ścieżek **rgba(27,27,27,0.8)** - ustawienie Piotra z DL): ramka `uJJ1mfW0w` absolute left 6 (P 4) / top 14 (P 16), 32×14 (P 20×9; Tablet = Desktop) → wektor `AtOPCa0Gu` przesunięty w ramce **left 10 / top 2** (P 1 / 1) → ścieżki shaft `CbfFN_cqw` + head `JsaySeQii` (na Phone własne, przeskalowane `d` - wektor nie skaluje się z ramką) - ogonek pod „Ba”, grot w lewo + tekst „Back” `snq03w9Kq` (DL „Go Back”); link do Home `OQp6lSols`,
   hover opacity 0,6, aria-label „Back to home page”) →
 **featured-tiles** `SjTZdp40g` (2 kafelki w rzędzie, gap 70 px / Desktop Large 20 px - jak kolumny siatki):
   - `T5hvTE5Mc` **tile-latest** = lista CMS Works z filtrem Show on Works = On i limitem **1** (pierwsza praca wg ręcznej kolejności = najnowsza):
@@ -162,6 +162,7 @@ krawędzie, zdjęcie stoi w miejscu. ⚠ Rodzice instancji nie mogą mieć overf
 work-image-reveal: Rest = [media `OeDuFoBfQ` (sizer + window)] + [caption `Q2xrulhUm`: Title / Location / Year], gap = zmienna
 **Caption gap** `hjfT9U03e`. Hover: caption **translateX −6 px** (razem z lewą krawędzią ramki). Zmienne: Title `OnUeAxlvU`,
 Location `fFlV3KcZp`, Year `xxlernLLV`, Show location `HwtHYc8wU`, Location opacity `CFm_VXso2`, Show year `UKXgXnja2`.
+Domyślne wartości komponentu (od 2026-12-09, jak na stronie): Location opacity **0**, Show year **off**, Caption gap **24** - na canvasie komponentu widać sam tytuł.
 Instancja: Desktop - pola z CMS, Show location/year = isSet, gap 10; Desktop Large - gap 24, Location opacity 0, Show year off.
 ⚠ Kontrolki nowych zmiennych dają się ustawić na instancji dopiero w kolejnym programie - nie usuwaj starych podpisów,
 dopóki nowe nie są podpięte.
@@ -603,7 +604,7 @@ Tablet `sZnlski7S`, Phone `wMODcGpod`. Linki do strony: kafelki `work` w 4 kolum
 Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się odsłania; padding 0/60, T 32, P 20, clip) → **Content**
 `Tw5HsUPnx` (maxWidth 1520) →
 - **hero** `hFsFyiCrl` (`<header>`, 70vh / T 60vh / P 55vh, padding górny 80 / P 60, wyśrodkowany, bez eyebrow jak intro `/prace`):
-  - **back link** `uK7dwZtzi` (2026-12-09, kopia przycisku z /prace, te same left/padding/rozmiary strzałki per breakpoint: absolute top 104, strzałka `o4BdctAOa`, tekst „Back” `PqucQ8s0o`;
+  - **back link** `uK7dwZtzi` (2026-12-09, kopia przycisku z /prace, te same left/padding/rozmiary strzałki per breakpoint: absolute top 104, strzałka: ramka `el3EFlsIO` → wektor `De3Kr1X74` (shaft `H_igWa75V`, head `xaXvUakSf`), tekst „Back” `PqucQ8s0o`;
     link do **/prace** `qW27uWrNS`, aria-label „Back to projects”)
   **Wejście napisów (2026-12-09, wersja 2):** tytuł `FIslEIve2` (preset **Project Title** `o7_U9tmEL` 88 / T 68 / P 44 px, h1; 2026-12-09 - przejściowo był Heading 1 Wide 132, wcześniej Body 48) w ramce **title mask (reveal)** `xcbMPC_Bs` (100%, maks. 1200, padding 16/0/16/0, overflow clip), materiał `ePoX3o1JS` w **materials mask (reveal)** `bZNGorhAg` (padding 4/0/4/0, clip, widoczna gdy Materials ustawione). Oba teksty: Appear On Mount, wysuwają się z dołu spod krawędzi maski (y 320 / 40 px → 0, 1 s / 0,9 s, ease [0.22,1,0.36,1], opóźnienie 0,2 / 0,4 s). Padding masek chroni ogonki liter. Gap hero 4 px (bo padding masek). Efekt liter usunięty.
   tytuł `FIslEIve2` = **Title (EN)** (preset Body, h1, Night) + materiał `ePoX3o1JS` = Materials (preset „tytuły stron małe”, Muted, ukryty gdy pusty).
@@ -722,7 +723,7 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
 
 ## navi-top `TResx8GqO` — nowy pasek z menu „roletą” (2026-11-21)
 
-Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szerokość 100%, z-index 10). Wysuwa się tylko na samej górze strony: appear **In View**, próg 0, replay, schowany = Y −40 px + opacity 0, 0,4 s (2026-11-28; wcześniej fixed + Scroll Direction). Warianty: **navi-open** `uSok_Ju8O`
+Na Home: instancja `OIeRrf3DF` (od 2026-12-09 **w ramce `TRBJ2F7uj` „navi-top load-in (tylko Home)”**: absolute, piny L/R/T = 0, 100%, z-index 10, Appear **On Load** y −60, opacity 0, 1 s, opóźnienie 1,6 s, ease [0.22,1,0.36,1] - przeniesione z wariantu menu-closed komponentu; sama instancja relative, 100%). Wysuwa się tylko na samej górze strony: appear **In View**, próg 0, replay, schowany = Y −40 px + opacity 0, 0,4 s (2026-11-28; wcześniej fixed + Scroll Direction). Warianty: **navi-open** `uSok_Ju8O`
 (primary, wysokość z rozpórki) i **navi-closed** `lmfEqZApa` (**80 px** od 2026-11-30; wcześniej 74 → 80 → 100). Oba bez tła, overflow clip.
 - `kNqO7Bcte` top-bar-container (absolute, góra, z-index 1) — hamburger, logo, Contact / EN-PL, Navi-line.
   **Wysokość z paddingu (od 2026-12-03):** `navi` i `navi-row` mają wysokość auto; pionowy padding pochodzi ze zmiennej
