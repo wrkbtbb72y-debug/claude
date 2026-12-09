@@ -9,7 +9,7 @@
   „pływają” zdjęcia prac w różnych skalach (asymetryczna kompozycja, głębia przez scroll).
 - **Akcent = fotografia**, nie kolor. Nie wprowadzamy kolorów akcentowych bez decyzji.
 - **Typografia katalogowa:** ogromny szeryf (Instrument Serif 132px, interlinia 80–110%)
-  vs. drobny, techniczny grotesk (ABC Diatype 14–15px).
+  vs. drobny, techniczny grotesk (Instrument Sans 14–15px).
 - **Ruch:** płynny scroll (Lenis), efekty scroll-transform i appear (po 14 węzłów na Home),
   stopka typu „reveal”, sticky pasek „Explore projects”. Ruch jest częścią tożsamości —
   zmiany w sekcjach z triggerami robić ostrożnie (zob. framer-map.md).
@@ -59,50 +59,50 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 | Body | `nwB15h86E` | Instrument Serif 400 | 48 (≥ 1473) / 40 (< 1473) | 120% | Zdanie intro na Works (h1) |
 | tytuły stron małe | `xWS0oOXIb` | Instrument Sans 400 | 18 | 140% | Etykieta „Projects” na Works |
 | Body 2 Instrument | `pHLTmOCkW` | Instrument Serif 400 | 18 / 16 | 140% | Podtytuł hero (biel 60%) |
-| Location Description | `wBoR1y4qZ` | ABC Diatype 400 (do 2026-12-06 Instrument Serif 22/28) | 16 | 24px | Krótki opis pracy w panelach Locations na `/prace`, oba breakpointy (Night, maks. szer. 520 px; 2026-12-05) |
+| Location Description | `wBoR1y4qZ` | Instrument Sans 400 (do 2026-12-06 Instrument Serif 22/28) | 16 | 24px | Krótki opis pracy w panelach Locations na `/prace`, oba breakpointy (Night, maks. szer. 520 px; 2026-12-05) |
 | Location Description Underline | `tdp5QUrnQ` | jak Location Description + podkreślenie 1 px, odstęp 4 px | 16 | 24px | Opis miejsca w panelu Herd na `/prace` (cały wiersz place+desc to link do Google Maps; 2026-12-07) |
 | Project Title | `o7_U9tmEL` | Instrument Serif 400, h1 (kopia Heading 1 Wide) | 88 / T 68 / P 44 | 110% | Tytuł strony projektu `/prace/:slug` (2026-12-09) |
-| Project Body | `w_4rPdT3N` | ABC Diatype 400 (kopia Location Description) | 20 (≥ 810) / 18 (Phone) | 26px / 24px | Opis i wartości faktów w kolumnie info strony projektu `/prace/:slug` (2026-12-09, skala wg inspiracji - strona wystawy) |
-| Project Label | `MR1vctVxN` | ABC Diatype 400, wersaliki, 0,08em (kopia Footer Label) | 14 | 18px | Etykiety faktów (Original title, Year…) na stronie projektu (2026-12-09) |
-| Back link | `WPEuto5sz` | ABC Diatype 400 (kopia links) | 15 na wszystkich breakpointach | 145% | Przyciski „Back” na /prace i stronach projektów (2026-12-09) |
-| Location Place Link | `WzheUA53C` | ABC Diatype 400 + podkreślenie 1 px, odstęp 4 px | 18 | 140% | Miejsce w wierszu tytułu paneli Locations na `/prace` (Night; 2026-12-08, wg makiety Figma) |
-| Intro Quote | `DNPvqvyeg` | ABC Arizona Mix Condensed 300 | 34 / 30 / 24 | 120% | Intro, cytat w About |
-| Intro Quote 2 | `mVilCLhVZ` | ABC Arizona Mix Condensed 300 | 24 (≥ 1440) / 30 (810-1439) / 24 | 120% / 140% / 120% | Tytuły prac w panelach Locations na `/prace` (preset Piotra, 2026-12) |
-| Practice Title | `oiJIGsspQ` | ABC Arizona Mix Condensed 300 | 24 / 22 | 120% | Pozycje listy Practice |
+| Project Body | `w_4rPdT3N` | Instrument Sans 400 (kopia Location Description) | 20 (≥ 810) / 18 (Phone) | 26px / 24px | Opis i wartości faktów w kolumnie info strony projektu `/prace/:slug` (2026-12-09, skala wg inspiracji - strona wystawy) |
+| Project Label | `MR1vctVxN` | Instrument Sans 400, wersaliki, 0,08em (kopia Footer Label) | 14 | 18px | Etykiety faktów (Original title, Year…) na stronie projektu (2026-12-09) |
+| Back link | `WPEuto5sz` | Instrument Sans 400 (kopia links) | 15 na wszystkich breakpointach | 145% | Przyciski „Back” na /prace i stronach projektów (2026-12-09) |
+| Location Place Link | `WzheUA53C` | Instrument Sans 400 + podkreślenie 1 px, odstęp 4 px | 18 | 140% | Miejsce w wierszu tytułu paneli Locations na `/prace` (Night; 2026-12-08, wg makiety Figma) |
+| Intro Quote | `DNPvqvyeg` | Instrument Serif 400 | 34 / 30 / 24 | 120% | Intro, cytat w About |
+| Intro Quote 2 | `mVilCLhVZ` | Instrument Serif 400 | 24 (≥ 1440) / 30 (810-1439) / 24 | 120% / 140% / 120% | Tytuły prac w panelach Locations na `/prace` (preset Piotra, 2026-12) |
+| Practice Title | `oiJIGsspQ` | Instrument Serif 400 | 24 / 22 | 120% | Pozycje listy Practice |
 | Contact Email | `nwEhFmtSs` | Instrument Serif 400 | 56 / 36 / 30 | 1.15em | E-mail w stopce |
-| Heading 2 | `OlIghTzTc` | ABC Diatype 400 | 18 / 16 / 15 | 100% | „Get in touch” |
-| Heading 3 | `EIxkWzKdw` | ABC Diatype 400 | 15 | 140% | Etykiety sekcji („Explore projects”, „My Journey”) |
-| Heading 4 | `ZFoPtf4uS` | ABC Diatype 400 | 14 | 140% | Małe nagłówki („Practice”) |
-| Meta | `jlhfHVuRU` | ABC Diatype 400 | 15 | 140% | Metadane |
-| Caption | `q8a80OhDX` | ABC Diatype 400 | 14 | 140% | Podpisy pod zdjęciami prac |
+| Heading 2 | `OlIghTzTc` | Instrument Sans 400 | 18 / 16 / 15 | 100% | „Get in touch” |
+| Heading 3 | `EIxkWzKdw` | Instrument Sans 400, wersaliki | 14 | 130% | Etykiety sekcji („Explore projects”, „My Journey”) |
+| Heading 4 | `ZFoPtf4uS` | Instrument Sans 400 | 14 | 140% | Małe nagłówki („Practice”) |
+| Meta | `jlhfHVuRU` | Instrument Sans 400 | 15 | 140% | Metadane |
+| Caption | `q8a80OhDX` | Instrument Sans 400 | 14 | 140% | Podpisy pod zdjęciami prac |
 | Works List Title | `EApgtYZg5` | Instrument Serif 400 | 28 | 110% | Tytuły prac w widoku List na `/prace` (h3, Night; 2026-12-06) |
-| Works List Tag | `UBsXkQBV9` | ABC Diatype 400, wersaliki, 0,08em | 12 | 140% | Status w wierszu listy (Can visit; Night; 2026-12-06) |
-| links | `sAkSZeyYk` | ABC Diatype 300 | 14 | 145% | Linki („Read more”, social) |
-| footer small | `VPJZTLXqN` | ABC Diatype 300 | 14 / 13 | — | Stopka |
+| Works List Tag | `UBsXkQBV9` | Instrument Sans 400, wersaliki, 0,08em | 12 | 140% | Status w wierszu listy (Can visit; Night; 2026-12-06) |
+| links | `sAkSZeyYk` | Instrument Sans 400 | 14 | 145% | Linki („Read more”, social) |
+| footer small | `VPJZTLXqN` | Instrument Sans 400 | 14 / 13 | — | Stopka |
 | Footer Serif Link | `SWavLCqEk` | Instrument Serif 400, wersaliki, odstęp 0,02em | 20 / 16 (<810) | 100% | Instagram / Facebook w dolnym pasie stopki B |
-| Footer Label | `kR_5Nins1` | ABC Diatype 400, wersaliki, odstęp 0,1em | 12 | 16px | Nagłówek „Language” w stopce B; też numer i miejsce w wierszu tytułu paneli Locations na `/prace` (Muted); od 2026-12-06 miejsce w panelach Locations (pod tytułem) w kolorze Night 75% `rgba(27,27,27,0.75)` |
-| Footer CTA | `t2HF7paQi` | ABC Diatype 400, wersaliki, odstęp 0,08em | 14 | 18px | „Back to top” w stopce B |
-| Footer Lang | `FwhSbH8Q3` | ABC Diatype 300, odstęp 0,06em | 14 | 20px | PL i „/” w stopce B (kolor: czerń 55% / 35% na warstwie) |
-| Footer Lang Active | `h5rnQvd1j` | ABC Diatype 400, odstęp 0,06em, podkreślenie 1px, odstęp 4px | 14 | 20px | Aktywny język (EN) w stopce B |
+| Footer Label | `kR_5Nins1` | Instrument Sans 400, wersaliki, odstęp 0,1em | 12 | 16px | Nagłówek „Language” w stopce B; też numer i miejsce w wierszu tytułu paneli Locations na `/prace` (Muted); od 2026-12-06 miejsce w panelach Locations (pod tytułem) w kolorze Night 75% `rgba(27,27,27,0.75)` |
+| Footer CTA | `t2HF7paQi` | Instrument Sans 400, wersaliki, odstęp 0,08em | 14 | 18px | „Back to top” w stopce B |
+| Footer Lang | `FwhSbH8Q3` | Instrument Sans 400, odstęp 0,06em | 14 | 20px | PL i „/” w stopce B (kolor: czerń 55% / 35% na warstwie) |
+| Footer Lang Active | `h5rnQvd1j` | Instrument Sans 400, odstęp 0,06em, podkreślenie 1px, odstęp 4px | 14 | 20px | Aktywny język (EN) w stopce B |
 | Nav Primary | `g8gsJNo38` | Instrument Serif 400 | 88 / 72 / 52 | 100% | Nieużywany od 2026-11-20 (zastąpiony przez Nav Primary 2) |
 | Nav Secondary | `N3PQzeLo4` | Instrument Serif 400 | 24 / 22 / 20 | 120% | Nieużywany od 2026-11-20 (wcześniej linki secondary) |
-| Hero Eyebrow | `LXw2ZBp59` | ABC Diatype 400, wersaliki, odstęp 0,12em, biel 80% | 13 | 140% | Mały napis nad hasłem w hero |
+| Hero Eyebrow | `LXw2ZBp59` | Instrument Sans 400, wersaliki, odstęp 0,12em, biel 80% | 13 | 140% | Mały napis nad hasłem w hero |
 | Hero Statement | `QNTM_UWmf` | Instrument Serif 400, wersaliki, odstęp 0,01em | 52 / 44 / 32 | 110% | Hasło w hero (h1), wyśrodkowane |
 | Logo Script | `lBfVEdHOq` | Mansalva 400 (Google Fonts, OFL) — suchy pędzel; kontur 0,3 (Paper); pochylenie −8° na ramce logo | 29 (wszędzie — litery ułożone na sztywno; telefon: skala logo 0,8) | 1.3em |
 | Logo Script Dark | `Tz0N5j_mX` | jak wyżej, kolor i kontur Ink (warianty Black) | 29 (wszędzie) | 1.3em | Logo „Ewa Dąbrowska” w pasku (Ink w wariantach Black) |
 | Nav Primary 2 | `iESRe_5Uf` | Instrument Serif 400, wersaliki | 80 / 72 / 52 | 100% | Linki w otwartym menu (Work … Publications) — styl Piotra ze szkicu |
 
 **Style strony 404 (2026-12-01):** 404 Work Title `eeYiKUZRH` (Instrument Serif 60 / tel. 40, 100%, h2) · 404 Work Original
-`ndSqTSDEw` (Instrument Serif kursywa 22 / 18, biel 55%) · 404 Label `PSX0Fnr0a` (Diatype 12, wersaliki, 0,12em, biel 55%) ·
-404 Value `EF_mU3lzs` (Diatype 14, Paper) · 404 Text `hv3Bt4R7b` (Instrument Serif 19 / 17, 135%, biel 80%) · 404 Nav `bUQ1zlL1w`
+`ndSqTSDEw` (Instrument Serif kursywa 22 / 18, biel 55%) · 404 Label `PSX0Fnr0a` (Instrument Sans 12, wersaliki, 0,12em, biel 55%) ·
+404 Value `EF_mU3lzs` (Instrument Sans 14, Paper) · 404 Text `hv3Bt4R7b` (Instrument Serif 19 / 17, 135%, biel 80%) · 404 Nav `bUQ1zlL1w`
 (Instrument Serif kursywa 18 / 16) · **404 Headline** `z95rZl8xc` (Instrument Serif 50 / T 42 / P 34, 100%, Paper;
 duże zdanie po lewej na 404, 2026-12-02). Próg telefonu w tych stylach: 810 px.
 
 Link style: `Contact Email Link` (`JrZOvXHMr`).
 
-**Fonty w użyciu:** Instrument Serif (Google, OK), ABC Diatype **Trial**,
-ABC Arizona Mix Condensed **Unlicensed Trial**, Syne, Inter.
-⚠ Wersje Trial nie są licencjonowane do produkcji — zob. backlog P0.
+**Fonty w użyciu:** Instrument Serif i Instrument Sans (Google, licencja OK), Syne, Inter.
+ABC Diatype Trial zastąpiony Instrument Sans 2026-12-09 (wagi 300 → 400, bo Instrument Sans zaczyna się od 400; 500 bez zmian).
+ABC Arizona Mix Condensed usunięty 2026-12-09 (zastąpiony Instrument Serif; zostaje tylko na tablicy „Fonty - propozycje zamienników”).
 
 ## Komponenty
 
