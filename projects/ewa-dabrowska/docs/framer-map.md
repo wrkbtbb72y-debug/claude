@@ -24,7 +24,7 @@ Na „Robocze” są też ramki z próbkami fontów do logo (2026-11-20): **Logo
 Design page: **Fonty — propozycje zamienników** `IC_Z5ffzI` — próbki darmowych fontów (2026-11-15).
 
 Layout Templates: **Strona ze stopką** `S7IqzysRp` (2026-11-30, na razie tylko `/prace`) - breakpoint Desktop `s0jbmt45R`
-(tło Paper, stack pionowy, overflow clip). Kolejność: **navi-top (szablon)** `ivAe2vpXt` (od 2026-12-06; instancja navi-top, absolute top/left/right 0, z-index 10, te same ustawienia co dawny pasek strony `Cxpmcf8o_`: Night / Night / Paper, padding 18 56; **od 2026-12-09 bez appear** - wysuwa się tylko na Home) → Footer Bar `fHNtYtFs6` (fixed, z-index 9, pointer events none;
+(tło Paper, stack pionowy, overflow clip). Kolejność: **navi-top (szablon)** `ivAe2vpXt` (od 2026-12-06; instancja navi-top, absolute top/left/right 0, z-index 10, te same ustawienia co dawny pasek strony `Cxpmcf8o_`: Night / Night / Paper, padding 18 56; **od 2026-12-09 bez appear**, a wariant menu-closed `lmfEqZApa` komponentu też bez appear - wysuwa się tylko na Home) → Footer Bar `fHNtYtFs6` (fixed, z-index 9, pointer events none;
 Scroll Target: `footer-bar-hide` → Desktop Hidden, `footer-revealed` → Desktop Visible) → znacznik **footer-bar-hide**
 `ZtGPXlvOI` (1 px) → treść strony (Placeholder `jZ_XwmrH4`) → znacznik **footer-revealed** `l75qHsNQe` (1 px, Paper,
 z-index 5) → **Footer** `QSxr6FIow` = kopia stopki z Home (sticky dół, 100vh, min 670 px, z-index 4).
@@ -722,7 +722,7 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
 
 ## navi-top `TResx8GqO` — nowy pasek z menu „roletą” (2026-11-21)
 
-Na Home: instancja `OIeRrf3DF` (**absolute**, góra strony, piny L/R/T = 0, szerokość 100%, z-index 10). Wysuwa się tylko na samej górze strony: appear **In View**, próg 0, replay, schowany = Y −40 px + opacity 0, 0,4 s (2026-11-28; wcześniej fixed + Scroll Direction). Warianty: **navi-open** `uSok_Ju8O`
+Na Home: instancja `OIeRrf3DF` (od 2026-12-09 **w ramce `TRBJ2F7uj` „navi-top load-in (tylko Home)”**: absolute, piny L/R/T = 0, 100%, z-index 10, Appear **On Load** y −60, opacity 0, 1 s, opóźnienie 1,6 s, ease [0.22,1,0.36,1] - przeniesione z wariantu menu-closed komponentu; sama instancja relative, 100%). Wysuwa się tylko na samej górze strony: appear **In View**, próg 0, replay, schowany = Y −40 px + opacity 0, 0,4 s (2026-11-28; wcześniej fixed + Scroll Direction). Warianty: **navi-open** `uSok_Ju8O`
 (primary, wysokość z rozpórki) i **navi-closed** `lmfEqZApa` (**80 px** od 2026-11-30; wcześniej 74 → 80 → 100). Oba bez tła, overflow clip.
 - `kNqO7Bcte` top-bar-container (absolute, góra, z-index 1) — hamburger, logo, Contact / EN-PL, Navi-line.
   **Wysokość z paddingu (od 2026-12-03):** `navi` i `navi-row` mają wysokość auto; pionowy padding pochodzi ze zmiennej

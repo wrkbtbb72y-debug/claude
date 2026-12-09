@@ -1976,3 +1976,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **2026-12-09 - Strzałka „Back” trochę w prawo** (prośba Piotra): strzałka przesunięta o 6 px (T 5, P 4), napis bez zmian. Na /prace i stronach projektów.
 
 - **2026-12-09 - Ogonek strzałki „Back” o 30% krótszy** (prośba Piotra): grot w tym samym miejscu, trzon krótszy - SVG 44 → 32 px (T 38 → 28, P 28 → 20).
+- **2026-12-09 - Pasek navi nie wysuwa się już na Works i stronach projektów** (prośba Piotra): wysuwanie po załadowaniu siedziało w samym komponencie navi-top (wariant menu-closed `lmfEqZApa`, On Load y −60, 1 s, opóźnienie 1,6 s), więc działało na każdej stronie z paskiem. Efekt usunięty z wariantu i przeniesiony na nową ramkę `TRBJ2F7uj` owijającą pasek tylko na Home - tam wygląda jak dotąd. Robocze warianty Home (`/home-white` itd.) tracą wysuwanie po załadowaniu.
