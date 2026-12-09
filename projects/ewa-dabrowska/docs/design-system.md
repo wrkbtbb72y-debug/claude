@@ -61,6 +61,7 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 | Body 2 Instrument | `pHLTmOCkW` | Instrument Serif 400 | 18 / 16 | 140% | Podtytuł hero (biel 60%) |
 | Location Description | `wBoR1y4qZ` | ABC Diatype 400 (do 2026-12-06 Instrument Serif 22/28) | 16 | 24px | Krótki opis pracy w panelach Locations na `/prace`, oba breakpointy (Night, maks. szer. 520 px; 2026-12-05) |
 | Location Description Underline | `tdp5QUrnQ` | jak Location Description + podkreślenie 1 px, odstęp 4 px | 16 | 24px | Opis miejsca w panelu Herd na `/prace` (cały wiersz place+desc to link do Google Maps; 2026-12-07) |
+| Project Title | `o7_U9tmEL` | Instrument Serif 400, h1 (kopia Heading 1 Wide) | 88 / T 68 / P 44 | 110% | Tytuł strony projektu `/prace/:slug` (2026-12-09) |
 | Project Body | `w_4rPdT3N` | ABC Diatype 400 (kopia Location Description) | 20 (≥ 810) / 18 (Phone) | 26px / 24px | Opis i wartości faktów w kolumnie info strony projektu `/prace/:slug` (2026-12-09, skala wg inspiracji - strona wystawy) |
 | Project Label | `MR1vctVxN` | ABC Diatype 400, wersaliki, 0,08em (kopia Footer Label) | 14 | 18px | Etykiety faktów (Original title, Year…) na stronie projektu (2026-12-09) |
 | Location Place Link | `WzheUA53C` | ABC Diatype 400 + podkreślenie 1 px, odstęp 4 px | 18 | 140% | Miejsce w wierszu tytułu paneli Locations na `/prace` (Night; 2026-12-08, wg makiety Figma) |
