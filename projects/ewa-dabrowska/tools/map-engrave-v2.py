@@ -30,6 +30,8 @@ słupy energetyczne kreską, wygląd jak po retuszu Piotra (preset + EXTRA['slon
 Kłos (pogranicze, Bug, 2026-12-09) - najpierw baza 3D z płaskiej mapy (map-pseudo3d.py), potem rycina:
   python3 -I map-pseudo3d.py ../content/mapy/masks/klos-src.jpg base.png ../content/mapy/masks/klos-water.png
   python3 -I map-engrave-v2.py base.png out.png "" 1 klos
+Pełzacze (?) (góry, 2026-12-09) - baza z map-pseudo3d.py (profil gory), Piotr dopracował ją u siebie (pelzacze-base-3d.jpg):
+  python3 -I map-engrave-v2.py ../content/mapy/masks/pelzacze-base-3d.jpg out.png "" 1 pelzacze [nofocus]
 Wymaga: numpy, scipy, opencv-python-headless, scikit-image, pillow.
 """
 import sys
@@ -37,10 +39,14 @@ import numpy as np, cv2
 from PIL import Image
 from scipy import ndimage as ndi
 from skimage import color, segmentation, feature
+import os
 
 # linie kolejowe (środek korytarza, piksele zrzutu); odcinki pod lasem też - zasłonią je korony
 # preset = 5. argument: (linie, mnożnik szerokości torów, wiadukt drogowy nad torami (oś, szerokość, ściana czołowa) albo None,
 #                       uliczki)
+# Pełzacze (?): polna droga przez halę (odczytana z grafiki Piotra i dociągnięta do jasnej linii), szersza bliżej widza
+ROADS_PELZACZE = [([(0, 1243), (41, 1225), (58, 1219), (76, 1212), (92, 1205), (109, 1196), (125, 1187), (142, 1180), (160, 1175), (178, 1171), (196, 1166), (213, 1159), (230, 1151), (246, 1143), (264, 1137), (281, 1130), (298, 1124), (315, 1117), (333, 1111), (350, 1104), (367, 1098), (385, 1092), (403, 1086), (420, 1078), (436, 1071), (453, 1063), (470, 1055), (487, 1048), (503, 1040), (520, 1032), (537, 1023), (553, 1016), (571, 1009), (588, 1003), (605, 995), (620, 985), (636, 976), (653, 967), (670, 960), (687, 954), (704, 947), (720, 937), (736, 928), (753, 920), (769, 911), (786, 903), (802, 895)], 6.0),
+                  ([(802, 895), (819, 887), (835, 878), (852, 870), (868, 862), (884, 853), (901, 845), (918, 838), (935, 831), (952, 825), (970, 819), (987, 813), (1005, 807), (1023, 801), (1040, 795), (1057, 788), (1074, 781), (1090, 773), (1107, 766), (1125, 760), (1143, 756), (1161, 752), (1179, 747), (1197, 742), (1214, 738), (1232, 732), (1250, 726), (1266, 716), (1282, 705), (1299, 698), (1317, 694), (1335, 690), (1353, 687), (1371, 684), (1389, 680), (1406, 675), (1423, 669), (1441, 665), (1459, 660), (1477, 655), (1496, 648), (1514, 639), (1530, 629), (1541, 623)], 4.0)]
 PRESETS = {'herd2': ([
     [(815, 980), (871, 900), (940, 800), (975, 750), (1015, 690), (1056, 630), (1110, 590), (1200, 530),
      (1290, 470), (1350, 430), (1375, 410), (1398, 382), (1415, 355), (1428, 330), (1435, 300), (1432, 275),
@@ -72,6 +78,8 @@ PRESETS = {'herd2': ([
     # Kłos - pogranicze polsko-białoruskie, Bug (2026-12-09): baza z map-pseudo3d.py, bez torów i uliczek
     # wydeptane ścieżki i polne drogi na łące (lewy dół kadru), odczytane ze zrzutu i dociągnięte do jasnej linii (2026-12-09):
     # A prosta droga przez łąkę, B droga wzdłuż lasu nad rzeką, C podwójny ślad, D łuk przy kępie, E ślad dochodzący do B
+    # Pełzacze (?) - góry, hala z drogą (2026-12-09): baza z map-pseudo3d.py (profil gory) w wersji Piotra, bez torów i uliczek
+    'pelzacze': ([], 1.0, None, ROADS_PELZACZE),
     'klos': ([], 1.0, None, [([(0, 801), (18, 796), (35, 790), (53, 786), (72, 784), (90, 780), (107, 773), (125, 769), (143, 765), (162, 761), (180, 758), (199, 754), (217, 751), (236, 747), (254, 743), (272, 740), (290, 737), (309, 734), (327, 730), (345, 727), (364, 725), (382, 722), (400, 718), (418, 716), (436, 715), (454, 714), (472, 711), (490, 708), (508, 706), (526, 705), (545, 703), (563, 698), (582, 693), (600, 688), (617, 682), (635, 678), (653, 676), (671, 673), (688, 669), (707, 665), (725, 662), (744, 659), (763, 656), (782, 653), (801, 648), (819, 645), (838, 641), (857, 638), (876, 635), (895, 631), (914, 627), (932, 624), (951, 620), (970, 616), (988, 612), (1007, 608), (1026, 604), (1045, 599), (1064, 594), (1070, 592)], 5.0),
 ([(349, 1284), (367, 1281), (386, 1280), (404, 1279), (423, 1277), (441, 1274), (459, 1271), (477, 1268), (495, 1264), (513, 1260), (531, 1256), (549, 1251), (567, 1246), (585, 1241), (602, 1235), (620, 1228), (638, 1223), (656, 1219), (674, 1212), (691, 1206), (709, 1198), (726, 1191), (744, 1184), (761, 1175), (777, 1165), (793, 1155), (809, 1145), (825, 1134), (840, 1121), (855, 1109), (868, 1097), (881, 1084), (894, 1071), (906, 1061), (919, 1048), (931, 1034), (943, 1019), (954, 1004), (965, 989), (979, 976), (992, 962), (1002, 946), (1011, 930), (1021, 913), (1030, 897), (1040, 882), (1053, 868), (1064, 854), (1076, 840), (1086, 824), (1094, 808), (1101, 791), (1108, 774), (1113, 756), (1122, 740), (1133, 726), (1144, 711), (1154, 696), (1162, 679), (1171, 663), (1180, 646), (1188, 630), (1196, 613), (1205, 596), (1211, 585)], 7.0),
 ([(977, 890), (974, 871), (972, 852), (972, 834), (972, 816), (970, 798), (969, 780), (974, 762), (981, 744), (984, 726), (985, 708), (985, 689), (986, 670), (979, 651), (972, 632), (963, 613), (950, 600), (937, 588), (937, 588)], 4.0),
@@ -101,6 +109,9 @@ EXTRA = {'sloneczny2': dict(water='sloneczny2-water.png', meadow=True, look=True
     (498, 665, 547, 9, [(555, 24), (575, 26)]),
     (345, 482, 398, 6, [(405, 14), (419, 15)]),
 ]),
+    # pasmo gór w tle jako las z koron (jak daleki las Kłosa, ale ciemniejszy i z rzeźbą zboczy); wzgórze pod linią Piotra jaśniejsze
+    'pelzacze': dict(sky_mask='pelzacze-sky.png', trees_mask='pelzacze-trees.png', shadow_mask='pelzacze-shadow.png', farforest='pelzacze-mount.png',
+                     ff_gap=0, ff_rad=(9.0, 9.0), ff_tmin=0.30, ff_ink=0.85, ff_relief=2.5, look=True, sky_raw=True, focus=True),
     'klos': dict(water='klos-water-full.png', trees_mask='klos-trees.png', shadow_mask='klos-shadow.png', river_full=True, farforest='klos-farforest.png', midforest=(150, 470, 620), look=True, sky_raw=True, focus=True),
 }.get(sys.argv[5] if len(sys.argv) > 5 else 'herd2', {})
 if 'nofocus' in sys.argv[6:]:                                       # wariant bez znikania ku brzegom (6. argument: nofocus)
@@ -145,6 +156,8 @@ else:
 lab_, _ = ndi.label(skyc)
 sky = np.isin(lab_, np.unique(lab_[0][lab_[0] > 0]))
 sky = ndi.binary_closing(sky, iterations=3)
+if EXTRA.get('sky_mask'):                                            # niebo z maski (ciemny błękit gór - progi jasności go nie łapią)
+    sky = cv2.resize(np.asarray(Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'mapy', 'masks', EXTRA['sky_mask'])).convert('L')), (w, h), interpolation=cv2.INTER_LINEAR) > 127
 hz = np.where(sky.any(0), h - 1 - np.argmax(sky[::-1], axis=0), 0).astype(np.float32)
 hz = ndi.median_filter(hz, 15)
 sky = yy <= hz[None, :]
@@ -606,10 +619,11 @@ if EXTRA.get('farforest'):                                           # ciemny la
     ffm = ndi.gaussian_filter(ffm, 1.5) * land                       # (mniejsze ku horyzontowi), obrysy, cieniowane strony, szczeliny
     band = ffm > 0.2
     bys = np.nonzero(band.any(1))[0]; y0b, y1b = bys.min(), bys.max()
-    rad = lambda y: 6.0 + 10.0 * np.clip((y - y0b) / max(y1b - y0b, 1), 0, 1)
+    r0_, r1_ = EXTRA.get('ff_rad', (6.0, 10.0))                       # promień koron u góry pasa i przyrost ku dołowi (px renderu)
+    rad = lambda y: r0_ + r1_ * np.clip((y - y0b) / max(y1b - y0b, 1), 0, 1)
     rng = np.random.default_rng(11)
     crowns_ff = []
-    GAP = 16                                                         # jasny prześwit między horyzontem a lasem (px renderu)
+    GAP = EXTRA.get('ff_gap', 16)                                    # jasny prześwit między horyzontem a lasem (px renderu; 0 = bez)
     y = float(y0b + GAP + 3)
     while y < y1b + 6:
         r = rad(y); x = rng.uniform(0, 1.2 * r)
@@ -640,6 +654,7 @@ if EXTRA.get('farforest'):                                           # ciemny la
     for k in range(1, 3):
         rt = np.roll(lab, -k, 1); crev |= cov & (rt > lab)
     tone = np.where(cov, np.clip((0.62 - lam) / 0.50, 0, 1), 1.0)
+    tone = EXTRA.get('ff_tmin', 0) + (1 - EXTRA.get('ff_tmin', 0)) * tone    # wierzchy koron nie całkiem białe (góry: bez „kropek”)
     tone = np.where(crev, np.maximum(tone, 0.95), tone)
     tone = ndi.gaussian_filter(tone, 0.6)
     edge = cov & ((lab != np.roll(lab, 1, 0)) | (lab != np.roll(lab, 1, 1)) | (lab != np.roll(lab, -1, 1)))
@@ -648,11 +663,14 @@ if EXTRA.get('farforest'):                                           # ciemny la
     fft = np.maximum(fft, np.clip(edge * 1.8, 0, 1) * 0.95)
     depth = np.clip((yy - y0b) / max(y1b - y0b, 1), 0, 1)
     fft *= 0.80 + 0.20 * depth
-    top = yy < y0b + GAP + 2.5 * rad(y0b)                            # u góry pasa: tylko sylwetka koron, nad nią prześwit
+    if EXTRA.get('ff_relief'):                                       # rzeźba zboczy (góry): ciemniejsze doliny, jaśniejsze grzbiety
+        dl = ndi.gaussian_filter(dark, 6) - ndi.gaussian_filter(dark, 60)
+        fft *= np.clip(1 + EXTRA['ff_relief'] * dl, 0.55, 1.45)
+    top = (yy < y0b + GAP + 2.5 * rad(y0b)) & (GAP > 0)              # u góry pasa: tylko sylwetka koron, nad nią prześwit
     ffk = ffm * np.where(top, ndi.gaussian_filter(cov.astype(np.float32), 0.7), 1) * ~ndi.binary_dilation(trees, iterations=2)  # korony z bazy 3D na wierzchu
     gap = ffm * top * (1 - ndi.gaussian_filter(cov.astype(np.float32), 1.5))
     ink = ink * (1 - 0.8 * gap)
-    ink = ink * (1 - ffk) + fft * ffk * 0.62
+    ink = ink * (1 - ffk) + fft * ffk * EXTRA.get('ff_ink', 0.62)
 
 if EXTRA.get('midforest'):                                           # las nad rzeką w środkowej części kadru (Kłos): ciemniejszy jak las
     y0m, y1m, y2m = [v * S for v in EXTRA['midforest']]              # pod horyzontem - cieniowane strony koron i szczeliny między nimi
