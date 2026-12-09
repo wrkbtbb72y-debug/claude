@@ -2251,6 +2251,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   zrzutu: ikona w środku pola). Warianty Błąd (Tekst `12082:55`, Hasło `12082:145`): lucide/circle-alert przeniesiona
   z komunikatu do ramki „Pole”, 20 px (jak check w Poprawne), w Haśle przed okiem; komunikat pod polem sam tekst.
   Wpis w `docs/przeniesienia.md`.
+- 2026-12-09 - **Decyzja użytkownika: pytanie nad polem (etykieta jako pełne pytanie) w stylu „Body 4 Thin”** (15 px / 400,
+  #1A1A1A, gwiazdka Kronika Red). W kopii wiersz „Pytanie nad polem” `12084:64`: jeden przykład, propozycje A (H4) i B (Body 2)
+  usunięte, opis zaktualizowany. Wiersz „Pytanie z podpowiedzią” `12084:192` ma jeszcze pytanie w H4 - do ujednolicenia, jeśli
+  użytkownik potwierdzi.
 
 ## Do zrobienia
 
