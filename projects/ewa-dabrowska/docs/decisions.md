@@ -24,6 +24,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   wypełnione od góry; prawe wieże po kolumnach), w niej ton -22% i kreska dodatkowo -18%. Plik `content/mapy/location-sloneczny-v2-map-mono.jpg`
   nadpisany i wstawiony do Framera w warstwę `z992V9brE` (warianty Herd / Słoneczny / Kłos / Pełzacze miały nadpisanie fill starą grafiką -
   podmienione we wszystkich). Cofnięcie: historia wersji Framera / git.
+- Piotr: ciemniej same kontury -> obrys sylwetek (pas ±2-3 px przy brzegu maski, tylko kreska) -55%; linia horyzontu między
+  budynkami bez zmian. Podmienione we Framerze we wszystkich wariantach.
 
 ### 2026-12-09 · Pinezki na wszystkich mapach /prace: mniejsze i ciemniejsze - ✅
 - Prośba Piotra: pinezka na każdym obrazku, ok. 30% mniejsza i trochę ciemniejsza, na każdym obrazku w trochę innym miejscu środka kadru;
