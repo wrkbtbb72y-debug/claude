@@ -36,6 +36,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   jeszcze nie we Framerze.
 - Na prośbę Piotra wariant bez znikania ku brzegom: `content/mapy/location-klos-v2-map-mono-no-fade.jpg`
   (6. argument skryptu `nofocus`). Do wyboru przez Piotra, który idzie do Framera.
+- Poprawka Piotra (wariant bez znikania): ciemny las tuż pod horyzontem (pas na prawie całą szerokość, zaznaczony przez Piotra)
+  ma być ciemniejszym obszarem, nie jasnym - maska `content/mapy/masks/klos-farforest.png`, gęste krzyżowe kreskowanie
+  po perspektywie powietrznej (`farforest` w EXTRA). Wersja ze znikaniem ku brzegom bez tej zmiany.
 
 ### 2026-12-09 · Rycina Słonecznego Stwora v2 w stylu Herda v4 - ✅ (wstawiona do Framera)
 - Prośba Piotra: z jego zrzutu 3D (Łąki Golędzinowskie, Wisła, panorama Warszawy) rycina na tej samej zasadzie i w tym samym

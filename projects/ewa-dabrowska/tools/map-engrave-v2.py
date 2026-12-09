@@ -89,7 +89,7 @@ EXTRA = {'sloneczny2': dict(water='sloneczny2-water.png', meadow=True, look=True
     (498, 665, 547, 9, [(555, 24), (575, 26)]),
     (345, 482, 398, 6, [(405, 14), (419, 15)]),
 ]),
-    'klos': dict(water='klos-water-full.png', trees_mask='klos-trees.png', shadow_mask='klos-shadow.png', river_full=True, look=True, sky_raw=True, focus=True),
+    'klos': dict(water='klos-water-full.png', trees_mask='klos-trees.png', shadow_mask='klos-shadow.png', river_full=True, farforest='klos-farforest.png', look=True, sky_raw=True, focus=True),
 }.get(sys.argv[5] if len(sys.argv) > 5 else 'herd2', {})
 if 'nofocus' in sys.argv[6:]:                                       # wariant bez znikania ku brzegom (6. argument: nofocus)
     EXTRA = dict(EXTRA, focus=False)
@@ -588,6 +588,12 @@ if EXTRA.get('river_full'):                                          # rzeka w p
     ink[ndi.binary_erosion(wcl, iterations=2)] = np.minimum(ink, 0.30)[ndi.binary_erosion(wcl, iterations=2)]
 # lekka perspektywa powietrzna
 ink *= (0.72 + 0.28 * land_t) * land + sky
+if EXTRA.get('farforest'):                                           # ciemny las tuż pod horyzontem (Kłos): gęste krzyżowe kreskowanie,
+    ffm = cv2.resize(np.asarray(Image.open(os.path.join(_mdir, EXTRA['farforest'])).convert('L')), (w, h),   # ciemniejszy pas, nie jasny
+                     interpolation=cv2.INTER_LINEAR).astype(np.float32) / 255
+    ffm = ndi.gaussian_filter(ffm, 1.5) * land
+    fft = np.maximum(hatch(52, 3.4, 1.0), hatch(-38, 4.2, 0.8) * 0.85) * (0.75 + 0.35 * dark)
+    ink = np.maximum(ink, ffm * fft * 0.70)
 
 paper = np.array([244, 244, 243]) / 255; inkc = np.array([27, 27, 27]) / 255
 ink = ink * 0.72
