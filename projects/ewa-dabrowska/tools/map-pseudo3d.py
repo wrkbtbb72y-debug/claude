@@ -136,6 +136,7 @@ base[rim] = base[rim] * 0.85 + 255 * 0.15
 
 # --- wyciąganie drzew w górę (malarz: od horyzontu do dołu, bliższe zasłaniają dalsze)
 out = base.copy()
+tdraw = tree.copy()                              # gdzie w wyniku są drzewa (podstawa + wyciągnięta bryła)
 # kolor koron: zdjęcie ma drzewa prawie granatowe -> zieleń jak w modelu 3D (tekstura z jasności zdjęcia)
 tl = np.clip((L - 8) / 70, 0, 1)
 tl = 0.35 + 0.65 * tl + 0.10 * blob(0.9)
@@ -173,11 +174,16 @@ for y in range(int(HZ), h):
         wt = np.clip((q - 0.80) / 0.20, 0, 1)[:, None]               # wierzch = tekstura zdjęcia, bok = faktura liści
         col = (side * (1 - wt) + top * wt) * (f * (1 + 0.20 * leaf[yk, c]))[:, None]
         out[yk, c] = col
+        tdraw[yk, c] = True
 
 out[~sky] *= np.array([1.14, 1.0, 0.82])     # zdjęcie ma silną niebieską dominantę (niebo bez zmian)
 # rzeka jasna i w pełni widoczna: blady, chłodny szary z lekką fakturą
 pale = np.array([200, 210, 212], np.float32) * (1 + 0.025 * ndi.gaussian_filter(rs.randn(h, w), (1.5, 12))[..., None] / 0.05)
 out[wat] = (0.80 * pale + 0.20 * out)[wat]
 Image.fromarray(out.clip(0, 255).astype(np.uint8)).save(sys.argv[2])
-np.save(sys.argv[2].rsplit('.', 1)[0] + '-water.npy', wat)
+stem = sys.argv[2].rsplit('.', 1)[0]
+np.save(stem + '-water.npy', wat)
+# maski dla ryciny (map-engrave-v2.py, preset klos): drzewa i cienie rzucone na ziemię
+Image.fromarray((tdraw & ~wat).astype(np.uint8) * 255).save(stem + '-trees.png')
+Image.fromarray(((shadow > 0.5) & land & ~tdraw).astype(np.uint8) * 255).save(stem + '-shadow.png')
 print('ok', H.max(), tree.mean(), wat.mean())
