@@ -84,9 +84,9 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
       scrollbarem, podświetla bieżącą sekcję, klik przewija do sekcji.
 - [ ] **CTA w hero** (3:08-3:49). Dodać przycisk pod nagłówkiem / tekstem hero (np. „See works” lub „Contact”), najlepiej
       dwa: jeden w nawigacji (zostaje przez cały scroll), drugi w hero. Zgodne z ustaleniami (CTA „Zobacz realizacje” + „Kontakt”).
-- [ ] **Strzałka scrolla w hero** (2:27-2:58): animowana (np. delikatne pulsowanie / ruch w dół) i mniej biała (szara),
+- [x] **Strzałka scrolla w hero** (2:27-2:58) ✅ 2026-12-09: biel 50% + pętla ruchu w dół (framer-map.md): animowana (np. delikatne pulsowanie / ruch w dół) i mniej biała (szara),
       bo teraz ma tę samą biel co nagłówek - mniej „in your face”, ale ruchem nadal zachęca do scrollowania.
-- [ ] **„Back to top” - płynne przewinięcie** (1:50-2:20) zamiast natychmiastowego skoku: szybkie, ale widoczne
+- [x] **„Back to top” - płynne przewinięcie** (1:50-2:20) ✅ 2026-12-09: link `/#page-top` z płynnym przewijaniem; sprawdzić w Preview / po publikacji, czy działa razem z Lenisem zamiast natychmiastowego skoku: szybkie, ale widoczne
       przewinięcie całej strony, żeby było jasne, że wróciło się na górę. Bez kodowych overridów (ustawienie linku / Lenis).
 - [ ] (opcjonalnie, z części o 404, 0:20) Sun Creature na 404 mógłby reagować na kursor (np. patrzeć za myszą).
 
