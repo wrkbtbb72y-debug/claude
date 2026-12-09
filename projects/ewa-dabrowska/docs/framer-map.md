@@ -97,7 +97,7 @@ stoi tuż pod paskiem przełącznika.
 **Wiersz listy wg inspiracji (2026-12-08, NAJNOWSZE dla work-row):** kolejność: info (tytuł + miejsce · rok, 1fr) → side/kategoria `FQonh0puf` (1fr, do lewej)
 → **photos** `oyWICd9pY` (poziomo, gap 8, do prawej) = thumb `N37sQ8Fvw` (Cover image, kwadrat 128 × 128, DL 144) + **gallery tile** `xr54_1UhG`
 (128 / DL 144, Repeat po polu **Gallery** `NYI0ZAt_H` z limitem 3, fill = pole Image `MWuM94tbI`). Gallery jest dziś puste we wszystkich pracach,
-więc widać tylko okładkę - po uzupełnieniu galerii wiersz pokaże do 4 zdjęć. Strzałka `UST2pXncf` ukryta. Padding wiersza 20/0/20/0 (było 20/0/48/0).
+więc widać tylko okładkę - po uzupełnieniu galerii wiersz pokaże do 4 zdjęć. Strzałka `UST2pXncf` ukryta. Padding wiersza 20/0/20/0 (było 20/0/48/0). **Od 2026-12-09:** photos ma stałą szerokość na 4 kafelki (D 536, DL 600, T 328 px; do prawej), więc kolumny info i kategoria mają tę samą szerokość w każdym wierszu i kategorie stoją w jednej linii. Tablet: kafelki 76 px (było 88). Phone bez zmian (wiersz pionowy).
 ⚠ Puste pole opcji (Can visit) Framer czyta jak pierwszą opcję („Yes, on view”) - status włączyć dopiero po uzupełnieniu pola w każdej pracy.
 
 **Przełącznik widoku (2026-11-30; od 2026-12-06 działa - opis wyżej):** Content → ramka `US1iUm93C` (gap 10 / Desktop Large 40) →
