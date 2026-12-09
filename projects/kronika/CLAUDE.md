@@ -2262,6 +2262,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „stara kronika” - na wysokości alertów nie było miejsca). Ramka w stylu wzorników (biała, padding 80, odstęp 64, status
   „Propozycja do akceptacji”, H1 + opis), w środku sekcja „Przypadki użycia” odbudowana 1:1 z kopii (API nie kopiuje między
   plikami) na instancjach zestawu oryginału `10365:1726`. Ikona błędu w polu (zmiana z kopii) w oryginale jeszcze nie zrobiona.
+- 2026-12-09 - **Figma (ORYGINAŁ): wzornik „Pole formularza” `11243:47824` przeniesiony z „7. Moje konto” na stronę
+  „formularz rejestracyjny”** (decyzja użytkownika: „całe przenieś”, obok wzornika alertów) - x 5841, y 8438 (na prawo od
+  alertów `11227:14594`, pod „stara kronika”). Wzornik = kopia robocza: ikona błędu w polu (warianty Błąd zestawu `10365:1726`),
+  sekcja „Przypadki użycia” `11261:14662` przed ukrytą „Stany” (osobna ramka `11261:14657` usunięta), opis Błędu w „Stany”.
+  71 instancji zestawu nadal podpiętych (27 we wzorniku, 36 rejestracja, 8 logowanie).
 
 ## Do zrobienia
 
