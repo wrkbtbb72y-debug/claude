@@ -80,7 +80,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] **Pasek „Explore projects” wygląda jak przycisk, a nie jest klikalny** (4:35-5:41). Albo zmienić wygląd (nie jak
       przycisk), albo zrobić z niego wskaźnik sekcji, np. z boku: lista sekcji (Explore projects · My Journey …) z mikro
       scrollbarem, podświetla bieżącą sekcję, klik przewija do sekcji.
-- [ ] **CTA w hero** (3:08-3:49). Dodać przycisk pod nagłówkiem / tekstem hero (np. „See works” lub „Contact”), najlepiej
+- [ ] **CTA w hero** (3:08-3:49). 🟡 2026-12-09: 4 propozycje (A-D) na design page „CTA w hero - propozycje” (`SoriN1W93`) - czeka na wybór Piotra. Dodać przycisk pod nagłówkiem / tekstem hero (np. „See works” lub „Contact”), najlepiej
       dwa: jeden w nawigacji (zostaje przez cały scroll), drugi w hero. Zgodne z ustaleniami (CTA „Zobacz realizacje” + „Kontakt”).
 - [x] **Strzałka scrolla w hero** (2:27-2:58) ✅ 2026-12-09: biel 50% + pętla ruchu w dół (framer-map.md): animowana (np. delikatne pulsowanie / ruch w dół) i mniej biała (szara),
       bo teraz ma tę samą biel co nagłówek - mniej „in your face”, ale ruchem nadal zachęca do scrollowania.
