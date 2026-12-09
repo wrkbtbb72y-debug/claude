@@ -54,6 +54,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   na szczycie zostaje. Więcej miejscowych przyciemnień na wzgórzu z przodu: `depthforest` mocniejszy (k 1,25, ciemne korony
   od niższego progu `tone0=0.18`, szersze szczeliny `close=6`).
 - Piotr: trochę za mocne -> złagodzone (k 1,05, `tone0=0.24`, `close=5`).
+- Piotr dopracował rycinę u siebie i to jest wersja docelowa: `content/mapy/location-pelzacze-v2-map-mono-no-fade.jpg` = jego
+  plik (nie nadpisywać renderem ze skryptu; skrypt daje tylko punkt wyjścia).
 
 ### 2026-12-09 · Kłos: baza 3D i rycina (pogranicze, Bug) - ✅ (wariant bez znikania wstawiony do Framera)
 - Prośba Piotra: obrazek do następnej sekcji (Kłos). Jego zrzut to płaska mapa satelitarna nałożona na perspektywę, nie model 3D,
