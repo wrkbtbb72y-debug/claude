@@ -2378,6 +2378,23 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Hover `11337:1426`, Focus `11337:1428`; właściwość „Tekst” tylko w Domyślny i Focus). Opis sekcji „Przekierowanie
   na zewnętrzne strony” bez zmian (sekcja obejmuje teraz też linki wewnętrzne - do decyzji).
 
+- 2026-12-09 - **Figma (ORYGINAŁ, link użytkownika do oryginału): rejestracja, strona „1. formularz rejestracyjny”**
+  (`10327:55568`), uwagi użytkownika:
+  - **Krok 1 (4 breakpointy):** usunięte pole **„Nazwa użytkownika”** (wiersze `10925:72068`, `72488`, `72578`, `72668`)
+    i cała grupa **„Dane kontaktowe”** (adres e-mail nieedytowalny + numer telefonu; `10925:72080`, `72500`, `72590`,
+    `72680`). Zostały: Imię, Nazwisko, Email + Powtórz, Hasło + Powtórz, alert o haśle, zgody, przyciski.
+  - **Krok 2 „Aktywacja konta” (4 breakpointy):** tekst → „Na Twój adres e-mail … został wysłany link do aktywacji
+    konta. Wiadomość może dotrzeć w ciągu 15 minut. Jeśli jej nie widzisz, sprawdź folder Spam.” Nowa makieta stanu
+    **„Desktop Large - Krok 2 Aktywacja konta - po ponownym wysłaniu”** `11357:14051` (na prawo od Mobile kroku 2):
+    przycisk „Wyślij ponownie link weryfikacyjny” nieaktywny + pod nim komunikat Body 4 Thin #656766 „Wysłaliśmy nowy
+    link. Kolejny możesz wysłać za 45 s.” (ramka „Przyciski” pionowa, odstęp 12); nad makietą notatka dla programistów
+    `11357:14645`: blokada **60 s** (zakres 30-60 s od użytkownika - wybrane 60), licznik z `aria-live="polite"`.
+  - **Zestaw „Przycisk CTA 46 px”** `10090:448` (Buttons): nowe warianty **Stan=Nieaktywny** dla Primary `11357:14006`
+    i Secondary `11357:14008` (kopie Domyślnych, krycie 50 %, bez interakcji; właściwość „Etykieta” podpięta). Opis
+    zestawu uzupełniony.
+  - **Krok 3 „Gotowe” (4 breakpointy):** przycisk „Przejdź do portalu KRONIK@” → **„Zaloguj się w portalu KRONIK@”**
+    (instancje `10925:72205`, `11037:11473`, `11037:12628`, `11037:13770`). Luźna instancja `11257:60126` bez zmian.
+
 ## Do zrobienia
 
 - [ ] Figma, „1. formularz rejestracyjny” (2026-12-09): do decyzji - samodzielne linki „Zapomniałeś hasła?” (logowanie
@@ -2492,3 +2509,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - [ ] Figma: stopka „Footer desktop” (`3380:47610`) - zestaw „Link w stopce” (`11337:1430`) już w oryginale; podmienić 4 linki
       z kolumny „Informacje” i numer infolinii (rozdzielić „Infolinia:” + instancja z numerem) na instancje (wszystkie
       warianty stopki). Do decyzji: czy „e-mail: kronik@…” też ma być linkiem (mailto:) z tymi samymi stanami.
+- [ ] Figma, logowanie (strona „1. formularz rejestracyjny”): rejestracja nie zbiera już nazwy użytkownika, a
+      „Wybierz sposób logowania” ma tekst „Wymagane podanie nazwy użytkownika i hasła.” + przycisk „Zaloguj się loginem
+      i hasłem”, a „Logowanie formularzem” pole „Nazwa użytkownika” (4 breakpointy) - zmienić na e-mail? (pytanie z 2026-12-09)
+- [ ] Figma: stan „po ponownym wysłaniu” (krok 2 rejestracji) jest tylko na Desktop Large - dorobić pozostałe breakpointy?
