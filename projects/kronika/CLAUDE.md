@@ -2301,6 +2301,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   graniczne (ok. 0,5 px, interlinia 120 %) w „Heading row” komponentów „Section heading” / „Section subheading” - nie ruszane.
   Duże ramki „Content wrapper” w „Moje konto” (Tablet `11113:90613`, DS `11113:91056`) - link „Zasady RODO” (14/16) przy dolnej
   krawędzi, możliwe przycięcie ok. 0,7 px; nie zmieniane (wyłączenie przycinania całej ramki mogłoby odsłonić inne elementy).
+- 2026-12-09 - **Figma (ORYGINAŁ): „3a. Toast - propozycje alternatywnego wyglądu (do wyboru)”** `11274:16017` we wzorniku
+  alertów `11227:14594`, pod sekcją „Toast” (prośba użytkownika). Zwykłe ramki (nie komponenty), po 3 typy (Sukces, Informacja,
+  Błąd) z treściami pasującymi do typu: **A** jasny z paskiem jak Alert (biel, cień, pasek 3 px + ikona w kolorze typu, akcja
+  link #173EA3); **B** ciemny w jednej linii (#1A1A1A, ikony w jaśniejszych odcieniach #6CCB8A / #9DB2F2 / #FF8FA0, akcja
+  w linii + separator); **C** pełne tło w kolorze typu, biały tekst. Komponent „Toast” `11228:14687` bez zmian - po wyborze
+  przebudować go wg wybranej propozycji.
 
 ## Do zrobienia
 
