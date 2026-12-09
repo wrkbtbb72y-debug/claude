@@ -15,6 +15,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Wygląd jak po retuszu Piotra: miękkie rozjaśnienia koron od światła, lekki szary cień w najciemniejszych miejscach, drogi białe.
 - Plik `content/mapy/location-sloneczny-v2-map-mono.jpg` (2000 × 1296 jak Herd v4), bez pinezki.
 - Poprawka Piotra: jaśniejsze tło rzeki - kreski wody rzadsze (okres 6-14 px zamiast 3,4-9) i jaśniejsze (ok. połowa tuszu).
+- Poprawka Piotra: horyzont nie idzie po szczytach wieżowców - linia na wysokości niskiej zabudowy (max z szerokim oknem + wygładzenie),
+  przerwana za budynkami; wieżowce wystające ponad nią mają własny obrys i delikatną pionową kreskę elewacji (`skyline` w EXTRA).
 
 ### 2026-12-09 · Locations: pinezka Herda bez animacji pojawiania się - ✅
 - Prośba Piotra: „na razie bez animacji”. Appear effect (spadanie po 0,5 s) usunięty z ramki `HOYy3U6RO`. Pinezka zmienia się tak jak

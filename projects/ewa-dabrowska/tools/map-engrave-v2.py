@@ -77,7 +77,7 @@ FAR_HOUSES = {'herd2': [(368, 115, 24, 'g'), (387, 120, 14, 'g'), (415, 126, 24,
 
 # dodatki per preset (Słoneczny Stwór v2, 2026-12-09): maska wody, sucha łąka, słupy energetyczne, wygląd po retuszu Piotra
 # słup: (x, y podstawy, y wierzchołka, pół szerokości u podstawy, [(y poprzeczki, pół długości), ...]) w px zrzutu
-EXTRA = {'sloneczny2': dict(water='sloneczny2-water.png', meadow=True, look=True, sky_raw=True, field_angle=-40, meadow_line=((370, 290), (920, 1296)), pylons=[
+EXTRA = {'sloneczny2': dict(water='sloneczny2-water.png', meadow=True, look=True, sky_raw=True, skyline=True, field_angle=-40, meadow_line=((370, 290), (920, 1296)), pylons=[
     (495, 1225, 1022, 20, [(1030, 58), (1060, 62), (1090, 56)]),
     (715, 1220, 1012, 20, [(1020, 56), (1046, 60), (1072, 55)]),
     (385, 680, 557, 9, [(565, 24), (585, 26)]),
@@ -503,7 +503,14 @@ ink = np.maximum(ink, np.clip((-D2 - 0.008) / 0.02, 0, 1) * land * (1 - land_t) 
 # niebo: poziome kreski, mocniejsze przy horyzoncie; linia horyzontu
 skyl = np.clip(0.9 - np.abs(((yy / 9) % 1) - 0.5) * 9, 0, 1)
 ink = np.maximum(ink, skyl * sky * np.clip(1 - (hz[None, :] - yy) / (hmin * 0.9 + 1), 0, 1) * 0.35)
-ink = np.maximum(ink, (np.abs(yy - hz[None, :]) < 1.6) * 0.9)
+if EXTRA.get('skyline'):                                             # wieżowce: linia horyzontu za nimi, nie po ich szczytach
+    hzb = ndi.gaussian_filter1d(ndi.maximum_filter1d(hz, 1001), 60)   # prawdziwy horyzont (niska zabudowa)
+    tow = land & (yy < hzb[None, :] - 1.5)                           # to, co wystaje ponad horyzont
+    ink = np.where(tow, np.maximum(hatch(0, 3.6, 0.55) * 0.35 * dark + 0.04, edge * 0.5), ink)   # elewacje: pionowa kreska
+    ink = np.maximum(ink, outline(smooth_mask(tow, 1.0), 1.0, 0.8))
+    ink = np.maximum(ink, (np.abs(yy - hzb[None, :]) < 1.6) * 0.9 * ~tow)
+else:
+    ink = np.maximum(ink, (np.abs(yy - hz[None, :]) < 1.6) * 0.9)
 ink = np.where(house_d, glyph_ink, ink)
 if wat.any():                                                        # brzeg wody: czysta linia
     ink = np.maximum(ink, outline(smooth_mask(wat, 2.0) & ~cu, 1.5, 0.75))
