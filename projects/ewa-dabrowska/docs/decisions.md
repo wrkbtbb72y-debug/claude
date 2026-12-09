@@ -20,6 +20,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Poprawka Piotra: horyzont nie przecina wieżowców (biała przerwa u ich podstawy), Wisła jeszcze jaśniejsza (okres kresek 10-22 px).
 - Poprawka Piotra: szczegółowość maleje od środka ku krawędziom i narożnikom (jak w szkicu odręcznym - ważne miejsce dopracowane,
   dalsze mniej): środek bez zmian, od ok. 60 % promienia kreskowanie i obrysy coraz rzadsze, z ostrymi końcami (`focus` w EXTRA).
+- Poprawka Piotra: mocniejsze, stopniowe znikanie ku brzegom (od ok. 55 % promienia; kreski urywają się drobnymi przerwami
+  i jaśnieją, szary cień też znika), najmocniej w lewym i prawym dolnym rogu - tam rysunek przechodzi w biel.
 
 ### 2026-12-09 · Locations: pinezka Herda bez animacji pojawiania się - ✅
 - Prośba Piotra: „na razie bez animacji”. Appear effect (spadanie po 0,5 s) usunięty z ramki `HOYy3U6RO`. Pinezka zmienia się tak jak
