@@ -65,6 +65,15 @@ pozycja dostaje `[x]`.
       Uwagi: instancje „Podwójna nawigacja”, „Section heading”, „Footer desktop”, „Pole formularza”, „Przycisk CTA 46 px”
       i ikon lucide - po wklejeniu sprawdzić, czy wskazują na komponenty oryginału.
 
+- [ ] 2026-12-09 - **Wzornik „Pole formularza”: nowa sekcja „Przypadki użycia (na wzór GOV.UK)”** (5 przypadków:
+      pytanie nad polem - obecna etykieta + propozycje A H4 / B Body 2; szerokość pola wg liczby znaków 20/10/5/4/3/2;
+      pytanie z podpowiedzią; pole z jednostką „cm”; prefiks „+48” oraz prefiks + sufiks „co … dni”).
+      Kopia: strona „Page 9” (`12082:2`), ramka „Pole formularza - wzornik” `12082:4`, sekcja „Przypadki użycia” `12084:14`
+      (między „Komponent” a ukrytą sekcją „Stany”). Oryginał: strona „7. Moje konto”, ramka `11243:47824` - wkleić sekcję
+      w to samo miejsce (przed „Stany” `11243:47832`).
+      Uwagi: przykłady to instancje „Pole formularza” (w kopii zestaw `12082:12`) - po wklejeniu sprawdzić, czy wskazują na
+      zestaw oryginału `10365:1726`. Bloki prefiksu/sufiksu to zwykłe ramki (nie komponent) - do decyzji po akceptacji.
+
 ## Przeniesione
 
 _(pusto)_
