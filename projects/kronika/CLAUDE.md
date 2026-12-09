@@ -2313,6 +2313,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   link #173EA3); **B** ciemny w jednej linii (#1A1A1A, ikony w jaśniejszych odcieniach #6CCB8A / #9DB2F2 / #FF8FA0, akcja
   w linii + separator); **C** pełne tło w kolorze typu, biały tekst. Komponent „Toast” `11228:14687` bez zmian - po wyborze
   przebudować go wg wybranej propozycji.
+- 2026-12-09 - Użytkownikowi podoba się **oryginalny czarny toast**, ale jest za bardzo podobny do czarnego przycisku CTA.
+  Dodana sekcja **„3b. Toast ciemny - jak odróżnić go od przycisku”** `11287:18578` (pod 3a). Każda wersja stoi obok przycisku
+  „Zaloguj się” (`10090:440`), po 3 typy. Wersje: **0** obecny; **D1** pasek 4 px z lewej + ikona w jaśniejszym odcieniu koloru typu
+  (#6CCB8A / #9DB2F2 / #FF8FA0) - rekomendacja; **D2** etykieta Uppercase S z nazwą typu nad treścią; **D3** pasek czasu 3 px na dole;
+  **D4** grafit #2E2E2E + rogi 6 px (mniej spójne, bo w systemie wszystko ma ostre rogi). Czeka na wybór. Przy okazji wyłączone
+  przycinanie ramek „Treść” w komponencie „Toast” (`11228:14661` / `14671` / `14681`), zgodnie z zasadą o ogonkach.
 
 ## Do zrobienia
 
