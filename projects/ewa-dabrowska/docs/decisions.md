@@ -84,6 +84,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Piotr przysłał swoją poprawioną wersję -> zapisana jako `location-pelzacze-v2-map-mono-no-fade.jpg` (docelowa) i wstawiona do
   Framera w warstwę Pełzaczy `rmK4CRaPb` komponentu locations-map (zamiast placeholdera Herd, kadr 50% / 50%; pinezka 54% / 55% na hali
   przy drodze). Zmiana w głównej wersji, cofnięcie: historia wersji Framera.
+- Piotr przysłał kolejną wersję (jaśniejszy przód, delikatniej znika ku brzegom) -> nadpisała `location-pelzacze-v2-map-mono-no-fade.jpg`
+  i podmieniona we Framerze w warstwie `rmK4CRaPb` (wszystkie warianty).
 
 ### 2026-12-09 · Kłos: baza 3D i rycina (pogranicze, Bug) - ✅ (wariant bez znikania wstawiony do Framera)
 - Prośba Piotra: obrazek do następnej sekcji (Kłos). Jego zrzut to płaska mapa satelitarna nałożona na perspektywę, nie model 3D,
