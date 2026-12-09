@@ -2247,6 +2247,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   blok #F6F6F6, ramka #E5E5E5, Button Thin, padding 0/12, 42 px, wspólna krawędź z polem (odstęp −1). Przykłady to
   instancje komponentu (bez placeholderów, jak GOV.UK). Wpis w `docs/przeniesienia.md`.
   Do decyzji: styl pytania (A/B), czy tekst pomocniczy w komponencie przenieść nad pole, czy prefiks/sufiks zrobić komponentem.
+- 2026-12-09 - **Figma (kopia robocza): „Pole formularza” - ikona błędu w polu po prawej** (prośba użytkownika, wzór ze
+  zrzutu: ikona w środku pola). Warianty Błąd (Tekst `12082:55`, Hasło `12082:145`): lucide/circle-alert przeniesiona
+  z komunikatu do ramki „Pole”, 20 px (jak check w Poprawne), w Haśle przed okiem; komunikat pod polem sam tekst.
+  Wpis w `docs/przeniesienia.md`.
 
 ## Do zrobienia
 
