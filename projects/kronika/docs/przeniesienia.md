@@ -65,7 +65,16 @@ pozycja dostaje `[x]`.
       Uwagi: instancje „Podwójna nawigacja”, „Section heading”, „Footer desktop”, „Pole formularza”, „Przycisk CTA 46 px”
       i ikon lucide - po wklejeniu sprawdzić, czy wskazują na komponenty oryginału.
 
-- [ ] 2026-12-09 - **Wzornik „Pole formularza”: nowa sekcja „Przypadki użycia (na wzór GOV.UK)”** (5 przypadków:
+- [ ] 2026-12-09 - **„Pole formularza”, stan Błąd (Tekst i Hasło): ikona wykrzyknika w polu po prawej** (jak ikona check
+      w stanie Poprawne): lucide/circle-alert 16 → 20 px, w ramce „Pole” po wartości (w Haśle przed ikoną oka). Komunikat
+      błędu pod polem już bez ikony, tekst Fill. Opis w ukrytej sekcji „Stany” (`12082:223`) zaktualizowany.
+      Kopia: strona „Page 9”, zestaw `12082:12`, warianty `12082:55` i `12082:145`. Oryginał: zestaw `10365:1726`
+      (ramka `11243:47824` na „7. Moje konto”), warianty „Typ=Tekst, Stan=Błąd” i „Typ=Hasło, Stan=Błąd” - powtórzyć
+      ręcznie (podmiana zestawu zerwałaby instancje na makietach rejestracji i logowania).
+
+## Przeniesione
+
+- [x] 2026-12-09 - **Wzornik „Pole formularza”: nowa sekcja „Przypadki użycia (na wzór GOV.UK)”** (5 przypadków:
       pytanie nad polem - pytanie w stylu Body 4 Thin (decyzja użytkownika, propozycje A/B usunięte); szerokość pola wg liczby znaków 20/10/5/4/3/2 - pola w stanie Wypełnione z przykładami „PL 12 1020 1026 0000”,
       „2024-05-12”, „12,50”, „2024”, „125”, „12” (dopisane 2026-12-09);
       podpisy wariantów w „Prefiksy i sufiksy” w stylu Body 4 Thin (prośba użytkownika);
@@ -77,14 +86,7 @@ pozycja dostaje `[x]`.
       w to samo miejsce (przed „Stany” `11243:47832`).
       Uwagi: przykłady to instancje „Pole formularza” (w kopii zestaw `12082:12`) - po wklejeniu sprawdzić, czy wskazują na
       zestaw oryginału `10365:1726`. Bloki prefiksu/sufiksu to zwykłe ramki (nie komponent) - do decyzji po akceptacji.
+      **Przeniesione 2026-12-09 przez Claude (odbudowane w oryginale, prośba użytkownika):** osobna ramka „Pole formularza -
+      przypadki użycia” `11261:14657` na stronie „formularz rejestracyjny” (x 5841, y 8438 - na prawo od „Alerty i powiadomienia
+      - wzornik” `11227:14594`, pod „stara kronika”), instancje zestawu oryginału `10365:1726`.
 
-- [ ] 2026-12-09 - **„Pole formularza”, stan Błąd (Tekst i Hasło): ikona wykrzyknika w polu po prawej** (jak ikona check
-      w stanie Poprawne): lucide/circle-alert 16 → 20 px, w ramce „Pole” po wartości (w Haśle przed ikoną oka). Komunikat
-      błędu pod polem już bez ikony, tekst Fill. Opis w ukrytej sekcji „Stany” (`12082:223`) zaktualizowany.
-      Kopia: strona „Page 9”, zestaw `12082:12`, warianty `12082:55` i `12082:145`. Oryginał: zestaw `10365:1726`
-      (ramka `11243:47824` na „7. Moje konto”), warianty „Typ=Tekst, Stan=Błąd” i „Typ=Hasło, Stan=Błąd” - powtórzyć
-      ręcznie (podmiana zestawu zerwałaby instancje na makietach rejestracji i logowania).
-
-## Przeniesione
-
-_(pusto)_

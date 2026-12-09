@@ -2257,6 +2257,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   użytkownik potwierdzi.
 - 2026-12-09 - Sekcja „Przypadki użycia” `12084:14` (kopia): **kolumna opisów usunięta** (prośba użytkownika) - zostały
   kolumny Przypadek i Przykład. Specyfikacja przypadków (wymiary, kolory, odstępy) jest tylko w notatkach wyżej.
+- 2026-12-09 - **Figma (ORYGINAŁ, prośba użytkownika z linkiem do oryginału): „Pole formularza - przypadki użycia”**
+  `11261:14657` na stronie „formularz rejestracyjny” (x 5841, y 8438; na prawo od wzornika alertów `11227:14594`, pod ramką
+  „stara kronika” - na wysokości alertów nie było miejsca). Ramka w stylu wzorników (biała, padding 80, odstęp 64, status
+  „Propozycja do akceptacji”, H1 + opis), w środku sekcja „Przypadki użycia” odbudowana 1:1 z kopii (API nie kopiuje między
+  plikami) na instancjach zestawu oryginału `10365:1726`. Ikona błędu w polu (zmiana z kopii) w oryginale jeszcze nie zrobiona.
 
 ## Do zrobienia
 
