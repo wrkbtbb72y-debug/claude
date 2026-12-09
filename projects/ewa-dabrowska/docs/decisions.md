@@ -41,6 +41,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   wzgórze i las na pierwszym planie jasne, korony z obrysem. Polna droga przez halę z presetu (`ROADS_PELZACZE`, dociągnięta do
   jasnej linii). Pliki: `content/mapy/location-pelzacze-v2-map-mono-no-fade.jpg` (główny) i `...-map-mono.jpg` (ze znikaniem
   ku brzegom; pasmo gór nie znika). Jeszcze nie we Framerze.
+- Poprawka Piotra: za duża różnica między ciemnym tłem a jasnym przodem -> stopniowe przejście rysunkiem: dolny skraj pasma
+  jaśnieje na ok. 90 px (`ff_basefade`), las przed pasmem ma kreskowane cieniowane strony koron i szczeliny, najmocniej tuż pod
+  pasmem i coraz słabiej ku widzowi (`depthforest`: zanik na ok. 650 px od dolnej krawędzi pasma), łąki pod pasmem z delikatnym,
+  też gasnącym tonem kreskowania.
 
 ### 2026-12-09 · Kłos: baza 3D i rycina (pogranicze, Bug) - ✅ (wariant bez znikania wstawiony do Framera)
 - Prośba Piotra: obrazek do następnej sekcji (Kłos). Jego zrzut to płaska mapa satelitarna nałożona na perspektywę, nie model 3D,
