@@ -65,7 +65,9 @@ pozycja dostaje `[x]`.
       Uwagi: instancje „Podwójna nawigacja”, „Section heading”, „Footer desktop”, „Pole formularza”, „Przycisk CTA 46 px”
       i ikon lucide - po wklejeniu sprawdzić, czy wskazują na komponenty oryginału.
 
-- [ ] 2026-12-09 - **Nowy zestaw „Link w stopce”** (linki do podstron w stopce; Domyślny / Hover - podkreślenie /
+## Przeniesione
+
+- [x] 2026-12-09 - **Nowy zestaw „Link w stopce”** (linki do podstron w stopce; Domyślny / Hover - podkreślenie /
       Focus - pierścień 2 px #173EA3 outside; Body 3, #1A1A1A; właściwość „Tekst”).
       Kopia: strona „Buttons”, ramka „Propozycja - Link w stopce” `12097:1403`, zestaw `12097:1412`.
       Oryginał: strona „Buttons”, „Specyfikacja przycisków” → sekcja „Linki” (`8578:129398`) - dodać trzecią grupę
@@ -74,8 +76,10 @@ pozycja dostaje `[x]`.
       „Kontakt” rozdzielić „Infolinia: +48 222 500 110” na tekst „Infolinia:” + instancję z numerem (odstęp 4; wzór:
       przykład „Kontakt” `12099:1408` w ramce kopii). Styl tekstu w zestawie:
       Body 3 z grupy „Duży desktop” - na Tablecie i Mobile w instancjach ustawić Body 3 z grupy breakpointu.
-
-## Przeniesione
+      **Przeniesione 2026-12-09 przez Claude (odbudowane w oryginale, prośba użytkownika):** sekcja „Linki”, nowa grupa
+      „W stopce - komponent „Link w stopce”” `11337:1407` z zestawem `11337:1430` (Domyślny `11337:1424` / Hover
+      `11337:1426` / Focus `11337:1428`). Podmiana linków w stopce - osobny punkt w „Do zrobienia” (`../CLAUDE.md`).
+      Ramka propozycji w kopii zostaje.
 
 - [x] 2026-12-09 - **„Pole formularza”, stan Błąd (Tekst i Hasło): ikona wykrzyknika w polu po prawej** (jak ikona check
       w stanie Poprawne): lucide/circle-alert 16 → 20 px, w ramce „Pole” po wartości (w Haśle przed ikoną oka). Komunikat
