@@ -550,11 +550,15 @@ if os.environ.get('DUMP'):                                          # maska koro
 if EXTRA.get('focus'):                                               # szczegółowość maleje od środka ku brzegom (jak szkic):
     # środek bez zmian; dalej najpierw znika kreskowanie (płatami), potem linie słabną i się rwą, w narożnikach prawie pusto
     rr = np.hypot((xx - w / 2) / (w / 2), (yy - h / 2) / (h / 2))   # 0 środek, 1 środek krawędzi, ~1,41 narożnik
-    ft = np.clip((rr - 0.62) / (1.45 - 0.62), 0, 1) ** 1.4
-    blot = ndi.gaussian_filter(np.random.RandomState(21).randn(h, w), 18); blot /= blot.std()
-    blot2 = ndi.gaussian_filter(np.random.RandomState(22).randn(h, w), 3); blot2 /= blot2.std()
-    keep_t = np.clip((blot * 0.40 + 1.0 - 1.9 * ft) * 14, 0, 1)      # kreskowanie (ton): płaty o ostrych brzegach (kreski się urywają)
-    keep_l = np.clip((blot2 * 0.30 + 1.15 - 1.4 * ft) * 14, 0, 1) * (1 - 0.15 * ft)   # linie rwą się dopiero przy krawędziach
+    ft = np.clip((rr - 0.55) / (1.38 - 0.55), 0, 1) ** 1.25
+    # dolne narożniki (lewy i prawy) znikają mocniej
+    dc = np.minimum(np.hypot(xx / w, (h - yy) / h), np.hypot((w - xx) / w, (h - yy) / h))
+    ft = np.clip(ft + 0.55 * np.clip(1 - dc / 0.62, 0, 1) ** 1.6, 0, 1)
+    blot = ndi.gaussian_filter(np.random.RandomState(21).randn(h, w), 7); blot /= blot.std()
+    blot2 = ndi.gaussian_filter(np.random.RandomState(22).randn(h, w), 2.5); blot2 /= blot2.std()
+    # stopniowo: im dalej, tym większa część kresek się urywa (drobne przerwy, nie plamy) i tym jaśniejszy tusz
+    keep_t = np.clip((blot * 0.45 + 1.0 - 2.1 * ft) * 6, 0, 1) * (1 - 0.35 * ft)
+    keep_l = np.clip((blot2 * 0.35 + 1.1 - 1.55 * ft) * 6, 0, 1) * (1 - 0.30 * ft)
     isline = np.clip((ink - 0.72) / 0.12, 0, 1)
     ink = ink * (isline * keep_l + (1 - isline) * keep_t)
 # lekka perspektywa powietrzna
@@ -570,6 +574,8 @@ if EXTRA.get('look'):                                                # jak po re
     glow = np.clip(lift * litside * 1.2 - 0.35, 0, 0.38)
     ink = ink * (1 - glow * (1 - outer))
     wash = ndi.gaussian_filter(np.clip((dark - 0.80) * 3, 0, 1) * land * ~wat, 8) * 0.10
+    if EXTRA.get('focus'):
+        wash *= np.clip(1 - 1.4 * ft, 0, 1)                         # szary cień też znika ku brzegom
     ink = np.maximum(ink, wash)
     ink = np.where(ndi.binary_erosion(pv | mr, iterations=3), ink * 0.15, ink)
 noise = ndi.gaussian_filter(np.random.RandomState(2).randn(h, w), 1.0) * 0.006
