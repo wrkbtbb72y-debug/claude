@@ -603,6 +603,8 @@ Tablet `sZnlski7S`, Phone `wMODcGpod`. Linki do strony: kafelki `work` w 4 kolum
 Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się odsłania; padding 0/60, T 32, P 20, clip) → **Content**
 `Tw5HsUPnx` (maxWidth 1520) →
 - **hero** `hFsFyiCrl` (`<header>`, 70vh / T 60vh / P 55vh, padding górny 80 / P 60, wyśrodkowany, bez eyebrow jak intro `/prace`):
+  - **back link** `uK7dwZtzi` (2026-12-09, kopia przycisku z /prace: absolute top 104 / left 0, strzałka `o4BdctAOa`, tekst „Back” `PqucQ8s0o`;
+    link do **/prace** `qW27uWrNS`, aria-label „Back to projects”)
   **Wejście napisów (2026-12-09, wersja 2):** tytuł `FIslEIve2` (preset **Project Title** `o7_U9tmEL` 88 / T 68 / P 44 px, h1; 2026-12-09 - przejściowo był Heading 1 Wide 132, wcześniej Body 48) w ramce **title mask (reveal)** `xcbMPC_Bs` (100%, maks. 1200, padding 16/0/16/0, overflow clip), materiał `ePoX3o1JS` w **materials mask (reveal)** `bZNGorhAg` (padding 4/0/4/0, clip, widoczna gdy Materials ustawione). Oba teksty: Appear On Mount, wysuwają się z dołu spod krawędzi maski (y 320 / 40 px → 0, 1 s / 0,9 s, ease [0.22,1,0.36,1], opóźnienie 0,2 / 0,4 s). Padding masek chroni ogonki liter. Gap hero 4 px (bo padding masek). Efekt liter usunięty.
   tytuł `FIslEIve2` = **Title (EN)** (preset Body, h1, Night) + materiał `ePoX3o1JS` = Materials (preset „tytuły stron małe”, Muted, ukryty gdy pusty).
 - **details** `ZKMl3KJ_P` (`<section>`, poziomo, 2 × 1fr, gap 24, wyrównanie do góry; P: pionowo, gap 40):
