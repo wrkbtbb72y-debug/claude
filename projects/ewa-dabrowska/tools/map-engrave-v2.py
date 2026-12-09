@@ -262,11 +262,11 @@ if mshadow.any():                                                    # cienie rz
     ink = np.maximum(ink, hatch(-40, 3.0, 1.0) * ndi.gaussian_filter(mshadow.astype(np.float32), 1.2) * 0.8)
 ink = np.maximum(ink, segmentation.find_boundaries(field, mode='inner') * 0.55)
 if wat.any():                                                        # woda: poziome kreski przerywane, gęstsze ku horyzontowi
-    pw = 3.4 + 5.5 * land_t
+    pw = 6.0 + 8.0 * land_t                                          # rzadziej i jaśniej (prośba Piotra: jaśniejsze tło rzeki)
     wl = np.clip(0.75 - np.abs(((yy / pw) % 1) - 0.5) * pw, 0, 1)
     wn = ndi.gaussian_filter(np.random.RandomState(11).randn(h, w), (1.0, 14))
     wl *= np.clip((wn + 0.15 + 0.5 * dark) * 4, 0, 1)
-    ink[wat] = (wl * (0.46 + 0.25 * dark))[wat]
+    ink[wat] = (wl * (0.22 + 0.12 * dark))[wat]
 # linia kolejowa: korytarz (tłuczeń), dwa tory, podkłady - pod koronami drzew
 railink = np.zeros((h, w), np.float32); corridor = np.zeros((h, w), np.uint8)
 for line in RAIL:
