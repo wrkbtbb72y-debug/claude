@@ -605,7 +605,7 @@ Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się
   - **media column** `k6NEuoSOd` (wys. 100% wiersza) → **media (sticky)** `eTf5VOODb` (sticky top 100 px; P: relative) →
     `ZV6Xuofby` Portrait image (widoczny gdy ustawiony) / `KrpWyhxhS` Cover image (gdy Portrait pusty); proporcje 4:5, maxHeight 80vh.
     Sticky: zdjęcie stoi, prawa kolumna jedzie; gdy dojedzie do końca, obie kolumny idą w górę razem.
-  - **info** `NArklHyna` (gap 56 / T i P 40; padding lewy 140 / T 100 / P 0): description `JiYY5yzR6` [Description rich text `lfKNjrYVf` (gdy ustawiony) albo Short text
+  - **info** `NArklHyna` (1fr, bez paddingu - kolumny równe) → **info content** `Znra4WYkQ` (100%, gap 56 / T i P 40; padding lewy 140 / T 100 / P 0 - odsuwa tekst, nie poszerza kolumny): description `JiYY5yzR6` [Description rich text `lfKNjrYVf` (gdy ustawiony) albo Short text
     `gTdLWIFuZ` w `x8_HTIqAC` (gdy Description pusty)] → **facts** `ko5TZZG55` (gap 24; każdy fakt: etykieta Footer Label Muted + wartość
     Location Description Night, ukryty gdy pole puste): Original title `xxOjQLt_X`, Year `iSGGzYiKS`, Location + Country `eFmjG5XFj`,
     Materials `bzXsEXTiN`, Dimensions `g28_wzyJN`, Context `sqjGaUiTn`, Collaborators `Ht3qmqNaz` → **links** `p9AXlNHaS` (Panel button
