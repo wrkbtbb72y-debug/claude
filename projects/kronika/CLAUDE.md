@@ -136,6 +136,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   instancją usuniętego lub innego komponentu. Po zmianach w komponentach na „Buttons” (np. gdy zestaw dostanie
   nowe ID) sprawdzić, czy instancje na makietach nadal wskazują na „Buttons”, i w razie potrzeby przepiąć je
   (`swapComponent` + ponowne ustawienie właściwości).
+  **Wymiary z treści (użytkownik, 2026-12-09):** komponenty przycisków mają szerokość i wysokość **Hug** - instancja
+  ustawiona w auto layoucie na Hug dostaje poprawne wymiary z paddingów ze „Specyfikacji przycisków” (46 px: padding 32
+  po bokach; 44 px z ikoną: 16 / 4 / 12). W makietach nie nadawać instancjom stałej szerokości; wyjątek: Mobile - Fill.
 - **Breadcrumbs (okruszki) w Figmie - zasada (użytkownik, 2026-12-07):** zestaw komponentów **„Breadcrumbs”**
   `10954:1660` (oryginał, strona „Buttons”, „Specyfikacja przycisków” → „Sekcja – Breadcrumbs” → „Grupa - Komponent
   Breadcrumbs” `10954:1650`), właściwość **Tło = Jasne** `10941:44992` / **Ciemne** `10954:1652`. **Na wszystkich
@@ -211,7 +214,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   logowania / regulaminu / RODO), preset „In-body Link”.
 - **Komponent „Przycisk CTA 46 px”** (`bT8q02SAV`, Framer, 2026-12-07; odpowiednik Figmy `10090:448`): warianty
   **Primary** `FSVM0NTh_` (#1A1A1A, tekst biały) i **Secondary** `X7KKMspUI` (białe, ramka 1 px #1A1A1A) + hover
-  (Primary #333333, Secondary #F6F6F6 - kolory hover dobrane przez Claude, do akceptacji); 46 px, padding 0/32,
+  (Primary #333333, Secondary #F6F6F6 - kolory hover dobrane przez Claude, do akceptacji); 46 px, padding 0/32
+  (Figma od 2026-12-09: Hug, padding 15,5/32 - instancje bez stałej szerokości, poza Mobile),
   preset Button, właściwość tekstowa „Etykieta” (`ajNnhJcjL`). Użyty na rejestracji („Anuluj” / „Dalej”, 200 px;
   na Mobile po połowie szerokości).
 - Presety tekstu są responsywne (sloty `medium` ≥1024, `small` ≥768): np. „Nazwy sekcji”
@@ -2314,7 +2318,35 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   w linii + separator); **C** pełne tło w kolorze typu, biały tekst. Komponent „Toast” `11228:14687` bez zmian - po wyborze
   przebudować go wg wybranej propozycji.
 
+- 2026-12-09 - **Figma (ORYGINAŁ, link użytkownika do oryginału): przyciski na stronie „1. formularz rejestracyjny”
+  zgodne ze stroną „Buttons”** (prośba użytkownika: „padding boczny za duży”; instancje z Hug mają same dostawać
+  poprawne wymiary). (1) Zestaw **„Przycisk CTA 46 px”** `10090:448` (4 warianty): szerokość i wysokość **Hug**, padding
+  **15,5 / 32** (wysokość 46 z treści, jak „Anuluj / Zapisz” w „Specyfikacji przycisków” - 46 px, padding 32), ramka
+  Secondary poza layoutem (`strokesIncludedInLayout` wył., było 48 px przy Hug). Opis w tabeli „Nowe przyciski” i opis
+  zestawu zaktualizowane. Wcześniej warianty miały stałe 280 px, a instancje ręczne 200 / 240 / 340 / 407 px lub Fill.
+  (2) **41 instancji** na stronie: na makietach DL / DS / Tablet (rejestracja kroki 1-3, logowanie, logowanie formularzem,
+  2 makiety „Kontekst komunikatów”, luźna instancja `11257:60126`) szerokość **Hug**; na **Mobile zostaje Fill** (decyzja
+  z 2026-12-07: przyciski na pełną szerokość / po połowie) - 4 instancje Mobile z logowania straciły Fill przy zmianie
+  komponentu, przywrócone. (3) Nowy zestaw **„Przycisk z ikoną 44 px”** `11287:18952` (Stan = Domyślny `11287:18927` /
+  Hover `11287:18931`; wzór: „Zmień hasło” w „Specyfikacji przycisków” → Wysokość 44 px): Secondary, białe tło, ramka 1 px
+  #1A1A1A 80 %, hover tło #1A1A1A 6 %, styl Button, ikona lucide/arrow-up-right 20 px (z biblioteki, jak ikony na
+  „- ICONS LUCIDE”), padding 12 / 12 / 12 / 16, odstęp 4, Hug; właściwość tekstowa „Etykieta”. Leży w tabeli „Nowe
+  przyciski” w nowej sekcji **„Strona: Moje konto”** (`11287:18935`, wiersz `11287:18938`). (4) Makiety **„Moje konto”**
+  na tej stronie (DL `11113:91260`, DS `11113:90710`, Tablet `11113:90598`, Mobile `11113:91152`): 20 zwykłych ramek →
+  instancje: „ANULUJ” / „ZAPISZ” (40 px, wersaliki) → CTA 46 px Secondary „Anuluj” / Primary „Zapisz”; „Zmień hasło”,
+  „Usuń konto”, „Zmień adres e-mail” (41 px) → „Przycisk z ikoną 44 px”.
+  **Nie zmieniane:** luźna ramka „Primary” „Usuń konto” `11257:60123` obok luźnej instancji CTA (wygląda na roboczy wzór
+  użytkownika); linki w treści zdań („Zaloguj się”, „Regulaminem”, „zasady RODO”) i samodzielne linki „Zapomniałeś hasła?”,
+  „Regulamin” / „Zasady RODO” (Moje konto) - zwykłe teksty, nie instancje „Link”; propozycje toastów (zwykłe ramki
+  z założenia); przyciski wewnątrz komponentów (nawigacja, stopka). Framer bez zmian (komponent `bT8q02SAV` ma stałe
+  200 px). Nic do przeniesienia (praca w oryginale).
+
 ## Do zrobienia
+
+- [ ] Figma, „1. formularz rejestracyjny” (2026-12-09): do decyzji - samodzielne linki „Zapomniałeś hasła?” (logowanie
+      formularzem ×5) i „Regulamin” / „Zasady RODO” (Moje konto ×4) zamienić na instancje „Link” `10830:1415`?; usunąć
+      luźną ramkę „Primary” `11257:60123` i instancję `11257:60126`?; Framer - „Przycisk CTA 46 px” (`bT8q02SAV`) też
+      na szerokość z treści (padding 32) zamiast 200 px?
 
 - [ ] Wzornik „Alerty i powiadomienia” (`11227:14594`, 2026-12-08): akceptacja zakresu typów i stylu. Do decyzji: kolor
       Ostrzeżenia #9A5200; zmienne kolorów (np. „Feedback/<typ>/Akcent” i „…/Tło”) zamiast wpisanych wartości; czy toast ma mieć
