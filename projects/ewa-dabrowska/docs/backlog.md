@@ -177,3 +177,4 @@
 - [x] Framer project skill **`ewa-brand`** z zasadami marki i listą kotwic scrolla (2026-11-15).
 - [x] Pole **Gallery** w CMS Works uzupełnione zdjęciami z Google Drive (2026-12-08, 26 zdjęć w 14 pracach, alt po angielsku, bez duplikatów okładki).
 - [ ] Gallery - brak dodatkowych zdjęć: Płanetnik, Płomyki, Zwierzę, Liście, Rekonstrukcja drzewa, Wirowanie, Singers from Cered, Nowy gatunek, Ślad, Billboard (na Drive tylko zdjęcie okładki). Kłos uzupełniony 2026-12-08 (3 zdjęcia z czatu). Słoneczny Stwór uzupełniony 2026-12-08 (6 zdjęć z czatu).
+- [ ] /prace Phone: sekcja Locations (mapa + panele sticky) - osobny układ mobilny (np. mapa nad listą 4 kart, bez animacji). Na Tablet sprawdzić w Preview. (2026-12-09)
