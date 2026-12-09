@@ -814,6 +814,7 @@ jKwXMbO36  Desktop Large Primary (fill #000, stack vertical)
    │    replikach T/P); ikona ma Loop wg karolinahess.com (od 2026-12-09): y 6 px, mirror, 0,4 s, ease [0.42,0,0.58,1],
    │    przerwa 0,6 s na obu końcach (cykl ok. 2 s), pauza poza ekranem.
    │    Ikony socials w hero (`yHGi8N2BH` Facebook, `VbGICyBgM` Instagram) też biel 50% od 2026-12-09, jak strzałka.
+   │    Odstęp między nimi (gap `FxENfZO11`) 40 px od 2026-12-09 (wcześniej 28 px); repliki T/P dziedziczą.
    ├─ a4blNq1t9  Projects-pasek sticky (59px) — vd9XkMmi0 „Explore projects”
    ├─ vwdTZARvA  Projects        #work (Scroll runway RPSCNyuOK)
    │    EBDMHlsbW intro „A multidisciplinary art…” · pky5JYXw5 Intro Subtext
