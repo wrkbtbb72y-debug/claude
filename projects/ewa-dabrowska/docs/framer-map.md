@@ -617,7 +617,7 @@ Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się
   rząd 1 `YHuvYZSin` (zdj. 1, 3:2, cała szerokość) → rząd 2 `U_Na1iaxG` (zdj. 2-3, siatka 2 kol., gap 24, 4:5) →
   **gdy Gallery row 4 = Wide** `f5MrGV4Qa`: rząd 4 `twznFQDRt` (zdj. 4, 3:2) + rząd 5 `FMA37XvsJ` (zdj. 5-6, gap 24) ·
   **gdy Pair (domyślnie)** `s89qIuVXu`: rząd 4 `ro4nbX5Vy` (zdj. 4-5, siatka 2 kol., **gap 24 / P 16** od 2026-12-09, wcześniej 0) + rząd 5 `Y9LdrG6Ew` (zdj. 6-7, gap 24).
-  Rzędy z parą to siatki 2-kolumnowe, więc pojedyncze zdjęcie zostaje na pół szerokości. Phone: rzędy 2 i 5 w 1 kolumnie, para z rzędu 4 zostaje obok siebie.
+  Rzędy z parą to siatki 2-kolumnowe. **Od 2026-12-09 ostatnie pojedyncze zdjęcie idzie na całą szerokość:** każdy rząd-para ma obok wiersz „single wide” (kopia rzędu wide, 3:2, 720 px) widoczny tylko przy konkretnej liczbie zdjęć w Gallery, a para pokazuje się dopiero, gdy ma oba zdjęcia: rząd 2 `jfFzstl6M` (zdj. 2, gdy 2 zdjęcia; para `U_Na1iaxG` gdy > 2), Pair: `UtS6hKURZ` (zdj. 4, gdy 4; para `ro4nbX5Vy` gdy > 4), `hVqcPWRzF` (zdj. 6, gdy 6; para `Y9LdrG6Ew` gdy > 6), Wide: `Mw3nfyl6n` (zdj. 5, gdy 5; para `FMA37XvsJ` gdy > 5). Dziecko wiersza = Repeat offset/limit 1, fill = Image z Gallery. Phone: rzędy 2 i 5 w 1 kolumnie, para z rzędu 4 zostaje obok siebie.
 - Lenis `nxlRdNrnq` jak na `/prace`. Brak footer-bar-fixed (pasek stopki) - na razie tylko na `/prace`.
 
 **„See the work” w Locations (2026-12-09):** instancje Panel button `okJ4OzP65` (Herd → praca Stado `herd`), `lKP8do0vT` (Słoneczny Stwór),
