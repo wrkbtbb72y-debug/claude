@@ -2237,6 +2237,17 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Napis „46 px wysokości” na górze wzornika (`11243:47825`) bez zmian - do decyzji użytkownika.
   Nic do przeniesienia (praca w oryginale).
 
+- 2026-12-09 - **Figma (kopia robocza): wzornik „Pole formularza” - sekcja „Przypadki użycia (na wzór GOV.UK)”** (prośba
+  użytkownika: porównanie z GOV.UK Design System + nowe przypadki). Użytkownik wkleił wzornik do kopii na stronę „Page 9”
+  (`12082:2`, ramka `12082:4`, zestaw `12082:12`; sekcja „Stany” ukryta). Nowa sekcja `12084:14` przed „Stany”, w stylu
+  tabeli „Stany” (przypadek / opis / przykład): (1) **pytanie nad polem** - obecna etykieta Table Bold 14 vs propozycja A
+  **H4 - Nagłówki** vs B **Body 2** (do decyzji); (2) **szerokość wg liczby znaków** - szerokość = n × 9,1 px (cyfra
+  Button Thin) + 32 px: 20 → 214, 10 → 123, 5 → 78, 4 → 69, 3 → 60, 2 → 51; (3) **pytanie z podpowiedzią** - podpowiedź
+  Body 4 Thin #656766 między pytaniem a polem (odstępy 4 / 8); (4) **pole z jednostką** i (5) **prefiks / sufiks** - szary
+  blok #F6F6F6, ramka #E5E5E5, Button Thin, padding 0/12, 42 px, wspólna krawędź z polem (odstęp −1). Przykłady to
+  instancje komponentu (bez placeholderów, jak GOV.UK). Wpis w `docs/przeniesienia.md`.
+  Do decyzji: styl pytania (A/B), czy tekst pomocniczy w komponencie przenieść nad pole, czy prefiks/sufiks zrobić komponentem.
+
 ## Do zrobienia
 
 - [ ] Wzornik „Alerty i powiadomienia” (`11227:14594`, 2026-12-08): akceptacja zakresu typów i stylu. Do decyzji: kolor
