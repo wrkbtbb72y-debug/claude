@@ -39,6 +39,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Poprawka Piotra (wariant bez znikania): ciemny las tuż pod horyzontem (pas na prawie całą szerokość, zaznaczony przez Piotra)
   ma być ciemniejszym obszarem, nie jasnym - maska `content/mapy/masks/klos-farforest.png`, gęste krzyżowe kreskowanie
   po perspektywie powietrznej (`farforest` w EXTRA). Wersja ze znikaniem ku brzegom bez tej zmiany.
+- Poprawka Piotra (wariant bez znikania): wydeptane ścieżki w lewym dolnym obszarze mają być lepiej widoczne. Ścieżki
+  wpisane do presetu `klos` (ROADS: polilinie dosunięte do jasnych grzbietów na zdjęciu) - 5 wyraźnych dróg poszerzonych i 5 słabych
+  ścieżek na łące dodanych; rysowane jako jasny pas z cienkimi brzegami. Droga wzdłuż lasu była zasłonięta przez korony: maska
+  `content/mapy/masks/klos-paths.png` jako 5. argument `map-pseudo3d.py` obniża drzewa tuż pod ścieżką (baza i maski odświeżone).
 
 ### 2026-12-09 · Rycina Słonecznego Stwora v2 w stylu Herda v4 - ✅ (wstawiona do Framera)
 - Prośba Piotra: z jego zrzutu 3D (Łąki Golędzinowskie, Wisła, panorama Warszawy) rycina na tej samej zasadzie i w tym samym
