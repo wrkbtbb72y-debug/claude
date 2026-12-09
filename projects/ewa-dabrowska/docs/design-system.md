@@ -71,7 +71,7 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 | Practice Title | `oiJIGsspQ` | Instrument Serif 400 | 24 / 22 | 120% | Pozycje listy Practice |
 | Contact Email | `nwEhFmtSs` | Instrument Serif 400 | 56 / 36 / 30 | 1.15em | E-mail w stopce |
 | Heading 2 | `OlIghTzTc` | Instrument Sans 400 | 18 / 16 / 15 | 100% | „Get in touch” |
-| Heading 3 | `EIxkWzKdw` | Instrument Sans 400 | 15 | 140% | Etykiety sekcji („Explore projects”, „My Journey”) |
+| Heading 3 | `EIxkWzKdw` | Instrument Sans 400, wersaliki | 14 | 130% | Etykiety sekcji („Explore projects”, „My Journey”) |
 | Heading 4 | `ZFoPtf4uS` | Instrument Sans 400 | 14 | 140% | Małe nagłówki („Practice”) |
 | Meta | `jlhfHVuRU` | Instrument Sans 400 | 15 | 140% | Metadane |
 | Caption | `q8a80OhDX` | Instrument Sans 400 | 14 | 140% | Podpisy pod zdjęciami prac |
