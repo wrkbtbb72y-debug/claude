@@ -101,7 +101,7 @@ EXTRA = {'sloneczny2': dict(water='sloneczny2-water.png', meadow=True, look=True
     (498, 665, 547, 9, [(555, 24), (575, 26)]),
     (345, 482, 398, 6, [(405, 14), (419, 15)]),
 ]),
-    'klos': dict(water='klos-water-full.png', trees_mask='klos-trees.png', shadow_mask='klos-shadow.png', river_full=True, farforest='klos-farforest.png', look=True, sky_raw=True, focus=True),
+    'klos': dict(water='klos-water-full.png', trees_mask='klos-trees.png', shadow_mask='klos-shadow.png', river_full=True, farforest='klos-farforest.png', midforest=(150, 470, 620), look=True, sky_raw=True, focus=True),
 }.get(sys.argv[5] if len(sys.argv) > 5 else 'herd2', {})
 if 'nofocus' in sys.argv[6:]:                                       # wariant bez znikania ku brzegom (6. argument: nofocus)
     EXTRA = dict(EXTRA, focus=False)
@@ -654,6 +654,17 @@ if EXTRA.get('farforest'):                                           # ciemny la
     ink = ink * (1 - 0.8 * gap)
     ink = ink * (1 - ffk) + fft * ffk * 0.85
 
+if EXTRA.get('midforest'):                                           # las nad rzeką w środkowej części kadru (Kłos): ciemniejszy jak las
+    y0m, y1m, y2m = [v * S for v in EXTRA['midforest']]              # pod horyzontem - cieniowane strony koron i szczeliny między nimi
+    wy = np.clip((yy - y0m) / (25 * S), 0, 1) * np.clip((y2m - yy) / max(y2m - y1m, 1), 0, 1)
+    dw = ndi.distance_transform_edt(~wat)
+    near = np.clip((750 * S - dw) / (200 * S), 0, 1)                 # po obu stronach rzeki
+    fz = ndi.binary_closing(trees, iterations=3) & land & ~wat
+    tone_m = np.where(trees, np.clip((dark - 0.30) / 0.55, 0, 1), 0.95) * fz
+    tone_m = ndi.gaussian_filter(tone_m, 0.8)
+    mft = np.maximum(hatch(52, 3.6, np.clip(tone_m * 1.7 - 0.25, 0, 1.8)), hatch(-38, 4.4, np.clip(tone_m - 0.6, 0, 1) * 2.4) * 0.85)
+    km = wy * near * ndi.gaussian_filter(fz.astype(np.float32), 1.0)
+    ink = np.maximum(ink, mft * km * 0.75)
 paper = np.array([244, 244, 243]) / 255; inkc = np.array([27, 27, 27]) / 255
 ink = ink * 0.72
 if EXTRA.get('look'):                                                # jak po retuszu Piotra (Herd v4): miękkie rozjaśnienia
