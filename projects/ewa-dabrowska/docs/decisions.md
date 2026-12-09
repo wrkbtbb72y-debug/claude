@@ -19,6 +19,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Decyzja: nadpisanie warstwy Herda w wariancie Słoneczny zresetowane (dziedziczy v4 bez pinezki, 50% / 50%); pinezki przeniesione do środka swoich rycin
   (`HOYy3U6RO` → `eGJ5ubBK1`, `kcVMlwNRw` → `z992V9brE`), opacity 1 wszędzie, nadpisania w replikach wyczyszczone. Pozycja i wielkość bez zmian. Cofnięcie: historia wersji Framera.
 
+### 2026-12-09 · Słoneczny Stwór: wieżowce na rycinie ciemniejsze - ✅
+- Prośba Piotra: wieżowce na horyzoncie trochę ciemniej. Maska sylwetek nad linią horyzontu (y ≤ 121; obrysy domknięte, niebo
+  wypełnione od góry; prawe wieże po kolumnach), w niej ton -22% i kreska dodatkowo -18%. Plik `content/mapy/location-sloneczny-v2-map-mono.jpg`
+  nadpisany i wstawiony do Framera w warstwę `z992V9brE` (warianty Herd / Słoneczny / Kłos / Pełzacze miały nadpisanie fill starą grafiką -
+  podmienione we wszystkich). Cofnięcie: historia wersji Framera / git.
+
 ### 2026-12-09 · Pinezki na wszystkich mapach /prace: mniejsze i ciemniejsze - ✅
 - Prośba Piotra: pinezka na każdym obrazku, ok. 30% mniejsza i trochę ciemniejsza, na każdym obrazku w trochę innym miejscu środka kadru;
   pinezki przy podkreślonych miejscach w prawej kolumnie w tym samym kolorze.
