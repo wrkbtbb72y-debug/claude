@@ -219,7 +219,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 ## Stałe zasady projektowe (Figma)
 
-- **Ogonki liter nie mogą być przycinane (stała zasada użytkownika, 2026-12-09):** ramka z tekstem nie może mieć włączonego
+- **Ogonki liter nie mogą być przycinane (stała zasada użytkownika, 2026-12-09; zasada ogólna w głównym `CLAUDE.md`):** ramka z tekstem nie może mieć włączonego
   „Clip content”, jeśli dolne ogonki (ę, j, y, p, g) wychodzą poza nią. Dotyczy zwłaszcza komponentu „Link” (styl Button Thin,
   interlinia 15 px przy 15 px - ogonki wystają ok. 2 px poniżej ramki tekstu). Przy nowych ramkach z tekstem wyłączać przycinanie
   albo dać tekstowi interlinię ≥ 120 %; po zmianie sprawdzać screenshotem w powiększeniu.

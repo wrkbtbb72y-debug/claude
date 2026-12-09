@@ -63,9 +63,19 @@ Zakończony projekt: status „zakończony” (folder zostaje jako archiwum).
 - Nie wymyślaj faktów o klientach (dat, nagród, danych kontaktowych). Brak danych → `TODO`
   i pytanie do użytkownika.
 
+## Zasady wizualne (wspólne, Figma i Framer)
+
+- **Ogonki liter nigdy nie mogą być przycinane** (stała zasada użytkownika, 2026-12-09). Ramka z tekstem nie może mieć
+  włączonego przycinania („Clip content” w Figmie, „Overflow: hidden” we Framerze), jeśli dolne ogonki (ę, j, y, p, g, ą)
+  albo górne elementy liter (Ś, Ż, Ó) wychodzą poza jej krawędź. Ryzyko jest największe przy ciasnej interlinii (≤ 110 %,
+  np. linki i przyciski z interlinią równą wielkości tekstu). Przy każdej nowej lub zmienionej ramce z tekstem: wyłącz
+  przycinanie albo daj tekstowi miejsce (interlinia ≥ 120 % / padding). Nie wyłączaj przycinania dużych ramek
+  (makiety, kontenery treści), bo odsłoni to inne elementy - popraw wtedy samą ramkę tekstu.
+
 ## Definition of done dla zmiany na stronie
 
 - [ ] Zmiana obejrzana na screenshotach wszystkich breakpointów
+- [ ] Teksty nieprzycięte: ogonki liter widoczne w całości (screenshot w powiększeniu)
 - [ ] Brak diagnostyk/ostrzeżeń z `exec`
 - [ ] Nowe obrazy mają alt-text, nowe linki mają `href` i `linkStylePreset`
 - [ ] Mapa projektu (`framer-map.md`) zaktualizowana, jeśli zmieniła się struktura/ID
