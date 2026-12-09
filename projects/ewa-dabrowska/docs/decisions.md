@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-09 · Locations: pinezki znikają i pojawiają się razem z ryciną (naprawa błędów) - ✅
+- Zgłoszenie Piotra (nagranie): przy przejściu Herd ↔ Słoneczny Stwór pojawiała się druga pinezka, obraz „podskakiwał”, pinezka nie zachowywała się jak część obrazka.
+- Przyczyny w komponencie locations-map `zr0N96A40`: (1) w wariancie Słoneczny Stwór warstwa Herda `eGJ5ubBK1` miała stare nadpisanie - rycinę v2 **z wtopioną pinezką**
+  (`location-herd-v2-final-map.jpg`, kadr 51% / 44%), więc przy przenikaniu widać było drugą pinezkę i przesunięty kadr; (2) w wariancie Herd ramki pinezek miały szer. 28 zamiast 36;
+  (3) pinezki były osobnymi warstwami z własną opacity w każdym wariancie.
+- Decyzja: nadpisanie warstwy Herda w wariancie Słoneczny zresetowane (dziedziczy v4 bez pinezki, 50% / 50%); pinezki przeniesione do środka swoich rycin
+  (`HOYy3U6RO` → `eGJ5ubBK1`, `kcVMlwNRw` → `z992V9brE`), opacity 1 wszędzie, nadpisania w replikach wyczyszczone. Pozycja i wielkość bez zmian. Cofnięcie: historia wersji Framera.
+
 ### 2026-12-09 · Kłos: baza 3D i rycina (pogranicze, Bug) - 🟡 (rycina czeka na ocenę Piotra)
 - Prośba Piotra: obrazek do następnej sekcji (Kłos). Jego zrzut to płaska mapa satelitarna nałożona na perspektywę, nie model 3D,
   więc przed ryciną trzeba odtworzyć trójwymiarowość jak w poprzednich ujęciach z Google 3D.
