@@ -7,7 +7,8 @@
 
 ## Strona projektu `/prace/:slug` (2026-12-09)
 
-- [ ] Uzupełnić w CMS: **Portrait image** (pionowe zdjęcie; dziś wszędzie Cover przycięty do 4:5), **Gallery** (12 prac bez zdjęć - galeria się nie pokazuje; pełny układ potrzebuje 6-7 zdjęć), **Description** (pusty we wszystkich - pokazuje się Short text; 10 prac nie ma ani jednego), wybrać **Gallery row 4** (Pair / Wide).
+- [ ] Uzupełnić w CMS: **Portrait image** (pionowe zdjęcie; ma tylko Słoneczny Stwór - stwór 3, reszta pokazuje Cover przycięty do 4:5), **Gallery** (12 prac bez zdjęć - galeria się nie pokazuje; pełny układ potrzebuje 6-7 zdjęć), wybrać **Gallery row 4** (Pair / Wide).
+- [ ] **Description** - wypełnione 2026-12-09 dla 27 prac (EN, napisane przez Claude z portfolio; tego samego dnia wydłużone ok. 2× - dopisane tylko fakty z portfolio, biogramu i listy realizacji oraz ogólne zdania o materiale/praktyce) - **do akceptacji artystki**. Wszechkarmicielka ma teraz opis wystawy „Żywiciało” (Oranżeria, Orońsko 2024) - potwierdzić, że to ta praca. Wątpliwe: Sun Creature (Short text w CMS to kopia tekstu Płanetnika), All-Nourisher (locha z młodymi wywnioskowana z nazw plików; 6,5 m, Orońsko 2024; związek z „Żywiciało” niepotwierdzony), Kłos (CMS: Zawoja, Locations: łąka nad Bugiem - opis bez miejsca), mało danych: Wood carvings, Mr and Mrs Sponge, New Species, Singers from Cered. Pusta pozycja `aWQUVd5p6` bez opisu.
 - [ ] Sprawdzić w Preview: sticky zdjęcia, odsłanianie stopki, alt-teksty zdjęć z galerii (pochodzą z CMS).
 - [ ] SEO strony: tytuł / opis z pól CMS (Settings strony) - KLIKA #16 dla podstron.
 - [x] ~~Podpiąć „See the work” w panelach Locations~~ (2026-12-09).
@@ -137,7 +138,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
       (2026-11-20, framer-map.md). Do zrobienia: podpiąć `href` linków, gdy powstaną podstrony; URL-e
       Instagram / Facebook (od artystki); link przycisku Contact (`eVB1wQuPY`) — czeka na podstronę Contact; sprawdzić w podglądzie zachowanie przy przewijaniu z otwartym menu.
       Performance nie ma w menu (2026-11-20) — gdy powstanie podstrona, zdecydować, skąd będzie dostępna.
-- [ ] **Opisy prac po angielsku** — pole *Description* w CMS „Works” jest puste; źródło: `content/sources/portfolio-2026-09.md`.
+- [x] **Opisy prac po angielsku** — Description wypełnione 2026-12-09 (do akceptacji artystki, zob. sekcja „Strona projektu”).
 - [x] **Okładki w CMS** — wszystkie 28 prac ma okładkę z alt-tekstem (2026-11-28; Liście i Płanetnik po obróceniu zdjęć).
       Okładki z `zdjecia_pogrupowane` są małe (ok. 550-1070 px, Micro voyagers 711×400) - przy lepszych plikach podmienić.
       Sposób: folder na Dysku udostępniony przez link, Framer pobiera zdjęcie sam przez `tree.assetReference(...)`

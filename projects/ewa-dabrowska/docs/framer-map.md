@@ -24,7 +24,7 @@ Na „Robocze” są też ramki z próbkami fontów do logo (2026-11-20): **Logo
 Design page: **Fonty — propozycje zamienników** `IC_Z5ffzI` — próbki darmowych fontów (2026-11-15).
 
 Layout Templates: **Strona ze stopką** `S7IqzysRp` (2026-11-30, na razie tylko `/prace`) - breakpoint Desktop `s0jbmt45R`
-(tło Paper, stack pionowy, overflow clip). Kolejność: **navi-top (szablon)** `ivAe2vpXt` (od 2026-12-06; instancja navi-top, absolute top/left/right 0, z-index 10, te same ustawienia co dawny pasek strony `Cxpmcf8o_`: Night / Night / Paper, padding 18 56, appear In View) → Footer Bar `fHNtYtFs6` (fixed, z-index 9, pointer events none;
+(tło Paper, stack pionowy, overflow clip). Kolejność: **navi-top (szablon)** `ivAe2vpXt` (od 2026-12-06; instancja navi-top, absolute top/left/right 0, z-index 10, te same ustawienia co dawny pasek strony `Cxpmcf8o_`: Night / Night / Paper, padding 18 56; **od 2026-12-09 bez appear** - wysuwa się tylko na Home) → Footer Bar `fHNtYtFs6` (fixed, z-index 9, pointer events none;
 Scroll Target: `footer-bar-hide` → Desktop Hidden, `footer-revealed` → Desktop Visible) → znacznik **footer-bar-hide**
 `ZtGPXlvOI` (1 px) → treść strony (Placeholder `jZ_XwmrH4`) → znacznik **footer-revealed** `l75qHsNQe` (1 px, Paper,
 z-index 5) → **Footer** `QSxr6FIow` = kopia stopki z Home (sticky dół, 100vh, min 670 px, z-index 4).
@@ -47,7 +47,7 @@ Featured on Home `tG4628spA` · **Show on Works** `c4VVHNZrN` (Toggle, domyślni
 Cover image `DxHd9Q0PN` · Gallery `NYI0ZAt_H` · Description `NM5SrvrVs` (puste) · Materials `iGwXHAKjU` ·
 Dimensions `SSPzrvI4E` · Context `c28BHMS4b` · Collaborators `ZUuWu0sXo` · Location `CkNmLthkp` ·
 Country `GYOtKiSnZ` · Can visit `bP3XnnkGZ` (puste) · Google Maps `rzQH2k1i0` · Video `Dy1n8eRUL` ·
-Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · **Strona projektu (2026-12-09):** Portrait image `ikLx1sS0n` (pionowe zdjęcie sticky; puste = Cover image przycięty do 4:5) · Gallery row 4 `hZlGt0IVA` (enum: Pair (no gap) `RyvnqRM5M` - domyślnie / Wide `Xa3lCc0ug`). · **Strona 404 (2026-12-01):** Title (EN) `zjoWU01jl` · Short text `KKaauZv8E` · Previous work `qxkq52G0f` / Next work `qXdUyc1fB` (referencje, kolejność rysunków, w kółko) · 404 no. `QxpxN6Wd9` · Key `GDF5fMUOd` (string = slug; do filtrów i Set Variable). · Works column `a4BoxkOG2` (enum 1-4 - kolumna na `/works`, Desktop Large) · Works offset `LJMNedZO8` (enum Top / Nudge / Middle / Bottom - przesunięcie zdjęcia w dół na `/works`, Desktop Large) · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`) · Column `CUp2nDYZa` (Left / Right - kolumna na `/works-2`).
+Photo credit `NoEk5UhCp` · Photos source (Drive) `ICFIO1h2q`. · **Strona projektu (2026-12-09):** Portrait image `ikLx1sS0n` (pionowe zdjęcie sticky; puste = Cover image przycięty do 4:5) · Gallery row 4 `hZlGt0IVA` (enum: Pair `RyvnqRM5M` (nazwa opcji w CMS nadal „no gap”, ale od 2026-12-09 para ma gap) - domyślnie / Wide `Xa3lCc0ug`). · **Strona 404 (2026-12-01):** Title (EN) `zjoWU01jl` · Short text `KKaauZv8E` · Previous work `qxkq52G0f` / Next work `qXdUyc1fB` (referencje, kolejność rysunków, w kółko) · 404 no. `QxpxN6Wd9` · Key `GDF5fMUOd` (string = slug; do filtrów i Set Variable). · Works column `a4BoxkOG2` (enum 1-4 - kolumna na `/works`, Desktop Large) · Works offset `LJMNedZO8` (enum Top / Nudge / Middle / Bottom - przesunięcie zdjęcia w dół na `/works`, Desktop Large) · Grid size `TGoD3Ahi_` (enum Large / Medium / Small - rozmiar zdjęcia na `/works-2`) · Column `CUp2nDYZa` (Left / Right - kolumna na `/works-2`).
 
 **Exhibitions** `T6szg68Z3` — 18 wystaw. Pola: Title `rqF5Iwx_r` · Slug `eiaa4zvBL` · Year (number)
 `VzrrcKmZt` · Venue `N7AuqP9nD` · City `p75Rs9FWW` · Country `qQ9KgIhrq` · Type `VtyAOyIX1` (Solo,
@@ -83,9 +83,9 @@ zmiennej View = „gallery” bez zmian). Na DL tekst „List” `BvaIEMU6H` mia
 **Widok List (2026-12-06, działa):** zmienna strony **View** `gZoeqLUl3` (string, start „gallery”, parametr adresu `view` - więc
 `/prace?view=list` otwiera od razu listę). Klik w **gallery-tab** `dF3USK9XW` / **list-tab** `ykRHnUXyJ` (nowa ramka wokół „List”
 `BvaIEMU6H`, z własną kreską **active-underline** `I9C2xjhTd`) = akcja Set Variable (View = gallery / list). Kreski i widoki mają
-`visible` z warunku View = list (galeria: zaprzeczenie). **works-columns (parallax)** `AxDnxynVv` (+ replika DL) widoczne w Gallery;
+`visible` z warunku View = list (galeria: zaprzeczenie). **works-columns (parallax)** `AxDnxynVv` (+ replika DL) widoczne w Gallery (Appear On Mount: od 2026-12-09 opacity 0 → 1, y 60 px, **1,6 s, ease [0.16, 1, 0.3, 1]** na wszystkich breakpointach - było 24 px / 0,8 s; works-list od 2026-12-09 tak samo: y 60, 1,6 s, ta sama krzywa, na wszystkich breakpointach (na DL wcześniej bez animacji). Krzywa [0.45, 0, 0.15, 1] testowana i odrzucona przez Piotra);
 **works-list** `s3ZAx8Q9h` (lista CMS Works, htmlTag ul, filtr Show on Works = On, kolejność ręczna jak w CMS, padding dolny 240,
-ten sam Appear co kolumny) widoczna w List. Wiersz **work-row** `K3gjPpJap` (poziomy, gap 24, padding 20/0/48/0; kreska górna = warstwa **top-line** `uJiwaRaKP`: absolute, góra/lewo/prawo 0, wys. 1 px, Line,
+ten sam Appear co kolumny: y 60, 1,6 s) widoczna w List. Wiersz **work-row** `K3gjPpJap` (poziomy, gap 24, padding 20/0/48/0; kreska górna = warstwa **top-line** `uJiwaRaKP`: absolute, góra/lewo/prawo 0, wys. 1 px, Line,
 widoczna gdy **Item Index > 1** - Framer numeruje od 1, więc pierwszy wiersz jest bez kreski, 2026-12-06)
 = thumb `N37sQ8Fvw` (212 × 141, Cover image) + info `PIGuaeYhs` [Title `wy4Oxw7w9` (preset Works List Title, h3) + meta `k5Yrv0UdL`:
 Location `Iadhed_SN` · `JcFWBkwJr` · Year `jycpjfhru` (Caption, ukryte gdy puste)] + side `FQonh0puf` [Category `pv_NEIquR`
@@ -131,6 +131,9 @@ nad stopką). Content `kDTP4qNSL` = intro + `US1iUm93C` (galeria/lista). Gdzie n
 czytaj „w main”. ⚠ Na Desktop Large nowa ramka trafiła na koniec breakpointu - przesunięta `tree.move` repliki na górę.
 works-main → Content `kDTP4qNSL` → **intro** `Ygbxur3Y3` (etykieta „Projects” `Vebjbm86F`, preset „tytuły stron małe”; zdanie
 `mW2GzglC8` „My projects reflect…”, preset Body, **h1**; na obu breakpointach tak samo od 2026-11-29) →
+  w intro też **back link** `h4LRU1kd_` (2026-12-09; absolute top 104 / left 0, pod paskiem nawigacji, stack poziomy, padding 4/0/10/34:
+  ręcznie rysowana strzałka SVG `O04a6y0ht` 52×14, absolute left 0 / top 13 - ogonek pod „Ba”, grot w lewo + tekst „Back” `snq03w9Kq` preset links `sAkSZeyYk`; link do Home `OQp6lSols`,
+  hover opacity 0,6, aria-label „Back to home page”) →
 **featured-tiles** `SjTZdp40g` (2 kafelki w rzędzie, gap 70 px / Desktop Large 20 px - jak kolumny siatki):
   - `T5hvTE5Mc` **tile-latest** = lista CMS Works z filtrem Show on Works = On i limitem **1** (pierwsza praca wg ręcznej kolejności = najnowsza):
     zdjęcie `JI9BzWCwY` (Cover image, proporcje 3:2) + „Latest project” (Caption) + tytuł (Practice Title, Night, h2);
@@ -600,14 +603,17 @@ Tablet `sZnlski7S`, Phone `wMODcGpod`. Linki do strony: kafelki `work` w 4 kolum
 Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się odsłania; padding 0/60, T 32, P 20, clip) → **Content**
 `Tw5HsUPnx` (maxWidth 1520) →
 - **hero** `hFsFyiCrl` (`<header>`, 70vh / T 60vh / P 55vh, padding górny 80 / P 60, wyśrodkowany, bez eyebrow jak intro `/prace`):
+  - **back link** `uK7dwZtzi` (2026-12-09, kopia przycisku z /prace: absolute top 104 / left 0, strzałka `o4BdctAOa`, tekst „Back” `PqucQ8s0o`;
+    link do **/prace** `qW27uWrNS`, aria-label „Back to projects”)
+  **Wejście napisów (2026-12-09, wersja 2):** tytuł `FIslEIve2` (preset **Project Title** `o7_U9tmEL` 88 / T 68 / P 44 px, h1; 2026-12-09 - przejściowo był Heading 1 Wide 132, wcześniej Body 48) w ramce **title mask (reveal)** `xcbMPC_Bs` (100%, maks. 1200, padding 16/0/16/0, overflow clip), materiał `ePoX3o1JS` w **materials mask (reveal)** `bZNGorhAg` (padding 4/0/4/0, clip, widoczna gdy Materials ustawione). Oba teksty: Appear On Mount, wysuwają się z dołu spod krawędzi maski (y 320 / 40 px → 0, 1 s / 0,9 s, ease [0.22,1,0.36,1], opóźnienie 0,2 / 0,4 s). Padding masek chroni ogonki liter. Gap hero 4 px (bo padding masek). Efekt liter usunięty.
   tytuł `FIslEIve2` = **Title (EN)** (preset Body, h1, Night) + materiał `ePoX3o1JS` = Materials (preset „tytuły stron małe”, Muted, ukryty gdy pusty).
 - **details** `ZKMl3KJ_P` (`<section>`, poziomo, 2 × 1fr, gap 24, wyrównanie do góry; P: pionowo, gap 40):
   - **media column** `k6NEuoSOd` (wys. 100% wiersza) → **media (sticky)** `eTf5VOODb` (sticky top 100 px; P: relative) →
-    `ZV6Xuofby` Portrait image (widoczny gdy ustawiony) / `KrpWyhxhS` Cover image (gdy Portrait pusty); proporcje 4:5, maxHeight 80vh.
+    `ZV6Xuofby` Portrait image (widoczny gdy ustawiony; od 2026-12-09 wysokość Fit Image - całe zdjęcie w jego proporcjach, bez przycinania, bez maxHeight) / `KrpWyhxhS` Cover image (gdy Portrait pusty; proporcje 4:5, maxHeight 80vh).
     Sticky: zdjęcie stoi, prawa kolumna jedzie; gdy dojedzie do końca, obie kolumny idą w górę razem.
-  - **info** `NArklHyna` (gap 56 / T i P 40): description `JiYY5yzR6` [Description rich text `lfKNjrYVf` (gdy ustawiony) albo Short text
-    `gTdLWIFuZ` w `x8_HTIqAC` (gdy Description pusty)] → **facts** `ko5TZZG55` (gap 24; każdy fakt: etykieta Footer Label Muted + wartość
-    Location Description Night, ukryty gdy pole puste): Original title `xxOjQLt_X`, Year `iSGGzYiKS`, Location + Country `eFmjG5XFj`,
+  - **info** `NArklHyna` (1fr, bez paddingu - kolumny równe) → **info content** `Znra4WYkQ` (100%, gap 56 / T i P 40; padding lewy 140 / T 100 / P 0 - odsuwa tekst, nie poszerza kolumny): description `JiYY5yzR6` [Description rich text `lfKNjrYVf` (gdy ustawiony) albo Short text
+    `gTdLWIFuZ` w `x8_HTIqAC` (gdy Description pusty)] → **facts** `ko5TZZG55` (gap 32, w fakcie 4; od 2026-12-09 etykieta **Project Label** `MR1vctVxN` Muted + wartość
+    **Project Body** `w_4rPdT3N` Night; opis i Short text też Project Body, ukryty gdy pole puste): Original title `xxOjQLt_X`, Year `iSGGzYiKS`, Location + Country `eFmjG5XFj`,
     Materials `bzXsEXTiN`, Dimensions `g28_wzyJN`, Context `sqjGaUiTn`, Collaborators `Ht3qmqNaz` → **links** `p9AXlNHaS` (Panel button
     Secondary: „Open in Maps” `iWquOIvCo` = Google Maps, „Watch the video” `kioMK27ik` = Video; ukryte gdy puste) → **credits** `bkdpHVnWs`
     („Photography” + Photo credit, Caption).
@@ -615,8 +621,8 @@ Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się
   Repeat po polu Gallery z offset/limit (fill = pole Image `MWuM94tbI`), każdy rząd ukryty, gdy zdjęć za mało:
   rząd 1 `YHuvYZSin` (zdj. 1, 3:2, cała szerokość) → rząd 2 `U_Na1iaxG` (zdj. 2-3, siatka 2 kol., gap 24, 4:5) →
   **gdy Gallery row 4 = Wide** `f5MrGV4Qa`: rząd 4 `twznFQDRt` (zdj. 4, 3:2) + rząd 5 `FMA37XvsJ` (zdj. 5-6, gap 24) ·
-  **gdy Pair (domyślnie)** `s89qIuVXu`: rząd 4 `ro4nbX5Vy` (zdj. 4-5, siatka 2 kol., **gap 0**) + rząd 5 `Y9LdrG6Ew` (zdj. 6-7, gap 24).
-  Rzędy z parą to siatki 2-kolumnowe, więc pojedyncze zdjęcie zostaje na pół szerokości. Phone: rzędy 2 i 5 w 1 kolumnie, para bez gapu zostaje obok siebie.
+  **gdy Pair (domyślnie)** `s89qIuVXu`: rząd 4 `ro4nbX5Vy` (zdj. 4-5, siatka 2 kol., **gap 24 / P 16** od 2026-12-09, wcześniej 0) + rząd 5 `Y9LdrG6Ew` (zdj. 6-7, gap 24).
+  Rzędy z parą to siatki 2-kolumnowe. **Od 2026-12-09 ostatnie pojedyncze zdjęcie idzie na całą szerokość:** każdy rząd-para ma obok wiersz „single wide” (kopia rzędu wide, 3:2, 720 px) widoczny tylko przy konkretnej liczbie zdjęć w Gallery, a para pokazuje się dopiero, gdy ma oba zdjęcia: rząd 2 `jfFzstl6M` (zdj. 2, gdy 2 zdjęcia; para `U_Na1iaxG` gdy > 2), Pair: `UtS6hKURZ` (zdj. 4, gdy 4; para `ro4nbX5Vy` gdy > 4), `hVqcPWRzF` (zdj. 6, gdy 6; para `Y9LdrG6Ew` gdy > 6), Wide: `Mw3nfyl6n` (zdj. 5, gdy 5; para `FMA37XvsJ` gdy > 5). Dziecko wiersza = Repeat offset/limit 1, fill = Image z Gallery. **Kadrowanie pojedynczego zdjęcia:** w elemencie Gallery w CMS można ustawić `positionX` / `positionY` (np. `tree.patch(item, {"$control__NYI0ZAt_H.2": {...zdjęcie, positionX: "29%"}})`) - Słoneczny Stwór, zdjęcie 3 (`sloneczny-stwor-6.jpg`) ma 29% / 50%, żeby stwór stał na środku kadru 4:5 (2026-12-09). Phone: rzędy 2 i 5 w 1 kolumnie, para z rzędu 4 zostaje obok siebie.
 - Lenis `nxlRdNrnq` jak na `/prace`. Brak footer-bar-fixed (pasek stopki) - na razie tylko na `/prace`.
 
 **„See the work” w Locations (2026-12-09):** instancje Panel button `okJ4OzP65` (Herd → praca Stado `herd`), `lKP8do0vT` (Słoneczny Stwór),
@@ -800,7 +806,9 @@ jKwXMbO36  Desktop Large Primary (fill #000, stack vertical)
    │    „& Sculpture” `CgUxjs80d`, podtytuł `L_PzTDChT`) + `cijhcPGBz` photo wrapper → `an78vYS_x` wycięta rzeźba;
    │    `X8NHQKNpW` scroll-arrow, `FxENfZO11` socials. Opis wyżej dotyczy starszej wersji Hero.
    │    scroll-arrow (od 2026-12-09): ramka i ikona `fYi_YuEj7` biel 50% (`rgba(255,255,255,0.5)`, nadpisane też w
-   │    replikach T/P); ikona ma Loop: y 5 px, mirror, 1,1 s, ease [0.45,0,0.55,1], przerwa 0,3 s, pauza poza ekranem.
+   │    replikach T/P); ikona ma Loop wg karolinahess.com (od 2026-12-09): y 6 px, mirror, 0,4 s, ease [0.42,0,0.58,1],
+   │    przerwa 0,6 s na obu końcach (cykl ok. 2 s), pauza poza ekranem.
+   │    Ikony socials w hero (`yHGi8N2BH` Facebook, `VbGICyBgM` Instagram) też biel 50% od 2026-12-09, jak strzałka.
    ├─ a4blNq1t9  Projects-pasek sticky (59px) — vd9XkMmi0 „Explore projects”
    ├─ vwdTZARvA  Projects        #work (Scroll runway RPSCNyuOK)
    │    EBDMHlsbW intro „A multidisciplinary art…” · pky5JYXw5 Intro Subtext
