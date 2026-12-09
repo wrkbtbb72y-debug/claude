@@ -70,6 +70,7 @@ pozycja dostaje `[x]`.
       „2024-05-12”, „12,50”, „2024”, „125”, „12” (dopisane 2026-12-09);
       podpisy wariantów w „Prefiksy i sufiksy” w stylu Body 4 Thin (prośba użytkownika);
       kolumna opisów („Kiedy używać i jak wygląda”) usunięta - zostały kolumny Przypadek i Przykład (prośba użytkownika);
+      przykłady w wierszach obok siebie (szerokości: 6 pól w rzędzie, odstęp 32; prefiksy: 2 przykłady, odstęp 64);
       pytanie z podpowiedzią; pole z jednostką „cm”; prefiks „+48” oraz prefiks + sufiks „co … dni”).
       Kopia: strona „Page 9” (`12082:2`), ramka „Pole formularza - wzornik” `12082:4`, sekcja „Przypadki użycia” `12084:14`
       (między „Komponent” a ukrytą sekcją „Stany”). Oryginał: strona „7. Moje konto”, ramka `11243:47824` - wkleić sekcję
