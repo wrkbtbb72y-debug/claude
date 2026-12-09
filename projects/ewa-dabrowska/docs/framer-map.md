@@ -821,7 +821,7 @@ jKwXMbO36  Desktop Large Primary (fill #000, stack vertical)
         ├─ vJjOZlmbG About  #about — jOjY0LRDG „My Journey”, WofT2fgDc cytat,
         │     Practice: jmcxRpJ7U / xcfzwDUar / tGNhInyzO / Mi6naZeIe,
         │     DJOzTCWGP „Read more” + Dn5XeEUW7 Read More Underline
-        └─ stopka NMyUr1YCD (wariant B od 2026-12-03, patrz niżej): XX1mW0A7e „Get in touch”, mTqFRSUk0 e-mail,
+        └─ stopka NMyUr1YCD (wariant B od 2026-12-03, patrz niżej): XX1mW0A7e „Get in touch” (preset Footer Get in touch `eXP5KgFQR`, podkreślenie 80 px; w Navi-Footer `C1piT0kqO`), mTqFRSUk0 e-mail,
               top 1 SETKFSe4j → info-center IN6VeH1YT (info p8i5Uf8Wf) + footer-language [B] jwwXMPYLT,
               footer-bottom [B] GNJ6uSyjs (Instagram · Back to top ogFx1u2l8 href `/#page-top`, smooth scroll · Facebook; Site credits · ©),
               footer-bottom [A klasyczna] mmWFoUaUR (ukryta: kolumny Menu / Contact / Legal, xCRqk8oKn Back to top → `/#page-top`)
