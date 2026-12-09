@@ -1973,3 +1973,5 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **2026-12-09 - Przycisk „Back” na stronach projektów** (prośba Piotra): ten sam co na /prace (ręczna strzałka + „Back”, top 104 px pod paskiem nawigacji), ale prowadzi do listy projektów /prace.
 - **2026-12-09 - Krótszy ogonek strzałki „Back”** (prośba Piotra): SVG 52 → 44 px szerokości, ogonek wchodzi pod napis ok. 9 px zamiast 17. Na /prace i na stronach projektów.
 - **2026-12-09 - „Back”: napis równo z kolumną, font 15** (prośba Piotra): lewa krawędź napisu = lewa krawędź kolumny, strzałka wystaje w lewo w margines strony (left −34; na T −28 i P −16 z mniejszą strzałką, bo margines strony ma tam 32 / 20 px). Nowy preset Back link 15 px (links bez zmian - używa go Back to top). Na /prace przycisk przeniesiony z intro do Content, bo intro przycina zawartość. Na DL usunięte przesunięcie strzałki left 14.
+- **2026-12-09 - Strzałka „Back” trochę w prawo** (prośba Piotra): strzałka przesunięta o 6 px (T 5, P 4), napis bez zmian. Na /prace i stronach projektów.
+
