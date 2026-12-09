@@ -53,6 +53,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Piotr: poprzedni wariant (jaśniejszy skraj pasma nad wzgórzem) lepszy -> `ff_behind` wycofane, wraca `ff_basefade=90`; skała
   na szczycie zostaje. Więcej miejscowych przyciemnień na wzgórzu z przodu: `depthforest` mocniejszy (k 1,25, ciemne korony
   od niższego progu `tone0=0.18`, szersze szczeliny `close=6`).
+- Piotr: trochę za mocne -> złagodzone (k 1,05, `tone0=0.24`, `close=5`).
 
 ### 2026-12-09 · Kłos: baza 3D i rycina (pogranicze, Bug) - ✅ (wariant bez znikania wstawiony do Framera)
 - Prośba Piotra: obrazek do następnej sekcji (Kłos). Jego zrzut to płaska mapa satelitarna nałożona na perspektywę, nie model 3D,

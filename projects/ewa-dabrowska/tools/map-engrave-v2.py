@@ -112,7 +112,7 @@ EXTRA = {'sloneczny2': dict(water='sloneczny2-water.png', meadow=True, look=True
     # pasmo gór w tle jako las z koron (jak daleki las Kłosa, ale ciemniejszy i z rzeźbą zboczy); wzgórze pod linią Piotra jaśniejsze
     'pelzacze': dict(sky_mask='pelzacze-sky.png', trees_mask='pelzacze-trees.png', shadow_mask='pelzacze-shadow.png', farforest='pelzacze-mount.png',
                      ff_gap=0, ff_rad=(9.0, 9.0), ff_tmin=0.30, ff_ink=0.85, ff_relief=2.5, ff_basefade=90, bare='pelzacze-bare.png', rock='pelzacze-rock.png',
-                     depthforest=dict(mask='pelzacze-mount.png', span=650, gamma=1.15, k=1.25, field=0.45, tone0=0.18, close=6), look=True, sky_raw=True, focus=True),
+                     depthforest=dict(mask='pelzacze-mount.png', span=650, gamma=1.15, k=1.05, field=0.45, tone0=0.24, close=5), look=True, sky_raw=True, focus=True),
     'klos': dict(water='klos-water-full.png', trees_mask='klos-trees.png', shadow_mask='klos-shadow.png', river_full=True, farforest='klos-farforest.png', midforest=(150, 470, 620), look=True, sky_raw=True, focus=True),
 }.get(sys.argv[5] if len(sys.argv) > 5 else 'herd2', {})
 if 'nofocus' in sys.argv[6:]:                                       # wariant bez znikania ku brzegom (6. argument: nofocus)
