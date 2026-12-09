@@ -19,6 +19,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Decyzja: nadpisanie warstwy Herda w wariancie Słoneczny zresetowane (dziedziczy v4 bez pinezki, 50% / 50%); pinezki przeniesione do środka swoich rycin
   (`HOYy3U6RO` → `eGJ5ubBK1`, `kcVMlwNRw` → `z992V9brE`), opacity 1 wszędzie, nadpisania w replikach wyczyszczone. Pozycja i wielkość bez zmian. Cofnięcie: historia wersji Framera.
 
+### 2026-12-09 · Pinezki na wszystkich mapach /prace: mniejsze i ciemniejsze - ✅
+- Prośba Piotra: pinezka na każdym obrazku, ok. 30% mniejsza i trochę ciemniejsza, na każdym obrazku w trochę innym miejscu środka kadru;
+  pinezki przy podkreślonych miejscach w prawej kolumnie w tym samym kolorze.
+- Decyzja: ramki pinezek 36 × 49 -> 25 × 34, kolor #6A2210 -> #4F190C. Herd 50% / 51,5% (prawdziwe miejsce), Słoneczny 53% / 48,5%,
+  nowe: Kłos `ihdOIUCxC` 46% / 53%, Pełzacze `W2rgbbXDI` 54% / 55% (duplikaty pinezki Herda w swoich rycinach, scale ze zmiennej Pin scale).
+  Miejsca Słonecznego, Kłosa i Pełzaczy umowne - do potwierdzenia. Pinezki w wierszach tytułów (4 SVG, wszystkie breakpointy) w kolorze #4F190C.
+  Zmiana w głównej wersji (plan bez branchy), cofnięcie: historia wersji Framera.
+
 ### 2026-12-09 · Pełzacze (?): zrzut z Google Earth oczyszczony - 🟡 (czeka na dalsze kroki)
 - Prośba Piotra: z jego zrzutu (góry, hala z drogą, Google Earth) usunąć wszystkie napisy i znaczniki mapy: kompas i suwaki,
   zegar „1985”, „Image © 2026 Airbus / Landsat / Copernicus”, logo Google Earth, data i wysokość punktu widzenia, ramka okna.
@@ -60,6 +68,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   nakładka na jego plik `tools/map-mount-shade.py` (siła 0,40): nieregularne plamy cienia tylko w masce pasma (bez odsłoniętego
   zbocza), układ z ciemniejszych miejsc zdjęcia + szum, ciemnieje głównie kreska (faktura koron zostaje). Oryginał Piotra
   zachowany: `content/mapy/masks/pelzacze-final-piotr.jpg`; wynik nadpisał `location-pelzacze-v2-map-mono-no-fade.jpg`.
+- Piotr: plamy po lewej za przypadkowe, mają podkreślać układ wzgórz -> skrypt przepisany bez losowego szumu: cienie z dużych form
+  terenu ze zdjęcia (jasność w skali stoków 20 px minus tło 110 px, liczona tylko w paśmie), ciemniej w żlebach i pod grzbietami
+  (siła 0,42), grzbiety lekko rozjaśnione (0,12).
 
 ### 2026-12-09 · Kłos: baza 3D i rycina (pogranicze, Bug) - ✅ (wariant bez znikania wstawiony do Framera)
 - Prośba Piotra: obrazek do następnej sekcji (Kłos). Jego zrzut to płaska mapa satelitarna nałożona na perspektywę, nie model 3D,
