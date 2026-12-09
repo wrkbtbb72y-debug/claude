@@ -66,9 +66,9 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 | Project Label | `MR1vctVxN` | ABC Diatype 400, wersaliki, 0,08em (kopia Footer Label) | 14 | 18px | Etykiety faktów (Original title, Year…) na stronie projektu (2026-12-09) |
 | Back link | `WPEuto5sz` | ABC Diatype 400 (kopia links) | 15 na wszystkich breakpointach | 145% | Przyciski „Back” na /prace i stronach projektów (2026-12-09) |
 | Location Place Link | `WzheUA53C` | ABC Diatype 400 + podkreślenie 1 px, odstęp 4 px | 18 | 140% | Miejsce w wierszu tytułu paneli Locations na `/prace` (Night; 2026-12-08, wg makiety Figma) |
-| Intro Quote | `DNPvqvyeg` | ABC Arizona Mix Condensed 300 | 34 / 30 / 24 | 120% | Intro, cytat w About |
-| Intro Quote 2 | `mVilCLhVZ` | ABC Arizona Mix Condensed 300 | 24 (≥ 1440) / 30 (810-1439) / 24 | 120% / 140% / 120% | Tytuły prac w panelach Locations na `/prace` (preset Piotra, 2026-12) |
-| Practice Title | `oiJIGsspQ` | ABC Arizona Mix Condensed 300 | 24 / 22 | 120% | Pozycje listy Practice |
+| Intro Quote | `DNPvqvyeg` | Instrument Serif 400 | 34 / 30 / 24 | 120% | Intro, cytat w About |
+| Intro Quote 2 | `mVilCLhVZ` | Instrument Serif 400 | 24 (≥ 1440) / 30 (810-1439) / 24 | 120% / 140% / 120% | Tytuły prac w panelach Locations na `/prace` (preset Piotra, 2026-12) |
+| Practice Title | `oiJIGsspQ` | Instrument Serif 400 | 24 / 22 | 120% | Pozycje listy Practice |
 | Contact Email | `nwEhFmtSs` | Instrument Serif 400 | 56 / 36 / 30 | 1.15em | E-mail w stopce |
 | Heading 2 | `OlIghTzTc` | ABC Diatype 400 | 18 / 16 / 15 | 100% | „Get in touch” |
 | Heading 3 | `EIxkWzKdw` | ABC Diatype 400 | 15 | 140% | Etykiety sekcji („Explore projects”, „My Journey”) |
@@ -100,8 +100,8 @@ duże zdanie po lewej na 404, 2026-12-02). Próg telefonu w tych stylach: 810 px
 
 Link style: `Contact Email Link` (`JrZOvXHMr`).
 
-**Fonty w użyciu:** Instrument Serif (Google, OK), ABC Diatype **Trial**,
-ABC Arizona Mix Condensed **Unlicensed Trial**, Syne, Inter.
+**Fonty w użyciu:** Instrument Serif (Google, OK), ABC Diatype **Trial**, Syne, Inter.
+ABC Arizona Mix Condensed usunięty 2026-12-09 (zastąpiony Instrument Serif; zostaje tylko na tablicy „Fonty - propozycje zamienników”).
 ⚠ Wersje Trial nie są licencjonowane do produkcji — zob. backlog P0.
 
 ## Komponenty
