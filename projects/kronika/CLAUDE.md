@@ -2267,6 +2267,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   alertów `11227:14594`, pod „stara kronika”). Wzornik = kopia robocza: ikona błędu w polu (warianty Błąd zestawu `10365:1726`),
   sekcja „Przypadki użycia” `11261:14662` przed ukrytą „Stany” (osobna ramka `11261:14657` usunięta), opis Błędu w „Stany”.
   71 instancji zestawu nadal podpiętych (27 we wzorniku, 36 rejestracja, 8 logowanie).
+- 2026-12-09 - **Kopia robocza: wzornik „Pole formularza” `12082:4` usunięty** (prośba użytkownika - przeniesiony do
+  oryginału). Strona „Page 9” (`12082:2`) w kopii jest teraz pusta. Instancji tego zestawu poza wzornikiem w kopii nie było.
 
 ## Do zrobienia
 
