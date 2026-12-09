@@ -91,6 +91,8 @@ EXTRA = {'sloneczny2': dict(water='sloneczny2-water.png', meadow=True, look=True
 ]),
     'klos': dict(water='klos-water-full.png', trees_mask='klos-trees.png', shadow_mask='klos-shadow.png', river_full=True, look=True, sky_raw=True, focus=True),
 }.get(sys.argv[5] if len(sys.argv) > 5 else 'herd2', {})
+if 'nofocus' in sys.argv[6:]:                                       # wariant bez znikania ku brzegom (6. argument: nofocus)
+    EXTRA = dict(EXTRA, focus=False)
 PYL = EXTRA.get('pylons', [])
 
 src = np.asarray(Image.open(sys.argv[1]).convert('RGB')).astype(np.float32)

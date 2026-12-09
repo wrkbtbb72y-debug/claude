@@ -34,6 +34,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   to nie dachy); wygląd jak Słoneczny Stwór (retusz Piotra, znikanie ku brzegom); rzeka jasna z ciągłym brzegiem na całej długości,
   poza znikaniem (`river_full`), bez obrysu wzdłuż krawędzi kadru. Plik `content/mapy/location-klos-v2-map-mono.jpg` (2000 × 1296),
   jeszcze nie we Framerze.
+- Na prośbę Piotra wariant bez znikania ku brzegom: `content/mapy/location-klos-v2-map-mono-no-fade.jpg`
+  (6. argument skryptu `nofocus`). Do wyboru przez Piotra, który idzie do Framera.
 
 ### 2026-12-09 · Rycina Słonecznego Stwora v2 w stylu Herda v4 - ✅ (wstawiona do Framera)
 - Prośba Piotra: z jego zrzutu 3D (Łąki Golędzinowskie, Wisła, panorama Warszawy) rycina na tej samej zasadzie i w tym samym
