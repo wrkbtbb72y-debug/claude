@@ -83,7 +83,7 @@ zmiennej View = „gallery” bez zmian). Na DL tekst „List” `BvaIEMU6H` mia
 **Widok List (2026-12-06, działa):** zmienna strony **View** `gZoeqLUl3` (string, start „gallery”, parametr adresu `view` - więc
 `/prace?view=list` otwiera od razu listę). Klik w **gallery-tab** `dF3USK9XW` / **list-tab** `ykRHnUXyJ` (nowa ramka wokół „List”
 `BvaIEMU6H`, z własną kreską **active-underline** `I9C2xjhTd`) = akcja Set Variable (View = gallery / list). Kreski i widoki mają
-`visible` z warunku View = list (galeria: zaprzeczenie). **works-columns (parallax)** `AxDnxynVv` (+ replika DL) widoczne w Gallery (Appear On Mount: od 2026-12-09 y 60 px, 1,6 s na wszystkich breakpointach - było 24 px / 0,8 s, DL 1,4 s);
+`visible` z warunku View = list (galeria: zaprzeczenie). **works-columns (parallax)** `AxDnxynVv` (+ replika DL) widoczne w Gallery (Appear On Mount: od 2026-12-09 opacity 0 → 1, y 60 px, **1,4 s, ease [0.45, 0, 0.15, 1]** na wszystkich breakpointach - było 24 px / 0,8 s, ease [0.16, 1, 0.3, 1]; works-list ta sama krzywa i czas, y 24);
 **works-list** `s3ZAx8Q9h` (lista CMS Works, htmlTag ul, filtr Show on Works = On, kolejność ręczna jak w CMS, padding dolny 240,
 ten sam Appear co kolumny) widoczna w List. Wiersz **work-row** `K3gjPpJap` (poziomy, gap 24, padding 20/0/48/0; kreska górna = warstwa **top-line** `uJiwaRaKP`: absolute, góra/lewo/prawo 0, wys. 1 px, Line,
 widoczna gdy **Item Index > 1** - Framer numeruje od 1, więc pierwszy wiersz jest bez kreski, 2026-12-06)
