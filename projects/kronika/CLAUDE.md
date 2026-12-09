@@ -2355,6 +2355,29 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   z założenia); przyciski wewnątrz komponentów (nawigacja, stopka). Framer bez zmian (komponent `bT8q02SAV` ma stałe
   200 px). Nic do przeniesienia (praca w oryginale).
 
+- 2026-12-09 - **Linki w stopce (kolumna „Informacje”: Mapa strony, Regulamin, Polityka prywatności, Deklaracja
+  dostępności) - decyzja użytkownika:** to linki nawigacyjne (`<a>`), nie przyciski tertiary, ale stany działają jak
+  w Tertiary. **Domyślny:** Body 3, #1A1A1A, bez podkreślenia (jak teraz). **Hover:** podkreślenie, kolor bez zmian.
+  **Focus:** Domyślny + pierścień 2 px #173EA3, obrys outside, -2/-2, +4. Bez niebieskiego i bez stałego podkreślenia
+  (w kolumnie z nagłówkiem widać, że to linki; „zobacz na mapie” zostaje jedynym niebieskim linkiem w stopce).
+  Kopia robocza, strona „Buttons”: ramka **„Propozycja - Link w stopce”** `12097:1403` (pod „Propozycja - Wyczyść
+  filtry”) z zestawem **„Link w stopce”** `12097:1412` (Domyślny `12097:1406` / Hover `12097:1408` / Focus `12097:1410`),
+  właściwość tekstowa „Tekst”, podpisy stanów i przykład kolumny z 4 instancjami. Pozycja w `docs/przeniesienia.md`.
+  **Uwaga techniczna (Figma):** właściwość tekstowa podpięta pod kilka wariantów przenosi też podkreślenie na wszystkie
+  podpięte warianty - dlatego „Tekst” jest podpięty tylko pod Domyślny i Focus, Hover bez podpięcia (tak samo jest
+  w zestawie „Link” `10830:1415` w oryginale). Stopka (`3380:47610`, „- KOMPONENTY - nowe (robocze)”) jest tylko
+  w oryginale - teksty linków podpiąć pod zestaw po przeniesieniu.
+  Ten sam dzień (decyzja użytkownika): **numer infolinii „+48 222 500 110” też jest „Linkiem w stopce”** (link `tel:`).
+  Linkiem jest sam numer, „Infolinia:” zostaje zwykłym tekstem (Body 3, #1A1A1A), odstęp 4. W kopii przykład dostał
+  kolumnę „Kontakt” (`12099:1408`, instancja numeru `12099:1412`) obok „Informacji” (ramka „Przykład - stopka” `12099:1407`).
+  W oryginale tekst „Infolinia: +48 222 500 110” (`6545:44599`) to jeden tekst - po przeniesieniu rozdzielić na tekst
+  + instancję.
+  Ten sam dzień: **zestaw przeniesiony do ORYGINAŁU** (prośba użytkownika): strona „Buttons”, „Specyfikacja przycisków”
+  → sekcja „Linki” (`8578:129398`), trzecia grupa **„W stopce - komponent „Link w stopce””** `11337:1407` (opis grupy:
+  font Body 3, kolor #1A1A1A, hover: podkreślenie) z zestawem **„Link w stopce”** `11337:1430` (Domyślny `11337:1424`,
+  Hover `11337:1426`, Focus `11337:1428`; właściwość „Tekst” tylko w Domyślny i Focus). Opis sekcji „Przekierowanie
+  na zewnętrzne strony” bez zmian (sekcja obejmuje teraz też linki wewnętrzne - do decyzji).
+
 ## Do zrobienia
 
 - [ ] Figma, „1. formularz rejestracyjny” (2026-12-09): do decyzji - samodzielne linki „Zapomniałeś hasła?” (logowanie
@@ -2466,3 +2489,6 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - [ ] Figma: makiety Home - przycisk „Wyszukiwanie zaawansowane” podmienić na instancję zestawu `10824:1449` ze strony
       „Buttons” (zasada „Przyciski w Figmie”). Do decyzji: opis sekcji „Tertiary”
       („Aktualnie tylko na dole Hero…”) - zaktualizować, bo sekcja obejmuje też filtry i tabele?
+- [ ] Figma: stopka „Footer desktop” (`3380:47610`) - zestaw „Link w stopce” (`11337:1430`) już w oryginale; podmienić 4 linki
+      z kolumny „Informacje” i numer infolinii (rozdzielić „Infolinia:” + instancja z numerem) na instancje (wszystkie
+      warianty stopki). Do decyzji: czy „e-mail: kronik@…” też ma być linkiem (mailto:) z tymi samymi stanami.

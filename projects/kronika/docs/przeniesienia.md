@@ -67,6 +67,20 @@ pozycja dostaje `[x]`.
 
 ## Przeniesione
 
+- [x] 2026-12-09 - **Nowy zestaw „Link w stopce”** (linki do podstron w stopce; Domyślny / Hover - podkreślenie /
+      Focus - pierścień 2 px #173EA3 outside; Body 3, #1A1A1A; właściwość „Tekst”).
+      Kopia: strona „Buttons”, ramka „Propozycja - Link w stopce” `12097:1403`, zestaw `12097:1412`.
+      Oryginał: strona „Buttons”, „Specyfikacja przycisków” → sekcja „Linki” (`8578:129398`) - dodać trzecią grupę
+      „W stopce - na jasnym tle” (opis grupy + zestaw + podpisy stanów, jak grupy „Link” i „Link zewnętrzny z ikoną”).
+      Uwagi: potem w stopce (`3380:47610`) podmienić 4 linki z kolumny „Informacje” na instancje, a w kolumnie
+      „Kontakt” rozdzielić „Infolinia: +48 222 500 110” na tekst „Infolinia:” + instancję z numerem (odstęp 4; wzór:
+      przykład „Kontakt” `12099:1408` w ramce kopii). Styl tekstu w zestawie:
+      Body 3 z grupy „Duży desktop” - na Tablecie i Mobile w instancjach ustawić Body 3 z grupy breakpointu.
+      **Przeniesione 2026-12-09 przez Claude (odbudowane w oryginale, prośba użytkownika):** sekcja „Linki”, nowa grupa
+      „W stopce - komponent „Link w stopce”” `11337:1407` z zestawem `11337:1430` (Domyślny `11337:1424` / Hover
+      `11337:1426` / Focus `11337:1428`). Podmiana linków w stopce - osobny punkt w „Do zrobienia” (`../CLAUDE.md`).
+      Ramka propozycji w kopii zostaje.
+
 - [x] 2026-12-09 - **„Pole formularza”, stan Błąd (Tekst i Hasło): ikona wykrzyknika w polu po prawej** (jak ikona check
       w stanie Poprawne): lucide/circle-alert 16 → 20 px, w ramce „Pole” po wartości (w Haśle przed ikoną oka). Komunikat
       błędu pod polem już bez ikony, tekst Fill. Opis w ukrytej sekcji „Stany” (`12082:223`) zaktualizowany.
