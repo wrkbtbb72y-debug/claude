@@ -2269,6 +2269,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   71 instancji zestawu nadal podpiętych (27 we wzorniku, 36 rejestracja, 8 logowanie).
 - 2026-12-09 - **Kopia robocza: wzornik „Pole formularza” `12082:4` usunięty** (prośba użytkownika - przeniesiony do
   oryginału). Pusta strona „Page 9” (`12082:2`) też usunięta (prośba użytkownika). Instancji tego zestawu poza wzornikiem w kopii nie było.
+- 2026-12-09 - **Figma (ORYGINAŁ): „Alert” `11227:14668` - warianty 720 → 760 px** (prośba użytkownika: przykładowa treść
+  „Treść komunikatu: jedno lub dwa krótkie zdania…” w jednej linii; tekst 631 px, pole treści teraz 657). Warianty 132 → 109 px
+  wysokości. 5 instancji w tabeli „Typy” (`11229:14640` itd.) ma nadpisaną szerokość 720 i własne treści - bez zmian.
 
 ## Do zrobienia
 
