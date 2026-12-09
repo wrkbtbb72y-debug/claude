@@ -616,7 +616,7 @@ Drzewo (Desktop): **main** `JnW2jOBtL` (`<main>`, Paper, z-index 5 - stopka się
   - **media column** `k6NEuoSOd` (wys. 100% wiersza) → **media (sticky)** `eTf5VOODb` (sticky top 100 px; P: relative) →
     `ZV6Xuofby` Portrait image (widoczny gdy ustawiony; od 2026-12-09 wysokość Fit Image - całe zdjęcie w jego proporcjach, bez przycinania, bez maxHeight) / `KrpWyhxhS` Cover image (gdy Portrait pusty; proporcje 4:5, maxHeight 80vh).
     Sticky: zdjęcie stoi, prawa kolumna jedzie; gdy dojedzie do końca, obie kolumny idą w górę razem.
-  - **info** `NArklHyna` (1fr, bez paddingu - kolumny równe) → **info content** `Znra4WYkQ` (100%, gap 56 / T i P 40; padding lewy 140 / T 100 / P 0 - odsuwa tekst, nie poszerza kolumny): description `JiYY5yzR6` [Description rich text `lfKNjrYVf` (gdy ustawiony) albo Short text
+  - **info** `NArklHyna` (1fr, wys. 100% na D/T - rozciągnięta do wysokości wiersza, P auto; bez paddingu - kolumny równe) → **info content** `Znra4WYkQ` (**sticky top 100 px** na D/T od 2026-12-09, P relative; 100%, gap 56 / T i P 40; padding lewy 140 / T 100 / P 0 - odsuwa tekst, nie poszerza kolumny): description `JiYY5yzR6` [Description rich text `lfKNjrYVf` (gdy ustawiony) albo Short text
     `gTdLWIFuZ` w `x8_HTIqAC` (gdy Description pusty)] → **facts** `ko5TZZG55` (gap 32, w fakcie 4; od 2026-12-09 etykieta **Project Label** `MR1vctVxN` Muted + wartość
     **Project Body** `w_4rPdT3N` Night; opis i Short text też Project Body, ukryty gdy pole puste): Original title `xxOjQLt_X`, Year `iSGGzYiKS`, Location + Country `eFmjG5XFj`,
     Materials `bzXsEXTiN`, Dimensions `g28_wzyJN`, Context `sqjGaUiTn`, Collaborators `Ht3qmqNaz` → **links** `p9AXlNHaS` (Panel button
