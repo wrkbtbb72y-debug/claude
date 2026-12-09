@@ -2283,6 +2283,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   logowania formularzem DL `11097:10699`: **Alert Sukces** nad polami („Konto zostało aktywowane”, z zamknięciem, odstęp 24)
   + **Toast Informacja** „Wylogowano z konta.” (absolutnie, prawy dolny róg pierwszego ekranu: 60 od prawej, 24 od dołu 900 px).
   Oryginalne makiety bez zmian. Uwaga: w rejestracji alert ma nad sobą odstęp karty 56 (reguła mówi 24) - do decyzji.
+- 2026-12-09 - **Figma (ORYGINAŁ): ikona zamykania lucide/x 20 → 16 px** we wszystkich wariantach „Alert” (5), „Baner
+  systemowy” (3) i „Toast” (3) - prośba użytkownika („za duża, zmień wszędzie”). Ramka „Zamknij” zostaje 20 × 22 (ikona
+  wyśrodkowana), obrys 2. Instancje przejęły zmianę; tekst „Anatomia” w „Zasadach” zaktualizowany.
 
 ## Do zrobienia
 
