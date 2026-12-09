@@ -27,7 +27,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Miejsca Słonecznego, Kłosa i Pełzaczy umowne - do potwierdzenia. Pinezki w wierszach tytułów (4 SVG, wszystkie breakpointy) w kolorze #4F190C.
   Zmiana w głównej wersji (plan bez branchy), cofnięcie: historia wersji Framera.
 
-### 2026-12-09 · Pełzacze (?): zrzut z Google Earth oczyszczony - 🟡 (czeka na dalsze kroki)
+### 2026-12-09 · Pełzacze: rycina gór (z zrzutu Google Earth) - ✅ (wstawiona do Framera)
 - Prośba Piotra: z jego zrzutu (góry, hala z drogą, Google Earth) usunąć wszystkie napisy i znaczniki mapy: kompas i suwaki,
   zegar „1985”, „Image © 2026 Airbus / Landsat / Copernicus”, logo Google Earth, data i wysokość punktu widzenia, ramka okna.
   Niebo wypełnione gładko (inpaint), trawa i las klonowane z sąsiedztwa, żeby nie było rozmytych plam.
@@ -71,6 +71,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Piotr: plamy po lewej za przypadkowe, mają podkreślać układ wzgórz -> skrypt przepisany bez losowego szumu: cienie z dużych form
   terenu ze zdjęcia (jasność w skali stoków 20 px minus tło 110 px, liczona tylko w paśmie), ciemniej w żlebach i pod grzbietami
   (siła 0,42), grzbiety lekko rozjaśnione (0,12).
+- Piotr przysłał swoją poprawioną wersję -> zapisana jako `location-pelzacze-v2-map-mono-no-fade.jpg` (docelowa) i wstawiona do
+  Framera w warstwę Pełzaczy `rmK4CRaPb` komponentu locations-map (zamiast placeholdera Herd, kadr 50% / 50%; pinezka 54% / 55% na hali
+  przy drodze). Zmiana w głównej wersji, cofnięcie: historia wersji Framera.
 
 ### 2026-12-09 · Kłos: baza 3D i rycina (pogranicze, Bug) - ✅ (wariant bez znikania wstawiony do Framera)
 - Prośba Piotra: obrazek do następnej sekcji (Kłos). Jego zrzut to płaska mapa satelitarna nałożona na perspektywę, nie model 3D,
