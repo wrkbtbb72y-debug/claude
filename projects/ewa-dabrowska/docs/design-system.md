@@ -81,6 +81,7 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 | footer small | `VPJZTLXqN` | Instrument Sans 400 | 14 / 13 | — | Stopka |
 | Footer Serif Link | `SWavLCqEk` | Instrument Serif 400, wersaliki, odstęp 0,02em | 20 / 16 (<810) | 100% | Instagram / Facebook w dolnym pasie stopki B |
 | Footer Label | `kR_5Nins1` | Instrument Sans 400, wersaliki, odstęp 0,1em | 12 | 16px | Nagłówek „Language” w stopce B; też numer i miejsce w wierszu tytułu paneli Locations na `/prace` (Muted); od 2026-12-06 miejsce w panelach Locations (pod tytułem) w kolorze Night 75% `rgba(27,27,27,0.75)` |
+| Footer Get in touch | `eXP5KgFQR` | Instrument Sans 400, wersaliki, odstęp 0, kolor rgb(31,31,31) | 12 | 140% | Etykieta „Get in touch” w stopce (Home `XX1mW0A7e`, Navi-Footer `C1piT0kqO`) z podkreśleniem 80 px - jak w projekcie Heavy Professionals (2026-12-09) |
 | Footer CTA | `t2HF7paQi` | Instrument Sans 400, wersaliki, odstęp 0,08em | 14 | 18px | „Back to top” w stopce B |
 | Footer Lang | `FwhSbH8Q3` | Instrument Sans 400, odstęp 0,06em | 14 | 20px | PL i „/” w stopce B (kolor: czerń 55% / 35% na warstwie) |
 | Footer Lang Active | `h5rnQvd1j` | Instrument Sans 400, odstęp 0,06em, podkreślenie 1px, odstęp 4px | 14 | 20px | Aktywny język (EN) w stopce B |
