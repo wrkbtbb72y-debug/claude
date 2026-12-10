@@ -2420,6 +2420,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   116 → 147). Pomarańczowy „Password requirements” (`6557:85296`, ostrzeżenie o wylogowaniu, tylko 1440) bez zmian - kandydat
   na „Alert” Ostrzeżenie.
 
+- **2026-12-10 - komunikaty bez przycinania tekstu** (prośba użytkownika: „nie dawać clip content we frameach w tych komunikatach”, przycięte „j” w „Zarejestruj konto”). Wyłączone `clipsContent` w ramkach „Treść” wariantów Alert (4: `11227:14620`, `:14633`, `:14646`, `:14659`) i Baner systemowy (3: `11228:14617`, `:14630`, `:14643`); Toast i Link już bez przycinania, 21 instancji bez nadpisań. Zasada: w alertach/banerach/toastach żadna ramka z tekstem nie przycina treści.
+
 ## Do zrobienia
 
 - [ ] Figma, „1. formularz rejestracyjny” (2026-12-09): do decyzji - samodzielne linki „Zapomniałeś hasła?” (logowanie
