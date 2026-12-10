@@ -262,6 +262,9 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   przeskalowana ×0,6 i przypięta do prawego dolnego rogu - jak na desktopie), Mobile `9572:802` (390 × 875, z klonu „Mobile” `9453:321`;
   kafelek `9572:956`: padding 24 i tytuł 20/28 jak karty mobile, tekst na całą szerokość, grafika ukryta - zasłaniałaby tekst).
   Nazwy skrócone (prośba użytkownika): „Desktop Large - Złóż oświadczenie”, „Tablet - Złóż oświadczenie”, „Mobile - Złóż oświadczenie”.
+  Jasny pasek u góry tabletu/mobile: nakładka „Rectangle 3847” (`#A7C6F5` 15%) zaczynała się od y 24, a nagłówek tabletu/mobile
+  jest przezroczysty (na desktopie zasłania to biały nagłówek) → nakładka od y 0 do stopki (`9572:636`, `9572:804`). Uwaga przy nowych
+  klonach z „Tablet” `9453:167` / „Mobile” `9453:321` - mają ten sam błąd.
 
 ## Do zrobienia
 
