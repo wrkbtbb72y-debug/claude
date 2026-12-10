@@ -216,6 +216,9 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   5 pomarańcz `#B85000`, 6 grafit `#3D4651` - wszystkie z białym tekstem, kontrast ≥ 5:1. Wybór - TODO (użytkownik).
   Kopie makiety „Desktop Large” z wariantami 1-3 (na prawo od planszy, y -29962): morska zieleń `9546:562`, zieleń `9546:761`,
   fiolet `9546:960`. Po wyborze: przenieść kolor na oryginał `9539:472`, kopie i planszę usunąć.
+- 2026-12-10 - szerokość skrótów w karcie „Na skróty” = 75% szerokości treści karty (408 - 2 × 24 = 360 → 270 px), na oryginale
+  i trzech kopiach. Figma nie ma szerokości w %, więc stałe 270 - przy zmianie szerokości karty przeliczyć. Kopia `9546:562` ma
+  własną przebudowę użytkownika (ramka `9547:926` z pytaniem i skrótami, przyciski Fixed) - zachowana.
 
 ## Do zrobienia
 
