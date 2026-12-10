@@ -102,6 +102,10 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   (dostęp, status, sezon, czas dojścia), współrzędne w wariancie 10, kadry w wariancie 06 (jedno zdjęcie w różnych przycięciach).
   Wariant 03 ma od 2026-12-10 tło całej sekcji: białe warstwice terenu (SVG 1200 × 762, najniższa warstwa, zablokowana) -
   plik `content/mapy/topografia-tlo.svg` (wygenerowany skryptem, linie grubsze co 5. poziom, część przerywana).
+  **Mapa dopasowana do kafelka (2026-12-10, wszystkie 10 wariantów):** góra mapy = góra aktywnego kafelka (y 237, stos kafelków przesunięty
+  o 35 px w dół), wysokość mapy = wysokość kafelka (315-483 px, szer. 520 - zdjęcie mapy 810 × 505 w trybie Fill przycina boki),
+  narożniki 16 jak kafelki, pinezka przeliczona na ten sam punkt mapy. Pasek postępu 28 px pod mapą. Wariant 01 ma ramkę 799 px (kafelek 483).
+  Do przeniesienia na stronę: mapa w Framerze musi wtedy zmieniać wysokość razem z kafelkiem (albo kafelki o stałej wysokości).
 - [ ] **Locations:** sprawdzić w Preview wjeżdżanie paneli, zakładki 48 px i moment zmiany mapy (kroki scrolla).
 - [ ] **Locations:** zaakceptować copy panelu „Across Europe” (propozycja).
 - [ ] **Locations:** Słoneczny Stwór - opis, Context, Material, link See more; Kłos - opis, rok, Context, Material (od artystki).
