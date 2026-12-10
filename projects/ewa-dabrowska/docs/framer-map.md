@@ -809,7 +809,7 @@ jKwXMbO36  Desktop Large Primary (fill #000, stack vertical)
    │    „photo wrapper” z wyciętym zdjęciem rzeźby.
    │    ⚠ Stan 2026-11-29: Hero to `tkpbRnmVq` (sticky, 100vh, Night) → `ORa68RRJe` wrapper (**Appear „Scroll Direction”:
    │    opacity 0,6 + y 40 px, 0,8 s, replay**) → `OtWRtM33I` typo („Land-Art” `wtN8N1EmL`,
-   │    „& Sculpture” `CgUxjs80d`, podtytuł `L_PzTDChT`) + `cijhcPGBz` photo wrapper → `an78vYS_x` wycięta rzeźba;
+   │    „& Sculpture” `CgUxjs80d`, podtytuł `L_PzTDChT` + CTA „See the works” `QTyYgpL81` → /prace, oba w `pyZh13nG4` subtext-group, zIndex 3) + `cijhcPGBz` photo wrapper → `an78vYS_x` wycięta rzeźba;
    │    `X8NHQKNpW` scroll-arrow, `FxENfZO11` socials. Opis wyżej dotyczy starszej wersji Hero.
    │    scroll-arrow (od 2026-12-09): ramka i ikona `fYi_YuEj7` biel 50% (`rgba(255,255,255,0.5)`, nadpisane też w
    │    replikach T/P); ikona ma Loop wg karolinahess.com (od 2026-12-09): y 6 px, mirror, 0,4 s, ease [0.42,0,0.58,1],
