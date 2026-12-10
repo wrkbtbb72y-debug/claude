@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-10 · Figma: kafelki Locations 01-04 w stylu kafelka-wzoru - ✅
+- Prośba Piotra: kafelki w widokach 01-04 (strona „Locations - works” `695:2`, ramki `762:135`, `762:260`, `762:384`, `762:502`)
+  jak kafelek-wzór `758:546` (ramka `758:461`), z poprawnym auto layoutem, bez zmiany odległości.
+- Układ kafelka: pionowy auto layout, padding 28, Space between → **top** (gap 66: overline + **heading** gap 16: tytuł Instrument Serif 46
+  i miejsce Instrument Sans 18 z podkreśleniem) i przycisk na dole; grafika pracy absolute, wys. 210 px, 28 px od prawej, góra 121, krycie 0,2.
+  Pozycje zgodne ze wzorem co do piksela (tytuł 111, miejsce 180, przycisk 282).
+- Nadlinia po prawej = materiał z CMS Works: alder branches (jak we wzorze), reed, willow (tymczasowy w CMS), sticks from sawmill.
+- Opisy prac ukryte (wzór nie ma opisu), nie usunięte - warstwa „opis (ukryty …)”. Kafelek-wzór zostawiony bez zmian.
+
 ### 2026-12-10 · Phone: boczny padding 16 px na całej stronie - ✅
 - Prośba Piotra: na mobile wszędzie boczny padding 16 px (wcześniej 20 / 60, a Home już 16).
 - Zmienione na Phone: /prace works-main `W2sobAmNN` (20 → 16) i locations `uUDtekXyR` (60 → 16; góra/dół 100/120 bez zmian);
