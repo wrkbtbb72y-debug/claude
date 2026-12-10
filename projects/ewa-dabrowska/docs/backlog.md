@@ -106,6 +106,11 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   o 35 px w dół), wysokość mapy = wysokość kafelka (315-483 px, szer. 520 - zdjęcie mapy 810 × 505 w trybie Fill przycina boki),
   narożniki 16 jak kafelki, pinezka przeliczona na ten sam punkt mapy. Pasek postępu 28 px pod mapą. Wariant 01 ma ramkę 799 px (kafelek 483).
   Do przeniesienia na stronę: mapa w Framerze musi wtedy zmieniać wysokość razem z kafelkiem (albo kafelki o stałej wysokości).
+  **Seria „wariant 03 - układ mapy i kafelków” (2026-12-10):** sekcja `743:79` (pod sekcją 10 wariantów treści), 10 wariantów
+  na bazie poprzedniego wyglądu wariantu 03 (`742:77`): 01 oryginał, 02 mapa = kafelek 349, 03 kafelek 324 = mapa, 04-05 i 09 pełna
+  szerokość z mapą w kafelku, 06 zakładki z nazwami poprzednich prac, 07 kolumny zamienione, 08 mapa = kafelek 440, 10 lista prac
+  + mapa w kafelku. W 02-10 nagłówek 44 px (było 60) i kolorowe kafelki pod spodem - propozycje kolorów spoza tokenów
+  (Herd #C8BBA8, Słoneczny Stwór #E6D3A3, Kłos #C9D0BC; tokeny Card Stone/Straw/Lichen były prawie niewidoczne). Do wyboru przez Piotra.
 - [ ] **Locations:** sprawdzić w Preview wjeżdżanie paneli, zakładki 48 px i moment zmiany mapy (kroki scrolla).
 - [ ] **Locations:** zaakceptować copy panelu „Across Europe” (propozycja).
 - [ ] **Locations:** Słoneczny Stwór - opis, Context, Material, link See more; Kłos - opis, rok, Context, Material (od artystki).
