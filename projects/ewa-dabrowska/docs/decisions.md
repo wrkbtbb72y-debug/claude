@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-10 · Pełzacze: rycina mapy przerysowana wektorowo (ostra, SVG) - ✅
+- Prośba Piotra: „obraz mapy - Pełzacze (Zawoja)” był nieostry (miękki w 1:1, plik 408 KB przy ~1 MB innych map). Przerysować tak,
+  by wyglądał tak samo, był ostry i dało się go wyeksportować do SVG; wstawić we Framerze i Figmie tak jak pozostałe mapy.
+- Zrobione wektoryzacją wersji Piotra (`location-pelzacze-v2-map-mono-no-fade.jpg`, nienadpisana): `tools/map-vectorize.py`
+  (2× + wyostrzenie, 10 poziomów szarości, vtracer). Wynik: `content/mapy/location-pelzacze-v3-map-vector.svg` (13,7 MB, ~50 tys.
+  ścieżek, viewBox 4000 × 2592, wyświetlany 2000 × 1296) i raster z SVG `location-pelzacze-v3-map-vector@2x.jpg` (4000 × 2592, 1,3 MB).
+- Framer: wypełnienie warstwy `rmK4CRaPb` (komponent locations-map, wszystkie warianty) = raster @2x; pinezka `W2rgbbXDI` bez zmian.
+  Figma: wypełnienie (FILL) prostokątów `760:149` i `762:585`. Wszędzie raster, jak przy pozostałych mapach; SVG to plik źródłowy do eksportu.
+- Kompromis: tony ryciny są teraz schodkowe (10 poziomów zamiast płynnych przejść) - w skali strony niewidoczne.
+
 ### 2026-12-10 · Figma: kafelki Locations 01-04 w stylu kafelka-wzoru - ✅
 - Prośba Piotra: kafelki w widokach 01-04 (strona „Locations - works” `695:2`, ramki `762:135`, `762:260`, `762:384`, `762:502`)
   jak kafelek-wzór `758:546` (ramka `758:461`), z poprawnym auto layoutem, bez zmiany odległości.
