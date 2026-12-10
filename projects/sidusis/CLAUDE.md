@@ -261,6 +261,7 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   Tablet `9572:634` (810 × 1080, z klonu „Tablet” `9453:167` bez sekcji; kafelek `9572:788`: tekst w kolumnie 360, grafika
   przeskalowana ×0,6 i przypięta do prawego dolnego rogu - jak na desktopie), Mobile `9572:802` (390 × 875, z klonu „Mobile” `9453:321`;
   kafelek `9572:956`: padding 24 i tytuł 20/28 jak karty mobile, tekst na całą szerokość, grafika ukryta - zasłaniałaby tekst).
+  Nazwy skrócone (prośba użytkownika): „Desktop Large - Złóż oświadczenie”, „Tablet - Złóż oświadczenie”, „Mobile - Złóż oświadczenie”.
 
 ## Do zrobienia
 
