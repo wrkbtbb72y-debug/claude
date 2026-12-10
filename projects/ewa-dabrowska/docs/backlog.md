@@ -95,6 +95,11 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] **Locations (/prace):** grafiki lokalizacji dla ~~Słonecznego Stwora~~, ~~Kłosa~~ (✅ 2026-12-05) i Pełzaczy (teraz placeholder: drugie ujęcie Herd bez znacznika, 2026-12-08) - podmienić fill
   warstw „map image (zoomed)” w komponencie locations-map.
 - [x] ~~**Locations:** link „Open all locations in Google Maps”~~ - zastąpiony paskiem postępu (2026-12-05). Mapa My Maps (`content/mapa-prac.kml`) może wrócić gdzie indziej, np. w Exhibitions.
+- [ ] **Locations - kafelki zamiast paneli (pomysł Piotra, 2026-12-10):** w Figmie „E.D. Web”, strona „Locations - works”, sekcja
+  „Locations - kafelki nachodzące na siebie - 10 wariantów” (`736:41`) - 10 kopii makiety „stan 2 (Pełzacze)” z różną treścią kafelka
+  (zdjęcie na górze, etykieta muzealna, grafika w tle, grafika z boku, cytat artystki, pasek kadrów, pełne zdjęcie, praktycznie, pocztówka, trasa).
+  Do wyboru przez Piotra. Wymyślone na potrzeby makiety (do potwierdzenia, jeśli wejdą na stronę): dane praktyczne w wariancie 08
+  (dostęp, status, sezon, czas dojścia), współrzędne w wariancie 10, kadry w wariancie 06 (jedno zdjęcie w różnych przycięciach).
 - [ ] **Locations:** sprawdzić w Preview wjeżdżanie paneli, zakładki 48 px i moment zmiany mapy (kroki scrolla).
 - [ ] **Locations:** zaakceptować copy panelu „Across Europe” (propozycja).
 - [ ] **Locations:** Słoneczny Stwór - opis, Context, Material, link See more; Kłos - opis, rok, Context, Material (od artystki).
