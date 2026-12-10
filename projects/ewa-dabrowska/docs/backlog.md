@@ -125,6 +125,9 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   w pionie względem mapy (y 207). Zdjęcie mapy 810 × 505 jest tu powiększone ×1,19 - na stronę potrzebny większy plik mapy.
   Pod nią ramka `760:137`: 4 obrazy map z Framera (komponent „Europe”, 2000 × 1296, bez pinezek) - Herd `eGJ5ubBK1`,
   Słoneczny Stwór `z992V9brE`, Kłos `Njz9HZH4f`, Pełzacze `rmK4CRaPb` (ID ramek we Framerze). Ta rozdzielczość wystarcza na mapę 600 px.
+  Widoki dla każdej pracy w układzie Piotra z 755:133 (mapa wychodzi za lewą krawędź, kafelek na mapie), y 17334: 01 Herd `762:135`,
+  02 Słoneczny Stwór `762:260`, 03 Kłos `762:384`, 04 Pełzacze `762:502`. Teksty jak na stronie we Framerze; rok i kategoria
+  Słonecznego Stwora i Kłosa = TODO (brak w works.csv). Bez pinezek (jak w makiecie Piotra).
 - [ ] **Locations:** sprawdzić w Preview wjeżdżanie paneli, zakładki 48 px i moment zmiany mapy (kroki scrolla).
 - [ ] **Locations:** zaakceptować copy panelu „Across Europe” (propozycja).
 - [ ] **Locations:** Słoneczny Stwór - opis, Context, Material, link See more; Kłos - opis, rok, Context, Material (od artystki).
