@@ -12,7 +12,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   i miejsce Instrument Sans 18 z podkreśleniem) i przycisk na dole; grafika pracy absolute, wys. 210 px, 28 px od prawej, góra 121, krycie 0,2.
   Pozycje zgodne ze wzorem co do piksela (tytuł 111, miejsce 180, przycisk 282).
 - Nadlinia po prawej = materiał z CMS Works: alder branches (jak we wzorze), reed, willow (tymczasowy w CMS), sticks from sawmill.
-- Opisy prac ukryte (wzór nie ma opisu), nie usunięte - warstwa „opis (ukryty …)”. Kafelek-wzór zostawiony bez zmian.
+- Opisy prac usunięte z kafelków (wzór nie ma opisu; prośba Piotra). Kafelek-wzór zostawiony bez zmian.
 
 ### 2026-12-10 · Phone: boczny padding 16 px na całej stronie - ✅
 - Prośba Piotra: na mobile wszędzie boczny padding 16 px (wcześniej 20 / 60, a Home już 16).
