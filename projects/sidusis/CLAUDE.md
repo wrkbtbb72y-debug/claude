@@ -233,6 +233,12 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   D - stan po złożeniu oświadczenia (data przykładowa - TODO). Etykieta „Na skróty” Lato Bold 14/20 `#0562AF`.
   Copy „Świadczysz takie usługi?” - propozycja do akceptacji. Wybór wariantu - TODO (użytkownik).
 
+- 2026-12-10 - „Dashboard 2.0”, kafelek `9556:1996` (kopia banera powitalnego z landingu, w „Treść” `9556:1777`) - nowa treść:
+  tytuł „Obowiązek sprawozdawczy dopełniony” (`9556:1997`, Lato SemiBold 32/44, szer. 620), opis „Przekazano oświadczenie
+  o nieświadczeniu usług … i nieplanowaniu inwestycji.” (`9556:1999`, Roboto 16/24, szer. 620), „Jeśli sytuacja się zmieniła …,
+  ponownie złóż oświadczenie.” (`9556:1998`, szer. 570, „oświadczenie” jako link Roboto Bold `#0562AF` z podkreśleniem).
+  Teksty leżą pod grafiką (poświata od x ≈ 690) - akapity nie mogą być szersze niż ~620, inaczej giną pod bielą. Blok wyśrodkowany w pionie.
+
 ## Do zrobienia
 
 - Dashboard Ministerstwa Cyfryzacji - desktop, tablet i mobile gotowe („DL” `9509:238`), otwarte pytania w `dashboard-mc.md`.
