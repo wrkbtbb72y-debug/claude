@@ -211,6 +211,9 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   (kolor ostrzeżenia z systemu), tekst i strzałka `#052C65` (kontrast ok. 10:1). Alternatywy do rozważenia: zieleń `#027D06`, błękit `#0562AF`.
 - 2026-12-10 - żółty odrzucony (za „groźny”) → „Złóż oświadczenie” niebieski `#0562AF` (kolor linków z systemu), tekst i strzałka białe.
   Skróty w tej karcie (tylko Desktop Large) szerokie na 260 px: ramka „Skróty” `9539:545` stała szerokość 260, przyciski i „lub” Fill.
+- 2026-12-10 - niebieski odrzucony (za mało się wyróżnia). Na ekranie tymczasowo morska zieleń `#00786B`. Plansza porównawcza
+  `9545:526` (na prawo od ekranów): 1 morska zieleń `#00786B`, 2 zieleń `#027D06`, 3 fiolet `#5B3E96`, 4 śliwka `#8E2A6E`,
+  5 pomarańcz `#B85000`, 6 grafit `#3D4651` - wszystkie z białym tekstem, kontrast ≥ 5:1. Wybór - TODO (użytkownik).
 
 ## Do zrobienia
 
