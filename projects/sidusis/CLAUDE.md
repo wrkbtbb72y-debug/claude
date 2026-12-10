@@ -241,6 +241,9 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 - 2026-12-10 - ten sam kafelek, tekst zredagowany (roboczy „nie brzmiał”): „Twoje oświadczenie zostało przekazane: nie świadczysz usług
   stacjonarnego szerokopasmowego dostępu do Internetu i nie planujesz inwestycji.” + „Jeśli Twoja sytuacja się zmieni, złóż nowe
   oświadczenie.” (link na całym „złóż nowe oświadczenie”). Forma „Ty”, bez rodzaju gramatycznego; „dopełniony” jak „Dopełnienie obowiązku” na dashboardzie.
+- 2026-12-10 - ostatnie zdanie: „Zaczynasz świadczyć usługi lub planujesz inwestycje? Złóż nowe oświadczenie.” (link na „Złóż nowe
+  oświadczenie”) - mówi wprost, kiedy złożyć nowe. Użytkownik w międzyczasie sam zmienił tytuł na „Twoje oświadczenie jest aktualne”
+  (mniejszy) i opis na „Nie świadczysz usług … i nie planujesz inwestycji.” - zachowane.
 
 ## Do zrobienia
 
