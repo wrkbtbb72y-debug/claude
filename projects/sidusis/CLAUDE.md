@@ -244,6 +244,10 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 - 2026-12-10 - ostatnie zdanie: „Zaczynasz świadczyć usługi lub planujesz inwestycje? Złóż nowe oświadczenie.” (link na „Złóż nowe
   oświadczenie”) - mówi wprost, kiedy złożyć nowe. Użytkownik w międzyczasie sam zmienił tytuł na „Twoje oświadczenie jest aktualne”
   (mniejszy) i opis na „Nie świadczysz usług … i nie planujesz inwestycji.” - zachowane.
+- 2026-12-10 - kafelek `9556:1996` uporządkowany (po przebudowie użytkownika): „Kafelek - Oświadczenie aktualne”, auto layout poziomy,
+  padding 32/28, wysokość Hug (208), szerokość Fill, obrys poza layoutem. Grafika `9556:2081` „Grafika (absolutnie, do prawej)” - pozycja
+  absolutna, przypięta do prawej, pod tekstem. „Treść kafelka” `9556:2082` (stała szer. 577, gap 24): „Tytuł” `9556:2086` (Lato Bold 24),
+  „Opis i link” `9556:2085` (gap 12): „Opis” `9556:2065`, „Link - Złóż nowe oświadczenie” `9556:2041` (Hug). Teksty bez zmian.
 
 ## Do zrobienia
 
