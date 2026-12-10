@@ -214,6 +214,8 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 - 2026-12-10 - niebieski odrzucony (za mało się wyróżnia). Na ekranie tymczasowo morska zieleń `#00786B`. Plansza porównawcza
   `9545:526` (na prawo od ekranów): 1 morska zieleń `#00786B`, 2 zieleń `#027D06`, 3 fiolet `#5B3E96`, 4 śliwka `#8E2A6E`,
   5 pomarańcz `#B85000`, 6 grafit `#3D4651` - wszystkie z białym tekstem, kontrast ≥ 5:1. Wybór - TODO (użytkownik).
+  Kopie makiety „Desktop Large” z wariantami 1-3 (na prawo od planszy, y -29962): morska zieleń `9546:562`, zieleń `9546:761`,
+  fiolet `9546:960`. Po wyborze: przenieść kolor na oryginał `9539:472`, kopie i planszę usunąć.
 
 ## Do zrobienia
 
