@@ -252,7 +252,7 @@ Panel = title row (tytuł + kreski absolute) + body (place + description, action
 Herd - Rouen, France · 2024 · La Forêt Monumentale festival · Twisted branches; Słoneczny Stwór - Warsaw, Poland · 2026 · TODO · TODO;
 Kłos - Polish-Belarusian border · TODO · TODO · TODO; Pełzacze - Zawoja, Poland · 2021 · Land Art Festival in Zawoja · Sawmill offcut sticks.
 **DESKTOP = DL (2026-12-07, NAJNOWSZE dla Desktop - ma pierwszeństwo przed liczbami Desktop niżej):** schodki po 100 px jak na DL.
-`main` `Oy88vd5im` padding **0**; boczne 60 px na works-main `W2sobAmNN` (0 60) i na sekcji `uUDtekXyR` (padding **100 60 120 60**,
+`main` `Oy88vd5im` padding **0**; boczne 60 px (od 2026-12-10: **40** na Desktop/DL, 24 na Tablet - zob. decisions.md) na works-main `W2sobAmNN` (0 60) i na sekcji `uUDtekXyR` (padding **100 60 120 60**,
 fill **rgba(224, 219, 210, 0.4)**, tło na całą szerokość). Scope `yghm4yJDr` padding górny **100**. Pasek `YZFuy_tcm` bez fill, panele
 fill rgb(242, 241, 237) (jak DL). Desktop: topy torów **100/552/1004/1456**, travel 1516/1064/612/160, R **1616**, panels cell **2234**,
 tor paska **1775**; pasek herd [0, 552] · sł [552, 452] · kł [1004, 452] · pe [1456, 160]; mapa [0, 376] · [376, 452] · [828, 452] · [1280, 336].
