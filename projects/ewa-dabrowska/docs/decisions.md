@@ -14,6 +14,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   odjeżdża w górę); mapa zmienia się w połowie drogi między kafelkami (liczone dla ekranu ~800 px).
 - Odstępstwo od reguł marki (bez zaokrągleń i cieni): kafelki, mapa i przycisk mają zaokrąglenia i cień, bo tak jest w makiecie Piotra.
 - Brak w nowej wersji (bo brak w makiecie): nagłówek „Discover the art on site”, pasek postępu, opisy prac.
+- Dodane pinezki na mapach (prośba Piotra): te same pozycje i animacja co w starej sekcji (spadają z góry z przenikaniem),
+  wielkość 25 × 34 bez zmian, choć mapa jest większa (798 zamiast 600 px).
 
 ### 2026-12-10 · Pełzacze: rycina mapy przerysowana wektorowo (ostra, SVG) - ✅
 - Prośba Piotra: „obraz mapy - Pełzacze (Zawoja)” był nieostry (miękki w 1:1, plik 408 KB przy ~1 MB innych map). Przerysować tak,
