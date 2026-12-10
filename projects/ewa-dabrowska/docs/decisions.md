@@ -16,6 +16,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Brak w nowej wersji (bo brak w makiecie): nagłówek „Discover the art on site”, pasek postępu, opisy prac.
 - Dodane pinezki na mapach (prośba Piotra): te same pozycje i animacja co w starej sekcji (spadają z góry z przenikaniem),
   wielkość 25 × 34 bez zmian, choć mapa jest większa (798 zamiast 600 px).
+- Odstęp między kafelkami = wysokość mapy (Desktop 517, DL 595; było 240) - prośba Piotra: kolejny kafelek dotyka dołu mapy w chwili,
+  gdy poprzedni dotyka jej góry. Mapa zmienia się dokładnie w tej chwili (znaczniki przeliczone, ekran ~800 px). Dokładne przy 1200 / 1440 px.
 
 ### 2026-12-10 · Pełzacze: rycina mapy przerysowana wektorowo (ostra, SVG) - ✅
 - Prośba Piotra: „obraz mapy - Pełzacze (Zawoja)” był nieostry (miękki w 1:1, plik 408 KB przy ~1 MB innych map). Przerysować tak,
