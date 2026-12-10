@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-10 · Boczne marginesy: Desktop 40 px (było 60), Tablet 24 px (było 32) - ✅
+- Prośba Piotra: wszędzie, gdzie padding boczny na Desktop był 60, ma być 40; na Tablet 32 → 24.
+- Desktop (i Desktop Large /prace) → 40: Home content-wrappery `B6HXQBGBX`, `euq1Rn0pR`, `qSgkvVUBV`, footer-top `MHdT4Wq2n`,
+  footer-bottom A/B `mmWFoUaUR`/`GNJ6uSyjs`; /prace works-main `W2sobAmNN` i locations `uUDtekXyR`; strona pracy main `JnW2jOBtL`;
+  szablon Navi-Footer footer-top `M_fSPXRNs`, footer-bottom A/B `VVDISh2W7`/`ekLgvhKcb`; komponent Footer Bar `CZImlwXQG` (warianty Desktop).
+- Tablet → 24: Home Scroll runway, /prace works-main, strona pracy main, szablon footer-top i footer-bottom B.
+- Bez zmian: Phone; Scroll runway na Desktop (32); szkice `/home-white`, `/home-alt-hero` (draft); ramki „Menu” na Home.
+  Locations `uUDtekXyR` na Tablet i Phone, footer-bottom A na T/P i Footer Bar Phone dziedziczyły 60 - przypięte na 60, żeby się nie zmieniły (do decyzji Piotra).
+
 ### 2026-12-10 · Figma: rysunki ze strony 404 w stanie przed ruchem - ✅
 - Prośba Piotra: w Figmie „E.D. Web” (plik `vsT7YlvsonKK7PozxBOnsw`), strona „grafiki” (`549:220`) mają być wszystkie grafiki
   prac w wersji ze strony 404, sprzed animacji (bez tańca, mrugania, uniesionej ręki, kropli deszczu itd.).

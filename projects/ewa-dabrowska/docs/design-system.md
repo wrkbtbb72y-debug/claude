@@ -24,6 +24,7 @@
 
 Kontener nawigacji: 1168px (16px marginesu na 1200). Hero: padding `60px 40px 0 40px`.
 Pasek „Explore projects”: wysokość 59px, padding poziomy 100px.
+**Boczny margines sekcji (od 2026-12-10):** Desktop 40 px, Tablet 24 px, Phone 20 / 16 px (było 60 / 32).
 
 ## Kolory
 
