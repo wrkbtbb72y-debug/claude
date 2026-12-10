@@ -123,6 +123,8 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   7 przycisk jako stopka kafelka (podziałka), 8 białe kafelki z kolorowym paskiem (kolorowe segmenty). Do wyboru przez Piotra.
   Kopia Piotra `755:133` (02 białe, bez nagłówka i stosu): mapa 520 × 600 od y 81, bez paska postępu, kafelek wyśrodkowany
   w pionie względem mapy (y 207). Zdjęcie mapy 810 × 505 jest tu powiększone ×1,19 - na stronę potrzebny większy plik mapy.
+  Pod nią ramka `760:137`: 4 obrazy map z Framera (komponent „Europe”, 2000 × 1296, bez pinezek) - Herd `eGJ5ubBK1`,
+  Słoneczny Stwór `z992V9brE`, Kłos `Njz9HZH4f`, Pełzacze `rmK4CRaPb` (ID ramek we Framerze). Ta rozdzielczość wystarcza na mapę 600 px.
 - [ ] **Locations:** sprawdzić w Preview wjeżdżanie paneli, zakładki 48 px i moment zmiany mapy (kroki scrolla).
 - [ ] **Locations:** zaakceptować copy panelu „Across Europe” (propozycja).
 - [ ] **Locations:** Słoneczny Stwór - opis, Context, Material, link See more; Kłos - opis, rok, Context, Material (od artystki).
