@@ -203,7 +203,8 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   **view-switch-bar** `Fx0smUF13` (kopia paska IN SITU, absolute top 0 / boki 60), **map cell** `STXQrL5vU` (1fr, 517 px) z instancją
   **locations-map (tiles)** `lO2Mg03qu` (absolute: left/right −139 px, środek w pionie, aspectRatio 1.5435 → na 1200 px: 798 × 517,
   wychodzi za lewą krawędź; na DL skaluje się). Prawa komórka `CdjjbISF3` pusta.
-- **tiles column** `hWdJcIKQC`: gap **240**, padding dolny **220** (scena puszcza, gdy ostatni kafelek jest mniej więcej na środku ekranu).
+- **tiles column** `hWdJcIKQC`: gap **517** (Desktop) / **595** (DL) = wysokość mapy przy 1200 / 1440 px (od 2026-12-10, wcześniej 240):
+  gdy górna krawędź kolejnego kafelka dotyka dołu mapy, dolna krawędź poprzedniego dotyka jej góry; padding dolny **220** (scena puszcza, gdy ostatni kafelek jest mniej więcej na środku ekranu).
   Kafelki (`<article>`, 1fr × 349, Paper, ramka 1 px rgba(27,27,27,0.1), radius 16, cień 0 −6 20 rgba(0,0,0,0.06), padding 28, space-between):
   Herd `OFWM_G5PP` · Słoneczny Stwór `Ok0CGBP_X` · Kłos `k6o6N8HPx` · Pełzacze `ULOW6nQPs`. W środku: grafika pracy (absolute, SVG z Figmy),
   top (gap 66): overline (Works List Tag, 60% Night: „01 / 04” + materiał) + heading (gap 16: tytuł presetem **Location Tile Title** `rBCcyAYb7`
@@ -215,9 +216,11 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   `locations-map` `zr0N96A40`): w każdej warstwie ramka 25 × 34 (centerAnchor w %, transformOrigin 50%/100%) + SVG #4F190C - Herd `Sov9wX1QJ`
   50/51,5 % · Słoneczny Stwór `hDImHvpuL` 51/50,5 % · Kłos `n65MaSiYR` 49/52,5 % · Pełzacze `hfpEGIZpC` 51/52,5 %; w wariantach nieaktywnych
   pinezka ma opacity 0 i Y o 6 pkt % wyżej (spada / unosi się przy zmianie). Bez zmiennej „Pin scale” (stała wielkość). Na instancji Scroll Variant (onScrollTarget, próg 0,
-  replay) ze znacznikami w scroll body (absolute, szer. 1 px): herd `WS9TfZj4u` [−800, 869] · slon `AMGbYGRLs` [869, 589] · klos `aniQKAZ0f`
-  [1458, 589] · pelz `rAsLIILm6` [2047, 1300]. Granice = połowa drogi między środkami kafelków przy założeniu ekranu ~800 px wysokości
-  (wzór: vh/2 + 469 + 589·i; skok kafelków 589 = 349 + 240). Przy zmianie gapu/wysokości kafelka przeliczyć znaczniki.
+  replay) ze znacznikami w scroll body (absolute, szer. 1 px): herd `WS9TfZj4u` · slon `AMGbYGRLs` · klos `aniQKAZ0f` · pelz `rAsLIILm6`
+  [top, wys.]: **Desktop** [−800, 1808] · [1008, 866] · [1874, 866] · [2740, 1300]; **DL** [−800, 1847] · [1047, 944] · [1991, 944] · [2935, 1300].
+  Granica = chwila, gdy górna krawędź kolejnego kafelka dotyka dołu mapy (= poprzedni dotyka jej góry), przy założeniu ekranu ~800 px
+  (wzór: vh/2 − H/2 + (349 + gap)·(i+1), H = wysokość mapy = gap). Przy zmianie gapu/wysokości kafelka przeliczyć znaczniki.
+  Mapa rośnie z szerokością ekranu (Desktop 517 → 595 px przy 1439, DL 595 przy 1440 i więcej na szerszych), gap jest stały w px.
 
 **Sekcja Locations - STAN v2 (od 2026-12-10 widoczna tylko na Tablet/Phone; 2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
 **OPÓŹNIENIE HERDA 200 PX (2026-12-08, NAJNOWSZE dla torów i kroków, oba breakpointy):** top toru Herda `PUli_GAW7` **200** (było 100) -
