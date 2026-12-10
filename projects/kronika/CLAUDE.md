@@ -2398,6 +2398,17 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   - **Krok 3 „Gotowe” (4 breakpointy):** przycisk „Przejdź do portalu KRONIK@” → **„Zaloguj się w portalu KRONIK@”**
     (instancje `10925:72205`, `11037:11473`, `11037:12628`, `11037:13770`). Luźna instancja `11257:60126` bez zmian.
 
+- 2026-12-10 - **Figma (ORYGINAŁ): typ alertu „Neutralny” usunięty** (decyzja użytkownika: czarne alerty Neutralny usunąć,
+  te na makietach zrobić jak Informacja; powód - tło #F6F6F6 to też kolor hover / pola „Tylko do odczytu” / szarych sekcji).
+  Zestaw „Alert” `11227:14668` ma teraz 4 typy: **Informacja** (także podpowiedzi) / Sukces / Ostrzeżenie / Błąd; wariant
+  `11227:14603` i wiersz „Wiersz / Neutralny” w tabeli typów usunięte, opis wiersza Informacja: „Informacja lub podpowiedź
+  ważna w kontekście strony, czasem z zachętą do działania”, opis zestawu zaktualizowany. **9 instancji „Alert / Hasło”
+  przełączonych na Typ=Informacja** (treść, ukryty tytuł / akcja / zamknięcie i Fill zachowane, wysokości bez zmian):
+  „1. formularz rejestracyjny” DL `11269:15982`, DS `11269:15995`, T `11269:16008`, M `11269:16021`; „1. formularz
+  rejestracyjny 2” `11316:96270`, `11316:96668`, `11316:96752`, `11316:96836`; makieta kontekstu na „alerty, pole
+  formularza” `11269:16034`. Uwaga: wzornik alertów leży teraz na stronie **„alerty, pole formularza”** `11257:68971`
+  (przeniósł użytkownik). Nie ruszane: niebieskie „Password requirements” na „7. Moje konto” (zwykłe ramki, nie instancje).
+
 ## Do zrobienia
 
 - [ ] Figma, „1. formularz rejestracyjny” (2026-12-09): do decyzji - samodzielne linki „Zapomniałeś hasła?” (logowanie
