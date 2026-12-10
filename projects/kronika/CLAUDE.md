@@ -2413,6 +2413,13 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   systemowy” `11228:14652` i „Toast” `11228:14687` (warianty `11227:14616`, `11228:14613`, `11228:14667` - zmiana nazwy, wygląd
   bez zmian, 12 instancji podpiętych dalej). Zaktualizowane: nazwa w tabeli typów, opisy zestawów, opisy 2 makiet kontekstu.
 
+- 2026-12-10 - **Figma (ORYGINAŁ): „7. Moje konto” - niebieskie infoboksy hasła → instancje „Alert” Informacja neutralna**
+  (prośba użytkownika). 4 ramki „Password requirements” (biała, ramka #B0D0F9, ikona #2E7DD1) w makietach „Zmiana hasła” 1440 /
+  1024 / 810 / 390 zastąpione instancjami „Alert / Hasło” (bez tytułu, akcji i zamknięcia, ta sama treść, szerokość stała jak
+  wcześniej 620 / 620 / 620 / 358): `11454:14896`, `11454:14912`, `11454:14925`, `11454:14938`. Wysokość 72 → 101 (Mobile
+  116 → 147). Pomarańczowy „Password requirements” (`6557:85296`, ostrzeżenie o wylogowaniu, tylko 1440) bez zmian - kandydat
+  na „Alert” Ostrzeżenie.
+
 ## Do zrobienia
 
 - [ ] Figma, „1. formularz rejestracyjny” (2026-12-09): do decyzji - samodzielne linki „Zapomniałeś hasła?” (logowanie
