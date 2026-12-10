@@ -2447,6 +2447,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 - **2026-12-10 - licznik „Adnotacje” (Badge / Notification) z Inter Semi Bold na Aspekta 600 / 10 px / LH 100%**, wyśrodkowany w kółku 16 px. Poprawione 11 aktywnych wystąpień: Buttons `8351:120901`, linki i tertiary `9258:26323`, 9. Zarządzanie obiektami (9×). Ramki „nieaktualne” i pinezki mapy (Inter Bold 13) bez zmian.
 
+- **2026-12-10 - numery na pinezkach mapy z Inter Bold 13 na Aspekta 700 13** (20 tekstów w ramkach „badge” 30×30): strona „1. Main - Pinezki” (`1536:2298`, ramki „nowe” `2472:9117` i `8053:14294`) oraz „16.07 - Mockups - All” (`6761:3231`). Rozmiar, kolory i wyśrodkowanie bez zmian.
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
