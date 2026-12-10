@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-10 · /prace: alternatywna sekcja Locations z kafelkami (tylko desktop) - 🟡
+- Prośba Piotra: zbudować we Framerze wersję z makiet Figma `758:594` pod obecną sekcją, starą tymczasowo ukryć; na razie tylko desktop;
+  kafelki wjeżdżają od dołu i znikają za górną krawędzią, mapa po lewej zmienia się na tę od widocznego kafelka; tylko natywne funkcje Framera.
+- Zrobione: sticky scena 100vh (tło-topografia, pasek IN SITU, mapa) + kolumna kafelków w normalnym przepływie nad sceną; mapa = nowy komponent
+  z 4 wariantami przełączany Scroll Variantem po znacznikach. Stara sekcja ukryta na Desktop/DL, widoczna na Tablet/Phone.
+- Przyjęte bez makiety (do oceny w Preview): odstęp między kafelkami 240 px; scena puszcza, gdy ostatni kafelek jest na środku (potem całość
+  odjeżdża w górę); mapa zmienia się w połowie drogi między kafelkami (liczone dla ekranu ~800 px).
+- Odstępstwo od reguł marki (bez zaokrągleń i cieni): kafelki, mapa i przycisk mają zaokrąglenia i cień, bo tak jest w makiecie Piotra.
+- Brak w nowej wersji (bo brak w makiecie): nagłówek „Discover the art on site”, pasek postępu, opisy prac.
+
 ### 2026-12-10 · Figma: kafelki Locations 01-04 w stylu kafelka-wzoru - ✅
 - Prośba Piotra: kafelki w widokach 01-04 (strona „Locations - works” `695:2`, ramki `762:135`, `762:260`, `762:384`, `762:502`)
   jak kafelek-wzór `758:546` (ramka `758:461`), z poprawnym auto layoutem, bez zmiany odległości.

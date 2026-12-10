@@ -194,7 +194,29 @@ Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 insta
 ⚠ **Nie dawać Scroll Speed na zdjęcie wewnątrz okienka** - Framer liczy przesunięcie od góry strony, więc niżej położone
 prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-11-30).
 
-**Sekcja Locations - OBECNY STAN (2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
+**LOCATIONS v3 - KAFELKI (ALT, 2026-12-10, tylko Desktop + Desktop Large; NAJNOWSZE):** wg makiet Figma „E.D. Web” `758:594` (widoki 01-04).
+Nowa sekcja **locations v3 - tiles (ALT, desktop)** `w0o7TOk6H` (`<section>`) w main pod starą sekcją. Stara `uUDtekXyR` **ukryta na Desktop/DL**,
+widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rgba(224,219,210,0.4)), padding 100/0/120/0.
+- **scroll body** `Qg9iAS4wT` (stack pionowy) = **stage** `ndtLQtVpn` (sticky top 0, 100vh, stack poziomy, padding 0/60, gap 40, z 1) +
+  **tiles row** `B0xDV6tH5` (z 2, ten sam podział: spacer 1fr + kolumna 1fr) → kafelki przejeżdżają nad sceną od dołu do góry.
+- stage: tło **topografia** `kmq2B3Yes` (SVG z Figmy, białe warstwice) + **fade** `UWbE5SxDM` (gradient 0 → #F3F1ED przy 60%),
+  **view-switch-bar** `Fx0smUF13` (kopia paska IN SITU, absolute top 0 / boki 60), **map cell** `STXQrL5vU` (1fr, 517 px) z instancją
+  **locations-map (tiles)** `lO2Mg03qu` (absolute: left/right −139 px, środek w pionie, aspectRatio 1.5435 → na 1200 px: 798 × 517,
+  wychodzi za lewą krawędź; na DL skaluje się). Prawa komórka `CdjjbISF3` pusta.
+- **tiles column** `hWdJcIKQC`: gap **240**, padding dolny **220** (scena puszcza, gdy ostatni kafelek jest mniej więcej na środku ekranu).
+  Kafelki (`<article>`, 1fr × 349, Paper, ramka 1 px rgba(27,27,27,0.1), radius 16, cień 0 −6 20 rgba(0,0,0,0.06), padding 28, space-between):
+  Herd `OFWM_G5PP` · Słoneczny Stwór `Ok0CGBP_X` · Kłos `k6o6N8HPx` · Pełzacze `ULOW6nQPs`. W środku: grafika pracy (absolute, SVG z Figmy),
+  top (gap 66): overline (Works List Tag, 60% Night: „01 / 04” + materiał) + heading (gap 16: tytuł presetem **Location Tile Title** `rBCcyAYb7`
+  (Instrument Serif 46 / 115%, h3) + place: pinezka 10.8 × 14.4 (SVG z Figmy) + Location Place Link; linki Maps jak w starej sekcji, Warsaw bez linku)
+  + przycisk **Tile button (pill)** `ek4jHcxpT` (Night, radius 99, padding 10/18, Meta biały + strzałka; hover = wariant gestu `kX9U8eTPE` z Ink;
+  zmienne Label / Link; link „See the work” → `/prace/:slug` jak w starej sekcji).
+- **Zmiana mapy:** komponent **locations-map (tiles)** `nOWlx9rUb` - warianty Herd `Fm7Vb_6Df` / Słoneczny Stwór `Aw0L7tnbE` / Kłos `TAjUnv7z2` /
+  Pełzacze `HiDpOiqJt` (4 warstwy zdjęć, przenikanie opacity, tween 0,6 s; bez pinezek). Na instancji Scroll Variant (onScrollTarget, próg 0,
+  replay) ze znacznikami w scroll body (absolute, szer. 1 px): herd `WS9TfZj4u` [−800, 869] · slon `AMGbYGRLs` [869, 589] · klos `aniQKAZ0f`
+  [1458, 589] · pelz `rAsLIILm6` [2047, 1300]. Granice = połowa drogi między środkami kafelków przy założeniu ekranu ~800 px wysokości
+  (wzór: vh/2 + 469 + 589·i; skok kafelków 589 = 349 + 240). Przy zmianie gapu/wysokości kafelka przeliczyć znaczniki.
+
+**Sekcja Locations - STAN v2 (od 2026-12-10 widoczna tylko na Tablet/Phone; 2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**
 **OPÓŹNIENIE HERDA 200 PX (2026-12-08, NAJNOWSZE dla torów i kroków, oba breakpointy):** top toru Herda `PUli_GAW7` **200** (było 100) -
 panel Herd jedzie 100 px dłużej, zanim stanie (prośba Piotra: więcej drogi od góry mapy do wiersza „Rouen, France”). Travel paneli bez zmian.
 **Desktop:** topy torów 200/712/1224/1736, R `WhAR4ztiK` **1896**, panels cell **2514**, tor paska `BcCcFn556` **2055**;
