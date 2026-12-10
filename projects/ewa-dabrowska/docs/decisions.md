@@ -12,7 +12,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   szablon Navi-Footer footer-top `M_fSPXRNs`, footer-bottom A/B `VVDISh2W7`/`ekLgvhKcb`; komponent Footer Bar `CZImlwXQG` (warianty Desktop).
 - Tablet → 24: Home Scroll runway, /prace works-main, strona pracy main, szablon footer-top i footer-bottom B.
 - Bez zmian: Phone; Scroll runway na Desktop (32); szkice `/home-white`, `/home-alt-hero` (draft); ramki „Menu” na Home.
-  Locations `uUDtekXyR` na Tablet i Phone, footer-bottom A na T/P i Footer Bar Phone dziedziczyły 60 - przypięte na 60, żeby się nie zmieniły (do decyzji Piotra).
+  Locations `uUDtekXyR`: Tablet 24 (prośba Piotra, 2026-12-10), Phone zostaje 60. Footer-bottom A na T/P i Footer Bar Phone dziedziczyły 60 - przypięte na 60.
 
 ### 2026-12-10 · Figma: rysunki ze strony 404 w stanie przed ruchem - ✅
 - Prośba Piotra: w Figmie „E.D. Web” (plik `vsT7YlvsonKK7PozxBOnsw`), strona „grafiki” (`549:220`) mają być wszystkie grafiki
