@@ -209,6 +209,8 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   (`9540:527`, wyśrodkowane, odstęp 8) - „Przekaż dane” (`9539:547`, bez zmian koloru). Komponent `9359:339` nie ruszony.
 - 2026-12-10 - „Złóż oświadczenie” przekolorowany na bardziej wyróżniający się (prośba użytkownika): tło i obrys żółte `#FFC22B`
   (kolor ostrzeżenia z systemu), tekst i strzałka `#052C65` (kontrast ok. 10:1). Alternatywy do rozważenia: zieleń `#027D06`, błękit `#0562AF`.
+- 2026-12-10 - żółty odrzucony (za „groźny”) → „Złóż oświadczenie” niebieski `#0562AF` (kolor linków z systemu), tekst i strzałka białe.
+  Skróty w tej karcie (tylko Desktop Large) szerokie na 260 px: ramka „Skróty” `9539:545` stała szerokość 260, przyciski i „lub” Fill.
 
 ## Do zrobienia
 
