@@ -100,6 +100,8 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   (zdjęcie na górze, etykieta muzealna, grafika w tle, grafika z boku, cytat artystki, pasek kadrów, pełne zdjęcie, praktycznie, pocztówka, trasa).
   Do wyboru przez Piotra. Wymyślone na potrzeby makiety (do potwierdzenia, jeśli wejdą na stronę): dane praktyczne w wariancie 08
   (dostęp, status, sezon, czas dojścia), współrzędne w wariancie 10, kadry w wariancie 06 (jedno zdjęcie w różnych przycięciach).
+  Wariant 03 ma od 2026-12-10 tło całej sekcji: białe warstwice terenu (SVG 1200 × 762, najniższa warstwa, zablokowana) -
+  plik `content/mapy/topografia-tlo.svg` (wygenerowany skryptem, linie grubsze co 5. poziom, część przerywana).
 - [ ] **Locations:** sprawdzić w Preview wjeżdżanie paneli, zakładki 48 px i moment zmiany mapy (kroki scrolla).
 - [ ] **Locations:** zaakceptować copy panelu „Across Europe” (propozycja).
 - [ ] **Locations:** Słoneczny Stwór - opis, Context, Material, link See more; Kłos - opis, rok, Context, Material (od artystki).
