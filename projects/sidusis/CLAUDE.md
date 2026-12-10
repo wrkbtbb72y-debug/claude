@@ -82,6 +82,13 @@ Strony pliku (sprawdzone 2026-12-03, kolejność jak w Figmie; separatory `____`
 
 Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie.
 
+### Strona „0.0 LANDING PAGE - niezalogowani” (`7106:16182`)
+
+| Węzeł | Co to |
+|---|---|
+| `7724:3740` | „landing - verified” - landing po zalogowaniu |
+| `7724:3961` | kafelek powitalny „Witaj ponownie, …” (1200 × 235) z grafiką kuli ziemskiej i koperty po prawej - wzór dla banera „Miło Cię widzieć” z produkcji (2026-12-10) |
+
 ### Strona „dashboard” (`9356:2`)
 
 | Węzeł | Co to |
