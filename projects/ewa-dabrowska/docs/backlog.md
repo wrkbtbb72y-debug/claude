@@ -115,6 +115,12 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   Poprawki tego samego dnia (wszystkie 10): nagłówek „Discover the art on site” 36 px pod paskiem (padding intro 101 → 36),
   warstwice zanikają gradientem (maska alfa: pełne do 25 % wysokości ramki, znikają przy 55 %); 04, 05, 09: kafelek 480 px (był 360/324/380),
   stos od y 200.
+  **Seria „wariant 02 (mapa i kafelek 349)” (2026-12-10):** sekcja `751:99` (pod serią 743:79), 8 wariantów na bazie 743:201.
+  Warstwice: maska alfa pełna do 30 % wysokości ramki, znikają przy 50 %. Grafiki prac mniejsze i cieńsze (linie ×0,45-0,6).
+  1 dopracowany układ (pasek z segmentami 01-04), 2 wszystkie kafelki białe (ciemny przycisk, kropki), 3 kolory z prac
+  (link z podkreśleniem, cienki pasek z nazwą), 4 kafelki lecą do góry i znikają pod górnym paskiem (bez stosu, kroki z nazwami;
+  opis Kłosa = TODO), 5 mniejsza grafika (para przycisków + „Directions”), 6 grafika jako znak w rogu (duży licznik „04”),
+  7 przycisk jako stopka kafelka (podziałka), 8 białe kafelki z kolorowym paskiem (kolorowe segmenty). Do wyboru przez Piotra.
 - [ ] **Locations:** sprawdzić w Preview wjeżdżanie paneli, zakładki 48 px i moment zmiany mapy (kroki scrolla).
 - [ ] **Locations:** zaakceptować copy panelu „Across Europe” (propozycja).
 - [ ] **Locations:** Słoneczny Stwór - opis, Context, Material, link See more; Kłos - opis, rok, Context, Material (od artystki).
