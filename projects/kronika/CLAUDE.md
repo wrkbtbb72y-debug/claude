@@ -2445,6 +2445,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 - **2026-12-10 - wypis „przyciski fonty” (`10519:20187`, strona Buttons) uzupełniony o Uppercase L** (nowy wiersz `11474:1407`: 450 / 14 / LH 1 / LS 2%, wersaliki, wszystkie breakpointy; menu główne, podmenu, „EN”). Przy okazji wiersz Breadcrumbs przesunięty o 8 px (nachodził na Pagination Thin). Inne kroje w przyciskach bez stylu tekstu (do decyzji): 550/15 LS 2% i 350/15 LS 1% w Drawer Mobile, 500/15 LH 20 („Szczegóły”, „Edytuj”), 600/18 „A+”, Inter Semi Bold ~10 px w liczniku „Adnotacje”.
 
+- **2026-12-10 - licznik „Adnotacje” (Badge / Notification) z Inter Semi Bold na Aspekta 600 / 10 px / LH 100%**, wyśrodkowany w kółku 16 px. Poprawione 11 aktywnych wystąpień: Buttons `8351:120901`, linki i tertiary `9258:26323`, 9. Zarządzanie obiektami (9×). Ramki „nieaktualne” i pinezki mapy (Inter Bold 13) bez zmian.
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
