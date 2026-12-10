@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-10 · Figma: rysunki ze strony 404 w stanie przed ruchem - ✅
+- Prośba Piotra: w Figmie „E.D. Web” (plik `vsT7YlvsonKK7PozxBOnsw`), strona „grafiki” (`549:220`) mają być wszystkie grafiki
+  prac w wersji ze strony 404, sprzed animacji (bez tańca, mrugania, uniesionej ręki, kropli deszczu itd.).
+- Nowa ramka **„Grafiki 404 - stan przed ruchem”** `728:2` (x 0, y 720, pod „Ikony prac (SVG)” `551:2`): 22 rysunki z tablicy
+  `DRAWINGS` w `ArtworkMorph404.tsx` 1:1 (te same ścieżki, grubości i krycia), tusz #1F1F1F, zaokrąglone końce, układ
+  i nazwy warstw jak w ramce ikon. Zgodność sprawdzona sumą kontrolną każdego rysunku (kod Framera vs import w Figmie).
+- Różnice względem ikon `551:2`: m.in. Herd (trzy stworzenia), Wszechkarmicielka (wymiona i prosięta z ogonkami), Kłos (totem
+  w lesie), Do siebie (dłuższe nogi). Przy kolejnych zmianach rysunków 404 ramkę trzeba zaktualizować ręcznie.
+
 ### 2026-12-09 · Locations: mniejsza pinezka na Tablet i Phone - ✅
 - Prośba Piotra. Pinezka miała stałe 36 × 49 px, a mapa na Tablet ma ok. 326 px, na Phone ok. 112 px szerokości, więc zasłaniała dużą część ryciny.
 - Decyzja: zmienna komponentu locations-map **Pin scale** (scale ramek pinezek, punkt odniesienia dół-środek, więc grot się nie przesuwa).
