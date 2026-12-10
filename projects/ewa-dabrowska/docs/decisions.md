@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-10 · /prace: alternatywna sekcja Locations z kafelkami (tylko desktop) - 🟡
+- Prośba Piotra: zbudować we Framerze wersję z makiet Figma `758:594` pod obecną sekcją, starą tymczasowo ukryć; na razie tylko desktop;
+  kafelki wjeżdżają od dołu i znikają za górną krawędzią, mapa po lewej zmienia się na tę od widocznego kafelka; tylko natywne funkcje Framera.
+- Zrobione: sticky scena 100vh (tło-topografia, pasek IN SITU, mapa) + kolumna kafelków w normalnym przepływie nad sceną; mapa = nowy komponent
+  z 4 wariantami przełączany Scroll Variantem po znacznikach. Stara sekcja ukryta na Desktop/DL, widoczna na Tablet/Phone.
+- Przyjęte bez makiety (do oceny w Preview): odstęp między kafelkami 240 px; scena puszcza, gdy ostatni kafelek jest na środku (potem całość
+  odjeżdża w górę); mapa zmienia się w połowie drogi między kafelkami (liczone dla ekranu ~800 px).
+- Odstępstwo od reguł marki (bez zaokrągleń i cieni): kafelki, mapa i przycisk mają zaokrąglenia i cień, bo tak jest w makiecie Piotra.
+- Brak w nowej wersji (bo brak w makiecie): nagłówek „Discover the art on site”, pasek postępu, opisy prac.
+
 ### 2026-12-10 · Pełzacze: rycina mapy przerysowana wektorowo (ostra, SVG) - ✅
 - Prośba Piotra: „obraz mapy - Pełzacze (Zawoja)” był nieostry (miękki w 1:1, plik 408 KB przy ~1 MB innych map). Przerysować tak,
   by wyglądał tak samo, był ostry i dało się go wyeksportować do SVG; wstawić we Framerze i Figmie tak jak pozostałe mapy.

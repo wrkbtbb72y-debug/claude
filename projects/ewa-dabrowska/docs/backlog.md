@@ -95,6 +95,12 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] **Locations (/prace):** grafiki lokalizacji dla ~~Słonecznego Stwora~~, ~~Kłosa~~ (✅ 2026-12-05) i Pełzaczy (teraz placeholder: drugie ujęcie Herd bez znacznika, 2026-12-08) - podmienić fill
   warstw „map image (zoomed)” w komponencie locations-map.
 - [x] ~~**Locations:** link „Open all locations in Google Maps”~~ - zastąpiony paskiem postępu (2026-12-05). Mapa My Maps (`content/mapa-prac.kml`) może wrócić gdzie indziej, np. w Exhibitions.
+- [x] ~~**Locations v3 - kafelki we Framerze (Desktop + DL)**~~ (2026-12-10) - sekcja `w0o7TOk6H`, opis w framer-map.md. Do zrobienia:
+  - [ ] Sprawdzić w Preview: tempo kafelków, moment zmiany mapy, koniec sekcji (różne wysokości okna).
+  - [ ] Decyzja: zostaje v3 czy wraca v2 → usunąć nieużywaną sekcję (i jej komponenty).
+  - [ ] Wersja Tablet / Phone dla v3 (teraz tam widoczna stara v2).
+  - [ ] Link Maps dla „Warsaw, Poland” (Słoneczny Stwór) - brak też w v2.
+  - [ ] Kotwica `#locations` jest na ukrytej starej sekcji - jeśli coś do niej linkuje na desktopie, przenieść `elementId` na v3.
 - [ ] **Locations - kafelki zamiast paneli (pomysł Piotra, 2026-12-10):** w Figmie „E.D. Web”, strona „Locations - works”, sekcja
   „Locations - kafelki nachodzące na siebie - 10 wariantów” (`736:41`) - 10 kopii makiety „stan 2 (Pełzacze)” z różną treścią kafelka
   (zdjęcie na górze, etykieta muzealna, grafika w tle, grafika z boku, cytat artystki, pasek kadrów, pełne zdjęcie, praktycznie, pocztówka, trasa).
