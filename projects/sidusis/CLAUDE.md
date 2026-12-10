@@ -219,6 +219,12 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 - 2026-12-10 - szerokość skrótów w karcie „Na skróty” = 75% szerokości treści karty (408 - 2 × 24 = 360 → 270 px), na oryginale
   i trzech kopiach. Figma nie ma szerokości w %, więc stałe 270 - przy zmianie szerokości karty przeliczyć. Kopia `9546:562` ma
   własną przebudowę użytkownika (ramka `9547:926` z pytaniem i skrótami, przyciski Fixed) - zachowana.
+- 2026-12-10 - plansza „Propozycje - kafelek „Na skróty”” `9551:616` (x 14591, y -27838), przyciski na pełną szerokość, główny `#00786B`,
+  ikony FA Free `file-signature` / `file-arrow-up` / `circle-check` / `arrow-right` (wektory z pakietu `@fortawesome/free-solid-svg-icons` 6.7.2):
+  A - dwie ścieżki z własnymi pytaniami (pytanie Lato Bold 16/24), linia zamiast „lub” - rekomendacja; B - pytanie jako nagłówek
+  (Lato Bold 18/26) + separator „lub” na całą szerokość; C - A + pasek 6 px u góry i tytuł „Dopełnij obowiązek sprawozdawczy”;
+  D - stan po złożeniu oświadczenia (data przykładowa - TODO). Etykieta „Na skróty” Lato Bold 14/20 `#0562AF`.
+  Copy „Świadczysz takie usługi?” - propozycja do akceptacji. Wybór wariantu - TODO (użytkownik).
 
 ## Do zrobienia
 
