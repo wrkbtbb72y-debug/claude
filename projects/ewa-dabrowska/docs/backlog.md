@@ -121,6 +121,8 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   (link z podkreśleniem, cienki pasek z nazwą), 4 kafelki lecą do góry i znikają pod górnym paskiem (bez stosu, kroki z nazwami;
   opis Kłosa = TODO), 5 mniejsza grafika (para przycisków + „Directions”), 6 grafika jako znak w rogu (duży licznik „04”),
   7 przycisk jako stopka kafelka (podziałka), 8 białe kafelki z kolorowym paskiem (kolorowe segmenty). Do wyboru przez Piotra.
+  Kopia Piotra `755:133` (02 białe, bez nagłówka i stosu): mapa 520 × 600 od y 81, bez paska postępu, kafelek wyśrodkowany
+  w pionie względem mapy (y 207). Zdjęcie mapy 810 × 505 jest tu powiększone ×1,19 - na stronę potrzebny większy plik mapy.
 - [ ] **Locations:** sprawdzić w Preview wjeżdżanie paneli, zakładki 48 px i moment zmiany mapy (kroki scrolla).
 - [ ] **Locations:** zaakceptować copy panelu „Across Europe” (propozycja).
 - [ ] **Locations:** Słoneczny Stwór - opis, Context, Material, link See more; Kłos - opis, rok, Context, Material (od artystki).
