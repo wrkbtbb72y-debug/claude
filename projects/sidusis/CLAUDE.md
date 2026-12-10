@@ -253,6 +253,8 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   C wyrazisty 28/36, 16, 16; D jak powitanie 32/40, 20, 16; E para tytuł+opis 24/32, 8, 20. Wybór - TODO (użytkownik).
   Wysokość kafelka może się różnić między wariantami (użytkownik) → margines góra/dół: A 24, B 32, C 40, D 48, E 36 (poziomy 28 bez zmian,
   żeby tekst trzymał linię z innymi kartami). Wysokości: A 172, B 200, C 224, D 248, E 208.
+  F `9570:651` - standard kart dashboardu `9539:472` (sprawdzony): padding 24 wszędzie, tytuł Lato Bold 20/28 `#052C65`, tytuł → opis 16,
+  opis Lato Regular 16/26 `#212529`, opis → link 8, link Lato Bold 14/20 `#0562AF` + podkreślenie (jak „Zmień ustawienia”). Wysokość 172.
 
 ## Do zrobienia
 
