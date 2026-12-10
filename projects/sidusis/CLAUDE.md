@@ -248,6 +248,9 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   padding 32/28, wysokość Hug (208), szerokość Fill, obrys poza layoutem. Grafika `9556:2081` „Grafika (absolutnie, do prawej)” - pozycja
   absolutna, przypięta do prawej, pod tekstem. „Treść kafelka” `9556:2082` (stała szer. 577, gap 24): „Tytuł” `9556:2086` (Lato Bold 24),
   „Opis i link” `9556:2085` (gap 12): „Opis” `9556:2065`, „Link - Złóż nowe oświadczenie” `9556:2041` (Hug). Teksty bez zmian.
+- 2026-12-10 - plansza `9568:634` pod makietą `9556:1736` (x 25409, y -28046): 5 kopii kafelka z innym tytułem i odstępami
+  (obecnie tytuł 24/32, tytuł → opis 24, opis → link 12): A zwarty 20/28, 12, 8; B zrównoważony 24/32, 16, 12 (rekomendacja);
+  C wyrazisty 28/36, 16, 16; D jak powitanie 32/40, 20, 16; E para tytuł+opis 24/32, 8, 20. Wybór - TODO (użytkownik).
 
 ## Do zrobienia
 
