@@ -2422,7 +2422,34 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 - **2026-12-10 - komunikaty bez przycinania tekstu** (prośba użytkownika: „nie dawać clip content we frameach w tych komunikatach”, przycięte „j” w „Zarejestruj konto”). Wyłączone `clipsContent` w ramkach „Treść” wariantów Alert (4: `11227:14620`, `:14633`, `:14646`, `:14659`) i Baner systemowy (3: `11228:14617`, `:14630`, `:14643`); Toast i Link już bez przycinania, 21 instancji bez nadpisań. Zasada: w alertach/banerach/toastach żadna ramka z tekstem nie przycina treści.
 
+- 2026-12-10 - **Figma (ORYGINAŁ, link użytkownika do oryginału): „Specyfikacja przycisków” `8578:129842` na stronie „Buttons”
+  przebudowana na układ poziomy w grupach** (prośba użytkownika: specyfikacja ma opisywać typy, kategorie i budowę
+  przycisków, nie być wykazem wszystkich przycisków; układ mniej pionowy). Komponentów i instancji **nie zmieniano**
+  (zasada użytkownika z tej sesji: „nie zmieniaj nic w samych komponentach przycisków”) - tylko ramki-kontenery.
+  - Ramka 1343 → **2568 px** szerokości (prawa krawędź bez zmian, x 5678), wysokość 3945 → ok. 3100. Biały panel
+    „Przyciski – specyfikacja” `8475:125989`: padding 40, odstęp grup 80; separatory i stary nagłówek „Rodzaje
+    buttonów” `8489:185` usunięte.
+  - Grupy (nagłówek = kopia dawnego „Rodzaje”: 24/500, kreska 2 px pod spodem; pod nim wiersz kart, odstęp 80):
+    **Podstawy** `11461:1407` (kolumna „Kolory i ikony” `11461:1411` + Fonty), **Budowa przycisku** `11461:1412`
+    (Wysokość 46 px, Wysokość 44 px, Anatomia, Same ikony), **Rodzaje przycisków** `11461:1416` (Primary, Secondary,
+    Tertiary), wiersz `11461:1420` z grupami **Linki i nawigacja** `11461:1421` (Linki, Breadcrumbs) i **Stany**
+    `11461:1425` (Disabled).
+  - Każda sekcja jest teraz kartą pionową (opis maks. 480 px nad przykładami, odstęp 24, bez przycinania) o stałej
+    szerokości: 46 px 540, 44 px 620, Anatomia 580, Same ikony 380, Primary 620, Secondary 580, Tertiary 900, Linki 560,
+    Breadcrumbs 800, Disabled 420, Fonty 910. Nazwy warstw poprawione (było kilka „Sekcja – Przyciski secondary”):
+    „Sekcja – Primary / Secondary / Tertiary / Linki / Same ikony / Disabled”.
+  - **„Kolory podstawowe”** `8434:125525` (1370 px) i **„Ikony”** `8434:125565` (760 px) **przeniesione z „Przyciski –
+    przegląd”** do grupy Podstawy (bez białego tła, ramki i paddingu, jak inne karty).
+  - Nic do przeniesienia (zmiana w oryginale). Punktu w historii wersji nie dało się zapisać z API - cofnięcie przez
+    historię wersji Figmy (stan sprzed 2026-12-10 popołudnia).
+
 ## Do zrobienia
+
+- [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
+      w sekcjach „Wysokość 46 px” / „Wysokość 44 px” zamiast wykazu konkretnych przycisków („Jak zarejestrować
+      instytucję”, „Zmień hasło”…) pokazać typy (tekst, tekst + ikona po prawej / po lewej, sama ikona) z wymiarami;
+      Tertiary - czy przykłady „Filtry / Tabele / Stopka” zostają; wspólna sekcja „Stany” (domyślny / hover / focus /
+      nieaktywny) zamiast stanów rozproszonych po kartach; pusta przestrzeń pod „Ikony lucide”.
 
 - [ ] Figma, „1. formularz rejestracyjny” (2026-12-09): do decyzji - samodzielne linki „Zapomniałeś hasła?” (logowanie
       formularzem ×4 + „Kontekst komunikatów” ×1) zamienić na instancje „Link” `10830:1415`?; usunąć luźną ramkę
