@@ -207,6 +207,8 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   pytanie „Nie świadczysz usług stacjonarnego szerokopasmowego dostępu do Internetu?” (Lato Regular 16/26 `#212529`, `9540:526`),
   skróty „Złóż oświadczenie” (instancja `9539:546` z override: tło i obrys `#052C65`, tekst i strzałka białe) - „lub”
   (`9540:527`, wyśrodkowane, odstęp 8) - „Przekaż dane” (`9539:547`, bez zmian koloru). Komponent `9359:339` nie ruszony.
+- 2026-12-10 - „Złóż oświadczenie” przekolorowany na bardziej wyróżniający się (prośba użytkownika): tło i obrys żółte `#FFC22B`
+  (kolor ostrzeżenia z systemu), tekst i strzałka `#052C65` (kontrast ok. 10:1). Alternatywy do rozważenia: zieleń `#027D06`, błękit `#0562AF`.
 
 ## Do zrobienia
 
