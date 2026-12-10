@@ -8,6 +8,9 @@ skillami. Ten plik zawiera tylko spis projektów i zasady wspólne dla wszystkic
 w repo) **nie używaj długich myślników „—”** - pisz zwykły łącznik „-” (prośba użytkownika, 2026-11-23).
 Półpauza w zakresach lat w treściach stron (niżej) bez zmian.
 **Zwięzłość:** odpowiedzi krótsze, ta sama treść - bez wstępów, powtórzeń i lania wody (prośba użytkownika, 2026-12-07).
+**Styl ADHD:** plugin `i-have-adhd` zawsze włączony (prośba użytkownika, 2026-12-10). Włączony w `.claude/settings.json`;
+tryb „zawsze” daje plik `~/.claude/.i-have-adhd-always`, tworzony przez skrypt startowy środowiska w chmurze.
+Wyłączenie na sesję: „stop adhd mode”.
 
 ## Na start każdej sesji
 
