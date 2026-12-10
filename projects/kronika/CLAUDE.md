@@ -2449,6 +2449,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 - **2026-12-10 - numery na pinezkach mapy z Inter Bold 13 na Aspekta 700 13** (20 tekstów w ramkach „badge” 30×30): strona „1. Main - Pinezki” (`1536:2298`, ramki „nowe” `2472:9117` i `8053:14294`) oraz „16.07 - Mockups - All” (`6761:3231`). Rozmiar, kolory i wyśrodkowanie bez zmian.
 
+- **2026-12-10 - wypis „przyciski fonty” (`10519:20187`, Buttons) ostylowany jak „Tabela fontów” (`10479:95423`, Typography)**: wiersze to kopie wierszy wzoru (Nagłówek kolumn, Legenda, Grupa - Przyciski, Button…Breadcrumbs, Uppercase L ze zmienionym „Zastosowaniem”), ramka 2060 px z obrysem #D9D9DE 2 px. Stare wiersze w ukrytej ramce „Poprzednia wersja (ukryta)” `11483:2001`. Zmiana danych stylu = popraw w obu tabelach.
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
