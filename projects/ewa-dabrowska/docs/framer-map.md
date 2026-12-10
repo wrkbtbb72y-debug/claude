@@ -211,7 +211,10 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   + przycisk **Tile button (pill)** `ek4jHcxpT` (Night, radius 99, padding 10/18, Meta biały + strzałka; hover = wariant gestu `kX9U8eTPE` z Ink;
   zmienne Label / Link; link „See the work” → `/prace/:slug` jak w starej sekcji).
 - **Zmiana mapy:** komponent **locations-map (tiles)** `nOWlx9rUb` - warianty Herd `Fm7Vb_6Df` / Słoneczny Stwór `Aw0L7tnbE` / Kłos `TAjUnv7z2` /
-  Pełzacze `HiDpOiqJt` (4 warstwy zdjęć, przenikanie opacity, tween 0,6 s; bez pinezek). Na instancji Scroll Variant (onScrollTarget, próg 0,
+  Pełzacze `HiDpOiqJt` (4 warstwy zdjęć, przenikanie opacity, tween 0,6 s). **Pinezki** (od 2026-12-10, pozycje 1:1 ze starej
+  `locations-map` `zr0N96A40`): w każdej warstwie ramka 25 × 34 (centerAnchor w %, transformOrigin 50%/100%) + SVG #4F190C - Herd `Sov9wX1QJ`
+  50/51,5 % · Słoneczny Stwór `hDImHvpuL` 51/50,5 % · Kłos `n65MaSiYR` 49/52,5 % · Pełzacze `hfpEGIZpC` 51/52,5 %; w wariantach nieaktywnych
+  pinezka ma opacity 0 i Y o 6 pkt % wyżej (spada / unosi się przy zmianie). Bez zmiennej „Pin scale” (stała wielkość). Na instancji Scroll Variant (onScrollTarget, próg 0,
   replay) ze znacznikami w scroll body (absolute, szer. 1 px): herd `WS9TfZj4u` [−800, 869] · slon `AMGbYGRLs` [869, 589] · klos `aniQKAZ0f`
   [1458, 589] · pelz `rAsLIILm6` [2047, 1300]. Granice = połowa drogi między środkami kafelków przy założeniu ekranu ~800 px wysokości
   (wzór: vh/2 + 469 + 589·i; skok kafelków 589 = 349 + 240). Przy zmianie gapu/wysokości kafelka przeliczyć znaczniki.
