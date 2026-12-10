@@ -2443,6 +2443,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   - Nic do przeniesienia (zmiana w oryginale). Punktu w historii wersji nie dało się zapisać z API - cofnięcie przez
     historię wersji Figmy (stan sprzed 2026-12-10 popołudnia).
 
+- **2026-12-10 - wypis „przyciski fonty” (`10519:20187`, strona Buttons) uzupełniony o Uppercase L** (nowy wiersz `11474:1407`: 450 / 14 / LH 1 / LS 2%, wersaliki, wszystkie breakpointy; menu główne, podmenu, „EN”). Przy okazji wiersz Breadcrumbs przesunięty o 8 px (nachodził na Pagination Thin). Inne kroje w przyciskach bez stylu tekstu (do decyzji): 550/15 LS 2% i 350/15 LS 1% w Drawer Mobile, 500/15 LH 20 („Szczegóły”, „Edytuj”), 600/18 „A+”, Inter Semi Bold ~10 px w liczniku „Adnotacje”.
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
