@@ -2409,6 +2409,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   formularza” `11269:16034`. Uwaga: wzornik alertów leży teraz na stronie **„alerty, pole formularza”** `11257:68971`
   (przeniósł użytkownik). Nie ruszane: niebieskie „Password requirements” na „7. Moje konto” (zwykłe ramki, nie instancje).
 
+- 2026-12-10 - **Typ „Informacja” → „Informacja neutralna”** (decyzja użytkownika) w zestawach „Alert” `11227:14668`, „Baner
+  systemowy” `11228:14652` i „Toast” `11228:14687` (warianty `11227:14616`, `11228:14613`, `11228:14667` - zmiana nazwy, wygląd
+  bez zmian, 12 instancji podpiętych dalej). Zaktualizowane: nazwa w tabeli typów, opisy zestawów, opisy 2 makiet kontekstu.
+
 ## Do zrobienia
 
 - [ ] Figma, „1. formularz rejestracyjny” (2026-12-09): do decyzji - samodzielne linki „Zapomniałeś hasła?” (logowanie
