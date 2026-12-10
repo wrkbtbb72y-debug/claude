@@ -238,6 +238,9 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   o nieświadczeniu usług … i nieplanowaniu inwestycji.” (`9556:1999`, Roboto 16/24, szer. 620), „Jeśli sytuacja się zmieniła …,
   ponownie złóż oświadczenie.” (`9556:1998`, szer. 570, „oświadczenie” jako link Roboto Bold `#0562AF` z podkreśleniem).
   Teksty leżą pod grafiką (poświata od x ≈ 690) - akapity nie mogą być szersze niż ~620, inaczej giną pod bielą. Blok wyśrodkowany w pionie.
+- 2026-12-10 - ten sam kafelek, tekst zredagowany (roboczy „nie brzmiał”): „Twoje oświadczenie zostało przekazane: nie świadczysz usług
+  stacjonarnego szerokopasmowego dostępu do Internetu i nie planujesz inwestycji.” + „Jeśli Twoja sytuacja się zmieni, złóż nowe
+  oświadczenie.” (link na całym „złóż nowe oświadczenie”). Forma „Ty”, bez rodzaju gramatycznego; „dopełniony” jak „Dopełnienie obowiązku” na dashboardzie.
 
 ## Do zrobienia
 
