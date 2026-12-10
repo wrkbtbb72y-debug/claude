@@ -203,6 +203,11 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 - 2026-12-04 - plansza porównawcza `9415:1088`: 1 błękit `#C9DDF5`, 2 szałwia `#E3F2EF` (obecny), 3 ciepła szarość `#F1EFEA`,
   4 biel + pas `#C9DDF5` pod tytułem, 5 biel + lewy pas 6 px `#00786B` i pełne kółka ikon. Wybór - TODO (użytkownik).
 
+- 2026-12-10 - „Desktop Large” `9539:472`, sekcja „Zasięgi sieci”, karta „Na skróty” `9539:543` - wg screena użytkownika:
+  pytanie „Nie świadczysz usług stacjonarnego szerokopasmowego dostępu do Internetu?” (Lato Regular 16/26 `#212529`, `9540:526`),
+  skróty „Złóż oświadczenie” (instancja `9539:546` z override: tło i obrys `#052C65`, tekst i strzałka białe) - „lub”
+  (`9540:527`, wyśrodkowane, odstęp 8) - „Przekaż dane” (`9539:547`, bez zmian koloru). Komponent `9359:339` nie ruszony.
+
 ## Do zrobienia
 
 - Dashboard Ministerstwa Cyfryzacji - desktop, tablet i mobile gotowe („DL” `9509:238`), otwarte pytania w `dashboard-mc.md`.
