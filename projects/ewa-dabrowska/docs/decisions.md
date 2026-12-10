@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-10 · Phone: boczny padding 16 px na całej stronie - ✅
+- Prośba Piotra: na mobile wszędzie boczny padding 16 px (wcześniej 20 / 60, a Home już 16).
+- Zmienione na Phone: /prace works-main `W2sobAmNN` (20 → 16) i locations `uUDtekXyR` (60 → 16; góra/dół 100/120 bez zmian);
+  strona pracy main `JnW2jOBtL` (20 → 16); szablon Navi-Footer footer-top `M_fSPXRNs` i footer-bottom B `ekLgvhKcb` (20 → 16),
+  ukryty footer-bottom A (60 → 16); Footer Bar warianty Phone (60 → 16); navi-top na Phone (Home i szablon) naviMainPadding 12 → **12 16**,
+  żeby logo stało w linii z treścią.
+- Bez zmian: wewnętrzne paddingi elementów (panele Locations, przyciski, back link), szkice `/home-white`, `/home-alt-hero`.
+- Znany problem (sprzed zmiany): Locations na Phone to nadal grid 2 kolumny - panele wychodzą poza prawą krawędź ekranu.
+
 ### 2026-12-10 · Boczne marginesy: Desktop 40 px (było 60), Tablet 24 px (było 32) - ✅
 - Prośba Piotra: wszędzie, gdzie padding boczny na Desktop był 60, ma być 40; na Tablet 32 → 24.
 - Desktop (i Desktop Large /prace) → 40: Home content-wrappery `B6HXQBGBX`, `euq1Rn0pR`, `qSgkvVUBV`, footer-top `MHdT4Wq2n`,
