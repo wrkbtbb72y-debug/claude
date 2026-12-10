@@ -256,6 +256,12 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   F `9570:651` - standard kart dashboardu `9539:472` (sprawdzony): padding 24 wszędzie, tytuł Lato Bold 20/28 `#052C65`, tytuł → opis 16,
   opis Lato Regular 16/26 `#212529`, opis → link 8, link Lato Bold 14/20 `#0562AF` + podkreślenie (jak „Zmień ustawienia”). Wysokość 172.
 
+- 2026-12-10 - makieta „… „Złóż oświadczenie” 1 morska zieleń” (desktop `9556:1736`, 1440 × 1080, powitanie + kafelek
+  „Oświadczenie aktualne - B” `9565:2088`) dostała breakpointy, na prawo od niej (y -31437):
+  Tablet `9572:634` (810 × 1080, z klonu „Tablet” `9453:167` bez sekcji; kafelek `9572:788`: tekst w kolumnie 360, grafika
+  przeskalowana ×0,6 i przypięta do prawego dolnego rogu - jak na desktopie), Mobile `9572:802` (390 × 875, z klonu „Mobile” `9453:321`;
+  kafelek `9572:956`: padding 24 i tytuł 20/28 jak karty mobile, tekst na całą szerokość, grafika ukryta - zasłaniałaby tekst).
+
 ## Do zrobienia
 
 - Dashboard Ministerstwa Cyfryzacji - desktop, tablet i mobile gotowe („DL” `9509:238`), otwarte pytania w `dashboard-mc.md`.
