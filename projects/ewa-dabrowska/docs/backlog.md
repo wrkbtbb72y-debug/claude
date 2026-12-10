@@ -111,6 +111,9 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   szerokość z mapą w kafelku, 06 zakładki z nazwami poprzednich prac, 07 kolumny zamienione, 08 mapa = kafelek 440, 10 lista prac
   + mapa w kafelku. W 02-10 nagłówek 44 px (było 60) i kolorowe kafelki pod spodem - propozycje kolorów spoza tokenów
   (Herd #C8BBA8, Słoneczny Stwór #E6D3A3, Kłos #C9D0BC; tokeny Card Stone/Straw/Lichen były prawie niewidoczne). Do wyboru przez Piotra.
+  Poprawki tego samego dnia (wszystkie 10): nagłówek „Discover the art on site” 36 px pod paskiem (padding intro 101 → 36),
+  warstwice zanikają gradientem (maska alfa: pełne do 25 % wysokości ramki, znikają przy 55 %); 04, 05, 09: kafelek 480 px (był 360/324/380),
+  stos od y 200.
 - [ ] **Locations:** sprawdzić w Preview wjeżdżanie paneli, zakładki 48 px i moment zmiany mapy (kroki scrolla).
 - [ ] **Locations:** zaakceptować copy panelu „Across Europe” (propozycja).
 - [ ] **Locations:** Słoneczny Stwór - opis, Context, Material, link See more; Kłos - opis, rok, Context, Material (od artystki).
