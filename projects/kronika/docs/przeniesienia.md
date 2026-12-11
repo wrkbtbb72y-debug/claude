@@ -80,6 +80,15 @@ pozycja dostaje `[x]`.
       „Pole formularza” `11243:47824` - wkleić 4 wiersze na końcu.
       Uwagi: instancje „Pole formularza”, „Alert” i „Link” - po wklejeniu sprawdzić, czy wskazują na komponenty oryginału.
 
+- [ ] 2026-12-11 - **„Pole formularza”: etykiety stanów nad wariantami** (prośba użytkownika). W zestawie
+      `12100:3684` padding górny 48 → 64, odstęp między rzędami wariantów 56 → 80. Etykiety nie mogą leżeć w zestawie
+      wariantów, więc w ramce „Komponent” `12100:3680` jest nowa ramka **„Etykiety stanów”** `12126:7749` (pozycja
+      absolutna, nałożona na zestaw, bez przycinania) z 16 tekstami: nazwa stanu z wariantu (Domyślny, Hover, Focus,
+      Wypełnione, Błąd, Poprawne, Tylko do odczytu, Nieaktywne) 16 px nad każdym wariantem; styl „Uppercase S”, #656766
+      (jak „PRZYPADEK” w „Przypadkach użycia”). Kopia: strona „alerty, pole formularza” (`12098:1408`). Oryginał: ta sama
+      ramka „Komponent” w „Pole formularza” `11243:47824` - ustawić padding i odstęp zestawu, wkleić ramkę etykiet
+      w tym samym miejscu. Uwaga: przy przesunięciu lub zmianie wariantów zestawu etykiety trzeba poprawić ręcznie.
+
 ## Przeniesione
 
 - [x] 2026-12-07 - **Rejestracja krok 1 „Formularz rejestracyjny”: Desktop Small, Tablet i Mobile** (kopie makiety
