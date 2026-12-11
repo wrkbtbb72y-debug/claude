@@ -196,3 +196,6 @@ pozycja dostaje `[x]`.
       Wciśnięty: tło (i ramka) #9A1C31, tekst i ikona białe. Nieaktywny: krycie 50 %. Opis wiersza w tabeli „Nowe przyciski” zaktualizowany.
       Kopia: strona „Buttons”, wiersz `12132:1410`. Oryginał: przenieść razem z wpisem o nowym przycisku (zastąpić cały zestaw).
       Uwaga: Ramka używa ikony user-minus, Tło - user-x (do ujednolicenia, jeśli użytkownik zdecyduje).
+      2026-12-11 (później): **usunięty rząd Typ=Z tekstem, Styl=Ramka** (prośba użytkownika) - zestaw ma 10 wariantów: Z tekstem-Tło
+      i Sama ikona-Ramka × 5 stanów. Luźna instancja dawnego wariantu Ramka/Hover na stronie „zarz userami” (`12133:19923`)
+      straciła komponent główny (wygląd bez zmian). Opis wiersza w tabeli (drugi tekst w „Opis”) usunął użytkownik - nie odtwarzano.
