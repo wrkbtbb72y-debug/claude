@@ -234,7 +234,8 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   pionowo dopasowane do linii grzbietów, łączone szwem min. błędu); grzbiet tła i linia wzgórza 1. planu dalej opadają, na końcu lekko się podnoszą;
   dół = przecięte kępy drzew domknięte dorysowanymi koronami (styl oryginału: obrys, przerywane granice koron, cień w prawo-dół) + kilka krzaków na łące.
   Ostatnie 6 wierszy i 7 kolumn oryginału (rozmyty brzeg) zastąpione. Linie grzbietów na styku śledzone wg rzeczywistego przebiegu (horyzont: stałe nachylenie od x 1958, bo oryginał tuż przy
-  brzegu lekko się podgina). Plik we Framerze: `3RvpFrF1LVfebXd9j10hBrA1Gd8.webp` (od 2026-12-11, wygładzony styk w prawym górnym rogu).
+  brzegu lekko się podgina). Plik we Framerze: `VWkI0f1aV2VMwkyOFHUWPly7nZM.webp` (od 2026-12-11: wygładzony styk w prawym górnym rogu,
+  nieregularna dolna kępa drzew + kilka luźnych drzewek, korony przenikają się z oryginałem w 22 px nad krawędzią).
   **Pinezki** po rozszerzeniu: centerAnchorX **38,46 %** (= 50 % / 1,3), Y przeliczone (y + 25) / 1,5: miejsce 51,5 → **51 %**, start spadania 45,5 → **47 %**,
   cel znikania 48,5 → **49 %** (wartości „51,5 / 45,5 / 48,5” niżej = względem dawnego kadru). **Pinezki** (od 2026-12-10, pozycje 1:1 ze starej
   `locations-map` `zr0N96A40`): w każdej warstwie ramka 25 × 34 (centerAnchor w %, transformOrigin 50%/100%) + SVG #4F190C - Herd `Sov9wX1QJ` ·
