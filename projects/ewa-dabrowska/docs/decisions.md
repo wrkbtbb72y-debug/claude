@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: kafelki = 70 % szerokości kolumny - ✅
+- Piotr: kafelki na 70 % kolumny (wcześniej 80 %). 378 px na 1200, 462 na 1440, 518 od 1600. Grafiki bez zmian.
+- Na Desktopie (378 px) grafiki Herd i Pełzacze dochodzą do tekstu / przycisku - do decyzji, czy je zmniejszyć.
+
 ### 2026-12-11 · /prace Locations v3: pinezka przy znikaniu unosi się o połowę mniej - ✅
 - Piotr: przy znikaniu pinezka ma się przesuwać trochę mniej w górę. Cel znikania = 48,5 % (3 pkt % nad miejscem 51,5 %, wcześniej 45,5 % = 6 pkt).
 - Spadanie bez zmian: start z 45,5 % w wariancie „no pin” danej pracy. Przy scrollu w górę (powrót) pinezka spada z 48,5 % - krótszy ruch.
