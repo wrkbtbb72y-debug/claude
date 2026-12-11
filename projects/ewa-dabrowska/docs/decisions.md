@@ -5,7 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-11 · /prace Locations v3: mapa = stałe 60 % szerokości stage content - ✅
+### 2026-12-11 · /prace Locations v3: mapa = 50 % szerokości stage content (próba po 60 %) - ✅
+- Piotr: „spróbujmy 50 %”. Instancja `lO2Mg03qu` width 60 % → **50 %**. Mapa 560 × 363 (1200), 680 × 441 (1440), 760 × 492 (1520);
+  prawa krawędź 20 px za połową stacka, 20 px przed kolumną kafelków. Znaczniki: Desktop 1145 / 2011 / 2877, DL 1184 / 2128 / 3072.
+  Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · /prace Locations v3: mapa = stałe 60 % szerokości stage content - ✅ (zastąpione przez 50 %)
 - Prośba Piotra. Wcześniej szerokość mapy = połowa stacka − 20 + 139 px (61 % przy 1200, 59 % przy 1440, 58 % przy 1520).
 - Instancja `lO2Mg03qu` przeniesiona z map cell do `RWqZaJV62` (absolute, left 0, width 60 %, środek w pionie, Scroll Variant zachowany);
   map cell `STXQrL5vU` został pustą rozpórką kolumny. Mapa: 672 × 436 (1200), 816 × 530 (1440), 912 × 591 (1520 - wystaje ok. 37 px ponad
