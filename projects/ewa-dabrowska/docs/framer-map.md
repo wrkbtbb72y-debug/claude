@@ -205,14 +205,14 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   wychodzi za lewą krawędź; na DL skaluje się). Prawa komórka `CdjjbISF3` pusta.
 - **tiles column** `hWdJcIKQC`: gap **517** (Desktop) / **595** (DL) = wysokość mapy przy 1200 / 1440 px (od 2026-12-10, wcześniej 240):
   gdy górna krawędź kolejnego kafelka dotyka dołu mapy, dolna krawędź poprzedniego dotyka jej góry; padding dolny **220** (scena puszcza, gdy ostatni kafelek jest mniej więcej na środku ekranu).
-  Kafelki (`<article>`, 1fr × 349, **maxWidth 560** (od 2026-12-11; kolumna wyrównana do lewej, więc kafelek trzyma się lewej krawędzi kolumny), Paper, ramka 1 px rgba(27,27,27,0.1), radius 16, cień 0 −6 20 rgba(0,0,0,0.06), padding 28, space-between):
+  Kafelki (`<article>`, 1fr × 349, **maxWidth 560** (od 2026-12-11; kolumna wyrównana do lewej, więc kafelek trzyma się lewej krawędzi kolumny), Paper, ramka 1 px rgba(27,27,27,0.1), radius 0 (od 2026-12-11, wcześniej 16), cień 0 −6 20 rgba(0,0,0,0.06), padding 28, space-between):
   Herd `OFWM_G5PP` · Słoneczny Stwór `Ok0CGBP_X` · Kłos `k6o6N8HPx` · Pełzacze `ULOW6nQPs`. W środku: grafika pracy (absolute, SVG z Figmy),
   top (gap 66): overline (Works List Tag, 60% Night: „01 / 04” + materiał) + heading (gap 16: tytuł presetem **Location Tile Title** `rBCcyAYb7`
   (Instrument Serif 46 / 115%, h3) + place: pinezka 10.8 × 14.4 (SVG z Figmy) + Location Place Link; linki Maps jak w starej sekcji, Warsaw bez linku)
   + przycisk **Tile button (pill)** `ek4jHcxpT` (Night, radius 99, padding 10/18, Meta biały + strzałka; hover = wariant gestu `kX9U8eTPE` z Ink;
   zmienne Label / Link; link „See the work” → `/prace/:slug` jak w starej sekcji).
 - **Zmiana mapy:** komponent **locations-map (tiles)** `nOWlx9rUb` - warianty Herd `Fm7Vb_6Df` / Słoneczny Stwór `Aw0L7tnbE` / Kłos `TAjUnv7z2` /
-  Pełzacze `HiDpOiqJt` (4 warstwy zdjęć, przenikanie opacity, tween 0,6 s). **Pinezki** (od 2026-12-10, pozycje 1:1 ze starej
+  Pełzacze `HiDpOiqJt` (radius 0 od 2026-12-11, wcześniej 16; 4 warstwy zdjęć, przenikanie opacity, tween 0,6 s). **Pinezki** (od 2026-12-10, pozycje 1:1 ze starej
   `locations-map` `zr0N96A40`): w każdej warstwie ramka 25 × 34 (centerAnchor w %, transformOrigin 50%/100%) + SVG #4F190C - Herd `Sov9wX1QJ`
   50/51,5 % · Słoneczny Stwór `hDImHvpuL` 51/50,5 % · Kłos `n65MaSiYR` 49/52,5 % · Pełzacze `hfpEGIZpC` 51/52,5 %; w wariantach nieaktywnych
   pinezka ma opacity 0 i Y o 6 pkt % wyżej (spada / unosi się przy zmianie). Bez zmiennej „Pin scale” (stała wielkość). Na instancji Scroll Variant (onScrollTarget, próg 0,

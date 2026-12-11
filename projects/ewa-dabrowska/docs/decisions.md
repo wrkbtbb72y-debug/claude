@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: kafelki i mapa bez zaokrągleń - ✅
+- Prośba Piotra. Radius 16 → 0 na kafelkach `OFWM_G5PP`, `Ok0CGBP_X`, `k6o6N8HPx`, `ULOW6nQPs` i na wariantach mapy
+  `nOWlx9rUb` (`Fm7Vb_6Df`, `Aw0L7tnbE`, `TAjUnv7z2`, `HiDpOiqJt`). Zgodne z zasadą marki „brak zaokrągleń”. Cień kafelków bez zmian.
+  Zmiana od razu w głównej wersji Framera (plan bez branchy).
+
 ### 2026-12-11 · /prace Locations v3: kafelki maks. 560 px, przy lewej krawędzi kolumny - ✅
 - Prośba Piotra: kafelek nie powinien rosnąć bez końca z szerokością ekranu. Kafelki `OFWM_G5PP`, `Ok0CGBP_X`, `k6o6N8HPx`, `ULOW6nQPs`:
   width 1fr + **maxWidth 560 px**; kolumna `hWdJcIKQC` już miała wyrównanie do lewej. Desktop 1200: 520 px (bez zmian), DL 1440: 560 zamiast ok. 640.
