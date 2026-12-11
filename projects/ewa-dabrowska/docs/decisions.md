@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: pinezka spada, gdy kafelek jest na środku mapy, znika, gdy kafelek opuszcza mapę - ✅
+- Piotr: pinezka ma spadać, gdy kafelek jest wyśrodkowany z mapą; dla kafelków 1-3 ma znikać, gdy dolna krawędź kafelka dojdzie do górnej krawędzi mapy.
+- Rozwiązanie: 4 nowe warianty komponentu „bez pinezki” + 11 znaczników scrolla (rycina bez pinezki → pinezka → bez pinezki → następna rycina).
+  Rycina zmienia się jak dotąd (kafelek ok. 60 px na mapie). Opóźnienie spadania 0,35 s usunięte - stany „bez pinezki” same rozdzielają starą i nową pinezkę.
+  Znaczniki liczone dla ekranu ~800 px (jak wcześniej). Zmiana od razu w głównej wersji Framera.
+
 ### 2026-12-11 · /prace Locations v3: ostatni kafelek (Pełzacze) zatrzymuje się środkiem na środku mapy - ✅
 - Piotr: na koniec scrolla Pełzacze mają się wyrównać środkiem ze środkiem mapy. Wcześniej padding 220 pod kolumną dawał to tylko przy oknie ~790 px wysokości.
 - Teraz: kafelek 04 w slocie o połowie jego wysokości (174,5 px, overflow visible), padding kolumny 0, pod tiles row spacer 50vh →
