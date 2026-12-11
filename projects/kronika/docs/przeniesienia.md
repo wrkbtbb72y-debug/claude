@@ -69,6 +69,17 @@ pozycja dostaje `[x]`.
       Uwaga: przy zmianie domyślnej wartości instancje bez własnego ustawienia tracą gwiazdkę - w oryginale przed zmianą
       zapisać wartości „Wymagane” instancji (także na innych stronach, np. „1. formularz rejestracyjny”) i przywrócić je.
 
+- [ ] 2026-12-11 - **„Pole formularza” > „Przypadki użycia”: 4 nowe przypadki** (z analizy makiet oryginału: Moje konto,
+      Zmiana hasła, Zmiana e-mail, rejestracja): „Powtórzenie wartości” (nowy adres e-mail + powtórz, stan Błąd „Adresy
+      e-mail nie są takie same.”), „Wymagania do wpisania” (Alert Informacja neutralna z zasadami hasła - tekst jak w „Zmiana
+      hasła” + pole hasła), „Pola tylko do odczytu obok edytowalnych” (Imię i Adres e-mail tylko do odczytu, Nazwa
+      użytkownika edytowalna, pod e-mailem komponent „Link” „Zmień adres e-mail”), „Aktualna wartość i nowa wartość”
+      (aktualny adres e-mail tylko do odczytu + nowy). Wiersze to klony wiersza „Pytanie nad polem”, instancje 400 px.
+      Kopia: strona „alerty, pole formularza” (`12098:1408`), sekcja „Przypadki użycia” `12100:3864`, wiersze
+      `12125:7678`, `12125:7705`, `12125:7743`, `12125:7801` (na końcu sekcji). Oryginał: ta sama sekcja w ramce
+      „Pole formularza” `11243:47824` - wkleić 4 wiersze na końcu.
+      Uwagi: instancje „Pole formularza”, „Alert” i „Link” - po wklejeniu sprawdzić, czy wskazują na komponenty oryginału.
+
 ## Przeniesione
 
 - [x] 2026-12-07 - **Rejestracja krok 1 „Formularz rejestracyjny”: Desktop Small, Tablet i Mobile** (kopie makiety
