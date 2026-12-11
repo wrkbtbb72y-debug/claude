@@ -44,7 +44,7 @@ Zdjęcia czysto dekoracyjne (tekstury, tła) — alt pusty, ale świadomie.
 
 ## Zdjęcia na liście prac (/prace, widok List)
 
-- **Maksymalnie 3 zdjęcia w wierszu** (zasada Piotra, 2026-12-10): okładka (Cover image) + 2 pierwsze zdjęcia z pola Gallery. Limit ustawiony we Framerze (Repeat Gallery, limit 2), więc dalsze zdjęcia z galerii są tylko na stronie projektu.
+- **Maksymalnie 3 zdjęcia w wierszu** (zasada Piotra, 2026-12-10): okładka (Cover image) + 2 pierwsze zdjęcia z pola Gallery. Limit ustawiony we Framerze (Repeat Gallery, limit 2), więc dalsze zdjęcia z galerii są tylko na stronie projektu. **Wyjątek (2026-12-11): pierwszy wiersz listy** ma okładkę + 1 szerokie zdjęcie (1. z Gallery, szerokość 2 kafelków + gap).
 - Które zdjęcia trafią na listę, decyduje **kolejność w Gallery** - ważne kadry dawaj na pozycje 1-2.
 
 ## Autorzy zdjęć
