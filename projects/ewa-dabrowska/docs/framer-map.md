@@ -197,15 +197,15 @@ prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-1
 **LOCATIONS v3 - KAFELKI (ALT, 2026-12-10, tylko Desktop + Desktop Large; NAJNOWSZE):** wg makiet Figma „E.D. Web” `758:594` (widoki 01-04).
 Nowa sekcja **locations v3 - tiles (ALT, desktop)** `w0o7TOk6H` (`<section>`) w main pod starą sekcją. Stara `uUDtekXyR` **ukryta na Desktop/DL**,
 widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rgba(224,219,210,0.4)), padding 100/0/120/0.
-- **heading row (not sticky)** `quYyWD1cl` (od 2026-12-11, pierwsze dziecko sekcji, stack, 100 %, padding 0/60) z nagłówkiem **„Discover the art on site”** `N6WCSDMZQ`
+- **heading row (not sticky)** `quYyWD1cl` (od 2026-12-11, pierwsze dziecko sekcji, stack, 100 %, padding 0/40, T 0/24, P 0/16) z nagłówkiem **„Discover the art on site”** `N6WCSDMZQ`
   (h2, preset **Intro Quote** `DNPvqvyeg` 34 px, kolor `--token-y6um7al0w`); przewija się normalnie, nie jest w sticky scenie.
-- **scroll body** `Qg9iAS4wT` (stack pionowy) = **stage** `ndtLQtVpn` (sticky top 0, 100vh, stack poziomy, padding 0/60, gap 40, z 1) +
+- **scroll body** `Qg9iAS4wT` (stack pionowy) = **stage** `ndtLQtVpn` (sticky top 0, 100vh, stack poziomy, padding 0/**40** (od 2026-12-11, wcześniej 60; T 24, P 16), gap 40, z 1) +
   **tiles row** `B0xDV6tH5` (z 2, ten sam podział: spacer 1fr + kolumna 1fr) → kafelki przejeżdżają nad sceną od dołu do góry.
 - stage: tło **topografia** `kmq2B3Yes` (SVG z Figmy, białe warstwice; od 2026-12-11 **zanikanie wpisane w SVG**: kreska gradientem biel 100 % → 0 % na górnych 60 % wysokości pliku,
   plik `topography-fade-v2.svg`; osobna warstwa **fade** `UWbE5SxDM` usunięta),
   **view-switch-bar** `Fx0smUF13` (kopia paska IN SITU, absolute top 0 / boki 60; od 2026-12-11 zastąpiony nagłówkiem, **usunięty z canvasu**), **map cell** `STXQrL5vU` (1fr, 517 px) z instancją
   **locations-map (tiles)** `lO2Mg03qu` (absolute: **left 0 / right −139 px** (od 2026-12-11, wcześniej left −139), środek w pionie, aspectRatio 1.5435 →
-  na 1200 px: ok. 659 × 428, na 1440 px: ok. 779 × 505; przyczepiona do lewej krawędzi kolumny, prawa krawędź bez zmian). Prawa komórka `CdjjbISF3` pusta.
+  na 1200 px: ok. 679 × 440, na 1440 px: ok. 799 × 518 (przy paddingu 40); przyczepiona do lewej krawędzi kolumny, prawa krawędź bez zmian). Prawa komórka `CdjjbISF3` pusta.
 - **tiles column** `hWdJcIKQC` (**grid, 1 kolumna, wiersze fit** od 2026-12-11, wcześniej stack pionowy): gap **517** (Desktop) / **595** (DL) = wysokość mapy przy 1200 / 1440 px (od 2026-12-10, wcześniej 240):
   gdy górna krawędź kolejnego kafelka dotyka dołu mapy, dolna krawędź poprzedniego dotyka jej góry; padding dolny **220** (scena puszcza, gdy ostatni kafelek jest mniej więcej na środku ekranu).
   Kafelki (`<article>`, 100 % × 349, **maxWidth 560**, od 2026-12-11 **naprzemiennie**: 01 i 03 `gridItemHorizontalAlignment` start (lewa krawędź kolumny), 02 i 04 end (prawa); na 1200 px kolumna = 520 = szerokość kafelka, więc różnica widoczna dopiero od ok. 1240 px; próba z maxWidth 440 cofnięta 2026-12-11, Paper, ramka 1 px rgba(27,27,27,0.1), radius 0 (od 2026-12-11, wcześniej 16), cień 0 −6 20 rgba(0,0,0,0.06), padding 28, space-between):
@@ -221,9 +221,9 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   w wariantach nieaktywnych pinezka ma opacity 0 i Y 45,5 % (6 pkt % wyżej). **Własne przejścia pinezek** (od 2026-12-11; reszta wariantu tween 0,6 s):
   pinezka swojego wariantu spada tween 0,8 s, ease [0.22, 1, 0.36, 1], opóźnienie 0,35 s; pozostałe znikają tween 0,3 s, ease-in [0.4, 0, 1, 1], bez opóźnienia (spada / unosi się przy zmianie). Bez zmiennej „Pin scale” (stała wielkość). Na instancji Scroll Variant (onScrollTarget, próg 0,
   replay) ze znacznikami w scroll body (absolute, szer. 1 px): herd `WS9TfZj4u` · slon `AMGbYGRLs` · klos `aniQKAZ0f` · pelz `rAsLIILm6`
-  [top, wys.] (od 2026-12-11): **Desktop** [−800, 1912] · [1112, 866] · [1978, 866] · [2844, 1300]; **DL** [−800, 1952] · [1152, 944] · [2096, 944] · [3040, 1300].
+  [top, wys.] (od 2026-12-11, padding 40): **Desktop** [−800, 1906] · [1106, 866] · [1972, 866] · [2838, 1300]; **DL** [−800, 1945] · [1145, 944] · [2089, 944] · [3033, 1300].
   Granica = chwila, gdy górna krawędź kolejnego kafelka wjedzie **ok. 60 px na mapę od dołu**, przy założeniu ekranu ~800 px
-  (wzór: vh/2 − H/2 + 60 + (349 + gap)·(i+1), H = wysokość mapy: Desktop 428 przy 1200, DL 505 przy 1440; gap 517 / 595).
+  (wzór: vh/2 − H/2 + 60 + (349 + gap)·(i+1), H = wysokość mapy: Desktop 440 przy 1200, DL 518 przy 1440; gap 517 / 595).
   Przy zmianie gapu, wysokości kafelka albo mapy przeliczyć znaczniki. (Do 2026-12-11: granica przy dole mapy, H = 517 / 595.)
   Mapa rośnie z szerokością ekranu (Desktop 517 → 595 px przy 1439, DL 595 przy 1440 i więcej na szerszych), gap jest stały w px.
 

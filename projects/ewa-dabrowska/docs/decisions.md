@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: padding boczny 40 / 24 / 16 - ✅
+- Prośba Piotra. Ramki heading row `quYyWD1cl`, stage `ndtLQtVpn`, tiles row `B0xDV6tH5`: Desktop i DL 60 → **40**, Tablet **24**, Phone **16**
+  (sekcja na T/P jest ukryta, wartości gotowe na później; stara sekcja Locations v2 dla T/P już nie istnieje na /prace).
+- Kolumny szersze o 20 px → mapa trochę większa (Desktop 440, DL 518 px wys.), więc znaczniki zmiany mapy przeliczone (dalej ok. 60 px od dołu mapy):
+  Desktop 1106 / 1972 / 2838, DL 1145 / 2089 / 3033. Zmiana od razu w głównej wersji Framera.
+
 ### 2026-12-11 · Mapa Słonecznego Stwora: usunięta biała kreska na horyzoncie - ✅
 - Zgłoszenie Piotra (screenshot). Pod linią zabudowy Warszawy biegł jasny pas ok. 2-5 px (wiersze ok. 117-127 pliku, x ok. 200-1650).
 - Poprawka w pliku: pas wypełniony teksturą ziemi z wierszy tuż pod nim (tylko tam, gdzie był wyraźnie jaśniejszy od ziemi), reszta bez zmian.
