@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · Hero CTA „See the works”: odręczna ramka zamiast pigułki - ✅
+- Prośba Piotra (szkic: zaokrąglony kwadrat rysowany ręką). Border 1 px biel 50% i radius 999 usunięte; w przycisku `QTyYgpL81`
+  absolutna warstwa SVG `UgJGszPY1` „hero-cta-sketch-frame” (inset 0): falista ścieżka zaokrąglonego prostokąta, biel 55%, kreska 1,4 px,
+  `preserveAspectRatio="none"` + `non-scaling-stroke`, więc rozciąga się do szerokości przycisku na każdym breakpoincie (161 / 162 / 155 × 44).
+- Radius przycisku 14 px - tło hovera (biel 8%) pokrywa się z kształtem ramki. Wyjątek od zasady „brak zaokrągleń” na prośbę Piotra.
+- Zmiana poszła od razu do głównej wersji (plan bez branchy); cofnięcie w historii wersji Framera.
+
 ### 2026-12-10 · /prace: alternatywna sekcja Locations z kafelkami (tylko desktop) - 🟡
 - Prośba Piotra: zbudować we Framerze wersję z makiet Figma `758:594` pod obecną sekcją, starą tymczasowo ukryć; na razie tylko desktop;
   kafelki wjeżdżają od dołu i znikają za górną krawędzią, mapa po lewej zmienia się na tę od widocznego kafelka; tylko natywne funkcje Framera.
