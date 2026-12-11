@@ -206,3 +206,10 @@ pozycja dostaje `[x]`.
       **w miejscu usuniętej ramki „Karty” `11579:63811`** (sekcja „Disabled”: Edytuj, Dodaj obiekt, A+, kontrast z kryciem 50 % -
       usunięta na polecenie użytkownika). Ikony: user-x = instancja z biblioteki Lucide, user-minus = kopia ramki z „Button – Usuń
       członka” (w oryginale nie ma komponentu user-minus). Nie w tabeli „Nowe przyciski”.
+
+- [ ] 2026-12-11 - **Nowy styl tekstowy „Button S”** (wybór użytkownika): „Text Styles/Wszystkie breakpointy/Button S” - Aspekta 450,
+      14 px, interlinia 14 px (100 %), odstęp liter 0 (Button zmniejszony o 1 px). Kopia: styl dodany zaraz po „Button”; ustawiony
+      we wszystkich wariantach z tekstem zestawu „Przycisk Usuń z jednostki” `12132:1444` (szerokość 162 → 155) i w 3 przyciskach
+      „Usuń z jednostki” na makiecie „Użytkownicy - 1440” `12135:820` (wcześniej Button, jeden Button Thin).
+      Oryginał: utworzyć styl „Button S” w grupie „Wszystkie breakpointy”, ustawić go w zestawie `11589:1450` (5 wariantów z tekstem)
+      i **dopisać wiersz do tabeli styli** `10479:95423` (grupa „Przyciski”) - przed zmianą tabeli zapytać użytkownika.
