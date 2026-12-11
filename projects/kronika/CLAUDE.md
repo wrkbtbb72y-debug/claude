@@ -2464,6 +2464,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   1930 warstw jak w oryginale, wszystkie ramki zgodne poza 2 szarymi paskami (kolor różni się o ułamek - API zaokrągla
   do pełnego RGB, różnica niewidoczna). Nic do przeniesienia (to kopia stanu oryginału).
 
+- **2026-12-11 - pola formularza: ikona błędu (wykrzyknik) zawsze przy prawej krawędzi, za istniejącą ikoną** (np. za
+  okiem w polu hasła; decyzja użytkownika po przejrzeniu MUI i shadcn - żaden system nie ma gotowego wzoru, Material na
+  Androidzie chowa oko w czasie błędu). Kopia: wariant „Typ=Hasło, Stan=Błąd” (ramka „Pole” `12100:3823`) - wpis
+  w `docs/przeniesienia.md`. Wariant „Typ=Hasło, Stan=Poprawne” (ikona check przed okiem) bez zmian.
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
