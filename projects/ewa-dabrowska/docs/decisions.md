@@ -10,6 +10,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Zrobione: rzeka nie jest powtórzona; prawy brzeg ciągnie się dalej jako zalesiony ląd, linia brzegu od czubka przy krawędzi łagodnie w dół z zatokami,
   poniżej woda z liniami przedłużonymi z oryginału; pasy tła i las na horyzoncie przedłużone kawałkami tego samego pasa (bez rzeki), styki zszyte LaMa.
   Lewa i dolna część rozszerzenia bez zmian.
+- Poprawka (Piotr: rzeka nie powinna nagle rozlewać się w prawo, prawy brzeg ma iść dalej w stronę kamery): linia prawego brzegu od czubka
+  przy krawędzi biegnie w dół do dolnej krawędzi, lekko w prawo (perspektywa jak lewy brzeg); usunięta kopia czubka brzegu pływająca na wodzie.
 
 ### 2026-12-11 · /prace Locations v3: Pełzacze - rozszerzenie bez lustra, naturalne przedłużenie wzgórz i drzew - ✅
 - Piotr: z prawej nie lustro, tylko naturalne przedłużenie wzgórza; linie wzgórza 1. i 2. planu dalej w dół, na końcu odrobinę w górę.
