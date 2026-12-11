@@ -266,6 +266,12 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   jest przezroczysty (na desktopie zasłania to biały nagłówek) → nakładka od y 0 do stopki (`9572:636`, `9572:804`). Uwaga przy nowych
   klonach z „Tablet” `9453:167` / „Mobile” `9453:321` - mają ten sam błąd.
 
+- 2026-12-11 - kafelek „Oświadczenie aktualne - B” `9565:2088`: z grafiki usunięta okrągła ikona koperty (lewy górny róg kuli).
+  Cała grafika (poświaty + kula z rastra po retuszu) złożona jako SVG i wyrenderowana do PNG 3× (2124 × 1779):
+  `grafiki/kafelek-kula-bez-koperty.svg` i `grafiki/kafelek-kula-bez-koperty@3x.png`. W Figmie prostokąt
+  „Grafika PNG (absolutnie, do prawej)” `9592:310` - 708 × 593, x 570, y -118, przypięty do prawej (jak oryginał).
+  Oryginalna grafika `9565:2089` ukryta (nie usunięta) pod spodem - do usunięcia po akceptacji.
+
 ## Do zrobienia
 
 - Dashboard Ministerstwa Cyfryzacji - desktop, tablet i mobile gotowe („DL” `9509:238`), otwarte pytania w `dashboard-mc.md`.
