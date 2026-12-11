@@ -205,7 +205,7 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   wychodzi za lewą krawędź; na DL skaluje się). Prawa komórka `CdjjbISF3` pusta.
 - **tiles column** `hWdJcIKQC`: gap **517** (Desktop) / **595** (DL) = wysokość mapy przy 1200 / 1440 px (od 2026-12-10, wcześniej 240):
   gdy górna krawędź kolejnego kafelka dotyka dołu mapy, dolna krawędź poprzedniego dotyka jej góry; padding dolny **220** (scena puszcza, gdy ostatni kafelek jest mniej więcej na środku ekranu).
-  Kafelki (`<article>`, 1fr × 349, Paper, ramka 1 px rgba(27,27,27,0.1), radius 16, cień 0 −6 20 rgba(0,0,0,0.06), padding 28, space-between):
+  Kafelki (`<article>`, 1fr × 349, **maxWidth 560** (od 2026-12-11; kolumna wyrównana do lewej, więc kafelek trzyma się lewej krawędzi kolumny), Paper, ramka 1 px rgba(27,27,27,0.1), radius 16, cień 0 −6 20 rgba(0,0,0,0.06), padding 28, space-between):
   Herd `OFWM_G5PP` · Słoneczny Stwór `Ok0CGBP_X` · Kłos `k6o6N8HPx` · Pełzacze `ULOW6nQPs`. W środku: grafika pracy (absolute, SVG z Figmy),
   top (gap 66): overline (Works List Tag, 60% Night: „01 / 04” + materiał) + heading (gap 16: tytuł presetem **Location Tile Title** `rBCcyAYb7`
   (Instrument Serif 46 / 115%, h3) + place: pinezka 10.8 × 14.4 (SVG z Figmy) + Location Place Link; linki Maps jak w starej sekcji, Warsaw bez linku)
