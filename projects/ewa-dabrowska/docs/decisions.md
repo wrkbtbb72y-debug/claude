@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: ostatni kafelek (Pełzacze) zatrzymuje się środkiem na środku mapy - ✅
+- Piotr: na koniec scrolla Pełzacze mają się wyrównać środkiem ze środkiem mapy. Wcześniej padding 220 pod kolumną dawał to tylko przy oknie ~790 px wysokości.
+- Teraz: kafelek 04 w slocie o połowie jego wysokości (174,5 px, overflow visible), padding kolumny 0, pod tiles row spacer 50vh →
+  w chwili puszczenia sticky środek kafelka = 50vh = środek mapy, przy każdej wysokości okna. Ujemny gap nie działa (API go odrzuca).
+  Znaczniki mapy bez zmian. Zmiana od razu w głównej wersji Framera.
+
 ### 2026-12-11 · /prace Locations v3: mapa = 56 % szerokości stage content (po próbach 60 % i 50 %) - ✅
 - Piotr: „może 56 %”. Mapa 627 × 406 (1200), 762 × 493 (1440), 851 × 551 (1520); wchodzi trochę w kolumnę kafelków (jak przy 60 %).
   Znaczniki: Desktop 1123 / 1989 / 2855, DL 1157 / 2101 / 3045. Zmiana od razu w głównej wersji Framera.
