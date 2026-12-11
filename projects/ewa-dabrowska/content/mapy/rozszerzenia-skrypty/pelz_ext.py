@@ -133,7 +133,7 @@ cv[U:U + LIMIT, OW - OV:] = strip
 # ---------------- crowns renderer (power diagram) ----------------
 SS = 2
 CROWN = np.zeros((H, W), bool)
-def render(discs, box, ymin, shadow=(20, 12), bumps=10, seam_y=None, overlay=False):
+def render(discs, box, ymin, shadow=(20, 12), bumps=10, seam_y=None, overlay=False, xfade=0):
     x0, y0, x1, y1 = box
     w, h = (x1 - x0) * SS, (y1 - y0) * SS
     yy_, xx_ = np.mgrid[0:h, 0:w].astype(np.float32)
@@ -191,6 +191,11 @@ def render(discs, box, ymin, shadow=(20, 12), bumps=10, seam_y=None, overlay=Fal
     m = rows & touched
     if overlay:
         m = rows & (np.array(Image.fromarray((Um * 255).astype(np.uint8)).resize((x1 - x0, y1 - y0), Image.BOX)) > 0)
+    if xfade:                                          # cross-fade into the original above ymin
+        yr = np.arange(y0, y1)[:, None]
+        wv = np.clip((yr - (ymin - xfade)) / xfade, 0, 1) * np.ones((1, x1 - x0))
+        mm = touched & (yr >= ymin - xfade) & (yr < ymin)
+        reg[mm] = (wv * small + (1 - wv) * reg)[mm]
     reg[m] = small[m]
     um_s = np.array(Image.fromarray((Um * 255).astype(np.uint8)).resize((x1 - x0, y1 - y0), Image.BOX)) > 0
     CROWN[y0:y1, x0:x1] |= rows & binary_dilation(um_s, iterations=2)
@@ -205,12 +210,15 @@ def seam_discs(P, depths):
 
 YB = Y(SEAM)
 A_d = seam_discs([443, 503, 575, 613], [52, 58, 34]) + [(520, YB + 52, 34), (575, YB + 44, 24)]
-render(A_d, (380, YB - 20, 720, YB + 160), YB, bumps=6, seam_y=YB)
+render(A_d, (380, YB - 40, 720, YB + 160), YB, bumps=6, seam_y=YB, xfade=22)
 B_d = seam_discs([823, 926, 1072, 1157, 1237, 1322, 1393, 1469, 1534],
-                 [55, 82, 64, 74, 80, 66, 60, 40]) + [
-    (950, YB + 70, 44), (1080, YB + 80, 50), (1200, YB + 92, 52), (1330, YB + 84, 48), (1445, YB + 58, 38),
-    (1140, YB + 140, 44), (1268, YB + 138, 44), (1020, YB + 124, 36), (1390, YB + 120, 34), (1205, YB + 186, 30)]
-render(B_d, (760, YB - 20, 1640, YB + 280), YB, bumps=6, seam_y=YB)
+                 [72, 96, 48, 38, 84, 50, 32, 58]) + [
+    # irregular clump: long lobe down-left, shallow notch mid, short right side
+    (872, YB + 92, 50), (928, YB + 148, 46), (868, YB + 168, 30), (990, YB + 196, 36), (1012, YB + 120, 28),
+    (1050, YB + 70, 34), (1118, YB + 52, 24), (1188, YB + 62, 30),
+    (1262, YB + 98, 56), (1318, YB + 158, 38), (1236, YB + 166, 26),
+    (1402, YB + 50, 26), (1462, YB + 76, 40), (1520, YB + 58, 24)]
+render(B_d, (760, YB - 40, 1640, YB + 280), YB, bumps=6, seam_y=YB, xfade=22)
 # small bushes cut by the bottom edge inside the clumps: close them
 for cx, r in [(595, 6), (1157, 8), (1238, 5), (1469, 12)]:
     d_ = [(cx, YB - 1, r)]
@@ -221,6 +229,10 @@ def bush(cx, cy, parts, ymin=0):
     x0 = int(min(d[0] - d[2] for d in discs)) - 12; x1 = int(max(d[0] + d[2] for d in discs)) + 30
     y0 = int(min(d[1] - d[2] for d in discs)) - 12; y1 = int(max(d[1] + d[2] for d in discs)) + 24
     render(discs, (x0, y0, x1, y1), ymin, shadow=(9, 6), bumps=4)
+# a few loose trees around the clump
+for cx, dy, parts in [(1088, 178, [(0, 0, 17), (14, 6, 11)]), (1372, 214, [(0, 0, 21)]),
+                      (1590, 104, [(0, 0, 15), (12, 8, 10)]), (1160, 236, [(0, 0, 12)])]:
+    bush(cx, YB + dy, parts, YB)
 # close bushes cut by the right edge (original side restored below)
 bush(2003, Y(1001), [(-6, -3, 13), (9, 5, 11), (18, 12, 8)], 0)
 bush(2000, Y(1032), [(0, 0, 9), (11, 3, 7)], 0)
@@ -237,7 +249,7 @@ for cx, cy, parts in [
 ]:
     bush(cx, cy, parts, 0)
 # the original stays untouched (except the soft last columns replaced by the seam)
-cv[U:U + SEAM, :OW - OV] = orig[:SEAM, :OW - OV]
+cv[U:U + SEAM - 24, :OW - OV] = orig[:SEAM - 24, :OW - OV]
 cv[U + LIMIT:U + SEAM, OW - OV:OW] = orig[LIMIT:SEAM, OW - OV:OW]
 
 # ---------------- LaMa: forest band -> meadow ----------------
