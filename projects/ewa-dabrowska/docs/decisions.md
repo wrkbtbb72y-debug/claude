@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · Figma: widoki Locations 01-04 z bocznym marginesem 40 px - ✅
+- Prośba Piotra. Ramka `773:1048` (strona „Locations - works”), widoki `773:599`, `773:712`, `773:824`, `773:930`: margines boczny 60 → 40 px
+  (zgodnie z marginesem sekcji na Desktop od 2026-12-10). Pasek IN SITU 40-1160 (szer. 1120), lewa kolumna z mapą od x 40, kafelek
+  dosunięty do prawej krawędzi (640-1160). Szerokości mapy i kafelka bez zmian (520), więc odstęp między nimi urósł z 40 do 80 px.
+
 ### 2026-12-11 · Hero strony głównej przeniesiony do Figmy (Desktop 1200) - ✅
 - Prośba Piotra. Figma „E.D. Web”, strona „Aktualna strona” (`405:2`), ramka **Hero - Desktop 1200 (z Framera, 2026-12-11)** `777:2`
   (1200 × 800, x 7450 / y −4912, na prawo od ramki „stare”). Stan jak we Framerze 2026-12-11, pozycje z `getRect` (canvas 800 px wysokości).
