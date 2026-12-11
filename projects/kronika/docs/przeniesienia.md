@@ -160,8 +160,22 @@ pozycja dostaje `[x]`.
       `12132:1444`, właściwości **Typ** = Z tekstem / Sama ikona, **Stan** = Domyślny / Hover, właściwość tekstowa „Etykieta”.
       Z tekstem: 44 px, ikona lucide/user-minus 20 px po lewej, padding 12 / 4 / 16, tekst Button #9A1C31, szerokość Hug.
       Sama ikona: 36 × 36, ikona 18 px (jak „Wyproś z jednostki”). Ramka 1 px #9A1C31 80 %, białe tło, hover tło #9A1C31 6 %.
-      Kopia: strona „Buttons”, ramka „Nowe przyciski” `12101:5543` > „Tabela”, na końcu: wiersz sekcji „Strona: TODO”
+      Kopia: strona „Buttons”, ramka „Nowe przyciski” `12101:5543` > „Tabela”, na końcu: wiersz sekcji „Strona: Użytkownicy”
       `12132:1407` + wiersz „Przycisk Usuń z jednostki” `12132:1410`. Oryginał: strona „Buttons”, tabela „Nowe przyciski”
       (`8988:324`), w sekcji strony, na której przycisk się pojawi.
-      Uwagi: **TODO - nazwa strony** (sekcja „Strona: TODO - strona do potwierdzenia”). Ikona w kopii to kopia ramki
+      Uwagi: sekcja „Strona: Użytkownicy” (ustalone 2026-12-11 z makiety Użytkownicy). Ikona w kopii to kopia ramki
       (w kopii nie ma komponentu lucide/user-minus) - w oryginale podmienić na lokalny `lucide/user-minus`.
+
+- [ ] 2026-12-11 - **Nowa makieta „Użytkownicy - 1440”** (prośba użytkownika, wg screena z działającego widoku; wzór: makieta
+      „Zmiana hasła - 1441” `12133:18403`). Kopia: strona „zarz userami” (`12133:18008`), ramka `12135:820` (x 5856, y 1445 -
+      na prawo od „image 1”, bo bezpośrednio obok wzorca nachodziłaby na ten obraz). Okruszki = instancja „Breadcrumbs”
+      (Jasne) ze strony Buttons, tytuł „Użytkownicy”, bez „Powrót”; pasek „Filtry”; tabela bez kolumny ID: Imię i nazwisko /
+      E-mail / Status (kolor: Zablokowany #9A1C31, Aktywny #15682D, Zanonimizowany #656766, styl Uppercase S) / Data utworzenia /
+      Data modyfikacji / Akcje / rozwiń; rozwinięte wiersze (Jan Kowalski, Adam Nowak) z panelem „Jednostki użytkownika …”:
+      etykieta typu (Nadzorcza #193680, Partnerska #15682D, Obserwująca #3A3A3A, styl Badge) + nazwa + instancja „Przycisk Usuń
+      z jednostki” (Sama ikona). Paginacja = instancja „Pagination” (Desktop), 50 / 75 / 100, tło instancji usunięte.
+      Oryginał: strona do ustalenia (w oryginale strona „zarz userami” może nie istnieć) - wkleić całą ramkę.
+      Uwagi: **przyciski akcji (Usuń, Edytuj, Edytuj uprawnienia) to kopie ramek** z tabeli przycisków ikonowych na Buttons
+      (nie są komponentami); pasek „Filtry” i etykiety typu jednostki zbudowane ręcznie (brak komponentów na Buttons).
+      Przycisk „rozwiń” = instancja „Button / Toggle (rozwiń szczegóły)”, w rozwiniętych wierszach obrócona o 180°.
+      Dane testowe ze screena; „Adam Nowakd” poprawione na „Adam Nowak”.
