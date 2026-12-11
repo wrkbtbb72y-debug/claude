@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: kafelki = 80 % szerokości kolumny - ✅
+- Prośba Piotra („spróbujmy”). Kafelki width 100 % + maxWidth 560 → **width 80 %, bez maxWidth** (Desktop ok. 432 px, DL ok. 528, przy 1520 ok. 592).
+  Naprzemienność (01/03 lewo, 02/04 prawo) widoczna teraz na wszystkich szerokościach. Grafiki (−20 %) nie nachodzą na tekst, ale przy 432 px
+  dzik i lew stoją blisko tekstu (ok. 20-30 px). Zmiana od razu w głównej wersji Framera.
+
 ### 2026-12-11 · /prace Locations v3: maks. szerokość treści 1520 px jak sekcja powyżej - ✅
 - Prośba Piotra. Sekcja wyżej (works-main) = padding 40 + Content maxWidth 1520. W Locations: heading row i tiles row maxWidth **1600**
   (padding 40 → treść 1520), w sticky scenie nowa ramka `RWqZaJV62` „stage content (max 1520)” z map cell i right cell (scena: rozkład center),
