@@ -197,13 +197,13 @@ prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-1
 **LOCATIONS v3 - KAFELKI (ALT, 2026-12-10, tylko Desktop + Desktop Large; NAJNOWSZE):** wg makiet Figma „E.D. Web” `758:594` (widoki 01-04).
 Nowa sekcja **locations v3 - tiles (ALT, desktop)** `w0o7TOk6H` (`<section>`) w main pod starą sekcją. Stara `uUDtekXyR` **ukryta na Desktop/DL**,
 widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rgba(224,219,210,0.4)), padding 100/0/120/0.
-- **heading row (not sticky)** `quYyWD1cl` (od 2026-12-11, pierwsze dziecko sekcji, stack, 100 %, padding 0/40, T 0/24, P 0/16) z nagłówkiem **„Discover the art on site”** `N6WCSDMZQ`
+- **heading row (not sticky)** `quYyWD1cl` (od 2026-12-11, pierwsze dziecko sekcji, stack, 100 %, **maxWidth 1600**, padding 0/40, T 0/24, P 0/16) z nagłówkiem **„Discover the art on site”** `N6WCSDMZQ`
   (h2, preset **Intro Quote** `DNPvqvyeg` 34 px, kolor `--token-y6um7al0w`); przewija się normalnie, nie jest w sticky scenie.
-- **scroll body** `Qg9iAS4wT` (stack pionowy) = **stage** `ndtLQtVpn` (sticky top 0, 100vh, stack poziomy, padding 0/**40** (od 2026-12-11, wcześniej 60; T 24, P 16), gap 40, z 1) +
-  **tiles row** `B0xDV6tH5` (z 2, ten sam podział: spacer 1fr + kolumna 1fr) → kafelki przejeżdżają nad sceną od dołu do góry.
+- **scroll body** `Qg9iAS4wT` (stack pionowy) = **stage** `ndtLQtVpn` (sticky top 0, 100vh, stack poziomy, padding 0/**40** (od 2026-12-11, wcześniej 60; T 24, P 16), gap 40, z 1, rozkład center) +
+  **tiles row** `B0xDV6tH5` (z 2, **maxWidth 1600** od 2026-12-11, ten sam podział: spacer 1fr + kolumna 1fr) → kafelki przejeżdżają nad sceną od dołu do góry.
 - stage: tło **topografia** `kmq2B3Yes` (SVG z Figmy, białe warstwice; od 2026-12-11 **zanikanie wpisane w SVG**: kreska gradientem biel 100 % → 0 % na górnych 60 % wysokości pliku,
   plik `topography-fade-v2.svg`; osobna warstwa **fade** `UWbE5SxDM` usunięta),
-  **view-switch-bar** `Fx0smUF13` (kopia paska IN SITU, absolute top 0 / boki 60; od 2026-12-11 zastąpiony nagłówkiem, **usunięty z canvasu**), **map cell** `STXQrL5vU` (1fr, 517 px) z instancją
+  **view-switch-bar** `Fx0smUF13` (kopia paska IN SITU, absolute top 0 / boki 60; od 2026-12-11 zastąpiony nagłówkiem, **usunięty z canvasu**), **stage content (max 1520)** `RWqZaJV62` (od 2026-12-11: stack poziomy, 100 %, **maxWidth 1520**, gap 40, środek; topografia zostaje na całą szerokość) → **map cell** `STXQrL5vU` (1fr, 517 px) z instancją
   **locations-map (tiles)** `lO2Mg03qu` (absolute: **left 0 / right −139 px** (od 2026-12-11, wcześniej left −139), środek w pionie, aspectRatio 1.5435 →
   na 1200 px: ok. 679 × 440, na 1440 px: ok. 799 × 518 (przy paddingu 40); przyczepiona do lewej krawędzi kolumny, prawa krawędź bez zmian). Prawa komórka `CdjjbISF3` pusta.
 - **tiles column** `hWdJcIKQC` (**grid, 1 kolumna, wiersze fit** od 2026-12-11, wcześniej stack pionowy): gap **517** (Desktop) / **595** (DL) = wysokość mapy przy 1200 / 1440 px (od 2026-12-10, wcześniej 240):
