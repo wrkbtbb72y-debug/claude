@@ -218,16 +218,23 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   (Instrument Serif 46 / 115%, h3) + place: pinezka 10.8 × 14.4 (SVG z Figmy) + Location Place Link; linki Maps jak w starej sekcji, Warsaw bez linku)
   + przycisk **Tile button (pill)** `ek4jHcxpT` (Night, radius 99, padding 10/18, Meta biały + strzałka; hover = wariant gestu `kX9U8eTPE` z Ink;
   zmienne Label / Link; link „See the work” → `/prace/:slug` jak w starej sekcji).
-- **Zmiana mapy:** komponent **locations-map (tiles)** `nOWlx9rUb` - warianty Herd `Fm7Vb_6Df` / Słoneczny Stwór `Aw0L7tnbE` / Kłos `TAjUnv7z2` /
-  Pełzacze `HiDpOiqJt` (radius 0 od 2026-12-11, wcześniej 16; 4 warstwy zdjęć, przenikanie opacity, tween 0,6 s). **Pinezki** (od 2026-12-10, pozycje 1:1 ze starej
+- **Zmiana mapy:** komponent **locations-map (tiles)** `nOWlx9rUb` - warianty **z pinezką** Herd `Fm7Vb_6Df` / Słoneczny Stwór `Aw0L7tnbE` / Kłos `TAjUnv7z2` /
+  Pełzacze `HiDpOiqJt` + (od 2026-12-11) **bez pinezki** (ta sama rycina, wszystkie pinezki schowane): Herd - no pin `BvmGNVVHH` · Słoneczny Stwór - no pin `vsjYAYv46` ·
+  Kłos - no pin `XxOyvZrx5` · Pełzacze - no pin `ZRShn_9xh` (drugi rząd na canvasie, top 557)
+  (radius 0 od 2026-12-11, wcześniej 16; 4 warstwy zdjęć, przenikanie opacity, tween 0,6 s). **Pinezki** (od 2026-12-10, pozycje 1:1 ze starej
   `locations-map` `zr0N96A40`): w każdej warstwie ramka 25 × 34 (centerAnchor w %, transformOrigin 50%/100%) + SVG #4F190C - Herd `Sov9wX1QJ` ·
   Słoneczny Stwór `hDImHvpuL` · Kłos `n65MaSiYR` · Pełzacze `hfpEGIZpC`, **wszystkie w tym samym punkcie 50 / 51,5 %** (od 2026-12-11, wcześniej rozrzut ±1 %);
-  w wariantach nieaktywnych pinezka ma opacity 0 i Y 45,5 % (6 pkt % wyżej). **Własne przejścia pinezek** (od 2026-12-11; reszta wariantu tween 0,6 s):
-  pinezka swojego wariantu spada tween 0,8 s, ease [0.22, 1, 0.36, 1], opóźnienie 0,35 s; pozostałe znikają tween 0,3 s, ease-in [0.4, 0, 1, 1], bez opóźnienia (spada / unosi się przy zmianie). Bez zmiennej „Pin scale” (stała wielkość). Na instancji Scroll Variant (onScrollTarget, próg 0,
-  replay) ze znacznikami w scroll body (absolute, szer. 1 px): herd `WS9TfZj4u` · slon `AMGbYGRLs` · klos `aniQKAZ0f` · pelz `rAsLIILm6`
-  [top, wys.] (od 2026-12-11, mapa 56 %): **Desktop** [−800, 1923] · [1123, 866] · [1989, 866] · [2855, 1300]; **DL** [−800, 1957] · [1157, 944] · [2101, 944] · [3045, 1300].
-  Granica = chwila, gdy górna krawędź kolejnego kafelka wjedzie **ok. 60 px na mapę od dołu**, przy założeniu ekranu ~800 px
-  (wzór: vh/2 − H/2 + 60 + (349 + gap)·(i+1), H = wysokość mapy: Desktop 406 przy 1200, DL 493 przy 1440; gap 517 / 595).
+  schowana pinezka ma opacity 0 i Y 45,5 % (6 pkt % wyżej). **Własne przejścia pinezek** (od 2026-12-11; reszta wariantu tween 0,6 s):
+  pinezka swojego wariantu spada tween 0,8 s, ease [0.22, 1, 0.36, 1], **bez opóźnienia** (od 2026-12-11, wcześniej 0,35 s); schowane znikają tween 0,3 s, ease-in [0.4, 0, 1, 1]. Bez zmiennej „Pin scale” (stała wielkość).
+  Na instancji Scroll Variant (onScrollTarget, próg 0, replay), **11 znaczników** w scroll body (absolute, szer. 1 px), [top, wys.] Desktop / DL:
+  herd no pin `WS9TfZj4u` [−800, 1375] / [−800, 1375] → herd pin `MRlwtzAi1` [575, 377] / [575, 421] → herd off `kmT3w8eig` [952, 171] / [996, 161] →
+  slon no pin `AMGbYGRLs` [1123, 318] / [1157, 362] → slon pin `OTHQ6TmLF` [1441, 377] / [1519, 421] → slon off `vmTK6SOlx` [1818, 171] / [1940, 161] →
+  klos no pin `aniQKAZ0f` [1989, 318] / [2101, 362] → klos pin `DxGge58kO` [2307, 377] / [2463, 421] → klos off `klttY0qpc` [2684, 171] / [2884, 161] →
+  pelz no pin `rAsLIILm6` [2855, 318] / [3045, 362] → pelz pin `nmyIoH_t9` [3173, 1300] / [3407, 1300] (Pełzacze: pinezka zostaje do końca).
+  Trzy momenty na kafelek i (0-3), przy założeniu ekranu ~800 px, P = 349 + gap (866 / 944), H = wys. mapy (406 / 493):
+  **zmiana ryciny** (bez pinezki) = górna krawędź kafelka ok. 60 px na mapie od dołu: vh/2 − H/2 + 60 + P·i (Herd: od −800);
+  **pinezka spada** = środek kafelka na środku ekranu / mapy: vh/2 + 174,5 + P·i;
+  **pinezka znika** (kafelki 1-3) = dolna krawędź kafelka dochodzi do górnej krawędzi mapy: vh/2 + H/2 + 349 + P·i.
   Przy zmianie gapu, wysokości kafelka albo mapy przeliczyć znaczniki. (Do 2026-12-11: granica przy dole mapy, H = 517 / 595.)
   Mapa rośnie z szerokością ekranu (Desktop 517 → 595 px przy 1439, DL 595 przy 1440 i więcej na szerszych), gap jest stały w px.
 
