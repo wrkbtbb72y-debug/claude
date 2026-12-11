@@ -2476,6 +2476,19 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   opcjonalnego w stanie Błąd nie da się pokazać bez gwiazdki; przy potrzebie wrócić do tematu). Szczegóły
   w `docs/przeniesienia.md`.
 
+- **2026-12-11 - przegląd ORYGINAŁU: gdzie są / mogą być pola tekstowe** (odczyt, komponent „Pole formularza” `10365:1726`):
+  - **Używają komponentu:** „1. formularz rejestracyjny” (32 instancje: rejestracja i logowanie, 4 breakpointy),
+    „1. formularz rejestracyjny 2” (44), „alerty, pole formularza” (38: przykłady + 2 makiety kontekstu).
+  - **Pola rysowane ręcznie (ramki „Input”) - kandydaci do podmiany na komponent:** „7. Moje konto” - 88 ramek:
+    „Zmiana hasła” (pola hasła), „Zmiana e-mail”, „Moje konto” (imię, nazwisko, nazwa użytkownika, e-mail), 4 breakpointy,
+    plus 49 w ramce „robocze”.
+  - **Wyszukiwarki (inny typ pola):** „4. Zasoby/Obiekty” (komponent „Pasek wyszukiwarki” ×13 + „Podpowiedź wyszukiwania”),
+    „6. Instytucje” („Search bar” ×5), „5. Zasoby/Kolekcje” („Tytuł i wyszukiwarka” ×3), „9. Zarządzanie obiektami”
+    („Input wrapper” ×8: „Wpisz szukane słowo lub frazę” + lista „Wszystko”), „NAWIGACJA I” (Search bar, Tablet ×4).
+  - **Bez pól:** Główna 2.0, O Portalu, Aktualności, Kontakt, Pomoc, Zarządzanie użytkownikami, NAWIGACJA II, ERROR PAGES,
+    KOMPONENTY robocze. Nie przeglądane: strony archiwalne/robocze (16.07 Mockups, Main Landing, Pinezki, testy 2,
+    Lista Instytucji, buttony akcji, linki i tertiary, E-MAIL TEMPLATES, NOTATKI).
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
