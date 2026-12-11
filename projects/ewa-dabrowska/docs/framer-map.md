@@ -786,7 +786,8 @@ Na Home: instancja `OIeRrf3DF` (od 2026-12-09 **w ramce `TRBJ2F7uj` „navi-top 
   Phone **12** (→ 16); `/prace` `Cxpmcf8o_` / Desktop Large **56**.
   **Szablon Navi-Footer** `S7IqzysRp` (instancja `ivAe2vpXt` „navi-top (szablon)”) od 2026-12-11 **równo z kreską** (prośba Piotra):
   Navi-main-padding Desktop **18 20** (→ 24 = Line inset 24), Tablet 18 20 (→ 24, bez zmian), Phone **12 12** (→ 16 = Line inset 16; wcześniej 16 → 20).
-  Zmierzone: logo i hamburger 24/24 (D, T), 16/16 (P) = krawędzie kreski. Pasek na Home zostaje wyrównany do pasków sekcji (60). `navi-row` ma **maxWidth 1600 px** (zmiana Piotra 2026-11-30;
+  Zmierzone: logo i hamburger 24/24 (D, T), 16/16 (P) = krawędzie kreski. **Home `OIeRrf3DF` tak samo od 2026-12-11** (Desktop 56 → 20,
+  Phone `dHjtNw9CSOIeRrf3DF` 16 → 12, Tablet 20 bez zmian) - już nie równo z paskami sekcji (60), tylko z kreską. `navi-row` ma **maxWidth 1600 px** (zmiana Piotra 2026-11-30;
   wcześniej 1408 = dokładne zrównanie z sekcjami także powyżej 1520 px). **Navi-line** `OmrYt6QwD` (2026-12-03) siedzi w
   **navi-line-wrap** `qbSQDpnH6` (absolute, piny lewo/prawo/dół 0, poziomy stack, pointer-events none) między dwoma
   spacerami 0 px (`ooFzSpFwP`, `nkbiryqc4`); sama kreska ma szerokość 1fr. Odstęp od krawędzi ekranu = **gap** wrappera,

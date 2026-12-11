@@ -8,7 +8,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-11 · Pasek nawigacji w szablonie: logo i hamburger równo z krawędziami kreski - ✅
 - Prośba Piotra. Szablon Navi-Footer, instancja `ivAe2vpXt`: Navi-main-padding Desktop 56 → **20** (treść 60 → 24 px od krawędzi),
   Phone 16 → **12** (20 → 16 px). Tablet już był równo (24). Kreska bez zmian (Line inset 24 / 16).
-- Odstępstwo od zasady z 2026-11-30 (pasek równo z paskami sekcji, 60 px) tylko w szablonie; Home bez zmian. Zmiana od razu w głównej wersji Framera.
+- Tego samego dnia także **Home** `OIeRrf3DF` (Desktop 56 → 20, Phone 16 → 12). Zastępuje zasadę z 2026-11-30 (pasek równo z paskami sekcji, 60 px):
+  pasek nawigacji wszędzie równo z własną kreską (24 / 16 px). Zmiana od razu w głównej wersji Framera.
 
 ### 2026-12-11 · /prace Locations v3: mapa zmienia się, gdy kafelek wjedzie ok. 60 px na mapę - ✅
 - Prośba Piotra. Znaczniki scrolla przeliczone wzorem vh/2 − H/2 + 60 + (349 + gap)·k (vh ~800, H = nowa wysokość mapy 428 / 505 po zmniejszeniu mapy).
