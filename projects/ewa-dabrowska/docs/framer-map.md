@@ -227,12 +227,12 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   schowana pinezka ma opacity 0 i Y 45,5 % (6 pkt % wyżej). **Własne przejścia pinezek** (od 2026-12-11; reszta wariantu tween 0,6 s):
   pinezka swojego wariantu spada tween 0,8 s, ease [0.22, 1, 0.36, 1], **bez opóźnienia** (od 2026-12-11, wcześniej 0,35 s); schowane znikają tween 0,3 s, ease-in [0.4, 0, 1, 1]. Bez zmiennej „Pin scale” (stała wielkość).
   Na instancji Scroll Variant (onScrollTarget, próg 0, replay), **8 znaczników** w scroll body (absolute, szer. 1 px), [top, wys.] Desktop / DL:
-  herd no pin `WS9TfZj4u` [−800, 1375] / [−800, 1375] → herd pin `MRlwtzAi1` [575, 377] / [575, 421] →
-  slon no pin `AMGbYGRLs` [952, 489] / [996, 523] → slon pin `OTHQ6TmLF` [1441, 377] / [1519, 421] →
-  klos no pin `aniQKAZ0f` [1818, 489] / [1940, 523] → klos pin `DxGge58kO` [2307, 377] / [2463, 421] →
-  pelz no pin `rAsLIILm6` [2684, 489] / [2884, 523] → pelz pin `nmyIoH_t9` [3173, 1300] / [3407, 1300] (Pełzacze: pinezka zostaje do końca).
+  herd no pin `WS9TfZj4u` [−800, 997] / [−800, 954] → herd pin `MRlwtzAi1` [197, 755] / [154, 842] →
+  slon no pin `AMGbYGRLs` [952, 111] / [996, 102] → slon pin `OTHQ6TmLF` [1063, 755] / [1098, 842] →
+  klos no pin `aniQKAZ0f` [1818, 111] / [1940, 102] → klos pin `DxGge58kO` [1929, 755] / [2042, 842] →
+  pelz no pin `rAsLIILm6` [2684, 111] / [2884, 102] → pelz pin `nmyIoH_t9` [2795, 1700] / [2986, 1700] (Pełzacze: pinezka zostaje do końca).
   Dwa momenty na kafelek i (0-3), przy założeniu ekranu ~800 px, P = 349 + gap (866 / 944), H = wys. mapy (406 / 493):
-  **pinezka spada** = środek kafelka na środku ekranu / mapy: vh/2 + 174,5 + P·i;
+  **pinezka spada** (od 2026-12-11, wcześniej: środek kafelka na środku mapy) = górna krawędź kafelka dochodzi do dolnej krawędzi mapy: vh/2 − H/2 + P·i;
   **następna rycina (bez pinezki), stara pinezka znika** (od 2026-12-11, wcześniej rycina zmieniała się, gdy kolejny kafelek wjechał 60 px na mapę) =
   dolna krawędź kafelka dochodzi do górnej krawędzi mapy: vh/2 + H/2 + 349 + P·i.
   Uwaga API: patch całej tablicy `scrollVariantEffect.sections` krótszą listą zostawia stare wpisy na końcu - usuwać je przez `sections.<n>: null`.
