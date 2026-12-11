@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: ryciny mapy rozszerzone w górę, w dół i w prawo, z zanikaniem - ✅
+- Piotr: ryciny w ramce o dawnym rozmiarze bez clip content; obrazki absolute, w tym samym miejscu, dorysowane w górę / dół / prawo i zanikające do tła.
+  Clip content na ramce = dawny wygląd. Wybory Piotra: dorysowanie AI, 25 % w górę i w dół, 30 % w prawo, zanikanie przezroczystością, lewa krawędź prosta, wszystkie 4 ryciny.
+- AI: generator obrazów w Figmie robi tylko obrazy z tekstu (nie rozszerza istniejących), więc użyty lokalnie model **LaMa** (inpainting). Sam LaMa na szerokich
+  pasach dawał szarą smugę - dlatego kopie / lustra pasów ryciny + LaMa tylko do zszycia styków. Brzegi oryginałów: ostatnie 1 px (Słoneczny) / 7 px (Pełzacze)
+  zastąpione lustrem (ok. 1-3 px na ekranie), bo dawały jasną / ciemną kreskę na styku. Widoczne kompromisy: powtórzone motywy (droga w Herdzie, mierzeja w Kłosie),
+  lustrzane „V” przy styku w Słonecznym i Pełzaczach - przy zanikaniu słabo widoczne.
+- Warianty komponentu: wyłączony clip i białe tło (inaczej prostokąt za zanikającymi brzegami). Pinezki przeliczone na nowy rozmiar warstw.
+
 ### 2026-12-11 · /prace Locations v3: kafelki bez cienia, ramka jak kreska listy prac - ✅
 - Piotr: kafelki bez cienia, stroke jak linia na liście projektów (widok List). Ramka 1 px tokenem **Line** `Lgw6mIbcg` (ten sam co top-line wiersza listy), cień usunięty. Desktop i DL.
 

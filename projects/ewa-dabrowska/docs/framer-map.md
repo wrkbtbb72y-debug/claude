@@ -222,7 +222,16 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
 - **Zmiana mapy:** komponent **locations-map (tiles)** `nOWlx9rUb` - warianty **z pinezką** Herd `Fm7Vb_6Df` / Słoneczny Stwór `Aw0L7tnbE` / Kłos `TAjUnv7z2` /
   Pełzacze `HiDpOiqJt` + (od 2026-12-11) **bez pinezki** (ta sama rycina, wszystkie pinezki schowane): Herd - no pin `BvmGNVVHH` · Słoneczny Stwór - no pin `vsjYAYv46` ·
   Kłos - no pin `XxOyvZrx5` · Pełzacze - no pin `ZRShn_9xh` (drugi rząd na canvasie, top 557)
-  (radius 0 od 2026-12-11, wcześniej 16; 4 warstwy zdjęć, przenikanie opacity, tween 0,6 s). **Pinezki** (od 2026-12-10, pozycje 1:1 ze starej
+  (radius 0 od 2026-12-11, wcześniej 16; 4 warstwy zdjęć, przenikanie opacity, tween 0,6 s).
+  **Rozszerzone ryciny (od 2026-12-11):** warianty bez clip i bez wypełnienia (wcześniej clip + Paper). W wariancie Herd ramka **map frame** `ygIO4y0ID`
+  (absolute 100 % × 100 %, **overflow visible**; włączenie **clip content** na niej = wygląd jak dawniej - jedno miejsce, dziedziczą wszystkie warianty).
+  W niej 4 warstwy rycin `PUsv4CvRc` / `ODIugjGRo` / `U9QVZJCkS` / `MEAXbgXa5`: **130 % × 150 %, centerAnchor X 65 % / Y 50 %** = dawny kadr w tym samym miejscu,
+  ryciny wystają 25 % wys. w górę i w dół oraz 30 % szer. w prawo (lewa krawędź prosta). Pliki `content/mapy/location-{herd,slon,klos,pelz}-v3-map-extended.webp`
+  (2600 × 1944, alfa: dawny kadr 100 %, dorysowane pasy zanikają kosinusowo do 0 na zewnętrznej krawędzi). Dorysowanie: model LaMa (inpainting) + kopie pasów
+  ryciny: prawo = kopia sąsiedniego pasa (Herd, Kłos) albo lustro przy krawędzi (Słoneczny, Pełzacze; oś lustra 1 / 7 px przed krawędzią, bo oryginały mają tam
+  ciemną kolumnę / miękki brzeg), dół = kopia dolnego pasa, styki zszyte LaMa, góra = kolor nieba. Skrypty: `content/mapy/rozszerzenia-skrypty/`.
+  **Pinezki** po rozszerzeniu: centerAnchorX **38,46 %** (= 50 % / 1,3), Y przeliczone (y + 25) / 1,5: miejsce 51,5 → **51 %**, start spadania 45,5 → **47 %**,
+  cel znikania 48,5 → **49 %** (wartości „51,5 / 45,5 / 48,5” niżej = względem dawnego kadru). **Pinezki** (od 2026-12-10, pozycje 1:1 ze starej
   `locations-map` `zr0N96A40`): w każdej warstwie ramka 25 × 34 (centerAnchor w %, transformOrigin 50%/100%) + SVG #4F190C - Herd `Sov9wX1QJ` ·
   Słoneczny Stwór `hDImHvpuL` · Kłos `n65MaSiYR` · Pełzacze `hfpEGIZpC`, **wszystkie w tym samym punkcie 50 / 51,5 %** (od 2026-12-11, wcześniej rozrzut ±1 %);
   schowana pinezka ma opacity 0; Y **45,5 %** (6 pkt % wyżej) w wariancie „no pin” własnej pracy (stąd spada), **48,5 %** (3 pkt % wyżej, od 2026-12-11) we wszystkich
