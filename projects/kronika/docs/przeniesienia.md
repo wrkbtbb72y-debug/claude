@@ -56,6 +56,17 @@ pozycja dostaje `[x]`.
       „Pole formularza” `11243:47824` > „Komponent” - w tym samym wariancie przesunąć ikonę błędu za oko (zmiana kolejności
       warstw). Instancja w makiecie „Kontekst komunikatów - Rejestracja” zmienia się sama.
 
+- [ ] 2026-12-11 - **„Pole formularza”: gwiazdka „wymagane” w przykładach tylko przy czerwonych polach (stan Błąd)**
+      (decyzja użytkownika, wariant A - makiety bez zmian). Kopia: strona „alerty, pole formularza” (`12098:1408`):
+      zestaw „Pole formularza” `12100:3684` - właściwość „Wymagane” domyślnie **false**; w wariantach „Typ=Tekst, Stan=Błąd”
+      i „Typ=Hasło, Stan=Błąd” tekst „Wymagane” (`12100:3730`, `12100:3820`) **odpięty od właściwości i zawsze widoczny**;
+      instancje w makietach „Kontekst komunikatów” mają jawnie ustawione dotychczasowe wartości (wygląd bez zmian);
+      19 instancji w „Przypadkach użycia” i ukrytych „Stanach” (poza stanem Błąd) - Wymagane = false; w „Przypadkach
+      użycia” ukryte 4 osobne teksty „*” (`12100:3890`, `3898`, `3911`, `3921`).
+      Oryginał: strona „alerty, pole formularza” (`11257:68971`), ramka „Pole formularza” `11243:47824` - te same zmiany.
+      Uwaga: przy zmianie domyślnej wartości instancje bez własnego ustawienia tracą gwiazdkę - w oryginale przed zmianą
+      zapisać wartości „Wymagane” instancji (także na innych stronach, np. „1. formularz rejestracyjny”) i przywrócić je.
+
 ## Przeniesione
 
 - [x] 2026-12-07 - **Rejestracja krok 1 „Formularz rejestracyjny”: Desktop Small, Tablet i Mobile** (kopie makiety

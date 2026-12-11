@@ -2469,6 +2469,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Androidzie chowa oko w czasie błędu). Kopia: wariant „Typ=Hasło, Stan=Błąd” (ramka „Pole” `12100:3823`) - wpis
   w `docs/przeniesienia.md`. Wariant „Typ=Hasło, Stan=Poprawne” (ikona check przed okiem) bez zmian.
 
+- **2026-12-11 - gwiazdka „wymagane” w przykładach „Pole formularza” tylko przy stanie Błąd** (decyzja użytkownika,
+  wariant A: dotyczy strony z przykładami, nie makiet - w makietach wymagane pola mają gwiazdkę jak dotąd). Skutek
+  w komponencie: „Wymagane” domyślnie false; w wariantach Błąd gwiazdka zawsze widoczna (odpięta od właściwości - pola
+  opcjonalnego w stanie Błąd nie da się pokazać bez gwiazdki; przy potrzebie wrócić do tematu). Szczegóły
+  w `docs/przeniesienia.md`.
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
