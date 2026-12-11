@@ -88,6 +88,11 @@ pozycja dostaje `[x]`.
       (jak „PRZYPADEK” w „Przypadkach użycia”). Kopia: strona „alerty, pole formularza” (`12098:1408`). Oryginał: ta sama
       ramka „Komponent” w „Pole formularza” `11243:47824` - ustawić padding i odstęp zestawu, wkleić ramkę etykiet
       w tym samym miejscu. Uwaga: przy przesunięciu lub zmianie wariantów zestawu etykiety trzeba poprawić ręcznie.
+      **Zmiana tego samego dnia** (użytkownik: rzędy Hasło powtarzały informacje z rzędów Tekst): w zestawie **ukryte**
+      (nie usunięte) warianty Hasło: Hover `12100:3782`, Focus `12100:3793`, Wypełnione `12100:3806`, Tylko do odczytu
+      `12100:3843`, Nieaktywne `12100:3853`. Widoczne Hasło: Domyślny, Błąd, Poprawne (jeden rząd). Ukryte warianty
+      zostają, bo używa ich 6 instancji: sekcja „Stany” (5) i makieta „Dane osobowe” (Wypełnione `12100:4030`);
+      instancje dalej widoczne. Etykiety stanów przebudowane (11 tekstów), zestaw 1800 × 540.
 
 ## Przeniesione
 
