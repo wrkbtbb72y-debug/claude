@@ -187,3 +187,12 @@ pozycja dostaje `[x]`.
       Claude - w systemie brak wzoru dla przycisku z tłem bez ramki; reszta bez zmian). Kopia: strona „zarz userami”, karta
       „Jednostka – Ministerstwo Cyfryzacji – hover” `12141:2765` (24 px pod kartą `12133:19936`), przycisk `12141:2766`.
       Oryginał: do ustalenia razem z makietą Użytkownicy; docelowo jako wariant komponentu na „Buttons”.
+
+- [ ] 2026-12-11 - **„Przycisk Usuń z jednostki” `12132:1444`: nowa właściwość Styl i 5 stanów** (prośba użytkownika). Właściwości:
+      Typ (Z tekstem / Sama ikona), **Styl (Ramka / Tło)**, **Stan (Domyślny / Hover / Focus / Wciśnięty / Nieaktywny** - jak tabela
+      stanów przycisków ikonowych: Regular / Hover / Focus / Down / Disabled). 15 wariantów w siatce: wiersze Z tekstem-Ramka,
+      Z tekstem-Tło, Sama ikona-Ramka; kolumny stany. Styl=Tło = wersja użytkownika z makiety Użytkownicy (40 px, bez ramki, ikona
+      lucide/user-x 18, tło 6 %, hover 12 %). Focus: prostokąt „Focus ring” 2 px #9A1C31, 4 px od krawędzi (jak w innych zestawach).
+      Wciśnięty: tło (i ramka) #9A1C31, tekst i ikona białe. Nieaktywny: krycie 50 %. Opis wiersza w tabeli „Nowe przyciski” zaktualizowany.
+      Kopia: strona „Buttons”, wiersz `12132:1410`. Oryginał: przenieść razem z wpisem o nowym przycisku (zastąpić cały zestaw).
+      Uwaga: Ramka używa ikony user-minus, Tło - user-x (do ujednolicenia, jeśli użytkownik zdecyduje).
