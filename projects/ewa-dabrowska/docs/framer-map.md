@@ -197,10 +197,12 @@ prace uciekają z kadru (pusty pas nad zdjęciem, zgłoszone przez Piotra 2026-1
 **LOCATIONS v3 - KAFELKI (ALT, 2026-12-10, tylko Desktop + Desktop Large; NAJNOWSZE):** wg makiet Figma „E.D. Web” `758:594` (widoki 01-04).
 Nowa sekcja **locations v3 - tiles (ALT, desktop)** `w0o7TOk6H` (`<section>`) w main pod starą sekcją. Stara `uUDtekXyR` **ukryta na Desktop/DL**,
 widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rgba(224,219,210,0.4)), padding 100/0/120/0.
+- **heading row (not sticky)** `quYyWD1cl` (od 2026-12-11, pierwsze dziecko sekcji, stack, 100 %, padding 0/60) z nagłówkiem **„Discover the art on site”** `N6WCSDMZQ`
+  (h2, preset **Intro Quote** `DNPvqvyeg` 34 px, kolor `--token-y6um7al0w`); przewija się normalnie, nie jest w sticky scenie.
 - **scroll body** `Qg9iAS4wT` (stack pionowy) = **stage** `ndtLQtVpn` (sticky top 0, 100vh, stack poziomy, padding 0/60, gap 40, z 1) +
   **tiles row** `B0xDV6tH5` (z 2, ten sam podział: spacer 1fr + kolumna 1fr) → kafelki przejeżdżają nad sceną od dołu do góry.
 - stage: tło **topografia** `kmq2B3Yes` (SVG z Figmy, białe warstwice) + **fade** `UWbE5SxDM` (gradient 0 → #F3F1ED przy 60%),
-  **view-switch-bar** `Fx0smUF13` (kopia paska IN SITU, absolute top 0 / boki 60), **map cell** `STXQrL5vU` (1fr, 517 px) z instancją
+  **view-switch-bar** `Fx0smUF13` (kopia paska IN SITU, absolute top 0 / boki 60; **ukryty od 2026-12-11**, zastąpiony nagłówkiem), **map cell** `STXQrL5vU` (1fr, 517 px) z instancją
   **locations-map (tiles)** `lO2Mg03qu` (absolute: **left 0 / right −139 px** (od 2026-12-11, wcześniej left −139), środek w pionie, aspectRatio 1.5435 →
   na 1200 px: ok. 659 × 428, na 1440 px: ok. 779 × 505; przyczepiona do lewej krawędzi kolumny, prawa krawędź bez zmian). Prawa komórka `CdjjbISF3` pusta.
 - **tiles column** `hWdJcIKQC` (**grid, 1 kolumna, wiersze fit** od 2026-12-11, wcześniej stack pionowy): gap **517** (Desktop) / **595** (DL) = wysokość mapy przy 1200 / 1440 px (od 2026-12-10, wcześniej 240):

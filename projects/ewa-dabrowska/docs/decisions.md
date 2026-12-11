@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: nagłówek „Discover the art on site” zamiast paska IN SITU - ✅
+- Prośba Piotra. Pasek `Fx0smUF13` (w sticky scenie) ukryty, nie usunięty. Nowy nagłówek `N6WCSDMZQ` (h2, Intro Quote 34 px) w ramce `quYyWD1cl`
+  nad scroll body: przy lewej krawędzi kolumny strony (padding 60), przewija się razem ze stroną (nie sticky).
+  Zmiana od razu w głównej wersji Framera.
+
 ### 2026-12-11 · /prace Locations v3: wolniejsze spadanie pinezek, stara znika przed nową - ✅
 - Zgłoszenie Piotra: animacja za szybka, stara pinezka nie zdąży zniknąć, zanim pojawi się nowa. Pinezki miały wspólne przejście wariantu (0,6 s).
 - Decyzja: przejścia per warstwa w każdym wariancie komponentu `nOWlx9rUb`. Odchodząca pinezka: 0,3 s, ease-in, bez opóźnienia.
