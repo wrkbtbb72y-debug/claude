@@ -224,7 +224,8 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   (radius 0 od 2026-12-11, wcześniej 16; 4 warstwy zdjęć, przenikanie opacity, tween 0,6 s). **Pinezki** (od 2026-12-10, pozycje 1:1 ze starej
   `locations-map` `zr0N96A40`): w każdej warstwie ramka 25 × 34 (centerAnchor w %, transformOrigin 50%/100%) + SVG #4F190C - Herd `Sov9wX1QJ` ·
   Słoneczny Stwór `hDImHvpuL` · Kłos `n65MaSiYR` · Pełzacze `hfpEGIZpC`, **wszystkie w tym samym punkcie 50 / 51,5 %** (od 2026-12-11, wcześniej rozrzut ±1 %);
-  schowana pinezka ma opacity 0 i Y 45,5 % (6 pkt % wyżej). **Własne przejścia pinezek** (od 2026-12-11; reszta wariantu tween 0,6 s):
+  schowana pinezka ma opacity 0; Y **45,5 %** (6 pkt % wyżej) w wariancie „no pin” własnej pracy (stąd spada), **48,5 %** (3 pkt % wyżej, od 2026-12-11) we wszystkich
+  pozostałych wariantach (tam unosi się przy znikaniu - krótszy ruch w górę niż spadanie). **Własne przejścia pinezek** (od 2026-12-11; reszta wariantu tween 0,6 s):
   pinezka swojego wariantu spada tween 0,8 s, ease [0.22, 1, 0.36, 1], **bez opóźnienia** (od 2026-12-11, wcześniej 0,35 s); schowane znikają tween 0,3 s, ease-in [0.4, 0, 1, 1]. Bez zmiennej „Pin scale” (stała wielkość).
   Na instancji Scroll Variant (onScrollTarget, próg 0, replay), **8 znaczników** w scroll body (absolute, szer. 1 px), [top, wys.] Desktop / DL:
   herd no pin `WS9TfZj4u` [−800, 1159] / [−800, 1151] → herd pin `MRlwtzAi1` [359, 390] / [351, 398] →
