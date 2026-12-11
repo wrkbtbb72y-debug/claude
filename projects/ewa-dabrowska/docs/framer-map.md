@@ -213,9 +213,9 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   zmienne Label / Link; link „See the work” → `/prace/:slug` jak w starej sekcji).
 - **Zmiana mapy:** komponent **locations-map (tiles)** `nOWlx9rUb` - warianty Herd `Fm7Vb_6Df` / Słoneczny Stwór `Aw0L7tnbE` / Kłos `TAjUnv7z2` /
   Pełzacze `HiDpOiqJt` (radius 0 od 2026-12-11, wcześniej 16; 4 warstwy zdjęć, przenikanie opacity, tween 0,6 s). **Pinezki** (od 2026-12-10, pozycje 1:1 ze starej
-  `locations-map` `zr0N96A40`): w każdej warstwie ramka 25 × 34 (centerAnchor w %, transformOrigin 50%/100%) + SVG #4F190C - Herd `Sov9wX1QJ`
-  50/51,5 % · Słoneczny Stwór `hDImHvpuL` 51/50,5 % · Kłos `n65MaSiYR` 49/52,5 % · Pełzacze `hfpEGIZpC` 51/52,5 %; w wariantach nieaktywnych
-  pinezka ma opacity 0 i Y o 6 pkt % wyżej (spada / unosi się przy zmianie). Bez zmiennej „Pin scale” (stała wielkość). Na instancji Scroll Variant (onScrollTarget, próg 0,
+  `locations-map` `zr0N96A40`): w każdej warstwie ramka 25 × 34 (centerAnchor w %, transformOrigin 50%/100%) + SVG #4F190C - Herd `Sov9wX1QJ` ·
+  Słoneczny Stwór `hDImHvpuL` · Kłos `n65MaSiYR` · Pełzacze `hfpEGIZpC`, **wszystkie w tym samym punkcie 50 / 51,5 %** (od 2026-12-11, wcześniej rozrzut ±1 %);
+  w wariantach nieaktywnych pinezka ma opacity 0 i Y 45,5 % (6 pkt % wyżej) (spada / unosi się przy zmianie). Bez zmiennej „Pin scale” (stała wielkość). Na instancji Scroll Variant (onScrollTarget, próg 0,
   replay) ze znacznikami w scroll body (absolute, szer. 1 px): herd `WS9TfZj4u` · slon `AMGbYGRLs` · klos `aniQKAZ0f` · pelz `rAsLIILm6`
   [top, wys.]: **Desktop** [−800, 1808] · [1008, 866] · [1874, 866] · [2740, 1300]; **DL** [−800, 1847] · [1047, 944] · [1991, 944] · [2935, 1300].
   Granica = chwila, gdy górna krawędź kolejnego kafelka dotyka dołu mapy (= poprzedni dotyka jej góry), przy założeniu ekranu ~800 px

@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: pinezki lądują w tym samym miejscu - ✅
+- Prośba Piotra. Wszystkie 4 pinezki komponentu `nOWlx9rUb` mają pozycję docelową **50 / 51,5 %** (jak Herd), nieaktywne 50 / 45,5 %, opacity 0.
+  Zastępuje rozrzut ±1 % z 2026-12-09. Animacja bez zmian: stara pinezka unosi się i gaśnie, nowa spada w to samo miejsce. Zmiana od razu w głównej wersji Framera.
+
 ### 2026-12-11 · /prace Locations v3: grafiki w kafelkach mniejsze o 20 % (najpierw 30 %) - ✅
 - Prośba Piotra. Wszystkie 4 grafiki prac przeskalowane × 0,7 (proporcje zachowane, zaczepione w prawym dolnym rogu jak wcześniej):
   Herd 289 × 210 → 202 × 147, Słoneczny Stwór 130 × 210 → 91 × 147, Kłos 97 × 242 → 68 × 169, Pełzacze 278 × 182 → 195 × 127.
