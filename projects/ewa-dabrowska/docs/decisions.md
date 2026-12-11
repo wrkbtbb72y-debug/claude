@@ -22,6 +22,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Poprawka (Piotr: zachować przebieg brzegów, ale dodać lekkie nieregularności, część w stylu cypelka z prawego brzegu): oba brzegi w dorysowanej części
   mają łagodne zatoczki i wybrzuszenia (kilka-kilkanaście px, rosnące w stronę kamery), do tego 3 małe cypelki (2 na prawym, 1 na lewym brzegu):
   wąski język lądu z szrafem, ciemny krzak na czubku, szyja otwarta do lądu jak w oryginalnym cypelku.
+- Poprawka (Piotr: wypustki nie wyglądają dobrze, sama linia brzegu ma być bardziej nieregularna): cypelki usunięte; nieregularność linii brzegu
+  zwiększona (prawy brzeg do ok. 17 px z drobniejszymi falami, lewy do ok. 14 px, łagodniej, bo pas skarpy jest wzdłuż niej wyginany).
 
 ### 2026-12-11 · /prace Locations v3: Pełzacze - rozszerzenie bez lustra, naturalne przedłużenie wzgórz i drzew - ✅
 - Piotr: z prawej nie lustro, tylko naturalne przedłużenie wzgórza; linie wzgórza 1. i 2. planu dalej w dół, na końcu odrobinę w górę.
