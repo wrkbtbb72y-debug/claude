@@ -5,10 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-11 · /prace Locations v3: kafelki maks. 440 px - ✅
+### 2026-12-11 · /prace Locations v3: kafelki maks. 440 px - ❌ cofnięte
 - Prośba Piotra, żeby naprzemienność kafelków była widać też na 1200 px. maxWidth 560 → **440** (Desktop przesunięcie ok. 80 px, DL ok. 200 px).
 - Grafiki prac zachodziły na tekst przy 440 px → proporcjonalnie pomniejszone: Herd 289 × 210 → 217 × 158, Słoneczny Stwór 130 × 210 → 110 × 178
   (odsunięty w prawo), Pełzacze 278 × 182 → 236 × 155; Kłos bez zmian. Zmiana od razu w głównej wersji Framera.
+- **Cofnięte tego samego dnia** na prośbę Piotra: maxWidth znów 560, grafiki w pierwotnych wymiarach. Naprzemienność kafelków zostaje.
 
 ### 2026-12-11 · /prace Locations v3: kafelki naprzemiennie lewo / prawo - ✅
 - Prośba Piotra. Kolumna `hWdJcIKQC` zamieniona ze stacka na grid 1-kolumnowy (wiersze fit, gap 517 / DL 595 bez zmian), bo stack
