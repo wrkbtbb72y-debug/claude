@@ -5,7 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-11 · /prace Locations v3: kafelki = 70 % szerokości kolumny - ✅
+### 2026-12-11 · /prace Locations v3: kafelki = 76 % szerokości kolumny - ✅
+- Piotr: 76 % (po próbie 70 %). 410 px na 1200, 502 na 1440, 562 od 1600. Herd i Słoneczny Stwór mieszczą się bez kolizji;
+  w Pełzaczach na 1200 px dolna linia wzgórz dochodzi do prawej krawędzi przycisku „See the work”.
+
+### 2026-12-11 · /prace Locations v3: kafelki = 70 % szerokości kolumny - ✅ (zastąpione: 76 %)
 - Piotr: kafelki na 70 % kolumny (wcześniej 80 %). 378 px na 1200, 462 na 1440, 518 od 1600. Grafiki bez zmian.
 - Na Desktopie (378 px) grafiki Herd i Pełzacze dochodzą do tekstu / przycisku - do decyzji, czy je zmniejszyć.
 
