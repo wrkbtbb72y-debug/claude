@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: kafelki maks. 560 px, przy lewej krawędzi kolumny - ✅
+- Prośba Piotra: kafelek nie powinien rosnąć bez końca z szerokością ekranu. Kafelki `OFWM_G5PP`, `Ok0CGBP_X`, `k6o6N8HPx`, `ULOW6nQPs`:
+  width 1fr + **maxWidth 560 px**; kolumna `hWdJcIKQC` już miała wyrównanie do lewej. Desktop 1200: 520 px (bez zmian), DL 1440: 560 zamiast ok. 640.
+- Odstęp między mapą a kafelkami na razie zostaje (Piotr). Zmiana od razu w głównej wersji Framera (plan bez branchy).
+
 ### 2026-12-11 · Figma: widoki Locations 01-04 z bocznym marginesem 40 px - ✅
 - Prośba Piotra. Ramka `773:1048` (strona „Locations - works”), widoki `773:599`, `773:712`, `773:824`, `773:930`: margines boczny 60 → 40 px
   (zgodnie z marginesem sekcji na Desktop od 2026-12-10). Pasek IN SITU 40-1160 (szer. 1120), lewa kolumna z mapą od x 40, kafelek
