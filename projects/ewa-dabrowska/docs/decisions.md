@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: Kłos - prawa strona bez powtórzonej rzeki - ✅
+- Piotr: w trzecim zdjęciu (Kłos) nie robić lustrzanego odbicia rzeki po prawej (była tam kopia sąsiedniego pasa: druga rzeka z mierzeją).
+- Zrobione: rzeka nie jest powtórzona; prawy brzeg ciągnie się dalej jako zalesiony ląd, linia brzegu od czubka przy krawędzi łagodnie w dół z zatokami,
+  poniżej woda z liniami przedłużonymi z oryginału; pasy tła i las na horyzoncie przedłużone kawałkami tego samego pasa (bez rzeki), styki zszyte LaMa.
+  Lewa i dolna część rozszerzenia bez zmian.
+
 ### 2026-12-11 · /prace Locations v3: Pełzacze - rozszerzenie bez lustra, naturalne przedłużenie wzgórz i drzew - ✅
 - Piotr: z prawej nie lustro, tylko naturalne przedłużenie wzgórza; linie wzgórza 1. i 2. planu dalej w dół, na końcu odrobinę w górę.
   Od dołu nie kopia dolnego pasa, tylko naturalne przedłużenie drzew i krzewów.
