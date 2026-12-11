@@ -34,24 +34,57 @@ base = cv.copy()
 # ---------------- right: hills ----------------
 sm = gaussian_filter(orig, (0, 3))
 cols = np.arange(1700, 2000)
-ys_det = np.array([np.argmax(sm[:, c] < 215) for c in cols], float)
-lin_f = lambda c: 480 + (c - 1790) * 0.185
+def track(guess, half=22, pen=6.0, img=None):
+    """dark line followed column by column (DP, max 2 px step per column)."""
+    img = gaussian_filter(orig, 1.2) if img is None else img
+    off = np.arange(-half, half + 1)
+    rows = np.array([int(guess(c)) + off for c in cols])          # (C, K)
+    cost = np.array([img[rows[i], c] for i, c in enumerate(cols)])
+    K = len(off); M = cost.copy(); back = np.zeros_like(M, int)
+    for i in range(1, len(cols)):
+        best = np.full(K, np.inf); arg = np.zeros(K, int)
+        for d in (-2, -1, 0, 1, 2):
+            j = np.arange(K) - d - (rows[i, 0] - rows[i - 1, 0])   # same absolute row
+            ok = (j >= 0) & (j < K)
+            v = np.full(K, np.inf); v[ok] = M[i - 1, j[ok]] + pen * abs(d)
+            m = v < best; best[m] = v[m]; arg[m] = j[m]
+        M[i] += best; back[i] = arg
+    k = int(np.argmin(M[-1])); path = np.zeros(len(cols))
+    for i in range(len(cols) - 1, -1, -1):
+        path[i] = rows[i, k]; k = back[i, k]
+    return gaussian_filter(path, 4, mode="nearest")
+sk = gaussian_filter(orig, (0.8, 2.5))
+ys_det = gaussian_filter(np.array([np.argmax(sk[300:, c] < 215) + 300 for c in cols], float), 3, mode="nearest")
+fr = gaussian_filter(orig, (1.5, 6))
+gf = lambda c: 494 + (c - 1880) * 0.236
 yf_det = []
 for c in cols:
-    g = int(lin_f(c)); w = sm[g - 15:g + 15, c]; yf_det.append(g - 15 + np.argmin(w))
-yf_det = np.array(yf_det, float)
-fit = lambda v: np.polyval(np.polyfit(cols[cols < 1975], v[cols < 1975], 2), cols)
-ys_det = fit(ys_det); yf_det = fit(yf_det)
-print('ys fit', ys_det[[0, 100, 200, 299]].round(1), 'yf fit', yf_det[[0, 100, 200, 299]].round(1))
+    g0 = int(gf(c)); w = fr[g0 - 10:g0 + 11, c]; yf_det.append(g0 - 10 + np.argmin(w))
+yf_det = gaussian_filter(np.array(yf_det, float), 4, mode="nearest")
+EDGE = 1990                                   # last clean column of the original
+# skyline: the original bends up in its last ~35 px - continue the steady slope instead
+SKE = 1958
+_m = (cols >= 1900) & (cols <= SKE); _p = np.polyfit(cols[_m], ys_det[_m], 1)
+ys_det[cols > SKE] = np.polyval(_p, cols[cols > SKE])
+yf_det[cols > EDGE] = yf_det[cols == EDGE][0] + (cols[cols > EDGE] - EDGE) * 0.15
+print('ys', ys_det[[0, 100, 200, 260, 288, 299]].round(1), 'yf', yf_det[[0, 100, 200, 260, 288, 299]].round(1))
 ys_src = lambda c: np.interp(c, cols, ys_det)
 yf_src = lambda c: np.interp(c, cols, yf_det)
-YS0, YF0 = ys_src(1985), yf_src(1985)
-SS0, SF0 = 0.105, 0.19
+# slopes at the edge, from the real lines
+sl = lambda v: np.polyfit(cols[(cols > 1930) & (cols <= EDGE)], v[(cols > 1930) & (cols <= EDGE)], 1)[0]
+SS0, SF0 = float(np.clip(np.polyfit(cols[_m], ys_det[_m], 1)[0], 0.06, 0.14)), float(np.clip(sl(yf_det), 0.12, 0.24))
+YS0, YF0 = ys_src(OW - 1), yf_src(OW - 1)
+print('slopes', round(SS0, 3), round(SF0, 3), 'start', round(YS0, 1), round(YF0, 1))
 def bend(x, s0, xm):
     x = np.asarray(x, float)
-    return np.where(x < 0, s0 * x, s0 * x - s0 / (2 * xm) * x * x)
-ys_t = lambda x: YS0 + bend(x, SS0, 330)
-yf_t = lambda x: YF0 + bend(x, SF0, 350)
+    return s0 * x - s0 / (2 * xm) * x * x
+def mk(src, Y0, s0, xm):
+    def f(x):
+        x = np.asarray(x, float)
+        return np.where(x < 0, src(OW - 1 + np.minimum(x, 0)), Y0 + bend(np.maximum(x, 0), s0, xm))
+    return f
+ys_t = mk(ys_src, YS0, SS0, 330)
+yf_t = mk(yf_src, YF0, SF0, 350)
 BAND = 135
 yy = np.arange(OH, dtype=np.float32)
 def warped(x, c):
@@ -60,17 +93,18 @@ def warped(x, c):
     ks = [0, ys_src(c), yf_src(c), yf_src(c) + BAND + 80, OH]
     return np.interp(np.interp(yy, kt, ks), np.arange(OH), orig[:, c])
 
-OV, TW, SRC0 = 40, 200, 1750           # overlap, stride, source start (tile = 240 cols)
+OV, TW, SRC0 = 40, 120, 1830           # overlap, stride, source start (tile = 160 cols)
 def tile(k):
     sx = -OV + TW * k
     xs = np.arange(sx, sx + TW + OV)
     return sx, np.stack([warped(x, SRC0 + (x - sx)) for x in xs], 1)
 
-def seam_cut(A, B, lo=0, hi=None):
-    """min-error vertical seam; returns mask True = take B."""
+def seam_cut(A, B, lo=0, hi=None, rows_hi=None):
+    """min-error vertical seam; returns mask True = take B. rows_hi=(y0, y1, hi2): tighter limit there."""
     e = gaussian_filter((A - B) ** 2, 1.0)
     h, w = e.shape; hi = hi or w
     e[:, :lo] = 1e9; e[:, hi:] = 1e9
+    if rows_hi: e[rows_hi[0]:rows_hi[1], rows_hi[2]:] = 1e9
     M = e.copy(); back = np.zeros((h, w), int)
     for y in range(1, h):
         prev = np.stack([np.r_[1e18, M[y - 1, :-1]], M[y - 1], np.r_[M[y - 1, 1:], 1e18]])
@@ -84,20 +118,17 @@ def seam_cut(A, B, lo=0, hi=None):
 LIMIT = int(yf_t(np.arange(R)).max() + BAND + 80)
 strip = np.full((LIMIT, OV + R), MEADOW, np.float32)    # columns x' = -OV .. R-1
 strip[:, :OV] = orig[:LIMIT, OW - OV:OW]
-for k in range(4):
+for k in range(6):
     sx, T = tile(k)
     T = T[:LIMIT]
     a0 = sx + OV                                         # strip index of tile start
     n = min(T.shape[1], strip.shape[1] - a0)
     A = strip[:, a0:a0 + OV]; B = T[:, :OV]
-    take = seam_cut(A, B, 0, OV - 8 if k == 0 else OV)   # k=0: stay left of soft edge
+    take = (seam_cut(A, B, 0, OV - 8, (int(ys_src(1960)) - 30, int(ys_src(1960)) + 30, 4)) if k == 0
+            else seam_cut(A, B, 0, OV))                 # k=0: left of soft edge; at the skyline before its bend
     strip[:, a0:a0 + OV] = np.where(take, B, A)
     strip[:, a0 + OV:a0 + n] = T[:, OV:n]
 cv[U:U + LIMIT, OW - OV:] = strip
-# sky above the hills on the right: clean
-for x in range(R):
-    top = int(ys_t(x)) - 14
-    cv[U:U + top, OW + x] = SKY
 
 # ---------------- crowns renderer (power diagram) ----------------
 SS = 2
