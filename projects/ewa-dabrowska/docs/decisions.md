@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: mapa = stałe 60 % szerokości stage content - ✅
+- Prośba Piotra. Wcześniej szerokość mapy = połowa stacka − 20 + 139 px (61 % przy 1200, 59 % przy 1440, 58 % przy 1520).
+- Instancja `lO2Mg03qu` przeniesiona z map cell do `RWqZaJV62` (absolute, left 0, width 60 %, środek w pionie, Scroll Variant zachowany);
+  map cell `STXQrL5vU` został pustą rozpórką kolumny. Mapa: 672 × 436 (1200), 816 × 530 (1440), 912 × 591 (1520 - wystaje ok. 37 px ponad
+  i pod komórkę 517, bez znaczenia w 100vh scenie). Znaczniki przeliczone: Desktop 1108 / 1974 / 2840, DL 1139 / 2083 / 3027.
+  Zmiana od razu w głównej wersji Framera.
+
 ### 2026-12-11 · /prace Locations v3: kafelki = 80 % szerokości kolumny - ✅
 - Prośba Piotra („spróbujmy”). Kafelki width 100 % + maxWidth 560 → **width 80 %, bez maxWidth** (Desktop ok. 432 px, DL ok. 528, przy 1520 ok. 592).
   Naprzemienność (01/03 lewo, 02/04 prawo) widoczna teraz na wszystkich szerokościach. Grafiki (−20 %) nie nachodzą na tekst, ale przy 432 px
