@@ -201,8 +201,8 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   **tiles row** `B0xDV6tH5` (z 2, ten sam podział: spacer 1fr + kolumna 1fr) → kafelki przejeżdżają nad sceną od dołu do góry.
 - stage: tło **topografia** `kmq2B3Yes` (SVG z Figmy, białe warstwice) + **fade** `UWbE5SxDM` (gradient 0 → #F3F1ED przy 60%),
   **view-switch-bar** `Fx0smUF13` (kopia paska IN SITU, absolute top 0 / boki 60), **map cell** `STXQrL5vU` (1fr, 517 px) z instancją
-  **locations-map (tiles)** `lO2Mg03qu` (absolute: left/right −139 px, środek w pionie, aspectRatio 1.5435 → na 1200 px: 798 × 517,
-  wychodzi za lewą krawędź; na DL skaluje się). Prawa komórka `CdjjbISF3` pusta.
+  **locations-map (tiles)** `lO2Mg03qu` (absolute: **left 0 / right −139 px** (od 2026-12-11, wcześniej left −139), środek w pionie, aspectRatio 1.5435 →
+  na 1200 px: ok. 659 × 428, na 1440 px: ok. 779 × 505; przyczepiona do lewej krawędzi kolumny, prawa krawędź bez zmian). Prawa komórka `CdjjbISF3` pusta.
 - **tiles column** `hWdJcIKQC`: gap **517** (Desktop) / **595** (DL) = wysokość mapy przy 1200 / 1440 px (od 2026-12-10, wcześniej 240):
   gdy górna krawędź kolejnego kafelka dotyka dołu mapy, dolna krawędź poprzedniego dotyka jej góry; padding dolny **220** (scena puszcza, gdy ostatni kafelek jest mniej więcej na środku ekranu).
   Kafelki (`<article>`, 1fr × 349, **maxWidth 560** (od 2026-12-11; kolumna wyrównana do lewej, więc kafelek trzyma się lewej krawędzi kolumny), Paper, ramka 1 px rgba(27,27,27,0.1), radius 0 (od 2026-12-11, wcześniej 16), cień 0 −6 20 rgba(0,0,0,0.06), padding 28, space-between):
