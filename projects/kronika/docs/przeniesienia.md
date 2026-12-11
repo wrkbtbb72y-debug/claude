@@ -213,3 +213,18 @@ pozycja dostaje `[x]`.
       „Usuń z jednostki” na makiecie „Użytkownicy - 1440” `12135:820` (wcześniej Button, jeden Button Thin).
       Oryginał: utworzyć styl „Button S” w grupie „Wszystkie breakpointy”, ustawić go w zestawie `11589:1450` (5 wariantów z tekstem)
       i **dopisać wiersz do tabeli styli** `10479:95423` (grupa „Przyciski”) - przed zmianą tabeli zapytać użytkownika.
+- [ ] 2026-12-11 - **„Pole formularza”: „Przypadki użycia” jako siatka w 3 rzędach + niższy „Komponent główny”** (prośba
+      użytkownika: „poukładaj bardziej efektywnie, w kilku rzędach”; „Komponent główny mniej wysoki”). Ramka `12100:3677`
+      2316 → 1733 px.
+      (1) Sekcja „Przypadki użycia” `12100:3864`: tabela (1 przypadek = 1 wiersz) → ramka **„Siatka przypadków”** `12167:7710`
+      (auto layout poziomy z zawijaniem, odstęp 48, między rzędami 56, padding górny 32). 7 wierszy-przypadków to teraz karty
+      pionowe (linia na górze jak wcześniej, padding górny 24, tytuł nad przykładem, odstęp 20), szerokość 568 = 1/3 sekcji;
+      „Szerokość pola wg liczby znaków” 1184 (2 kolumny). Rzędy: (1) Pytanie nad polem, Szerokość pola; (2) Pytanie
+      z podpowiedzią, Pole z jednostką, Prefiksy i sufiksy; (3) Powtórzenie wartości, Wymagania do wpisania. Usunięty nagłówek
+      kolumn „PRZYPADEK / PRZYKŁAD” (`12100:3868`). Sekcja 1323 → ok. 800 px.
+      (2) „Komponent główny”: zestaw „Pole formularza” `12100:3684` 588 → **532** px (bez auto layoutu): rzędy wariantów
+      y 65 / 215 / 441 → **53 / 192 / 394**; etykiety stanów w „Etykiety stanów” `12126:7749` przesunięte razem z nimi
+      (y 24 / 163 / 365, nadal 16 px nad wariantem), tytuł „Pole z ikoną” y 318 (24 px nad etykietami). Ukryte warianty Hasło
+      przesunięte z rzędem Hasło. Kolumny i szerokości bez zmian (4 × 384 to maksimum w 1800 px, więc 3 rzędy zostają).
+      Kopia: strona „alerty, pole formularza” (`12098:1408`). Oryginał: wzornik „Pole formularza” `11243:47824` - te same
+      zmiany w sekcji „Przypadki użycia” i w zestawie `10365:1726` + ramce etykiet stanów.
