@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: kafelki bez cienia, ramka jak kreska listy prac - ✅
+- Piotr: kafelki bez cienia, stroke jak linia na liście projektów (widok List). Ramka 1 px tokenem **Line** `Lgw6mIbcg` (ten sam co top-line wiersza listy), cień usunięty. Desktop i DL.
+
 ### 2026-12-11 · /prace Locations v3: przycisk „See the work” w stacku top, top = space-between, overline 41 px - ✅
 - Piotr: w każdym kafelku przycisk do stacka top, top na Space Between, overline 41 px wysokości. Top dostał wysokość 1fr (wypełnia kafelek),
   żeby space-between rozkładał overline / heading / przycisk; gap 66 przestaje działać (Framer nie stosuje gapu przy space-between).
