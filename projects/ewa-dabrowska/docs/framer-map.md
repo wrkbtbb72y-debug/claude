@@ -211,8 +211,8 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   na 1200 px 627 × 406, na 1440 px 762 × 493, przy 1520 851 × 551 (prawa krawędź wchodzi ok. 47 / 62 / 71 px w kolumnę kafelków); wcześniej w map cell z left 0 / right −139). Prawa komórka `CdjjbISF3` pusta.
 - **tiles column** `hWdJcIKQC` (**grid, 1 kolumna, wiersze fit** od 2026-12-11, wcześniej stack pionowy): gap **517** (Desktop) / **595** (DL) = wysokość mapy przy 1200 / 1440 px (od 2026-12-10, wcześniej 240):
   gdy górna krawędź kolejnego kafelka dotyka dołu mapy, dolna krawędź poprzedniego dotyka jej góry; padding dolny **0** (od 2026-12-11, wcześniej 220; koniec wyznacza end spacer).
-  Kafelek 04 siedzi w **slocie** `PQgLntpIM` (80 % × **174,5 px** = pół kafelka, overflow visible, gridItem end, stack pionowy); sam kafelek ma w nim width 100 %.
-  Kafelki (`<article>`, **76 % szerokości kolumny** × 349 (od 2026-12-11, tego dnia wcześniej 80 % i 70 %; bez maxWidth; wcześniej 100 % + maxWidth 560; kafelek 04: 76 % ma slot `PQgLntpIM`), **naprzemiennie**: 01 i 03 `gridItemHorizontalAlignment` start (lewa krawędź kolumny), 02 i 04 end (prawa); kafelek na 1200 px 410 px (kolumna 540), na 1440 px 502 (kolumna 660), od 1600 px 562 (kolumna 740); próba z maxWidth 440 cofnięta 2026-12-11, Paper, ramka 1 px rgba(27,27,27,0.1), radius 0 (od 2026-12-11, wcześniej 16), cień 0 −6 20 rgba(0,0,0,0.06), padding 28, space-between):
+  Kafelek 04 siedzi w **slocie** `PQgLntpIM` (76 % × **140 px** Desktop / **174,5 px** DL = pół kafelka, overflow visible, gridItem end, stack pionowy); sam kafelek ma w nim width 100 %.
+  Kafelki (`<article>`, **76 % szerokości kolumny** × wys. **280 Desktop / 349 DL** (wys. Desktop od 2026-12-11, wcześniej 349; szerokość od 2026-12-11, tego dnia wcześniej 80 % i 70 %; bez maxWidth; wcześniej 100 % + maxWidth 560; kafelek 04: 76 % ma slot `PQgLntpIM`), **naprzemiennie**: 01 i 03 `gridItemHorizontalAlignment` start (lewa krawędź kolumny), 02 i 04 end (prawa); kafelek na 1200 px 410 px (kolumna 540), na 1440 px 502 (kolumna 660), od 1600 px 562 (kolumna 740); próba z maxWidth 440 cofnięta 2026-12-11, Paper, ramka 1 px rgba(27,27,27,0.1), radius 0 (od 2026-12-11, wcześniej 16), cień 0 −6 20 rgba(0,0,0,0.06), padding 28, space-between):
   Herd `OFWM_G5PP` · Słoneczny Stwór `Ok0CGBP_X` · Kłos `k6o6N8HPx` · Pełzacze `ULOW6nQPs` (w slocie `PQgLntpIM`). W środku: grafika pracy (absolute przy prawym dolnym rogu, SVG z Figmy; od 2026-12-11 zmniejszona o 20 %: Herd `x_uguLWt4` 231 × 168, Słoneczny Stwór `PqEA1afKe` 104 × 168, Kłos `mmJEsOodl` 78 × 194, Pełzacze `D1D9sS1IO` 222 × 146; right/bottom bez zmian),
   top (gap 66): overline (Works List Tag, 60% Night: „01 / 04” + materiał) + heading (gap 16: tytuł presetem **Location Tile Title** `rBCcyAYb7`
   (Instrument Serif 46 / 115%, h3) + place: pinezka 10.8 × 14.4 (SVG z Figmy) + Location Place Link; linki Maps jak w starej sekcji, Warsaw bez linku)
@@ -228,14 +228,14 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   pozostałych wariantach (tam unosi się przy znikaniu - krótszy ruch w górę niż spadanie). **Własne przejścia pinezek** (od 2026-12-11; reszta wariantu tween 0,6 s):
   pinezka swojego wariantu spada tween 0,8 s, ease [0.22, 1, 0.36, 1], **bez opóźnienia** (od 2026-12-11, wcześniej 0,35 s); schowane znikają tween 0,3 s, ease-in [0.4, 0, 1, 1]. Bez zmiennej „Pin scale” (stała wielkość).
   Na instancji Scroll Variant (onScrollTarget, próg 0, replay), **8 znaczników** w scroll body (absolute, szer. 1 px), [top, wys.] Desktop / DL:
-  herd no pin `WS9TfZj4u` [−800, 1159] / [−800, 1151] → herd pin `MRlwtzAi1` [359, 390] / [351, 398] →
-  slon no pin `AMGbYGRLs` [749, 476] / [749, 546] → slon pin `OTHQ6TmLF` [1225, 390] / [1295, 398] →
-  klos no pin `aniQKAZ0f` [1615, 476] / [1693, 546] → klos pin `DxGge58kO` [2091, 390] / [2239, 398] →
-  pelz no pin `rAsLIILm6` [2481, 476] / [2637, 546] → pelz pin `nmyIoH_t9` [2957, 1540] / [3183, 1540] (Pełzacze: pinezka zostaje do końca).
-  Dwa momenty na kafelek i (0-3), przy założeniu ekranu ~800 px, P = 349 + gap (866 / 944), H = wys. mapy (406 / 493), procenty wysokości mapy **liczone od dołu**:
-  **pinezka spada** (od 2026-12-11; tego dnia próby: środek kafelka na środku mapy → góra kafelka przy dole mapy → przy połowie → 25 %) = górna krawędź kafelka na **40 %** wysokości mapy: vh/2 − H/10 + P·i (Desktop 359 + 866·i, DL 351 + 944·i);
+  herd no pin `WS9TfZj4u` [−800, 1159] / [−800, 1151] → herd pin `MRlwtzAi1` [359, 321] / [351, 398] →
+  slon no pin `AMGbYGRLs` [680, 476] / [749, 546] → slon pin `OTHQ6TmLF` [1156, 321] / [1295, 398] →
+  klos no pin `aniQKAZ0f` [1477, 476] / [1693, 546] → klos pin `DxGge58kO` [1953, 321] / [2239, 398] →
+  pelz no pin `rAsLIILm6` [2274, 476] / [2637, 546] → pelz pin `nmyIoH_t9` [2750, 1540] / [3183, 1540] (Pełzacze: pinezka zostaje do końca).
+  Dwa momenty na kafelek i (0-3), przy założeniu ekranu ~800 px, T = wys. kafelka (280 / 349), P = T + gap (797 / 944), H = wys. mapy (406 / 493), procenty wysokości mapy **liczone od dołu**:
+  **pinezka spada** (od 2026-12-11; tego dnia próby: środek kafelka na środku mapy → góra kafelka przy dole mapy → przy połowie → 25 %) = górna krawędź kafelka na **40 %** wysokości mapy: vh/2 − H/10 + P·i (Desktop 359 + 797·i, DL 351 + 944·i);
   **pinezka znika i jednocześnie wchodzi następna rycina (bez pinezki)** (kafelki 1-3; od 2026-12-11, tego dnia próby: dół kafelka przy górze mapy, 75 %) =
-  dolna krawędź kafelka na **połowie** wysokości mapy: vh/2 + 349 + P·i (Desktop 749 + 866·i, DL 749 + 944·i).
+  dolna krawędź kafelka na **połowie** wysokości mapy: vh/2 + T + P·i (Desktop 680 + 797·i, DL 749 + 944·i).
   Uwaga API: patch całej tablicy `scrollVariantEffect.sections` krótszą listą zostawia stare wpisy na końcu - usuwać je przez `sections.<n>: null`.
   Przy zmianie gapu, wysokości kafelka albo mapy przeliczyć znaczniki. (Do 2026-12-11: granica przy dole mapy, H = 517 / 595.)
   Mapa rośnie z szerokością ekranu (Desktop 517 → 595 px przy 1439, DL 595 przy 1440 i więcej na szerszych), gap jest stały w px.

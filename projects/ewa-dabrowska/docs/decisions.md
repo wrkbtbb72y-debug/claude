@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: kafelki na Desktopie 280 px wysokości (DL bez zmian 349) - ✅
+- Piotr: wysokość kafelków na Desktopie 280 px, na Desktop Large bez zmian. DL dostał jawne nadpisanie 349 (żeby nie dziedziczył zmiany), slot kafelka 04: 140 / 174,5.
+- Znaczniki Desktopu przeliczone (P = 280 + 517 = 797): spadanie 359 + 797·i, znikanie / rycina 680 + 797·i. DL bez zmian.
+- Na 280 px grafiki dochodzą do tekstu: głowa Słonecznego Stwora do „Stwór”, ryjek Herda blisko „France”, wzgórza Pełzaczy do przycisku.
+
 ### 2026-12-11 · /prace Locations v3: kafelki = 76 % szerokości kolumny - ✅
 - Piotr: 76 % (po próbie 70 %). 410 px na 1200, 502 na 1440, 562 od 1600. Herd i Słoneczny Stwór mieszczą się bez kolizji;
   w Pełzaczach na 1200 px dolna linia wzgórz dochodzi do prawej krawędzi przycisku „See the work”.
