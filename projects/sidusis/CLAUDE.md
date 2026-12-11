@@ -285,6 +285,14 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   „Do końca okresu” jako plakietka (kopia z desktopu, także treść: „Upływa dzisiaj” czerwona, „10 dni” `#DCECFB`), wiersz wyrównany do środka.
   Daty okresu pod etykietą zostają (inaczej się nie mieszczą).
 
+- 2026-12-11 - „KRONIKA (Copy)”, karty „Obowiązek sprawozdawczy” - naprawiony auto layout: „Szczegóły okresu” było Fill w karcie Hug (mobile)
+  albo w rzędzie, gdzie obie karty były Fill (tablet „Planowane inwestycje”), więc ramka miała stałe 118 px, a treść (137-145) wychodziła
+  na paddingi (ok. 10 px zamiast 24). Teraz na mobile (`12104:1588`, `12104:1647`) i tablecie (`12104:1493`): „Szczegóły okresu” Hug,
+  wyrównanie do góry, padding górny 16 (tytuł → treść jak w „Na skróty”), odstęp 12; karta Hug, padding 24/24 (213 px).
+  Tablet, rząd „Planowane inwestycje”: „Na skróty” `12104:1508` zmienione na Fill (dziedziczy wysokość karty statusu).
+  Tablet „Zasięgi sieci” `12104:1434` bez zmian (Fill obok wyższego „Na skróty”, treść wyśrodkowana, mieści się).
+  Zasada: w rzędzie zawsze jedna karta Hug (ta z wyższą treścią), druga Fill; nigdy Fill w rodzicu Hug. Stopki przesunięte (tablet +19, mobile +38).
+
 ## Do zrobienia
 
 - Dashboard Ministerstwa Cyfryzacji - desktop, tablet i mobile gotowe („DL” `9509:238`), otwarte pytania w `dashboard-mc.md`.
