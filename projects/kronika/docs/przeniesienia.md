@@ -181,3 +181,9 @@ pozycja dostaje `[x]`.
       Dane testowe ze screena; „Adam Nowakd” poprawione na „Adam Nowak”.
       2026-12-11: w karcie „Ministerstwo Cyfryzacji” przycisk „Usuń z jednostki” (ramka `12133:19919`, wariant z tekstem bez
       ramki - zmiana użytkownika) dostał ikonę **lucide/user-x** (instancja z biblioteki Lucide, 18 px, #9A1C31) zamiast user-round-x.
+
+- [ ] 2026-12-11 - **Stan hover przycisku „Usuń z jednostki” (wersja bez ramki, z tłem)** (prośba użytkownika). Domyślny (ramka
+      użytkownika `12133:19941`): tło #9A1C31 6 %, tekst i ikona lucide/user-x #9A1C31. **Hover: tło #9A1C31 12 %** (propozycja
+      Claude - w systemie brak wzoru dla przycisku z tłem bez ramki; reszta bez zmian). Kopia: strona „zarz userami”, karta
+      „Jednostka – Ministerstwo Cyfryzacji – hover” `12141:2765` (24 px pod kartą `12133:19936`), przycisk `12141:2766`.
+      Oryginał: do ustalenia razem z makietą Użytkownicy; docelowo jako wariant komponentu na „Buttons”.
