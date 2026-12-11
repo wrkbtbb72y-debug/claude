@@ -6,7 +6,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ---
 
 ### 2026-12-11 · /prace Locations v3: nagłówek „Discover the art on site” zamiast paska IN SITU - ✅
-- Prośba Piotra. Pasek `Fx0smUF13` (w sticky scenie) ukryty, nie usunięty. Nowy nagłówek `N6WCSDMZQ` (h2, Intro Quote 34 px) w ramce `quYyWD1cl`
+- Prośba Piotra. Pasek `Fx0smUF13` (w sticky scenie) najpierw ukryty, potem usunięty z canvasu (stan sprawdzony 2026-12-11). Nowy nagłówek `N6WCSDMZQ` (h2, Intro Quote 34 px) w ramce `quYyWD1cl`
   nad scroll body: przy lewej krawędzi kolumny strony (padding 60), przewija się razem ze stroną (nie sticky).
   Zmiana od razu w głównej wersji Framera.
 
