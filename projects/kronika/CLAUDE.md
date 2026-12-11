@@ -140,6 +140,18 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   **Wymiary z treści (użytkownik, 2026-12-09):** komponenty przycisków mają szerokość i wysokość **Hug** - instancja
   ustawiona w auto layoucie na Hug dostaje poprawne wymiary z paddingów ze „Specyfikacji przycisków” (46 px: padding 32
   po bokach; 44 px z ikoną: 16 / 4 / 12). W makietach nie nadawać instancjom stałej szerokości; wyjątek: Mobile - Fill.
+  **Paddingi przycisków z tekstem i ikoną (użytkownik, 2026-12-11; zasada opisana na „Buttons” w tekście `8454:193`):**
+  od strony tekstu 16, odstęp tekst-ikona 4, od strony ikony 12 (ikona po prawej: 16 / 4 / 12; po lewej: 12 / 4 / 16).
+  **Nie dotyczy** przycisków o wyraźnie innych proporcjach - szerokich z treścią na środku (np. „Przycisk konta (menu
+  boczne)”: Moje konto / Wyloguj się); nie zmieniać ich bez prośby. Poza zasadą zostają też (do decyzji): „Pobierz
+  instrukcję PDF” (16 / 0 / 14, decyzja użytkownika 2026-12-11: nie zmieniać), przełącznik Kafelki / Lista, pola wyboru
+  (Sortowanie, Wybierz jednostkę, SFR), menu główne (O nas, Zasoby) i linki tekstowe bez ramki (padding 0).
+  2026-12-11 - **audyt i poprawki w ORYGINALE** (zgoda użytkownika w sesji), strona „Buttons” (bez ramki „nieaktualne”):
+  ikona po lewej 14 / 4 / 18 → 12 / 4 / 16 - Edytuj, Publikuj, Cofnij publikację, Usuń, Dodaj obiekt w sekcjach
+  Primary, Secondary, Disabled, „Wysokość 44 px” i w „Przyciski – przegląd” (22 ramki; ramki o stałej szerokości węższe
+  o 4 px); „Przyciski dodawania” `8578:129878` (6 ramek) 16 / 8 / 18 → 12 / 4 / 16; „Zalogowany” (Anna Sobczak)
+  w przeglądzie `8347:118417` 18 / 4 / 14 → 16 / 4 / 12 i szerokość Hug (146). To zwykłe ramki, nie komponenty -
+  makiet nie zmieniało.
 - **Breadcrumbs (okruszki) w Figmie - zasada (użytkownik, 2026-12-07):** zestaw komponentów **„Breadcrumbs”**
   `10954:1660` (oryginał, strona „Buttons”, „Specyfikacja przycisków” → „Sekcja – Breadcrumbs” → „Grupa - Komponent
   Breadcrumbs” `10954:1650`), właściwość **Tło = Jasne** `10941:44992` / **Ciemne** `10954:1652`. **Na wszystkich
