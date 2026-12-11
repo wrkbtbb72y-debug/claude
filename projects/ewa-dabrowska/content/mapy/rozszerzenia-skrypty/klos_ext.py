@@ -136,10 +136,12 @@ WAT[r0:] = lines
 EX = orig[620:960, 1235:1430]
 P, OVQ = 44, 12
 cand = sliding_window_view(EX, (P, P))[::2, ::2].reshape(-1, P, P)
-x0, y0 = XS - OVQ, Y(TOPB - 20)
+XL = 1900                                   # below the old tip the bank is redrawn from here
+YJ = 1022                                   # original kept above this row near the edge
+x0, y0 = XL + 18 - OVQ, Y(TOPB - 20)
 LAND_BOTTOM = H
 land = cv.copy(); known = np.zeros((H, W), bool)
-known[:, :XS] = True; known[:Y(TOPB), :] = True
+known[:, :XS] = True; known[:Y(TOPB), :] = True; known[Y(YJ):, XL + 18:XS] = False
 for py in range(y0, LAND_BOTTOM, P - OVQ):
     for px in range(x0, W, P - OVQ):
         h_ = min(P, H - py); w_ = min(P, W - px)
@@ -160,50 +162,53 @@ for py in range(y0, LAND_BOTTOM, P - OVQ):
         land[py:py + h_, px:px + w_] = np.where(take, B, T)
         known[py:py + h_, px:px + w_] = True
 
-# ---------- 4. shore: the right bank keeps running toward the camera ----------
-SH0 = 1056
-pts = np.array([(1994, 1056), (2016, 1061), (2040, 1074), (2064, 1100), (2084, 1145), (2101, 1200),
-                (2118, 1262), (2137, 1330), (2160, 1410), (2188, 1495), (2220, 1580), (2250, 1660)], float)
+# ---------- 4. shore: the right bank keeps its line toward the camera (no widening) ----------
+pts = np.array([(1953, 1010), (1958, 1040), (1966, 1080), (1977, 1130), (1991, 1190), (2008, 1260),
+                (2028, 1340), (2052, 1430), (2080, 1530), (2112, 1640), (2125, 1680)], float)
 SS = 2
-hh, ww = (H - Y(900)) * SS, (W - (XS - 40)) * SS
+hh, ww = (H - Y(900)) * SS, (W - XL) * SS
 yy_, xx_ = np.mgrid[0:hh, 0:ww].astype(np.float32)
-py_, px_ = yy_ / SS + Y(900), xx_ / SS + XS - 40
+py_, px_ = yy_ / SS + Y(900), xx_ / SS + XL
 ycan = py_[:, 0]
-wob = gaussian_filter(rng.standard_normal(len(ycan)), 18 * SS); wob = wob / (np.abs(wob).max() + 1e-6) * 7
-sx = np.interp(ycan, Y(pts[:, 1]), pts[:, 0]) + wob * np.clip((ycan - Y(1075)) / 40, 0, 1)
-inside = (px_ > sx[:, None]) | (py_ < Y(SH0))
-# crowns bulging over the shore toward the water
-yb_s = np.linspace(Y(1062), H + 10, 90)
-for yb in yb_s:
-    xb = np.interp(yb, Y(pts[:, 1]), pts[:, 0]) - rng.uniform(-3, 7); br = rng.uniform(7, 19) * (1 + (yb - Y(1056)) / 900)
+wob = gaussian_filter(rng.standard_normal(len(ycan)), 18 * SS); wob = wob / (np.abs(wob).max() + 1e-6) * 6
+sx = np.interp(ycan, Y(pts[:, 1]), pts[:, 0]) + wob * np.clip((ycan - Y(1045)) / 40, 0, 1)
+inside = (px_ > sx[:, None]) | (py_ < Y(YJ))
+for yb in np.linspace(Y(1035), H + 10, 90):              # crowns bulging over the shore toward the water
+    xb = np.interp(yb, Y(pts[:, 1]), pts[:, 0]) - rng.uniform(-3, 7); br = rng.uniform(7, 19) * (1 + (yb - Y(1040)) / 900)
     inside |= (px_ - xb) ** 2 + (py_ - yb) ** 2 < br * br
-inside[:, : 6 * SS] = (py_[:, : 6 * SS] < Y(SH0))       # meet the original tip
 line = inside & ~binary_erosion(inside, iterations=int(2.6 * SS), border_value=1)
-sh = np.zeros_like(inside)
+line[: (Y(YJ) - Y(900) + 2) * SS] = False                # no outline along the join with the original
 def down(m): return np.array(Image.fromarray(m.astype(np.float32)).resize((ww // SS, hh // SS), Image.BOX))
-land_a, line_a, sh_a = down(inside), down(line), down(sh)
+land_a, line_a = down(inside), down(line)
 
-reg = (slice(Y(TOPB - 20), H), slice(XS - 40, W))
+# water for the redrawn part: river lines continued from the original edge
+nxl = W - XL
+gl = np.ones((H - r0, nxl), np.float32)
+for i in range(H - r0):
+    x = rng.integers(0, 60)
+    while x < nxl:
+        x += rng.integers(90, 320); g = rng.integers(8, 40)
+        gl[i, x:x + g] = 0; x += g
+WL = np.full((H - Y(900), nxl), base_t, np.float32)
+WL[r0 - Y(900):] = gaussian_filter(base_t + dev[:, None] * gl, (0.4, 1.5))
+
 out = cv.copy()
-# above y 900: land everywhere right of XS (shore is lower)
 out[Y(TOPB - 20):Y(900), XS - OVQ:] = land[Y(TOPB - 20):Y(900), XS - OVQ:]
-L = land[Y(900):, XS - 40:]; Wt = WAT[Y(900):]
-mix = land_a * L + (1 - land_a) * Wt
-mix = mix * (1 - 0.18 * sh_a) + 0 * sh_a
+L = land[Y(900):, XL:]
+mix = land_a * L + (1 - land_a) * WL
 mix = mix * (1 - line_a) + 95 * line_a
-cols = np.arange(XS - 40, W)
-o = out[Y(900):, XS - 40:]
-o[:, cols >= XS - OVQ] = mix[:, cols >= XS - OVQ]
-# water also where the old copy extended below/right; keep original strictly left of XS
-out[U:U + OH, :XS - 40] = orig[:, :XS - 40]
-# the old bottom copy repeated the bank tip as an islet near the edge: replace with river lines
-cw0 = 1880
-lines_l = base_t + dev[:, None] * gaps[:, :XS - cw0]
-blk = gaussian_filter(lines_l, (0.4, 1.5))[Y(1300) - r0:]
-wl = land_a[Y(1300) - Y(900):, :XS - (XS - 40)]                  # keep land where the shore reaches
-reg_ = out[Y(1300):, cw0:XS]
-reg_[:, :XS - 40 - cw0] = blk[:, :XS - 40 - cw0]
-reg_[:, XS - 40 - cw0:] = wl * reg_[:, XS - 40 - cw0:] + (1 - wl) * blk[:, XS - 40 - cw0:]
+cols = np.arange(XL, W); rows = np.arange(Y(900), H)
+use = (cols[None, :] >= XS - OVQ) | ((rows[:, None] >= Y(YJ)) & (cols[None, :] >= XL + 18))
+o = out[Y(900):, XL:]
+o[use] = mix[use]
+# keep the original everywhere else on its side of the edge
+keep = np.ones((OH, XS - 40), bool)
+keep[YJ:, XL + 18 - 0:] = False
+o2 = out[U:U + OH, :XS - 40]; o2[keep] = orig[:, :XS - 40][keep]
+# bottom band below the redrawn bank: river lines (the old copy repeated the bank tip as an islet)
+cw0 = 1860
+blk = gaussian_filter(base_t + dev[:, None] * gl[:, :XL + 18 - cw0], (0.4, 1.5))[Y(1300) - r0:]
+out[Y(1300):, cw0:XL + 18] = blk
 
 # ---------- alpha + save ----------
 a = alpha(W // 2, H // 2)
