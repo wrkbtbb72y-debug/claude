@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: mapa przy lewej krawędzi kolumny, trochę mniejsza - ✅
+- Prośba Piotra. Instancja mapy `lO2Mg03qu`: left −139 → **0** (right −139 bez zmian, proporcje 1.54 zachowane).
+  Mapa zaczyna się na x 60 (jak „IN SITU”), Desktop 798 × 517 → ok. 659 × 428 (−17 %), DL ok. 779 × 505.
+  Gap kolumny kafelków (517 / 595 = dawna wysokość mapy) bez zmian. Zmiana od razu w głównej wersji Framera.
+
 ### 2026-12-11 · /prace Locations v3: kafelki i mapa bez zaokrągleń - ✅
 - Prośba Piotra. Radius 16 → 0 na kafelkach `OFWM_G5PP`, `Ok0CGBP_X`, `k6o6N8HPx`, `ULOW6nQPs` i na wariantach mapy
   `nOWlx9rUb` (`Fm7Vb_6Df`, `Aw0L7tnbE`, `TAjUnv7z2`, `HiDpOiqJt`). Zgodne z zasadą marki „brak zaokrągleń”. Cień kafelków bez zmian.
