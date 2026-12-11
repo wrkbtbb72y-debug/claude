@@ -179,3 +179,5 @@ pozycja dostaje `[x]`.
       (nie są komponentami); pasek „Filtry” i etykiety typu jednostki zbudowane ręcznie (brak komponentów na Buttons).
       Przycisk „rozwiń” = instancja „Button / Toggle (rozwiń szczegóły)”, w rozwiniętych wierszach obrócona o 180°.
       Dane testowe ze screena; „Adam Nowakd” poprawione na „Adam Nowak”.
+      2026-12-11: w karcie „Ministerstwo Cyfryzacji” przycisk „Usuń z jednostki” (ramka `12133:19919`, wariant z tekstem bez
+      ramki - zmiana użytkownika) dostał ikonę **lucide/user-x** (instancja z biblioteki Lucide, 18 px, #9A1C31) zamiast user-round-x.
