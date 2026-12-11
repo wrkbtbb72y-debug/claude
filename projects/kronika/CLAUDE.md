@@ -2515,6 +2515,14 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   (`11606:2088`, `11606:2126`). Weryfikacja: odciski wszystkich warstw wzornika zgodne z kopią. Strona „1. formularz
   rejestracyjny 2” nie ma już instancji tego zestawu (wg przeglądu z rana miała 44).
 
+- **2026-12-11 - ORYGINAŁ (link użytkownika): tła „Alert” i „Baner systemowy” = ciemny kolor typu z kryciem 6 %** (prośba
+  użytkownika). Dotąd tła były „spłaszczone” na białym (#F1F3F9, #F1F6F2, #F9F5F0, #F9F1F3 - to dokładnie 6 % ciemnego
+  koloru na bieli, więc na białym wygląd bez zmian); teraz #173EA3 / #15682D / #9A5200 / #9A1C31 przy 6 %, Sukces i Błąd
+  przypięte do tych samych zmiennych co pasek. 7 wariantów (Alert `11227:14668` ×4, Baner `11228:14652` ×3); Toast
+  (#1A1A1A) bez zmian. 4 instancje z nadpisanym tłem (tabela „Typy” i makiety kontekstu) dostały to samo tło. Legenda
+  w tabeli „Typy alertów”: „Tło #… , krycie 6 %” + próbki kolorów. Uwaga na przyszłość: `setBoundVariableForPaint`
+  zeruje krycie farby do 100 % - ustawić krycie po przypięciu zmiennej. Nic do przeniesienia (praca w oryginale).
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
