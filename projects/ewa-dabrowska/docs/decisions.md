@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · Hero strony głównej przeniesiony do Figmy (Desktop 1200) - ✅
+- Prośba Piotra. Figma „E.D. Web”, strona „Aktualna strona” (`405:2`), ramka **Hero - Desktop 1200 (z Framera, 2026-12-11)** `777:2`
+  (1200 × 800, x 7450 / y −4912, na prawo od ramki „stare”). Stan jak we Framerze 2026-12-11, pozycje z `getRect` (canvas 800 px wysokości).
+- Edytowalne warstwy: tło Night `#1B1B1B`; „Land-Art” (Instrument Serif 132 / 80%) i „& Sculpture” (132 / 110%); przycisk „See the works”
+  (auto layout, padding 0 22, gap 12, radius 14, Instrument Sans 14 / 145%, odręczna ramka = ten sam SVG co we Framerze, strzałka →);
+  zdjęcie Słonecznego Stwora (oryginalny wycięty PNG z Framera, 356 × 740); dół: strzałka w kółku + Facebook / Instagram (biel 50%,
+  ikony skopiowane ze starego przechwycenia `407:16`); nawigacja: logo (oryginalny SVG, ×1,73), hamburger z dwóch kresek, odręczna linia
+  (oryginalny SVG, 15%).
+- Strzałka „→” w przycisku narysowana jako prosty wektor (ikona Framera `arrow-right-condensed` nie daje się wyeksportować).
+
 ### 2026-12-11 · Hero CTA „See the works”: odręczna ramka zamiast pigułki - ✅
 - Prośba Piotra (szkic: zaokrąglony kwadrat rysowany ręką). Border 1 px biel 50% i radius 999 usunięte; w przycisku `QTyYgpL81`
   absolutna warstwa SVG `UgJGszPY1` „hero-cta-sketch-frame” (inset 0): falista ścieżka zaokrąglonego prostokąta, biel 55%, kreska 1,4 px,
