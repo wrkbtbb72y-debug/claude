@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: przycisk „See the work” w stacku top, top = space-between, overline 41 px - ✅
+- Piotr: w każdym kafelku przycisk do stacka top, top na Space Between, overline 41 px wysokości. Top dostał wysokość 1fr (wypełnia kafelek),
+  żeby space-between rozkładał overline / heading / przycisk; gap 66 przestaje działać (Framer nie stosuje gapu przy space-between).
+- Skutek na Desktopie (280 px): tytuł i miejsce o ~16 px wyżej; głowa Słonecznego Stwora nachodzi na „ó” w „Stwór”.
+
 ### 2026-12-11 · /prace Locations v3: kafelki na Desktopie 280 px wysokości (DL bez zmian 349) - ✅
 - Piotr: wysokość kafelków na Desktopie 280 px, na Desktop Large bez zmian. DL dostał jawne nadpisanie 349 (żeby nie dziedziczył zmiany), slot kafelka 04: 140 / 174,5.
 - Znaczniki Desktopu przeliczone (P = 280 + 517 = 797): spadanie 359 + 797·i, znikanie / rycina 680 + 797·i. DL bez zmian.
