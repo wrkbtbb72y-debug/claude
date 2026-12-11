@@ -49,7 +49,9 @@ pozycja dostaje `[x]`.
 - [ ] 2026-12-01 - **Makiety Home: tekst „Dostęp do ponad 19 milionów obiektów…” (bez stylu) grubość 300 → 350**
       (jak Body 1). Teksty `7652:1608` / `1613` / `1618` / `1623`. Przenosi się z całą ramką `10388:87095`.
 
-- [ ] 2026-12-11 - **„Pole formularza”, wariant „Typ=Hasło, Stan=Błąd”: ikona błędu (lucide/circle-alert) przeniesiona
+## Przeniesione
+
+- [x] 2026-12-11 - **„Pole formularza”, wariant „Typ=Hasło, Stan=Błąd”: ikona błędu (lucide/circle-alert) przeniesiona
       na prawo od ikony oka** (decyzja użytkownika: wykrzyknik przy prawej krawędzi, oko zostaje po lewej od niego).
       Kopia: strona „alerty, pole formularza” (`12098:1408`), zestaw „Pole formularza” `12100:3684`, ramka „Pole” `12100:3823`
       (kolejność: Wartość, eye-off, circle-alert). Oryginał: strona „alerty, pole formularza” (`11257:68971`), ramka
@@ -57,8 +59,10 @@ pozycja dostaje `[x]`.
       warstw). Instancja w makiecie „Kontekst komunikatów - Rejestracja” zmienia się sama.
       **Tak samo wariant „Typ=Hasło, Stan=Poprawne”** (2026-12-11, decyzja użytkownika): zielona ikona lucide/check za okiem
       (ramka „Pole” `12100:3837`, kolejność: Wartość, eye-off, check).
+      **Przeniesione 2026-12-11 przez Claude** (prośba użytkownika: „podmień w oryginale, by było jak w kopii”) - wzornik
+      `11243:47824` w oryginale porównany odciskami z kopią: zgodny (poza pozycją na kanwie).
 
-- [ ] 2026-12-11 - **„Pole formularza”: gwiazdka „wymagane” w przykładach tylko przy czerwonych polach (stan Błąd)**
+- [x] 2026-12-11 - **„Pole formularza”: gwiazdka „wymagane” w przykładach tylko przy czerwonych polach (stan Błąd)**
       (decyzja użytkownika, wariant A - makiety bez zmian). Kopia: strona „alerty, pole formularza” (`12098:1408`):
       zestaw „Pole formularza” `12100:3684` - właściwość „Wymagane” domyślnie **false**; w wariantach „Typ=Tekst, Stan=Błąd”
       i „Typ=Hasło, Stan=Błąd” tekst „Wymagane” (`12100:3730`, `12100:3820`) **odpięty od właściwości i zawsze widoczny**;
@@ -68,8 +72,10 @@ pozycja dostaje `[x]`.
       Oryginał: strona „alerty, pole formularza” (`11257:68971`), ramka „Pole formularza” `11243:47824` - te same zmiany.
       Uwaga: przy zmianie domyślnej wartości instancje bez własnego ustawienia tracą gwiazdkę - w oryginale przed zmianą
       zapisać wartości „Wymagane” instancji (także na innych stronach, np. „1. formularz rejestracyjny”) i przywrócić je.
+      **Przeniesione 2026-12-11 przez Claude** (prośba użytkownika: „podmień w oryginale, by było jak w kopii”) - wzornik
+      `11243:47824` w oryginale porównany odciskami z kopią: zgodny (poza pozycją na kanwie).
 
-- [ ] 2026-12-11 - **„Pole formularza” > „Przypadki użycia”: 4 nowe przypadki** (z analizy makiet oryginału: Moje konto,
+- [x] 2026-12-11 - **„Pole formularza” > „Przypadki użycia”: 4 nowe przypadki** (z analizy makiet oryginału: Moje konto,
       Zmiana hasła, Zmiana e-mail, rejestracja): „Powtórzenie wartości” (nowy adres e-mail + powtórz, stan Błąd „Adresy
       e-mail nie są takie same.”), „Wymagania do wpisania” (Alert Informacja neutralna z zasadami hasła - tekst jak w „Zmiana
       hasła” + pole hasła), „Pola tylko do odczytu obok edytowalnych” (Imię i Adres e-mail tylko do odczytu, Nazwa
@@ -79,8 +85,11 @@ pozycja dostaje `[x]`.
       `12125:7678`, `12125:7705`, `12125:7743`, `12125:7801` (na końcu sekcji). Oryginał: ta sama sekcja w ramce
       „Pole formularza” `11243:47824` - wkleić 4 wiersze na końcu.
       Uwagi: instancje „Pole formularza”, „Alert” i „Link” - po wklejeniu sprawdzić, czy wskazują na komponenty oryginału.
+      W kopii zostały tylko 2 z 4 (użytkownik usunął „Pola tylko do odczytu…” i „Aktualna wartość…”) - przeniesione te 2.
+      **Przeniesione 2026-12-11 przez Claude** (prośba użytkownika: „podmień w oryginale, by było jak w kopii”) - wzornik
+      `11243:47824` w oryginale porównany odciskami z kopią: zgodny (poza pozycją na kanwie).
 
-- [ ] 2026-12-11 - **„Pole formularza”: etykiety stanów nad wariantami** (prośba użytkownika). W zestawie
+- [x] 2026-12-11 - **„Pole formularza”: etykiety stanów nad wariantami** (prośba użytkownika). W zestawie
       `12100:3684` padding górny 48 → 64, odstęp między rzędami wariantów 56 → 80. Etykiety nie mogą leżeć w zestawie
       wariantów, więc w ramce „Komponent” `12100:3680` jest nowa ramka **„Etykiety stanów”** `12126:7749` (pozycja
       absolutna, nałożona na zestaw, bez przycinania) z 16 tekstami: nazwa stanu z wariantu (Domyślny, Hover, Focus,
@@ -97,8 +106,26 @@ pozycja dostaje `[x]`.
       „Body 4 Bold” (jak tytuły przypadków użycia), 24 px nad etykietami stanów. Żeby zrobić miejsce, zestaw ma
       **wyłączony auto layout** (pozycje ręczne: kolumny x 49 / 481 / 913 / 1345, rzędy y 65 / 215 / 441), rząd Hasło
       niżej o 48 px, zestaw 1800 × 588. Ukryte warianty Hasło leżą pod rzędem Hasło (x 1345).
+      **Przeniesione 2026-12-11 przez Claude** (prośba użytkownika: „podmień w oryginale, by było jak w kopii”) - wzornik
+      `11243:47824` w oryginale porównany odciskami z kopią: zgodny (poza pozycją na kanwie).
 
-## Przeniesione
+- [x] 2026-12-11 - **„Pole formularza”: „Przypadki użycia” jako siatka w 3 rzędach + niższy „Komponent główny”** (prośba
+      użytkownika: „poukładaj bardziej efektywnie, w kilku rzędach”; „Komponent główny mniej wysoki”). Ramka `12100:3677`
+      2316 → 1733 px.
+      (1) Sekcja „Przypadki użycia” `12100:3864`: tabela (1 przypadek = 1 wiersz) → ramka **„Siatka przypadków”** `12167:7710`
+      (auto layout poziomy z zawijaniem, odstęp 48, między rzędami 56, padding górny 32). 7 wierszy-przypadków to teraz karty
+      pionowe (linia na górze jak wcześniej, padding górny 24, tytuł nad przykładem, odstęp 20), szerokość 568 = 1/3 sekcji;
+      „Szerokość pola wg liczby znaków” 1184 (2 kolumny). Rzędy: (1) Pytanie nad polem, Szerokość pola; (2) Pytanie
+      z podpowiedzią, Pole z jednostką, Prefiksy i sufiksy; (3) Powtórzenie wartości, Wymagania do wpisania. Usunięty nagłówek
+      kolumn „PRZYPADEK / PRZYKŁAD” (`12100:3868`). Sekcja 1323 → ok. 800 px.
+      (2) „Komponent główny”: zestaw „Pole formularza” `12100:3684` 588 → **532** px (bez auto layoutu): rzędy wariantów
+      y 65 / 215 / 441 → **53 / 192 / 394**; etykiety stanów w „Etykiety stanów” `12126:7749` przesunięte razem z nimi
+      (y 24 / 163 / 365, nadal 16 px nad wariantem), tytuł „Pole z ikoną” y 318 (24 px nad etykietami). Ukryte warianty Hasło
+      przesunięte z rzędem Hasło. Kolumny i szerokości bez zmian (4 × 384 to maksimum w 1800 px, więc 3 rzędy zostają).
+      Kopia: strona „alerty, pole formularza” (`12098:1408`). Oryginał: wzornik „Pole formularza” `11243:47824` - te same
+      zmiany w sekcji „Przypadki użycia” i w zestawie `10365:1726` + ramce etykiet stanów.
+      **Przeniesione 2026-12-11 przez Claude** (prośba użytkownika: „podmień w oryginale, by było jak w kopii”) - wzornik
+      `11243:47824` w oryginale porównany odciskami z kopią: zgodny (poza pozycją na kanwie).
 
 - [x] 2026-12-07 - **Rejestracja krok 1 „Formularz rejestracyjny”: Desktop Small, Tablet i Mobile** (kopie makiety
       Desktop Large `12034:7923`). Kopia: strona „formularz rejestracyjny” (`12034:7878`), ramki „Desktop Small” `12047:5526`,
@@ -154,7 +181,6 @@ pozycja dostaje `[x]`.
       zestaw oryginału `10365:1726`. Bloki prefiksu/sufiksu to zwykłe ramki (nie komponent) - do decyzji po akceptacji.
       **Przeniesione 2026-12-09 przez Claude (odbudowane w oryginale, prośba użytkownika):** sekcja „Przypadki użycia”
       `11261:14662` we wzorniku `11243:47824` (przed „Stany”), instancje zestawu oryginału `10365:1726`.
-
 
 - [x] 2026-12-11 - **Nowy przycisk „Usuń z jednostki”** (prośba użytkownika): zestaw komponentów „Przycisk Usuń z jednostki”
       `12132:1444`, właściwości **Typ** = Z tekstem / Sama ikona, **Stan** = Domyślny / Hover, właściwość tekstowa „Etykieta”.
@@ -213,18 +239,3 @@ pozycja dostaje `[x]`.
       „Usuń z jednostki” na makiecie „Użytkownicy - 1440” `12135:820` (wcześniej Button, jeden Button Thin).
       Oryginał: utworzyć styl „Button S” w grupie „Wszystkie breakpointy”, ustawić go w zestawie `11589:1450` (5 wariantów z tekstem)
       i **dopisać wiersz do tabeli styli** `10479:95423` (grupa „Przyciski”) - przed zmianą tabeli zapytać użytkownika.
-- [ ] 2026-12-11 - **„Pole formularza”: „Przypadki użycia” jako siatka w 3 rzędach + niższy „Komponent główny”** (prośba
-      użytkownika: „poukładaj bardziej efektywnie, w kilku rzędach”; „Komponent główny mniej wysoki”). Ramka `12100:3677`
-      2316 → 1733 px.
-      (1) Sekcja „Przypadki użycia” `12100:3864`: tabela (1 przypadek = 1 wiersz) → ramka **„Siatka przypadków”** `12167:7710`
-      (auto layout poziomy z zawijaniem, odstęp 48, między rzędami 56, padding górny 32). 7 wierszy-przypadków to teraz karty
-      pionowe (linia na górze jak wcześniej, padding górny 24, tytuł nad przykładem, odstęp 20), szerokość 568 = 1/3 sekcji;
-      „Szerokość pola wg liczby znaków” 1184 (2 kolumny). Rzędy: (1) Pytanie nad polem, Szerokość pola; (2) Pytanie
-      z podpowiedzią, Pole z jednostką, Prefiksy i sufiksy; (3) Powtórzenie wartości, Wymagania do wpisania. Usunięty nagłówek
-      kolumn „PRZYPADEK / PRZYKŁAD” (`12100:3868`). Sekcja 1323 → ok. 800 px.
-      (2) „Komponent główny”: zestaw „Pole formularza” `12100:3684` 588 → **532** px (bez auto layoutu): rzędy wariantów
-      y 65 / 215 / 441 → **53 / 192 / 394**; etykiety stanów w „Etykiety stanów” `12126:7749` przesunięte razem z nimi
-      (y 24 / 163 / 365, nadal 16 px nad wariantem), tytuł „Pole z ikoną” y 318 (24 px nad etykietami). Ukryte warianty Hasło
-      przesunięte z rzędem Hasło. Kolumny i szerokości bez zmian (4 × 384 to maksimum w 1800 px, więc 3 rzędy zostają).
-      Kopia: strona „alerty, pole formularza” (`12098:1408`). Oryginał: wzornik „Pole formularza” `11243:47824` - te same
-      zmiany w sekcji „Przypadki użycia” i w zestawie `10365:1726` + ramce etykiet stanów.
