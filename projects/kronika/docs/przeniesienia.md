@@ -93,7 +93,7 @@ pozycja dostaje `[x]`.
       `12100:3843`, Nieaktywne `12100:3853`. Widoczne Hasło: Domyślny, Błąd, Poprawne (jeden rząd). Ukryte warianty
       zostają, bo używa ich 6 instancji: sekcja „Stany” (5) i makieta „Dane osobowe” (Wypełnione `12100:4030`);
       instancje dalej widoczne. Etykiety stanów przebudowane (11 tekstów), zestaw 1800 × 540.
-      **Tytuł „Input z ikoną”** (prośba użytkownika) nad rzędem Hasło: tekst `12128:7746` w ramce „Etykiety stanów”, styl
+      **Tytuł „Pole z ikoną”** (prośba użytkownika; najpierw „Input z ikoną”, zmienione dla spójności z polskimi nazwami) nad rzędem Hasło: tekst `12128:7746` w ramce „Etykiety stanów”, styl
       „Body 4 Bold” (jak tytuły przypadków użycia), 24 px nad etykietami stanów. Żeby zrobić miejsce, zestaw ma
       **wyłączony auto layout** (pozycje ręczne: kolumny x 49 / 481 / 913 / 1345, rzędy y 65 / 215 / 441), rząd Hasło
       niżej o 48 px, zestaw 1800 × 588. Ukryte warianty Hasło leżą pod rzędem Hasło (x 1345).
