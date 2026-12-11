@@ -272,6 +272,14 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   „Grafika PNG (absolutnie, do prawej)” `9592:310` - 708 × 593, x 570, y -118, przypięty do prawej (jak oryginał).
   Oryginalna grafika `9565:2089` usunięta (2026-12-11, po akceptacji użytkownika).
 
+- 2026-12-11 - **plik tymczasowy** „KRONIKA (Copy)” (https://www.figma.com/design/Ny00AAfscH6AZAkTyKeqMM, strona „sidusis”):
+  użytkownik przeniósł tam dashboard operatora - na razie pracujemy w nim (prośba użytkownika). Desktop „Desktop Large - „Złóż oświadczenie”
+  1 morska zieleń #00786B” `12104:1730`, breakpointy w ramce `12104:2102`: Tablet `12104:1422`, Mobile `12104:1576`.
+  Kafelek „Na skróty” w sekcji „Zasięgi sieci” na tablecie (`12104:1449`) i mobile (`12104:1603`) dostał nowy wygląd z desktopu
+  (kopia ramki `12104:1803`, nazwa „Pytanie i skróty”, szerokość Fill): pytanie, „Złóż oświadczenie” `#00786B`, separator „lub”,
+  „Przekaż dane”. Karta wysokość Hug (tablet 326 - karta „Obowiązek sprawozdawczy” obok rośnie razem z nią, mobile 300);
+  stopki i tła przesunięte/wydłużone (tablet +132, mobile +106). Drugi „Na skróty” (Planowane inwestycje) bez zmian, jak na desktopie.
+
 ## Do zrobienia
 
 - Dashboard Ministerstwa Cyfryzacji - desktop, tablet i mobile gotowe („DL” `9509:238`), otwarte pytania w `dashboard-mc.md`.
