@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · Mapa Słonecznego Stwora: usunięta biała kreska na horyzoncie - ✅
+- Zgłoszenie Piotra (screenshot). Pod linią zabudowy Warszawy biegł jasny pas ok. 2-5 px (wiersze ok. 117-127 pliku, x ok. 200-1650).
+- Poprawka w pliku: pas wypełniony teksturą ziemi z wierszy tuż pod nim (tylko tam, gdzie był wyraźnie jaśniejszy od ziemi), reszta bez zmian.
+  Nowy plik `content/mapy/location-sloneczny-v3-map-mono.jpg` podmieniony we wszystkich 9 warstwach (stara mapa `z992V9brE` + warianty,
+  nowa `ODIugjGRo` + warianty); kadr i alt-teksty bez zmian. Zmiana od razu w głównej wersji Framera.
+
 ### 2026-12-11 · Pasek nawigacji w szablonie: logo i hamburger równo z krawędziami kreski - ✅
 - Prośba Piotra. Szablon Navi-Footer, instancja `ivAe2vpXt`: Navi-main-padding Desktop 56 → **20** (treść 60 → 24 px od krawędzi),
   Phone 16 → **12** (20 → 16 px). Tablet już był równo (24). Kreska bez zmian (Line inset 24 / 16).
