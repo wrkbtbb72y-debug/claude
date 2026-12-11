@@ -5,10 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-11 · /prace Locations v3: grafiki w kafelkach mniejsze o 30 % - ✅
+### 2026-12-11 · /prace Locations v3: grafiki w kafelkach mniejsze o 20 % (najpierw 30 %) - ✅
 - Prośba Piotra. Wszystkie 4 grafiki prac przeskalowane × 0,7 (proporcje zachowane, zaczepione w prawym dolnym rogu jak wcześniej):
   Herd 289 × 210 → 202 × 147, Słoneczny Stwór 130 × 210 → 91 × 147, Kłos 97 × 242 → 68 × 169, Pełzacze 278 × 182 → 195 × 127.
   Kafelki zostają maks. 560 px. Zmiana od razu w głównej wersji Framera.
+- Po obejrzeniu Piotr wybrał **20 %** (× 0,8): Herd 231 × 168, Słoneczny Stwór 104 × 168, Kłos 78 × 194, Pełzacze 222 × 146.
 
 ### 2026-12-11 · /prace Locations v3: kafelki maks. 440 px - ❌ cofnięte
 - Prośba Piotra, żeby naprzemienność kafelków była widać też na 1200 px. maxWidth 560 → **440** (Desktop przesunięcie ok. 80 px, DL ok. 200 px).
