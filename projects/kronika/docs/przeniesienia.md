@@ -155,3 +155,13 @@ pozycja dostaje `[x]`.
       **Przeniesione 2026-12-09 przez Claude (odbudowane w oryginale, prośba użytkownika):** sekcja „Przypadki użycia”
       `11261:14662` we wzorniku `11243:47824` (przed „Stany”), instancje zestawu oryginału `10365:1726`.
 
+
+- [ ] 2026-12-11 - **Nowy przycisk „Usuń z jednostki”** (prośba użytkownika): zestaw komponentów „Przycisk Usuń z jednostki”
+      `12132:1444`, właściwości **Typ** = Z tekstem / Sama ikona, **Stan** = Domyślny / Hover, właściwość tekstowa „Etykieta”.
+      Z tekstem: 44 px, ikona lucide/user-minus 20 px po lewej, padding 12 / 4 / 16, tekst Button #9A1C31, szerokość Hug.
+      Sama ikona: 36 × 36, ikona 18 px (jak „Wyproś z jednostki”). Ramka 1 px #9A1C31 80 %, białe tło, hover tło #9A1C31 6 %.
+      Kopia: strona „Buttons”, ramka „Nowe przyciski” `12101:5543` > „Tabela”, na końcu: wiersz sekcji „Strona: TODO”
+      `12132:1407` + wiersz „Przycisk Usuń z jednostki” `12132:1410`. Oryginał: strona „Buttons”, tabela „Nowe przyciski”
+      (`8988:324`), w sekcji strony, na której przycisk się pojawi.
+      Uwagi: **TODO - nazwa strony** (sekcja „Strona: TODO - strona do potwierdzenia”). Ikona w kopii to kopia ramki
+      (w kopii nie ma komponentu lucide/user-minus) - w oryginale podmienić na lokalny `lucide/user-minus`.
