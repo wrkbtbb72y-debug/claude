@@ -137,7 +137,7 @@ EX = orig[620:960, 1235:1430]
 P, OVQ = 44, 12
 cand = sliding_window_view(EX, (P, P))[::2, ::2].reshape(-1, P, P)
 x0, y0 = XS - OVQ, Y(TOPB - 20)
-LAND_BOTTOM = Y(1230)
+LAND_BOTTOM = H
 land = cv.copy(); known = np.zeros((H, W), bool)
 known[:, :XS] = True; known[:Y(TOPB), :] = True
 for py in range(y0, LAND_BOTTOM, P - OVQ):
@@ -160,23 +160,26 @@ for py in range(y0, LAND_BOTTOM, P - OVQ):
         land[py:py + h_, px:px + w_] = np.where(take, B, T)
         known[py:py + h_, px:px + w_] = True
 
-# ---------- 4. shore: land above, water below ----------
-xs = np.arange(XS - 40, W)
-t = (xs - 2000).clip(0, None)
+# ---------- 4. shore: the right bank keeps running toward the camera ----------
 SH0 = 1056
-shore = SH0 + 0.17 * t + 16 * np.sin(t / 85.0 - 0.6) * np.clip(t / 120, 0, 1) + 6 * np.sin(t / 27.0 + 1.3) * np.clip(t / 60, 0, 1)
+pts = np.array([(1994, 1056), (2016, 1061), (2040, 1074), (2064, 1100), (2084, 1145), (2101, 1200),
+                (2118, 1262), (2137, 1330), (2160, 1410), (2188, 1495), (2220, 1580), (2250, 1660)], float)
 SS = 2
 hh, ww = (H - Y(900)) * SS, (W - (XS - 40)) * SS
 yy_, xx_ = np.mgrid[0:hh, 0:ww].astype(np.float32)
 py_, px_ = yy_ / SS + Y(900), xx_ / SS + XS - 40
-shore_c = np.interp(px_[0], xs, Y(shore))
-inside = py_ < shore_c[None, :]
-for _ in range(70):                          # tree crowns bulging over the shore line
-    bx = rng.uniform(2000, W); by = np.interp(bx, xs, Y(shore)) + rng.uniform(-6, 4); br = rng.uniform(7, 20)
-    inside |= (px_ - bx) ** 2 + (py_ - by) ** 2 < br * br
+ycan = py_[:, 0]
+wob = gaussian_filter(rng.standard_normal(len(ycan)), 18 * SS); wob = wob / (np.abs(wob).max() + 1e-6) * 7
+sx = np.interp(ycan, Y(pts[:, 1]), pts[:, 0]) + wob * np.clip((ycan - Y(1075)) / 40, 0, 1)
+inside = (px_ > sx[:, None]) | (py_ < Y(SH0))
+# crowns bulging over the shore toward the water
+yb_s = np.linspace(Y(1062), H + 10, 90)
+for yb in yb_s:
+    xb = np.interp(yb, Y(pts[:, 1]), pts[:, 0]) - rng.uniform(-3, 7); br = rng.uniform(7, 19) * (1 + (yb - Y(1056)) / 900)
+    inside |= (px_ - xb) ** 2 + (py_ - yb) ** 2 < br * br
 inside[:, : 6 * SS] = (py_[:, : 6 * SS] < Y(SH0))       # meet the original tip
 line = inside & ~binary_erosion(inside, iterations=int(2.6 * SS), border_value=1)
-sh = np.zeros_like(inside); sh[6 * SS:, 5 * SS:] = inside[:-6 * SS, :-5 * SS]; sh &= ~inside   # small shadow on water
+sh = np.zeros_like(inside)
 def down(m): return np.array(Image.fromarray(m.astype(np.float32)).resize((ww // SS, hh // SS), Image.BOX))
 land_a, line_a, sh_a = down(inside), down(line), down(sh)
 
@@ -193,6 +196,14 @@ o = out[Y(900):, XS - 40:]
 o[:, cols >= XS - OVQ] = mix[:, cols >= XS - OVQ]
 # water also where the old copy extended below/right; keep original strictly left of XS
 out[U:U + OH, :XS - 40] = orig[:, :XS - 40]
+# the old bottom copy repeated the bank tip as an islet near the edge: replace with river lines
+cw0 = 1880
+lines_l = base_t + dev[:, None] * gaps[:, :XS - cw0]
+blk = gaussian_filter(lines_l, (0.4, 1.5))[Y(1300) - r0:]
+wl = land_a[Y(1300) - Y(900):, :XS - (XS - 40)]                  # keep land where the shore reaches
+reg_ = out[Y(1300):, cw0:XS]
+reg_[:, :XS - 40 - cw0] = blk[:, :XS - 40 - cw0]
+reg_[:, XS - 40 - cw0:] = wl * reg_[:, XS - 40 - cw0:] + (1 - wl) * blk[:, XS - 40 - cw0:]
 
 # ---------- alpha + save ----------
 a = alpha(W // 2, H // 2)

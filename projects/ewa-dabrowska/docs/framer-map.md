@@ -231,8 +231,9 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   ryciny: prawo = kopia sąsiedniego pasa (Herd, Kłos) albo lustro przy krawędzi (Słoneczny, Pełzacze; oś lustra 1 / 7 px przed krawędzią, bo oryginały mają tam
   ciemną kolumnę / miękki brzeg), dół = kopia dolnego pasa, styki zszyte LaMa, góra = kolor nieba. Skrypty: `content/mapy/rozszerzenia-skrypty/`.
   **Kłos od 2026-12-11 (v2, `klos_ext.py`):** prawa strona bez kopii rzeki i mierzei - pasy tła i las z kol. 1690-1989 (dobór źródła i przesunięcia,
-  styki zszyte LaMa), prawy brzeg przedłużony jako ląd (quilting lasu z lewego brzegu), nowa linia brzegu od czubka przy krawędzi (~y 1056) łagodnie w dół,
-  pod nią woda z liniami przedłużonymi z krawędzi oryginału. Lewa i dolna część jak wcześniej. Plik we Framerze: `qwxEXzolAa3oqxLGmFPpZPxJJtM.webp`.
+  styki zszyte LaMa), prawy brzeg przedłużony jako ląd (quilting lasu z lewego brzegu), brzeg od czubka przy krawędzi (~y 1056) biegnie dalej w stronę kamery
+  (w dół, lekko w prawo - rzeka się nie rozlewa), z lewej woda z liniami przedłużonymi z oryginału; usunięta kopia czubka brzegu na wodzie w dolnym pasie.
+  Lewa i dolna część jak wcześniej. Plik we Framerze: `3IlRkB16zZbUra3ABtNzoRGlUdc.webp`.
   **Pełzacze od 2026-12-11 (v2, `pelz_ext.py`):** bez lustra i bez kopii dołu - prawo = naturalne przedłużenie wzgórz (pasy z kolumn 1750-1989 przy skali 2000,
   pionowo dopasowane do linii grzbietów, łączone szwem min. błędu); grzbiet tła i linia wzgórza 1. planu dalej opadają, na końcu lekko się podnoszą;
   dół = przecięte kępy drzew domknięte dorysowanymi koronami (styl oryginału: obrys, przerywane granice koron, cień w prawo-dół) + kilka krzaków na łące.
