@@ -227,12 +227,12 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   schowana pinezka ma opacity 0 i Y 45,5 % (6 pkt % wyżej). **Własne przejścia pinezek** (od 2026-12-11; reszta wariantu tween 0,6 s):
   pinezka swojego wariantu spada tween 0,8 s, ease [0.22, 1, 0.36, 1], **bez opóźnienia** (od 2026-12-11, wcześniej 0,35 s); schowane znikają tween 0,3 s, ease-in [0.4, 0, 1, 1]. Bez zmiennej „Pin scale” (stała wielkość).
   Na instancji Scroll Variant (onScrollTarget, próg 0, replay), **8 znaczników** w scroll body (absolute, szer. 1 px), [top, wys.] Desktop / DL:
-  herd no pin `WS9TfZj4u` [−800, 1099] / [−800, 1077] → herd pin `MRlwtzAi1` [299, 450] / [277, 472] →
-  slon no pin `AMGbYGRLs` [749, 416] / [749, 472] → slon pin `OTHQ6TmLF` [1165, 450] / [1221, 472] →
-  klos no pin `aniQKAZ0f` [1615, 416] / [1693, 472] → klos pin `DxGge58kO` [2031, 450] / [2165, 472] →
-  pelz no pin `rAsLIILm6` [2481, 416] / [2637, 472] → pelz pin `nmyIoH_t9` [2897, 1600] / [3109, 1600] (Pełzacze: pinezka zostaje do końca).
+  herd no pin `WS9TfZj4u` [−800, 1159] / [−800, 1151] → herd pin `MRlwtzAi1` [359, 390] / [351, 398] →
+  slon no pin `AMGbYGRLs` [749, 476] / [749, 546] → slon pin `OTHQ6TmLF` [1225, 390] / [1295, 398] →
+  klos no pin `aniQKAZ0f` [1615, 476] / [1693, 546] → klos pin `DxGge58kO` [2091, 390] / [2239, 398] →
+  pelz no pin `rAsLIILm6` [2481, 476] / [2637, 546] → pelz pin `nmyIoH_t9` [2957, 1540] / [3183, 1540] (Pełzacze: pinezka zostaje do końca).
   Dwa momenty na kafelek i (0-3), przy założeniu ekranu ~800 px, P = 349 + gap (866 / 944), H = wys. mapy (406 / 493), procenty wysokości mapy **liczone od dołu**:
-  **pinezka spada** (od 2026-12-11; tego dnia próby: środek kafelka na środku mapy → góra kafelka przy dole mapy → przy połowie) = górna krawędź kafelka na **25 %** wysokości mapy: vh/2 − H/4 + P·i;
+  **pinezka spada** (od 2026-12-11; tego dnia próby: środek kafelka na środku mapy → góra kafelka przy dole mapy → przy połowie → 25 %) = górna krawędź kafelka na **40 %** wysokości mapy: vh/2 − H/10 + P·i (Desktop 359 + 866·i, DL 351 + 944·i);
   **pinezka znika i jednocześnie wchodzi następna rycina (bez pinezki)** (kafelki 1-3; od 2026-12-11, tego dnia próby: dół kafelka przy górze mapy, 75 %) =
   dolna krawędź kafelka na **połowie** wysokości mapy: vh/2 + 349 + P·i (Desktop 749 + 866·i, DL 749 + 944·i).
   Uwaga API: patch całej tablicy `scrollVariantEffect.sections` krótszą listą zostawia stare wpisy na końcu - usuwać je przez `sections.<n>: null`.

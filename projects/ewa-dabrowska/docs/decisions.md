@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: pinezka spada na 40 % wysokości mapy - ✅
+- Piotr: pinezka spada, gdy góra kafelka dojdzie do 40 % wysokości obrazka (od dołu; wcześniej 25 %). Znikanie i zmiana ryciny bez zmian (dół kafelka na połowie mapy).
+- Pinezka widoczna 390 px scrolla (DL 398); rycina bez pinezki przed nią 476 px (DL 546).
+
 ### 2026-12-11 · /prace Locations v3: rycina zmienia się razem ze zniknięciem pinezki - ✅
 - Piotr: obrazek ma zmieniać się w momencie zniknięcia pinezki (dół kafelka na połowie wysokości mapy). Stany „pin off” usunięte, znaczniki 11 → 8.
 - Rycina kolejnej pracy stoi bez pinezki ~416 px scrolla (DL 472), potem spada jej pinezka (góra kafelka na 25 % od dołu).
