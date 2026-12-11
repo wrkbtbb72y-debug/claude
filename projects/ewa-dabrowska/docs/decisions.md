@@ -11,6 +11,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Zrobione: prawo = pasy tekstury wzgórz z prawego brzegu ryciny, wygięte pionowo pod nowe linie grzbietów (spadek, wypłaszczenie, lekkie wzniesienie),
   łączone szwem najmniejszej różnicy (bez widocznych powtórek lustra); las 1. planu przechodzi w łąkę (LaMa). Dół = kępy drzew przecięte krawędzią
   domknięte dorysowanymi koronami w stylu ryciny (obrys, przerywane granice koron, cień), reszta łąka z kilkoma krzakami. Pozostałe 3 ryciny bez zmian (czekają).
+- Poprawka (Piotr: „wygładź ciągłość tych dwóch krawędzi w prawym górnym rogu”): horyzont i linia wzgórza 1. planu na styku z oryginałem płynne -
+  linie śledzone wg rzeczywistego przebiegu, pasy źródłowe z gęstej części lasu (kol. 1830-1989), horyzont bez podgięcia z ostatnich ~35 px oryginału.
 
 ### 2026-12-11 · /prace Locations v3: ryciny mapy rozszerzone w górę, w dół i w prawo, z zanikaniem - ✅
 - Piotr: ryciny w ramce o dawnym rozmiarze bez clip content; obrazki absolute, w tym samym miejscu, dorysowane w górę / dół / prawo i zanikające do tła.
