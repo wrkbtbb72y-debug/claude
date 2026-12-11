@@ -17,7 +17,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
     przypominaj o przenoszeniu, chyba że użytkownik zapyta.
     **Zawartość kopii (użytkownik przyciął ją 2026-12-01):** tylko strony „📝 NOTATKI”, „Buttons”, „- Typography”,
     „- ICONS LUCIDE” i **„1. Główna 2.0” (strona robocza)** + separatory „---”. Później doszły (2026-12-07…11): „formularz rejestracyjny” `12034:7878`, „alerty, pole formularza”
-    `12098:1408` (zsynchronizowana z oryginałem 2026-12-11) i „sidusis” `12104:1407`. Pozostałe strony (m.in.
+    `12098:1408` (zsynchronizowana z oryginałem 2026-12-11) „sidusis” `12104:1407` i „zarz userami” `12133:18008` (makieta „Użytkownicy - 1440” `12135:820`, 2026-12-11). Pozostałe strony (m.in.
     „- KOMPONENTY - nowe (robocze)”, „NAWIGACJA II”, „3. Zasoby/…”) są tylko w oryginale. Na inną stronę
     przejdziemy, gdy użytkownik ją skopiuje. Oryginał (link niżej) tylko czytamy (np. do sprawdzenia przeniesień).
   - Wyjątek tylko na wyraźną prośbę użytkownika w danej sesji (np. krótka zmiana komponentu na „Buttons”
