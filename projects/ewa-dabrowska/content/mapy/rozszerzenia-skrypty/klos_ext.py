@@ -164,15 +164,15 @@ for py in range(y0, LAND_BOTTOM, P - OVQ):
 
 # ---------- 4. shore: the right bank keeps its line toward the camera (no widening) ----------
 rng2 = np.random.default_rng(11)
-def irregular(y0, amp, n=4000):
+def irregular(y0, amp, n=4000, fine=True):
     """slow bays and bulges along a shore (orig rows), growing toward the camera"""
     t = np.arange(n, dtype=np.float32)
-    f = sum(a * np.sin(2 * np.pi * t / L + rng2.uniform(0, 6.3)) for a, L in [(1.0, 230), (0.7, 120), (0.45, 64)])
-    f += gaussian_filter(rng2.standard_normal(n), 10) * 6
+    f = sum(a * np.sin(2 * np.pi * t / L + rng2.uniform(0, 6.3)) for a, L in [(1.0, 230), (0.75, 120), (0.55, 64), (0.3, 34), (0.18, 19)][:5 if fine else 4])
+    f += gaussian_filter(rng2.standard_normal(n), 6 if fine else 12) * (9 if fine else 14)
     f = f / np.abs(f[:800]).max() * amp
     return lambda y: np.interp(np.asarray(y, np.float32) - y0, t, f) * np.clip((np.asarray(y, np.float32) - y0) / 50, 0, 1) * (1 + np.clip(np.asarray(y, np.float32) - y0, 0, None) / 700)
-irrR = irregular(1045, 11)
-irrL = irregular(1290, 9)
+irrR = irregular(1045, 17)
+irrL = irregular(1290, 14, fine=False)   # the bank strip is warped along it: no fast wiggles
 pts = np.array([(1953, 1010), (1958, 1040), (1966, 1080), (1977, 1130), (1991, 1190), (2008, 1260),
                 (2028, 1340), (2052, 1430), (2080, 1530), (2112, 1640), (2125, 1680)], float)
 SS = 2
@@ -380,9 +380,7 @@ def spit(yo, side, length, width, ang, seed):
     reg[:] = reg * (1 - pa) + vv * pa
     e2 = np.maximum(ed, be)
     reg[:] = reg * (1 - e2) + 95 * e2
-spit(1135, "R", 80, 22, 0.14, 1)
-spit(1390, "R", 100, 26, 0.02, 2)
-spit(1345, "L", 72, 21, 0.10, 3)
+# (spits removed on request: only a more irregular shore line)
 
 # ---------- 6. the meadow road: continue it past the old frame edge (it bent toward the camera) ----------
 RX0 = 470                                     # redraw from here leftward (the bottom rows were re-quilted)
