@@ -230,6 +230,10 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   (2600 × 1944, alfa: dawny kadr 100 %, dorysowane pasy zanikają kosinusowo do 0 na zewnętrznej krawędzi). Dorysowanie: model LaMa (inpainting) + kopie pasów
   ryciny: prawo = kopia sąsiedniego pasa (Herd, Kłos) albo lustro przy krawędzi (Słoneczny, Pełzacze; oś lustra 1 / 7 px przed krawędzią, bo oryginały mają tam
   ciemną kolumnę / miękki brzeg), dół = kopia dolnego pasa, styki zszyte LaMa, góra = kolor nieba. Skrypty: `content/mapy/rozszerzenia-skrypty/`.
+  **Pełzacze od 2026-12-11 (v2, `pelz_ext.py`):** bez lustra i bez kopii dołu - prawo = naturalne przedłużenie wzgórz (pasy z kolumn 1750-1989 przy skali 2000,
+  pionowo dopasowane do linii grzbietów, łączone szwem min. błędu); grzbiet tła i linia wzgórza 1. planu dalej opadają, na końcu lekko się podnoszą;
+  dół = przecięte kępy drzew domknięte dorysowanymi koronami (styl oryginału: obrys, przerywane granice koron, cień w prawo-dół) + kilka krzaków na łące.
+  Ostatnie 6 wierszy i 7 kolumn oryginału (rozmyty brzeg) zastąpione. Plik we Framerze: `hlXmAcxp1K8KP3L15v1E7avRho.webp`.
   **Pinezki** po rozszerzeniu: centerAnchorX **38,46 %** (= 50 % / 1,3), Y przeliczone (y + 25) / 1,5: miejsce 51,5 → **51 %**, start spadania 45,5 → **47 %**,
   cel znikania 48,5 → **49 %** (wartości „51,5 / 45,5 / 48,5” niżej = względem dawnego kadru). **Pinezki** (od 2026-12-10, pozycje 1:1 ze starej
   `locations-map` `zr0N96A40`): w każdej warstwie ramka 25 × 34 (centerAnchor w %, transformOrigin 50%/100%) + SVG #4F190C - Herd `Sov9wX1QJ` ·
