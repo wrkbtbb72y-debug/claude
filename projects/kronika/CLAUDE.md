@@ -16,7 +16,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
     Kopia leży poza prywatnymi Draftami (decyzja użytkownika 2026-12-01: „na razie niech będzie tutaj”) - nie
     przypominaj o przenoszeniu, chyba że użytkownik zapyta.
     **Zawartość kopii (użytkownik przyciął ją 2026-12-01):** tylko strony „📝 NOTATKI”, „Buttons”, „- Typography”,
-    „- ICONS LUCIDE” i **„1. Główna 2.0” (strona robocza)** + separatory „---”. Pozostałe strony (m.in.
+    „- ICONS LUCIDE” i **„1. Główna 2.0” (strona robocza)** + separatory „---”. Później doszły (2026-12-07…11): „formularz rejestracyjny” `12034:7878`, „alerty, pole formularza”
+    `12098:1408` (zsynchronizowana z oryginałem 2026-12-11) i „sidusis” `12104:1407`. Pozostałe strony (m.in.
     „- KOMPONENTY - nowe (robocze)”, „NAWIGACJA II”, „3. Zasoby/…”) są tylko w oryginale. Na inną stronę
     przejdziemy, gdy użytkownik ją skopiuje. Oryginał (link niżej) tylko czytamy (np. do sprawdzenia przeniesień).
   - Wyjątek tylko na wyraźną prośbę użytkownika w danej sesji (np. krótka zmiana komponentu na „Buttons”
@@ -2450,6 +2451,18 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - **2026-12-10 - numery na pinezkach mapy z Inter Bold 13 na Aspekta 700 13** (20 tekstów w ramkach „badge” 30×30): strona „1. Main - Pinezki” (`1536:2298`, ramki „nowe” `2472:9117` i `8053:14294`) oraz „16.07 - Mockups - All” (`6761:3231`). Rozmiar, kolory i wyśrodkowanie bez zmian.
 
 - **2026-12-10 - wypis „przyciski fonty” (`10519:20187`, Buttons) ostylowany jak „Tabela fontów” (`10479:95423`, Typography)**: wiersze to kopie wierszy wzoru (Nagłówek kolumn, Legenda, Grupa - Przyciski, Button…Breadcrumbs, Uppercase L ze zmienionym „Zastosowaniem”), ramka 2060 px z obrysem #D9D9DE 2 px. Stare wiersze w ukrytej ramce „Poprzednia wersja (ukryta)” `11483:2001`. Zmiana danych stylu = popraw w obu tabelach.
+
+- **2026-12-11 - kopia robocza: strona „alerty, pole formularza” (`12098:1408`) zsynchronizowana z oryginałem**
+  (`11257:68971`) na prośbę użytkownika („przekopiuj tę stronę do Kronika (copy)”). Wtyczka Figmy (use_figma) **nie umie
+  kopiować węzłów między plikami** - sposób: porównanie stron odciskami (hash właściwości węzłów) w obu plikach i
+  odtworzenie tylko różnic w kopii. Zmiany w kopii: w zestawach „Baner systemowy” i „Alert” wyłączone przycinanie ramek
+  „Treść” (jak w oryginale); w „Toast” usunięte teksty „Akcja” z 3 wariantów (właściwość „Akcja” w zestawie została, jak
+  w oryginale); tytuł sekcji „Główne komponenty (do celu tworzenia makiet)”; nowa szara ramka „Frame 427320027” `12117:1826`
+  między sekcjami Toast i Alert; usunięty „Opis makiety” rejestracji (w oryginale go nie ma); dodane „Question block”
+  `12117:1827`, „checkbox” `12117:1834`, „Nagłówek” `12117:1837` („Przykład zastosowania (komunikaty zmyślone)”) i grupa
+  „Group 427320029” `12117:1842` („Robocze” + ciemny pasek); wszystkie ramki na współrzędnych z oryginału. Wynik:
+  1930 warstw jak w oryginale, wszystkie ramki zgodne poza 2 szarymi paskami (kolor różni się o ułamek - API zaokrągla
+  do pełnego RGB, różnica niewidoczna). Nic do przeniesienia (to kopia stanu oryginału).
 
 ## Do zrobienia
 
