@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: wolniejsze spadanie pinezek, stara znika przed nową - ✅
+- Zgłoszenie Piotra: animacja za szybka, stara pinezka nie zdąży zniknąć, zanim pojawi się nowa. Pinezki miały wspólne przejście wariantu (0,6 s).
+- Decyzja: przejścia per warstwa w każdym wariancie komponentu `nOWlx9rUb`. Odchodząca pinezka: 0,3 s, ease-in, bez opóźnienia.
+  Przychodząca: start po 0,35 s (stara już zniknęła), spadanie 0,8 s z wyhamowaniem (ease-out). Mapa dalej przenika się 0,6 s.
+  Ocena tylko w Preview (canvas nie animuje). Zmiana od razu w głównej wersji Framera.
+
 ### 2026-12-11 · /prace Locations v3: pinezki lądują w tym samym miejscu - ✅
 - Prośba Piotra. Wszystkie 4 pinezki komponentu `nOWlx9rUb` mają pozycję docelową **50 / 51,5 %** (jak Herd), nieaktywne 50 / 45,5 %, opacity 0.
   Zastępuje rozrzut ±1 % z 2026-12-09. Animacja bez zmian: stara pinezka unosi się i gaśnie, nowa spada w to samo miejsce. Zmiana od razu w głównej wersji Framera.
