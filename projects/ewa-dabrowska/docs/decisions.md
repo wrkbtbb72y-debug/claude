@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: pinezka przy znikaniu unosi się o połowę mniej - ✅
+- Piotr: przy znikaniu pinezka ma się przesuwać trochę mniej w górę. Cel znikania = 48,5 % (3 pkt % nad miejscem 51,5 %, wcześniej 45,5 % = 6 pkt).
+- Spadanie bez zmian: start z 45,5 % w wariancie „no pin” danej pracy. Przy scrollu w górę (powrót) pinezka spada z 48,5 % - krótszy ruch.
+
 ### 2026-12-11 · /prace Locations v3: pinezka spada na 40 % wysokości mapy - ✅
 - Piotr: pinezka spada, gdy góra kafelka dojdzie do 40 % wysokości obrazka (od dołu; wcześniej 25 %). Znikanie i zmiana ryciny bez zmian (dół kafelka na połowie mapy).
 - Pinezka widoczna 390 px scrolla (DL 398); rycina bez pinezki przed nią 476 px (DL 546).
