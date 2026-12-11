@@ -163,6 +163,16 @@ for py in range(y0, LAND_BOTTOM, P - OVQ):
         known[py:py + h_, px:px + w_] = True
 
 # ---------- 4. shore: the right bank keeps its line toward the camera (no widening) ----------
+rng2 = np.random.default_rng(11)
+def irregular(y0, amp, n=4000):
+    """slow bays and bulges along a shore (orig rows), growing toward the camera"""
+    t = np.arange(n, dtype=np.float32)
+    f = sum(a * np.sin(2 * np.pi * t / L + rng2.uniform(0, 6.3)) for a, L in [(1.0, 230), (0.7, 120), (0.45, 64)])
+    f += gaussian_filter(rng2.standard_normal(n), 10) * 6
+    f = f / np.abs(f[:800]).max() * amp
+    return lambda y: np.interp(np.asarray(y, np.float32) - y0, t, f) * np.clip((np.asarray(y, np.float32) - y0) / 50, 0, 1) * (1 + np.clip(np.asarray(y, np.float32) - y0, 0, None) / 700)
+irrR = irregular(1045, 11)
+irrL = irregular(1290, 9)
 pts = np.array([(1953, 1010), (1958, 1040), (1966, 1080), (1977, 1130), (1991, 1190), (2008, 1260),
                 (2028, 1340), (2052, 1430), (2080, 1530), (2112, 1640), (2125, 1680)], float)
 SS = 2
@@ -171,10 +181,10 @@ yy_, xx_ = np.mgrid[0:hh, 0:ww].astype(np.float32)
 py_, px_ = yy_ / SS + Y(900), xx_ / SS + XL
 ycan = py_[:, 0]
 wob = gaussian_filter(rng.standard_normal(len(ycan)), 18 * SS); wob = wob / (np.abs(wob).max() + 1e-6) * 6
-sx = np.interp(ycan, Y(pts[:, 1]), pts[:, 0]) + wob * np.clip((ycan - Y(1045)) / 40, 0, 1)
+sx = np.interp(ycan, Y(pts[:, 1]), pts[:, 0]) + irrR(ycan - U) + wob * np.clip((ycan - Y(1045)) / 40, 0, 1)
 inside = (px_ > sx[:, None]) | (py_ < Y(YJ))
 for yb in np.linspace(Y(1035), H + 10, 90):              # crowns bulging over the shore toward the water
-    xb = np.interp(yb, Y(pts[:, 1]), pts[:, 0]) - rng.uniform(-3, 7); br = rng.uniform(7, 19) * (1 + (yb - Y(1040)) / 900)
+    xb = np.interp(yb, Y(pts[:, 1]), pts[:, 0]) + irrR(yb - U) - rng.uniform(-3, 7); br = rng.uniform(7, 19) * (1 + (yb - Y(1040)) / 900)
     inside |= (px_ - xb) ** 2 + (py_ - yb) ** 2 < br * br
 line = inside & ~binary_erosion(inside, iterations=int(2.6 * SS), border_value=1)
 line[: (Y(YJ) - Y(900) + 2) * SS] = False                # no outline along the join with the original
@@ -219,7 +229,7 @@ cM = sliding_window_view(EXM, (PB, PB))[::2, ::2].reshape(-1, PB, PB)
 cM = cM[(cM < 170).mean((1, 2)) < 0.03]          # no big hatched shadow blocks
 cW = sliding_window_view(EXW, (PB, PB))[::2, ::2].reshape(-1, PB, PB)
 spts = np.array([(1394, 1100), (1359, 1200), (1339, 1250), (1328, 1290), (1300, 1380), (1270, 1480), (1240, 1580), (1226, 1640)], float)
-shoreL = lambda yo: np.interp(yo, spts[:, 1], spts[:, 0])
+shoreL = lambda yo: np.interp(yo, spts[:, 1], spts[:, 0]) + irrL(yo)
 woodL = lambda yo: 640 - 0.25 * (yo - YB0)
 XB1 = 1400                                   # land quilting width
 bq = out.copy(); kn = np.zeros((H, W), bool); kn[:Y(YB0), :] = True
@@ -319,6 +329,60 @@ for yo in range(y_w0, H - U):
     v = np.interp(d, dt, Ts[yo - Ttop])
     w = np.clip((d + 10) / 6, 0, 1) * np.clip((D1 - 4 - d) / 34, 0, 1)
     out[Y(yo), xs] = out[Y(yo), xs] * (1 - w) + v * w
+
+# ---------- 5c. small spits like the original one on the right bank (y ~780): a narrow tongue, a dark bush at the tip ----------
+sxR = lambda yo: np.interp(yo, pts[:, 1], pts[:, 0]) + irrR(yo)
+def spit(yo, side, length, width, ang, seed):
+    r_ = np.random.default_rng(seed)
+    base_x = (sxR(yo) + 10) if side == "R" else (shoreL(yo) - 10)
+    dirx = -1 if side == "R" else 1
+    tx, ty = base_x + dirx * length * np.cos(ang), Y(yo) - length * np.sin(ang)
+    bx, by = base_x, Y(yo)
+    x0, x1 = int(min(bx, tx) - 30), int(max(bx, tx) + 30); y0, y1 = int(min(by, ty) - 40), int(max(by, ty) + 40)
+    yy, xx = np.mgrid[y0 * SS:y1 * SS, x0 * SS:x1 * SS].astype(np.float32) / SS
+    m = np.zeros(yy.shape, bool)
+    n = 60; wig = gaussian_filter(r_.standard_normal(n), 4) * 5
+    for i in range(n):
+        t = i / (n - 1)
+        cx, cy = bx + (tx - bx) * t, by + (ty - by) * t + wig[i] * t * (1 - t) * 4
+        rr = width * (1 - 0.5 * t ** 0.8) * (1 + 0.12 * np.sin(9 * t + seed))
+        m |= (xx - cx) ** 2 + (yy - cy) ** 2 < rr * rr
+    tipr = width * 0.5
+    bush = np.zeros_like(m)
+    for k in range(6):
+        a_ = r_.uniform(0, 6.3); rd = r_.uniform(0.1, 0.45) * tipr
+        bush |= (xx - tx - rd * np.cos(a_)) ** 2 + (yy - ty - rd * np.sin(a_)) ** 2 < (tipr * r_.uniform(0.45, 0.7)) ** 2
+    for k in range(7):                          # small bumps along the sides
+        t = r_.uniform(0.25, 0.9); sd = r_.choice([-1, 1])
+        cx, cy = bx + (tx - bx) * t, by + (ty - by) * t + sd * width * (1 - 0.5 * t) * 0.85
+        rb = width * r_.uniform(0.18, 0.3)
+        m |= (xx - cx) ** 2 + (yy - cy) ** 2 < rb * rb
+    m |= bush
+    reg = out[y0:y1, x0:x1]
+    # water = bright, flat (only the faint river lines); land = hatching / outlines
+    hp = np.abs(reg - gaussian_filter(reg, 1.2))
+    wet1 = (gaussian_filter(reg, 2.5) > 228) & (gaussian_filter(hp, 2.5) < 5.5)
+    wet1 = binary_erosion(binary_dilation(wet1, iterations=2), iterations=2)
+    up = lambda a: np.repeat(np.repeat(a, SS, 0), SS, 1)
+    wet = up(wet1)
+    near = binary_dilation(wet, iterations=int(9 * SS))          # water + the shore outline next to it
+    paint = m & near
+    hat = (np.floor(xx - 0.9 * yy) % 3.6) < 1.4
+    dense = (np.floor(xx - 0.9 * yy) % 2.6) < 1.1
+    val = np.where(hat, 158, 238).astype(np.float32)
+    val = np.where(bush, np.where(dense, 118, 222), val)
+    pin = binary_erosion(paint, iterations=int(2.2 * SS), border_value=0)
+    edge = paint & ~pin & binary_dilation(wet & ~m, iterations=int(2.5 * SS))
+    bedge = bush & ~binary_erosion(bush, iterations=int(2.0 * SS))
+    dn_ = lambda a: np.array(Image.fromarray(a.astype(np.float32)).resize((x1 - x0, y1 - y0), Image.BOX))
+    pa, ed, be = dn_(paint), dn_(edge), dn_(bedge & paint)
+    vv = dn_(val * paint) / np.maximum(pa, 1e-3)
+    reg[:] = reg * (1 - pa) + vv * pa
+    e2 = np.maximum(ed, be)
+    reg[:] = reg * (1 - e2) + 95 * e2
+spit(1135, "R", 80, 22, 0.14, 1)
+spit(1390, "R", 100, 26, 0.02, 2)
+spit(1345, "L", 72, 21, 0.10, 3)
 
 # ---------- 6. the meadow road: continue it past the old frame edge (it bent toward the camera) ----------
 RX0 = 470                                     # redraw from here leftward (the bottom rows were re-quilted)
