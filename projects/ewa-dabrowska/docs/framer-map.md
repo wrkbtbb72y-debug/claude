@@ -226,16 +226,15 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   Słoneczny Stwór `hDImHvpuL` · Kłos `n65MaSiYR` · Pełzacze `hfpEGIZpC`, **wszystkie w tym samym punkcie 50 / 51,5 %** (od 2026-12-11, wcześniej rozrzut ±1 %);
   schowana pinezka ma opacity 0 i Y 45,5 % (6 pkt % wyżej). **Własne przejścia pinezek** (od 2026-12-11; reszta wariantu tween 0,6 s):
   pinezka swojego wariantu spada tween 0,8 s, ease [0.22, 1, 0.36, 1], **bez opóźnienia** (od 2026-12-11, wcześniej 0,35 s); schowane znikają tween 0,3 s, ease-in [0.4, 0, 1, 1]. Bez zmiennej „Pin scale” (stała wielkość).
-  Na instancji Scroll Variant (onScrollTarget, próg 0, replay), **11 znaczników** w scroll body (absolute, szer. 1 px), [top, wys.] Desktop / DL:
-  herd no pin `WS9TfZj4u` [−800, 1099] / [−800, 1077] → herd pin `MRlwtzAi1` [299, 450] / [277, 472] → herd pin off `X_4iD5dqm` [749, 203] / [749, 247] →
-  slon no pin `AMGbYGRLs` [952, 213] / [996, 225] → slon pin `OTHQ6TmLF` [1165, 450] / [1221, 472] → slon pin off `btuM40RyH` [1615, 203] / [1693, 247] →
-  klos no pin `aniQKAZ0f` [1818, 213] / [1940, 225] → klos pin `DxGge58kO` [2031, 450] / [2165, 472] → klos pin off `BQxWw7sY0` [2481, 203] / [2637, 247] →
-  pelz no pin `rAsLIILm6` [2684, 213] / [2884, 225] → pelz pin `nmyIoH_t9` [2897, 1600] / [3109, 1600] (Pełzacze: pinezka zostaje do końca).
-  („pin off” = ta sama rycina, wariant bez pinezki.) Trzy momenty na kafelek i (0-3), przy założeniu ekranu ~800 px, P = 349 + gap (866 / 944), H = wys. mapy (406 / 493),
-  procenty wysokości mapy **liczone od dołu**:
+  Na instancji Scroll Variant (onScrollTarget, próg 0, replay), **8 znaczników** w scroll body (absolute, szer. 1 px), [top, wys.] Desktop / DL:
+  herd no pin `WS9TfZj4u` [−800, 1099] / [−800, 1077] → herd pin `MRlwtzAi1` [299, 450] / [277, 472] →
+  slon no pin `AMGbYGRLs` [749, 416] / [749, 472] → slon pin `OTHQ6TmLF` [1165, 450] / [1221, 472] →
+  klos no pin `aniQKAZ0f` [1615, 416] / [1693, 472] → klos pin `DxGge58kO` [2031, 450] / [2165, 472] →
+  pelz no pin `rAsLIILm6` [2481, 416] / [2637, 472] → pelz pin `nmyIoH_t9` [2897, 1600] / [3109, 1600] (Pełzacze: pinezka zostaje do końca).
+  Dwa momenty na kafelek i (0-3), przy założeniu ekranu ~800 px, P = 349 + gap (866 / 944), H = wys. mapy (406 / 493), procenty wysokości mapy **liczone od dołu**:
   **pinezka spada** (od 2026-12-11; tego dnia próby: środek kafelka na środku mapy → góra kafelka przy dole mapy → przy połowie) = górna krawędź kafelka na **25 %** wysokości mapy: vh/2 − H/4 + P·i;
-  **pinezka znika** (kafelki 1-3; od 2026-12-11, chwilę wcześniej 75 %) = dolna krawędź kafelka na **połowie** wysokości mapy: vh/2 + 349 + P·i;
-  **następna rycina (bez pinezki)** = dolna krawędź kafelka dochodzi do górnej krawędzi mapy: vh/2 + H/2 + 349 + P·i.
+  **pinezka znika i jednocześnie wchodzi następna rycina (bez pinezki)** (kafelki 1-3; od 2026-12-11, tego dnia próby: dół kafelka przy górze mapy, 75 %) =
+  dolna krawędź kafelka na **połowie** wysokości mapy: vh/2 + 349 + P·i (Desktop 749 + 866·i, DL 749 + 944·i).
   Uwaga API: patch całej tablicy `scrollVariantEffect.sections` krótszą listą zostawia stare wpisy na końcu - usuwać je przez `sections.<n>: null`.
   Przy zmianie gapu, wysokości kafelka albo mapy przeliczyć znaczniki. (Do 2026-12-11: granica przy dole mapy, H = 517 / 595.)
   Mapa rośnie z szerokością ekranu (Desktop 517 → 595 px przy 1439, DL 595 przy 1440 i więcej na szerszych), gap jest stały w px.
