@@ -17,6 +17,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Poprawka (Piotr: „tu jest przesunięcie i niedopracowanie” - dół był kopią dolnego pasa z rozmytym szwem, przesunięte drogi i brzeg):
   dół od nowa jako naturalne przedłużenie - łąka i las z fragmentów oryginału (quilting, bez powtórzonych zacienionych plam), lewy brzeg rzeki
   dalej w stronę kamery ze skarpą i linią brzegu, linie wody przedłużone; droga na łące (w oryginale urwana na krawędzi) dorysowana dalej, skręca łagodnie w dół.
+- Poprawka (Piotr: „urwanie brzegu” na dole): pas lewego brzegu (skarpa, cienie drzew, krzewy, linia brzegu) przedłużony wzdłuż linii brzegu
+  fragmentami tego samego pasa z oryginału (w układzie względem brzegu, ok. 15 % większy w stronę kamery, styki min-cut), bez urwania na krawędzi oryginału.
 
 ### 2026-12-11 · /prace Locations v3: Pełzacze - rozszerzenie bez lustra, naturalne przedłużenie wzgórz i drzew - ✅
 - Piotr: z prawej nie lustro, tylko naturalne przedłużenie wzgórza; linie wzgórza 1. i 2. planu dalej w dół, na końcu odrobinę w górę.

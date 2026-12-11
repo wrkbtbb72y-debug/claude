@@ -245,15 +245,15 @@ y0b = Y(YB0) - OB - 2
 hb, wb = (H - y0b) * SS, (XL + 18) * SS
 yyb, xxb = np.mgrid[0:hb, 0:wb].astype(np.float32)
 pyb, pxb = yyb / SS + y0b, xxb / SS
-wobb = gaussian_filter(rng.standard_normal(hb), 16 * SS); wobb = wobb / (np.abs(wobb).max() + 1e-6) * 5
+wobb = gaussian_filter(rng.standard_normal(hb), 16 * SS); wobb = wobb * 0                    # shore detail now comes from the bank strip (5b)
 sxb = shoreL(pyb[:, 0] - U) + wobb
 landb = pxb < sxb[:, None]
-for yb in np.linspace(Y(YB0) + 6, H + 10, 40):
+for yb in []:
     xb = shoreL(yb - U) + rng.uniform(-6, 3); br = rng.uniform(8, 20)
     landb |= (pxb - xb) ** 2 + (pyb - yb) ** 2 < br * br
 landb[: (OB + 2) * SS] = pxb[: (OB + 2) * SS] < shoreL(YB0)   # rows above the seam: original decides
 lineb = landb & ~binary_erosion(landb, iterations=int(2.6 * SS), border_value=1)
-lineb[: (OB + 8) * SS] = False
+lineb[:] = False
 # dark hatched bank slope along the shore (as in the original strip next to the water)
 dist_sh = sxb[:, None] - pxb
 hatch = ((np.floor(pxb + 0.25 * pyb) % 4) < 1.2)
@@ -280,6 +280,45 @@ useb = (rowsb >= Y(YB0)) | ((rowsb >= Y(YB0) - OB) & (la > 0.99))
 ob = out[y0b:, :XL + 18]
 useb = np.broadcast_to(useb, ob.shape)
 ob[useb] = mixb[useb]
+
+# ---------- 5b. the left bank strip (slope, tree shadows, shore outline) continued along the shore ----------
+from scipy.ndimage import map_coordinates
+SC = 1.15                                     # toward the camera things get a bit bigger
+D0, D1 = -14, 175                             # strip: d = shoreL(y) - x (d > 0 is land)
+dt = np.arange(D0, D1, dtype=np.float32)
+def strip_from_orig(rows, scale=1.0):
+    ry = np.repeat(rows[:, None].astype(np.float32), len(dt), 1)
+    rx = shoreL(ry) - dt[None] / scale
+    return map_coordinates(orig, [ry, rx], order=1, mode="nearest")
+# exemplar (source rows 1095..1290, in target scale)
+src_rows = np.arange(1095, 1290, 1 / SC)
+E = strip_from_orig(src_rows, SC)
+TH, TO = 64, 18
+Ttop = 1290 - 40
+Ts = np.zeros((H - U + 40 - Ttop, len(dt)), np.float32)
+Ts[:40] = strip_from_orig(np.arange(Ttop, 1290).astype(np.float32))
+yk = 40
+while yk < len(Ts):
+    h_ = min(TH, len(Ts) - yk + TO)
+    top = Ts[yk - TO:yk]
+    cands = np.arange(0, len(E) - h_)
+    ssd = np.array([((E[c:c + TO] - top) ** 2).mean() for c in cands])
+    c = rng.choice(cands[np.argsort(ssd)[:4]])
+    B = E[c:c + h_].copy()
+    cut = seam_cut(top, B[:TO], axis=0)      # True = take B
+    B[:TO] = np.where(cut, B[:TO], top)
+    Ts[yk - TO:yk - TO + h_] = B
+    yk += h_ - TO
+# write back in image coords: rows from the seam overlap down
+y_w0 = 1290 - 14
+for yo in range(y_w0, H - U):
+    sx = shoreL(yo)
+    xs = np.arange(int(sx - D1 + 1), int(sx - D0))
+    xs = xs[(xs >= 0) & (xs < XL + 18)]
+    d = sx - xs
+    v = np.interp(d, dt, Ts[yo - Ttop])
+    w = np.clip((d + 10) / 6, 0, 1) * np.clip((D1 - 4 - d) / 34, 0, 1)
+    out[Y(yo), xs] = out[Y(yo), xs] * (1 - w) + v * w
 
 # ---------- 6. the meadow road: continue it past the old frame edge (it bent toward the camera) ----------
 RX0 = 470                                     # redraw from here leftward (the bottom rows were re-quilted)
