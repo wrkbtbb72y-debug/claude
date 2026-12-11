@@ -204,8 +204,8 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
 - stage: tło **topografia** `kmq2B3Yes` (SVG z Figmy, białe warstwice; od 2026-12-11 **zanikanie wpisane w SVG**: kreska gradientem biel 100 % → 0 % na górnych 60 % wysokości pliku,
   plik `topography-fade-v2.svg`; osobna warstwa **fade** `UWbE5SxDM` usunięta),
   **view-switch-bar** `Fx0smUF13` (kopia paska IN SITU, absolute top 0 / boki 60; od 2026-12-11 zastąpiony nagłówkiem, **usunięty z canvasu**), **stage content (max 1520)** `RWqZaJV62` (od 2026-12-11: stack poziomy, 100 %, **maxWidth 1520**, gap 40, środek; topografia zostaje na całą szerokość) → **map side spacer** `STXQrL5vU` (1fr, 517 px, pusty; trzyma podział kolumn) + instancja
-  **locations-map (tiles)** `lO2Mg03qu` (od 2026-12-11 **bezpośrednio w stage content: absolute, left 0, width 50 %** (wcześniej tego dnia 60 %), środek w pionie, aspectRatio 1.5435 →
-  na 1200 px 560 × 363, na 1440 px 680 × 441, przy 1520 760 × 492 (prawa krawędź 20 px za komórką, 20 px przed kolumną kafelków); wcześniej w map cell z left 0 / right −139). Prawa komórka `CdjjbISF3` pusta.
+  **locations-map (tiles)** `lO2Mg03qu` (od 2026-12-11 **bezpośrednio w stage content: absolute, left 0, width 56 %** (tego dnia próby 60 % i 50 %), środek w pionie, aspectRatio 1.5435 →
+  na 1200 px 627 × 406, na 1440 px 762 × 493, przy 1520 851 × 551 (prawa krawędź wchodzi ok. 47 / 62 / 71 px w kolumnę kafelków); wcześniej w map cell z left 0 / right −139). Prawa komórka `CdjjbISF3` pusta.
 - **tiles column** `hWdJcIKQC` (**grid, 1 kolumna, wiersze fit** od 2026-12-11, wcześniej stack pionowy): gap **517** (Desktop) / **595** (DL) = wysokość mapy przy 1200 / 1440 px (od 2026-12-10, wcześniej 240):
   gdy górna krawędź kolejnego kafelka dotyka dołu mapy, dolna krawędź poprzedniego dotyka jej góry; padding dolny **220** (scena puszcza, gdy ostatni kafelek jest mniej więcej na środku ekranu).
   Kafelki (`<article>`, **80 % szerokości kolumny** × 349 (od 2026-12-11, bez maxWidth; wcześniej 100 % + maxWidth 560), **naprzemiennie**: 01 i 03 `gridItemHorizontalAlignment` start (lewa krawędź kolumny), 02 i 04 end (prawa); kafelek na 1200 px ok. 432 px (kolumna 540), na 1440 px ok. 528 (kolumna 660); próba z maxWidth 440 cofnięta 2026-12-11, Paper, ramka 1 px rgba(27,27,27,0.1), radius 0 (od 2026-12-11, wcześniej 16), cień 0 −6 20 rgba(0,0,0,0.06), padding 28, space-between):
@@ -221,9 +221,9 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   w wariantach nieaktywnych pinezka ma opacity 0 i Y 45,5 % (6 pkt % wyżej). **Własne przejścia pinezek** (od 2026-12-11; reszta wariantu tween 0,6 s):
   pinezka swojego wariantu spada tween 0,8 s, ease [0.22, 1, 0.36, 1], opóźnienie 0,35 s; pozostałe znikają tween 0,3 s, ease-in [0.4, 0, 1, 1], bez opóźnienia (spada / unosi się przy zmianie). Bez zmiennej „Pin scale” (stała wielkość). Na instancji Scroll Variant (onScrollTarget, próg 0,
   replay) ze znacznikami w scroll body (absolute, szer. 1 px): herd `WS9TfZj4u` · slon `AMGbYGRLs` · klos `aniQKAZ0f` · pelz `rAsLIILm6`
-  [top, wys.] (od 2026-12-11, mapa 50 %): **Desktop** [−800, 1945] · [1145, 866] · [2011, 866] · [2877, 1300]; **DL** [−800, 1984] · [1184, 944] · [2128, 944] · [3072, 1300].
+  [top, wys.] (od 2026-12-11, mapa 56 %): **Desktop** [−800, 1923] · [1123, 866] · [1989, 866] · [2855, 1300]; **DL** [−800, 1957] · [1157, 944] · [2101, 944] · [3045, 1300].
   Granica = chwila, gdy górna krawędź kolejnego kafelka wjedzie **ok. 60 px na mapę od dołu**, przy założeniu ekranu ~800 px
-  (wzór: vh/2 − H/2 + 60 + (349 + gap)·(i+1), H = wysokość mapy: Desktop 363 przy 1200, DL 441 przy 1440; gap 517 / 595).
+  (wzór: vh/2 − H/2 + 60 + (349 + gap)·(i+1), H = wysokość mapy: Desktop 406 przy 1200, DL 493 przy 1440; gap 517 / 595).
   Przy zmianie gapu, wysokości kafelka albo mapy przeliczyć znaczniki. (Do 2026-12-11: granica przy dole mapy, H = 517 / 595.)
   Mapa rośnie z szerokością ekranu (Desktop 517 → 595 px przy 1439, DL 595 przy 1440 i więcej na szerszych), gap jest stały w px.
 
