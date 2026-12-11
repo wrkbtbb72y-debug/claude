@@ -5,7 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-11 · /prace Locations v3: pinezka spada, gdy góra kafelka dojdzie do dołu mapy - ✅
+### 2026-12-11 · /prace Locations v3: pinezka spada, gdy góra kafelka dojdzie do połowy wysokości mapy - ✅
+- Piotr: „może niech pinezka spadnie, gdy kafelek górną krawędzią dojedzie do środka wysokości obrazka”. Znikanie i zmiana ryciny bez zmian (dół kafelka przy górze mapy).
+- Znaczniki: spadanie Desktop 400 + 866·i, DL 400 + 944·i; rycina kolejnej pracy ~300 px scrolla przed jej pinezką.
+
+### 2026-12-11 · /prace Locations v3: pinezka spada, gdy góra kafelka dojdzie do dołu mapy - ✅ (zastąpione: połowa mapy)
 - Piotr: pinezka spada, gdy kafelek górną krawędzią dojedzie do dolnej krawędzi mapy (wcześniej: gdy był na środku), znika, gdy dolną krawędzią dojedzie do górnej (bez zmian).
 - Rycina kolejnej pracy pojawia się ~100 px scrolla przed spadnięciem jej pinezki. Znaczniki przeliczone (Desktop: spadanie 197 + 866·i, DL 154 + 944·i).
 
