@@ -201,7 +201,8 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   (h2, preset **Intro Quote** `DNPvqvyeg` 34 px, kolor `--token-y6um7al0w`); przewija się normalnie, nie jest w sticky scenie.
 - **scroll body** `Qg9iAS4wT` (stack pionowy) = **stage** `ndtLQtVpn` (sticky top 0, 100vh, stack poziomy, padding 0/60, gap 40, z 1) +
   **tiles row** `B0xDV6tH5` (z 2, ten sam podział: spacer 1fr + kolumna 1fr) → kafelki przejeżdżają nad sceną od dołu do góry.
-- stage: tło **topografia** `kmq2B3Yes` (SVG z Figmy, białe warstwice) + **fade** `UWbE5SxDM` (gradient 0 → #F3F1ED przy 60%),
+- stage: tło **topografia** `kmq2B3Yes` (SVG z Figmy, białe warstwice; od 2026-12-11 **zanikanie wpisane w SVG**: kreska gradientem biel 100 % → 0 % na górnych 60 % wysokości pliku,
+  plik `topography-fade-v2.svg`; osobna warstwa **fade** `UWbE5SxDM` usunięta),
   **view-switch-bar** `Fx0smUF13` (kopia paska IN SITU, absolute top 0 / boki 60; od 2026-12-11 zastąpiony nagłówkiem, **usunięty z canvasu**), **map cell** `STXQrL5vU` (1fr, 517 px) z instancją
   **locations-map (tiles)** `lO2Mg03qu` (absolute: **left 0 / right −139 px** (od 2026-12-11, wcześniej left −139), środek w pionie, aspectRatio 1.5435 →
   na 1200 px: ok. 659 × 428, na 1440 px: ok. 779 × 505; przyczepiona do lewej krawędzi kolumny, prawa krawędź bez zmian). Prawa komórka `CdjjbISF3` pusta.

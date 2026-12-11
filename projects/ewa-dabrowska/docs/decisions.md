@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: zanikanie topografii w samym SVG, warstwa fade usunięta - ✅
+- Prośba Piotra: usunąć `background: fade towards bottom` `UWbE5SxDM`, efekt dać samej topografii `kmq2B3Yes`.
+- Framer nie ma maski gradientowej dla warstwy, więc zanikanie wpisane w plik: kreska warstwic = linearGradient biel 1 → 0 na górnych 60 % pliku
+  (`topography-fade-v2.svg`). Pierwsza wersja z `<mask>` działała tak samo, ale prostszy gradient kreski wystarcza.
+- Desktop 1200: jasność linii 1:1 ze starym efektem (pomiar na screenshotach). DL 1440: linie gasną trochę szybciej, bo stary gradient liczył się od
+  wysokości ekranu (100vh), nowy od wysokości obrazka. Uwaga: stary fade był nieprzezroczysty od 60 % w dół i zakrywał wszystko pod nim w scenie.
+  Zmiana od razu w głównej wersji Framera.
+
 ### 2026-12-11 · /prace Locations v3: nagłówek „Discover the art on site” zamiast paska IN SITU - ✅
 - Prośba Piotra. Pasek `Fx0smUF13` (w sticky scenie) najpierw ukryty, potem usunięty z canvasu (stan sprawdzony 2026-12-11). Nowy nagłówek `N6WCSDMZQ` (h2, Intro Quote 34 px) w ramce `quYyWD1cl`
   nad scroll body: przy lewej krawędzi kolumny strony (padding 60), przewija się razem ze stroną (nie sticky).
