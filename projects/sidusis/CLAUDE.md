@@ -270,7 +270,7 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   Cała grafika (poświaty + kula z rastra po retuszu) złożona jako SVG i wyrenderowana do PNG 3× (2124 × 1779):
   `grafiki/kafelek-kula-bez-koperty.svg` i `grafiki/kafelek-kula-bez-koperty@3x.png`. W Figmie prostokąt
   „Grafika PNG (absolutnie, do prawej)” `9592:310` - 708 × 593, x 570, y -118, przypięty do prawej (jak oryginał).
-  Oryginalna grafika `9565:2089` ukryta (nie usunięta) pod spodem - do usunięcia po akceptacji.
+  Oryginalna grafika `9565:2089` usunięta (2026-12-11, po akceptacji użytkownika).
 
 ## Do zrobienia
 
