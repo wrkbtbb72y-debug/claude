@@ -19,6 +19,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   dalej w stronę kamery ze skarpą i linią brzegu, linie wody przedłużone; droga na łące (w oryginale urwana na krawędzi) dorysowana dalej, skręca łagodnie w dół.
 - Poprawka (Piotr: „urwanie brzegu” na dole): pas lewego brzegu (skarpa, cienie drzew, krzewy, linia brzegu) przedłużony wzdłuż linii brzegu
   fragmentami tego samego pasa z oryginału (w układzie względem brzegu, ok. 15 % większy w stronę kamery, styki min-cut), bez urwania na krawędzi oryginału.
+- Poprawka (Piotr: zachować przebieg brzegów, ale dodać lekkie nieregularności, część w stylu cypelka z prawego brzegu): oba brzegi w dorysowanej części
+  mają łagodne zatoczki i wybrzuszenia (kilka-kilkanaście px, rosnące w stronę kamery), do tego 3 małe cypelki (2 na prawym, 1 na lewym brzegu):
+  wąski język lądu z szrafem, ciemny krzak na czubku, szyja otwarta do lądu jak w oryginalnym cypelku.
 
 ### 2026-12-11 · /prace Locations v3: Pełzacze - rozszerzenie bez lustra, naturalne przedłużenie wzgórz i drzew - ✅
 - Piotr: z prawej nie lustro, tylko naturalne przedłużenie wzgórza; linie wzgórza 1. i 2. planu dalej w dół, na końcu odrobinę w górę.

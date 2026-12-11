@@ -233,7 +233,7 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   **Kłos od 2026-12-11 (v2, `klos_ext.py`):** prawa strona bez kopii rzeki i mierzei - pasy tła i las z kol. 1690-1989 (dobór źródła i przesunięcia,
   styki zszyte LaMa), prawy brzeg przedłużony jako ląd (quilting lasu z lewego brzegu), brzeg kontynuuje linię oryginalnego brzegu (od ok. x 1955, y 1020)
   w stronę kamery (w dół, lekko w prawo - rzeka się nie poszerza; czubek brzegu przy krawędzi oryginału zastąpiony lądem), z lewej woda z liniami przedłużonymi z oryginału; usunięta kopia czubka brzegu na wodzie w dolnym pasie.
-  Dół (od 2026-12-11) bez kopii pasa: łąka, las, lewy brzeg ze skarpą, woda i droga przedłużone naturalnie. Lewa część jak wcześniej. Plik we Framerze: `WzKyqwW9Xio9Q1pvXnZBMRyoI.webp`.
+  Brzegi w dorysowanej części lekko nieregularne, 3 małe cypelki. Dół (od 2026-12-11) bez kopii pasa: łąka, las, lewy brzeg ze skarpą, woda i droga przedłużone naturalnie. Lewa część jak wcześniej. Plik we Framerze: `XzY8TtxQjCNCDL5VO4kbvbM8Y.webp`.
   **Pełzacze od 2026-12-11 (v2, `pelz_ext.py`):** bez lustra i bez kopii dołu - prawo = naturalne przedłużenie wzgórz (pasy z kolumn 1750-1989 przy skali 2000,
   pionowo dopasowane do linii grzbietów, łączone szwem min. błędu); grzbiet tła i linia wzgórza 1. planu dalej opadają, na końcu lekko się podnoszą;
   dół = przecięte kępy drzew domknięte dorysowanymi koronami (styl oryginału: obrys, przerywane granice koron, cień w prawo-dół) + kilka krzaków na łące.
