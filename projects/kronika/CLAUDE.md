@@ -2506,6 +2506,15 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   między rzędami wariantów). Więcej niż 4 warianty po 384 px w rzędzie się nie zmieści - dalsze obniżenie wymagałoby węższych
   wariantów (zmiana komponentu, wpływa na instancje). Szczegóły i ID w `docs/przeniesienia.md`.
 
+- **2026-12-11 - ORYGINAŁ: wzornik „Pole formularza” `11243:47824` zsynchronizowany z kopią** (prośba użytkownika, zakres
+  „wszystko, też komponent”). Przeniesione: gwiazdka tylko przy Błędzie (zestaw `10365:1726`: „Wymagane” domyślnie false,
+  tekst „Wymagane” w wariantach Błąd `10365:1566` / `10365:1673` odpięty i zawsze widoczny; przed zmianą zapisane wartości
+  wszystkich 70 instancji i przywrócone - 43 instancje w makietach bez zmian, 31 gwiazdek jak było), ikony za okiem
+  (Hasło Błąd / Poprawne), zestaw bez auto layoutu 1800 × 532 z 5 ukrytymi wariantami Hasło, ramka „Etykiety stanów”
+  `11606:2073`, tytuł „Komponent główny”, podtytuł przypadków, „Siatka przypadków” `11606:2086` + 2 nowe przypadki
+  (`11606:2088`, `11606:2126`). Weryfikacja: odciski wszystkich warstw wzornika zgodne z kopią. Strona „1. formularz
+  rejestracyjny 2” nie ma już instancji tego zestawu (wg przeglądu z rana miała 44).
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
