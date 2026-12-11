@@ -14,6 +14,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   przy krawędzi biegnie w dół do dolnej krawędzi, lekko w prawo (perspektywa jak lewy brzeg); usunięta kopia czubka brzegu pływająca na wodzie.
 - Poprawka (Piotr: „niepotrzebnie tu się rozszerza” - przy czubku brzeg skręcał w prawo i robił zatokę): brzeg prowadzony prosto dalej linią
   oryginalnego brzegu (od x ~1955, y ~1020), czubek przy krawędzi oryginału (ok. 40 × 270 px) zastąpiony dorysowanym lądem.
+- Poprawka (Piotr: „tu jest przesunięcie i niedopracowanie” - dół był kopią dolnego pasa z rozmytym szwem, przesunięte drogi i brzeg):
+  dół od nowa jako naturalne przedłużenie - łąka i las z fragmentów oryginału (quilting, bez powtórzonych zacienionych plam), lewy brzeg rzeki
+  dalej w stronę kamery ze skarpą i linią brzegu, linie wody przedłużone; droga na łące (w oryginale urwana na krawędzi) dorysowana dalej, skręca łagodnie w dół.
 
 ### 2026-12-11 · /prace Locations v3: Pełzacze - rozszerzenie bez lustra, naturalne przedłużenie wzgórz i drzew - ✅
 - Piotr: z prawej nie lustro, tylko naturalne przedłużenie wzgórza; linie wzgórza 1. i 2. planu dalej w dół, na końcu odrobinę w górę.

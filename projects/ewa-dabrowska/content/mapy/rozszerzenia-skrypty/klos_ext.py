@@ -210,6 +210,95 @@ cw0 = 1860
 blk = gaussian_filter(base_t + dev[:, None] * gl[:, :XL + 18 - cw0], (0.4, 1.5))[Y(1300) - r0:]
 out[Y(1300):, cw0:XL + 18] = blk
 
+# ---------- 5. bottom: natural continuation (meadow, wood, left bank, river) ----------
+YB0 = 1290                                   # original kept above this row
+EXM = orig[1060:1172, 300:600]               # meadow: hatch, dots, tufts
+EXW = orig[1095:1290, 700:1185]              # wood: big crowns
+PB, OB = 48, 14
+cM = sliding_window_view(EXM, (PB, PB))[::2, ::2].reshape(-1, PB, PB)
+cM = cM[(cM < 170).mean((1, 2)) < 0.03]          # no big hatched shadow blocks
+cW = sliding_window_view(EXW, (PB, PB))[::2, ::2].reshape(-1, PB, PB)
+spts = np.array([(1394, 1100), (1359, 1200), (1339, 1250), (1328, 1290), (1300, 1380), (1270, 1480), (1240, 1580), (1226, 1640)], float)
+shoreL = lambda yo: np.interp(yo, spts[:, 1], spts[:, 0])
+woodL = lambda yo: 640 - 0.25 * (yo - YB0)
+XB1 = 1400                                   # land quilting width
+bq = out.copy(); kn = np.zeros((H, W), bool); kn[:Y(YB0), :] = True
+for py in range(Y(YB0) - OB, H, PB - OB):
+    for px in range(0, XB1, PB - OB):
+        h_ = min(PB, H - py); w_ = min(PB, XB1 - px)
+        T = bq[py:py + h_, px:px + w_]; K = kn[py:py + h_, px:px + w_]
+        yo = py + h_ / 2 - U; xc = px + w_ / 2
+        C = (cM if xc < woodL(yo) else cW)[:, :h_, :w_]
+        if K.any():
+            ssd = (((C - T[None]) ** 2) * K[None]).sum((1, 2)) / K.sum()
+            B = C[rng.choice(np.argsort(ssd)[:5])]
+        else:
+            B = C[rng.integers(len(C))]
+        take = np.ones((h_, w_), bool)
+        if K[:, :OB].all() and w_ > OB: take[:, :OB] &= seam_cut(T[:, :OB], B[:, :OB])
+        if K[:OB, :].all() and h_ > OB: take[:OB, :] &= seam_cut(T[:OB, :], B[:OB, :], axis=0)
+        take |= ~K
+        bq[py:py + h_, px:px + w_] = np.where(take, B, T)
+        kn[py:py + h_, px:px + w_] = True
+# masks at 2x: land left of the continued shore (crowns bulge into the water)
+y0b = Y(YB0) - OB - 2
+hb, wb = (H - y0b) * SS, (XL + 18) * SS
+yyb, xxb = np.mgrid[0:hb, 0:wb].astype(np.float32)
+pyb, pxb = yyb / SS + y0b, xxb / SS
+wobb = gaussian_filter(rng.standard_normal(hb), 16 * SS); wobb = wobb / (np.abs(wobb).max() + 1e-6) * 5
+sxb = shoreL(pyb[:, 0] - U) + wobb
+landb = pxb < sxb[:, None]
+for yb in np.linspace(Y(YB0) + 6, H + 10, 40):
+    xb = shoreL(yb - U) + rng.uniform(-6, 3); br = rng.uniform(8, 20)
+    landb |= (pxb - xb) ** 2 + (pyb - yb) ** 2 < br * br
+landb[: (OB + 2) * SS] = pxb[: (OB + 2) * SS] < shoreL(YB0)   # rows above the seam: original decides
+lineb = landb & ~binary_erosion(landb, iterations=int(2.6 * SS), border_value=1)
+lineb[: (OB + 8) * SS] = False
+# dark hatched bank slope along the shore (as in the original strip next to the water)
+dist_sh = sxb[:, None] - pxb
+hatch = ((np.floor(pxb + 0.25 * pyb) % 4) < 1.2)
+slope_w = 55 + 25 * gaussian_filter(rng.standard_normal(hb), 20 * SS)[:, None] / 0.05
+slope = landb & (dist_sh < np.clip(slope_w, 30, 95)) & hatch
+la, li, sl = down(landb), down(lineb), down(slope)
+la = np.array(Image.fromarray(landb.astype(np.float32)).resize((wb // SS, hb // SS), Image.BOX))
+li = np.array(Image.fromarray(lineb.astype(np.float32)).resize((wb // SS, hb // SS), Image.BOX))
+sl = np.array(Image.fromarray(slope.astype(np.float32)).resize((wb // SS, hb // SS), Image.BOX))
+# water lines continuing the river rows
+gb = np.ones((H - r0, XL + 18), np.float32)
+for i in range(H - r0):
+    x = rng.integers(0, 60)
+    while x < XL + 18:
+        x += rng.integers(90, 320); g = rng.integers(8, 40); gb[i, x:x + g] = 0; x += g
+wat_b = gaussian_filter(base_t + dev[:, None] * gb, (0.4, 1.5))[y0b - r0:]
+landpix = bq[y0b:, :XL + 18]
+mixb = la * landpix + (1 - la) * wat_b
+mixb = mixb * (1 - 0.45 * sl) + 0.45 * sl * 120
+mixb = mixb * (1 - li) + 95 * li
+rowsb = np.arange(y0b, H)[:, None]
+colsb = np.arange(XL + 18)[None, :]
+useb = (rowsb >= Y(YB0)) | ((rowsb >= Y(YB0) - OB) & (la > 0.99))
+ob = out[y0b:, :XL + 18]
+useb = np.broadcast_to(useb, ob.shape)
+ob[useb] = mixb[useb]
+
+# ---------- 6. the meadow road: continue it past the old frame edge (it bent toward the camera) ----------
+RX0 = 470                                     # redraw from here leftward (the bottom rows were re-quilted)
+_rx = np.array([360, 380, 400, 420, 440, 460, 480]); _ry = np.array([1282, 1280, 1279, 1277, 1274.5, 1270.5, 1267])
+rc = lambda x: np.where(x >= 360, np.interp(x, _rx, _ry), 1282 + 0.07 * (360 - x) + 0.14 * np.maximum(360 - x, 0) ** 2 / 360)
+ry0, ry1 = Y(1255), Y(1380)
+yy, xx = np.mgrid[ry0 * SS:ry1 * SS, 0:RX0 * SS].astype(np.float32) / SS
+xs_ = np.linspace(-10, RX0 + 10, 900); ys_ = Y(rc(xs_))
+d = np.full(yy.shape, 1e9, np.float32)
+for i in range(len(xs_) - 1):
+    d = np.minimum(d, np.hypot(xx - xs_[i], yy - ys_[i]))
+interior = d < 3.3
+edge = (d >= 3.3) & (d < 4.5)
+dn = lambda m: np.array(Image.fromarray(m.astype(np.float32)).resize((RX0, ry1 - ry0), Image.BOX))
+ri, re = dn(interior), dn(edge)
+seg = out[ry0:ry1, :RX0]
+seg[:] = seg * (1 - ri) + 247 * ri
+seg[:] = seg * (1 - re) + 132 * re
+
 # ---------- alpha + save ----------
 a = alpha(W // 2, H // 2)
 a = np.array(Image.fromarray((a * 255).astype(np.uint8)).resize((W, H), Image.BILINEAR))
