@@ -200,16 +200,20 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
 - **heading row (not sticky)** `quYyWD1cl` (od 2026-12-11, pierwsze dziecko sekcji, stack, 100 %, **maxWidth 1600**, padding 0/40, T 0/24, P 0/16) z nagłówkiem **„Discover the art on site”** `N6WCSDMZQ`
   (h2, preset **Intro Quote** `DNPvqvyeg` 34 px, kolor `--token-y6um7al0w`); przewija się normalnie, nie jest w sticky scenie.
 - **scroll body** `Qg9iAS4wT` (stack pionowy) = **stage** `ndtLQtVpn` (sticky top 0, 100vh, stack poziomy, padding 0/**40** (od 2026-12-11, wcześniej 60; T 24, P 16), gap 40, z 1, rozkład center) +
-  **tiles row** `B0xDV6tH5` (z 2, **maxWidth 1600** od 2026-12-11, ten sam podział: spacer 1fr + kolumna 1fr) → kafelki przejeżdżają nad sceną od dołu do góry.
+  **tiles row** `B0xDV6tH5` (z 2, **maxWidth 1600** od 2026-12-11, ten sam podział: spacer 1fr + kolumna 1fr) → kafelki przejeżdżają nad sceną od dołu do góry +
+  **end spacer** `QPSX8jxDb` (od 2026-12-11: 100 % × **50vh**, pusty). Scena puszcza, gdy dół body = dół ekranu; body kończy się 50vh pod dołem kolumny,
+  a kolumna kończy się na środku kafelka 04 → **środek Pełzaczy staje na środku mapy przy każdej wysokości okna** i dalej jadą razem.
+  (Ujemny gap stacka nie jest obsługiwany przez API - stąd slot zamiast przesunięcia.)
 - stage: tło **topografia** `kmq2B3Yes` (SVG z Figmy, białe warstwice; od 2026-12-11 **zanikanie wpisane w SVG**: kreska gradientem biel 100 % → 0 % na górnych 60 % wysokości pliku,
   plik `topography-fade-v2.svg`; osobna warstwa **fade** `UWbE5SxDM` usunięta),
   **view-switch-bar** `Fx0smUF13` (kopia paska IN SITU, absolute top 0 / boki 60; od 2026-12-11 zastąpiony nagłówkiem, **usunięty z canvasu**), **stage content (max 1520)** `RWqZaJV62` (od 2026-12-11: stack poziomy, 100 %, **maxWidth 1520**, gap 40, środek; topografia zostaje na całą szerokość) → **map side spacer** `STXQrL5vU` (1fr, 517 px, pusty; trzyma podział kolumn) + instancja
   **locations-map (tiles)** `lO2Mg03qu` (od 2026-12-11 **bezpośrednio w stage content: absolute, left 0, width 56 %** (tego dnia próby 60 % i 50 %), środek w pionie, aspectRatio 1.5435 →
   na 1200 px 627 × 406, na 1440 px 762 × 493, przy 1520 851 × 551 (prawa krawędź wchodzi ok. 47 / 62 / 71 px w kolumnę kafelków); wcześniej w map cell z left 0 / right −139). Prawa komórka `CdjjbISF3` pusta.
 - **tiles column** `hWdJcIKQC` (**grid, 1 kolumna, wiersze fit** od 2026-12-11, wcześniej stack pionowy): gap **517** (Desktop) / **595** (DL) = wysokość mapy przy 1200 / 1440 px (od 2026-12-10, wcześniej 240):
-  gdy górna krawędź kolejnego kafelka dotyka dołu mapy, dolna krawędź poprzedniego dotyka jej góry; padding dolny **220** (scena puszcza, gdy ostatni kafelek jest mniej więcej na środku ekranu).
+  gdy górna krawędź kolejnego kafelka dotyka dołu mapy, dolna krawędź poprzedniego dotyka jej góry; padding dolny **0** (od 2026-12-11, wcześniej 220; koniec wyznacza end spacer).
+  Kafelek 04 siedzi w **slocie** `PQgLntpIM` (80 % × **174,5 px** = pół kafelka, overflow visible, gridItem end, stack pionowy); sam kafelek ma w nim width 100 %.
   Kafelki (`<article>`, **80 % szerokości kolumny** × 349 (od 2026-12-11, bez maxWidth; wcześniej 100 % + maxWidth 560), **naprzemiennie**: 01 i 03 `gridItemHorizontalAlignment` start (lewa krawędź kolumny), 02 i 04 end (prawa); kafelek na 1200 px ok. 432 px (kolumna 540), na 1440 px ok. 528 (kolumna 660); próba z maxWidth 440 cofnięta 2026-12-11, Paper, ramka 1 px rgba(27,27,27,0.1), radius 0 (od 2026-12-11, wcześniej 16), cień 0 −6 20 rgba(0,0,0,0.06), padding 28, space-between):
-  Herd `OFWM_G5PP` · Słoneczny Stwór `Ok0CGBP_X` · Kłos `k6o6N8HPx` · Pełzacze `ULOW6nQPs`. W środku: grafika pracy (absolute przy prawym dolnym rogu, SVG z Figmy; od 2026-12-11 zmniejszona o 20 %: Herd `x_uguLWt4` 231 × 168, Słoneczny Stwór `PqEA1afKe` 104 × 168, Kłos `mmJEsOodl` 78 × 194, Pełzacze `D1D9sS1IO` 222 × 146; right/bottom bez zmian),
+  Herd `OFWM_G5PP` · Słoneczny Stwór `Ok0CGBP_X` · Kłos `k6o6N8HPx` · Pełzacze `ULOW6nQPs` (w slocie `PQgLntpIM`). W środku: grafika pracy (absolute przy prawym dolnym rogu, SVG z Figmy; od 2026-12-11 zmniejszona o 20 %: Herd `x_uguLWt4` 231 × 168, Słoneczny Stwór `PqEA1afKe` 104 × 168, Kłos `mmJEsOodl` 78 × 194, Pełzacze `D1D9sS1IO` 222 × 146; right/bottom bez zmian),
   top (gap 66): overline (Works List Tag, 60% Night: „01 / 04” + materiał) + heading (gap 16: tytuł presetem **Location Tile Title** `rBCcyAYb7`
   (Instrument Serif 46 / 115%, h3) + place: pinezka 10.8 × 14.4 (SVG z Figmy) + Location Place Link; linki Maps jak w starej sekcji, Warsaw bez linku)
   + przycisk **Tile button (pill)** `ek4jHcxpT` (Night, radius 99, padding 10/18, Meta biały + strzałka; hover = wariant gestu `kX9U8eTPE` z Ink;
