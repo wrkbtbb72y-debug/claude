@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: kafelki naprzemiennie lewo / prawo - ✅
+- Prośba Piotra. Kolumna `hWdJcIKQC` zamieniona ze stacka na grid 1-kolumnowy (wiersze fit, gap 517 / DL 595 bez zmian), bo stack
+  nie pozwala wyrównać pojedynczego dziecka. Kafelki width 100 % + maxWidth 560; 01 i 03 do lewej, 02 i 04 do prawej (`gridItemHorizontalAlignment`).
+- Na Desktop 1200 kolumna ma 520 px = szerokość kafelka, więc przesunięcia nie widać; na DL 1440 przesunięcie ok. 80 px.
+  Zmiana od razu w głównej wersji Framera.
+
 ### 2026-12-11 · /prace Locations v3: mapa przy lewej krawędzi kolumny, trochę mniejsza - ✅
 - Prośba Piotra. Instancja mapy `lO2Mg03qu`: left −139 → **0** (right −139 bez zmian, proporcje 1.54 zachowane).
   Mapa zaczyna się na x 60 (jak „IN SITU”), Desktop 798 × 517 → ok. 659 × 428 (−17 %), DL ok. 779 × 505.
