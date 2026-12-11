@@ -221,9 +221,10 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   w wariantach nieaktywnych pinezka ma opacity 0 i Y 45,5 % (6 pkt % wyżej). **Własne przejścia pinezek** (od 2026-12-11; reszta wariantu tween 0,6 s):
   pinezka swojego wariantu spada tween 0,8 s, ease [0.22, 1, 0.36, 1], opóźnienie 0,35 s; pozostałe znikają tween 0,3 s, ease-in [0.4, 0, 1, 1], bez opóźnienia (spada / unosi się przy zmianie). Bez zmiennej „Pin scale” (stała wielkość). Na instancji Scroll Variant (onScrollTarget, próg 0,
   replay) ze znacznikami w scroll body (absolute, szer. 1 px): herd `WS9TfZj4u` · slon `AMGbYGRLs` · klos `aniQKAZ0f` · pelz `rAsLIILm6`
-  [top, wys.]: **Desktop** [−800, 1808] · [1008, 866] · [1874, 866] · [2740, 1300]; **DL** [−800, 1847] · [1047, 944] · [1991, 944] · [2935, 1300].
-  Granica = chwila, gdy górna krawędź kolejnego kafelka dotyka dołu mapy (= poprzedni dotyka jej góry), przy założeniu ekranu ~800 px
-  (wzór: vh/2 − H/2 + (349 + gap)·(i+1), H = wysokość mapy = gap). Przy zmianie gapu/wysokości kafelka przeliczyć znaczniki.
+  [top, wys.] (od 2026-12-11): **Desktop** [−800, 1912] · [1112, 866] · [1978, 866] · [2844, 1300]; **DL** [−800, 1952] · [1152, 944] · [2096, 944] · [3040, 1300].
+  Granica = chwila, gdy górna krawędź kolejnego kafelka wjedzie **ok. 60 px na mapę od dołu**, przy założeniu ekranu ~800 px
+  (wzór: vh/2 − H/2 + 60 + (349 + gap)·(i+1), H = wysokość mapy: Desktop 428 przy 1200, DL 505 przy 1440; gap 517 / 595).
+  Przy zmianie gapu, wysokości kafelka albo mapy przeliczyć znaczniki. (Do 2026-12-11: granica przy dole mapy, H = 517 / 595.)
   Mapa rośnie z szerokością ekranu (Desktop 517 → 595 px przy 1439, DL 595 przy 1440 i więcej na szerszych), gap jest stały w px.
 
 **Sekcja Locations - STAN v2 (od 2026-12-10 widoczna tylko na Tablet/Phone; 2026-12-04, wersja 2: panele wjeżdżające na siebie; wszystko niżej jest historyczne):**

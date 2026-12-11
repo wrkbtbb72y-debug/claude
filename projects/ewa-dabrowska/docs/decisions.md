@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: mapa zmienia się, gdy kafelek wjedzie ok. 60 px na mapę - ✅
+- Prośba Piotra. Znaczniki scrolla przeliczone wzorem vh/2 − H/2 + 60 + (349 + gap)·k (vh ~800, H = nowa wysokość mapy 428 / 505 po zmniejszeniu mapy).
+  Desktop: slon 1112, klos 1978, pelz 2844 (herd −800 … 1112); DL: 1152, 2096, 3040. Wcześniej znaczniki liczone dla starej mapy 517 / 595,
+  więc po zmniejszeniu mapy zmiana szła ok. 45 px przed jej dolną krawędzią. Dokładne przy ekranie ~800 px wysokości, tylko do oceny w Preview.
+
 ### 2026-12-11 · /prace Locations v3: zanikanie topografii w samym SVG, warstwa fade usunięta - ✅
 - Prośba Piotra: usunąć `background: fade towards bottom` `UWbE5SxDM`, efekt dać samej topografii `kmq2B3Yes`.
 - Framer nie ma maski gradientowej dla warstwy, więc zanikanie wpisane w plik: kreska warstwic = linearGradient biel 1 → 0 na górnych 60 % pliku
