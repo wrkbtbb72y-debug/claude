@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-11 · /prace Locations v3: rycina zmienia się, gdy dół kafelka dojdzie do góry mapy - ✅
+- Piotr: obrazek mapy ma zmieniać się na następny, gdy kafelek dolną krawędzią dojedzie do górnej krawędzi mapy (wcześniej: gdy kolejny kafelek wjechał 60 px na mapę).
+- W tym samym momencie znika pinezka poprzedniej pracy (stan „pin off” z tą samą ryciną usunięty). Znaczniki: 11 → 8. Zmiana od razu w głównej wersji Framera.
+
 ### 2026-12-11 · /prace Locations v3: pinezka spada, gdy kafelek jest na środku mapy, znika, gdy kafelek opuszcza mapę - ✅
 - Piotr: pinezka ma spadać, gdy kafelek jest wyśrodkowany z mapą; dla kafelków 1-3 ma znikać, gdy dolna krawędź kafelka dojdzie do górnej krawędzi mapy.
 - Rozwiązanie: 4 nowe warianty komponentu „bez pinezki” + 11 znaczników scrolla (rycina bez pinezki → pinezka → bez pinezki → następna rycina).
