@@ -2501,6 +2501,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
     KOMPONENTY robocze. Nie przeglądane: strony archiwalne/robocze (16.07 Mockups, Main Landing, Pinezki, testy 2,
     Lista Instytucji, buttony akcji, linki i tertiary, E-MAIL TEMPLATES, NOTATKI).
 
+- **2026-12-11 - „Pole formularza” (kopia robocza): „Przypadki użycia” jako siatka kart w 3 rzędach** (3 kolumny po 568 px,
+  „Szerokość pola” na 2 kolumny, bez nagłówka kolumn), a **„Komponent główny” niższy** (zestaw 588 → 532: mniejsze odstępy
+  między rzędami wariantów). Więcej niż 4 warianty po 384 px w rzędzie się nie zmieści - dalsze obniżenie wymagałoby węższych
+  wariantów (zmiana komponentu, wpływa na instancje). Szczegóły i ID w `docs/przeniesienia.md`.
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
