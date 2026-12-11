@@ -156,7 +156,7 @@ pozycja dostaje `[x]`.
       `11261:14662` we wzorniku `11243:47824` (przed „Stany”), instancje zestawu oryginału `10365:1726`.
 
 
-- [ ] 2026-12-11 - **Nowy przycisk „Usuń z jednostki”** (prośba użytkownika): zestaw komponentów „Przycisk Usuń z jednostki”
+- [x] 2026-12-11 - **Nowy przycisk „Usuń z jednostki”** (prośba użytkownika): zestaw komponentów „Przycisk Usuń z jednostki”
       `12132:1444`, właściwości **Typ** = Z tekstem / Sama ikona, **Stan** = Domyślny / Hover, właściwość tekstowa „Etykieta”.
       Z tekstem: 44 px, ikona lucide/user-minus 20 px po lewej, padding 12 / 4 / 16, tekst Button #9A1C31, szerokość Hug.
       Sama ikona: 36 × 36, ikona 18 px (jak „Wyproś z jednostki”). Ramka 1 px #9A1C31 80 %, białe tło, hover tło #9A1C31 6 %.
@@ -188,7 +188,7 @@ pozycja dostaje `[x]`.
       „Jednostka – Ministerstwo Cyfryzacji – hover” `12141:2765` (24 px pod kartą `12133:19936`), przycisk `12141:2766`.
       Oryginał: do ustalenia razem z makietą Użytkownicy; docelowo jako wariant komponentu na „Buttons”.
 
-- [ ] 2026-12-11 - **„Przycisk Usuń z jednostki” `12132:1444`: nowa właściwość Styl i 5 stanów** (prośba użytkownika). Właściwości:
+- [x] 2026-12-11 - **„Przycisk Usuń z jednostki” `12132:1444`: nowa właściwość Styl i 5 stanów** (prośba użytkownika). Właściwości:
       Typ (Z tekstem / Sama ikona), **Styl (Ramka / Tło)**, **Stan (Domyślny / Hover / Focus / Wciśnięty / Nieaktywny** - jak tabela
       stanów przycisków ikonowych: Regular / Hover / Focus / Down / Disabled). 15 wariantów w siatce: wiersze Z tekstem-Ramka,
       Z tekstem-Tło, Sama ikona-Ramka; kolumny stany. Styl=Tło = wersja użytkownika z makiety Użytkownicy (40 px, bez ramki, ikona
@@ -199,3 +199,10 @@ pozycja dostaje `[x]`.
       2026-12-11 (później): **usunięty rząd Typ=Z tekstem, Styl=Ramka** (prośba użytkownika) - zestaw ma 10 wariantów: Z tekstem-Tło
       i Sama ikona-Ramka × 5 stanów. Luźna instancja dawnego wariantu Ramka/Hover na stronie „zarz userami” (`12133:19923`)
       straciła komponent główny (wygląd bez zmian). Opis wiersza w tabeli (drugi tekst w „Opis”) usunął użytkownik - nie odtwarzano.
+
+      **Przeniesione 2026-12-11 (Claude, na prośbę użytkownika):** zestaw zbudowany w oryginale od nowa (10 wariantów, jak w kopii)
+      jako „Przycisk Usuń z jednostki” `11589:1450` na stronie „Buttons” > „Specyfikacja Przycisków” > „Przyciski – specyfikacja” >
+      „Wiersz – Linki, nawigacja i stany” > „Grupa – Stany” `11579:63808` (nagłówek grupy: „Buttony w tabelach - same ikony + tekst”),
+      **w miejscu usuniętej ramki „Karty” `11579:63811`** (sekcja „Disabled”: Edytuj, Dodaj obiekt, A+, kontrast z kryciem 50 % -
+      usunięta na polecenie użytkownika). Ikony: user-x = instancja z biblioteki Lucide, user-minus = kopia ramki z „Button – Usuń
+      członka” (w oryginale nie ma komponentu user-minus). Nie w tabeli „Nowe przyciski”.
