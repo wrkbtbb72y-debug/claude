@@ -49,6 +49,13 @@ pozycja dostaje `[x]`.
 - [ ] 2026-12-01 - **Makiety Home: tekst „Dostęp do ponad 19 milionów obiektów…” (bez stylu) grubość 300 → 350**
       (jak Body 1). Teksty `7652:1608` / `1613` / `1618` / `1623`. Przenosi się z całą ramką `10388:87095`.
 
+- [ ] 2026-12-11 - **„Pole formularza”, wariant „Typ=Hasło, Stan=Błąd”: ikona błędu (lucide/circle-alert) przeniesiona
+      na prawo od ikony oka** (decyzja użytkownika: wykrzyknik przy prawej krawędzi, oko zostaje po lewej od niego).
+      Kopia: strona „alerty, pole formularza” (`12098:1408`), zestaw „Pole formularza” `12100:3684`, ramka „Pole” `12100:3823`
+      (kolejność: Wartość, eye-off, circle-alert). Oryginał: strona „alerty, pole formularza” (`11257:68971`), ramka
+      „Pole formularza” `11243:47824` > „Komponent” - w tym samym wariancie przesunąć ikonę błędu za oko (zmiana kolejności
+      warstw). Instancja w makiecie „Kontekst komunikatów - Rejestracja” zmienia się sama.
+
 ## Przeniesione
 
 - [x] 2026-12-07 - **Rejestracja krok 1 „Formularz rejestracyjny”: Desktop Small, Tablet i Mobile** (kopie makiety
