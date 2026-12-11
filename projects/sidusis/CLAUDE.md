@@ -280,6 +280,11 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   „Przekaż dane”. Karta wysokość Hug (tablet 326 - karta „Obowiązek sprawozdawczy” obok rośnie razem z nią, mobile 300);
   stopki i tła przesunięte/wydłużone (tablet +132, mobile +106). Drugi „Na skróty” (Planowane inwestycje) bez zmian, jak na desktopie.
 
+- 2026-12-11 - „KRONIKA (Copy)”: karty „Obowiązek sprawozdawczy” na tablecie (`12104:1434`, `12104:1493`) i mobile (`12104:1588`, `12104:1647`)
+  ujednolicone z desktopem (`12104:1784`, `12104:1868`): tło `#FDF0F0` + pasek 6 px `#C4161C` („Nie”) / `#EEF7EE` + `#027D06` („Tak”),
+  „Do końca okresu” jako plakietka (kopia z desktopu, także treść: „Upływa dzisiaj” czerwona, „10 dni” `#DCECFB`), wiersz wyrównany do środka.
+  Daty okresu pod etykietą zostają (inaczej się nie mieszczą).
+
 ## Do zrobienia
 
 - Dashboard Ministerstwa Cyfryzacji - desktop, tablet i mobile gotowe („DL” `9509:238`), otwarte pytania w `dashboard-mc.md`.
