@@ -2467,7 +2467,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - **2026-12-11 - pola formularza: ikona błędu (wykrzyknik) zawsze przy prawej krawędzi, za istniejącą ikoną** (np. za
   okiem w polu hasła; decyzja użytkownika po przejrzeniu MUI i shadcn - żaden system nie ma gotowego wzoru, Material na
   Androidzie chowa oko w czasie błędu). Kopia: wariant „Typ=Hasło, Stan=Błąd” (ramka „Pole” `12100:3823`) - wpis
-  w `docs/przeniesienia.md`. Wariant „Typ=Hasło, Stan=Poprawne” (ikona check przed okiem) bez zmian.
+  w `docs/przeniesienia.md`. To samo dla ikony stanu „Poprawne” (zielony check za okiem, ramka `12100:3837`) - zasada: ikona stanu zawsze przy
+  prawej krawędzi.
 
 - **2026-12-11 - gwiazdka „wymagane” w przykładach „Pole formularza” tylko przy stanie Błąd** (decyzja użytkownika,
   wariant A: dotyczy strony z przykładami, nie makiet - w makietach wymagane pola mają gwiazdkę jak dotąd). Skutek

@@ -55,6 +55,8 @@ pozycja dostaje `[x]`.
       (kolejność: Wartość, eye-off, circle-alert). Oryginał: strona „alerty, pole formularza” (`11257:68971`), ramka
       „Pole formularza” `11243:47824` > „Komponent” - w tym samym wariancie przesunąć ikonę błędu za oko (zmiana kolejności
       warstw). Instancja w makiecie „Kontekst komunikatów - Rejestracja” zmienia się sama.
+      **Tak samo wariant „Typ=Hasło, Stan=Poprawne”** (2026-12-11, decyzja użytkownika): zielona ikona lucide/check za okiem
+      (ramka „Pole” `12100:3837`, kolejność: Wartość, eye-off, check).
 
 - [ ] 2026-12-11 - **„Pole formularza”: gwiazdka „wymagane” w przykładach tylko przy czerwonych polach (stan Błąd)**
       (decyzja użytkownika, wariant A - makiety bez zmian). Kopia: strona „alerty, pole formularza” (`12098:1408`):
