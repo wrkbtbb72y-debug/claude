@@ -12,6 +12,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Poprawka (Piotr: pojawia się za szybko i wygląda, jakby była w koronach drzew, a nie na ziemi): droga wraca dopiero ok. 700 px dalej (x ok. 2110-2290,
   w dorysowanej części) i jest rysowana tylko w prześwitach między koronami - korony ją zasłaniają, nie leży na nich. Przesieki wycinane w koronach odrzucone
   (nie łączyły się z obrysami koron).
+- Poprawka (Piotr: dalej wygląda, jakby szła na wysokości koron, i ma pojawiać się trochę wcześniej): poprzedni odcinek leżał w ukośnym pasie szrafu
+  (promień światła na koronach). Teraz droga wraca w prawdziwym prześwicie do ziemi, otoczonym obrysami koron z góry i z dołu, niżej w kadrze
+  (x ok. 1730-1880 zamiast 2110-2290), z cieniem pod koronami nad nią.
 
 ### 2026-12-12 · /prace Locations v3: Słoneczny Stwór - prawa strona bez lustra - ✅
 - Piotr: w drugim zdjęciu nie robić lustrzanego odbicia prawej części, tylko naturalną kontynuację (lustro dawało „motyla” z dalszego brzegu i lasu).
