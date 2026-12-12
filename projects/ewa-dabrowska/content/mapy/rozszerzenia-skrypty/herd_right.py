@@ -60,15 +60,33 @@ patches = np.concatenate([B1, B2]); depth = np.concatenate([D1, D2]); srcpos = n
 small = patches.reshape(-1, P // 2, 2, P // 2, 2).mean((2, 4))
 print("bank", len(B1), len(B2))
 
-# ---- quilt the village over the whole rectangle (composited below the crown edge later)
-X0, X1, Y0, Y1 = 1975, W, 670, 1300
-out = cv.copy()
-known = np.ones((H, W), bool); known[Y0:Y1, X0:X1] = False
+# ---- the crown line (Piotr's red line, 2026-12-12): village above, crowns below
+LX = [1500, 1581, 1678, 1734, 1761, 1812, 1859, 1909, 1937, 1960, 2016, 2058, 2132, 2206, 2261, 2317, 2391, 2446, 2591, 2640]
+LY = [940, 938, 944, 932, 914, 916, 960, 987, 1001, 1030, 1045, 1059, 1135, 1179, 1202, 1228, 1326, 1344, 1353, 1353]
+_lx = np.arange(W + 100, dtype=np.float32)
+_ly = gaussian_filter(np.interp(_lx, LX, LY), 12)
+line = lambda x: np.interp(x, _lx, _ly)
+LX0 = 1840                                                     # left of this the original stays as it is
+
+# ---- quilt the village: everything right of the original, and the original's crowns that stick up above the line
+X0, X1, Y0, Y1 = 1975, W, 670, 1420
+yyc, xxc = np.mgrid[0:H, 0:W]
+crd = binary_dilation(crown_of(cv), iterations=5)
+known = np.ones((H, W), bool)
+known[Y0:Y1, X0:X1] = False
 known[Y0:Y1, X0:X0 + OV] = True
+above_l = yyc < line(xxc) + 25
+repl0 = crd & above_l & (xxc >= LX0) & (xxc < X0 + OV) & (yyc > 800)   # original crowns above the line
+known &= ~repl0
+out = cv.copy()
 used = []; LOG = []
 STEP = P - OV
-for py in range(Y0 - OV, Y1 - OV, STEP):
-    for px in range(X0, X1 - OV, STEP):
+for py in range(Y0 - OV - 160, Y1 - OV, STEP):
+    for px in list(range(LX0 - 30, X0, STEP)) + list(range(X0, X1 - OV, STEP)):
+        if px < X0 and not (~known[py:py + P, px:px + P]).any():
+            continue
+        if px >= X0 and py < Y0 - OV:
+            continue
         h_ = min(P, H - py); w_ = min(P, W - px)
         T = out[py:py + h_, px:px + w_]; K = known[py:py + h_, px:px + w_]
         hh, ww = h_ // 2, w_ // 2
@@ -83,62 +101,55 @@ for py in range(Y0 - OV, Y1 - OV, STEP):
         k = rng.choice(np.argsort(cost)[:3])
         used.append(tuple(srcpos[k])); LOG.append((px, py, k, float(depth[k]), float(cost[k])))
         B = patches[k][:h_, :w_]
-        take = np.ones((h_, w_), bool)
-        if K[:, :OV].all(): take[:, :OV] &= seam_cut(T[:, :OV], B[:, :OV])
-        if K[:OV, :].all(): take[:OV, :] &= seam_cut(T[:OV, :], B[:OV, :], axis=0)
-        take |= ~K
+        if px < X0:                                             # irregular hole in the original: fill the hole only
+            take = ~K & (np.arange(w_)[None, :] < X0 - px)
+        elif K[OV:, OV:].any():
+            take = ~K
+        else:
+            take = np.ones((h_, w_), bool)
+            if K[:, :OV].all(): take[:, :OV] &= seam_cut(T[:, :OV], B[:, :OV])
+            if K[:OV, :].all(): take[:OV, :] &= seam_cut(T[:OV, :], B[:OV, :], axis=0)
+            take |= ~K
         out[py:py + h_, px:px + w_] = np.where(take, B, T)
-        known[py:py + h_, px:px + w_] = True
+        known[py:py + h_, px:px + w_] |= take
+holefill = gaussian_filter(repl0.astype(np.float32), 1.5)      # soften the hole edges in the original
+out = np.where(xxc < X0 + OV, cv * (1 - holefill) + out * holefill, out)
 
-# ---- crown edge: crowns (old content) below a lumpy line that drops to the right, village above
+# ---- crown edge along the line: lumpy crowns rising a bit above it, dashed outline, clean crown fill just under the edge
 SS = 2
-ry0, ry1, rx0 = 840, 1320, 1930
+ry0, ry1, rx0 = 820, 1440, LX0 - 20
 yy, xx = np.mgrid[ry0 * SS:ry1 * SS, rx0 * SS:W * SS].astype(np.float32) / SS
-ybf = lambda x: np.interp(x, [1990, 2060, 2180, 2330, 2600], [905, 990, 1110, 1170, 1200])
-crowns = yy > ybf(xx) + 40
-cx = 1985.0
+crowns = yy > line(xx) + 30
+cx = float(rx0)
 while cx < W + 40:
-    r = rng.uniform(30, 58); k = rng.uniform(0.15, 0.55)
-    crowns |= (xx - cx) ** 2 + (yy - (ybf(cx) + r * k)) ** 2 < r * r
-    cx += r * rng.uniform(0.9, 1.4)
-crowns |= xx < 1995
+    r = rng.uniform(28, 56); k = rng.uniform(0.35, 0.75)
+    crowns |= (xx - cx) ** 2 + (yy - (line(cx) + r * k)) ** 2 < r * r
+    cx += r * rng.uniform(0.9, 1.35)
+lw = np.clip((xx - LX0) / 20, 0, 1)                            # fade the new edge in from the original at the left
 edge = crowns & ~binary_erosion(crowns, iterations=int(1.8 * SS), border_value=1)
 dash = edge & ((np.floor((xx * 0.8 + yy * 0.6) / 4.5) % 3) != 0)
 down = lambda a: np.array(Image.fromarray(a.astype(np.float32)).resize((W - rx0, ry1 - ry0), Image.BOX))
-m_v = 1 - down(crowns)                                         # village weight
-m_d = down(dash & (xx > 1997))
-reg = cv.copy()
-reg[:ry0, rx0:] = out[:ry0, rx0:]
-reg[ry0:ry1, rx0:] = out[ry0:ry1, rx0:] * m_v + cv[ry0:ry1, rx0:] * (1 - m_v)
-reg[ry0:ry1, rx0:] = reg[ry0:ry1, rx0:] * (1 - m_d) + 126 * m_d
-# crowns just under the new edge: clean light fill where the old content was village / road (the copy had village higher up)
-under = crowns & ~binary_erosion(crowns, iterations=int(14 * SS), border_value=1) & ~edge & (xx > 1997)
-old = cv[ry0:ry1, rx0:]
-oldd = np.array(Image.fromarray(old).resize(((W - rx0) * SS, (ry1 - ry0) * SS), Image.BILINEAR))
-fix = down(under & (oldd < 215))
-fill = gaussian_filter(reg[ry0:ry1, rx0:], 0)
-reg[ry0:ry1, rx0:] = reg[ry0:ry1, rx0:] * (1 - fix) + 245 * fix
-# left transition (x ~1965-2150): the old copy had a blurred seam and a piece of the copied road under the crowns ->
-# one crown in front, drawn over the seam (lumpy outline in the drawing's dashed style, soft shading)
-blob = np.zeros_like(crowns)
-for (bx, by, br) in [(2034, 992, 74), (2094, 1056, 56), (1998, 1062, 50)]:
-    blob |= (xx - bx) ** 2 + (yy - by) ** 2 < br * br
-bedge = blob & ~binary_erosion(blob, iterations=int(1.8 * SS), border_value=1)
-bdash = bedge & ((np.floor((xx * 0.8 + yy * 0.6) / 4.5) % 3) != 0)
-bw = blob.astype(np.float32)
-bfill = 249 - 18 * np.clip(((2050 - xx) * 0.6 + (yy - 940)) / 200, 0, 1) ** 1.5
-ray = np.clip(1 - np.abs((yy - 1000) + 0.6 * (xx - 2000) - 40) / 48, 0, 1) ** 0.5     # light-ray band with vertical hatch, like the crowns nearby
-bfill = bfill - 16 * ray * ((np.floor(xx * 1.0) % 4.2) < 1.4)
-bwd = down(bw); bfd = down(bw * bfill) / np.maximum(bwd, 1e-3)
-reg[ry0:ry1, rx0:] = reg[ry0:ry1, rx0:] * (1 - bwd) + bfd * bwd
-m_d2 = down(bdash)
-reg[ry0:ry1, rx0:] = reg[ry0:ry1, rx0:] * (1 - m_d2) + 134 * m_d2
-m_d3 = down(dash & (xx > 1997) & ~blob)
-reg[ry0:ry1, rx0:] = reg[ry0:ry1, rx0:] * (1 - m_d3) + 126 * m_d3
+m_v = (1 - down(crowns)) * down(lw)                            # village weight
+reg = out.copy()
+base = cv[ry0:ry1, rx0:]
+reg[ry0:ry1, rx0:] = out[ry0:ry1, rx0:] * m_v + base * (1 - m_v)
+# under the new edge the old content may be village, ground hatch or the blurred seam: crown fill there (darker toward the bottom-left)
+under = crowns & ~binary_erosion(crowns, iterations=int(22 * SS), border_value=1) & ~edge
+dist_in = np.clip((yy - line(xx)) / 60, 0, 1)
+cfill = 249 - 10 * dist_in
+oldd = np.array(Image.fromarray(base).resize(((W - rx0) * SS, (ry1 - ry0) * SS), Image.BILINEAR))
+need = under & (gaussian_filter(oldd, 3 * SS) < 232)
+need = binary_dilation(need, iterations=3 * SS) & under
+fw = gaussian_filter(need.astype(np.float32), 2 * SS) * under * lw
+fwd = down(fw); ffd = down(fw * cfill) / np.maximum(fwd, 1e-3)
+reg[ry0:ry1, rx0:] = reg[ry0:ry1, rx0:] * (1 - fwd) + ffd * fwd
+m_d = down(dash * lw)
+reg[ry0:ry1, rx0:] = reg[ry0:ry1, rx0:] * (1 - m_d) + 128 * m_d
 out = reg
+np.save(f"{HERE}/herd/line_y.npy", _ly)
 
 g8 = np.clip(out, 0, 255).astype(np.uint8)
 Image.fromarray(np.dstack([g8, g8, g8, prev[..., 3]]), "RGBA").save(f"{HERE}/out/location-herd-v3-map-extended-right.webp", quality=92, method=6)
 Image.fromarray(g8).crop((1800, 500, 2600, 1400)).save(f"{HERE}/herd/z_right_noalpha.png")
-Image.fromarray(g8).crop((1880, 800, 2200, 1120)).resize((800, 800), Image.LANCZOS).save(f"{HERE}/herd/z_rleft.png")
+Image.fromarray(g8).crop((1460, 580, 2590, 1530)).save(f"{HERE}/herd/z_rline.png")
 import json; json.dump([(a,b,int(c),d,e) for a,b,c,d,e in LOG], open(f"{HERE}/herd/qlog.json","w")); np.save(f"{HERE}/herd/qsrc.npy", srcpos); print("ok", len(B1))

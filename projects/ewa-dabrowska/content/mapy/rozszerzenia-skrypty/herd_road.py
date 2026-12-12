@@ -96,7 +96,8 @@ FX0, FX1 = 1850, 2600
 HH, WW = cv.shape
 t = np.clip((np.arange(WW) - FX0) / (FX1 - FX0), 0, 1)
 t = (t * t * (3 - 2 * t))[None, :]                             # smoothstep
-t = t * np.clip((1350 - np.arange(HH)) / 100, 0, 1)[:, None]  # village and upper crowns only (road segment below stays)
+_ly = np.load(f"{HERE}/herd/line_y.npy")[:WW]                 # crown line from herd_right.py
+t = t * np.clip((_ly[None, :] + 70 - np.arange(HH)[:, None]) / 110, 0, 1)   # village and the crowns at its edge (road segment stays)
 c3 = grey_closing(cv, size=(3, 3)); c5 = grey_closing(cv, size=(5, 5))
 simp = np.where(t < 0.5, cv + (c3 - cv) * (t / 0.5), c3 + (c5 - c3) * ((t - 0.5) / 0.5))
 simp = cv + (simp - cv) * np.clip(t * 4, 0, 1)

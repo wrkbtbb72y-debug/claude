@@ -25,6 +25,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   (powtarzał skrzyżowanie dróg). Teraz zabudowa z fragmentów oryginału bez dróg, sięga niżej (linia koron opada w prawo), korony dopiero pod nią.
 - Piotr: delikatnie i stopniowo rozjaśnić ciemniejsze elementy im bardziej w prawo, przez zmniejszenie detali rysunku (fragment zabudowy
   po prawej). Zrobione: od x ok. 1850 coraz mniej cienkich kresek i jaśniejsze ciemne plamy, najmocniej przy prawej krawędzi.
+- Piotr narysował granicę białych drzew (czerwona linia) i prosił, żeby drzewa naturalnie się na niej kończyły. Zrobione: zabudowa do tej linii,
+  korony pod nią z nierównym obrysem (płaty wystają lekko nad linię), korony oryginału wystające ponad linię zastąpione zabudową;
+  okrągła dorysowana korona na styku usunięta (linia przez nią przechodziła).
 
 ### 2026-12-12 · /prace Locations v3: Słoneczny Stwór - prawa strona bez lustra - ✅
 - Piotr: w drugim zdjęciu nie robić lustrzanego odbicia prawej części, tylko naturalną kontynuację (lustro dawało „motyla” z dalszego brzegu i lasu).
