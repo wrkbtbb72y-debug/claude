@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-12 · ED Official: tablica typografii na design page „Fonty” - ✅
+- Prośba Piotra: mały design system fontów stosowanych w projekcie. Ramka `I5wfzkoxQ` na design page Fonty `hGGeRWpBi` (szczegóły w design-system.md).
+- Próbki używają samych presetów, więc tablica nie rozjedzie się z presetami; opisy (rozmiary, miejsca użycia) są tekstem - do odświeżenia po zmianach.
+
 ### 2026-12-12 · ED Official: 2 presety bez nazwy zdjęte z listy Assets - ✅
 - Prośba Piotra: usunąć presety bez nazwy `DRIPPfta_` (92 px) i `Cw3wzWJqd` (56 px), nieużywane.
 - To osierocone breakpointy presetu `IEICTtYkw`, którego już nie ma. Framer nie pozwala usunąć breakpointu osobno (tylko przez preset główny),
