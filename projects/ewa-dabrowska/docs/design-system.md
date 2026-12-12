@@ -45,9 +45,9 @@ Komponenty przeniesione z robocze: work-image-reveal `mgqTauKA6`, bar-line (swit
 Footer CAPI `ru57XDykO`, Footer CAPI Active `fZSr3Wt51` i w 7 tekstach z fontem ustawionym ręcznie (wagi 300 → 400). Official nie używa już fontów Trial.
 
 **ED Official - tablica typografii (2026-12-12):** design page **Fonty** `hGGeRWpBi`, ramka „Typografia - ED Official” `I5wfzkoxQ`:
-2 kroje (Instrument Serif, Instrument Sans; ABC Arizona i ABC Diatype zastąpione 12.12) i 12 presetów z parametrami, miejscem użycia i próbką na żywym presecie.
+2 kroje (Instrument Serif, Instrument Sans; ABC Arizona i ABC Diatype zastąpione 12.12) i 12 presetów z parametrami, miejscem użycia i próbką. **Tablica nie używa stylów tekstowych** (prośba Piotra, 2026-12-12) - wszystkie teksty mają wartości wpisane ręcznie (próbki: wartości presetu w rozmiarze Desktop).
 Stan 12.12: Intro Statement nieużywany; font bez presetu (Instrument Sans, dawniej ABC Diatype) w practice-num-01..04 (Home), Footer Bar „Reach out”, Intro Subtext label,
-work-image-reveal Title. Przy zmianie presetów zaktualizuj opisy na tablicy (próbki zmieniają się same).
+work-image-reveal Title. Przy zmianie presetów popraw na tablicy i opisy, i próbki (nie zmieniają się same).
 
 ## Kolory
 
