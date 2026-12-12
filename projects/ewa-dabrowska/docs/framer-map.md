@@ -216,7 +216,7 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   Herd `OFWM_G5PP` · Słoneczny Stwór `Ok0CGBP_X` · Kłos `k6o6N8HPx` · Pełzacze `ULOW6nQPs` (w slocie `PQgLntpIM`). W środku: grafika pracy (absolute przy prawym dolnym rogu, SVG z Figmy; od 2026-12-11 zmniejszona o 20 %: Herd `x_uguLWt4` 231 × 168, Słoneczny Stwór `PqEA1afKe` 104 × 168, Kłos `mmJEsOodl` 78 × 194, Pełzacze `D1D9sS1IO` 222 × 146; right/bottom bez zmian),
   **top** (od 2026-12-11: **1fr wysokości kafelka, space-between**, a w środku też przycisk; wcześniej gap 66, przycisk osobno pod top) =
   overline (**wys. 41 px** od 2026-12-11; Works List Tag, 60% Night: „01 / 04” + materiał) + heading (gap 16: tytuł presetem **Location Tile Title** `rBCcyAYb7`
-  (Instrument Serif 46 / 115%, h3) + place: pinezka 10.8 × 14.4 (SVG z Figmy) + Location Place Link; linki Maps jak w starej sekcji, Warsaw bez linku)
+  (Instrument Serif 46 / 115%, h3) + place: pinezka 10.8 × 14.4 (ramka `pin` z wypełnieniem SVG; od 2026-12-12 kształt i kolor **#4F190C** jak pinezka na mapie, wcześniej czarna z Figmy; Herd `fbQDpOA7f` · Słoneczny `m5v3OMl8d` · Kłos `WTA3mzOD8` · Pełzacze `paGOAiWpF`) + Location Place Link; linki Maps jak w starej sekcji, Warsaw bez linku)
   + przycisk (w top, ostatni) **Tile button (pill)** `ek4jHcxpT` (zmienne Label / Link; link „See the work” → `/prace/:slug` jak w starej sekcji).
   Warianty (od 2026-12-12): **Default** `xXBcw0vsv` (pigułka Night, radius 99, padding 10/18, Meta biały + strzałka; hover `kX9U8eTPE` z Ink; nadal na /prace),
   **Outline** `H02rBKbms` (radius 0, ramka 1 px Night, bez tła, padding 10/16, gap 6, Meta Night, strzałka Night; hover `cOxqvN28w`: tło Night, napis i strzałka białe)
