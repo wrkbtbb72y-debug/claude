@@ -234,6 +234,8 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   **Kłos od 2026-12-11 (v2, `klos_ext.py`):** prawa strona bez kopii rzeki i mierzei - pasy tła i las z kol. 1690-1989 (dobór źródła i przesunięcia,
   styki zszyte LaMa), prawy brzeg przedłużony jako ląd (quilting lasu z lewego brzegu), brzeg kontynuuje linię oryginalnego brzegu (od ok. x 1955, y 1020)
   w stronę kamery (w dół, lekko w prawo - rzeka się nie poszerza; czubek brzegu przy krawędzi oryginału zastąpiony lądem), z lewej woda z liniami przedłużonymi z oryginału; usunięta kopia czubka brzegu na wodzie w dolnym pasie.
+  Pasy tła u góry (od 2026-12-12, `klos_bands2.py`, po `klos_ext.py`): y 384-715, paski 70-150 px z losowych miejsc kol. 1600-1990 (bez
+  powtórek obok siebie), szwy zszyte LaMa; rzędy kęp w polach (y 600-715) przerzedzone od x 2080, mocniej w prawo.
   Brzegi w dorysowanej części nieregularne (bez cypelków). Dół (od 2026-12-11) bez kopii pasa: łąka, las, lewy brzeg ze skarpą, woda i droga przedłużone naturalnie. Lewa część jak wcześniej. Plik we Framerze: `uF0qJCadtRlkAapuJAO4CYuRVE.webp`.
   **Herd od 2026-12-12 (`herd_road.py`):** biała droga, która w oryginale chowa się za drzewami (ok. x 1430, y 1030 przy skali 2000), pojawia się znowu
   na przedłużeniu własnej linii (przez x 1400 / y 1022, nachylenie 0,16) od x ok. 1825 do 2090 (canvas 2600 × 1944; od 2026-12-12 o ok. 20 % dłuższa - 48 px zwykłej drogi powtórzone za x 1900): wychodzi spod korony drzewa
@@ -261,7 +263,7 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   brzegu lekko się podgina). Plik we Framerze: `VWkI0f1aV2VMwkyOFHUWPly7nZM.webp` (od 2026-12-11: wygładzony styk w prawym górnym rogu,
   nieregularna dolna kępa drzew + kilka luźnych drzewek, korony przenikają się z oryginałem w 22 px nad krawędzią).
     Pliki we Framerze od 2026-12-12 (zanik 0,6): Herd `gcDoKSQ1wItUZsktpXpBMEXJuUA.webp` · Słoneczny `xE418wsb7UJoOJ8FlOnwyU0gQJA.webp` ·
-  Kłos `NpOLUa2RucMPt3swvNSub23G8.webp` · Pełzacze `XwWEPMRAnPZ3LulJQM6dajYZaj8.webp` (wszystkie 8 wariantów; starsze nazwy plików niżej nieaktualne).
+  Kłos `Vh9XOFY6Wdxts5EGTQCtCw1Ya4.webp` (pasy tła od nowa, `klos_bands2.py`) · Pełzacze `XwWEPMRAnPZ3LulJQM6dajYZaj8.webp` (wszystkie 8 wariantów; starsze nazwy plików niżej nieaktualne).
   **Pinezki** po rozszerzeniu: centerAnchorX **38,46 %** (= 50 % / 1,3), Y przeliczone (y + 25) / 1,5: miejsce 51,5 → **51 %**, start spadania 45,5 → **47 %**,
   cel znikania 48,5 → **49 %** (wartości „51,5 / 45,5 / 48,5” niżej = względem dawnego kadru). **Pinezki** (od 2026-12-10, pozycje 1:1 ze starej
   `locations-map` `zr0N96A40`): w każdej warstwie ramka 25 × 34 (centerAnchor w %, transformOrigin 50%/100%) + SVG #4F190C - Herd `Sov9wX1QJ` ·
