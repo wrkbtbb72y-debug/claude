@@ -47,8 +47,9 @@ Footer CAPI `ru57XDykO`, Footer CAPI Active `fZSr3Wt51` i w 7 tekstach z fontem 
 **ED Official - Heading 4 `tLQzcbNsH` (dawniej Body 3, nazwę zmienił Piotr) od 2026-12-12 ma tag h4** (było p; wariant `t9x28WBXu` też).
 Instrument Serif 18 / P 16. Używany w podtytule hero Home „on Humans, Animals and the Earth” `eBvZBRowr` (warstwa ma h4 na D/T/P).
 
-**ED Official - preset Button `hlV5_YYPM` (2026-12-12, prośba Piotra: osobny styl na przyciski):** Instrument Sans 400, 14 px, interlinia 145 %, odstęp 0, biel, tag p,
+**ED Official - preset Button `hlV5_YYPM` (2026-12-12, prośba Piotra: osobny styl na przyciski):** Instrument Sans 400, 15 px (od 12.12, było 14), interlinia 145 %, odstęp 0, biel, tag p,
 bez wersji na breakpointy. Używany w „View selected works” (`BgKX6rKnI`, komponent Intro Subtext `vTPnZsDE8`, oba warianty) i „Read more” w About na Home (`dFlKp6nsT`, D/T/P; wcześniej Caption). Tekst bez ręcznych nadpisań fontu - wygląd zależy tylko od presetu.
+Podkreślenie „Read more” (`uQzebqCsa`, komponent read-more-underline) ma stałą szerokość 76 px - przy zmianie rozmiaru Button sprawdź, czy nadal pokrywa tekst (przy 15 px tekst ma 74 px). Strzałka przy „View selected works” (`G2iXyB9XD`) jest zaczepiona z prawej i przesuwa się sama.
 Inne przyciski (Back to top, Grid / List, Explore projects) są nadal na Heading 2 (wersaliki, h2). Tablica Fonty nie ma jeszcze wiersza Button.
 
 **ED Official - tablica typografii (2026-12-12):** design page **Fonty** `hGGeRWpBi`, ramka „Typografia - ED Official” `I5wfzkoxQ`:
