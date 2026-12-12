@@ -45,6 +45,8 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
 
 - **Boczne paddingi stron (stała zasada Piotra, 2026-12-12): Desktop 40 px, Tablet 24 px, Phone 16 px** - na każdej podstronie,
   także w pasku nawigacji i stopce. Nowa strona / sekcja / zmiana w szablonie ma od razu te wartości. Szczegóły: `docs/design-system.md`.
+- **Kolory tekstu (stała zasada Piotra, 2026-12-12, ED Official):** czarny tekst = token **Text Black**, wyszarzony = token **Text Grey** - w presetach,
+  tekstach i komponentach, na każdym breakpoincie. Nigdy kolor tekstu wpisany ręcznie. Szczegóły: `docs/design-system.md` → Kolory.
 - Strona Home ma rozbudowane triggery scrolla — po każdej zmianie sprawdź, czy kotwice
   z `docs/framer-map.md` nadal istnieją.
 - **Plan Framera nie obejmuje branchy** — każda zmiana trafia od razu do głównej wersji projektu.
