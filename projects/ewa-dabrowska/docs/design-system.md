@@ -25,6 +25,12 @@
 Kontener nawigacji: 1168px (16px marginesu na 1200). Hero: padding `60px 40px 0 40px`.
 Pasek „Explore projects”: wysokość 59px, padding poziomy 100px.
 **Boczny margines sekcji (od 2026-12-10):** Desktop 40 px, Tablet 24 px, Phone 16 px (od 2026-12-10, wszędzie; było 60 / 32 / 20).
+**Stała zasada (Piotr, 2026-12-12), oba projekty Framer:** treść każdej podstrony, pasek nawigacji i stopka zaczynają się
+**40 px** od krawędzi na Desktop, **24 px** na Tablet, **16 px** na Phone. Liczy się suma paddingów zagnieżdżonych ramek
+(np. ramka `main` 24 + sekcja 0 = 24, a nie 24 + 60). W ED Official:
+- navi-top: kontrolka *Navi-main-padding* na instancji w szablonie = 36 / 20 / 12, bo `navi-row` w komponencie ma własne 4 px;
+- szablon Navi-Footer ma 5 breakpointów: Desktop → 40, Tablet i Tablet landscape → 24, Phone L i Phone S → 16;
+- kreski (pod paskiem nawigacji, w paskach sekcji, w Footer Bar) zostają szersze od treści (inset 24 / 16) - to nie padding.
 
 ## Kolory
 
