@@ -41,9 +41,12 @@ Komponenty przeniesione z robocze: work-image-reveal `mgqTauKA6`, bar-line (swit
 
 **ED Official - Body 1 `XPPeAIioJ` i Body 2 `Q3bQosXBo` od 2026-12-12: Instrument Serif 400** (było ABC Arizona Mix Condensed Trial 300; rozmiary bez zmian).
 
+**ED Official - od 2026-12-12 ABC Diatype Trial → Instrument Sans** w presetach Heading 2 `XuT79LtD0`, Heading 3 `DjDtRUwix`, Caption `LGS6bhelZ`,
+Footer CAPI `ru57XDykO`, Footer CAPI Active `fZSr3Wt51` i w 7 tekstach z fontem ustawionym ręcznie (wagi 300 → 400). Official nie używa już fontów Trial.
+
 **ED Official - tablica typografii (2026-12-12):** design page **Fonty** `hGGeRWpBi`, ramka „Typografia - ED Official” `I5wfzkoxQ`:
-2 kroje (Instrument Serif, ABC Diatype Trial; ABC Arizona zastąpiony 12.12) i 12 presetów z parametrami, miejscem użycia i próbką na żywym presecie.
-Stan 12.12: Intro Statement nieużywany; font bez presetu (ABC Diatype) w practice-num-01..04 (Home), Footer Bar „Reach out”, Intro Subtext label,
+2 kroje (Instrument Serif, Instrument Sans; ABC Arizona i ABC Diatype zastąpione 12.12) i 12 presetów z parametrami, miejscem użycia i próbką na żywym presecie.
+Stan 12.12: Intro Statement nieużywany; font bez presetu (Instrument Sans, dawniej ABC Diatype) w practice-num-01..04 (Home), Footer Bar „Reach out”, Intro Subtext label,
 work-image-reveal Title. Przy zmianie presetów zaktualizuj opisy na tablicy (próbki zmieniają się same).
 
 ## Kolory

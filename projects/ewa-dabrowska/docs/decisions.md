@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-12 · ED Official: ABC Diatype Trial → Instrument Sans - ✅
+- Prośba Piotra. 5 presetów (Heading 2, Heading 3, Caption, Footer CAPI, Footer CAPI Active, z breakpointami) i 7 tekstów z fontem ustawionym
+  ręcznie (numery 01-04 w Practice na Home, „Reach out” w Footer Bar, etykieta w Intro Subtext, tytuł w work-image-reveal) mają Instrument Sans.
+- Wagi 300 → 400 (Instrument Sans zaczyna się od 400): Caption, Footer CAPI, etykieta Intro Subtext; 400 bez zmian. Rozmiary, interlinie, odstępy bez zmian.
+- Tak samo jak w ED robocze 2026-12-09. **ED Official nie używa już żadnego fontu Trial.** Tablica Fonty `I5wfzkoxQ` zaktualizowana.
+
 ### 2026-12-12 · ED Official: ABC Arizona Mix Condensed → Instrument Serif - ✅
 - Prośba Piotra. Presety Body 1 `XPPeAIioJ` i Body 2 `Q3bQosXBo` (z breakpointami) mają Instrument Serif 400 zamiast ABC Arizona 300
   (Instrument Serif ma tylko 400 i italic); rozmiary, interlinie i odstępy bez zmian. Innych tekstów z Arizoną nie było.
