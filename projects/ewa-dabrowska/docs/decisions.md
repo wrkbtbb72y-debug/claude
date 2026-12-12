@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-12 · /prace Locations v3: Słoneczny Stwór - prawa strona bez lustra - ✅
+- Piotr: w drugim zdjęciu nie robić lustrzanego odbicia prawej części, tylko naturalną kontynuację (lustro dawało „motyla” z dalszego brzegu i lasu).
+- Zrobione: dalszy brzeg z lasem łagodnie opada dalej w prawo, bliski las idzie dalej po skosie w dół, rzeka między nimi się poszerza (perspektywa),
+  łąka z drzewami pod lasem; fragmenty z prawej części oryginału przesuwane wzdłuż nachylenia brzegów (`slon_ext.py`). Dół bez zmian.
+
 ### 2026-12-11 · /prace Locations v3: Kłos - prawa strona bez powtórzonej rzeki - ✅
 - Piotr: w trzecim zdjęciu (Kłos) nie robić lustrzanego odbicia rzeki po prawej (była tam kopia sąsiedniego pasa: druga rzeka z mierzeją).
 - Zrobione: rzeka nie jest powtórzona; prawy brzeg ciągnie się dalej jako zalesiony ląd, linia brzegu od czubka przy krawędzi łagodnie w dół z zatokami,
