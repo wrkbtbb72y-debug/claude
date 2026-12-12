@@ -23,6 +23,7 @@ Breakpointy Desktop `ZjEaaStc1`, Tablet `eVsIWaTfQ`, Phone `oDR5W1m24`; szablon 
 - przełącznik `zJWrx6eck`: Grid `w78pDJNZW` / List `klgXCk_om` (Set Variable View), preset Heading 2 `XuT79LtD0`; bar-line `WFixoUnFc`.
 - **works-columns** `c71iNjLDr` (widok Grid): 4 listy CMS z paralaksą 88/92/96/100 - `F3hhrDhwL`, `Akx3aOsV0`, `QWE0OrqFt`, `M_65dwicC`
   (filtr Show on Works = On i Works column = 1/2/3/4), w każdej instancja work-image-reveal. Phone: siatka 2 kolumny, bez paralaksy, kolumny width 100%.
+  **Tablet (2026-12-12): 3 kolumny** - kolumna 4 `M_65dwicC` ukryta, repliki kolumn 1-3 (`eVsIWaTfQ<id>`) filtrują po polu **Works column (tablet)** `qpj73toNT`.
 - **works-list** `uUEzf1run` (widok List, `<ul>`): wiersz `r4inptKm3` z kurtyną hover, tytułem (Works List Title), miejscem · rokiem, kategorią i zdjęciami.
 - **Bez linków do stron prac** (w Official nie ma jeszcze `/prace/:slug`), więc bez kursora „pointer”.
 
@@ -31,7 +32,7 @@ Komponenty (Official, 2026-12-12): **work-image-reveal** `mgqTauKA6` (Rest `KiyC
 
 CMS w Official: **Works** `FFbJUpHDa` - 27 prac (bez pustego szkicu), te same pola co w robocze, inne ID. Najważniejsze: Title `W9dTpoMPQ`,
 Slug `LvhSEknoj`, Show on Works `xEuM54mgH`, Year `M2WFSGrF4`, Category `DelUlOiiY`, Cover image `ENeVKrdEC`, Gallery `FWmJ_rvoi`,
-Location `awK3BngDg`, Works column `sRg13SFmy` (1 `eg_5MpcMi`, 2 `BB8DmFgJr`, 3 `EoCvA5_90`, 4 `nQRtEzFKr`), Previous / Next work `m0Ve1j61z` / `npJbQ9T1t`.
+Location `awK3BngDg`, Works column `sRg13SFmy` (1 `eg_5MpcMi`, 2 `BB8DmFgJr`, 3 `EoCvA5_90`, 4 `nQRtEzFKr`), Works column (tablet) `qpj73toNT` (1 `dOYU4lHag`, 2 `Dv3lgnVb9`, 3 `hROvtEZyl` - kolumna w siatce na Tablecie), Previous / Next work `m0Ve1j61z` / `npJbQ9T1t`.
 
 Design page (brudnopis): **Robocze** `juyxNVARq` — wersje robocze stopki, About,
 „work-grid — B Index”, sticky-icon, read-more.
