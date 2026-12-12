@@ -9,6 +9,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Piotr: w drugim zdjęciu nie robić lustrzanego odbicia prawej części, tylko naturalną kontynuację (lustro dawało „motyla” z dalszego brzegu i lasu).
 - Zrobione: dalszy brzeg z lasem łagodnie opada dalej w prawo, bliski las idzie dalej po skosie w dół, rzeka między nimi się poszerza (perspektywa),
   łąka z drzewami pod lasem; fragmenty z prawej części oryginału przesuwane wzdłuż nachylenia brzegów (`slon_ext.py`). Dół bez zmian.
+- Poprawka (Piotr: dół - powtórzone słupy i przesunięta droga z kopii dolnego pasa): dół jako przedłużenie w perspektywie - oryginał powiększony
+  względem punktu zbiegu drogi, więc droga i nasyp z drzewami idą dalej w tym samym kierunku, a bliżej kamery stoi kolejna para słupów (większa);
+  szraf i kontrast dopasowane do dołu oryginału (miękkie przejście).
 
 ### 2026-12-11 · /prace Locations v3: Kłos - prawa strona bez powtórzonej rzeki - ✅
 - Piotr: w trzecim zdjęciu (Kłos) nie robić lustrzanego odbicia rzeki po prawej (była tam kopia sąsiedniego pasa: druga rzeka z mierzeją).
