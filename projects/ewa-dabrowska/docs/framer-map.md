@@ -234,6 +234,10 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   styki zszyte LaMa), prawy brzeg przedłużony jako ląd (quilting lasu z lewego brzegu), brzeg kontynuuje linię oryginalnego brzegu (od ok. x 1955, y 1020)
   w stronę kamery (w dół, lekko w prawo - rzeka się nie poszerza; czubek brzegu przy krawędzi oryginału zastąpiony lądem), z lewej woda z liniami przedłużonymi z oryginału; usunięta kopia czubka brzegu na wodzie w dolnym pasie.
   Brzegi w dorysowanej części nieregularne (bez cypelków). Dół (od 2026-12-11) bez kopii pasa: łąka, las, lewy brzeg ze skarpą, woda i droga przedłużone naturalnie. Lewa część jak wcześniej. Plik we Framerze: `uF0qJCadtRlkAapuJAO4CYuRVE.webp`.
+  **Herd od 2026-12-12 (`herd_road.py`):** biała droga, która w oryginale chowa się za drzewami (ok. x 1430, y 1030 przy skali 2000), pojawia się znowu
+  dalej w prawo: odcinek ok. 250 px (x 1572-1824), w prawo i lekko w dół (0,1 px/px), szer. ok. 37 px, obrys, szraf pod drogą; wychodzi zza korony bliżej
+  kamery i chowa się za następną (korony wykryte jako jasne gładkie plamy, przed drogą = sięgające niżej niż droga + 30 px). Zmiana w części oryginału;
+  prawa strona i dół rozszerzenia jak wcześniej (kopie pasów). Plik we Framerze: `S7bLgUVS1HlH3I8AjKDOfd8bffY.webp`.
   **Słoneczny Stwór od 2026-12-12 (v2, `slon_ext.py`):** prawa strona bez lustra - naturalne przedłużenie z kolumn 1705-1990 (na prawo od panoramy miasta)
   w dwóch warstwach przesuwanych wzdłuż własnego nachylenia: dalszy brzeg z lasem i niebo 0,12 px w dół na px w prawo, bliski las i łąka 0,36 (skos lasu),
   warstwy łączone przenikaniem w połowie szerokości rzeki (rzeka się poszerza), kafle 130 px ze szwem min. błędu, bez powtarzania tego samego źródła obok siebie.
