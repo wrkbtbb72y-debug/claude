@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-12 · ED Official: ABC Arizona Mix Condensed → Instrument Serif - ✅
+- Prośba Piotra. Presety Body 1 `XPPeAIioJ` i Body 2 `Q3bQosXBo` (z breakpointami) mają Instrument Serif 400 zamiast ABC Arizona 300
+  (Instrument Serif ma tylko 400 i italic); rozmiary, interlinie i odstępy bez zmian. Innych tekstów z Arizoną nie było.
+- Tak samo jak w ED robocze 2026-12-09. Znika licencja Trial dla Arizony; zostaje ABC Diatype Trial.
+- Tablica Fonty `I5wfzkoxQ`: usunięta karta Arizony, opisy Body 1 / Body 2 i karta Instrument Serif zaktualizowane.
+
 ### 2026-12-12 · ED Official: tablica typografii na design page „Fonty” - ✅
 - Prośba Piotra: mały design system fontów stosowanych w projekcie. Ramka `I5wfzkoxQ` na design page Fonty `hGGeRWpBi` (szczegóły w design-system.md).
 - Próbki używają samych presetów, więc tablica nie rozjedzie się z presetami; opisy (rozmiary, miejsca użycia) są tekstem - do odświeżenia po zmianach.
