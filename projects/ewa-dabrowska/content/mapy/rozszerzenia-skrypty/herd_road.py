@@ -14,7 +14,7 @@ src = prev[..., 0].astype(np.float32)
 cv = src.copy()
 yc = lambda x: U + 1022 + 0.16 * (x - 1400)          # road centre line (canvas)
 DX, DY = 630, 98                                      # source = target - (DX, DY)
-XS, XE = 1825, 2062                                   # visible start (tree) / cap end (goes under crown)
+XS, XE = 1825, 2110                                   # 2026-12-12: +20 % length (was 2062)                                   # visible start (tree) / cap end (goes under crown)
 
 SS = 3
 x0, x1 = XS - 110, XE + 100
@@ -37,8 +37,8 @@ while cx < XE + 60:
     r = rng.uniform(34, 66); k = rng.uniform(0.6, 0.9)
     below |= (xx - cx) ** 2 + (yy - (yc(cx) + B0 + r * k)) ** 2 < r * r
     cx += r * rng.uniform(1.1, 1.6)
-ecx, ecy, er = XE + 30, yc(XE) + 2, 54                # crown over the far end
-endc = ((xx - ecx) ** 2 + ((yy - ecy) * 0.8) ** 2 < er * er) | ((xx > ecx) & (np.abs(d) < 80))
+ecx, ecy, er = XE + 34, yc(XE) + 2, 56                # crown over the far end
+endc = ((xx - ecx) ** 2 + ((yy - ecy) * 1.05) ** 2 < er * er) | ((xx > ecx) & (np.abs(d) < 80))
 # tree at the start: lumpy crown, low on the left (hides the road), its bottom edge rising to ~yc+4 at the trunk
 tbx = XS + 40                                         # trunk x
 tcx, tcy = tbx - 4, yc(tbx) - 50
@@ -49,7 +49,12 @@ crown = above | below | endc | tree
 cut = ~crown & (xx > XS - 30) & (xx < ecx + 10)
 
 # ---- transplant the original road strip into the cut
-sv = map_coordinates(src, [yy - DY, xx - DX], order=1)
+sv1 = map_coordinates(src, [yy - DY, xx - DX], order=1)
+DX2 = DX + 48; DY2 = DY + 48 * 0.147                  # past the splice: 48 px of plain road repeated (source 1222-1270)
+sv2 = map_coordinates(src, [yy - DY2, xx - DX2], order=1)
+XSP = 1900
+wsp = np.clip((xx - (XSP - 6)) / 12, 0, 1)
+sv = sv1 * (1 - wsp) + sv2 * wsp
 val = np.where(cut, sv, 0)
 
 # crown fill near the cut (cover leftovers of old outlines) + dashed outlines along the cut edges and around the tree

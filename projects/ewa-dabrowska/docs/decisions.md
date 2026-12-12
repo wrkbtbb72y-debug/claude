@@ -20,6 +20,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Poprawka (Piotr: odcinek ma zaczynać się tam, gdzie się kończył, a na początku drzewo przy krawędzi drogi - droga wychodzi spod korony,
   widać dół pnia, żeby było jasne, że to poziom gruntu): droga od x ok. 1825 do 2060, wychodzi spod korony drzewa, którego pień stoi na bliższej
   krawędzi drogi; dalej biegnie w przesiece przez korony i chowa się pod kolejną. Pas drogi przeniesiony z oryginału wzdłuż jej linii (ten sam styl).
+- Poprawka (Piotr: odcinek ok. 20 % dłuższy): widoczna droga ok. 1840-2090 zamiast 1840-2045 (za x 1900 powtórzone 48 px zwykłej drogi).
 
 ### 2026-12-12 · /prace Locations v3: Słoneczny Stwór - prawa strona bez lustra - ✅
 - Piotr: w drugim zdjęciu nie robić lustrzanego odbicia prawej części, tylko naturalną kontynuację (lustro dawało „motyla” z dalszego brzegu i lasu).
