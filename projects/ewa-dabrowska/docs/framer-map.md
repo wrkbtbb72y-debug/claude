@@ -238,8 +238,8 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   w dwóch warstwach przesuwanych wzdłuż własnego nachylenia: dalszy brzeg z lasem i niebo 0,12 px w dół na px w prawo, bliski las i łąka 0,36 (skos lasu),
   warstwy łączone przenikaniem w połowie szerokości rzeki (rzeka się poszerza), kafle 130 px ze szwem min. błędu, bez powtarzania tego samego źródła obok siebie.
   Dół (od 2026-12-12) bez kopii pasa: oryginał powiększony 1,42× względem punktu zbiegu drogi (x 373, y 292), więc droga, nasyp i linia słupów
-  biegną dalej, bliżej kamery większe; kontrast dorysowanej części dopasowany do jaśniejącego dołu oryginału, miękki szew.
-  Plik we Framerze: `fPDNMf4dfnX5DkWp9RbqGDU6A.webp` (6 wariantów miało wcześniej nadpisany stary plik - teraz wszystkie mają nowy).
+  biegną dalej; las na lewo od nasypu i łąka na prawo od drogi dorysowane z fragmentów (bez kopii słupów i drzew), kontrast dopasowany do dołu oryginału.
+  Plik we Framerze: `sXa90zfbyNG7Z4L7LkgWrk0jPI.webp` (6 wariantów miało wcześniej nadpisany stary plik - teraz wszystkie mają nowy).
   **Pełzacze od 2026-12-11 (v2, `pelz_ext.py`):** bez lustra i bez kopii dołu - prawo = naturalne przedłużenie wzgórz (pasy z kolumn 1750-1989 przy skali 2000,
   pionowo dopasowane do linii grzbietów, łączone szwem min. błędu); grzbiet tła i linia wzgórza 1. planu dalej opadają, na końcu lekko się podnoszą;
   dół = przecięte kępy drzew domknięte dorysowanymi koronami (styl oryginału: obrys, przerywane granice koron, cień w prawo-dół) + kilka krzaków na łące.
