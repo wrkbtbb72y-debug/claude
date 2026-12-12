@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-12 · /prace Locations v3: Pełzacze - górny pas zbocza opada dalej - ✅
+- Piotr: górny pas zbocza za mało idzie w dół w stosunku do krawędzi zbocza pod nim (grzbiet za oryginałem prawie się wypłaszczał).
+- Zrobione: od x 1994 pas ściągnięty w dół tak, że grzbiet trzyma nachylenie oryginału (0,125); przesunięcie pełne na grzbiecie, do 0 przy
+  krawędzi zbocza pod spodem (ta bez zmian). Przy x 2350 grzbiet ok. 24 px niżej.
+
 ### 2026-12-12 · /prace Locations v3: Kłos - pasy tła po prawej mniej powtarzalne - ✅
 - Piotr: fragment z rzędami drzew i pól po prawej (góra mapy) za bardzo powtarzalny - był złożony z jednego wycinka oryginału 300 px
   (kępy wracały co ok. 130 px). Teraz paski o różnej szerokości z różnych miejsc oryginału, szwy zszyte; rzędy kęp przerzedzone w prawo.
