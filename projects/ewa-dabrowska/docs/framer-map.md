@@ -241,7 +241,9 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   opadającej w prawo (ok. 905 przy x 1990 → 1200 przy x 2600) z quiltingu zabudowy oryginału (bez dróg, koron i łąki nad rzeką; głębsze rzędy
   ze źródła powiększonego 1,25×) - bez kopii skrzyżowania dróg, mniej koron; niżej korony z dawnej kopii z nowym nierównym obrysem w kreskę;
   na styku z oryginałem (x ok. 1965-2150) jedna dorysowana korona zakrywa rozmyty szew. Dół jak wcześniej (kopia pasa).
-  Plik we Framerze: `5AKNF4MHPCyHhcpgCwkiPfhZ8.webp`.
+  Stopniowe rozjaśnienie w prawo (od 2026-12-12, koniec `herd_road.py`): od x 1850 do 2600 (smoothstep) cienkie ciemne kreski znikają
+  (grey closing 3 → 5 px), reszta ciemnych miejsc podniesiona do tonu papieru (do 55 %); tylko powyżej y ok. 1250-1350 (droga bez zmian).
+  Plik we Framerze: `m5NSBvPs0BU6Staw2mugVqsTO0.webp`.
   **Słoneczny Stwór od 2026-12-12 (v2, `slon_ext.py`):** prawa strona bez lustra - naturalne przedłużenie z kolumn 1705-1990 (na prawo od panoramy miasta)
   w dwóch warstwach przesuwanych wzdłuż własnego nachylenia: dalszy brzeg z lasem i niebo 0,12 px w dół na px w prawo, bliski las i łąka 0,36 (skos lasu),
   warstwy łączone przenikaniem w połowie szerokości rzeki (rzeka się poszerza), kafle 130 px ze szwem min. błędu, bez powtarzania tego samego źródła obok siebie.

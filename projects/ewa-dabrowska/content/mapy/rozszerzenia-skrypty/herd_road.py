@@ -5,7 +5,7 @@ crowns again. The road strip (road, banks, hatched ground) is transplanted from 
 along the road line, so the drawing style matches. Canvas coords: 2600 x 1944, original at (0, 324)."""
 import os, numpy as np
 from PIL import Image
-from scipy.ndimage import gaussian_filter, binary_erosion, binary_dilation, map_coordinates
+from scipy.ndimage import gaussian_filter, binary_erosion, binary_dilation, map_coordinates, grey_closing
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 U = 324
@@ -89,6 +89,20 @@ o = down(paint)
 v = down(val * paint) / np.maximum(o, 1e-3)
 reg = cv[y0:y1, x0:x1]
 reg[:] = reg * (1 - o) + v * o
+
+# ---- gradual lightening to the right (2026-12-12): less drawing detail the further right - thin dark strokes fade first
+# (grey closing removes strokes thinner than ~3-5 px), then the remaining dark areas are lifted towards the paper tone
+FX0, FX1 = 1850, 2600
+HH, WW = cv.shape
+t = np.clip((np.arange(WW) - FX0) / (FX1 - FX0), 0, 1)
+t = (t * t * (3 - 2 * t))[None, :]                             # smoothstep
+t = t * np.clip((1350 - np.arange(HH)) / 100, 0, 1)[:, None]  # village and upper crowns only (road segment below stays)
+c3 = grey_closing(cv, size=(3, 3)); c5 = grey_closing(cv, size=(5, 5))
+simp = np.where(t < 0.5, cv + (c3 - cv) * (t / 0.5), c3 + (c5 - c3) * ((t - 0.5) / 0.5))
+simp = cv + (simp - cv) * np.clip(t * 4, 0, 1)
+simp = simp + (gaussian_filter(simp, 0.6) - simp) * np.clip(t * 3, 0, 1)
+lift = 0.55 * t                                                # how much of the remaining darkness is removed
+cv = simp + (250 - simp) * lift * np.clip((250 - simp) / 250, 0, 1) ** 0.6
 g8 = np.clip(cv, 0, 255).astype(np.uint8)
 Image.fromarray(np.dstack([g8, g8, g8, prev[..., 3]]), "RGBA").save(f"{HERE}/out/location-herd-v3-map-extended.webp", quality=92, method=6)
 a = prev[..., 3:4] / 255.0; bg = np.array([241, 239, 234], np.float32)
@@ -97,4 +111,5 @@ Image.fromarray(comp).crop((1250, 1250, 2150, 1560)).resize((1080, 372), Image.L
 Image.fromarray(comp).crop((1700, 1300, 2150, 1520)).resize((1125, 550), Image.LANCZOS).save(f"{HERE}/herd/z_zoom.png")
 Image.fromarray(comp).resize((1300, 972), Image.LANCZOS).save(f"{HERE}/out/herd-caly.png")
 Image.fromarray(comp).resize((1300, 972), Image.LANCZOS).crop((500, 430, 1250, 800)).save(f"{HERE}/herd/z_ctx.png")
+Image.fromarray(comp).crop((1500, 500, 2600, 1300)).save(f"{HERE}/herd/z_fade.png")
 print("ok")
