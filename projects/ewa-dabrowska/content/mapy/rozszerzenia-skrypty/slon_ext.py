@@ -38,6 +38,39 @@ def seam_cut(A, B):
         p[y - 1] = np.clip(p[y] + back[y, p[y]], 0, w - 1)
     return np.arange(w)[None, :] >= p[:, None]
 
+
+# ---------- bottom: perspective continuation (scaled about the road's vanishing point) ----------
+from scipy.ndimage import map_coordinates
+VX, VY = 373, 292                      # road / embankment lines meet here (orig coords)
+YO0 = 1258                             # overlap rows with the original: 1258..1296
+def scaled(sc, x1=XS):
+    yy, xx = np.mgrid[Y(YO0):H, 0:x1].astype(np.float32)
+    sy = VY + (yy - U - VY) / sc; sx = VX + (xx - VX) / sc
+    return map_coordinates(orig, [sy, sx], order=3, mode="nearest")
+ov = slice(0, U + OH - Y(YO0))         # overlap rows inside the tile
+best = None
+for sc in np.arange(1.34, 1.62, 0.02):
+    B = scaled(sc)
+    e = ((B[ov] - orig[YO0:, :XS]) ** 2).mean()
+    if best is None or e < best[0]: best = (e, sc, B)
+print("bottom scale", round(best[1], 2), "err", round(best[0], 1))
+B = np.clip(best[2], 0, 255)
+A = orig[YO0:, :XS]
+cut = seam_cut(A.T, B[ov].T).T                         # horizontal min-error seam (True = take B)
+# tone: the original's last rows are lighter than the scaled source rows -> fade the difference out below the seam
+nov = U + OH - Y(YO0)
+dlt = gaussian_filter(A[-24:].mean(0) - B[nov - 24:nov].mean(0), 25)
+B += dlt[None, :] * np.exp(-np.arange(len(B))[:, None].clip(nov - 24) / 1e9) * np.clip(1 - (np.arange(len(B))[:, None] - nov) / 140, 0, 1)
+sA = gaussian_filter(np.sqrt(gaussian_filter((A[-30:] - gaussian_filter(A[-30:], 4)) ** 2, 3)).mean(0), 30)
+sB = gaussian_filter(np.sqrt(gaussian_filter((B[nov - 30:nov] - gaussian_filter(B[nov - 30:nov], 4)) ** 2, 3)).mean(0), 30)
+kc = np.clip(sA / (sB + 1e-3), 0.45, 1.0)[None, :]                   # the original fades toward its bottom edge
+mB = gaussian_filter(B, 6)
+B = mB + (B - mB) * kc
+wt = gaussian_filter(cut.astype(np.float32), (7, 2))                  # soft seam: hatch densities blend
+wt = np.clip(wt * np.linspace(0.6, 1.4, nov)[:, None], 0, 1)
+B[ov] = wt * B[ov] + (1 - wt) * A
+cv[Y(YO0):, :XS] = B
+
 rows = np.arange(H)
 def tile(xt0, w, c0):
     """target cols xt0..xt0+w from source cols c0.., each layer shifted along its slope"""
@@ -68,7 +101,7 @@ while x < W:
     take[:, :OV] = seam_cut(out[:, x:x + OV], B[:, :OV])
     out[:, x:x + w] = np.where(take, B, out[:, x:x + w])
     x += T
-out[U:U + OH, :XS] = orig[:, :XS]
+out[U:Y(YO0), :XS] = orig[:YO0, :XS]
 
 # ---------- alpha + save ----------
 a = alpha(W // 2, H // 2)
@@ -80,4 +113,5 @@ bg = np.array([241, 239, 234], np.float32); af = a[..., None] / 255.0
 comp = (np.repeat(out[..., None], 3, 2).clip(0, 255) * af + bg * (1 - af)).astype(np.uint8)
 Image.fromarray(comp).resize((1300, 972), Image.LANCZOS).save(f"{HERE}/out/slon-caly.png")
 Image.fromarray(comp).crop((1400, 0, 2600, 1944)).resize((600, 972), Image.LANCZOS).save(f"{HERE}/slon/prev_right.png")
+Image.fromarray(comp).crop((0, 1400, 2600, 1944)).resize((1300, 272), Image.LANCZOS).save(f"{HERE}/slon/prev_bottom.png")
 print("ok")
