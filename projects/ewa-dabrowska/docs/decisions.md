@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-12 · ED Official: boczne paddingi 40 / 24 / 16 na wszystkich stronach, w nawigacji i stopce - ✅
+- Prośba Piotra, ma obowiązywać na każdej podstronie (zasada w `CLAUDE.md` projektu i `design-system.md`).
+- Ustalenie: oficjalny projekt to **ED Official** `1pgu05VffCG4txkvvbcD` (dawne „Heavy Professionals”), robocze rzeczy w **ED robocze** `gMKkn1ektXgFZXROgJCy`.
+- Szablon Navi-Footer `eXZyJj6ik`: navi-top `k71iw8WZV` Navi-main-padding Desktop 56 → **36** (treść 60 → 40), Tablet / Tablet landscape 24 → **20**
+  (28 → 24), Phone L / S 16 → **12** (20 → 16); footer-top `ekyIQWupZ` i footer-bottom [B] `sjVIpcWj4` Desktop 60 → **40** (T/P już 24 / 16).
+- Komponent Footer Bar `nF0tJCDj3`: text&icon `Xoz1LOJlD` warianty Desktop 60 → **40** (T/P już 24 / 16).
+- Home `augiA20Il`: Hero `m7co9cwAL` Tablet 40 → **24**; bottom elements `jmG4wNrd5` (absolute) L/R 60 → **40 / 24 / 16**; Content-wrappery
+  `C9Lm4Kt5r`, `L3ltpStgn` i About-wrapper `rcotfbjpO` Desktop 60 → **40**; Scroll runway `KWZ3Trn6Y` Desktop 32 → **40**, Tablet 32 → **24**.
+- Projects `Fpug2BJ7t`: Intro-section `S26bLNKJM` Desktop 60 → **40**, Tablet / Phone 60 → **0** (ramka main daje 24 / 16; wcześniej sumowało się do 84 / 76).
+- Bez zmian: kreski (inset 24 / 16), wewnętrzne odstępy elementów. Plan bez branchy - zmiana od razu w głównej wersji, cofnięcie w historii wersji Framera.
+
 ### 2026-12-12 · /prace Locations v3: mapy także jako PNG bez strat - ✅
 Prośba Piotra: mapy w najlepszej jakości, bez strat. W repo `content/mapy/png/` (4 pliki PNG z przezroczystością, opis w README tam). Skrypty puszczone jeszcze raz z zapisem PNG na każdym kroku; w Herdzie i Kłosie w dorysowanych prawych fragmentach wstawione piksele z zatwierdzonej wersji WebP, żeby wygląd był 1:1. Framer dalej używa WebP.
 

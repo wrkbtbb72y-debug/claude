@@ -25,7 +25,7 @@ Wyłączenie na sesję: „stop adhd mode”.
 
 | Folder | Klient / projekt | Framer | Status |
 |---|---|---|---|
-| `projects/ewa-dabrowska/` | Ewa Dąbrowska — oficjalna strona artystki | [projekt](https://framer.com/projects/Ewa-D-browska-Official--gMKkn1ektXgFZXROgJCy-a6APP) | w toku |
+| `projects/ewa-dabrowska/` | Ewa Dąbrowska — oficjalna strona artystki | [ED Official](https://framer.com/projects/ED-Official--1pgu05VffCG4txkvvbcD) · [ED robocze](https://framer.com/projects/ED-robocze--gMKkn1ektXgFZXROgJCy) | w toku |
 | `projects/kronika/` | Kronika | [projekt](https://framer.com/projects/Kronika--0h5pA6cwUCiyjVB0qFni-1oD05) | w toku — brief do uzupełnienia |
 | `projects/wnetrze-3d/` | NUMINO / Wnętrze 3D („Kubatura”) — interaktywne wnętrze z linii | [projekt](https://framer.com/projects/Bashful-Career--TrZY6V7hpIyWsOmfEYfW-dBvqu) | w toku |
 | `projects/si2pem/` | SI2PEM — serwis o PEM (projekt tylko w Figmie) | [Figma](https://www.figma.com/design/kiuBZ1fA0OMqFDdPuhmnHy/SI2PEM) | w toku |

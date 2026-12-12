@@ -9,8 +9,12 @@ Zasady wspólne dla wszystkich projektów (praca z Framerem, definition of done,
 wiedzy) są w głównym `CLAUDE.md` repozytorium. **Ścieżki w tym pliku i w `docs/` / `content/`
 są względem tego folderu** (np. `docs/brief.md` = `projects/ewa-dabrowska/docs/brief.md`).
 
-- **Framer:** https://framer.com/projects/Ewa-D-browska-Official--gMKkn1ektXgFZXROgJCy-a6APP
-  (project ID `gMKkn1ektXgFZXROgJCy`)
+- **Framer - dwa projekty** (ustalenie Piotra, 2026-12-12):
+  - **ED Official** (oficjalny, „na porządnie”): https://framer.com/projects/ED-Official--1pgu05VffCG4txkvvbcD
+    (project ID `1pgu05VffCG4txkvvbcD`; dawniej „Heavy Professionals”, ID węzłów w `docs/decisions.md` pod tą nazwą).
+  - **ED robocze** (szkice i nowe strony przed przeniesieniem do Official): https://framer.com/projects/ED-robocze--gMKkn1ektXgFZXROgJCy
+    (project ID `gMKkn1ektXgFZXROgJCy`; dawniej „Ewa Dąbrowska Official” - większość ID w `docs/framer-map.md` dotyczy tego projektu).
+  - Jeśli Piotr nie powie, w którym projekcie pracujemy - zapytaj.
 - **Produkcja:** jeszcze nieopublikowana — domena: _TODO_
 - **Materiały od artystki (Google Drive):** portfolio PDF, zdjęcia Ewy, zdjęcia prac —
   https://drive.google.com/drive/folders/1ODdjKarffSbNv4YrUwelKkm0PLBD317T
@@ -37,6 +41,8 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
 
 ## Specyfika Framera w tym projekcie
 
+- **Boczne paddingi stron (stała zasada Piotra, 2026-12-12): Desktop 40 px, Tablet 24 px, Phone 16 px** - na każdej podstronie,
+  także w pasku nawigacji i stopce. Nowa strona / sekcja / zmiana w szablonie ma od razu te wartości. Szczegóły: `docs/design-system.md`.
 - Strona Home ma rozbudowane triggery scrolla — po każdej zmianie sprawdź, czy kotwice
   z `docs/framer-map.md` nadal istnieją.
 - **Plan Framera nie obejmuje branchy** — każda zmiana trafia od razu do głównej wersji projektu.
