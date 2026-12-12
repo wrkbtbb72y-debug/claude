@@ -217,8 +217,11 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   **top** (od 2026-12-11: **1fr wysokości kafelka, space-between**, a w środku też przycisk; wcześniej gap 66, przycisk osobno pod top) =
   overline (**wys. 41 px** od 2026-12-11; Works List Tag, 60% Night: „01 / 04” + materiał) + heading (gap 16: tytuł presetem **Location Tile Title** `rBCcyAYb7`
   (Instrument Serif 46 / 115%, h3) + place: pinezka 10.8 × 14.4 (SVG z Figmy) + Location Place Link; linki Maps jak w starej sekcji, Warsaw bez linku)
-  + przycisk (w top, ostatni) **Tile button (pill)** `ek4jHcxpT` (Night, radius 99, padding 10/18, Meta biały + strzałka; hover = wariant gestu `kX9U8eTPE` z Ink;
-  zmienne Label / Link; link „See the work” → `/prace/:slug` jak w starej sekcji).
+  + przycisk (w top, ostatni) **Tile button (pill)** `ek4jHcxpT` (zmienne Label / Link; link „See the work” → `/prace/:slug` jak w starej sekcji).
+  Warianty (od 2026-12-12): **Default** `xXBcw0vsv` (pigułka Night, radius 99, padding 10/18, Meta biały + strzałka; hover `kX9U8eTPE` z Ink; nadal na /prace),
+  **Outline** `H02rBKbms` (radius 0, ramka 1 px Night, bez tła, padding 10/16, gap 6, Meta Night, strzałka Night; hover `cOxqvN28w`: tło Night, napis i strzałka białe)
+  i **Filled** `kDCMUruHr` (jak Outline, ale tło Night, napis i strzałka białe; hover `BXf1CX_gQ`: tło i ramka Ink).
+  Na Works do porównania: kafelki 01 i 03 = Outline, 02 i 04 = Filled (instancje `wEO0d6XDX`, `bujb4QMM4` / `Hk5rwc19W`, `ugIOlGZWT`; wariant przez `$control__variant` z ID wariantu).
 - **Zmiana mapy:** komponent **locations-map (tiles)** `nOWlx9rUb` - warianty **z pinezką** Herd `Fm7Vb_6Df` / Słoneczny Stwór `Aw0L7tnbE` / Kłos `TAjUnv7z2` /
   Pełzacze `HiDpOiqJt` + (od 2026-12-11) **bez pinezki** (ta sama rycina, wszystkie pinezki schowane): Herd - no pin `BvmGNVVHH` · Słoneczny Stwór - no pin `vsjYAYv46` ·
   Kłos - no pin `XxOyvZrx5` · Pełzacze - no pin `ZRShn_9xh` (drugi rząd na canvasie, top 557)
