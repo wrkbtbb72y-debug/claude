@@ -263,7 +263,7 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   brzegu lekko się podgina). Plik we Framerze: `VWkI0f1aV2VMwkyOFHUWPly7nZM.webp` (od 2026-12-11: wygładzony styk w prawym górnym rogu,
   nieregularna dolna kępa drzew + kilka luźnych drzewek, korony przenikają się z oryginałem w 22 px nad krawędzią).
     Pliki we Framerze od 2026-12-12 (zanik 0,6): Herd `gcDoKSQ1wItUZsktpXpBMEXJuUA.webp` · Słoneczny `xE418wsb7UJoOJ8FlOnwyU0gQJA.webp` ·
-  Kłos `Vh9XOFY6Wdxts5EGTQCtCw1Ya4.webp` (pasy tła od nowa, `klos_bands2.py`) · Pełzacze `XwWEPMRAnPZ3LulJQM6dajYZaj8.webp` (wszystkie 8 wariantów; starsze nazwy plików niżej nieaktualne).
+  Kłos `Vh9XOFY6Wdxts5EGTQCtCw1Ya4.webp` (pasy tła od nowa, `klos_bands2.py`) · Pełzacze `BZsuPF51ZLgMKyAtzpdXlROekE.webp` (grzbiet górnego pasa zbocza opada dalej, `pelz_ridge.py` po `pelz_ext.py`) (wszystkie 8 wariantów; starsze nazwy plików niżej nieaktualne).
   **Pinezki** po rozszerzeniu: centerAnchorX **38,46 %** (= 50 % / 1,3), Y przeliczone (y + 25) / 1,5: miejsce 51,5 → **51 %**, start spadania 45,5 → **47 %**,
   cel znikania 48,5 → **49 %** (wartości „51,5 / 45,5 / 48,5” niżej = względem dawnego kadru). **Pinezki** (od 2026-12-10, pozycje 1:1 ze starej
   `locations-map` `zr0N96A40`): w każdej warstwie ramka 25 × 34 (centerAnchor w %, transformOrigin 50%/100%) + SVG #4F190C - Herd `Sov9wX1QJ` ·
