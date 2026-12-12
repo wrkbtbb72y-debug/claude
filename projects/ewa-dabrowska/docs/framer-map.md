@@ -242,10 +242,11 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   ze źródła powiększonego 1,25×) - bez kopii skrzyżowania dróg, mniej koron; niżej korony z dawnej kopii z nowym nierównym obrysem w kreskę;
   Granica koron (od 2026-12-12, linia Piotra): x 1581/938 → 1761/914 → 1960/1030 → 2132/1135 → 2317/1228 → 2391/1326 → 2591/1353
   (wygładzona, nierówne płaty koron lekko nad nią, obrys w kreskę); nad nią zabudowa (od x 1840, w oryginale tylko korony wystające nad linię),
-  pod nią korony; dorysowana okrągła korona na styku usunięta. Linia zapisywana do `herd/line_y.npy`, rozjaśnienie idzie za nią. Dół jak wcześniej (kopia pasa).
+  pod nią korony; dorysowana okrągła korona na styku usunięta. Linia zapisywana do `herd/line_y.npy`, rozjaśnienie idzie za nią. Styk z oryginałem pod linią (x 1905-2240, y 1035-1345)
+  = korony przeniesione z oryginału (przesunięcie 490 / 50 px; lewy dolny róg 300 / 40 px), bez rozmytego szwu i ciemnej plamy. Dół jak wcześniej (kopia pasa).
   Stopniowe rozjaśnienie w prawo (od 2026-12-12, koniec `herd_road.py`): od x 1850 do 2600 (smoothstep) cienkie ciemne kreski znikają
   (grey closing 3 → 5 px), reszta ciemnych miejsc podniesiona do tonu papieru (do 55 %); tylko nad granicą koron + ok. 70-180 px (droga bez zmian).
-  Plik we Framerze: `6RqBsKF8e0xEKHUEVLEJMItEKHc.webp`.
+  Plik we Framerze: `nURNCaft4KvGVmaLxpPHs2WlHm0.webp`.
   **Słoneczny Stwór od 2026-12-12 (v2, `slon_ext.py`):** prawa strona bez lustra - naturalne przedłużenie z kolumn 1705-1990 (na prawo od panoramy miasta)
   w dwóch warstwach przesuwanych wzdłuż własnego nachylenia: dalszy brzeg z lasem i niebo 0,12 px w dół na px w prawo, bliski las i łąka 0,36 (skos lasu),
   warstwy łączone przenikaniem w połowie szerokości rzeki (rzeka się poszerza), kafle 130 px ze szwem min. błędu, bez powtarzania tego samego źródła obok siebie.

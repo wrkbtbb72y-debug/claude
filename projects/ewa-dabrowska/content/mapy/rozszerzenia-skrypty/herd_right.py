@@ -115,6 +115,22 @@ for py in range(Y0 - OV - 160, Y1 - OV, STEP):
 holefill = gaussian_filter(repl0.astype(np.float32), 1.5)      # soften the hole edges in the original
 out = np.where(xxc < X0 + OV, cv * (1 - holefill) + out * holefill, out)
 
+# ---- junction with the original (x 1950-2240, below the line): the copy left a blurred seam, smeared hatch, a dark blot and
+# broken outlines here -> real crowns transplanted from the original (x 1460-1750, y 1000-1295; no road, no islet), feathered
+TDX, TDY = 490, 50
+tx0, tx1, ty0, ty1 = 1905, 2240, 1035, 1345
+tyy, txx = np.mgrid[ty0:ty1, tx0:tx1].astype(np.float32)
+tw = np.clip((txx - tx0) / 30, 0, 1) * np.clip((tx1 - txx) / 30, 0, 1) * np.clip((ty1 - tyy) / 22, 0, 1)
+tw = tw * (1 - np.clip((1960 - txx) / 12, 0, 1) * np.clip((1150 - tyy) / 20, 0, 1))   # keep the source's road end out
+tw = tw * np.clip((tyy - (line(txx) - 30)) / 10, 0, 1)
+cv = cv.copy()
+cv[ty0:ty1, tx0:tx1] = cv[ty0:ty1, tx0:tx1] * (1 - tw) + cv[ty0 - TDY:ty1 - TDY, tx0 - TDX:tx1 - TDX] * tw
+# lower-left corner (dark blot + smear where the two blend): plain crowns from x 1595-1715 / y 1130-1305 of the original
+ux0, ux1, uy0, uy1, UDX, UDY = 1890, 2015, 1170, 1345, 300, 40
+uyy, uxx = np.mgrid[uy0:uy1, ux0:ux1].astype(np.float32)
+uw = np.clip((uxx - ux0) / 22, 0, 1) * np.clip((ux1 - uxx) / 25, 0, 1) * np.clip((uyy - uy0) / 22, 0, 1) * np.clip((uy1 - uyy) / 18, 0, 1)
+cv[uy0:uy1, ux0:ux1] = cv[uy0:uy1, ux0:ux1] * (1 - uw) + cv[uy0 - UDY:uy1 - UDY, ux0 - UDX:ux1 - UDX] * uw
+
 # ---- crown edge along the line: lumpy crowns rising a bit above it, dashed outline, clean crown fill just under the edge
 SS = 2
 ry0, ry1, rx0 = 820, 1440, LX0 - 20
@@ -152,4 +168,5 @@ g8 = np.clip(out, 0, 255).astype(np.uint8)
 Image.fromarray(np.dstack([g8, g8, g8, prev[..., 3]]), "RGBA").save(f"{HERE}/out/location-herd-v3-map-extended-right.webp", quality=92, method=6)
 Image.fromarray(g8).crop((1800, 500, 2600, 1400)).save(f"{HERE}/herd/z_right_noalpha.png")
 Image.fromarray(g8).crop((1460, 580, 2590, 1530)).save(f"{HERE}/herd/z_rline.png")
+Image.fromarray(g8).crop((1700, 900, 2450, 1450)).resize((1125, 825), Image.LANCZOS).save(f"{HERE}/herd/z_junc.png")
 import json; json.dump([(a,b,int(c),d,e) for a,b,c,d,e in LOG], open(f"{HERE}/herd/qlog.json","w")); np.save(f"{HERE}/herd/qsrc.npy", srcpos); print("ok", len(B1))
