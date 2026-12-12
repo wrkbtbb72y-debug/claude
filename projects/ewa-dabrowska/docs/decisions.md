@@ -17,6 +17,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   (x ok. 1730-1880 zamiast 2110-2290), z cieniem pod koronami nad nią.
 - Poprawka (Piotr: to nie wygląda jak naturalna kontynuacja, droga jest za bardzo w dół): odcinek przeniesiony dokładnie na przedłużenie linii drogi
   sprzed drzew (nachylenie 0,16), w prześwit na tej linii (x ok. 1690-1825); lewy koniec zamknięty łukiem krawędzi korony.
+- Poprawka (Piotr: odcinek ma zaczynać się tam, gdzie się kończył, a na początku drzewo przy krawędzi drogi - droga wychodzi spod korony,
+  widać dół pnia, żeby było jasne, że to poziom gruntu): droga od x ok. 1825 do 2060, wychodzi spod korony drzewa, którego pień stoi na bliższej
+  krawędzi drogi; dalej biegnie w przesiece przez korony i chowa się pod kolejną. Pas drogi przeniesiony z oryginału wzdłuż jej linii (ten sam styl).
 
 ### 2026-12-12 · /prace Locations v3: Słoneczny Stwór - prawa strona bez lustra - ✅
 - Piotr: w drugim zdjęciu nie robić lustrzanego odbicia prawej części, tylko naturalną kontynuację (lustro dawało „motyla” z dalszego brzegu i lasu).
