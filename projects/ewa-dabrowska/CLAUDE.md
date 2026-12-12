@@ -47,6 +47,7 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
   także w pasku nawigacji i stopce. Nowa strona / sekcja / zmiana w szablonie ma od razu te wartości. Szczegóły: `docs/design-system.md`.
 - **Kolory tekstu (stała zasada Piotra, 2026-12-12, ED Official):** czarny tekst = token **Text Black**, wyszarzony = token **Text Grey** - w presetach,
   tekstach i komponentach, na każdym breakpoincie. Nigdy kolor tekstu wpisany ręcznie. Szczegóły: `docs/design-system.md` → Kolory.
+  To samo dotyczy elementów przy czarnym tekście (podkreślenia, strzałki, ikony, linie pod paskami) - kolor Text Black (2026-12-12).
 - Strona Home ma rozbudowane triggery scrolla — po każdej zmianie sprawdź, czy kotwice
   z `docs/framer-map.md` nadal istnieją.
 - **Plan Framera nie obejmuje branchy** — każda zmiana trafia od razu do głównej wersji projektu.
