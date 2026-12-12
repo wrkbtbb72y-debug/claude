@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-12 · /prace Locations v3: mapy także jako PNG bez strat - ✅
+Prośba Piotra: mapy w najlepszej jakości, bez strat. W repo `content/mapy/png/` (4 pliki PNG z przezroczystością, opis w README tam). Skrypty puszczone jeszcze raz z zapisem PNG na każdym kroku; w Herdzie i Kłosie w dorysowanych prawych fragmentach wstawione piksele z zatwierdzonej wersji WebP, żeby wygląd był 1:1. Framer dalej używa WebP.
+
 ### 2026-12-12 · /prace Locations v3: Herd - jaśniejszy prawy górny róg - ✅
 Prośba Piotra: w prawym górnym rogu za dużo detali i za ciemno. Dodatkowy krok `herd_corner.py` po `herd_road.py`: od x 1700 do 2300 (płynnie) i powyżej y ~820-1010 (wieś i pola nad linią białych koron) cienkie kreski znikają (domknięcie okrągłym elementem r 2 → 4, rozmycie), a ciemne plamy jaśnieją do 72 %. Korony i droga na dole bez zmian. Plik we Framerze `HiosuW3qcfkPGJKfTASpbgEDvM.webp`, wszystkie 8 wariantów.
 
