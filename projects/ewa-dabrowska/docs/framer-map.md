@@ -227,7 +227,8 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   (absolute 100 % × 100 %, **overflow visible**; włączenie **clip content** na niej = wygląd jak dawniej - jedno miejsce, dziedziczą wszystkie warianty).
   W niej 4 warstwy rycin `PUsv4CvRc` / `ODIugjGRo` / `U9QVZJCkS` / `MEAXbgXa5`: **130 % × 150 %, centerAnchor X 65 % / Y 50 %** = dawny kadr w tym samym miejscu,
   ryciny wystają 25 % wys. w górę i w dół oraz 30 % szer. w prawo (lewa krawędź prosta). Pliki `content/mapy/location-{herd,slon,klos,pelz}-v3-map-extended.webp`
-  (2600 × 1944, alfa: dawny kadr 100 %, dorysowane pasy zanikają kosinusowo do 0 na zewnętrznej krawędzi). Dorysowanie: model LaMa (inpainting) + kopie pasów
+  (2600 × 1944, alfa: dawny kadr 100 %, dorysowane pasy zanikają kosinusowo; od 2026-12-12 zanik kończy się na 60 % szerokości pasa (góra / dół ok. 194 px, prawo 360 px),
+  dalej alfa 0 - `rozszerzenia-skrypty/fade_alpha.py 0.6 <pliki>`, uruchamiany na końcu, po skryptach map; wcześniej do 0 na zewnętrznej krawędzi). Dorysowanie: model LaMa (inpainting) + kopie pasów
   ryciny: prawo = kopia sąsiedniego pasa (Herd, Kłos) albo lustro przy krawędzi (Słoneczny, Pełzacze; oś lustra 1 / 7 px przed krawędzią, bo oryginały mają tam
   ciemną kolumnę / miękki brzeg), dół = kopia dolnego pasa, styki zszyte LaMa, góra = kolor nieba. Skrypty: `content/mapy/rozszerzenia-skrypty/`.
   **Kłos od 2026-12-11 (v2, `klos_ext.py`):** prawa strona bez kopii rzeki i mierzei - pasy tła i las z kol. 1690-1989 (dobór źródła i przesunięcia,
@@ -259,6 +260,8 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   Ostatnie 6 wierszy i 7 kolumn oryginału (rozmyty brzeg) zastąpione. Linie grzbietów na styku śledzone wg rzeczywistego przebiegu (horyzont: stałe nachylenie od x 1958, bo oryginał tuż przy
   brzegu lekko się podgina). Plik we Framerze: `VWkI0f1aV2VMwkyOFHUWPly7nZM.webp` (od 2026-12-11: wygładzony styk w prawym górnym rogu,
   nieregularna dolna kępa drzew + kilka luźnych drzewek, korony przenikają się z oryginałem w 22 px nad krawędzią).
+    Pliki we Framerze od 2026-12-12 (zanik 0,6): Herd `gcDoKSQ1wItUZsktpXpBMEXJuUA.webp` · Słoneczny `xE418wsb7UJoOJ8FlOnwyU0gQJA.webp` ·
+  Kłos `NpOLUa2RucMPt3swvNSub23G8.webp` · Pełzacze `XwWEPMRAnPZ3LulJQM6dajYZaj8.webp` (wszystkie 8 wariantów; starsze nazwy plików niżej nieaktualne).
   **Pinezki** po rozszerzeniu: centerAnchorX **38,46 %** (= 50 % / 1,3), Y przeliczone (y + 25) / 1,5: miejsce 51,5 → **51 %**, start spadania 45,5 → **47 %**,
   cel znikania 48,5 → **49 %** (wartości „51,5 / 45,5 / 48,5” niżej = względem dawnego kadru). **Pinezki** (od 2026-12-10, pozycje 1:1 ze starej
   `locations-map` `zr0N96A40`): w każdej warstwie ramka 25 × 34 (centerAnchor w %, transformOrigin 50%/100%) + SVG #4F190C - Herd `Sov9wX1QJ` ·
