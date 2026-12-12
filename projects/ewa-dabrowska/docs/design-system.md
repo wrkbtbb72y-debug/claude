@@ -39,8 +39,10 @@ interlinia 110%, Night, h3 - tytuły w widoku List na `/projects`); reszta listy
 Komponenty przeniesione z robocze: work-image-reveal `mgqTauKA6`, bar-line (switch) `njZpInVQw`, work-row curtain `y1tAX1jJE`
 (opis działania jak w robocze; ID w `framer-map.md`).
 
+**ED Official - Body 1 `XPPeAIioJ` i Body 2 `Q3bQosXBo` od 2026-12-12: Instrument Serif 400** (było ABC Arizona Mix Condensed Trial 300; rozmiary bez zmian).
+
 **ED Official - tablica typografii (2026-12-12):** design page **Fonty** `hGGeRWpBi`, ramka „Typografia - ED Official” `I5wfzkoxQ`:
-3 kroje (Instrument Serif, ABC Diatype Trial, ABC Arizona Mix Condensed Trial) i 12 presetów z parametrami, miejscem użycia i próbką na żywym presecie.
+2 kroje (Instrument Serif, ABC Diatype Trial; ABC Arizona zastąpiony 12.12) i 12 presetów z parametrami, miejscem użycia i próbką na żywym presecie.
 Stan 12.12: Intro Statement nieużywany; font bez presetu (ABC Diatype) w practice-num-01..04 (Home), Footer Bar „Reach out”, Intro Subtext label,
 work-image-reveal Title. Przy zmianie presetów zaktualizuj opisy na tablicy (próbki zmieniają się same).
 
