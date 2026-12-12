@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-12 · ED Official: kreski równo z treścią (40 / 24 / 16) - ✅
+- Prośba Piotra („wyrównaj”): kreski nie wystają już poza treść.
+- navi-top `kXt1_NbzS`: `navi-line-wrap` `ErEdWOD9N` padding 24 → 0, rozpórki 1 px `bwOVhbEb2` / `YsaC8QhzR` po bokach kreski, gap podpięty
+  pod nową zmienną liczbową **Line inset** `dw49snJXC` (domyślnie 23 = 24 px). Instancje w szablonie: Desktop 39, Tablet / Tablet landscape 23,
+  Phone L / S 15. Zmienna paddingu się nie podpinała („Expected a variable resolving to number”), a rozpórki 0 px dają ostrzeżenie lintera - stąd 1 px.
+- Home: bar-line w pasku „Explore projects” `D23WtL5gY` L/R 24 → **40 / 24 / 16**, w pasku „My Journey” `oOnsCDydb` Desktop 16 → **40** (T/P w stacku z paddingiem).
+- Footer Bar `nF0tJCDj3`: bar-line `F52GXtHl6` 16 → **40** (Desktop), **24** (Tablet), 16 (Phone).
+
 ### 2026-12-12 · ED Official: boczne paddingi 40 / 24 / 16 na wszystkich stronach, w nawigacji i stopce - ✅
 - Prośba Piotra, ma obowiązywać na każdej podstronie (zasada w `CLAUDE.md` projektu i `design-system.md`).
 - Ustalenie: oficjalny projekt to **ED Official** `1pgu05VffCG4txkvvbcD` (dawne „Heavy Professionals”), robocze rzeczy w **ED robocze** `gMKkn1ektXgFZXROgJCy`.
@@ -14,7 +22,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Home `augiA20Il`: Hero `m7co9cwAL` Tablet 40 → **24**; bottom elements `jmG4wNrd5` (absolute) L/R 60 → **40 / 24 / 16**; Content-wrappery
   `C9Lm4Kt5r`, `L3ltpStgn` i About-wrapper `rcotfbjpO` Desktop 60 → **40**; Scroll runway `KWZ3Trn6Y` Desktop 32 → **40**, Tablet 32 → **24**.
 - Projects `Fpug2BJ7t`: Intro-section `S26bLNKJM` Desktop 60 → **40**, Tablet / Phone 60 → **0** (ramka main daje 24 / 16; wcześniej sumowało się do 84 / 76).
-- Bez zmian: kreski (inset 24 / 16), wewnętrzne odstępy elementów. Plan bez branchy - zmiana od razu w głównej wersji, cofnięcie w historii wersji Framera.
+- Bez zmian: wewnętrzne odstępy elementów (kreski wyrównane osobno, wpis wyżej). Plan bez branchy - zmiana od razu w głównej wersji, cofnięcie w historii wersji Framera.
 
 ### 2026-12-12 · /prace Locations v3: mapy także jako PNG bez strat - ✅
 Prośba Piotra: mapy w najlepszej jakości, bez strat. W repo `content/mapy/png/` (4 pliki PNG z przezroczystością, opis w README tam). Skrypty puszczone jeszcze raz z zapisem PNG na każdym kroku; w Herdzie i Kłosie w dorysowanych prawych fragmentach wstawione piksele z zatwierdzonej wersji WebP, żeby wygląd był 1:1. Framer dalej używa WebP.

@@ -30,7 +30,9 @@ Pasek „Explore projects”: wysokość 59px, padding poziomy 100px.
 (np. ramka `main` 24 + sekcja 0 = 24, a nie 24 + 60). W ED Official:
 - navi-top: kontrolka *Navi-main-padding* na instancji w szablonie = 36 / 20 / 12, bo `navi-row` w komponencie ma własne 4 px;
 - szablon Navi-Footer ma 5 breakpointów: Desktop → 40, Tablet i Tablet landscape → 24, Phone L i Phone S → 16;
-- kreski (pod paskiem nawigacji, w paskach sekcji, w Footer Bar) zostają szersze od treści (inset 24 / 16) - to nie padding.
+- kreski też są równo z treścią (od 2026-12-12): pod paskiem nawigacji kontrolka *Line inset* = 39 / 23 / 15 (gap wokół kreski
+  + rozpórki 1 px po bokach, bo Framer nie podpina zmiennej pod padding ani piny); kreski w paskach sekcji Home i w Footer Bar
+  mają piny L/R 40 / 24 / 16.
 
 ## Kolory
 
