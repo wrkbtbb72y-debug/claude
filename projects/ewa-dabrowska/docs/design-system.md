@@ -59,6 +59,12 @@ work-image-reveal Title (Intro Subtext label od 12.12 na presecie Button). Przy 
 
 ## Kolory
 
+**ED Official - kolory tekstu (stała zasada Piotra, 2026-12-12):** każdy czarny tekst ma token **Text Black** (`2f9d9b90-2398-41eb-84b8-65541b7b1da3`, rgb(27,27,27)),
+każdy wyszarzony - token **Text Grey** (`ddd15e2b-5a19-4c64-b16d-584d754d4ba3`, rgb(142,142,142)). Dotyczy presetów, tekstów na stronach i w komponentach, wszystkich breakpointów.
+Nie wpisuj koloru tekstu ręcznie (rgb/rgba) ani nie używaj do tekstu tokenów Ink / Night / Muted. Biel (tekst na ciemnym) bez zmian.
+Wprowadzone 12.12: 10 presetów (Heading 2, 3, 4, Caption big, Caption small, Footer CAPI, Footer CAPI Active, Footer Serif Link, Intro Statement, Works List Title) i 84 teksty.
+Tabela niżej opisuje głównie ED robocze.
+
 | Token / wartość | Gdzie | Uwagi |
 |---|---|---|
 | `Black` token — `rgb(31,31,31)` (ID `0397fb76-20a8-4fdc-ba50-854349caca2b`) | tekst na jasnym tle | starszy token |
