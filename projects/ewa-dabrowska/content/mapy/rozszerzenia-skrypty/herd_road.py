@@ -9,7 +9,7 @@ from scipy.ndimage import gaussian_filter, binary_erosion, binary_dilation, map_
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 U = 324
-prev = np.array(Image.open(f"{HERE}/out/location-herd-v3-map-extended-copy.webp").convert("RGBA"))
+prev = np.array(Image.open(f"{HERE}/out/location-herd-v3-map-extended-right.webp").convert("RGBA"))   # base: herd_right.py
 src = prev[..., 0].astype(np.float32)
 cv = src.copy()
 yc = lambda x: U + 1022 + 0.16 * (x - 1400)          # road centre line (canvas)

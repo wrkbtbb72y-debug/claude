@@ -237,8 +237,11 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   **Herd od 2026-12-12 (`herd_road.py`):** biała droga, która w oryginale chowa się za drzewami (ok. x 1430, y 1030 przy skali 2000), pojawia się znowu
   na przedłużeniu własnej linii (przez x 1400 / y 1022, nachylenie 0,16) od x ok. 1825 do 2090 (canvas 2600 × 1944; od 2026-12-12 o ok. 20 % dłuższa - 48 px zwykłej drogi powtórzone za x 1900): wychodzi spod korony drzewa
   stojącego przy jej bliższej krawędzi (widoczny dół pnia), biegnie w przesiece między koronami (nieregularne płaty z obrysem w kreskę) i chowa się
-  pod koroną. Pas drogi (droga, skarpa, szraf) przeniesiony z oryginalnej drogi (x 1195-1440) wzdłuż jej linii. Prawa strona i dół jak wcześniej (kopie pasów).
-  Plik we Framerze: `t7MP50DnGSF7mOu6zd9pUbX0.webp`.
+  pod koroną. Pas drogi (droga, skarpa, szraf) przeniesiony z oryginalnej drogi (x 1195-1440) wzdłuż jej linii. Prawa strona (od 2026-12-12, `herd_right.py`): zabudowa od y 670 do linii koron
+  opadającej w prawo (ok. 905 przy x 1990 → 1200 przy x 2600) z quiltingu zabudowy oryginału (bez dróg, koron i łąki nad rzeką; głębsze rzędy
+  ze źródła powiększonego 1,25×) - bez kopii skrzyżowania dróg, mniej koron; niżej korony z dawnej kopii z nowym nierównym obrysem w kreskę;
+  na styku z oryginałem (x ok. 1965-2150) jedna dorysowana korona zakrywa rozmyty szew. Dół jak wcześniej (kopia pasa).
+  Plik we Framerze: `5AKNF4MHPCyHhcpgCwkiPfhZ8.webp`.
   **Słoneczny Stwór od 2026-12-12 (v2, `slon_ext.py`):** prawa strona bez lustra - naturalne przedłużenie z kolumn 1705-1990 (na prawo od panoramy miasta)
   w dwóch warstwach przesuwanych wzdłuż własnego nachylenia: dalszy brzeg z lasem i niebo 0,12 px w dół na px w prawo, bliski las i łąka 0,36 (skos lasu),
   warstwy łączone przenikaniem w połowie szerokości rzeki (rzeka się poszerza), kafle 130 px ze szwem min. błędu, bez powtarzania tego samego źródła obok siebie.

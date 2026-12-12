@@ -21,6 +21,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   widać dół pnia, żeby było jasne, że to poziom gruntu): droga od x ok. 1825 do 2060, wychodzi spod korony drzewa, którego pień stoi na bliższej
   krawędzi drogi; dalej biegnie w przesiece przez korony i chowa się pod kolejną. Pas drogi przeniesiony z oryginału wzdłuż jej linii (ten sam styl).
 - Poprawka (Piotr: odcinek ok. 20 % dłuższy): widoczna droga ok. 1840-2090 zamiast 1840-2045 (za x 1900 powtórzone 48 px zwykłej drogi).
+- Prawa strona (Piotr: mniej białych drzew, więcej zabudowy z góry, bez powielania układu drogi): pas z prawej był kopią sąsiedniego
+  (powtarzał skrzyżowanie dróg). Teraz zabudowa z fragmentów oryginału bez dróg, sięga niżej (linia koron opada w prawo), korony dopiero pod nią.
 
 ### 2026-12-12 · /prace Locations v3: Słoneczny Stwór - prawa strona bez lustra - ✅
 - Piotr: w drugim zdjęciu nie robić lustrzanego odbicia prawej części, tylko naturalną kontynuację (lustro dawało „motyla” z dalszego brzegu i lasu).
