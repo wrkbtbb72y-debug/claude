@@ -235,10 +235,10 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   w stronę kamery (w dół, lekko w prawo - rzeka się nie poszerza; czubek brzegu przy krawędzi oryginału zastąpiony lądem), z lewej woda z liniami przedłużonymi z oryginału; usunięta kopia czubka brzegu na wodzie w dolnym pasie.
   Brzegi w dorysowanej części nieregularne (bez cypelków). Dół (od 2026-12-11) bez kopii pasa: łąka, las, lewy brzeg ze skarpą, woda i droga przedłużone naturalnie. Lewa część jak wcześniej. Plik we Framerze: `uF0qJCadtRlkAapuJAO4CYuRVE.webp`.
   **Herd od 2026-12-12 (`herd_road.py`):** biała droga, która w oryginale chowa się za drzewami (ok. x 1430, y 1030 przy skali 2000), pojawia się znowu
-  na przedłużeniu własnej linii (przez x 1400 / y 1022, nachylenie 0,16 jak jej widoczny koniec) w prześwicie między koronami, x ok. 1690-1825:
-  szer. ok. 37 px, obrys, szraf pod drogą, ciemniejszy szraf pod koronami nad nią; lewy koniec wychodzi spod łuku krawędzi korony, dół częściowo
-  zasłania korona bliżej kamery. Rysowana tylko poza koronami (korony = jasne gładkie plamy). Prawa strona i dół rozszerzenia jak wcześniej (kopie pasów).
-  Plik we Framerze: `2DgS4xgYmjkcW8QnAKNpCcnKFE.webp`.
+  na przedłużeniu własnej linii (przez x 1400 / y 1022, nachylenie 0,16) od x ok. 1825 do 2060 (canvas 2600 × 1944): wychodzi spod korony drzewa
+  stojącego przy jej bliższej krawędzi (widoczny dół pnia), biegnie w przesiece między koronami (nieregularne płaty z obrysem w kreskę) i chowa się
+  pod koroną. Pas drogi (droga, skarpa, szraf) przeniesiony z oryginalnej drogi (x 1195-1440) wzdłuż jej linii. Prawa strona i dół jak wcześniej (kopie pasów).
+  Plik we Framerze: `64DrCY78sW1gLHpYuel1wW0BjnU.webp`.
   **Słoneczny Stwór od 2026-12-12 (v2, `slon_ext.py`):** prawa strona bez lustra - naturalne przedłużenie z kolumn 1705-1990 (na prawo od panoramy miasta)
   w dwóch warstwach przesuwanych wzdłuż własnego nachylenia: dalszy brzeg z lasem i niebo 0,12 px w dół na px w prawo, bliski las i łąka 0,36 (skos lasu),
   warstwy łączone przenikaniem w połowie szerokości rzeki (rzeka się poszerza), kafle 130 px ze szwem min. błędu, bez powtarzania tego samego źródła obok siebie.
