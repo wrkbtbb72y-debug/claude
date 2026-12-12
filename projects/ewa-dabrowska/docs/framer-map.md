@@ -221,7 +221,7 @@ widoczna na Tablet/Phone; nowa ukryta na Tablet/Phone. Tło sekcji jak stara (rg
   Warianty (od 2026-12-12): **Default** `xXBcw0vsv` (pigułka Night, radius 99, padding 10/18, Meta biały + strzałka; hover `kX9U8eTPE` z Ink; nadal na /prace),
   **Outline** `H02rBKbms` (radius 0, ramka 1 px Night, bez tła, padding 10/16, gap 6, Meta Night, strzałka Night; hover `cOxqvN28w`: tło Night, napis i strzałka białe)
   i **Filled** `kDCMUruHr` (jak Outline, ale tło Night, napis i strzałka białe; hover `BXf1CX_gQ`: tło i ramka Ink).
-  Na Works do porównania: kafelki 01 i 03 = Outline, 02 i 04 = Filled (instancje `wEO0d6XDX`, `bujb4QMM4` / `Hk5rwc19W`, `ugIOlGZWT`; wariant przez `$control__variant` z ID wariantu).
+  Na Works wszystkie 4 kafelki = **Outline** (decyzja 2026-12-12; instancje `wEO0d6XDX`, `Hk5rwc19W`, `bujb4QMM4`, `ugIOlGZWT`; wariant przez `$control__variant` z ID wariantu). Filled zostaje w komponencie jako zapas.
 - **Zmiana mapy:** komponent **locations-map (tiles)** `nOWlx9rUb` - warianty **z pinezką** Herd `Fm7Vb_6Df` / Słoneczny Stwór `Aw0L7tnbE` / Kłos `TAjUnv7z2` /
   Pełzacze `HiDpOiqJt` + (od 2026-12-11) **bez pinezki** (ta sama rycina, wszystkie pinezki schowane): Herd - no pin `BvmGNVVHH` · Słoneczny Stwór - no pin `vsjYAYv46` ·
   Kłos - no pin `XxOyvZrx5` · Pełzacze - no pin `ZRShn_9xh` (drugi rząd na canvasie, top 557)
