@@ -63,6 +63,15 @@ work-image-reveal Title (Intro Subtext label od 12.12 na presecie Button). Przy 
 każdy wyszarzony - token **Text Grey** (`ddd15e2b-5a19-4c64-b16d-584d754d4ba3`, rgb(142,142,142)). Dotyczy presetów, tekstów na stronach i w komponentach, wszystkich breakpointów.
 Nie wpisuj koloru tekstu ręcznie (rgb/rgba) ani nie używaj do tekstu tokenów Ink / Night / Muted. Biel (tekst na ciemnym) bez zmian.
 Wprowadzone 12.12: 10 presetów (Heading 2, 3, 4, Caption big, Caption small, Footer CAPI, Footer CAPI Active, Footer Serif Link, Intro Statement, Works List Title) i 84 teksty.
+**Elementy przy czarnym tekście też Text Black** (zasada Piotra, 2026-12-12): podkreślenia, strzałki, ikony, linie pod paskami.
+- Ramki (linie z wypełnieniem) - token Text Black: bar-line na Home `D23WtL5gY`, bar-line w Footer Bar `F52GXtHl6`, kreska przełącznika `zY2DMM6gd` (komponent bar-line (switch)).
+- SVG i ikony obrazkowe - **Framer nie pozwala podpiąć tokenu** (warstwa SVG nie ma wypełnienia, a `var(--token…)` wpisany w kod SVG nie działa - sprawdzone 12.12). Dlatego mają kolor
+  rgb(27,27,27) (wartość Text Black) wpisany w plik i **bez filtra Invert**. Przy zmianie wartości Text Black trzeba je podmienić ręcznie. Lista: podkreślenia Grid/List
+  `KLzatwPsr` / `m7JJyr3cM` i strzałka ↗ `pdmLnSwik` (Projects, już były 27), w Navi-Footer: hand-underline „Get in touch” `gGN8_IW__`, Arrow-up „Back to top” `gzOj4AB0d`,
+  ramka przycisku kopiowania `F94DteMKJ`, linie hand-rule `QY07Geo44` / `vqN5CMJLP`; ikona przy „Explore projects” `v7rRwP7Xs` (Home), koperta w Footer Bar `CiARBw6J_`.
+  Wcześniej część z nich była białym SVG odwróconym filtrem Invert 100 %.
+- Bez zmian (białe, przy białym tekście): strzałka works-arrow w Intro Subtext, podkreślenie „Read more”, ikona w pasku About (`hOnyJt4X0`).
+
 Tabela niżej opisuje głównie ED robocze.
 
 | Token / wartość | Gdzie | Uwagi |
