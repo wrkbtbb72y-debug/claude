@@ -15,6 +15,8 @@ są względem tego folderu** (np. `docs/brief.md` = `projects/ewa-dabrowska/docs
   - **ED robocze** (szkice i nowe strony przed przeniesieniem do Official): https://framer.com/projects/ED-robocze--gMKkn1ektXgFZXROgJCy
     (project ID `gMKkn1ektXgFZXROgJCy`; dawniej „Ewa Dąbrowska Official” - większość ID w `docs/framer-map.md` dotyczy tego projektu).
   - Jeśli Piotr nie powie, w którym projekcie pracujemy - zapytaj.
+  - **Przenoszenie z robocze do Official (zasada Piotra, 2026-12-12):** każdy przeniesiony preset tekstu („font”) trafia tymczasowo do folderu
+    **fonty robocze** w Assets → Text Styles (`cMbWcaX_C`), a przeniesione komponenty do folderu w Assets → Components (np. „Projects”).
 - **Produkcja:** jeszcze nieopublikowana — domena: _TODO_
 - **Materiały od artystki (Google Drive):** portfolio PDF, zdjęcia Ewy, zdjęcia prac —
   https://drive.google.com/drive/folders/1ODdjKarffSbNv4YrUwelKkm0PLBD317T
