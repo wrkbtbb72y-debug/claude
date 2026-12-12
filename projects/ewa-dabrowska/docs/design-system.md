@@ -45,7 +45,7 @@ Komponenty przeniesione z robocze: work-image-reveal `mgqTauKA6`, bar-line (swit
 Footer CAPI `ru57XDykO`, Footer CAPI Active `fZSr3Wt51` i w 7 tekstach z fontem ustawionym ręcznie (wagi 300 → 400). Official nie używa już fontów Trial.
 
 **ED Official - Heading 4 `tLQzcbNsH` (dawniej Body 3, nazwę zmienił Piotr) od 2026-12-12 ma tag h4** (było p; wariant `t9x28WBXu` też).
-Instrument Serif 18 / P 16. Używany w podtytule hero Home „on Humans, Animals and the Earth” `eBvZBRowr` (warstwa ma h4 na D/T/P).
+Instrument Serif 18 / P 16. Był używany w podtytule hero Home `eBvZBRowr`; od 12.12 ta warstwa ma tekst „Explore Works” i preset Button (zmiana Piotra), więc Heading 4 jest obecnie nieużywany.
 
 **ED Official - preset Button `hlV5_YYPM` (2026-12-12, prośba Piotra: osobny styl na przyciski):** Instrument Sans 400, 15 px (od 12.12, było 14), interlinia 145 %, odstęp 0, biel, tag p,
 bez wersji na breakpointy. Używany w „View selected works” (`BgKX6rKnI`, komponent Intro Subtext `vTPnZsDE8`, oba warianty) i „Read more” w About na Home (`dFlKp6nsT`, D/T/P; wcześniej Caption). Tekst bez ręcznych nadpisań fontu - wygląd zależy tylko od presetu.
