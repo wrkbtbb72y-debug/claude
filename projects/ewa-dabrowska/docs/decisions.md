@@ -9,6 +9,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Piotr: droga po lewej, która chowa się za drzewami, ma po jakimś odcinku znów wyjść zza drzewa bardziej z prawej i biec dalej w prawo.
 - Zrobione: dorysowany odcinek tej samej drogi (szerokość, obrys, szraf pod spodem jak w oryginale), ok. 150 px na prawo od miejsca, gdzie znika;
   wychodzi zza korony i chowa się za kolejną, przed koroną dalej od kamery. Próby z dorysowanymi małymi koronami na końcach odrzucone (wyglądały na doklejone).
+- Poprawka (Piotr: pojawia się za szybko i wygląda, jakby była w koronach drzew, a nie na ziemi): droga wraca dopiero ok. 700 px dalej (x ok. 2110-2290,
+  w dorysowanej części) i jest rysowana tylko w prześwitach między koronami - korony ją zasłaniają, nie leży na nich. Przesieki wycinane w koronach odrzucone
+  (nie łączyły się z obrysami koron).
 
 ### 2026-12-12 · /prace Locations v3: Słoneczny Stwór - prawa strona bez lustra - ✅
 - Piotr: w drugim zdjęciu nie robić lustrzanego odbicia prawej części, tylko naturalną kontynuację (lustro dawało „motyla” z dalszego brzegu i lasu).
