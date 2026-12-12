@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-12 · ED Official: lista prac z robocze na stronie Projects - ✅
+- Prośba Piotra: sekcja „projects list” z ED robocze (Works, wersja Desktop Large) w miejsce stacka „next section” `JKqjfxS79` na `/projects`.
+- Wybór Piotra: **pełne przeniesienie** - kolekcja Works (27 prac, 53 zdjęcia z alt-tekstami, referencje Previous / Next), 3 komponenty
+  (work-image-reveal, bar-line (switch), work-row curtain), przełącznik Grid / List z kreską sterowaną scrollem, 4 kolumny z paralaksą, widok listy.
+- Fonty i kolory na systemie Official: Instrument Sans → ABC Diatype Trial; przełącznik Heading 2 `XuT79LtD0` (zamiast Heading 3 i
+  „tytuły stron małe” z robocze - na każdym breakpoincie ten sam), podpisy Caption `LGS6bhelZ`, tag kategorii Heading 3 `DjDtRUwix`
+  (prawie to samo co „Works List Tag”, więc bez duplikatu), nowy preset **Works List Title** `B1A7GIm58` (Instrument Serif 28 / 110%, Night, h3).
+- Bez linków do stron prac - w Official nie ma `/prace/:slug` (do zrobienia, backlog).
+- Phone: kolumny w siatce mają szerokość 100% zamiast 1fr (z 1fr zwężały się do kilku px) i nie mają paralaksy (jak w robocze).
+- Zmiany poszły od razu do głównej wersji (plan bez branchy); cofnięcie w historii wersji Framera. Strona nieopublikowana.
+
 ### 2026-12-12 · ED Official: kreski równo z treścią (40 / 24 / 16) - ✅
 - Prośba Piotra („wyrównaj”): kreski nie wystają już poza treść.
 - navi-top `kXt1_NbzS`: `navi-line-wrap` `ErEdWOD9N` padding 24 → 0, rozpórki 1 px `bwOVhbEb2` / `YsaC8QhzR` po bokach kreski, gap podpięty

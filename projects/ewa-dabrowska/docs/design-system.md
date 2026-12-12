@@ -34,6 +34,11 @@ Pasek „Explore projects”: wysokość 59px, padding poziomy 100px.
   + rozpórki 1 px po bokach, bo Framer nie podpina zmiennej pod padding ani piny); kreski w paskach sekcji Home i w Footer Bar
   mają piny L/R 40 / 24 / 16.
 
+**ED Official - presety i komponenty listy prac (2026-12-12):** nowy preset **Works List Title** `B1A7GIm58` (Instrument Serif 400, 28 px,
+interlinia 110%, Night, h3 - tytuły w widoku List na `/projects`); reszta listy na istniejących presetach Official (Heading 2, Caption, Heading 3).
+Komponenty przeniesione z robocze: work-image-reveal `mgqTauKA6`, bar-line (switch) `njZpInVQw`, work-row curtain `y1tAX1jJE`
+(opis działania jak w robocze; ID w `framer-map.md`).
+
 ## Kolory
 
 | Token / wartość | Gdzie | Uwagi |

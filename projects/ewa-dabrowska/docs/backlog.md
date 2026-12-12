@@ -17,6 +17,13 @@
 - [ ] Rozważyć pasek stopki (footer-bar-fixed) jak na `/prace`.
 - [ ] Opis (Description, rich text): brak stylu dla H1/H2 w tekście - dodać, gdy opisy będą miały nagłówki.
 
+## ED Official: strona Projects (2026-12-12)
+
+- [x] Lista prac z robocze (Grid / List, CMS Works) w miejsce „next section” (2026-12-12).
+- [ ] Strona projektu `/prace/:slug` (lub `/projects/:slug`) w Official i linki z kafelków / wierszy listy.
+- [ ] Intro-section i lista: sprawdzić odstępy na Tablet / Phone w Preview (intro ma własny padding 40 + main 24 / 16).
+- [ ] Kłos nie ma roku - w liście zostaje samotna kropka „·” po miejscu (też w robocze); uzupełnić rok albo ukrywać kropkę.
+
 ## P0 — przed publikacją
 
 - [ ] **Link do mapy Słonecznego Stwora** - przycisk „See on Map” (`SrR4aksza`) i „See more” w panelu Locations nie mają linku.

@@ -14,6 +14,25 @@
 
 Kopia Home (2026-12-06) w osobnym projekcie **Heavy Professionals** (`1pgu05VffCG4txkvvbcD`) - inne ID węzłów, szczegóły w `decisions.md`.
 
+### ED Official: strona Projects `/projects` `Fpug2BJ7t` (2026-12-12)
+
+Breakpointy Desktop `ZjEaaStc1`, Tablet `eVsIWaTfQ`, Phone `oDR5W1m24`; szablon Navi-Footer `eXZyJj6ik`. Zmienna strony **View** `yCNS6gv4T`
+(string, `gallery` / `list`, query param `view`). W main `xOk9Itpre`: Intro-section `S26bLNKJM` → **projects list** `Ka5q2LxFK`
+(przeniesiona z ED robocze, sekcja `US1iUm93C` w wersji Desktop Large; maxWidth 1520, padding boczny D 40 / T 0 / P 0, bo main ma 0 / 24 / 16)
+→ znaczniki scrolla `y8qrb77MH` (`switch-line-show`, 0-30 px) i `hZT1YmLMo` (`switch-line-hide`) dla kreski pod przełącznikiem.
+- przełącznik `zJWrx6eck`: Grid `w78pDJNZW` / List `klgXCk_om` (Set Variable View), preset Heading 2 `XuT79LtD0`; bar-line `WFixoUnFc`.
+- **works-columns** `c71iNjLDr` (widok Grid): 4 listy CMS z paralaksą 88/92/96/100 - `F3hhrDhwL`, `Akx3aOsV0`, `QWE0OrqFt`, `M_65dwicC`
+  (filtr Show on Works = On i Works column = 1/2/3/4), w każdej instancja work-image-reveal. Phone: siatka 2 kolumny, bez paralaksy, kolumny width 100%.
+- **works-list** `uUEzf1run` (widok List, `<ul>`): wiersz `r4inptKm3` z kurtyną hover, tytułem (Works List Title), miejscem · rokiem, kategorią i zdjęciami.
+- **Bez linków do stron prac** (w Official nie ma jeszcze `/prace/:slug`), więc bez kursora „pointer”.
+
+Komponenty (Official, 2026-12-12): **work-image-reveal** `mgqTauKA6` (Rest `KiyCdCMQm`, hover `QId4wbNB4`), **bar-line (switch)** `njZpInVQw`
+(Visible `bMvGiCha0`, Hidden `Gw1NccVAS`), **work-row curtain** `y1tAX1jJE` (Rest `LUF6s6v8j`, Active `lILmpthBx`).
+
+CMS w Official: **Works** `FFbJUpHDa` - 27 prac (bez pustego szkicu), te same pola co w robocze, inne ID. Najważniejsze: Title `W9dTpoMPQ`,
+Slug `LvhSEknoj`, Show on Works `xEuM54mgH`, Year `M2WFSGrF4`, Category `DelUlOiiY`, Cover image `ENeVKrdEC`, Gallery `FWmJ_rvoi`,
+Location `awK3BngDg`, Works column `sRg13SFmy` (1 `eg_5MpcMi`, 2 `BB8DmFgJr`, 3 `EoCvA5_90`, 4 `nQRtEzFKr`), Previous / Next work `m0Ve1j61z` / `npJbQ9T1t`.
+
 Design page (brudnopis): **Robocze** `juyxNVARq` — wersje robocze stopki, About,
 „work-grid — B Index”, sticky-icon, read-more.
 
