@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-12 · ED Official: przeniesione fonty do folderu „fonty robocze” - ✅
+- Prośba Piotra: presety tekstu przeniesione z robocze idą tymczasowo do folderu **fonty robocze** (Assets → Text Styles, `cMbWcaX_C`, folder założył Piotr).
+- Przeniesiony tam **Works List Title** `B1A7GIm58`. Przy okazji 3 komponenty z robocze trafiły do nowego folderu Components → **Projects** `NXOT5LX6e`.
+
 ### 2026-12-12 · ED Official: lista prac z robocze na stronie Projects - ✅
 - Prośba Piotra: sekcja „projects list” z ED robocze (Works, wersja Desktop Large) w miejsce stacka „next section” `JKqjfxS79` na `/projects`.
 - Wybór Piotra: **pełne przeniesienie** - kolekcja Works (27 prac, 53 zdjęcia z alt-tekstami, referencje Previous / Next), 3 komponenty
