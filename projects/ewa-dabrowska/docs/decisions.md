@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-12 · ED Official: tablica Fonty bez stylów tekstowych - ✅
+- Prośba Piotra: na design page Fonty nie używać żadnych stylów tekstowych. 70 tekstów tablicy `I5wfzkoxQ` odłączonych od presetów,
+  z tymi samymi wartościami wpisanymi ręcznie (próbki w rozmiarze Desktop; Footer CAPI Active z podkreśleniem jak w presecie).
+- Koszt: próbki nie aktualizują się już same po zmianie presetu - trzeba je poprawiać ręcznie.
+- Etykiety Heading 1 / 2 / 3 na tablicy (15 px, 500, czerwone) były już ustawione ręcznie przez Piotra - nie ruszane.
+
 ### 2026-12-12 · ED Official: ABC Diatype Trial → Instrument Sans - ✅
 - Prośba Piotra. 5 presetów (Heading 2, Heading 3, Caption, Footer CAPI, Footer CAPI Active, z breakpointami) i 7 tekstów z fontem ustawionym
   ręcznie (numery 01-04 w Practice na Home, „Reach out” w Footer Bar, etykieta w Intro Subtext, tytuł w work-image-reveal) mają Instrument Sans.
