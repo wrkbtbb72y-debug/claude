@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-12 · ED Official: 2 presety bez nazwy zdjęte z listy Assets - ✅
+- Prośba Piotra: usunąć presety bez nazwy `DRIPPfta_` (92 px) i `Cw3wzWJqd` (56 px), nieużywane.
+- To osierocone breakpointy presetu `IEICTtYkw`, którego już nie ma. Framer nie pozwala usunąć breakpointu osobno (tylko przez preset główny),
+  więc usunięte zostały ich wpisy z panelu Assets; same węzły zostają w danych projektu, niewidoczne i nieużywane.
+
 ### 2026-12-12 · ED Official: przeniesione fonty do folderu „fonty robocze” - ✅
 - Prośba Piotra: presety tekstu przeniesione z robocze idą tymczasowo do folderu **fonty robocze** (Assets → Text Styles, `cMbWcaX_C`, folder założył Piotr).
 - Przeniesiony tam **Works List Title** `B1A7GIm58`. Przy okazji 3 komponenty z robocze trafiły do nowego folderu Components → **Projects** `NXOT5LX6e`.
