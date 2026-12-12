@@ -28,6 +28,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Piotr narysował granicę białych drzew (czerwona linia) i prosił, żeby drzewa naturalnie się na niej kończyły. Zrobione: zabudowa do tej linii,
   korony pod nią z nierównym obrysem (płaty wystają lekko nad linię), korony oryginału wystające ponad linię zastąpione zabudową;
   okrągła dorysowana korona na styku usunięta (linia przez nią przechodziła).
+- Piotr: dopracować styk pod linią (rozmazany szraf, ciemna plama, urwane obrysy). Malowane proceduralnie korony wyglądały sztucznie
+  (odrzucone), więc wstawione prawdziwe korony z oryginału z sąsiedniego pasa, z miękkim przejściem.
 
 ### 2026-12-12 · /prace Locations v3: Słoneczny Stwór - prawa strona bez lustra - ✅
 - Piotr: w drugim zdjęciu nie robić lustrzanego odbicia prawej części, tylko naturalną kontynuację (lustro dawało „motyla” z dalszego brzegu i lasu).
