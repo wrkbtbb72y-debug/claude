@@ -34,6 +34,12 @@ Pasek „Explore projects”: wysokość 59px, padding poziomy 100px.
   + rozpórki 1 px po bokach, bo Framer nie podpina zmiennej pod padding ani piny); kreski w paskach sekcji Home i w Footer Bar
   mają piny L/R 40 / 24 / 16.
 
+**Maksymalna szerokość treści: 1600 px (zasada tymczasowa, Piotr, 2026-12-12).** Na razie ustawiona **tylko w pasku nawigacji** (ED Official, komponent
+navi-top `kXt1_NbzS`, oba warianty): `navi-row` `n3k_QFjY7` maxWidth **1608 px** (1600 + własne 4 px paddingu z każdej strony), kreska
+`Navi-line` `nfJXqgJk7` maxWidth **1600 px**, a `navi-line-wrap` `ErEdWOD9N` ma rozkład „center”. Logo, hamburger i kreska trzymają tę samą
+lewą i prawą krawędź przy każdej szerokości. Powyżej 1680 px okna całość jest wyśrodkowana, np. przy 2000 px zaczyna się na 200 px.
+Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekcja listy prac 1520, intro, stopka) jeszcze bez zmian.
+
 **ED Official - presety i komponenty listy prac (2026-12-12):** nowy preset **Works List Title** `B1A7GIm58` (Instrument Serif 400, 28 px,
 interlinia 110%, Night, h3 - tytuły w widoku List na `/projects`); reszta listy na istniejących presetach Official (Heading 2, Caption, Heading 3).
 Komponenty przeniesione z robocze: work-image-reveal `mgqTauKA6`, bar-line (switch) `njZpInVQw`, work-row curtain `y1tAX1jJE`
