@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-12 · /prace Locations v3: Herd - jaśniejszy prawy górny róg - ✅
+Prośba Piotra: w prawym górnym rogu za dużo detali i za ciemno. Dodatkowy krok `herd_corner.py` po `herd_road.py`: od x 1700 do 2300 (płynnie) i powyżej y ~820-1010 (wieś i pola nad linią białych koron) cienkie kreski znikają (domknięcie okrągłym elementem r 2 → 4, rozmycie), a ciemne plamy jaśnieją do 72 %. Korony i droga na dole bez zmian. Plik we Framerze `HiosuW3qcfkPGJKfTASpbgEDvM.webp`, wszystkie 8 wariantów.
+
 ### 2026-12-12 · /prace Locations v3: Pełzacze - górny pas zbocza opada dalej - ✅
 - Piotr: górny pas zbocza za mało idzie w dół w stosunku do krawędzi zbocza pod nim (grzbiet za oryginałem prawie się wypłaszczał).
 - Zrobione: od x 1994 pas ściągnięty w dół tak, że grzbiet trzyma nachylenie oryginału (0,125); przesunięcie pełne na grzbiecie, do 0 przy
