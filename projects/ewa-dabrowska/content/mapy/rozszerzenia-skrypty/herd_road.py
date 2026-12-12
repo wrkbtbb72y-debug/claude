@@ -4,15 +4,15 @@ a hatched bank below it, crown edges overhanging the cut), running the same way 
 Canvas coords: 2600 x 1944, original at (0, 324)."""
 import sys, os, numpy as np
 from PIL import Image
-from scipy.ndimage import gaussian_filter, binary_erosion
+from scipy.ndimage import gaussian_filter, binary_erosion, binary_dilation
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 U = 324
 prev = np.array(Image.open(f"{HERE}/out/location-herd-v3-map-extended-copy.webp").convert("RGBA"))
 cv = prev[..., 0].astype(np.float32)
 
-X0, X1 = (float(sys.argv[1]), float(sys.argv[2])) if len(sys.argv) > 2 else (2100, 2300)
-yc = lambda x: U + 1030 + 0.1 * (x - 1430)          # same line as the visible road (canvas rows)
+X0, X1 = (float(sys.argv[1]), float(sys.argv[2])) if len(sys.argv) > 2 else (1690, 1910)
+yc = lambda x: U + 1189 + 0.15 * (x - 1800)          # through a real gap between crowns (ground level)          # same line as the visible road (canvas rows)
 HW = 18.5                                            # half width ~37 px, as the visible road
 
 SS = 2
@@ -40,7 +40,11 @@ val = np.where(road, 254, val)
 val = np.where(redge, 92, val)
 cap = inroad & ~binary_erosion(open_, iterations=int(1.6 * SS))  # crown edge across the road
 val = np.where(cap, 96, val)
-open_ = inroad | bank
+# shade under the crowns above the road: the ground right below a crown edge is darker
+under = binary_dilation(cr2, iterations=int(9 * SS)) & ~cr2 & (dy < -HW) & (dy > -(HW + 40)) & (xx > X0) & (xx < X1)
+shadeh = under & ((np.floor(xx - 0.35 * yy) % 3.0) < 1.3)
+val = np.where(shadeh, 112, val)
+open_ = inroad | bank | shadeh
 down = lambda a: np.array(Image.fromarray(a.astype(np.float32)).resize((x1 - x0, y1 - y0), Image.BOX))
 o = down(open_)
 v = down(val * open_) / np.maximum(o, 1e-3)
