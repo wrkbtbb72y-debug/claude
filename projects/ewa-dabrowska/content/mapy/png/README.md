@@ -1,0 +1,10 @@
+# Mapy Locations v3 - PNG bez strat
+
+Te same 4 mapy co we Framerze (`../location-*-v3-map-extended.webp`), ale zapisane bez strat (PNG z przezroczystością, 2600 × 1944).
+Do archiwum, druku i dalszej obróbki. Na stronę lepiej wgrywać WebP (lżejszy).
+
+- Wygenerowane 2026-12-12 tymi samymi skryptami (`../rozszerzenia-skrypty/`), z zapisem PNG na każdym kroku (WebP zapisywał ze stratą przy każdym kroku).
+- Słoneczny Stwór i Pełzacze: 1:1 z wersją we Framerze (różnica tylko w szumie kompresji).
+- Herd (ok. 4 % obrazu) i Kłos (ok. 9 %): w dorysowanych prawych fragmentach algorytm przy bezstratnych danych wybrał inne kawałki wzoru,
+  więc tam wstawione są piksele z zatwierdzonej wersji WebP (płynne przejście). Reszta bez strat.
+- Granica jakości: oryginały map od klienta są w JPG, więc ich straty zostają.
