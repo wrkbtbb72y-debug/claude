@@ -44,6 +44,9 @@ Komponenty przeniesione z robocze: work-image-reveal `mgqTauKA6`, bar-line (swit
 **ED Official - od 2026-12-12 ABC Diatype Trial → Instrument Sans** w presetach Heading 2 `XuT79LtD0`, Heading 3 `DjDtRUwix`, Caption `LGS6bhelZ`,
 Footer CAPI `ru57XDykO`, Footer CAPI Active `fZSr3Wt51` i w 7 tekstach z fontem ustawionym ręcznie (wagi 300 → 400). Official nie używa już fontów Trial.
 
+**ED Official - Heading 4 `tLQzcbNsH` (dawniej Body 3, nazwę zmienił Piotr) od 2026-12-12 ma tag h4** (było p; wariant `t9x28WBXu` też).
+Instrument Serif 18 / P 16. Używany w podtytule hero Home „on Humans, Animals and the Earth” `eBvZBRowr` (warstwa ma h4 na D/T/P).
+
 **ED Official - tablica typografii (2026-12-12):** design page **Fonty** `hGGeRWpBi`, ramka „Typografia - ED Official” `I5wfzkoxQ`:
 2 kroje (Instrument Serif, Instrument Sans; ABC Arizona i ABC Diatype zastąpione 12.12) i 12 presetów z parametrami, miejscem użycia i próbką. **Tablica nie używa stylów tekstowych** (prośba Piotra, 2026-12-12) - wszystkie teksty mają wartości wpisane ręcznie (próbki: wartości presetu w rozmiarze Desktop).
 Stan 12.12: Intro Statement nieużywany; font bez presetu (Instrument Sans, dawniej ABC Diatype) w practice-num-01..04 (Home), Footer Bar „Reach out”, Intro Subtext label,
