@@ -48,7 +48,7 @@ Footer CAPI `ru57XDykO`, Footer CAPI Active `fZSr3Wt51` i w 7 tekstach z fontem 
 Instrument Serif 18 / P 16. Używany w podtytule hero Home „on Humans, Animals and the Earth” `eBvZBRowr` (warstwa ma h4 na D/T/P).
 
 **ED Official - preset Button `hlV5_YYPM` (2026-12-12, prośba Piotra: osobny styl na przyciski):** Instrument Sans 400, 14 px, interlinia 145 %, odstęp 0, biel, tag p,
-bez wersji na breakpointy. Używany w „View selected works” (`BgKX6rKnI`, komponent Intro Subtext `vTPnZsDE8`, oba warianty). Tekst bez ręcznych nadpisań fontu - wygląd zależy tylko od presetu.
+bez wersji na breakpointy. Używany w „View selected works” (`BgKX6rKnI`, komponent Intro Subtext `vTPnZsDE8`, oba warianty) i „Read more” w About na Home (`dFlKp6nsT`, D/T/P; wcześniej Caption). Tekst bez ręcznych nadpisań fontu - wygląd zależy tylko od presetu.
 Inne przyciski (Back to top, Grid / List, Explore projects) są nadal na Heading 2 (wersaliki, h2). Tablica Fonty nie ma jeszcze wiersza Button.
 
 **ED Official - tablica typografii (2026-12-12):** design page **Fonty** `hGGeRWpBi`, ramka „Typografia - ED Official” `I5wfzkoxQ`:
