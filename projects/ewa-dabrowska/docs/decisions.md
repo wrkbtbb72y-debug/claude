@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-12 · /prace Locations v3: Kłos - pasy tła po prawej mniej powtarzalne - ✅
+- Piotr: fragment z rzędami drzew i pól po prawej (góra mapy) za bardzo powtarzalny - był złożony z jednego wycinka oryginału 300 px
+  (kępy wracały co ok. 130 px). Teraz paski o różnej szerokości z różnych miejsc oryginału, szwy zszyte; rzędy kęp przerzedzone w prawo.
+
 ### 2026-12-12 · /prace Locations v3: dorysowane pasy map zanikają wcześniej - ✅
 - Piotr: na stronie za dużo widać dorobionych fragmentów - niech zanikają w ustalonych kierunkach trochę wcześniej (albo propozycja).
 - Zrobione na 4 mapach (Herd, Słoneczny, Kłos, Pełzacze): zanik kosinusowy kończy się na 60 % szerokości dorysowanego pasa zamiast na krawędzi
