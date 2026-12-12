@@ -12,6 +12,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Poprawka (Piotr: dół - powtórzone słupy i przesunięta droga z kopii dolnego pasa): dół jako przedłużenie w perspektywie - oryginał powiększony
   względem punktu zbiegu drogi, więc droga i nasyp z drzewami idą dalej w tym samym kierunku, a bliżej kamery stoi kolejna para słupów (większa);
   szraf i kontrast dopasowane do dołu oryginału (miękkie przejście).
+- Poprawka (Piotr: kształty niepotrzebnie powielone w prawie tej samej formie - para słupów z kępami drzew): z powiększenia zostały tylko droga
+  i nasyp z drzewami; las na lewo od nasypu i łąka na prawo od drogi poniżej łączenia dorysowane z fragmentów lasu / łąki bez słupów i bez drzew
+  (linia słupów kończy się na krawędzi oryginału).
 
 ### 2026-12-11 · /prace Locations v3: Kłos - prawa strona bez powtórzonej rzeki - ✅
 - Piotr: w trzecim zdjęciu (Kłos) nie robić lustrzanego odbicia rzeki po prawej (była tam kopia sąsiedniego pasa: druga rzeka z mierzeją).

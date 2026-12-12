@@ -71,6 +71,67 @@ wt = np.clip(wt * np.linspace(0.6, 1.4, nov)[:, None], 0, 1)
 B[ov] = wt * B[ov] + (1 - wt) * A
 cv[Y(YO0):, :XS] = B
 
+# forest left of the embankment: the scaled copy repeated the pylon pair with its tree clumps -> quilted forest instead
+from numpy.lib.stride_tricks import sliding_window_view
+up13 = lambda a: np.array(Image.fromarray(a).resize((int(a.shape[1] * 1.3), int(a.shape[0] * 1.3)), Image.BICUBIC))
+EXF = up13(orig[790:1000, 270:660])           # crowns + dark blobs, no pylons
+EXL = up13(orig[1060:1290, 0:330])            # faint dashed crowns (the lit left part)
+PB, OB = 56, 16
+cF = sliding_window_view(EXF, (PB, PB))[::3, ::3].reshape(-1, PB, PB)
+cL = sliding_window_view(EXL, (PB, PB))[::3, ::3].reshape(-1, PB, PB)
+xL = lambda yo: 595 + 0.545 * (yo - 700)       # embankment's left line (orig coords)
+XQ = int(xL(1620)) + 10
+qy0 = Y(1292) - OB
+fq = cv.copy(); fq[U:U + OH, :OW] = orig
+kn = np.zeros((H, XQ), bool); kn[:Y(1292), :] = True
+rq = np.random.default_rng(7)
+for py in range(qy0, H, PB - OB):
+    for px in range(0, XQ, PB - OB):
+        h_ = min(PB, H - py); w_ = min(PB, XQ - px)
+        T = fq[py:py + h_, px:px + w_]; K = kn[py:py + h_, px:px + w_]
+        C = (cL if px + w_ / 2 < 430 else cF)[:, :h_, :w_]
+        ssd = (((C - T[None]) ** 2) * K[None]).sum((1, 2)) / max(K.sum(), 1)
+        Bq = C[rq.choice(np.argsort(ssd)[:5])]
+        take = np.ones((h_, w_), bool)
+        if K[:, :OB].all() and w_ > OB: take[:, :OB] &= seam_cut(T[:, :OB], Bq[:, :OB])
+        if K[:OB, :].all() and h_ > OB: take[:OB, :] &= seam_cut(T[:OB, :].T, Bq[:OB, :].T).T
+        take |= ~K
+        fq[py:py + h_, px:px + w_] = np.where(take, Bq, T)
+        kn[py:py + h_, px:px + w_] = True
+# soft mask: left of the embankment (12 px clear of its line), below the original
+my0 = Y(YO0)                                   # left of the embankment the blended seam band is replaced too
+yy_, xx_ = np.mgrid[my0:H, 0:XQ].astype(np.float32)
+mq = np.clip((xL(yy_ - U) - 14 - xx_) / 10, 0, 1)
+mq = gaussian_filter(mq, 1.5)
+reg = cv[my0:H, :XQ]
+reg[:] = reg * (1 - mq) + fq[my0:H, :XQ] * mq
+
+# meadow right of the road: no scaled copies of the trees above (they looked duplicated) -> quilted meadow
+EXM = up13(orig[900:1290, 1150:1990])
+cM = sliding_window_view(EXM, (PB, PB))[::3, ::3].reshape(-1, PB, PB)
+cM = cM[(cM < 175).mean((1, 2)) < 0.004]                 # hatch and dots only, no trees / shadows
+xR = lambda yo: 670 + 0.729 * (yo - 700)                  # road's right line (orig coords)
+XM0 = int(xR(1258)) - 20
+fm = cv.copy(); fm[U:U + OH, :OW] = orig
+kn = np.zeros((H, XS - XM0), bool); kn[:Y(1292), :] = True
+for py in range(Y(1292) - OB, H, PB - OB):
+    for px in range(XM0, XS, PB - OB):
+        h_ = min(PB, H - py); w_ = min(PB, XS - px)
+        T = fm[py:py + h_, px:px + w_]; K = kn[py:py + h_, px - XM0:px - XM0 + w_]
+        C = cM[:, :h_, :w_]
+        ssd = (((C - T[None]) ** 2) * K[None]).sum((1, 2)) / max(K.sum(), 1)
+        Bq = C[rq.choice(np.argsort(ssd)[:5])]
+        take = np.ones((h_, w_), bool)
+        if K[:, :OB].all() and w_ > OB: take[:, :OB] &= seam_cut(T[:, :OB], Bq[:, :OB])
+        if K[:OB, :].all() and h_ > OB: take[:OB, :] &= seam_cut(T[:OB, :].T, Bq[:OB, :].T).T
+        take |= ~K
+        fm[py:py + h_, px:px + w_] = np.where(take, Bq, T)
+        kn[py:py + h_, px - XM0:px - XM0 + w_] = True
+yy_, xx_ = np.mgrid[my0:H, XM0:XS].astype(np.float32)
+mm = gaussian_filter(np.clip((xx_ - xR(yy_ - U) - 14) / 10, 0, 1), 1.5)
+reg = cv[my0:H, XM0:XS]
+reg[:] = reg * (1 - mm) + fm[my0:H, XM0:XS] * mm
+
 rows = np.arange(H)
 def tile(xt0, w, c0):
     """target cols xt0..xt0+w from source cols c0.., each layer shifted along its slope"""
