@@ -73,15 +73,8 @@ bot = ~seam_cut(strip[-OVH:], reg[-OVH:], axis=0)       # True = keep strip (abo
 take = np.ones(strip.shape, bool); take[:OVH] = top; take[-OVH:] = bot
 take[:, :OV] = take[:, :OV] & (np.arange(OV)[None, :] >= 0)
 reg[:] = np.where(take, strip, reg)
-# heal the vertical seams with narrow LaMa strips (field lines and clump rows join up)
 import sys; sys.path.insert(0, HERE)
 from outpaint import lama
-by0, by1, bx0 = U + R0 + 20, U + R1, 1900
-rgb = np.repeat(np.clip(out, 0, 255).astype(np.uint8)[..., None], 3, 2)
-crop = rgb[by0:by1, bx0:].copy(); mk = np.zeros(crop.shape[:2], bool)
-for sx in SEAMS:
-    mk[:, max(sx - 9 - bx0, 0):sx + 9 - bx0] = True
-out[by0:by1, bx0:] = lama(crop, mk)[..., 0]
 # thin out the clump rows (field rows y 600-715): about 40 % of the clumps right of x 2080 go, more of them further right
 from scipy.ndimage import label, binary_dilation as bdil, find_objects
 cy0, cy1, cx0 = 596, 718, 2080
@@ -92,13 +85,37 @@ for i, sl in enumerate(find_objects(lab)):
     m = lab[sl] == i + 1
     if m.sum() < 40: continue
     xc = cx0 + (sl[1].start + sl[1].stop) / 2
-    if rng.random() < 0.25 + 0.3 * (xc - cx0) / (W - cx0):
+    if rng.random() < 0.3 + 0.55 * (xc - cx0) / (W - cx0):
         kill[sl] |= m
 kill = bdil(kill, iterations=3)
+# fill: the field from the same rows a little to the side (keeps the field hatch), first offset that is not a clump
+blk = out[cy0:cy1, cx0:].copy(); hw = blk.shape[1]
+bad = bdil(dk, iterations=4)
+todo = kill.copy(); fillv = blk.copy()
+for dxo in (45, -45, 90, -90, 135, -135, 180, -180):
+    xs_ = np.clip(np.arange(hw) + dxo, 0, hw - 1)
+    ok_ = todo & ~bad[:, xs_]
+    fillv[ok_] = blk[:, xs_][ok_]; todo &= ~ok_
+fillv[todo] = np.median(blk[~bad])
+fk = gaussian_filter(kill.astype(np.float32), 1.0)
+out[cy0:cy1, cx0:] = blk * (1 - fk) + fillv * fk
+# gradual simplification to the right (2026-12-12, Piotr: further right fewer trees and less detail): thin dark strokes go first
+# (grey closing 3 -> 5 px), the rest is lifted towards the paper tone; background bands and the forest belt (y < ~1000)
+from scipy.ndimage import grey_closing
+FX0, FX1 = 1850, 2600
+t = np.clip((np.arange(W) - FX0) / (FX1 - FX0), 0, 1)
+t = (t * t * (3 - 2 * t))[None, :] * np.clip((1060 - np.arange(H)) / 110, 0, 1)[:, None]
+c3 = grey_closing(out, size=(3, 3)); c5 = grey_closing(out, size=(5, 5))
+simp = np.where(t < 0.5, out + (c3 - out) * (t / 0.5), c3 + (c5 - c3) * ((t - 0.5) / 0.5))
+simp = simp + (gaussian_filter(simp, 0.6) - simp) * np.clip(t * 3, 0, 1)
+out = simp + (250 - simp) * (0.6 * t) * np.clip((250 - simp) / 250, 0, 1) ** 0.6
+# heal the vertical seams with narrow LaMa strips (field lines and clump rows join up)
+by0, by1, bx0 = U + R0 + 20, U + R1, 1900
 rgb = np.repeat(np.clip(out, 0, 255).astype(np.uint8)[..., None], 3, 2)
-crop = rgb[cy0 - 20:cy1 + 20, cx0 - 20:].copy(); mk = np.zeros(crop.shape[:2], bool)
-mk[20:-20, 20:] = kill
-out[cy0 - 20:cy1 + 20, cx0 - 20:] = lama(crop, mk)[..., 0]
+crop = rgb[by0:by1, bx0:].copy(); mk = np.zeros(crop.shape[:2], bool)
+for sx in SEAMS:
+    mk[:, max(sx - 9 - bx0, 0):sx + 9 - bx0] = True
+out[by0:by1, bx0:] = lama(crop, mk)[..., 0]
 g8 = np.clip(out, 0, 255).astype(np.uint8)
 Image.fromarray(np.dstack([g8, g8, g8, prev[..., 3]]), "RGBA").save(f"{HERE}/out/location-klos-v3-map-extended-b2.webp", quality=92, method=6)
 Image.fromarray(g8).crop((1300, 300, 2600, 1000)).save(f"{HERE}/klos/z_rep2.png")

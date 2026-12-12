@@ -13,6 +13,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-12 · /prace Locations v3: Kłos - pasy tła po prawej mniej powtarzalne - ✅
 - Piotr: fragment z rzędami drzew i pól po prawej (góra mapy) za bardzo powtarzalny - był złożony z jednego wycinka oryginału 300 px
   (kępy wracały co ok. 130 px). Teraz paski o różnej szerokości z różnych miejsc oryginału, szwy zszyte; rzędy kęp przerzedzone w prawo.
+- Poprawka (Piotr: im dalej w prawo, tym trochę mniej drzew i detali): kępy w polach rzedną mocniej w prawo, a pasy tła i las od x ok. 1850
+  coraz prostsze i jaśniejsze (jak rozjaśnienie w Herdzie).
 
 ### 2026-12-12 · /prace Locations v3: dorysowane pasy map zanikają wcześniej - ✅
 - Piotr: na stronie za dużo widać dorobionych fragmentów - niech zanikają w ustalonych kierunkach trochę wcześniej (albo propozycja).
