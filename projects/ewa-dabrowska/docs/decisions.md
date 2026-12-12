@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-12 · /prace Locations v3: dorysowane pasy map zanikają wcześniej - ✅
+- Piotr: na stronie za dużo widać dorobionych fragmentów - niech zanikają w ustalonych kierunkach trochę wcześniej (albo propozycja).
+- Zrobione na 4 mapach (Herd, Słoneczny, Kłos, Pełzacze): zanik kosinusowy kończy się na 60 % szerokości dorysowanego pasa zamiast na krawędzi
+  (góra i dół ok. 194 px z 324, prawo 360 px z 600); oryginalny kadr bez zmian. Porównanie przed / po pokazane Piotrowi.
+- Alternatywa, gdyby to było za mało: zmniejszyć warstwy map we Framerze (dziś 130 % × 150 %) albo włączyć clip na ramce map frame `ygIO4y0ID`.
+
 ### 2026-12-12 · /prace Locations v3: Herd - droga pojawia się znowu za drzewami - ✅
 - Piotr: droga po lewej, która chowa się za drzewami, ma po jakimś odcinku znów wyjść zza drzewa bardziej z prawej i biec dalej w prawo.
 - Zrobione: dorysowany odcinek tej samej drogi (szerokość, obrys, szraf pod spodem jak w oryginale), ok. 150 px na prawo od miejsca, gdzie znika;
