@@ -18,8 +18,8 @@ Kopia Home (2026-12-06) w osobnym projekcie **Heavy Professionals** (`1pgu05VffC
 
 Breakpointy Desktop `ZjEaaStc1`, Tablet `eVsIWaTfQ`, Phone `oDR5W1m24`; szablon Navi-Footer `eXZyJj6ik`. Zmienna strony **View** `yCNS6gv4T`
 (string, `gallery` / `list`, query param `view`). W main `xOk9Itpre`: Intro-section `S26bLNKJM` → **projects list** `Ka5q2LxFK`
-(przeniesiona z ED robocze, sekcja `US1iUm93C` w wersji Desktop Large; maxWidth 1520, padding boczny D 40 / T 0 / P 0, bo main ma 0 / 24 / 16)
-→ **Locations** `sB2PiVwIF` (2026-12-13, `<section>`, szer. fill, wys. 100vh, tło #E0DBD2 40 % - na razie pusta; padding boczny D 40 / T 0 / P 0, bo main ma 0 / 24 / 16)
+(przeniesiona z ED robocze, sekcja `US1iUm93C` w wersji Desktop Large; maxWidth 1520, padding boczny D 40 / T 24 / P 16; main bez paddingów od 2026-12-13)
+→ **Locations** `sB2PiVwIF` (2026-12-13, `<section>`, szer. fill, wys. 100vh, tło #E0DBD2 40 % - na razie pusta; padding boczny D 40 / T 24 / P 16)
 → znaczniki scrolla `y8qrb77MH` (`switch-line-show`, 0-30 px) i `hZT1YmLMo` (`switch-line-hide`) dla kreski pod przełącznikiem.
 - przełącznik `zJWrx6eck`: Grid `w78pDJNZW` / List `klgXCk_om` (Set Variable View), preset Heading 2 `XuT79LtD0`; bar-line `WFixoUnFc`.
 - **works-columns** `c71iNjLDr` (widok Grid): 4 listy CMS z paralaksą 88/92/96/100 - `F3hhrDhwL`, `Akx3aOsV0`, `QWE0OrqFt`, `M_65dwicC`
