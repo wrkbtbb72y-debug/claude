@@ -42,6 +42,18 @@ bnd = left ^ binary_dilation(left, structure=np.ones((3, 3), bool))       # pixe
 bnd_l = (~left) ^ binary_dilation(~left, structure=np.ones((3, 3), bool))  # just left of it
 olb = (bnd_l & cb) | (bnd & cn)
 olw = np.clip(gaussian_filter(olb.astype(np.float32), 0.7) * 2.0, 0, 1)
+# lower area (forest slope, y > ~840): no hard line - the old texture dissolves into the new ground over ~200 px (done by x 2580: the old canvas ends at 2600) in
+# irregular patches (the old extension behind the cut continues the texture)
+nz = gaussian_filter(np.random.default_rng(11).standard_normal((H, WMAX)), 14); nz /= nz.std()
+d = (xs - cutw[:, None]).astype(np.float32)
+lf = gaussian_filter(np.random.default_rng(12).standard_normal(H), 40); lf = 40 + 40 * np.clip(lf / lf.std(), -1, 1)
+pw = (d - lf[:, None]) / 230.0 + 0.3 * nz
+ww = np.clip(pw / 0.55, 0, 1)
+ww = np.maximum(ww, np.clip((xs - 2470) / 110.0, 0, 1))   # the old canvas ends at x 2600; ww = ww * ww * (3 - 2 * ww); ww = np.where(d < 0, 0.0, ww)
+ww = gaussian_filter(ww, 1.5)
+lowr = np.clip((yv - 800) / 80, 0, 1)[:, None]
+wnew = wnew * (1 - lowr) + ww * lowr
+olw = olw * (1 - lowr)
 cv = base * (1 - wnew) + new * wnew
 cv = (cv * (1 - olw) + 118 * olw)[:, :WW]
 # gradual simplification to the right (as klos_bands2.py, ramp stretched to the new width; new part: whole height)
