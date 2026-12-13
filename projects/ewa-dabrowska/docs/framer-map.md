@@ -29,6 +29,8 @@ Breakpointy Desktop `ZjEaaStc1`, Tablet `eVsIWaTfQ`, Phone `oDR5W1m24`; szablon 
 - **works-list** `uUEzf1run` (widok List, `<ul>`): wiersz `r4inptKm3` z kurtyną hover, tytułem (Works List Title), miejscem · rokiem, kategorią i zdjęciami.
 - **Bez linków do stron prac** (w Official nie ma jeszcze `/prace/:slug`), więc bez kursora „pointer”.
 
+- **Kafelki Locations (2026-12-13)** - luzem na canvasie strony, poza breakpointami (jeszcze nie na stronie): 4 instancje komponentu **Locations tile** `U5tFslXt5`: Herd `HzIxPxGhj` (wariant No border), Słoneczny Stwór `ujoc3CVyY`, Kłos `aQ0xjeyzh`, Pełzacze `qh3HM8b4D`.
+
 Komponenty (Official, 2026-12-12): **work-image-reveal** `mgqTauKA6` (Rest `KiyCdCMQm`, hover `QId4wbNB4`), **bar-line (switch)** `njZpInVQw`
 (Visible `bMvGiCha0`, Hidden `Gw1NccVAS`), **work-row curtain** `y1tAX1jJE` (Rest `LUF6s6v8j`, Active `lILmpthBx`).
 
