@@ -79,7 +79,7 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 | 18 | Warstwy są ponazywane. | 🟡 | Główne warstwy Home mają nazwy (`framer-map.md`) | Przejrzeć wszystkie warstwy (też w komponentach) — bez „Frame”, „Text”, „Image” |
 | 19 | Ustawione są znaczniki elementów header, nav, main, section, footer. | 🟡 | `header` na wrapperze paska i `nav` w komponencie Nav Bar (2026-11-20); `main` + `section` na `/prace` (2026-12-07: main `Oy88vd5im`, sekcje works-main i locations v2); footer i Home niesprawdzone | Sprawdzić pole HTML Tag w Framerze dla nav-baru, Main, sekcji i stopki |
 | 20 | Wszystkie obrazy mają swój alt-text. | ✅ | 13 zdjęć prac + portret na Home (2026-11-15); 6 grafik dekoracyjnych celowo bez opisu | Każde nowe zdjęcie z alt-textem (`content-guidelines.md`) |
-| 21 | Wszystkie elementy linkujące bez etykiety tekstowej mają swój aria-label. | ⬜ | Linki w nav i stopce w większości niepodpięte (`backlog.md` P0) | Podpiąć linki; aria-label dla logo, ikon Instagram / Facebook, „Back to top” |
+| 21 | Wszystkie elementy linkujące bez etykiety tekstowej mają swój aria-label. | ⬜ | Linki w nav i stopce w większości niepodpięte (`backlog.md` P0) | Podpiąć linki; aria-label dla ikon Instagram / Facebook, „Back to top” (logo w ED Official: link `/` + aria-label od 2026-12-13) |
 
 ## Zasady aktualizacji
 
