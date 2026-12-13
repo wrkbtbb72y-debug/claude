@@ -2535,3 +2535,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   padding górny 600 (wys. auto), więc każda ramka zaczyna się 600 px nad swoim kafelkiem i styka z poprzednią; dopisać tile1 → Variant 1. Mapa zmieni się,
   gdy kafelek jest ok. 600 px pod górą ekranu (przy typowym ekranie ok. 900 px: w dolnej części ekranu, zaraz po wjeździe), i zostanie do następnego kafelka.
   Wygląd kafelków bez zmian. Alternatywa: osobne niewidoczne znaczniki (jak w ED robocze), jeśli moment ma być dokładnie dostrojony.
+- **2026-12-13 - ED Official `/projects`, Locations: tytuł sticky nad mapą + poprawka momentu zmiany mapy** (zgoda Piotra „tak”). Tytuł i image w jednej ramce
+  sticky `xvrSBsd1Q` (100vh): image 80 %, tytuł wypełnia resztę; mapa wyśrodkowana w pionie (piny top 142 / bottom 141 przycinałyby ją przy 80 %).
+  Scroll: gap tiles 600 → 0, tile 2-4 padding górny 600, dopisane tile1 → Variant 1. Piotr w międzyczasie ustawił próg efektu na 1 - przywrócony **0**,
+  bo na nim opiera się wyliczenie paddingu (zachowanie przy 0 sprawdzone wcześniej w ED robocze). Do sprawdzenia w Preview przez Piotra.

@@ -20,13 +20,15 @@ Breakpointy Desktop `ZjEaaStc1`, Tablet `eVsIWaTfQ`, Phone `oDR5W1m24`; szablon 
 (string, `gallery` / `list`, query param `view`). W main `xOk9Itpre`: Intro-section `S26bLNKJM` → **projects list** `Ka5q2LxFK`
 (przeniesiona z ED robocze, sekcja `US1iUm93C` w wersji Desktop Large; maxWidth 1520, padding boczny D 40 / T 24 / P 16; main bez paddingów od 2026-12-13)
 → **Locations** `sB2PiVwIF` (2026-12-13, `<section>`, szer. fill, wys. 100vh, tło #E0DBD2 40 %; padding boczny D 40 / T 24 / P 16)
-  **Budowa (zrobiona przez Piotra, stan 2026-12-13):** Wrapper `pLJXWn4ta` (pion) → **image** `pH6v4NOXN` (sticky top 0, wys. 100vh, z 1, clip) z instancją
-  **map frame** `sfWs_OIYt` (komponent `R9mXNEqJ8`, 798 × 517, top 142; warianty Variant 1 `pojk_CzV9` Herd · 2 `de3w75rSp` Słoneczny Stwór ·
-  3 `cl6EQHV9i` Kłos · 4 `OGy6dXwMU` Pełzacze - w każdym inna warstwa ryciny ma opacity 1; przejście spring 0,8 s) → **text** `TaKRtC7tX` (poziomo, z 2:
-  pusta kolumna `EiNm3UDQT` + **tiles** `sAbBP7wMc`, gap 600). Ramki kafelków (wys. 349, elementId + scroll target): tile 1 `K9BXUnmiZ` (`tile1`),
-  tile 2 `wPxkunkiN` (`tile2`), tile 3 `NBaJwlsrV` (`tile3`), tile 4 `QMnQqNo52` (`tile4`, padding dolny 340); w środku instancje Locations tile.
-  Mapa: Scroll Variant onScrollTarget, **próg 0**, replay: tile2 → Variant 2, tile3 → Variant 3, tile4 → Variant 4 (tile1 bez wpisu). To samo na Tablet / Phone.
-  ⚠ Mapa przełącza się za późno - diagnoza w `decisions.md` (2026-12-13, „mapa nie zmienia się przy wjeździe tile 2”).
+  **Budowa (Piotr + Claude, stan 2026-12-13 wieczór):** Wrapper `pLJXWn4ta` (pion) → **sticky (title + image)** `xvrSBsd1Q` (pion, szer. 100 %,
+  wys. 100vh, sticky top 0, z 1) z: **section heading** `OI6w7GG5B` (wys. 1fr = reszta ekranu, tytuł „Discover the art on site” `tBi7njlhK`) i **image**
+  `pH6v4NOXN` (wys. 80 %, clip, już bez własnego sticky) z instancją **map frame** `sfWs_OIYt` (komponent `R9mXNEqJ8`, 798 × 517, wyśrodkowana w pionie
+  centerAnchorY 50 %; warianty Variant 1 `pojk_CzV9` Herd · 2 `de3w75rSp` Słoneczny Stwór · 3 `cl6EQHV9i` Kłos · 4 `OGy6dXwMU` Pełzacze, w każdym inna
+  warstwa ryciny ma opacity 1; spring 0,8 s) → **text** `TaKRtC7tX` (poziomo, z 2: pusta kolumna `EiNm3UDQT` + **tiles** `sAbBP7wMc`, **gap 0**).
+  Ramki kafelków (wys. auto, elementId + scroll target): tile 1 `K9BXUnmiZ` (`tile1`), tile 2 `wPxkunkiN` (`tile2`) i tile 3 `NBaJwlsrV` (`tile3`)
+  z paddingiem górnym 600, tile 4 `QMnQqNo52` (`tile4`, padding 600 / dół 340); w środku instancje Locations tile. Ramki stykają się bez przerw.
+  Mapa: Scroll Variant onScrollTarget, **próg 0**, replay: tile1 → Variant 1, tile2 → 2, tile3 → 3, tile4 → 4 (te same wartości na Tablet / Phone).
+  Cel jest aktywny, gdy jego góra minie górę ekranu, więc mapa zmienia się, gdy kafelek jest ok. 600 px pod górą ekranu. Wcześniejszy moment = większy padding górny ramek.
 → **scroll-markers** `OiIJwYL_Y` (2026-12-13, absolutny w `main`, góra/dół 0, szer. 1 px, ukryty) - grupa znaczników scrolla dla kreski `bar-line` `WFixoUnFc` pod przełącznikiem widoku: `switch-line-show` `y8qrb77MH` (0-30 px, kreska widoczna) i `switch-line-hide` `hZT1YmLMo` (od 30 px do końca, kreska znika). Nie usuwać - to cele efektu zmiany wariantu.
 → znaczniki scrolla `y8qrb77MH` (`switch-line-show`, 0-30 px) i `hZT1YmLMo` (`switch-line-hide`) dla kreski pod przełącznikiem.
 - przełącznik `zJWrx6eck`: Grid `w78pDJNZW` / List `klgXCk_om` (Set Variable View), preset Heading 2 `XuT79LtD0`; bar-line `WFixoUnFc`.
