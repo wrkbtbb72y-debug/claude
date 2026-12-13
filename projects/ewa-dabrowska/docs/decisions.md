@@ -2539,3 +2539,6 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   sticky `xvrSBsd1Q` (100vh): image 80 %, tytuł wypełnia resztę; mapa wyśrodkowana w pionie (piny top 142 / bottom 141 przycinałyby ją przy 80 %).
   Scroll: gap tiles 600 → 0, tile 2-4 padding górny 600, dopisane tile1 → Variant 1. Piotr w międzyczasie ustawił próg efektu na 1 - przywrócony **0**,
   bo na nim opiera się wyliczenie paddingu (zachowanie przy 0 sprawdzone wcześniej w ED robocze). Do sprawdzenia w Preview przez Piotra.
+- **2026-12-13 - ED Official `/projects`, Locations: mapa na środku ekranu, tytuł 60 px nad nią** (prośba Piotra: mapa wyśrodkowana względem całego ekranu,
+  tytuł podąża za jej górną krawędzią przy skalowaniu). Tytuł przeniesiony do ramki image (stos pionowy, środek, gap 60) nad mapę, pod mapą pusty spacer 48 px
+  (= wysokość tytułu) - dzięki niemu środek mapy = środek ekranu. image na 100 % ramki sticky; pusta ramka „section heading” usunięta. Zastępuje układ 80 / 20.
