@@ -25,7 +25,8 @@
 - [ ] Kłos nie ma roku - w liście zostaje samotna kropka „·” po miejscu (też w robocze); uzupełnić rok albo ukrywać kropkę.
 
 - [x] ~~Komponent kafelka Locations~~ (2026-12-13) - **Locations tile** `U5tFslXt5`, 4 instancje na canvasie Projects. Do zrobienia:
-  - [ ] Wstawić kafelki do sekcji Locations `sB2PiVwIF` i ustawić Tablet / Phone.
+  - [x] ~~Wstawić kafelki do sekcji Locations `sB2PiVwIF`~~ (Piotr, 2026-12-13). Tablet / Phone - do sprawdzenia.
+  - [ ] **Mapa przełącza się za późno** (tile 2 wjeżdża, mapa dalej Herd) - przyczyna i propozycja poprawki w decisions.md (2026-12-13); czeka na zgodę Piotra.
   - [ ] Herd ma wariant No border (bez ramki, dolny padding 36) - zdecydować, czy ujednolicić z resztą.
   - [ ] Podpiąć „See the work link”, gdy będą strony prac; dodać link lokalizacji Słonecznego Stwora.
   - [ ] Kolory tekstu w kafelku: numer i materiał rgba(27,27,27,0.6), tytuł i miejsce token Night - wg zasady powinny być Text Grey / Text Black (nie zmienione, bo to zmienia wygląd).

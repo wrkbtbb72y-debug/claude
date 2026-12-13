@@ -19,7 +19,14 @@ Kopia Home (2026-12-06) w osobnym projekcie **Heavy Professionals** (`1pgu05VffC
 Breakpointy Desktop `ZjEaaStc1`, Tablet `eVsIWaTfQ`, Phone `oDR5W1m24`; szablon Navi-Footer `eXZyJj6ik`. Zmienna strony **View** `yCNS6gv4T`
 (string, `gallery` / `list`, query param `view`). W main `xOk9Itpre`: Intro-section `S26bLNKJM` → **projects list** `Ka5q2LxFK`
 (przeniesiona z ED robocze, sekcja `US1iUm93C` w wersji Desktop Large; maxWidth 1520, padding boczny D 40 / T 24 / P 16; main bez paddingów od 2026-12-13)
-→ **Locations** `sB2PiVwIF` (2026-12-13, `<section>`, szer. fill, wys. 100vh, tło #E0DBD2 40 % - na razie pusta; padding boczny D 40 / T 24 / P 16)
+→ **Locations** `sB2PiVwIF` (2026-12-13, `<section>`, szer. fill, wys. 100vh, tło #E0DBD2 40 %; padding boczny D 40 / T 24 / P 16)
+  **Budowa (zrobiona przez Piotra, stan 2026-12-13):** Wrapper `pLJXWn4ta` (pion) → **image** `pH6v4NOXN` (sticky top 0, wys. 100vh, z 1, clip) z instancją
+  **map frame** `sfWs_OIYt` (komponent `R9mXNEqJ8`, 798 × 517, top 142; warianty Variant 1 `pojk_CzV9` Herd · 2 `de3w75rSp` Słoneczny Stwór ·
+  3 `cl6EQHV9i` Kłos · 4 `OGy6dXwMU` Pełzacze - w każdym inna warstwa ryciny ma opacity 1; przejście spring 0,8 s) → **text** `TaKRtC7tX` (poziomo, z 2:
+  pusta kolumna `EiNm3UDQT` + **tiles** `sAbBP7wMc`, gap 600). Ramki kafelków (wys. 349, elementId + scroll target): tile 1 `K9BXUnmiZ` (`tile1`),
+  tile 2 `wPxkunkiN` (`tile2`), tile 3 `NBaJwlsrV` (`tile3`), tile 4 `QMnQqNo52` (`tile4`, padding dolny 340); w środku instancje Locations tile.
+  Mapa: Scroll Variant onScrollTarget, **próg 0**, replay: tile2 → Variant 2, tile3 → Variant 3, tile4 → Variant 4 (tile1 bez wpisu). To samo na Tablet / Phone.
+  ⚠ Mapa przełącza się za późno - diagnoza w `decisions.md` (2026-12-13, „mapa nie zmienia się przy wjeździe tile 2”).
 → **scroll-markers** `OiIJwYL_Y` (2026-12-13, absolutny w `main`, góra/dół 0, szer. 1 px, ukryty) - grupa znaczników scrolla dla kreski `bar-line` `WFixoUnFc` pod przełącznikiem widoku: `switch-line-show` `y8qrb77MH` (0-30 px, kreska widoczna) i `switch-line-hide` `hZT1YmLMo` (od 30 px do końca, kreska znika). Nie usuwać - to cele efektu zmiany wariantu.
 → znaczniki scrolla `y8qrb77MH` (`switch-line-show`, 0-30 px) i `hZT1YmLMo` (`switch-line-hide`) dla kreski pod przełącznikiem.
 - przełącznik `zJWrx6eck`: Grid `w78pDJNZW` / List `klgXCk_om` (Set Variable View), preset Heading 2 `XuT79LtD0`; bar-line `WFixoUnFc`.
