@@ -24,6 +24,12 @@
 - [ ] Intro-section i lista: sprawdzić odstępy na Tablet / Phone w Preview (intro ma własny padding 40 + main 24 / 16).
 - [ ] Kłos nie ma roku - w liście zostaje samotna kropka „·” po miejscu (też w robocze); uzupełnić rok albo ukrywać kropkę.
 
+- [x] ~~Komponent kafelka Locations~~ (2026-12-13) - **Locations tile** `U5tFslXt5`, 4 instancje na canvasie Projects. Do zrobienia:
+  - [ ] Wstawić kafelki do sekcji Locations `sB2PiVwIF` i ustawić Tablet / Phone.
+  - [ ] Herd ma wariant No border (bez ramki, dolny padding 36) - zdecydować, czy ujednolicić z resztą.
+  - [ ] Podpiąć „See the work link”, gdy będą strony prac; dodać link lokalizacji Słonecznego Stwora.
+  - [ ] Kolory tekstu w kafelku: numer i materiał rgba(27,27,27,0.6), tytuł i miejsce token Night - wg zasady powinny być Text Grey / Text Black (nie zmienione, bo to zmienia wygląd).
+
 ## P0 — przed publikacją
 
 - [ ] **Link do mapy Słonecznego Stwora** - przycisk „See on Map” (`SrR4aksza`) i „See more” w panelu Locations nie mają linku.
