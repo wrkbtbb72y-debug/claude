@@ -90,6 +90,7 @@ v = down(val * paint) / np.maximum(o, 1e-3)
 reg = cv[y0:y1, x0:x1]
 reg[:] = reg * (1 - o) + v * o
 
+np.save(f"{HERE}/herd/pre_light.npy", cv)                      # for herd_photo.py
 # ---- gradual lightening to the right (2026-12-12): less drawing detail the further right - thin dark strokes fade first
 # (grey closing removes strokes thinner than ~3-5 px), then the remaining dark areas are lifted towards the paper tone
 FX0, FX1 = 1850, 2600
