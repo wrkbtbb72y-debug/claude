@@ -64,6 +64,9 @@ t = t * vert
 c3 = grey_closing(cv, size=(3, 3)); c5 = grey_closing(cv, size=(5, 5))
 simp = np.where(t < 0.5, cv + (c3 - cv) * (t / 0.5), c3 + (c5 - c3) * ((t - 0.5) / 0.5))
 simp = simp + (gaussian_filter(simp, 0.6) - simp) * np.clip(t * 3, 0, 1)
+# fine field hatch keeps its tone further right (closing would erase it): blend toward a blur of the drawing instead
+blur = gaussian_filter(cv, 1.3)
+simp = simp * 0.45 + (cv + (blur - cv) * np.clip(t * 2, 0, 1)) * 0.55
 cv = simp + (250 - simp) * (0.6 * t) * np.clip((250 - simp) / 250, 0, 1) ** 0.6
 f = lambda t: np.where(t <= 0, 1.0, np.where(t >= 1, 0.0, 0.5 * (1 + np.cos(np.pi * np.clip(t, 0, 1)))))
 x, y = np.arange(WW), np.arange(H)

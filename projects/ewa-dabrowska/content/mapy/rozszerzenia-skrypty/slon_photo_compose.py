@@ -10,6 +10,53 @@ WMAX, H, WW = 3300, 1944, 3258
 b0 = np.array(Image.open(f"{HERE}/out/location-slon-v3-map-extended.webp").convert("L")).astype(np.float32)
 base = np.full((H, WMAX), 245, np.float32); base[:, :2600] = b0
 new = np.load(f"{HERE}/slon/photo_draw.npy"); below = np.load(f"{HERE}/slon/photo_below.npy")
+# --- holes in the old canvas (Piotr 2026-12-13) ------------------------------------------------------------------------
+from scipy.ndimage import label as _label, binary_fill_holes as _fill, binary_closing as _close, binary_dilation as _dil
+yy0, xx0 = np.mgrid[0:H, 0:WMAX].astype(np.float32)
+def ss(v): v = np.clip(v, 0, 1); return v * v * (3 - 2 * v)
+# 1) far forest right of the city (x 1690-2400, y 448-640) was almost empty: texture of the band next to the city
+src1 = b0[448:600, 1310:1690]; h1, w1 = src1.shape
+ty = np.clip(yy0 - 448, 0, None).astype(int) % (2 * h1); ty = np.where(ty >= h1, 2 * h1 - 1 - ty, ty)
+# two wrapped copies shifted by half a tile; each column takes the copy farther from its wrap seam (no mirror axis)
+pa = (xx0[0] - 1690 + 53) % w1; pb = (xx0[0] - 1690 + 53 + w1 // 2) % w1
+da = np.minimum(pa, w1 - pa); db = np.minimum(pb, w1 - pb)
+wa = gaussian_filter(np.clip((da - db) / 60 + 0.5, 0, 1), 8)[None, :]
+tile = src1[ty, pa.astype(int)[None, :]] * wa + src1[ty, pb.astype(int)[None, :]] * (1 - wa)
+tile = tile + (245 - tile) * 0.15
+w1m = ss((xx0 - 1690) / 70) * ss((2400 - xx0) / 90) * ss((yy0 - 448) / 18) * ss((640 - yy0) / 60) * 0.85
+base = base * (1 - w1m) + np.minimum(base, tile) * w1m
+# 2) meadow hole (x ~1500-2260, y ~1180-1650): meadow hatch like the left (\\ ~4.4 px, ~236) + trees copied from the left meadow
+hm = ss((xx0 - 1480) / 120) * ss((2330 - xx0) / 120) * ss((yy0 - 1160) / 80) * ss((1700 - yy0) / 80)
+tt = (xx0 - yy0) / (4.4 * np.sqrt(2)); dh = np.abs((tt % 1.0) - 0.5) * 4.4
+hat = np.clip(1.1 - dh, 0, 1)
+amp = 26 + 10 * gaussian_filter(np.random.default_rng(31).standard_normal((H, WMAX)), 30) / 0.02
+amp = np.clip(26 + 12 * (gaussian_filter(np.random.default_rng(31).standard_normal((H, WMAX)), 30) * 30), 14, 40)
+base = np.minimum(base, base * (1 - hm) + (246 - amp * hat) * hm)
+reg = b0[1050:1650, 1100:1700]
+dk = _fill(_close(reg < 195, iterations=2)); lab_, n_ = _label(_dil(dk, iterations=3))
+sprites = []
+for i in range(1, n_ + 1):
+    ys_, xs_ = np.where(lab_ == i)
+    hh_, ww_ = ys_.max() - ys_.min() + 1, xs_.max() - xs_.min() + 1
+    if 22 <= hh_ <= 110 and 22 <= ww_ <= 130 and len(ys_) > 250:
+        y0_, x0_ = ys_.min(), xs_.min()
+        sprites.append((reg[y0_:y0_ + hh_, x0_:x0_ + ww_].copy(), (lab_[y0_:y0_ + hh_, x0_:x0_ + ww_] == i)))
+rt = np.random.default_rng(32); placed = []
+for k_ in range(60):
+    if len(placed) >= 13 or not sprites: break
+    cx, cy = rt.uniform(1560, 2200), rt.uniform(1220, 1600)
+    if any((cx - px) ** 2 + (cy - py) ** 2 < 150 ** 2 for px, py in placed): continue
+    sp_, m_ = sprites[rt.integers(len(sprites))]
+    sc = 0.85 + (cy - 1220) / 380 * 0.35
+    im_ = Image.fromarray(sp_.astype(np.float32)).resize((max(2, int(sp_.shape[1] * sc)), max(2, int(sp_.shape[0] * sc))), Image.BILINEAR)
+    mm_ = Image.fromarray(m_.astype(np.float32)).resize(im_.size, Image.BILINEAR)
+    sp2 = np.array(im_); m2 = gaussian_filter(np.array(mm_), 1.2)
+    if rt.random() < 0.5: sp2, m2 = sp2[:, ::-1], m2[:, ::-1]
+    y0_, x0_ = int(cy - sp2.shape[0] / 2), int(cx - sp2.shape[1] / 2)
+    sub = base[y0_:y0_ + sp2.shape[0], x0_:x0_ + sp2.shape[1]]
+    sub[:] = sub * (1 - m2) + sp2 * m2
+    placed.append((cx, cy))
+print("sprites", len(sprites), "placed", len(placed))
 # sky: rows above the buildings continue the current sky band (mirrored tiling of x < 1990); between the buildings the sky
 # tone of the original rows
 xs_ = np.arange(1990, WMAX); src = 1990 - (600 - np.abs(((xs_ - 1990) % 1200) - 600))
