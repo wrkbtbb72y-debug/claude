@@ -9,7 +9,7 @@ from scipy.ndimage import gaussian_filter, label, binary_opening, binary_closing
 from scipy.spatial import cKDTree
 HERE = os.path.dirname(os.path.abspath(__file__))
 S, OX, OY = 1.54, 807.0, 417.0
-WMAX, H, X0 = 3300, 1944, 2150
+WMAX, H, X0 = 3760, 1944, 2150
 shot = np.array(Image.open(f"{HERE}/../pelzphoto/shot.webp").convert("RGB"))
 sh, sw = shot.shape[:2]
 hsv0 = cv2.cvtColor(shot, cv2.COLOR_RGB2HSV)
@@ -103,7 +103,7 @@ for off, v in ((0, 125), (5, 150)):
 out = np.where(below | (np.abs(yy - hz[None, :] - 2.5) < 4), out, paper)
 full = np.full((H, WMAX), paper, np.float32); full[:, X0:] = out
 bf = np.zeros((H, WMAX), bool); bf[:, X0:] = below | (yy >= hz[None, :] - 1.5)
-Yend = int(OY + sh * S) - 3; full[Yend:] = paper; bf[Yend:] = False
+Yend = int(OY + sh * S) - 3; full[Yend:] = paper; bf[Yend:] = False; full[:, 3716:] = paper; bf[:, 3716:] = False
 np.save(f"{HERE}/pelz/photo_draw.npy", full); np.save(f"{HERE}/pelz/photo_below.npy", bf)
 np.save(f"{HERE}/pelz/photo_hz.npy", np.r_[np.full(X0, np.nan), hz])
 g8 = np.clip(full, 0, 255).astype(np.uint8)

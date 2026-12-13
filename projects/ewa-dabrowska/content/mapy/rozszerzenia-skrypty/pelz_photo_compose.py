@@ -2,12 +2,12 @@
 2600 wide). The photo ridge is ~30 px lower than the drawn ridge at the seam: new columns are shifted up so the ridges meet,
 the shift fading out by x 2750. Seam = min-error path in x 2290-2450 (photo clean from ~2270), wobbling, with a noisy
 ~90 px dissolve (cell texture into cell texture). Below the photo (y > 1732) its last rows are mirrored and faded.
-Width 3258 like the others. -> out/location-pelz-v3-map-extended-wide.{webp,png}"""
+Width 3720 (to the right edge of the photo, Piotr 2026-12-13), right fade 3060-3700. -> out/location-pelz-v3-map-extended-wide.{webp,png}"""
 import os, numpy as np
 from PIL import Image
 from scipy.ndimage import gaussian_filter, grey_closing, map_coordinates
 HERE = os.path.dirname(os.path.abspath(__file__))
-WMAX, H, WW, PAPER = 3300, 1944, 3258, 246.0
+WMAX, H, WW, PAPER = 3760, 1944, 3720, 246.0
 b0 = np.array(Image.open(f"{HERE}/out/location-pelz-v3-map-extended.webp").convert("L")).astype(np.float32)
 base = np.full((H, WMAX), PAPER, np.float32); base[:, :2600] = b0
 new = np.load(f"{HERE}/pelz/photo_draw.npy"); below = np.load(f"{HERE}/pelz/photo_below.npy").astype(np.float32)
@@ -96,7 +96,7 @@ simp = simp + (gaussian_filter(simp, 0.6) - simp) * np.clip(t * 3, 0, 1)
 cv = simp + (250 - simp) * (0.55 * t) * np.clip((250 - simp) / 250, 0, 1) ** 0.6
 f = lambda t: np.where(t <= 0, 1.0, np.where(t >= 1, 0.0, 0.5 * (1 + np.cos(np.pi * np.clip(t, 0, 1)))))
 x, y = np.arange(WW), np.arange(H)
-a8 = np.round(255 * (f((324 - y) / (324 * 0.6)) * f((y - 1620) / (324 * 0.6)))[:, None] * f((x - 2500) / 720)[None, :]).astype(np.uint8)
+a8 = np.round(255 * (f((324 - y) / (324 * 0.6)) * f((y - 1620) / (324 * 0.6)))[:, None] * f((x - 3060) / 640)[None, :]).astype(np.uint8)
 g8 = np.clip(cv, 0, 255).astype(np.uint8)
 Image.fromarray(np.dstack([g8, g8, g8, a8]), "RGBA").save(f"{HERE}/out/location-pelz-v3-map-extended-wide.webp", quality=92, method=6)
 Image.fromarray(np.dstack([g8, g8, g8, a8]), "RGBA").save(f"{HERE}/out/location-pelz-v3-map-extended-wide.png")

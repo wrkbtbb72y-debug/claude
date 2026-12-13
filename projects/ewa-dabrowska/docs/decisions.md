@@ -8,6 +8,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-13 · ED Official `/projects`: nagłówek intro „Forms Shaped by Landscape and Nature” - ✅
 Decyzja Piotra: z nagłówka strony Projects (`kmO2Y0n7v`) usunięte słowo „Timeless” - było „Timeless Forms Shaped by Landscape and Nature”. Rozważane też „Objects Shaped…”, ostatecznie samo „Forms”. Tekst występował tylko w tym jednym miejscu (Tablet/Phone dziedziczą; w CMS i SEO go nie było).
 
+### 2026-12-13 · /prace Locations v3: Pełzacze - poszerzone do prawej krawędzi zdjęcia (3720 px) - ✅
+Uwaga Piotra: dodane było dużo mniej w prawo, niż było na zdjęciu. Zdjęcie sięga na płótnie do x ~3720, a obraz był ucięty na 3258 i zanikał już od 2500. Teraz obraz ma 3720 × 1944, zanik w prawo od 3060 do 3700, widać też drugie wzgórze po prawej. Framer: warstwa `MEAXbgXa5` width 186 %, centerAnchorX 93 %, pinezka `hfpEGIZpC` X 26,88 %, wszystkie 8 wariantów; kadr i pinezka bez zmian (sprawdzone screenem). Pozostałe trzy mapy zostają 3258 px.
+
 ### 2026-12-13 · /prace Locations v3: Słoneczny Stwór - wypełnione „dziury”; Kłos - prawa część z charakterem lewej - ✅
 Prośba Piotra (screeny): w Słonecznym dwie puste plamy, w Kłosie prawa część wyglądała jak inny rodzaj krajobrazu.
 - **Słoneczny** (`slon_photo_compose.py`, przed łączeniem): (1) dalszy las na prawo od miasta (x 1690-2400, y 448-640) dostał fakturę pasa tuż obok miasta (x 1310-1690), dwie przesunięte kopie bez lustrzanej osi, nałożone „ciemniejsze wygrywa”, lekko rozjaśnione; (2) pusta łąka (x ~1500-2300, y ~1180-1650): szraf „\\” co 4,4 px jak na łące po lewej (zmierzony) + 9 drzew skopiowanych z lewej łąki (odbicia, skala wg głębi, min. 150 px odstępu).
