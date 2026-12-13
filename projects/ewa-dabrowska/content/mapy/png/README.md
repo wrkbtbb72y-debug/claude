@@ -8,3 +8,5 @@ Do archiwum, druku i dalszej obróbki. Na stronę lepiej wgrywać WebP (lżejszy
 - Herd (ok. 4 % obrazu) i Kłos (ok. 9 %): w dorysowanych prawych fragmentach algorytm przy bezstratnych danych wybrał inne kawałki wzoru,
   więc tam wstawione są piksele z zatwierdzonej wersji WebP (płynne przejście). Reszta bez strat.
 - Granica jakości: oryginały map od klienta są w JPG, więc ich straty zostają.
+
+- 2026-12-13: Herd zastąpiony szerszą wersją (3258 × 1944, prawa część ze zdjęcia z Google Maps). Ten plik powstał z pośrednich kroków zapisanych w WebP, więc nie jest w 100 % bez strat (wygląd 1:1 z wersją we Framerze).

@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-13 · /prace Locations v3: Herd poszerzony w prawo na podstawie zdjęcia z Google Maps - ✅
+Prośba Piotra: dodać więcej z prawej strony na podstawie zdjęcia (widok z Google Maps, zapisany w `content/mapy/zrodla/herd-google-maps-widok.webp`), tak żeby łączenie nie było widoczne. Rysunek Herd jest kalką tego samego widoku (zdjęcie dopasowane do płótna: (636,6; 257) + 1,3133 × px). Prawa część zdjęcia przerobiona filtrem na kreskę w stylu oryginału (`herd_photo2.py`: plamy z mean-shift, kontury, szrafy zmierzone z oryginału - pionowe co 5,3 px przy horyzoncie, „/” co 3,75 px w środku, „\\” co 5,6 px w pierwszym planie; zieleń biała, cienie szrafowane; rozmyte fragmenty lasu jako zachodzące korony). Łączenie (`herd_photo_compose.py`): ścieżka najmniejszej różnicy w x 1960-2230, w górnej części szerokie, nieregularne przejście; białe korony z rysunku zostają w całości, więc granica idzie po ich obrysach; odcinek drogi spod korony bez zmian. Obraz szerszy: 3258 × 1944 (wcześniej 2600), bo w starym wymiarze nowa część znikała w zanikaniu. Framer: warstwa width 162,9 %, centerAnchorX 81,45 %, pinezka X 30,69 %, wszystkie 8 wariantów; tablet i telefon (stara sekcja) bez zmian. Stopniowe rozjaśnianie w prawo i jaśniejszy górny róg przeniesione na nową szerokość. Uwaga: to praca na zdjęciu z Google Maps - przy publicznej stronie warto mieć pewność co do licencji.
+
 ### 2026-12-12 · ED Official: tablica Fonty bez stylów tekstowych - ✅
 - Prośba Piotra: na design page Fonty nie używać żadnych stylów tekstowych. 70 tekstów tablicy `I5wfzkoxQ` odłączonych od presetów,
   z tymi samymi wartościami wpisanymi ręcznie (próbki w rozmiarze Desktop; Footer CAPI Active z podkreśleniem jak w presecie).
