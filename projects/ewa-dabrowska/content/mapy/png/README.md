@@ -13,3 +13,4 @@ Do archiwum, druku i dalszej obróbki. Na stronę lepiej wgrywać WebP (lżejszy
 - 2026-12-13: Kłos też zastąpiony szerszą wersją (3258 × 1944, prawa część ze zdjęcia z Google Maps), z tym samym zastrzeżeniem co Herd.
 - 2026-12-13: Słoneczny Stwór też zastąpiony szerszą wersją (3258 × 1944, prawa i dolna część ze zdjęcia z Google Maps), z tym samym zastrzeżeniem co Herd.
 - 2026-12-13 (wieczór): Pełzacze też szersze (3258 × 1944, prawa część ze zdjęcia z Google Maps); Herd (lżejsza prawa część) i Kłos (łagodniejsze łączenie) odświeżone. To samo zastrzeżenie co przy Herdzie.
+- 2026-12-13 (wieczór): Pełzacze poszerzone do 3720 × 1944 (cała szerokość zdjęcia).
