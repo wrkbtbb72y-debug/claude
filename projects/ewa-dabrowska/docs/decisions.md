@@ -2552,3 +2552,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   (stos pionowy, środek, do lewej, gap 40) przeszły na ramkę sticky `xvrSBsd1Q`; tytuł, map frame i spacer są bezpośrednio w niej. Działanie bez zmian.
   Uwaga: ryciny w komponencie map frame mają 130 % × 150 % i komponent nie przycina zawartości, więc miękkie brzegi rycin wychodzą poza ramkę mapy
   (to nie wynik usunięcia ramki - przycinanie rodzica tego nie zmienia, sprawdzone).
+- **2026-12-13 - Locations tile bez ramek** (prośba Piotra: „kafelki w sekcji locations bez ciemnych ramek”; kafelki są już w sekcji Locations `sB2PiVwIF` na D/T/P). Usunięta ramka 1 px (token Line) z wariantu Default `DIpVA1LJK`, więc żaden kafelek nie ma ramki. Warianty Default i No border różnią się teraz tylko dolnym paddingiem (28 / 36 px). Przy okazji: warstwa grafiki `Jp1TJqwEc` była odpięta od zmiennej Graphic (wszystkie kafelki pokazywały Kłos) - podpięta z powrotem, każdy kafelek ma znowu swój rysunek.
