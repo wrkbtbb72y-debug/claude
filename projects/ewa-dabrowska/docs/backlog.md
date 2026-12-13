@@ -27,6 +27,7 @@
 - [x] ~~Komponent kafelka Locations~~ (2026-12-13) - **Locations tile** `U5tFslXt5`, 4 instancje na canvasie Projects. Do zrobienia:
   - [x] ~~Wstawić kafelki do sekcji Locations `sB2PiVwIF`~~ (Piotr, 2026-12-13). Tablet / Phone - do sprawdzenia.
   - [ ] **Mapa przełącza się za późno** (tile 2 wjeżdża, mapa dalej Herd) - przyczyna i propozycja poprawki w decisions.md (2026-12-13); czeka na zgodę Piotra.
+  - [ ] **Tytuł sticky nad mapą** (prośba Piotra, 2026-12-13): Piotr dodał „section heading” `OI6w7GG5B` (tytuł `tBi7njlhK`) nad image. Propozycja: owinąć section heading + image w nową ramkę (pion, wys. 100vh, sticky top 0, z 1); tytuł wypełnia resztę (1fr), image 80 % i bez własnego sticky; mapę w image wyśrodkować w pionie (teraz piny top 142 / bottom 141). Kafelki dalej zaczynają się po jednym ekranie, więc poprawka momentu zmiany mapy działa tak samo. Czeka na zgodę.
   - [ ] Herd ma wariant No border (bez ramki, dolny padding 36) - zdecydować, czy ujednolicić z resztą.
   - [ ] Podpiąć „See the work link”, gdy będą strony prac; dodać link lokalizacji Słonecznego Stwora.
   - [ ] Kolory tekstu w kafelku: numer i materiał rgba(27,27,27,0.6), tytuł i miejsce token Night - wg zasady powinny być Text Grey / Text Black (nie zmienione, bo to zmienia wygląd).
