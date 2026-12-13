@@ -141,7 +141,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   Widoki dla każdej pracy w układzie Piotra z 755:133 (mapa wychodzi za lewą krawędź, kafelek na mapie), y 17334: 01 Herd `762:135`,
   02 Słoneczny Stwór `762:260`, 03 Kłos `762:384`, 04 Pełzacze `762:502`. Teksty jak na stronie we Framerze; rok i kategoria
   Słonecznego Stwora i Kłosa = TODO (brak w works.csv). Bez pinezek (jak w makiecie Piotra).
-- [ ] **Locations v3 (ED robocze): przywrócić animacje pinezek** - tymczasowo wyłączone 2026-12-13 (transition Instant). Wartości do przywrócenia: `decisions.md`, wpis 2026-12-13.
+- [x] ~~**Locations v3 (ED robocze): przywrócić animacje pinezek**~~ - wyłączone i przywrócone 2026-12-13.
 - [ ] **Locations:** sprawdzić w Preview wjeżdżanie paneli, zakładki 48 px i moment zmiany mapy (kroki scrolla).
 - [ ] **Locations:** zaakceptować copy panelu „Across Europe” (propozycja).
 - [ ] **Locations:** Słoneczny Stwór - opis, Context, Material, link See more; Kłos - opis, rok, Context, Material (od artystki).
