@@ -1,6 +1,5 @@
 """Pełzacze: join the photo-based drawing (pelz_photo.py) with the current canvas (out/location-pelz-v3-map-extended.webp,
-2600 wide). The photo ridge is ~30 px lower than the drawn ridge at the seam: new columns are shifted up so the ridges meet,
-the shift fading out by x 2750. Seam = min-error path in x 2290-2450 (photo clean from ~2270), wobbling, with a noisy
+2600 wide). The ridge follows the photo; the old canvas right of x 2050 is bent down to it (Piotr's composite, 2026-12-13). Seam = min-error path in x 2290-2450 (photo clean from ~2270), wobbling, with a noisy
 ~90 px dissolve (cell texture into cell texture). Below the photo (y > 1732) its last rows are mirrored and faded.
 Width 3720 (to the right edge of the photo, Piotr 2026-12-13), right fade 3060-3700. -> out/location-pelz-v3-map-extended-wide.{webp,png}"""
 import os, numpy as np
@@ -17,12 +16,25 @@ g = gaussian_filter(b0, 2); xs_r = np.arange(2200, 2560, 4)
 bridge = np.median([700 + np.argmax(g[700 - 200:1100, x][200:] < 215) if False else 500 + np.argmax(g[500:1100, x] < 215) for x in xs_r])
 xv = np.arange(WMAX, dtype=np.float32); yv = np.arange(H, dtype=np.float32)
 hzf = np.where(np.isnan(hz), np.nanmin(hz), hz)
-wsh = np.clip((2750 - xv) / (2750 - 2330), 0, 1); wsh = wsh * wsh * (3 - 2 * wsh)
-dy = (bridge - hzf) * wsh                                                 # negative: move up
-YY, XX = np.meshgrid(yv, xv, indexing="ij"); src_y = YY - dy[None, :]
-new = map_coordinates(new, [src_y, XX], order=1, mode="nearest")
-below = map_coordinates(below, [src_y, XX], order=1, mode="nearest") > 0.5
-hzs = hzf + dy
+# ridge (Piotr 2026-12-13, his composite): the drawn ridge descends into the photo ridge - the photo stays as it is and the
+# old canvas right of x ~2050 is bent DOWN to it (Hermite curve from the drawn ridge at 2050 to the photo ridge at 2333);
+# the bend fades out 350 px below the ridge so meadows and trees stay where they are
+YY, XX = np.meshgrid(yv, xv, indexing="ij")
+x0r, x1r = 2050.0, 2333.0
+y0r = float(np.median([500 + np.argmax(g[500:1100, x] < 215) for x in range(2030, 2071, 4)]))
+s0 = 0.11; y1r = float(hzf[int(x1r)]); s1 = float((hzf[int(x1r) + 40] - hzf[int(x1r) - 40]) / 80)
+tt_ = np.clip((xv - x0r) / (x1r - x0r), 0, 1); Lr = x1r - x0r
+h00 = 2 * tt_**3 - 3 * tt_**2 + 1; h10 = tt_**3 - 2 * tt_**2 + tt_; h01 = -2 * tt_**3 + 3 * tt_**2; h11 = tt_**3 - tt_**2
+target = h00 * y0r + h10 * Lr * s0 + h01 * y1r + h11 * Lr * s1
+target = np.where(xv >= x1r, hzf, target)
+rb = np.array([500 + np.argmax(g[500:1100, min(int(x), 2599)] < 215) for x in xv], np.float32)
+rb = gaussian_filter(np.where(xv > 2560, np.median(rb[2400:2560]), rb), 6)
+dyb = np.where(xv >= x0r, target - rb, 0.0); dyb = gaussian_filter(dyb, 3) * np.clip((xv - x0r + 20) / 40, 0, 1)
+fall = np.clip(1 - (YY - rb[None, :]) / 350.0, 0, 1)
+base = map_coordinates(base, [YY - dyb[None, :] * fall, XX], order=1, mode="nearest")
+b0 = base[:, :2600].copy(); g = gaussian_filter(b0, 2)
+dy = np.zeros(WMAX, np.float32)
+hzs = hzf
 # below the photo: mirror its last rows, fading to paper
 YE = 1732; k = np.arange(YE, H) - YE
 new[YE:] = PAPER - (PAPER - new[np.clip(YE - k - 1, 0, H - 1)]) * np.clip(1 - k / 110.0, 0, 1)[:, None]
@@ -69,6 +81,7 @@ geff = 1 + (gain[:, None] - 1) * rr
 new = np.where(below, PAPER - (PAPER - new) * geff, new)
 # the inner ridge line of the drawing (ends ~x 2380, y ~882) continues a little further, fading out
 xl = np.arange(2330, 2660, dtype=np.float32); yl = 882 + (xl - 2380) * 0.07 + np.clip(xl - 2450, 0, None) ** 2 * 0.00025
+yl = yl + np.interp(xl, xv, dyb) * np.clip(1 - (yl - np.interp(xl, xv, rb)) / 350.0, 0, 1)
 al = np.clip(1 - (xl - 2380) / 260, 0, 1) * np.clip((xl - 2330) / 30, 0, 1)
 lnw = np.zeros((H, WMAX), np.float32)
 for x_, y_, a_ in zip(xl.astype(int), yl, al):
