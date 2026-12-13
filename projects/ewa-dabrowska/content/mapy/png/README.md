@@ -10,3 +10,4 @@ Do archiwum, druku i dalszej obróbki. Na stronę lepiej wgrywać WebP (lżejszy
 - Granica jakości: oryginały map od klienta są w JPG, więc ich straty zostają.
 
 - 2026-12-13: Herd zastąpiony szerszą wersją (3258 × 1944, prawa część ze zdjęcia z Google Maps). Ten plik powstał z pośrednich kroków zapisanych w WebP, więc nie jest w 100 % bez strat (wygląd 1:1 z wersją we Framerze).
+- 2026-12-13: Kłos też zastąpiony szerszą wersją (3258 × 1944, prawa część ze zdjęcia z Google Maps), z tym samym zastrzeżeniem co Herd.

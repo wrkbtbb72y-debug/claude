@@ -102,13 +102,14 @@ out[cy0:cy1, cx0:] = blk * (1 - fk) + fillv * fk
 # gradual simplification to the right (2026-12-12, Piotr: further right fewer trees and less detail): thin dark strokes go first
 # (grey closing 3 -> 5 px), the rest is lifted towards the paper tone; background bands and the forest belt (y < ~1000)
 from scipy.ndimage import grey_closing
+NOSIMP = bool(os.environ.get("NOSIMP"))         # klos_photo_compose.py: base without the simplification
 FX0, FX1 = 1850, 2600
 t = np.clip((np.arange(W) - FX0) / (FX1 - FX0), 0, 1)
 t = (t * t * (3 - 2 * t))[None, :] * np.clip((1060 - np.arange(H)) / 110, 0, 1)[:, None]
 c3 = grey_closing(out, size=(3, 3)); c5 = grey_closing(out, size=(5, 5))
 simp = np.where(t < 0.5, out + (c3 - out) * (t / 0.5), c3 + (c5 - c3) * ((t - 0.5) / 0.5))
 simp = simp + (gaussian_filter(simp, 0.6) - simp) * np.clip(t * 3, 0, 1)
-out = simp + (250 - simp) * (0.6 * t) * np.clip((250 - simp) / 250, 0, 1) ** 0.6
+if not NOSIMP: out = simp + (250 - simp) * (0.6 * t) * np.clip((250 - simp) / 250, 0, 1) ** 0.6
 # heal the vertical seams with narrow LaMa strips (field lines and clump rows join up)
 by0, by1, bx0 = U + R0 + 20, U + R1, 1900
 rgb = np.repeat(np.clip(out, 0, 255).astype(np.uint8)[..., None], 3, 2)
@@ -116,6 +117,7 @@ crop = rgb[by0:by1, bx0:].copy(); mk = np.zeros(crop.shape[:2], bool)
 for sx in SEAMS:
     mk[:, max(sx - 9 - bx0, 0):sx + 9 - bx0] = True
 out[by0:by1, bx0:] = lama(crop, mk)[..., 0]
+if NOSIMP: np.save(f"{HERE}/klos/pre_light.npy", out); raise SystemExit
 g8 = np.clip(out, 0, 255).astype(np.uint8)
 Image.fromarray(np.dstack([g8, g8, g8, prev[..., 3]]), "RGBA").save(f"{HERE}/out/location-klos-v3-map-extended-b2.webp", quality=92, method=6)
 Image.fromarray(g8).crop((1300, 300, 2600, 1000)).save(f"{HERE}/klos/z_rep2.png")
