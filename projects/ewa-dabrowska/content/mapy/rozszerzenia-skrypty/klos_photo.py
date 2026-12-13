@@ -51,7 +51,11 @@ paper = 246.0
 out = np.full((hh, ww), paper, np.float32)
 # meadows: darker (pinkish / dense) parts get faint vertical lines, the rest stays paper; far fields horizontal lines
 mt = np.clip((band_pct(62) - lum) / (band_pct(62) - band_pct(QC) + 1e-3), 0, 1) * below * ~clump
-out -= (1 - far) * 30 * mt * lines(4.75)
+def diag(p):                                      # '\\' hatch like the drawn fields (period ~3.4 px, measured)
+    t = (xx - yy) / (p * np.sqrt(2)); d = np.abs((t % 1.0) - 0.5) * p
+    return np.clip(1.1 - d, 0, 1)
+out -= (1 - far) * (62 + 30 * mt) * diag(3.4)                # fields toned like the left side (mean ~222)
+out -= (1 - far) * 8 * lines(30.0, True)                     # faint furrows
 out -= far * (16 + 30 * mt) * lines(11.0, True)
 rd = np.random.default_rng(3).random((hh, ww))
 dots = (rd < 0.004 * mt) & ~clump
@@ -77,6 +81,19 @@ lower = np.clip(((yy + ny - cyp) / (spl * 0.7) + 0.1) / 0.5, 0, 1)
 vdark = np.clip((band_pct(QC * 0.45) - lum) / 12 + 0.5, 0, 1)            # darkest parts of a clump: denser shadow
 cl = 208 - 70 * lower * lines(5.5) - 40 * vdark - 22 * vdark * lines(5.5)
 cl = cl * (1 - cellb * 0.9) + 128 * cellb * 0.9
+# clumps take the hedgerow texture of the drawing (mirrored tiling, own offset per clump; far rows vs front belt source)
+basep = np.load(f"{HERE}/klos/pre_light.npy")
+s1 = basep[525:565, 1650:2290]; s2 = basep[730:820, 1800:2290]
+labc, nc = label(clump); ro = np.random.default_rng(17)
+oxm = ro.integers(0, 2000, nc + 1)[labc]; oym = ro.integers(0, 400, nc + 1)[labc]
+def samp(src):
+    h_, w_ = src.shape
+    sy = (yy.astype(int) + oym) % (2 * h_); sy = np.where(sy >= h_, 2 * h_ - 1 - sy, sy)
+    sx = (xx.astype(int) + oxm) % (2 * w_); sx = np.where(sx >= w_, 2 * w_ - 1 - sx, sx)
+    return src[sy, sx]
+wsrc = np.clip((yy - 600) / 80, 0, 1)
+tex = samp(s1) * (1 - wsrc) + samp(s2) * wsrc
+cl = tex * 0.85 + cl * 0.15
 out = np.where(clump, cl, out)
 edge = clump ^ binary_dilation(clump, iterations=1)
 ol = np.clip(gaussian_filter(edge.astype(np.float32), 0.6) * 2.2, 0, 1)
