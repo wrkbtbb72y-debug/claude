@@ -8,6 +8,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-13 · ED Official `/projects`: nagłówek intro „Forms Shaped by Landscape and Nature” - ✅
 Decyzja Piotra: z nagłówka strony Projects (`kmO2Y0n7v`) usunięte słowo „Timeless” - było „Timeless Forms Shaped by Landscape and Nature”. Rozważane też „Objects Shaped…”, ostatecznie samo „Forms”. Tekst występował tylko w tym jednym miejscu (Tablet/Phone dziedziczą; w CMS i SEO go nie było).
 
+### 2026-12-13 · /prace Locations v3: Pełzacze - linia grzbietu jak na zdjęciu - ✅
+Piotr pokazał na zestawieniu (`content/mapy/zrodla/pelz-google-maps-grzbiet.webp`; dopasowanie: płótno = (1349; 387,6) + 1,64 × px, korelacja 0,95), że górna linia szczytów ma od rysunku płynnie opadać w grzbiet ze zdjęcia, a potem przejść w drugie wzgórze. Wcześniej grzbiet zdjęcia był podniesiony do płaskiego grzbietu starego przedłużenia (y ~708). Teraz (`pelz_photo_compose.py`) zdjęcie zostaje bez zmian (grzbiet zgodny z zestawieniem co do ~1 px), a stare płótno na prawo od x 2050 jest zgięte w dół krzywą Hermite’a od narysowanego grzbietu (x 2050) do grzbietu zdjęcia (x 2333); zgięcie słabnie do zera 350 px pod grzbietem, więc łąki i drzewa zostają na miejscu.
+
 ### 2026-12-13 · /prace Locations v3: Pełzacze - poszerzone do prawej krawędzi zdjęcia (3720 px) - ✅
 Uwaga Piotra: dodane było dużo mniej w prawo, niż było na zdjęciu. Zdjęcie sięga na płótnie do x ~3720, a obraz był ucięty na 3258 i zanikał już od 2500. Teraz obraz ma 3720 × 1944, zanik w prawo od 3060 do 3700, widać też drugie wzgórze po prawej. Framer: warstwa `MEAXbgXa5` width 186 %, centerAnchorX 93 %, pinezka `hfpEGIZpC` X 26,88 %, wszystkie 8 wariantów; kadr i pinezka bez zmian (sprawdzone screenem). Pozostałe trzy mapy zostają 3258 px.
 
