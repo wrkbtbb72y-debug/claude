@@ -2542,3 +2542,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **2026-12-13 - ED Official `/projects`, Locations: mapa na środku ekranu, tytuł 60 px nad nią** (prośba Piotra: mapa wyśrodkowana względem całego ekranu,
   tytuł podąża za jej górną krawędzią przy skalowaniu). Tytuł przeniesiony do ramki image (stos pionowy, środek, gap 60) nad mapę, pod mapą pusty spacer 48 px
   (= wysokość tytułu) - dzięki niemu środek mapy = środek ekranu. image na 100 % ramki sticky; pusta ramka „section heading” usunięta. Zastępuje układ 80 / 20.
+- **2026-12-13 - ED Official `/projects`, Locations: usunięta ramka „title + image”** (zgoda Piotra). Była zbędna po rezygnacji z układu 80 / 20. Jej ustawienia
+  (stos pionowy, środek, do lewej, gap 40) przeszły na ramkę sticky `xvrSBsd1Q`; tytuł, map frame i spacer są bezpośrednio w niej. Działanie bez zmian.
+  Uwaga: ryciny w komponencie map frame mają 130 % × 150 % i komponent nie przycina zawartości, więc miękkie brzegi rycin wychodzą poza ramkę mapy
+  (to nie wynik usunięcia ramki - przycinanie rodzica tego nie zmienia, sprawdzone).
