@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-13 · ED Official `/projects`: nagłówek intro „Forms Shaped by Landscape and Nature” - ✅
+Decyzja Piotra: z nagłówka strony Projects (`kmO2Y0n7v`) usunięte słowo „Timeless” - było „Timeless Forms Shaped by Landscape and Nature”. Rozważane też „Objects Shaped…”, ostatecznie samo „Forms”. Tekst występował tylko w tym jednym miejscu (Tablet/Phone dziedziczą; w CMS i SEO go nie było).
+
 ### 2026-12-13 · /prace Locations v3: Pełzacze poszerzone w prawo na podstawie zdjęcia z Google Maps - ✅
 Prośba Piotra: rozszerzyć obraz gór o zdjęcie dołożone obok rysunku (zestawienie w `content/mapy/zrodla/pelz-google-maps-zestawienie.webp`; dopasowanie: płótno = (807; 417) + 1,54 × px, korelacja 0,92). Styl Pełzaczy (`pelz_photo.py`): las = drobne białe komórki z szarym obrysem na szarym tle (ok. 6,5 px przy grzbiecie, większe z przodu), najciemniejszy las = ciemne plamy; łąki białe z pojedynczymi koronami (obrys + szary cień); grzbiet = cienka podwójna linia; podpis „Image © Airbus” usunięty (inpaint). Łączenie (`pelz_photo_compose.py`): grzbiet ze zdjęcia był ok. 30 px niżej niż narysowany, więc nowa część jest przy cięciu podniesiona (korekta zanika do x 2750); cięcie w x 2290-2450 z nieregularnym przenikaniem tekstur; ton lasu przy cięciu dopasowany do starego (zanika na 600 px); wewnętrzna linia grzbietu z rysunku przedłużona i wygaszona; niżej łąka z rysunku wchodzi w nowy las nieregularnymi językami z obrysem (zamiast pionowej krawędzi). Szerokość 3258 jak pozostałe (warstwa `MEAXbgXa5` width 162,9 %, centerAnchorX 81,45 %, pinezka `hfpEGIZpC` X 30,69 %, wszystkie 8 wariantów). Białe plamy w lewym górnym rogu grzbietu są w obrazie od wcześniej (bez zmian).
 
