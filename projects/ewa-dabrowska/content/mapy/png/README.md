@@ -12,3 +12,4 @@ Do archiwum, druku i dalszej obróbki. Na stronę lepiej wgrywać WebP (lżejszy
 - 2026-12-13: Herd zastąpiony szerszą wersją (3258 × 1944, prawa część ze zdjęcia z Google Maps). Ten plik powstał z pośrednich kroków zapisanych w WebP, więc nie jest w 100 % bez strat (wygląd 1:1 z wersją we Framerze).
 - 2026-12-13: Kłos też zastąpiony szerszą wersją (3258 × 1944, prawa część ze zdjęcia z Google Maps), z tym samym zastrzeżeniem co Herd.
 - 2026-12-13: Słoneczny Stwór też zastąpiony szerszą wersją (3258 × 1944, prawa i dolna część ze zdjęcia z Google Maps), z tym samym zastrzeżeniem co Herd.
+- 2026-12-13 (wieczór): Pełzacze też szersze (3258 × 1944, prawa część ze zdjęcia z Google Maps); Herd (lżejsza prawa część) i Kłos (łagodniejsze łączenie) odświeżone. To samo zastrzeżenie co przy Herdzie.
