@@ -87,6 +87,50 @@ reg = (xv[None, :] >= cutR[:, None]) | (yv[:, None] >= cutB[None, :])
 wnew = gaussian_filter(reg.astype(np.float32), 1.0)
 k = float(os.environ.get("TK", "1.0")); new = 245 - (245 - new) * k
 cv = (base * (1 - wnew) + new * wnew)[:, :WW]
+# --- horizon right of the city (Piotr 2026-12-13: "dopracuj linię horyzontu, możesz wymyślać"): thin horizon line from
+# the drawn one (y ~442) on to the photo buildings, and invented low buildings in the style of the drawn city (rounded tops,
+# dark right/top edge, light left edge, faint vertical hatch on the shaded side), lower and sparser to the right
+from scipy.ndimage import binary_erosion as _ero
+HY0, HX0, HX1 = 442.0, 1690, 2290
+xs_h = np.arange(HX0, HX1 + 300)
+hy = HY0 + 2.0 * np.clip((xs_h - HX0) / 600, 0, 1) + 0.6 * np.sin(xs_h / 37.0)
+lh = np.zeros((H, WW), np.float32)
+for x_, y_ in zip(xs_h, hy):
+    if x_ >= WW: break
+    a_ = np.clip((x_ - HX0) / 25, 0, 1) * np.clip((HX1 + 300 - x_) / 300, 0, 1)
+    for yy_ in range(int(y_) - 2, int(y_) + 3):
+        lh[yy_, x_] = max(lh[yy_, x_], np.clip(1.15 - abs(yy_ - y_), 0, 1) * a_)
+cv = np.minimum(cv, cv * (1 - lh) + 178 * lh)
+rb_ = np.random.default_rng(41); x_ = HX0 + 8
+TOP = 360
+reg = cv[TOP:460, :].copy()
+_wn = np.random.default_rng(43)
+xxr = np.arange(WW)[None, :].astype(np.float32) + gaussian_filter(_wn.standard_normal((460 - TOP, WW)), 2.5) * 2.2   # hand-drawn wobble
+yyr = np.arange(TOP, 460)[:, None].astype(np.float32) + gaussian_filter(_wn.standard_normal((460 - TOP, WW)), 2.5) * 2.2
+ingrp = 0
+while x_ < HX1 - 30:
+    d_ = (x_ - HX0) / (HX1 - HX0)
+    tower = rb_.random() < 0.28 * (1 - 0.6 * d_)
+    w_ = rb_.uniform(12, 22) if tower else rb_.uniform(16, 46)
+    h_ = (rb_.uniform(38, 62) if tower else rb_.uniform(12, 34)) * (1 - 0.4 * d_)
+    if ingrp <= 0:                                                            # groups of 2-6 buildings, flat horizon between
+        x_ += rb_.uniform(12, 50) * (1 + 0.5 * d_); ingrp = rb_.integers(2, 7); continue
+    ingrp -= 1
+    yb = float(np.interp(x_ + w_ / 2, xs_h, hy)); yt = yb - h_; rr_ = min(4.0, w_ / 3)
+    inside = (xxr >= x_) & (xxr <= x_ + w_) & (yyr >= yt) & (yyr <= yb)
+    for cx_ in (x_ + rr_, x_ + w_ - rr_):                                    # rounded top corners
+        corner = (yyr < yt + rr_) & (np.abs(xxr - cx_) <= rr_) & ((xxr < x_ + rr_) if cx_ < x_ + w_ / 2 else (xxr > x_ + w_ - rr_))
+        inside &= ~(corner & ((xxr - cx_) ** 2 + (yyr - (yt + rr_)) ** 2 > rr_ ** 2))
+    if not inside.any(): x_ += w_; continue
+    edge = inside & ~_ero(inside)
+    rgt = (edge | (inside & (xxr > x_ + w_ - 2.2))) & (xxr > x_ + w_ * 0.5); topm = edge & (yyr < yt + rr_ + 1.5)
+    shade = inside & (xxr > x_ + w_ * 0.62)
+    hat = np.clip(1.1 - np.abs(((xxr / 3.0) % 1.0) - 0.5) * 3.0, 0, 1)
+    val = np.where(shade, 238 - 30 * hat, 243.0 - 8 * hat * (rb_.random() < 0.5))
+    val = np.where(edge, 168, val); val = np.where(rgt | topm, 118, val)
+    reg = np.where(inside, val, reg)
+    x_ += w_ * rb_.uniform(0.75, 1.05)
+cv[TOP:460, :] = reg
 FX0, FX1 = 2100, WW
 t = np.clip((np.arange(WW) - FX0) / (FX1 - FX0), 0, 1); t = (t * t * (3 - 2 * t))[None, :] + np.zeros((H, 1))
 c3 = grey_closing(cv, size=(3, 3)); c5 = grey_closing(cv, size=(5, 5))

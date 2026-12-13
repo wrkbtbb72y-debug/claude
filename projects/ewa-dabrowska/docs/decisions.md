@@ -8,6 +8,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-13 · ED Official `/projects`: nagłówek intro „Forms Shaped by Landscape and Nature” - ✅
 Decyzja Piotra: z nagłówka strony Projects (`kmO2Y0n7v`) usunięte słowo „Timeless” - było „Timeless Forms Shaped by Landscape and Nature”. Rozważane też „Objects Shaped…”, ostatecznie samo „Forms”. Tekst występował tylko w tym jednym miejscu (Tablet/Phone dziedziczą; w CMS i SEO go nie było).
 
+### 2026-12-13 · /prace Locations v3: Słoneczny Stwór - linia horyzontu z wymyślonymi budynkami - ✅
+Prośba Piotra: dopracować linię horyzontu na prawo od miasta („możesz wymyślać”). W `slon_photo_compose.py` (po łączeniu, przed upraszczaniem): cienka linia horyzontu od narysowanej (y ~442) do budynków ze zdjęcia (x 1690-2290, wygasa dalej), a na niej grupy po 2-6 niskich budynków w stylu miasta z rysunku - zaokrąglone górne rogi, ciemna prawa i górna krawędź, jasna lewa, delikatny pionowy szraf po stronie cienia, lekko „ręcznie” falujący kontur; co któryś wyższa wieża, w prawo niżej i rzadziej, między grupami płaski horyzont. Budynki są wymyślone (nie z danych).
+
 ### 2026-12-13 · /prace Locations v3: Pełzacze - linia grzbietu jak na zdjęciu - ✅
 Piotr pokazał na zestawieniu (`content/mapy/zrodla/pelz-google-maps-grzbiet.webp`; dopasowanie: płótno = (1349; 387,6) + 1,64 × px, korelacja 0,95), że górna linia szczytów ma od rysunku płynnie opadać w grzbiet ze zdjęcia, a potem przejść w drugie wzgórze. Wcześniej grzbiet zdjęcia był podniesiony do płaskiego grzbietu starego przedłużenia (y ~708). Teraz (`pelz_photo_compose.py`) zdjęcie zostaje bez zmian (grzbiet zgodny z zestawieniem co do ~1 px), a stare płótno na prawo od x 2050 jest zgięte w dół krzywą Hermite’a od narysowanego grzbietu (x 2050) do grzbietu zdjęcia (x 2333); zgięcie słabnie do zera 350 px pod grzbietem, więc łąki i drzewa zostają na miejscu.
 
