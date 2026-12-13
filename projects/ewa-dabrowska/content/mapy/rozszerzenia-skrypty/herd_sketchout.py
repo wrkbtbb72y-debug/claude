@@ -15,6 +15,10 @@ x = np.arange(W, dtype=np.float32)[None, :]; y = np.arange(H, dtype=np.float32)[
 tx = np.clip((x - 2000) / 700, 0, 1); tx = tx * tx * (3 - 2 * tx)
 far = np.clip((1500 - y) / 800, 0, 1)
 t = tx * (0.55 + 0.45 * far)
+# 2nd, gentle zone further left in the far (upper) part, x 1250-2000, y < ~1250 (Piotr 2026-12-13: a bit fewer lines there)
+tl = np.clip((x - 1250) / 750, 0, 1); tl = tl * tl * (3 - 2 * tl)
+tL = 0.4 * tl * np.clip((1250 - y) / 250, 0, 1)
+t = np.maximum(t, tL)
 from scipy.ndimage import label, binary_dilation
 # whole strokes drop out (random, more likely further right / higher): connected dark line pieces
 dark = g < 205
@@ -28,6 +32,8 @@ c5 = grey_closing(g, size=(5, 5))
 light = np.maximum(c5, gaussian_filter(np.where(dark, np.nan_to_num(PAPER), g), 3))
 gs = np.where(dm, np.maximum(g, np.minimum(light, PAPER)), g)
 gs = gaussian_filter(gs, 0.5) * dm + gs * (1 - dm)
+c3 = grey_closing(gs, size=(3, 3))
+gs = gs + (c3 - gs) * np.clip(tL * 1.5, 0, 0.6)                    # thin hatching / fine lines thinned out (left zone)
 gs = gs + (PAPER - gs) * 0.3 * t                                    # lighter overall, mid-grey fills fade most
 gs = gs + (PAPER - gs) * 0.25 * t * ((gs > 195) & (gs < 238))
 g8 = np.clip(gs, 0, 255).astype(np.uint8)
