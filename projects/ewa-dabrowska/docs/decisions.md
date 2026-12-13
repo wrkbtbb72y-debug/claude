@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-13 · /prace Locations: Pełzacze - nowa mapa z rysunku piórkiem - ✅
+Prośba Piotra: dać jego rysunek piórkiem (1408 × 735, ten sam kadr co mapa) jako nową mapę Pełzaczy, w wyższej rozdzielczości, wyglądającą tak samo; poprzedniej nie kasować. Powiększenie: Real-ESRGAN x4plus (`pelz_upscale.py`), zmieszane z oryginałem (minimum z 70 % oryginału), żeby zostały drobne szrafy; poziomy, biel → przezroczystość. Wynik 3720 × 1944 = rozmiar v3, więc warstwa `MEAXbgXa5` (186 % / 93 %) i pinezka 26,88 % bez zmian. Fill we wszystkich 8 wariantach: `DMKJhpPHdaeHE1VTV4JJ4Luo41c.webp`. Poprzednia mapa zostaje: `content/mapy/location-pelz-v3-map-extended.webp`, we Framerze `YjqAlW2O6dxUIbwQZr52w0ijhk.webp`. Wcześniejszy test liniowy (`testy/pelz-liniowy-test.png`) nieużyty.
+
 ### 2026-12-13 · ED Official `/projects`: nagłówek intro „Forms Shaped by Landscape and Nature” - ✅
 Decyzja Piotra: z nagłówka strony Projects (`kmO2Y0n7v`) usunięte słowo „Timeless” - było „Timeless Forms Shaped by Landscape and Nature”. Rozważane też „Objects Shaped…”, ostatecznie samo „Forms”. Tekst występował tylko w tym jednym miejscu (Tablet/Phone dziedziczą; w CMS i SEO go nie było).
 
