@@ -2555,6 +2555,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   focus rozciąga się z ramką); grupa na „Buttons” przemianowana na „Komponent „Link””. Włączona w **79 instancjach
   „Strona instytucji”** (6. Instytucje, NAWIGACJA I, 16.07 - Mockups); linki w alertach (wewnętrzne) bez ikony.
 
+- **2026-12-14 - ORYGINAŁ (prośba użytkownika): nowa sekcja „Linki wewnętrzne”** `11683:1434` na „Buttons” (w ramce „Karty”
+  `11461:1424`, na lewo od „Linki zewnętrzne”; kopia jej budowy, sam tytuł bez opisu). Przeniesione do niej z „Tertiary”
+  grupy „W tabelach / na listach” `10824:1484` i „W stopce - komponent „Link w stopce”” `11337:1407`. W „Tertiary” zostały
+  „Wyszukiwanie zaawansowane” i „Wyczyść filtry” (ramka `11651:25693`). Opisy grup skrócone do „kolor …, hover …”.
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
