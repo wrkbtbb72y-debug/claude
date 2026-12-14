@@ -2560,6 +2560,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   grupy „W tabelach / na listach” `10824:1484` i „W stopce - komponent „Link w stopce”” `11337:1407`. W „Tertiary” zostały
   „Wyszukiwanie zaawansowane” i „Wyczyść filtry” (ramka `11651:25693`). Opisy grup skrócone do „kolor …, hover …”.
 
+- **2026-12-14 - ORYGINAŁ (prośba użytkownika): wiersz „Linki, nawigacja i stany”** `11461:1420` na „Buttons” uporządkowany
+  w auto layoutach: 3 kolumny (Linki wewnętrzne `11683:1434`, Linki zewnętrzne `8578:129398`, Breadcrumbs `10925:31045`) po
+  **560 px**, odstęp 80; grupa „Linki i nawigacja” Hug (1840), odstęp 120 do „Stany” (Fill, 398). Wszystkie „Opis” na pełną
+  szerokość kolumny, odstęp 16, bez przycinania; w „Linki zewnętrzne” teksty ułożone pionowo jak w „Linki wewnętrzne”
+  (pusta ramka `11651:25696` usunięta). Wcześniej Breadcrumbs (800 px) wychodził poza grupę na kolumnę „Stany”.
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
