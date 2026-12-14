@@ -35,6 +35,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   - ID węzłów w notatkach niżej dotyczą oryginału (i kopii w chwili duplikacji).
 - **Figma (projekt graficzny, ORYGINAŁ - tylko odczyt):** https://www.figma.com/design/XvZvAuEpnnShbbxSqZoseo/KRONIKA
   — komponenty robocze na stronie „- KOMPONENTY - nowe (robocze)”, przyciski na stronie „BUTTONS”.
+  2026-12-14: strony publiczne w oryginale przenumerowane na 1–8 (na prośbę użytkownika, zmiana w oryginale):
+  „1. Główna 2.0”, „2. O Nas/O Portalu”, „3. O Nas/Aktualności”, „4. O Nas/Kontakt”, „5. Zasoby/Obiekty”,
+  „6. Zasoby/Kolekcje”, „7. Instytucje”, „8. Pomoc”. Starsze nazwy stron w notatkach niżej mogą mieć dawne numery.
 - **Figma (makiety):** https://www.figma.com/design/XvZvAuEpnnShbbxSqZoseo/KRONIKA — strona
   „1. Główna 2.0”, ramka `8867:13877` z 4 makietami Home: 1440 `7373:100781`, Desktop Primary
   1024 `7399:252`, Tablet 810 `7373:101588`, Mobile 390 `7373:102357`.
