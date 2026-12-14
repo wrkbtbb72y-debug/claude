@@ -282,5 +282,9 @@ pozycja dostaje `[x]`.
       instancja „Link” (mailto, nadpisane podkreślenie) → Footer desktop. Tło strony #F6F6F6, siatka kolumn ręcznie.
       Grafika w hero (zmiana użytkownika, 14.12): „Grafika / Kontakt” (kopia ramki „kontakt” `12182:3806`, kobieta
       z telefonem), wysokość 311, 60 px od prawej krawędzi, wyśrodkowana w pionie; na Tablecie i Mobile ukryta.
+      Miejsce na mapę (prośba użytkownika, 14.12; grafika w przygotowaniu): ramka „Mapa (miejsce na grafikę)”
+      #E3E3E3, proporcje 500:373 jak mapa na kronika.gov.pl/kontakt, w ramce „Treść kontaktu”. DL/DS: kafelki pod sobą
+      w lewej kolumnie (6 kolumn siatki), mapa po prawej (6 kolumn: DL 650×485, DS 466×348); Tablet: kafelki obok
+      siebie, mapa pod nimi 778×580; Mobile: mapa pod kafelkami 358×267 (odstęp 20 / 16).
       Uwagi: komponent „Link” w kopii nie ma podkreślenia (zasada z 14.12) - podkreślenie jest nadpisaniem
       w instancji; w oryginale użyć aktualnego komponentu linku.
