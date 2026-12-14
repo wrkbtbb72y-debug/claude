@@ -280,6 +280,7 @@ pozycja dostaje `[x]`.
       góra/dół 140/140/120/100, Section heading, odstęp 40/40/36/32) z 2 białymi kafelkami (4 kolumny siatki; Mobile
       pod sobą): lucide/map-pin + H4 „Ministerstwo Cyfryzacji” + Body 3 adres; lucide/mail + H4 „Adres e-mail” +
       instancja „Link” (mailto, nadpisane podkreślenie) → Footer desktop. Tło strony #F6F6F6, siatka kolumn ręcznie.
-      Uwagi: grafika w hero to grafika „Instytucje” (grafiki „O Portalu” nie ma w kopii) - przy przenoszeniu można
-      podmienić. Komponent „Link” w kopii nie ma podkreślenia (zasada z 14.12) - podkreślenie jest nadpisaniem
+      Grafika w hero (zmiana użytkownika, 14.12): „Grafika / Kontakt” (kopia ramki „kontakt” `12182:3806`, kobieta
+      z telefonem), wysokość 311, 60 px od prawej krawędzi, wyśrodkowana w pionie; na Tablecie i Mobile ukryta.
+      Uwagi: komponent „Link” w kopii nie ma podkreślenia (zasada z 14.12) - podkreślenie jest nadpisaniem
       w instancji; w oryginale użyć aktualnego komponentu linku.
