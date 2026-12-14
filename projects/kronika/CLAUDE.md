@@ -2523,6 +2523,14 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   w tabeli „Typy alertów”: „Tło #… , krycie 6 %” + próbki kolorów. Uwaga na przyszłość: `setBoundVariableForPaint`
   zeruje krycie farby do 100 % - ustawić krycie po przypięciu zmiennej. Nic do przeniesienia (praca w oryginale).
 
+- **2026-12-14 - ORYGINAŁ (prośba użytkownika): zalążki brakujących typów pól pod wzornikiem „Pole formularza”.**
+  Przegląd wzornika `11243:47824`: są typy Tekst i Hasło i wszystkie stany (Domyślny, Hover, Focus, Wypełnione, Błąd,
+  Tylko do odczytu, Nieaktywne + Poprawne); brak select, textarea, checkbox, radio. Pod wzornikiem (120 px niżej, ta sama
+  szerokość 1960) nowa ramka **„Zalążki pól - select, checkbox, radio (kopie)”** `11654:2` z **instancjami** istniejących
+  komponentów (wzorce bez zmian): „Sortowanie” `9078:20251` (Domyślny / Hover / Focus) i „Select - 1 Domyślny”
+  `9767:41209` z „Buttons”; „Select” `1:1931`, „Checkboxes” `1:1619`, „Radio_group” `1:1646` (default / open) z „- COMPONENTS
+  LUCIDE”. Textarea nie ma w pliku żadnego zalążka. Nic do przeniesienia (praca w oryginale).
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
