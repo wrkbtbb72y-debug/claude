@@ -256,3 +256,6 @@ pozycja dostaje `[x]`.
 - [x] 2026-12-14 - **ORYGINAŁ, „Buttons” > „Anatomia – tekst + ikona” `8454:171`, tekst „Zasada” `8454:193`** (prośba użytkownika, wg
       screenów): po „Dla wybranych przycisków w czarnej ramce:” dopisane etykiety: „Jak zarejestrować instytucję”, „Czytaj więcej”,
       „Pomoc”, „Zobacz zbiory”, „Powrót”, „Zmień hasło”, „Usuń konto”, „Zmień adres e-mail”. Ramka `11651:22061` wyższa (17 → 34).
+
+- [x] 2026-12-14 - **ORYGINAŁ, „Przycisk Usuń z jednostki” `11589:1450`: odstęp ikona-tekst 6 → 8 px** we wszystkich 25 wariantach
+      (prośba użytkownika; szerokość 155 → 157). Przycisk w tabelach - poza ogólną zasadą 16 / 4 / 12.
