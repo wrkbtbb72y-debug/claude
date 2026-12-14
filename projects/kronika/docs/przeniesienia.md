@@ -259,3 +259,6 @@ pozycja dostaje `[x]`.
 
 - [x] 2026-12-14 - **ORYGINAŁ, „Przycisk Usuń z jednostki” `11589:1450`: odstęp ikona-tekst 6 → 8 px** we wszystkich 25 wariantach
       (prośba użytkownika; szerokość 155 → 157). Przycisk w tabelach - poza ogólną zasadą 16 / 4 / 12.
+
+- [x] 2026-12-14 - **ORYGINAŁ, „Przycisk Usuń z jednostki” `11589:1450`: kolor Granatowy #292E7C → Niebieski #193680** (decyzja
+      użytkownika; wartość właściwości Kolor przemianowana na „Niebieski”, opis zestawu zaktualizowany; brak zmiennej z tym kolorem w pliku).
