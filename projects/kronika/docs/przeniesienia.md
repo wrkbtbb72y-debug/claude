@@ -288,3 +288,10 @@ pozycja dostaje `[x]`.
       siebie, mapa pod nimi 778×580; Mobile: mapa pod kafelkami 358×267 (odstęp 20 / 16).
       Uwagi: komponent „Link” w kopii nie ma podkreślenia (zasada z 14.12) - podkreślenie jest nadpisaniem
       w instancji; w oryginale użyć aktualnego komponentu linku.
+
+- [ ] 2026-12-14 - **Kontakt: 5 propozycji układu z panoramą Warszawy** (prośba użytkownika; do wyboru, potem dopracować
+      wybraną na 4 breakpointy i przenieść). Kopia: strona „Kontakt”, rząd pod obecnymi makietami (y 2500), tylko Desktop
+      Large: „Wariant A - Pas panoramy” `12193:3819`, „B - Tekst obok obrazu” `12193:4329` (jak „Dowiedz się więcej”
+      z „O Portalu”), „C - Obraz z kartą” `12193:4839` (jak „Cyfrowa archiwizacja”), „D - Panorama nad stopką”
+      `12193:5350`, „E - Panorama pod hero” `12193:6061`. Obraz = wypełnienie z „kronika kontakt 1” `12190:3819`,
+      przycięty od góry (pusty skrawek nieba). Obecne makiety `12179:*` bez zmian.
