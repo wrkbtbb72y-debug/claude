@@ -239,3 +239,10 @@ pozycja dostaje `[x]`.
       „Usuń z jednostki” na makiecie „Użytkownicy - 1440” `12135:820` (wcześniej Button, jeden Button Thin).
       Oryginał: utworzyć styl „Button S” w grupie „Wszystkie breakpointy”, ustawić go w zestawie `11589:1450` (5 wariantów z tekstem)
       i **dopisać wiersz do tabeli styli** `10479:95423` (grupa „Przyciski”) - przed zmianą tabeli zapytać użytkownika.
+
+- [x] 2026-12-14 - **„Przycisk Usuń z jednostki” `11589:1450`: nowa właściwość Kolor** (prośba użytkownika, wg nagrania; zmiana
+      od razu w ORYGINALE, w tabeli „Grupa – Stany” `11579:63808`). Kolor = Czerwony #9A1C31 (dotychczasowe warianty, domyślny),
+      Granatowy #292E7C, Zielony #15682D (zmienna „OK”), Czarny #1A1A1A, Szary #656766 (zmienna „Kronika-gray”) × 5 stanów
+      (Domyślny / Hover / Focus / Wciśnięty / Nieaktywny) - 20 nowych wariantów, rzędy pod czerwonym, zasady stanów jak w czerwonym.
+      Granatowy odczytany z nagrania (brak zmiennej w pliku) - do potwierdzenia. Na nagraniu ikona to user-minus; zostawiono
+      user-x jak w istniejącym zestawie. Do przeniesienia: nic (kopia nie ma tego zestawu).
