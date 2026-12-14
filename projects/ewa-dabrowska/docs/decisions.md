@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-14 · ED Official `/projects`: nowa rycina Kłos - ✅
+Na prośbę Piotra warstwa „3 Kłos” `mjOuugfHX` w komponencie **map frame** `R9mXNEqJ8` dostała nowy rysunek (3230 × 1930, webp q85, 2,2 MB; asset `Oagm9sWrV0zyh2fBIPNyz7quBww`) - we wszystkich 4 wariantach; stary asset `hLH4LjVqI8o2A0arZSOIxwa5bs` nie występuje już w projekcie. Wymiary warstwy i alt-text bez zmian.
+
 ### 2026-12-14 · ED Official `/projects`: nowa rycina Słoneczny Stwór - ✅
 Na prośbę Piotra warstwa „2 Słoneczny Stwór” `pKef2m0UT` w komponencie **map frame** `R9mXNEqJ8` dostała nowy rysunek (3230 × 1930, webp q85, 2,5 MB; asset `ManWzAxLyxAqfCnLY9AFjfR4Psw`) - we wszystkich 4 wariantach (primary + repliki `de3w75rSp…`, `cl6EQHV9i…`, `OGy6dXwMU…`), stary asset `15EcHZiN2gtWFHzbkGM4vX2x9nc` nie występuje już w projekcie. Wymiary warstwy i alt-text bez zmian.
 
