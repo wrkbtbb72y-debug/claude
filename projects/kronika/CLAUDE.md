@@ -2546,6 +2546,13 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   = podkreślenie) - do decyzji, czy to link do strony, czy przycisk otwierający panel; stopka `3380:47610` (teksty, nie
   instancje). Nic do przeniesienia (praca w oryginale).
 
+- **2026-12-14 - ORYGINAŁ (stała zasada użytkownika): link zewnętrzny = ikona lucide/external-link po prawej stronie
+  tekstu** (wzór: „Zobacz na mapie” `10830:1405`), w kolorze tekstu, 16 px, obrys 1,25, odstęp 6. Linki wewnętrzne bez
+  ikony. Dopisane do notatek „Zasada podkreśleń” (`11678:1434`, `11678:1435`). Komponent **„Link”** `10830:1415`: nowa
+  właściwość logiczna **„Ikona zewnętrzna”** (domyślnie wył.; ikona `11680:1442` / `1444` / `1446` w wariantach, pierścień
+  focus rozciąga się z ramką); grupa na „Buttons” przemianowana na „Komponent „Link””. Włączona w **79 instancjach
+  „Strona instytucji”** (6. Instytucje, NAWIGACJA I, 16.07 - Mockups); linki w alertach (wewnętrzne) bez ikony.
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
