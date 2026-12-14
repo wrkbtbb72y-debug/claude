@@ -250,7 +250,8 @@ pozycja dostaje `[x]`.
 - [x] 2026-12-14 - **Nowy styl tekstowy „Button Small” w ORYGINALE** (prośba użytkownika): „Text Styles/Wszystkie breakpointy/Button Small”
       - Aspekta 450, 14 px, interlinia 14 px, odstęp liter 0 (jak Button, 1 px mniej), zaraz po „Button”. Ustawiony we wszystkich
       25 wariantach zestawu „Przycisk Usuń z jednostki” `11589:1450` (szerokość 162 → 155). To odpowiednik stylu „Button S” z kopii
-      (pozycja z 2026-12-11 wyżej): w oryginale nazwa „Button Small”. Wiersz w tabeli styli `10479:95423` - czeka na zgodę użytkownika.
+      (pozycja z 2026-12-11 wyżej): w oryginale nazwa „Button Small”. Wiersz dopisany (zgoda użytkownika) w tabeli „przyciski fonty” `10519:20187` (strona „Buttons”) jako `11668:1434`, pod „Button”;
+      zebra wierszy poniżej przestawiona (#FFFFFF / #F7F8FA na zmianę).
 
 - [x] 2026-12-14 - **ORYGINAŁ, „Buttons” > „Anatomia – tekst + ikona” `8454:171`, tekst „Zasada” `8454:193`** (prośba użytkownika, wg
       screenów): po „Dla wybranych przycisków w czarnej ramce:” dopisane etykiety: „Jak zarejestrować instytucję”, „Czytaj więcej”,
