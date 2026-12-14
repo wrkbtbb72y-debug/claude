@@ -2572,7 +2572,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 - **2026-12-14 - ORYGINAŁ (prośba użytkownika): tabele „Przyciski – przegląd” i „Nowe przyciski” sprawdzone pod zasadę
   linków.** Poprawione w „Przyciski – przegląd”: „Wyszukiwanie zaawansowane” (komponent `8889:15613`, 2 instancje na Home)
   podkreślony; „Czytaj więcej” (`8911:29361`, 5 instancji) i „Zobacz wszystkie” (`8867:14967`, m.in. w „Section heading”)
-  podkreślone w stanie Domyślny, Hover (`8921:326`, `8921:331`) #656766 + podkreślenie (2 instancje z nadpisanym „bez
+  podkreślone, kolor jak inne linki: #173EA3, Hover (`8921:326`, `8921:331`) #193680 (poprawka użytkownika - najpierw było
+  #1A1A1A / #656766) (2 instancje z nadpisanym „bez
   podkreślenia” poprawione); „Regulamin” / „Zasady RODO” (`8359:121168`, `8359:121169`) podkreślone; „Strona instytucji”
   w „Zobacz zbiory” (był tekstem #193680) → instancja „Link” `11688:1448` z ikoną zewnętrzną. „Nowe przyciski” - bez
   linków tekstowych, nic do zmiany. Do decyzji: „Strona obiektu” (szare tło + strzałka), „Powrót” (outline), przełącznik
