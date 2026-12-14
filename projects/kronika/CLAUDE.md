@@ -2543,8 +2543,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   zewnętrzne” (`11681:1435`): „Linki są zawsze podkreślone, przyciski nigdy. Link zewnętrzny ma ikonę po prawej.”
   **Opisy w Figmie (prośba użytkownika): jeśli już, to krótkie, zwięzłe i ludzkie** - bez kodów hex, nawiasów i dat. **88 instancji „Link”** miało nadpisane „bez podkreślenia” - ustawione na podkreślenie
   („Strona instytucji” na „6. Instytucje”, „NAWIGACJA I”, „16.07 - Mockups”; linki akcji w alertach); pominięte „Przejdź do
-  pierwszego błędu” (przewija do pola na tej samej stronie = akcja). Nie ruszane: „Wyszukiwanie zaawansowane” (Hero, hover
-  = podkreślenie) - do decyzji, czy to link do strony, czy przycisk otwierający panel; stopka `3380:47610` (teksty, nie
+  pierwszego błędu” (przewija do pola na tej samej stronie = akcja). „Wyszukiwanie zaawansowane” `10824:1449` (Hero) to link wewnętrzny
+  (decyzja użytkownika): wszystkie stany podkreślone, Hover tekst i ikona #CCCCCC (odcień dobrany przez Claude); opis grupy
+  „kolor #FFFFFF, hover #CCCCCC”. Zestaw nie ma instancji (Home ma własne ramki - do przepięcia). Nie ruszane: stopka `3380:47610` (teksty, nie
   instancje). Nic do przeniesienia (praca w oryginale).
 
 - **2026-12-14 - ORYGINAŁ (stała zasada użytkownika): link zewnętrzny = ikona lucide/external-link po prawej stronie
