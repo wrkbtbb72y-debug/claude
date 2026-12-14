@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-14 · ED Official `/projects`: nowa rycina Herd („1 stado”) - ✅
+Na prośbę Piotra warstwa „1 Herd” `S2VlwTTIX` w **map frame** `R9mXNEqJ8` dostała kolejny rysunek „1 stado” (3230 × 1930, webp q85, 2,7 MB; asset `9OLBS7tTMFde7Cf7Xw1kmq3o5QU`) zamiast herd3 (`H3OrOaJTd7ReebEzUriCnqeiZOg`) - we wszystkich 4 wariantach; stary asset nie występuje już w projekcie. Wymiary warstwy, alt-text i pinezka (left 386, wypada na polanie) bez zmian.
+
 ### 2026-12-14 · ED Official `/projects`: nowa rycina Kłos - ✅
 Na prośbę Piotra warstwa „3 Kłos” `mjOuugfHX` w komponencie **map frame** `R9mXNEqJ8` dostała nowy rysunek (3230 × 1930, webp q85, 2,2 MB; asset `Oagm9sWrV0zyh2fBIPNyz7quBww`) - we wszystkich 4 wariantach; stary asset `hLH4LjVqI8o2A0arZSOIxwa5bs` nie występuje już w projekcie. Wymiary warstwy i alt-text bez zmian.
 
