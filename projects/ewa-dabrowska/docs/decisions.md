@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-14 · ED Official `/projects`: pinezka na każdej mapie - ✅
+Na prośbę Piotra każda warstwa mapy w **map frame** `R9mXNEqJ8` ma pinezkę w tym samym miejscu co Herd (left 386 px, ten sam rozmiar 25 × 34 i animacja; warstwy mają identyczne wymiary, więc pozycja jest ta sama): Herd `mKOdqZRCM` (przemianowana z „pin: Pełzacze” na „pin: Herd”), Słoneczny Stwór `LaV5DKJaj`, Kłos `rLVHG2MJR`, Pełzacze `Z3e7CfwP6`. Pinezki są dziećmi warstw, więc pojawiają się i znikają razem z mapą.
+
 ### 2026-12-14 · ED Official `/projects`: nowa rycina Pełzacze - ✅
 Na prośbę Piotra warstwa „4 Pełzacze” `J0UKK4bEs` w **map frame** `R9mXNEqJ8` dostała nowy rysunek (3230 × 1930, webp q85, 1,3 MB; asset `oJV7svMlidYeDUyBa8nYtrQXvhM`) zamiast rysunku piórkiem 3720 px (`DMKJhpPHdaeHE1VTV4JJ4Luo41c`) - we wszystkich 4 wariantach. Nowy plik ma te same proporcje co pozostałe mapy, więc warstwa dostała ich wymiary: width **162,9 %**, centerAnchorX **81,45 %** (wcześniej 186 % / 93 %), w primary i we wszystkich replikach (wariant 4 miał własne nadpisanie pozycji). Teraz wszystkie 4 warstwy mają identyczny rozmiar i położenie. **Zmiana tego samego wieczoru:** Piotr wybrał jednak inny rysunek („4 pelza”, 3230 × 1930, webp q85, 1,5 MB; asset `2NppDRUUpYUp9fcIvXkC38bQbB4`) - podmieniony we wszystkich 4 wariantach, `oJV7svMlidYeDUyBa8nYtrQXvhM` usunięty z warstw.
 
