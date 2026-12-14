@@ -269,3 +269,17 @@ pozycja dostaje `[x]`.
       i „Tekst” (`8881:4694`, `4622`, `4550`, `4478`); Mobile „Tekst” `8881:4694` padding dolny 4. W ORYGINALE (strona
       „0. Główna 2.0”) to samo już zrobione: komponenty podkreślone, te same ramki bez przycinania, `8881:4694` padding 4 -
       do sprawdzenia przy przenoszeniu tylko ramki „Tekst” `8881:4622` / `4550` / `4478` (w oryginale nie ruszane).
+
+- [ ] 2026-12-14 - **Nowe makiety strony Kontakt (4 breakpointy)** (prośba użytkownika; treść z kronika.gov.pl/kontakt).
+      Kopia: strona „Kontakt” `12173:3`, ramki „Kontakt - Desktop Large” `12179:4`, „- Desktop Small” `12179:2492`,
+      „- Tablet” `12179:4967`, „- Mobile” `12179:7403` (x 0 / 1488 / 2560 / 3418, odstęp 48).
+      Oryginał: strona „4. O Nas/Kontakt” `10925:60652` (pusta) - wkleić 4 ramki.
+      Układ: Podwójna nawigacja → ciemne hero 340 (kopia hero „Instytucje” z „1. Główna 2.0”, okruszki = instancja
+      „Breadcrumbs” Tło=Ciemne „KRONIK@ / Kontakt”, H1 „Kontakt” + lead Body 2 „Krajowe Repozytorium Obiektów Nauki
+      i Kultury”; grafika: DL/DS po prawej, Tablet/Mobile ukryta jak w „O Portalu”) → sekcja „Dane adresowe” (padding
+      góra/dół 140/140/120/100, Section heading, odstęp 40/40/36/32) z 2 białymi kafelkami (4 kolumny siatki; Mobile
+      pod sobą): lucide/map-pin + H4 „Ministerstwo Cyfryzacji” + Body 3 adres; lucide/mail + H4 „Adres e-mail” +
+      instancja „Link” (mailto, nadpisane podkreślenie) → Footer desktop. Tło strony #F6F6F6, siatka kolumn ręcznie.
+      Uwagi: grafika w hero to grafika „Instytucje” (grafiki „O Portalu” nie ma w kopii) - przy przenoszeniu można
+      podmienić. Komponent „Link” w kopii nie ma podkreślenia (zasada z 14.12) - podkreślenie jest nadpisaniem
+      w instancji; w oryginale użyć aktualnego komponentu linku.
