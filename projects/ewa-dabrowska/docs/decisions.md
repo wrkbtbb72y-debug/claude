@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-14 · ED Official `/projects`: nowa rycina Słoneczny Stwór - ✅
+Na prośbę Piotra warstwa „2 Słoneczny Stwór” `pKef2m0UT` w komponencie **map frame** `R9mXNEqJ8` dostała nowy rysunek (3230 × 1930, webp q85, 2,5 MB; asset `ManWzAxLyxAqfCnLY9AFjfR4Psw`) - we wszystkich 4 wariantach (primary + repliki `de3w75rSp…`, `cl6EQHV9i…`, `OGy6dXwMU…`), stary asset `15EcHZiN2gtWFHzbkGM4vX2x9nc` nie występuje już w projekcie. Wymiary warstwy i alt-text bez zmian.
+
 ### 2026-12-14 · ED Official `/projects`: nowa rycina Herd (herd3) - ✅
 Na prośbę Piotra w komponencie **map frame** `R9mXNEqJ8`, Variant 1, warstwa „1 Herd” `S2VlwTTIX` dostała nowy fill: rysunek z ciemnymi liniami **herd3** (2745 × 1623, webp q85, 1,56 MB; asset `H3OrOaJTd7ReebEzUriCnqeiZOg`, oryginał PNG 4,9 MB od Piotra). Wymiary warstwy (162,9 % × 150 %), alt-text i pinezka `mKOdqZRCM` (left 386) bez zmian - pinezka wypada na polanie przy drodze. Pozostałe warianty i Scroll Variant (tile1-4 → Variant 1-4) bez zmian, sprawdzone screenshotami. Poprzedni fill Herd: `iAGLP2Ww03RTQRTe1gaot4xfZA`. **Poprawka (tego samego dnia):** warianty 2-4 miały własny (nadpisany) fill warstwy Herd, więc przy przejściu na mapę 2 przez chwilę migała stara rycina - fill podmieniony też w `de3w75rSpS2VlwTTIX`, `cl6EQHV9iS2VlwTTIX`, `OGy6dXwMUS2VlwTTIX`. **Zasada:** przy podmianie ryciny w map frame zmieniaj fill tej warstwy we wszystkich 4 wariantach (repliki mają nadpisania). Wgranie wymagało dostępu do `mcp.framer.com` w sieci środowiska (wcześniej zablokowane).
 
