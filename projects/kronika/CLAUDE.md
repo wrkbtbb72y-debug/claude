@@ -2541,7 +2541,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   i Focus podkreślone. Właściwości tekstowe („Tekst” / „Label”) podpięte teraz pod wszystkie warianty (podkreślenie wszędzie
   takie samo). Opisy grup zaktualizowane; krótka notatka „Zasada podkreśleń” w opisach sekcji „Tertiary” (`11681:1434`) i „Linki
   zewnętrzne” (`11681:1435`): „Linki są zawsze podkreślone, przyciski nigdy. Link zewnętrzny ma ikonę po prawej.”
-  **Opisy w Figmie (prośba użytkownika): jeśli już, to krótkie, zwięzłe i ludzkie** - bez kodów hex, nawiasów i dat. **88 instancji „Link”** miało nadpisane „bez podkreślenia” - ustawione na podkreślenie
+  **Opisy w Figmie (stała zasada użytkownika, 2026-12-14): nie dodawaj opisów / podpisów objaśniających bez prośby; jeśli już, to krótkie, zwięzłe i ludzkie** - bez kodów hex, nawiasów i dat. Usunięty na tej podstawie podpis pod komponentem „Breadcrumbs” (`11651:25699`, „Góra: Tło=Jasne…”). **88 instancji „Link”** miało nadpisane „bez podkreślenia” - ustawione na podkreślenie
   („Strona instytucji” na „6. Instytucje”, „NAWIGACJA I”, „16.07 - Mockups”; linki akcji w alertach); pominięte „Przejdź do
   pierwszego błędu” (przewija do pola na tej samej stronie = akcja). „Wyszukiwanie zaawansowane” `10824:1449` (Hero) to link wewnętrzny
   (decyzja użytkownika): wszystkie stany podkreślone, Hover tekst i ikona #CCCCCC (odcień dobrany przez Claude); opis grupy
