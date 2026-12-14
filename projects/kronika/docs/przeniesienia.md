@@ -262,3 +262,10 @@ pozycja dostaje `[x]`.
 
 - [x] 2026-12-14 - **ORYGINAŁ, „Przycisk Usuń z jednostki” `11589:1450`: kolor Granatowy #292E7C → Niebieski #193680** (decyzja
       użytkownika; wartość właściwości Kolor przemianowana na „Niebieski”, opis zestawu zaktualizowany; brak zmiennej z tym kolorem w pliku).
+
+- [ ] 2026-12-14 - **KOPIA, „1. Główna 2.0” (`10388:87095`): „Czytaj więcej” i „Zobacz wszystkie” podkreślone** (20 tekstów,
+      kolor #173EA3 już był poprawny). Wyłączone przycinanie ramek, które ucinały podkreślenie: „Link wrapper” / „Actions”
+      w „Section heading” (`8876:4319`, `8877:8472`, `8876:4308`, `8877:8471`, `8876:4297`, `8877:8470`, `8876:4286`, `8877:8469`)
+      i „Tekst” (`8881:4694`, `4622`, `4550`, `4478`); Mobile „Tekst” `8881:4694` padding dolny 4. W ORYGINALE (strona
+      „0. Główna 2.0”) to samo już zrobione: komponenty podkreślone, te same ramki bez przycinania, `8881:4694` padding 4 -
+      do sprawdzenia przy przenoszeniu tylko ramki „Tekst” `8881:4622` / `4550` / `4478` (w oryginale nie ruszane).
