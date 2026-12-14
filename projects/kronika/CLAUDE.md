@@ -2531,6 +2531,21 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   `9767:41209` z „Buttons”; „Select” `1:1931`, „Checkboxes” `1:1619`, „Radio_group” `1:1646` (default / open) z „- COMPONENTS
   LUCIDE”. Textarea nie ma w pliku żadnego zalążka. Nic do przeniesienia (praca w oryginale).
 
+- **2026-12-14 - ORYGINAŁ (decyzja użytkownika): zasada podkreśleń linków i przycisków tekstowych.** **Link** (przenosi
+  na inną stronę, w Kronice lub zewnętrzną; w kodzie `<a>`) ma podkreślenie **zawsze**, we wszystkich stanach; hover = zmiana
+  koloru (#173EA3 → #193680, w stopce #1A1A1A → **#656766** - odcień dobrany przez Claude). **Przycisk** (akcja na tej stronie,
+  np. „Wyczyść filtry”; `<button>`) **nigdy** nie ma podkreślenia; hover = zmiana koloru. Zastępuje decyzję z 2026-12-09
+  (stopka bez stałego podkreślenia) i stan „Link” z 2026-12-04 (podkreślenie tylko na hover). Strona „Buttons”:
+  „Przycisk Wyczyść filtry” `10559:20342` - Hover bez podkreślenia; „Tabela…” `10182:15268` - Hover tekst #193680, Focus
+  podkreślony; „Link w stopce” `11337:1430` - wszystkie stany podkreślone, Hover #656766; „Link” `10830:1415` - Domyślny
+  i Focus podkreślone. Właściwości tekstowe („Tekst” / „Label”) podpięte teraz pod wszystkie warianty (podkreślenie wszędzie
+  takie samo). Opisy grup zaktualizowane; notatka „Zasada podkreśleń” w opisach sekcji „Tertiary” (`11678:1434`) i „Linki
+  zewnętrzne” (`11678:1435`). **88 instancji „Link”** miało nadpisane „bez podkreślenia” - ustawione na podkreślenie
+  („Strona instytucji” na „6. Instytucje”, „NAWIGACJA I”, „16.07 - Mockups”; linki akcji w alertach); pominięte „Przejdź do
+  pierwszego błędu” (przewija do pola na tej samej stronie = akcja). Nie ruszane: „Wyszukiwanie zaawansowane” (Hero, hover
+  = podkreślenie) - do decyzji, czy to link do strony, czy przycisk otwierający panel; stopka `3380:47610` (teksty, nie
+  instancje). Nic do przeniesienia (praca w oryginale).
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
