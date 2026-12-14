@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-14 · ED Official `/projects`: nowa rycina Herd (herd3) - ✅
+Na prośbę Piotra w komponencie **map frame** `R9mXNEqJ8`, Variant 1, warstwa „1 Herd” `S2VlwTTIX` dostała nowy fill: rysunek z ciemnymi liniami **herd3** (2745 × 1623, webp q85, 1,56 MB; asset `H3OrOaJTd7ReebEzUriCnqeiZOg`, oryginał PNG 4,9 MB od Piotra). Wymiary warstwy (162,9 % × 150 %), alt-text i pinezka `mKOdqZRCM` (left 386) bez zmian - pinezka wypada na polanie przy drodze. Pozostałe warianty i Scroll Variant (tile1-4 → Variant 1-4) bez zmian, sprawdzone screenshotami. Poprzedni fill Herd: `iAGLP2Ww03RTQRTe1gaot4xfZA`. Wgranie wymagało dostępu do `mcp.framer.com` w sieci środowiska (wcześniej zablokowane).
+
 ### 2026-12-14 · ED Official `/projects`: nowe mapy Locations przeniesione z ED robocze - ✅
 Piotr zauważył, że w Framerze (ED Official) nie ma nowych map - wszystkie poszerzenia szły tylko do ED robocze. W ED Official komponent **map frame** `R9mXNEqJ8` (4 warianty: `pojk_CzV9`, `de3w75rSp`, `cl6EQHV9i`, `OGy6dXwMU`; w każdym 4 warstwy przełączane opacity, pinezka `mKOdqZRCM` w warstwie Herd, left 386 px) dostał te same pliki co ED robocze: Herd `S2VlwTTIX`, Słoneczny `pKef2m0UT`, Kłos `mjOuugfHX` - 3258 px, width **162,9 %**, centerAnchorX **81,45 %**; Pełzacze `J0UKK4bEs` - rysunek piórkiem 3720 px, width **186 %**, centerAnchorX **93 %**; height 150 % bez zmian. Lewa krawędź zostaje na 0, więc pinezka nie przesunęła się. ID assetów w Official są inne niż w robocze (kopie): Herd `iAGLP2Ww03RTQRTe1gaot4xfZA`, Słoneczny `15EcHZiN2gtWFHzbkGM4vX2x9nc`, Kłos `hLH4LjVqI8o2A0arZSOIxwa5bs`, Pełzacze `DMKJhpPHdaeHE1VTV4JJ4Luo41c`. Poprzednie (2600 px, width 130 %): Herd `HiosuW3qcfkPGJKfTASpbgEDvM`, Słoneczny `xE418wsb7UJoOJ8FlOnwyU0gQJA`, Kłos `sterTmvyFcWX9fH25J49z5vJrk`, Pełzacze `BZsuPF51ZLgMKyAtzpdXlROekE`.
 
