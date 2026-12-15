@@ -2696,3 +2696,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - (2026-12-15, cd.) Piotr: obrazek mapy (i pinezka) zmienia się, gdy kafelek wjeżdża od dołu. Lista Scroll variant przesunięta: tile1→V2, tile2→V3, tile3→V4 na wszystkich breakpointach.
 - (2026-12-15, cd.) Piotr: prędkość przejścia między obrazkami jak we wzorze „M02 G 63 Effects copy” (komponent image): spring 0.8 s, bounce 0.1, opóźnienie 0.2 s we wszystkich 5 wariantach map frame (zastępuje tween 1.4 s). Różnica wobec wzoru: we wzorze nowy obrazek nakłada się na poprzedni (stare warstwy zostają widoczne), u nas poprzedni jednocześnie gaśnie.
 - (2026-12-15, cd.) Piotr: grafiki w kafelkach Locations za jasne. W SVG (kreska #1F1F1F) przezroczystość grupy podniesiona z 0.2 na 0.35 - nowe pliki wgrane i ustawione w kontrolce Graphic 4 kafelków na wszystkich breakpointach (komponent bez zmian). Stare pliki do ewentualnego cofnięcia: Herd 969u2WoN6wpYoTF7OzVcLBln6UE, Słoneczny TpTQlp6pTDRsjcXQSmMKByif3I0, Kłos rbwF87PNoEkasfYsf0H5bzU2IE, Pełzacze xWHbeqydjft0lzO1SP6RX0Kyr7k. Nowe: DbhmF8gL6qg7fGUDlxVaMA2M0, DmXJMoYicEtxMcHMMQAsncQ5M, 3v37xi9CZge322272TapWsiZY, 4k0kk6fV0G4S6sT28zBFGzy8aM.
+
+## 2026-12-15 - Grafiki kafelków jako komponent SVG z wariantami
+
+- Piotr: grafika w każdym kafelku ma być komponentem SVG z wariantami (każdy wariant inna grafika), ułożonym absolutnie na kafelku.
+- Nowy komponent **tile graphic** `ToV51AwcH` (502 × 349): warianty Herd `vKL7bIgqM`, Słoneczny Stwór `ANohPeMnl`, Kłos `GJBbadbYk`, Pełzacze `RL4Y7lpMY`. W środku 4 warstwy SVG (krycie kreski 35%), w każdym wariancie widoczna jedna.
+- W komponencie Locations tile `U5tFslXt5` dodana instancja `sopXkqx8f` (absolute, prawy górny róg, 502 × 349, pod treścią) i kontrolka **Grafika** `EiGaaPBIj` (wybór wariantu). Kafelki 01–04 mają ustawione swoje warianty na wszystkich breakpointach.
+- Stara ramka „work graphic” `Jp1TJqwEc` (obrazek z kontrolki Graphic) ukryta, nie usunięta; kontrolka Graphic została, ale nie jest używana.
