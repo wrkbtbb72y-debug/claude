@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-15 · ED Official `/projects`: mapa Pełzaczy 20 px niżej - ✅ do sprawdzenia w Preview
+Prośba Piotra: grafika Pełzaczy ma się wyświetlać 20 px niżej, pinezka ma zostać w tym samym miejscu rysunku. Warstwa „4 Pełzacze” `J0UKK4bEs` w map frame `R9mXNEqJ8`: **translateY 20 px** we wszystkich 5 wariantach (Variant 1-4 i Start; ta sama wartość wszędzie, więc nic nie animuje się przy zmianie wariantu). Pinezka `Z3e7CfwP6` jest dzieckiem warstwy, więc przesuwa się razem z nią. Warstwa jest wyśrodkowana przez stack rodzica (bez pinów), dlatego przesunięcie przez translateY.
+
 ### 2026-12-15 · ED Official `/projects`, Phone: mapa przycięta tylko z prawej - ✅ do sprawdzenia w Preview
 Prośba Piotra: na telefonie map frame ma mieć przycinanie od prawej, ale nie od dołu. Instancja komponentu nie przyjmuje osobnego przycinania w poziomie i pionie, a zmienna Overflow komponentu ma jedną wartość dla obu osi. Dlatego ustawione na rodzicu mapy, tylko na Phone: „sticky (title + image)” `oDR5W1m24xvrSBsd1Q` - **overflowX clip, overflowY visible** (rodzic nie ma bocznych paddingów, więc jego prawa krawędź = prawa krawędź mapy; clip nie psuje sticky). Desktop i Tablet bez zmian.
 
