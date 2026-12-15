@@ -2606,6 +2606,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   #1A1A1A + biały lucide/check 14 px), Błąd (ramka Kronika Red, gwiazdka, komunikat Table Thin „Zaznacz to pole, aby
   przejść dalej.” - treść wymyślona, do akceptacji), Tylko do odczytu (tło #F6F6F6, zaznaczony, check i etykieta #656766),
   Nieaktywne (krycie 50 %). Konwencje jak w „Pole formularza”. Zwykłe ramki, nie komponent.
+  Potem (prośba użytkownika): jego 2 ramki „checkbox section” (`11651:20720` duży nagłówek H3, `11651:20726` mały - Table
+  Bold) w jednym rzędzie **„Checkbox - warianty nagłówka”** `11745:2` z podpisami „Duży nagłówek” / „Mały nagłówek”, nad
+  „Checkbox - stany”.
 
 ## Do zrobienia
 
