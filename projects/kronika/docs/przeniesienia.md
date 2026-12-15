@@ -321,3 +321,4 @@ pozycja dostaje `[x]`.
       lewy górny róg, odtworzone ścieżki parku). Przy przenoszeniu kopiować całą grupę.
 
 - 2026-12-15, Kontakt (`12223:26236`): nad długim budynkiem na grafice liniowej (`12235:27016`) dodana pinezka z ikoną lucide/landmark i etykietą „Ministerstwo Cyfryzacji” (ramka `12243:979`, pozycja absolutna w `12223:26402`). Pinezka #173EA3, ikona biała 20 px, etykieta biała z cieniem, Body 3 #1A1A1A.
+- 2026-12-15, Kontakt (`12223:26236`): etykieta nad pinezką (`12243:979`) zastąpiona linkiem „Jak dojechać?” na prawo od pinezki (`12252:3`): Body 3, #173EA3, podkreślenie, ikona lucide/external-link 16 px (link do Google Maps). Pod linkiem tło #F6F6F6 (padding 4/8), żeby tekst był czytelny na grafice liniowej. Kolor pinezki użytkownik zmienił ręcznie na czarny.
