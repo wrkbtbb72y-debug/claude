@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-15 · ED Official `/projects`: kreska pod przełącznikiem nie znika w widoku List + Phone: jedno kwadratowe zdjęcie w liście - ✅ do sprawdzenia w Preview
+Prośby Piotra: „bar-line nie ma znikać podczas scrolla, gdy lista projektów jest w widoku list” i „na mobile w widoku list tylko jeden obrazek dla każdego projektu, każdy kwadratowy”.
+- Kreska: oryginał `bar-line` `WFixoUnFc` (efekt Scroll Variant, znika po 30 px) widoczny tylko gdy View ≠ list. Obok nowa instancja **`bar-line (list, static)`** `om5ycbTjT` (ten sam komponent, wariant Visible, bez efektu scrolla) widoczna tylko gdy View = list. Na Phone oryginał miał nadpisane `visible: true` - ustawione to samo wiązanie z View. Powód: Framer nie pozwala uzależnić samego efektu scrolla od zmiennej, więc dwie instancje przełączane widocznością (bez kodu).
+- Phone, wiersz listy `r4inptKm3`: ukryte kafelki galerii `lcKPX0T4x` i `WJRS6rDUQ` - zostaje sama okładka (thumb `OU2Gwmczb`, 76 × 76 px, kwadrat). Desktop/Tablet bez zmian.
+Preview niesprawdzony (przeglądarka w aplikacji Claude nie jest zalogowana do Framera). Cofnięcie: historia wersji Framera.
+
 ### 2026-12-15 · ED Official: boczny padding na Phone 16 → 12 px - ✅ do sprawdzenia w Preview
 Prośba Piotra: „padding boczny na mobile 12 px, sprawdź frame'y wewnątrz sekcji”. Zmienione na Phone (wszystkie miejsca, gdzie było 16):
 - Home: Hero `m7co9cwAL` (60 12 0 12), `v` `ZdUJ_Njfj`, Scroll runway `KWZ3Trn6Y`, About + sticky-scope `cMqXr8Vbj`; piny L/R 12 w „bottom elements” `jmG4wNrd5` i bar-line `D23WtL5gY`.
