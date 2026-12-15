@@ -5,10 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-15 · ED Official `/projects`: kreska pod przełącznikiem nie znika w widoku List + Phone: jedno kwadratowe zdjęcie w liście - ✅ do sprawdzenia w Preview
+### 2026-12-15 · ED Official `/projects`: kreska pod przełącznikiem nie znika w widoku List + Phone: jedno kwadratowe zdjęcie po prawej w liście - ✅ do sprawdzenia w Preview
 Prośby Piotra: „bar-line nie ma znikać podczas scrolla, gdy lista projektów jest w widoku list” i „na mobile w widoku list tylko jeden obrazek dla każdego projektu, każdy kwadratowy”.
 - Kreska: oryginał `bar-line` `WFixoUnFc` (efekt Scroll Variant, znika po 30 px) widoczny tylko gdy View ≠ list. Obok nowa instancja **`bar-line (list, static)`** `om5ycbTjT` (ten sam komponent, wariant Visible, bez efektu scrolla) widoczna tylko gdy View = list. Na Phone oryginał miał nadpisane `visible: true` - ustawione to samo wiązanie z View. Powód: Framer nie pozwala uzależnić samego efektu scrolla od zmiennej, więc dwie instancje przełączane widocznością (bez kodu).
 - Phone, wiersz listy `r4inptKm3`: ukryte kafelki galerii `lcKPX0T4x` i `WJRS6rDUQ` - zostaje sama okładka (thumb `OU2Gwmczb`, 76 × 76 px, kwadrat). Desktop/Tablet bez zmian.
+- Phone, układ wiersza (kolejna prośba Piotra: „tekst po lewej w jednej kolumnie, pod sobą, obrazki po prawej”): wiersz pionowy z paddingiem `20 88 20 0`, gap 8 - tytuł, miejsce · rok i kategoria pod sobą po lewej; ramka zdjęć `rARqY8Wli` absolutna 76 × 76 px, top 20, right 0 (przy prawej krawędzi, na wysokości tytułu). Przy więcej niż jednym zdjęciu trzeba poszerzyć tę ramkę i prawy padding wiersza.
 Preview niesprawdzony (przeglądarka w aplikacji Claude nie jest zalogowana do Framera). Cofnięcie: historia wersji Framera.
 
 ### 2026-12-15 · ED Official: boczny padding na Phone 16 → 12 px - ✅ do sprawdzenia w Preview
