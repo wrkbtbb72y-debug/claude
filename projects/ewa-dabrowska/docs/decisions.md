@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-15 · /prace Locations: Pełzacze - nowy rysunek przerobiony na kreskowanie pozostałych map - 🟡
+Piotr przysłał drugi rysunek Pełzaczy (`content/mapy/zrodla/pelz-rysunek-2-oryginal.jpg`, 2000 × 1195) z prośbą o dopasowanie stylu kreskowania; wybrał: jak Herd / Słoneczny / Kłos, na razie tylko podgląd. Kadr przycięty do 1,914 (wiersze 128-1173, bez bladej sygnatury i znaku z lewej), powiększony Real-ESRGAN x4plus do 3720 × 1944, potem `pelz_restyle.py`: szare linie (obrysy ~130, faktura ~170), w zakreskowanych kształtach zamiast gęstej faktury ukośny szraf '\' co ~6,5 px, najciemniejsze cienie płaska jasna szarość, blady szraf terenu, papier i zanik krawędzi jak w v3 (prawa krawędź tylko ostatnie 380 px). Plik: `content/mapy/testy/location-pelz-v5-map-hatch.webp`. **Framer bez zmian** - czeka na decyzję (obecnie we Framerze rysunek piórkiem v4).
+
 ### 2026-12-15 · ED Official `/projects`: animacja opadania pinezek USUNIĘTA - do zrobienia od nowa
 Piotr: „Efekt animacji pinezek trzeba zrobić od początku - usuń go na początku”. Cofnięte wszystko z wpisu niżej: wariant Start usunięty, instancje map frame (D/T/P) znów startują od Variant 1, Scroll Variant znów tylko tile1-4 → Variant 1-4, sekcja `sB2PiVwIF` bez elementId / scroll target, pinezki we wszystkich wariantach opacity 1 bez przesunięcia, transition jak wcześniej (tween 0,3 s). **Zostaje:** appear „layer in view” na map frame i procentowe przypięcie pinezek. Nowej animacji nie robić, dopóki Piotr nie opisze, jak ma wyglądać. Wpis niżej zostaje jako historia (wnioski: pierwszy cel Scroll Variant nie przełącza wariantu).
 
