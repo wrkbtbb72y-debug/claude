@@ -2732,3 +2732,5 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - `tiles` i `text` z powrotem overflow clip (sticky kafelka już niepotrzebny).
 
 - 2026-12-15 - Kafelki Locations: proporcja 3 : 2 (aspectRatio 1.5, było 1.44) na Desktop i Tablet; Phone bez zmian (stała wysokość 349px, układ telefonu do ustalenia). Grafika w komponencie Locations tile: szerokość 52.3% (= 0.785 / 1.5), żeby przy wysokości 100% trzymała proporcje. Powód: prośba Piotra o ładniejsze proporcje.
+
+- 2026-12-15 - Grafiki w kafelkach Locations w kolorze stylu „Colors/Night” (qx5IP1e3g) z regulowanym kryciem. Framer nie pozwala przekolorować warstwy SVG stylem koloru, więc w komponencie „tile graphic” jest teraz jedna ramka „graphic” (alZ8MvF7n): wypełnienie Night + maska z pliku SVG grafiki (osobny plik w każdym wariancie, maska alpha). Stare warstwy SVG (BCkcXoRt6, o5LDd_LpY, plOCWe2Hv, b0SKOhQxy) są ukryte. Krycie: zmienna „Opacity” w „tile graphic” (gbLLnPIPp, domyślnie 0.35) i zmienna „Krycie grafiki” w „Locations tile” (QxWpwYc7n, domyślnie 0.35) - można je zmieniać w każdym kafelku osobno albo zmienić wartość domyślną dla wszystkich. Powód: prośba Piotra.
