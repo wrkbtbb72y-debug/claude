@@ -2659,3 +2659,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - Piotr: pinezki mają zanikać trochę szybciej niż obrazek mapy. Każda pinezka jest widoczna tylko w swoim wariancie; w pozostałych ma opacity 0 i przejście 0.5 s bez opóźnienia (obrazek przenika się 1.4 s).
 - Przed swoim wariantem pinezka jest uniesiona (centerAnchorY 49.9%), po nim zostaje na miejscu (55.06%) i tylko gaśnie. Pojawienie: pinezka 1 - 0.6 s bez opóźnienia, pinezki 2–4 - 0.7 s z opóźnieniem 0.9 s.
+
+## 2026-12-15 - Ostatni kafelek kończy się na środku ekranu
+
+- Piotr wybrał wersję dokładną (50vh). Mapa jest sticky do końca sekcji, więc o miejscu ostatniego kafelka decyduje odstęp pod nim.
+- tile 4 `QMnQqNo52`: padding 600/0/0/0, wysokość stała 774.5 px (600 + pół kafelka 174.5), wyrównanie do góry, overflow visible - środek kafelka wypada na dolnej krawędzi ramki. Pod nią spacer `Of71Gj26a` o wysokości 50vh (Framer nie przyjmuje calc). Efekt: środek kafelka na środku ekranu przy każdej wysokości ekranu, na wszystkich breakpointach. Wcześniej dolny padding 340 px.
