@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-15 · ED Official: grubsze kreski hamburgera - ✅ do sprawdzenia w Preview
+Prośba Piotra („odrobinę grubsze”). Komponent **hamburger** `nK1yvWkfg`: obie kreski `Navi-line` (`y72Km2TyD`, `YBIMvmGYo`) 3 → **4 px** wysokości. Kreska to ramka z maską SVG (odręczna linia, dopasowanie „cover”), więc wyższa ramka = grubsza kreska (ok. ×1,33). Zmiana w komponencie, czyli wszędzie, gdzie jest hamburger. Cofnięcie: z powrotem 3 px.
+
 ### 2026-12-15 · ED Official: przy stopce wysuwa się pasek nawigacji (top-bar) zamiast Footer Bara - 🟡 do sprawdzenia w Preview
 - Prośba Piotra: na stopce nie wysuwa się pasek „FORM FOLLOWS WORDS” (Footer Bar), tylko pasek nawigacji; po wysunięciu, przy scrollu w górę pasek zostaje na miejscu (bez ponownego wysuwania).
 - Szablon Navi-Footer `eXZyJj6ik`: `footer-bar` `DzU_jFctR` bez override'u `withFooterReveal` (zostaje w wariancie Hidden, czyli niewidoczny; jego 68 px na górze stopki zostaje jako miejsce pod nawigację).
