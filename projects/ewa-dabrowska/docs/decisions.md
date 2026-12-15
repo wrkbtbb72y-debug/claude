@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-15 · ED Official `/projects`: pinezki przypięte procentowo (nie w px) - ✅
+Piotr zauważył, że na realnym podglądzie pinezka Herd nie stoi tam, gdzie powinna (górna polana w kształcie łzy pod drogą). Przyczyna: pinezka miała stałą pozycję w px (left 386), a warstwa mapy skaluje się procentowo z szerokością ekranu, więc na innych szerokościach pinezka „odjeżdżała” od rysunku. Poprawka we wszystkich 4 pinezkach (`mKOdqZRCM`, `LaV5DKJaj`, `rLVHG2MJR`, `Z3e7CfwP6`) i ich replikach: ramka pinezki ma **height 0, width 25, centerAnchorX 29,73 %, centerAnchorY 55,06 %** warstwy (= czubek pinezki w punkcie rysunku 386,5 × 427 px przy warstwie 1300 × 775,5), a SVG w środku jest przypięte **bottom 0, centerAnchorX 50 %** - czubek zawsze trafia w ten sam punkt rysunku, niezależnie od rozmiaru mapy. Sprawdzone na Desktop i Tablet. Przesunięcie pinezki = zmień tylko centerAnchorX / centerAnchorY (w %).
+
 ### 2026-12-14 · ED Official `/projects`: pinezka na każdej mapie - ✅
 Na prośbę Piotra każda warstwa mapy w **map frame** `R9mXNEqJ8` ma pinezkę w tym samym miejscu co Herd (left 386 px, ten sam rozmiar 25 × 34 i animacja; warstwy mają identyczne wymiary, więc pozycja jest ta sama): Herd `mKOdqZRCM` (przemianowana z „pin: Pełzacze” na „pin: Herd”), Słoneczny Stwór `LaV5DKJaj`, Kłos `rLVHG2MJR`, Pełzacze `Z3e7CfwP6`. Pinezki są dziećmi warstw, więc pojawiają się i znikają razem z mapą.
 
