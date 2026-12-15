@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-15 · ED Official `/projects`: płynniejsze przejście między mapami - ✅ do sprawdzenia w Preview
+Prośba Piotra: przejście między obrazkami mapy odrobinę dłuższe, bardziej „seamless”. Map frame `R9mXNEqJ8`, transition wszystkich 5 wariantów (warstwy map go dziedziczą): spring 0,8 s / bounce 0,1 → **tween 1,2 s, ease-in-out (0.45, 0, 0.55, 1)**, opóźnienie 0,2 s bez zmian. Pinezki bez zmian (pojawiają się 0,5 s po 0,2 s - jeśli wyskakują za wcześnie na półprzezroczystej mapie, wydłużyć ich opóźnienie).
+
 ### 2026-12-15 · ED Official `/projects`: mapa Pełzaczy 20 px niżej - ✅ do sprawdzenia w Preview
 Prośba Piotra: grafika Pełzaczy ma się wyświetlać 20 px niżej, pinezka ma zostać w tym samym miejscu rysunku. Warstwa „4 Pełzacze” `J0UKK4bEs` w map frame `R9mXNEqJ8`: **translateY 20 px** we wszystkich 5 wariantach (Variant 1-4 i Start; ta sama wartość wszędzie, więc nic nie animuje się przy zmianie wariantu). Pinezka `Z3e7CfwP6` jest dzieckiem warstwy, więc przesuwa się razem z nią. Warstwa jest wyśrodkowana przez stack rodzica (bez pinów), dlatego przesunięcie przez translateY.
 
