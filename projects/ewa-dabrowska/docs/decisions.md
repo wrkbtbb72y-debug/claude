@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-15 · ED Official: boczny padding na Phone 16 → 12 px - ✅ do sprawdzenia w Preview
+Prośba Piotra: „padding boczny na mobile 12 px, sprawdź frame'y wewnątrz sekcji”. Zmienione na Phone (wszystkie miejsca, gdzie było 16):
+- Home: Hero `m7co9cwAL` (60 12 0 12), `v` `ZdUJ_Njfj`, Scroll runway `KWZ3Trn6Y`, About + sticky-scope `cMqXr8Vbj`; piny L/R 12 w „bottom elements” `jmG4wNrd5` i bar-line `D23WtL5gY`.
+- `/projects`: Intro-section `S26bLNKJM` (0 12 60 12), Projects `Ka5q2LxFK`, Locations `sB2PiVwIF`; ukryta ramka absolute `OtSxet19v` w intro: right 12.
+- Szablon Navi-Footer (Phone L i Phone S): footer-top `ekyIQWupZ`, footer-bottom `sjVIpcWj4`, top-bar kontrolka paddingNavi `0 12 0 12`.
+- Komponent Footer Bar `nF0tJCDj3`, warianty Phone Hidden / Phone Visible: text&icon padding 12, bar-line piny 12.
+Bez zmian: wewnętrzne paddingi elementów (np. heading-01/02 i subtext w Hero - prawy padding to łamanie tekstu, status 12, kafelki Locations padding 28), Desktop i Tablet. Wewnątrz navi-top `navi-row` ma własne 4 px, więc logo i hamburger stoją 16 px od krawędzi (tak samo jak na D/T: 40+4, 24+4). Cofnięcie: historia wersji Framera.
+
 ### 2026-12-15 · ED Official: grubsze kreski hamburgera - ✅ do sprawdzenia w Preview
 Prośba Piotra („odrobinę grubsze”). Komponent **hamburger** `nK1yvWkfg`: obie kreski `Navi-line` (`y72Km2TyD`, `YBIMvmGYo`) 3 → **4 px** wysokości. Kreska to ramka z maską SVG (odręczna linia, dopasowanie „cover”), więc wyższa ramka = grubsza kreska (ok. ×1,33). Zmiana w komponencie, czyli wszędzie, gdzie jest hamburger. Cofnięcie: z powrotem 3 px.
 
