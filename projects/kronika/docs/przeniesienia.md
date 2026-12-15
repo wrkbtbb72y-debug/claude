@@ -347,3 +347,6 @@ pozycja dostaje `[x]`.
       2026-12-15: nowa wersja DL z jedną sekcją z kreską „Najnowsze aktualności” (prośba użytkownika):
       „Aktualności - Desktop Large - jedna sekcja” `12259:6244` (x 4008, y 3800) - wyróżniona jako szeroki biały kafelek
       (zdjęcie 650×366 + tekst, padding 40) na górze siatki, pod nim karty po 3. Poprzednia wersja DL `12257:12748` bez zmian.
+      2026-12-15: kopia bez białego tła kafelków (prośba użytkownika): „Aktualności - Desktop Large - jedna sekcja, bez tła
+      kafelków” `12260:6828` (x 5648, y 3800) - karty i kafelek wyróżniony bez tła i paddingów (tekst 20 pod zdjęciem,
+      wyróżniona: odstęp zdjęcie-tekst 20), odstęp między rzędami kart 48.
