@@ -2587,6 +2587,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   `{{ NAZWA_INSTYTUCJI }}` i `{{ POWÓD_ODRZUCENIA }}` pogrubione (Inter Medium, jak dane w innych szablonach); powód
   odrzucenia jako osobny akapit (odstęp 12, jak w szablonie 9). Uwaga: numer w nagłówku szablonu 7 był listą numerowaną
   Figmy - w kopiach wyłączona, numer wpisany ręcznie.
+  Tego samego dnia (prośba użytkownika): tablica **„Propozycje ilustracji - wniosek zaakceptowany / odrzucony”** `11734:2`
+  pod szablonami (x 13546, y −11836), w stylu ilustracji z szablonu 9 (szara linia #A3A4A3 1,5, wypełnienia #D2D2D2 /
+  białe, znaczek w kółku w prawym dolnym rogu): **A** - dokument wniosku z budynkiem i znaczkiem ✓ / ✕ (`11734:8`,
+  `11734:20`), **B** - budynek instytucji ze znaczkiem w rogu (`11734:35`, `11734:50`). Podgląd 2×, w e-mailu 125 × 120.
+  Czeka na wybór użytkownika; potem podmienić ilustrację w szablonach 10 i 11 (ramki `11733:31`, `11733:157`).
 
 ## Do zrobienia
 
