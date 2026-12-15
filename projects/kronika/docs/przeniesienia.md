@@ -304,3 +304,6 @@ pozycja dostaje `[x]`.
       2026-12-15 dodany wariant wg opisu użytkownika: „Mapa E - trzy kafelki” `12215:9324` (x 3773, y 8000) - 3 białe
       kafelki po 4 kolumny, 427×318 (Adres, E-mail, okno mapy na całą powierzchnię kafelka), pod sekcją grafika liniowa
       1440 na całą szerokość, tuż nad stopką (dolny padding sekcji 60).
+      2026-12-15: kafelek danych w wariancie E (`12215:9472`, adres + e-mail w jednym kafelku - zmiana użytkownika)
+      ostylowany na prośbę użytkownika: padding 40, etykiety „ADRES” / „E-MAIL” (styl Uppercase S, #656766, ikona Lucide
+      20 px #656766, odstęp 8), pod etykietą 12, H4 + Body 3 (odstęp 6), między grupami 28 + linia 1 px #1A1A1A 12 %.
