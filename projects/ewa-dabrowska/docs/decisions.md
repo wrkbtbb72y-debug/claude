@@ -2768,3 +2768,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-15 - ED Official `/projects`, intro (Tablet): cieńsze linie wektorów
 - Decyzja (prośba Piotra): na breakpoincie Tablet grubość linii w Słonecznym Stworze i Stadzie: 2.3 px → 1.8 px (37 ścieżek Stwora), 2 px → 1.66 px (23 ścieżki Stada). Ścieżki 2.1 px bez zmian. Desktop (2.3 / 2.1 / 2) i Phone bez zmian.
 - Zmiana tylko jako override replik Tablet (`eVsIWaTfQ<id ścieżki>`).
+
+## 2026-12-15 - ED Official, Home hero (Phone): napisy wyrównane do lewej
+- Decyzja (prośba Piotra): na Phone „Land-Art”, „& Sculpture” i „Explore Works” nie przesuwają się przy zmianie szerokości ekranu. Ich stacki (`heading-01` `VmutxADdi`, `heading-02` `iRHoJAOY3`, `subtext` `WBZmTzWqw` w `typo` `tDQIwBjha`) miały rozkład „end” z prawym paddingiem (181 / 135 / 135) i min/max szerokości 358-400 px, więc tekst jechał razem z prawą krawędzią. Teraz: rozkład „start”, lewy padding 13 / 16 / 16 px, bez prawego paddingu i bez min/max szerokości.
+- Przy 390 px wygląd bez zmian (te same pozycje). Sprawdzone przy 340 / 390 / 500 px - pozycje stałe. Desktop i Tablet bez zmian (tylko override replik Phone).
