@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-15 · ED Official `/projects`, Phone: mapa przycięta tylko z prawej - ✅ do sprawdzenia w Preview
+Prośba Piotra: na telefonie map frame ma mieć przycinanie od prawej, ale nie od dołu. Instancja komponentu nie przyjmuje osobnego przycinania w poziomie i pionie, a zmienna Overflow komponentu ma jedną wartość dla obu osi. Dlatego ustawione na rodzicu mapy, tylko na Phone: „sticky (title + image)” `oDR5W1m24xvrSBsd1Q` - **overflowX clip, overflowY visible** (rodzic nie ma bocznych paddingów, więc jego prawa krawędź = prawa krawędź mapy; clip nie psuje sticky). Desktop i Tablet bez zmian.
+
 ### 2026-12-15 · ED Official `/projects`: pinezki znikają szybciej - ✅ do sprawdzenia w Preview
 Prośba Piotra („niech pinezki znikają szybciej”). Map frame `R9mXNEqJ8`: w każdym wariancie pinezki ukryte (opacity 0) mają transition tween **0,25 → 0,1 s** (ease bez zmian). Pojawianie się bez zmian (0,5 s, w wariantach 2-4 opóźnienie 0,2 s). Zasada: czas znikania pinezki = transition pinezki w wariancie, do którego mapa przechodzi.
 
