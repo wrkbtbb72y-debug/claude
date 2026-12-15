@@ -2654,3 +2654,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - Piotr: zmiana obrazków była za szybka i gwałtowna. Przejście wariantów map frame zmienione ze spring 0.8 s (bounce 0.1, opóźnienie 0.2 s) na tween ease-in-out [0.45,0,0.55,1], 1.4 s, bez opóźnienia (we wszystkich 5 wariantach).
 - Pinezki 2–4 dopasowane: 0.7 s, opóźnienie 0.9 s, żeby spadały, gdy nowy obrazek jest już prawie widoczny.
+
+## 2026-12-15 - Pinezki znikają szybciej niż obrazek
+
+- Piotr: pinezki mają zanikać trochę szybciej niż obrazek mapy. Każda pinezka jest widoczna tylko w swoim wariancie; w pozostałych ma opacity 0 i przejście 0.5 s bez opóźnienia (obrazek przenika się 1.4 s).
+- Przed swoim wariantem pinezka jest uniesiona (centerAnchorY 49.9%), po nim zostaje na miejscu (55.06%) i tylko gaśnie. Pojawienie: pinezka 1 - 0.6 s bez opóźnienia, pinezki 2–4 - 0.7 s z opóźnieniem 0.9 s.
