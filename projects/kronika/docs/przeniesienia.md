@@ -319,3 +319,5 @@ pozycja dostaje `[x]`.
       2026-12-15: obraz „kronika mapa 2” `12235:27009` - zasłonięty kafelek adresu Google Maps („2225 Alpine Blvd”):
       nowa grupa „kronika mapa 2” `12241:11` = oryginalny obraz + nałożony retusz „Retusz (bez kafelka Google)” (323×150,
       lewy górny róg, odtworzone ścieżki parku). Przy przenoszeniu kopiować całą grupę.
+
+- 2026-12-15, Kontakt (`12223:26236`): nad długim budynkiem na grafice liniowej (`12235:27016`) dodana pinezka z ikoną lucide/landmark i etykietą „Ministerstwo Cyfryzacji” (ramka `12243:979`, pozycja absolutna w `12223:26402`). Pinezka #173EA3, ikona biała 20 px, etykieta biała z cieniem, Body 3 #1A1A1A.
