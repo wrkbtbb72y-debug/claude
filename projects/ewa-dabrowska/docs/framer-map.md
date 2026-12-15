@@ -23,13 +23,13 @@ Breakpointy Desktop `ZjEaaStc1`, Tablet `eVsIWaTfQ`, Phone `oDR5W1m24`; szablon 
   **Budowa (Piotr + Claude, stan 2026-12-13 wieczór):** Wrapper `pLJXWn4ta` (pion) → **sticky (title + image)** `xvrSBsd1Q` (pion, szer. 100 %,
   wys. 100vh, sticky top 0, z 1; od 2026-12-13 sama jest stosem pionowym wyśrodkowanym, wyrównanie do lewej, gap 40 - wewnętrzna ramka „image / title + image” `pH6v4NOXN` usunięta):
   tytuł „Discover the art on site” `tBi7njlhK` (40 px / 120 % = 48 px) → **map frame** `sfWs_OIYt` (komponent `R9mXNEqJ8`, szer. 56 %, proporcje 1,54;
-  warianty **Start `Y_vX7uHDl` (domyślny: Herd bez pinezki, 2026-12-15)** · Variant 1 `pojk_CzV9` Herd · 2 `de3w75rSp` Słoneczny Stwór · 3 `cl6EQHV9i` Kłos · 4 `OGy6dXwMU` Pełzacze (pinezki opadają przy zmianie wariantu - decisions.md 2026-12-15), w każdym inna warstwa ryciny ma
+  warianty Variant 1 `pojk_CzV9` Herd · 2 `de3w75rSp` Słoneczny Stwór · 3 `cl6EQHV9i` Kłos · 4 `OGy6dXwMU` Pełzacze, pinezka w każdej warstwie, przypięta procentowo; appear „in view” na instancji, w każdym inna warstwa ryciny ma
   opacity 1; spring 0,8 s) → pusta ramka **spacer (= title height)** `L8AIoLqmI` (1 × 48 px). Spacer równoważy tytuł, a padding górny ramki sticky 40 px przesuwa całość o 20 px w dół (prośba Piotra 2026-12-13: mapa 20 px poniżej środka ekranu),
   a tytuł zawsze 40 px (gap; Piotr zmienił z 60) nad jej górną krawędzią (prośba Piotra 2026-12-13). Zmiana wysokości tytułu = zmienić też wysokość spacera. Ramka „section heading” usunięta.
   → **text** `TaKRtC7tX` (poziomo, z 2: pusta kolumna `EiNm3UDQT` + **tiles** `sAbBP7wMc`, **gap 0**).
   Ramki kafelków (wys. auto, elementId + scroll target): tile 1 `K9BXUnmiZ` (`tile1`), tile 2 `wPxkunkiN` (`tile2`) i tile 3 `NBaJwlsrV` (`tile3`)
   z paddingiem górnym 600, tile 4 `QMnQqNo52` (`tile4`, padding 600 / dół 340); w środku instancje Locations tile. Ramki stykają się bez przerw.
-  Mapa: Scroll Variant onScrollTarget, **próg 0**, replay: **sekcja `sB2PiVwIF` (`#locations-start`) → Start** (2026-12-15, bez tego pierwszy cel się nie odpala), tile1 → Variant 1, tile2 → 2, tile3 → 3, tile4 → 4 (te same wartości na Tablet / Phone).
+  Mapa: Scroll Variant onScrollTarget, **próg 0**, replay: tile1 → Variant 1, tile2 → 2, tile3 → 3, tile4 → 4 (te same wartości na Tablet / Phone).
   Cel jest aktywny, gdy jego góra minie górę ekranu, więc mapa zmienia się, gdy kafelek jest ok. 600 px pod górą ekranu. Wcześniejszy moment = większy padding górny ramek.
 → **scroll-markers** `OiIJwYL_Y` (2026-12-13, absolutny w `main`, góra/dół 0, szer. 1 px, ukryty) - grupa znaczników scrolla dla kreski `bar-line` `WFixoUnFc` pod przełącznikiem widoku: `switch-line-show` `y8qrb77MH` (0-30 px, kreska widoczna) i `switch-line-hide` `hZT1YmLMo` (od 30 px do końca, kreska znika). Nie usuwać - to cele efektu zmiany wariantu.
 → znaczniki scrolla `y8qrb77MH` (`switch-line-show`, 0-30 px) i `hZT1YmLMo` (`switch-line-hide`) dla kreski pod przełącznikiem.

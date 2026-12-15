@@ -5,7 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-15 · ED Official `/projects`: animacja opadania pinezek - ✅ (do sprawdzenia w Preview)
+### 2026-12-15 · ED Official `/projects`: animacja opadania pinezek USUNIĘTA - do zrobienia od nowa
+Piotr: „Efekt animacji pinezek trzeba zrobić od początku - usuń go na początku”. Cofnięte wszystko z wpisu niżej: wariant Start usunięty, instancje map frame (D/T/P) znów startują od Variant 1, Scroll Variant znów tylko tile1-4 → Variant 1-4, sekcja `sB2PiVwIF` bez elementId / scroll target, pinezki we wszystkich wariantach opacity 1 bez przesunięcia, transition jak wcześniej (tween 0,3 s). **Zostaje:** appear „layer in view” na map frame i procentowe przypięcie pinezek. Nowej animacji nie robić, dopóki Piotr nie opisze, jak ma wyglądać. Wpis niżej zostaje jako historia (wnioski: pierwszy cel Scroll Variant nie przełącza wariantu).
+
+### 2026-12-15 · ED Official `/projects`: animacja opadania pinezek - ❌ cofnięta (wpis wyżej)
 Prośba Piotra: każda pinezka ma opadać osobno, bez dokładania wielu elementów; pierwsza w momencie, gdy pierwszy kafelek jest już trochę widoczny, pozostałe z lekkim opóźnieniem po pokazaniu się mapy. Rozwiązanie wyłącznie stanami wariantów (zero nowych warstw):
 - w każdym wariancie pinezka aktywnej mapy ma opacity 1 / translateY 0, pozostałe opacity 0 / **translateY -40 px** (podniesione);
 - wszystkie 4 pinezki mają własny transition: **spring 0,6 s, bounce 0,35, delay 0,6 s** (mapa przenika się springiem 0,8 s z delay 0,2 s, więc pinezka spada chwilę po pokazaniu się obrazka);
