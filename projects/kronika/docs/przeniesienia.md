@@ -295,3 +295,9 @@ pozycja dostaje `[x]`.
       z „O Portalu”), „C - Obraz z kartą” `12193:4839` (jak „Cyfrowa archiwizacja”), „D - Panorama nad stopką”
       `12193:5350`, „E - Panorama pod hero” `12193:6061`. Obraz = wypełnienie z „kronika kontakt 1” `12190:3819`,
       przycięty od góry (pusty skrawek nieba). Obecne makiety `12179:*` bez zmian.
+
+- [ ] 2026-12-15 - **Kontakt: 4 układy z oknem Google Maps i grafiką liniową w tle** (prośba użytkownika; do wyboru). Kopia:
+      strona „Kontakt”, rząd y 8000 od x −2179, Desktop Large, kopie makiety użytkownika `12190:6571`: „Mapa A - panorama
+      w tle sekcji” `12214:7120`, „Mapa B - mapa na grafice” `12214:7632`, „Mapa C - karta na grafice” `12214:8144`,
+      „Mapa D - mapa po lewej” `12214:8657`. Okno mapy = ramka „Okno Google Maps” z grafiką `12210:14984` (miejsce na
+      osadzenie), ramka 1 px #1A1A1A 20 %. Grafika liniowa = obraz z „kronika kontakt 3” (tło obrazu #F6F6F6 = tło strony).
