@@ -295,3 +295,74 @@ pozycja dostaje `[x]`.
       z „O Portalu”), „C - Obraz z kartą” `12193:4839` (jak „Cyfrowa archiwizacja”), „D - Panorama nad stopką”
       `12193:5350`, „E - Panorama pod hero” `12193:6061`. Obraz = wypełnienie z „kronika kontakt 1” `12190:3819`,
       przycięty od góry (pusty skrawek nieba). Obecne makiety `12179:*` bez zmian.
+
+- [ ] 2026-12-15 - **Kontakt: 4 układy z oknem Google Maps i grafiką liniową w tle** (prośba użytkownika; do wyboru). Kopia:
+      strona „Kontakt”, rząd y 8000 od x −2179, Desktop Large, kopie makiety użytkownika `12190:6571`: „Mapa A - panorama
+      w tle sekcji” `12214:7120`, „Mapa B - mapa na grafice” `12214:7632`, „Mapa C - karta na grafice” `12214:8144`,
+      „Mapa D - mapa po lewej” `12214:8657`. Okno mapy = ramka „Okno Google Maps” z grafiką `12210:14984` (miejsce na
+      osadzenie), ramka 1 px #1A1A1A 20 %. Grafika liniowa = obraz z „kronika kontakt 3” (tło obrazu #F6F6F6 = tło strony).
+      2026-12-15 dodany wariant wg opisu użytkownika: „Mapa E - trzy kafelki” `12215:9324` (x 3773, y 8000) - 3 białe
+      kafelki po 4 kolumny, 427×318 (Adres, E-mail, okno mapy na całą powierzchnię kafelka), pod sekcją grafika liniowa
+      1440 na całą szerokość, tuż nad stopką (dolny padding sekcji 60).
+      2026-12-15: kafelek danych w wariancie E (`12215:9472`, adres + e-mail w jednym kafelku - zmiana użytkownika)
+      ostylowany na prośbę użytkownika: padding 40, etykiety „ADRES” / „E-MAIL” (styl Uppercase S, #656766, ikona Lucide
+      20 px #656766, odstęp 8), pod etykietą 12, H4 + Body 3 (odstęp 6), między grupami 28 + linia 1 px #1A1A1A 12 %.
+      2026-12-15: mapa w wariancie E („kronika mapa 1” `12223:25509` w ramce `12223:25508`) przesunięta o 40 px w górę
+      (y −109 → −149), żeby biały kafelek wyszukiwarki Google Maps nie był widoczny (prośba użytkownika).
+
+- [ ] 2026-12-15 - **Kontakt: przycisk kopiowania adresu e-mail** (prośba użytkownika, wzór ze screena, ramka w stylu Kroniki).
+      Nowy zestaw komponentów **„Przycisk Kopiuj (ikona)”** `12229:3870` (Stan=Domyślny / Hover): 36×36, białe tło, ramka
+      1 px #1A1A1A 80 %, narożniki 0, hover tło #1A1A1A 6 %, ikona lucide/copy 18 px #1A1A1A. Kopia: strona „Buttons”,
+      tabela „Nowe przyciski” - nowa sekcja „Strona: Kontakt” + wiersz „Przycisk Kopiuj (ikona)”. Na aktualnej makiecie
+      Kontakt `12223:26236` instancja obok linku e-mail (ramka „E-mail + kopiuj” `12229:3871`, odstęp 12, wyśrodkowane).
+      Oryginał: przenieść zestaw do tabeli „Nowe przyciski” na „Buttons”, potem makietę.
+      2026-12-15: obraz „kronika mapa 2” `12235:27009` - zasłonięty kafelek adresu Google Maps („2225 Alpine Blvd”):
+      nowa grupa „kronika mapa 2” `12241:11` = oryginalny obraz + nałożony retusz „Retusz (bez kafelka Google)” (323×150,
+      lewy górny róg, odtworzone ścieżki parku). Przy przenoszeniu kopiować całą grupę.
+
+- 2026-12-15, Kontakt (`12223:26236`): nad długim budynkiem na grafice liniowej (`12235:27016`) dodana pinezka z ikoną lucide/landmark i etykietą „Ministerstwo Cyfryzacji” (ramka `12243:979`, pozycja absolutna w `12223:26402`). Pinezka #173EA3, ikona biała 20 px, etykieta biała z cieniem, Body 3 #1A1A1A.
+- 2026-12-15, Kontakt (`12223:26236`): etykieta nad pinezką (`12243:979`) zastąpiona linkiem „Jak dojechać?” na prawo od pinezki (`12252:3`): Body 3, #173EA3, podkreślenie, ikona lucide/external-link 16 px (link do Google Maps). Pod linkiem tło #F6F6F6 (padding 4/8), żeby tekst był czytelny na grafice liniowej. Kolor pinezki użytkownik zmienił ręcznie na czarny.
+
+- [ ] 2026-12-15 - **Nowa strona Aktualności - 4 warianty, tylko Desktop Large** (prośba użytkownika; do wyboru, potem
+      dopracować wybrany na 4 breakpointy i przenieść). Kopia: strona „Aktualności” `12173:2`, rząd y 0, odstęp 200:
+      „Wariant A - Lista z miniaturami” `12254:967` (x 0, jak si2pem.gov.pl/blog: zdjęcie 4 kolumny + tekst, linie,
+      „Pokaż więcej”), „B - Wyróżniona i siatka” `12255:1521` (x 1640: najnowsza 650×366 jak sekcja na Głównej + siatka
+      3 białych kart + Pagination), „C - Wyszukiwarka i filtry” `12255:2212` (x 3280: Pasek wyszukiwarki + 2× Sortowanie
+      jako filtry „Wszystkie kategorie” / „Od najnowszych”, licznik, białe karty poziome, Pagination), „D - Oś czasu”
+      `12255:2915` (x 4920: grupy miesięcy, data 2 kolumny / tekst 7 / miniatura 3).
+      Wspólne: Podwójna nawigacja, ciemne hero jak Kontakt (bez grafiki; okruszki „KRONIK@ / Aktualności”, H1, lead),
+      sekcja 140/60/140/60, Section heading, Footer desktop, siatka 12 kolumn. Karta: kategoria Uppercase S + data
+      Table Thin (#656766), tytuł H3/H4, zajawka Body 3, „Czytaj więcej” (instancja, nadpisany kolor #173EA3 +
+      podkreślenie). Zdjęcia = obrazy z „1. Główna 2.0” (lupa = pierwsza aktualność z oryginału `7373:101071`).
+      Treść aktualności 2-8 wymyślona (przykładowa). Oryginał: strona „3. O Nas/Aktualności”.
+
+- [ ] 2026-12-15 - **Aktualności: wybrany wariant B na 4 breakpointy** (wybór użytkownika). Kopia: strona „Aktualności”,
+      rząd y 3800 (odstęp 48): DL `12257:12748` (x 0), DS `12258:10440` (x 1488), Tablet `12258:11271` (x 2560), Mobile
+      `12258:12027` (x 3418). Nawigacja, hero i stopka z makiet Kontakt danego breakpointu (grafika hero usunięta).
+      Nazwy sekcji z kreską zmienione (prośba „dopracować nazwy sekcji z kreską”): „Najnowsza aktualność” → „Polecamy”,
+      „Wcześniejsze aktualności” → „Wszystkie aktualności” (w wariancie B z rzędu wariantów zostały stare nazwy).
+      Sekcja 140/140/120/100, odstęp między grupami 100/100/80/60. Wyróżniona: DL 650×366 i DS 466×262 obok tekstu,
+      Tablet 778×438 i Mobile 358×201 nad tekstem. Karty: 3 / 3 / 2 / 1 w rzędzie (DL 427, DS 304, T 381, M 358; zdjęcie
+      16:9), Pagination: DL/DS „Desktop Large i Small”, T/M „Tablet i Mobile”. Mobile: lead hero na szerokość (Fill).
+      2026-12-15: nowa wersja DL z jedną sekcją z kreską „Najnowsze aktualności” (prośba użytkownika):
+      „Aktualności - Desktop Large - jedna sekcja” `12259:6244` (x 4008, y 3800) - wyróżniona jako szeroki biały kafelek
+      (zdjęcie 650×366 + tekst, padding 40) na górze siatki, pod nim karty po 3. Poprzednia wersja DL `12257:12748` bez zmian.
+      2026-12-15: kopia bez białego tła kafelków (prośba użytkownika): „Aktualności - Desktop Large - jedna sekcja, bez tła
+      kafelków” `12260:6828` (x 5648, y 3800) - karty i kafelek wyróżniony bez tła i paddingów (tekst 20 pod zdjęciem,
+      wyróżniona: odstęp zdjęcie-tekst 20), odstęp między rzędami kart 48.
+      2026-12-15 (ta sama ramka `12260:6828`, prośby użytkownika): pod wyróżnioną odstęp 60 + kreska 1 px #1A1A1A 20 %
+      + 60 do kart (rzędy kart co 60); paginacja zastąpiona przyciskiem „Zobacz więcej” na środku (instancja „Przycisk
+      CTA 46 px”, Styl=Secondary, odstęp 40 nad przyciskiem). W oryginale nie ma przycisku „Zobacz/Pokaż więcej” - jest
+      tylko link „Zobacz wszystkie”, więc użyty istniejący przycisk drugorzędny (jak „Anuluj” w rejestracji).
+      2026-12-15: nad „Zobacz więcej” taka sama kreska (prośba użytkownika): karty → 60 → kreska → 40 → przycisk
+      (ramka „Zobacz więcej” `12262:7412`: obrys górny 1 px, padding górny 40; „Siatka kart” padding dolny 20).
+
+- [ ] 2026-12-15 - **Aktualności - wersja końcowa na 4 breakpointy** (prośby użytkownika z rozmowy; poprzednie wersje zostają
+      wyżej jako historia). Kopia: strona „Aktualności”, rząd y 8000: DL `12264:7383` (x 0), DS `12265:7968` (x 1488),
+      Tablet `12265:8657` (x 2560), Mobile `12265:9319` (x 3418). Układ: hero → jedna sekcja „Najnowsze aktualności”
+      (Section heading) → wyróżniona (DL/DS zdjęcie obok tekstu, T/M nad tekstem) → odstęp + kreska 1 px #1A1A1A 20 % +
+      odstęp (DL/DS 60, T 48, M 40; ten sam odstęp między rzędami kart) → karty bez tła i paddingów (tekst 20 pod
+      zdjęciem, M 16; 3/3/2/1 w rzędzie) → 40 → „Zobacz więcej” (Przycisk CTA 46 px, Secondary; Mobile Fill) → 40 →
+      kreska → 40 → Pagination (DL/DS „Desktop Large i Small”, T/M „Tablet i Mobile”, „z 2”).
+      2026-12-15: paginacja usunięta z wersji końcowej na 4 breakpointach (decyzja użytkownika: „bez paginacji”) -
+      na końcu listy zostaje „Zobacz więcej” i kreska pod nim.

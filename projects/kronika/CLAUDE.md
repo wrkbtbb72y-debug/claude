@@ -17,7 +17,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
     przypominaj o przenoszeniu, chyba że użytkownik zapyta.
     **Zawartość kopii (użytkownik przyciął ją 2026-12-01):** tylko strony „📝 NOTATKI”, „Buttons”, „- Typography”,
     „- ICONS LUCIDE” i **„1. Główna 2.0” (strona robocza)** + separatory „---”. Później doszły (2026-12-07…11): „formularz rejestracyjny” `12034:7878`, „alerty, pole formularza”
-    `12098:1408` (zsynchronizowana z oryginałem 2026-12-11), „sidusis” `12104:1407` i „zarz userami” `12133:18008` (makieta „Użytkownicy - 1440” `12135:820`, 2026-12-11); „Kontakt” `12173:3` z makietami strony Kontakt (DL `12179:4`, DS `12179:2492`, T `12179:4967`, M `12179:7403`, 2026-12-14; szczegóły w `docs/przeniesienia.md`). Pozostałe strony (m.in.
+    `12098:1408` (zsynchronizowana z oryginałem 2026-12-11), „sidusis” `12104:1407` i „zarz userami” `12133:18008` (makieta „Użytkownicy - 1440” `12135:820`, 2026-12-11); „Aktualności” `12173:2` (4 warianty strony Aktualności, Desktop Large, 2026-12-15; `docs/przeniesienia.md`); „Kontakt” `12173:3` z makietami strony Kontakt (DL `12179:4`, DS `12179:2492`, T `12179:4967`, M `12179:7403`, 2026-12-14; szczegóły w `docs/przeniesienia.md`). Pozostałe strony (m.in.
     „- KOMPONENTY - nowe (robocze)”, „NAWIGACJA II”, „3. Zasoby/…”) są tylko w oryginale. Na inną stronę
     przejdziemy, gdy użytkownik ją skopiuje. Oryginał (link niżej) tylko czytamy (np. do sprawdzenia przeniesień).
   - Wyjątek tylko na wyraźną prośbę użytkownika w danej sesji (np. krótka zmiana komponentu na „Buttons”
@@ -2578,6 +2578,43 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   w „Zobacz zbiory” (był tekstem #193680) → instancja „Link” `11688:1448` z ikoną zewnętrzną. „Nowe przyciski” - bez
   linków tekstowych, nic do zmiany. Do decyzji: „Strona obiektu” (szare tło + strzałka), „Powrót” (outline), przełącznik
   „Obiekty / Kolekcje” (zakładki).
+
+- **2026-12-15 - ORYGINAŁ (link użytkownika do strony „- E-MAIL TEMPLATES” `766:7344`, której nie ma w kopii): dwa
+  nowe szablony e-mail** jako propozycja, na prawo od „9. Wygaśnięcie migracji”: **„10. Wniosek zaakceptowany”**
+  `11733:2` (x 13546) i **„11. Wniosek odrzucony”** `11733:128` (x 14966). Kopie szablonu „7. Instytucja zablokowana”
+  (ten sam układ, logo, stopka z logotypami, przycisk „PRZEJDŹ DO SERWISU”); ilustracja budynku z szarym kółkiem
+  z ptaszkiem / krzyżykiem (geometria lucide circle-check / circle-x) zamiast kłódki. Treść od użytkownika, zmienne
+  `{{ NAZWA_INSTYTUCJI }}` i `{{ POWÓD_ODRZUCENIA }}` pogrubione (Inter Medium, jak dane w innych szablonach); powód
+  odrzucenia jako osobny akapit (odstęp 12, jak w szablonie 9). Uwaga: numer w nagłówku szablonu 7 był listą numerowaną
+  Figmy - w kopiach wyłączona, numer wpisany ręcznie.
+  Tego samego dnia (prośba użytkownika): tablica **„Propozycje ilustracji - wniosek zaakceptowany / odrzucony”** `11734:2`
+  pod szablonami (x 13546, y −11836), w stylu ilustracji z szablonu 9 (szara linia #A3A4A3 1,5, wypełnienia #D2D2D2 /
+  białe, znaczek w kółku w prawym dolnym rogu): **A** - dokument wniosku z budynkiem i znaczkiem ✓ / ✕ (`11734:8`,
+  `11734:20`), **B** - budynek instytucji ze znaczkiem w rogu (`11734:35`, `11734:50`). Podgląd 2×, w e-mailu 125 × 120.
+  **Użytkownik wybrał wariant A** - wstawiony do szablonów 10 i 11 (ramki `11733:31`, `11733:157`, 125 × 120), tablica
+  propozycji usunięta.
+  Kolory (prośba użytkownika): znaczek ✓ zielony jak ikona w „8. Instytucja odblokowana” (`1275:5918`: wypełnienie
+  #75B16E przy kryciu 42 %, linia #9CC698) - w znaczku pełne #C5DEC2 (żeby nie prześwitywał dokument), obwódki #9CC698,
+  ptaszek #75B16E. Czerwień dobrana do tej zieleni: **#C9696F** (wypełnienie 42 %, w znaczku pełne #E8C0C3) i linia
+  **#E09A9E** - znaczek ✕ w szablonie 11 oraz kłódka w „7. Instytucja zablokowana” (`1275:5930` i druga wersja
+  `2247:15612`), wcześniej szara.
+
+- **2026-12-15 - ORYGINAŁ (prośba użytkownika): stany checkboxa.** W ramce „Zalążki pól…” `11654:2` (użytkownik ją
+  przerobił: zostały grupy Sortowanie i Select - 1 Domyślny + 2 jego ramki „checkbox section”) pod jego checkboxem
+  `11651:20726` nowa ramka **„Checkbox - stany”** `11744:1481` (zawijany rząd, klony jego ramki, pole 20 px jako ramka
+  „Pole”): Domyślny, Hover (nakładka #1A1A1A 6 %), Focus (pierścień 2 px #1A1A1A, 2 px od pola), Zaznaczony (tło
+  #1A1A1A + biały lucide/check 14 px), Błąd (ramka Kronika Red, gwiazdka, komunikat Table Thin „Zaznacz to pole, aby
+  przejść dalej.” - treść wymyślona, do akceptacji), Tylko do odczytu (tło #F6F6F6, zaznaczony, check i etykieta #656766),
+  Nieaktywne (krycie 50 %). Konwencje jak w „Pole formularza”. Zwykłe ramki, nie komponent.
+  Potem (prośba użytkownika): jego 2 ramki „checkbox section” (`11651:20720` duży nagłówek H3, `11651:20726` mały - Table
+  Bold) w jednym rzędzie **„Checkbox - warianty nagłówka”** `11745:2` z podpisami „Duży nagłówek” / „Mały nagłówek”, nad
+  „Checkbox - stany”.
+  Potem (prośba użytkownika): wszystko przeniesione do **„Przypadki użycia”** `11261:14662` we wzorniku i pogrupowane po
+  typie - pod nagłówkiem sekcji instancje „Section subheading” (Desktop Large) **„Pole tekstowe”** (nad dotychczasową
+  „Siatką przypadków” `11606:2087`), **„Select”** (siatka „Siatka przypadków / Select”: przypadki „Sortowanie”, „Lista
+  rozwijana (Wybierz jednostkę)”) i **„Checkbox”** („Siatka przypadków / Checkbox”: „Warianty nagłówka” `11745:2`, „Stany”
+  `11744:1481`). Nowe przypadki z kreską u góry jak dotychczasowe; siatki z dolnym paddingiem 80, nagłówek sekcji padding
+  dolny 8 → 40. Pusta ramka „Zalążki pól…” `11654:2` usunięta.
 
 ## Do zrobienia
 

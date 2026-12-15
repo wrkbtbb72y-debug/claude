@@ -5,6 +5,66 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-15 · ED Official: przy stopce wysuwa się pasek nawigacji (top-bar) zamiast Footer Bara - 🟡 do sprawdzenia w Preview
+- Prośba Piotra: na stopce nie wysuwa się pasek „FORM FOLLOWS WORDS” (Footer Bar), tylko pasek nawigacji; po wysunięciu, przy scrollu w górę pasek zostaje na miejscu (bez ponownego wysuwania).
+- Szablon Navi-Footer `eXZyJj6ik`: `footer-bar` `DzU_jFctR` bez override'u `withFooterReveal` (zostaje w wariancie Hidden, czyli niewidoczny; jego 68 px na górze stopki zostaje jako miejsce pod nawigację).
+- `top-bar` `k71iw8WZV` (wszystkie breakpointy szablonu): usunięty Appear „Scroll Direction”, zamiast niego **code override `withNaviReveal`** w tym samym pliku `Overrides/FooterReveal.tsx`: chowa się przy scrollu w dół (Y −40 px + opacity 0, 0,4 s, ease 0.44/0/0.56/1 - jak wcześniej), wraca przy scrollu w górę i na samej górze, a gdy do końca strony zostają ≤ 4 px (stopka odsłonięta) wysuwa się i zostaje. Na stopce wymusza wariant **Navi black** `X9aezXAzQ` (ciemny napis na jasnej stopce); poza stopką wariant jak dotąd z efektu scrolla (czarny/biały od sekcji).
+- Dlaczego kod: wbudowany Appear „Scroll Direction” nie da się połączyć z warunkiem „koniec strony”. Ten sam plik override'u już obsługiwał pasek stopki (wpis o `withFooterReveal`), więc to rozszerzenie istniejącego wyjątku od zasady „bez kodu”.
+- **Poprawka (tego samego dnia, Piotr: „nie chowa się podczas scrolla w dół”):** styl (opacity/transform) przekazany wprost do instancji był ignorowany. Teraz override owija instancję w `motion.div` i animuje ją (`animate` opacity + y). Zasada: w override na instancji komponentu animować ramkę-opakowanie, nie `style` instancji.
+- Funkcja `withFooterReveal` zostaje w pliku (nieużywana) - powrót: przypiąć ją znów do `footer-bar`, a z `top-bar` zdjąć `withNaviReveal` i przywrócić Appear „Scroll Direction”. Albo historia wersji Framera.
+
+### 2026-12-15 · ED Official `/projects`: Słoneczny Stwór w intro zmniejszony do 230 px - 🟢
+Wektor `FsIqu9jCc` (w ramce `WheF2hMkF`, Desktop) 247 × 383 → 230 × 356,64 px; ramka `WheF2hMkF` ta sama wielkość (dół zostaje przypięty). Ścieżki przeskalowane współrzędnymi (×230/247), grubość linii bez zmian (2,3 / 2,1 px). Zmiana w głównej wersji (bez brancha) - Tablet i Phone dziedziczą (Phone dalej skala 0,42). Cofnięcie: historia wersji Framera.
+
+### 2026-12-15 · Pełzacze v8 - ciemne plamy zamienione na ukośny szraf - 🟡
+Tylko podgląd, Framer bez zmian (dalej v7c). Szerokie ciemne plamy (otwarcie 9 px) zastąpione równoległymi kreskami pod -45°, gęstość wg ciemności: co 16 / 8 / 4 px; cienkie kreski rysunku zostają. Całość nieco jaśniejsza od v7c (średnia 222 vs 215). Plik `content/mapy/testy/location-pelz-v8-map-hatch.webp`, skrypt `rozszerzenia-skrypty/pelz_hatchfill.py`.
+
+### 2026-12-15 · ED Official `/projects`: Phone - kolumny 3 i 4 jako ciąg dalszy kolumn 1 i 2 - ✅
+Prośba Piotra: na telefonie kolumna 3 ma być naturalną kontynuacją kolumny 1, a 4 kolumny 2 (wcześniej siatka 2 × 2 robiła dużą dziurę, bo kolumny 3-4 zaczynały się dopiero pod dłuższą z kolumn 1-2). Tylko na Phone: kolumny 3 `QWE0OrqFt` i 4 `M_65dwicC` ukryte; kolumna 1 `F3hhrDhwL` filtruje Works column = 1 **lub** 3 (filtr „convertFromOption” → true dla obu opcji), kolumna 2 `Akx3aOsV0` = 2 lub 4. Sortowanie po polu Works column: kolumna 1 **malejąco**, kolumna 2 **rosnąco** - Framer sortuje po wewnętrznym ID opcji (`EoCvA5_90` < `eg_5MpcMi`), więc kierunki są różne, żeby najpierw szły prace z 1/2, potem z 3/4. W obrębie kolumny zostaje kolejność z CMS. Desktop i Tablet bez zmian. Po dodaniu nowej opcji kolumny w CMS sprawdzić kolejność na Phone.
+
+### 2026-12-15 · ED Official `/projects`: na telefonie lista projektów bez efektu hover - ✅ do sprawdzenia w Preview
+Prośba Piotra: „na mobile wyłącz efekt hover na liście projektów”. W komponencie **work-image-reveal** `mgqTauKA6` dodany wariant **Static (bez hover)** `lGKF24aRz` - kopia Rest bez gestu Hover (wygląd identyczny jak Rest). Na Phone 4 instancje w kolumnach Grid (`oDR5W1m24cgODXPdx0`, `…L4o0WtZ42`, `…IlN1Oz2E0`, `…fc9vCf4cs`) przełączone na ten wariant; Desktop i Tablet dalej Rest z hoverem. Widok List: kurtyna hover `VQeNYxDrF` była już ukryta na Phone. Komponent poza tym bez zmian. Przy nowych instancjach na Phone ustawiać wariant Static.
+
+### 2026-12-15 · Pełzacze v7c we Framerze (ED robocze i ED Official) - 🟢
+Piotr: „jest dobrze, podmień we Framerze”. Plik `location-pelz-v7-map-hatch.webp` (3720 × 1944) wgrany jako `b9IQrDsFZuOcjLcmSMdsp3DzXY.webp`. **ED robocze:** warstwa `MEAXbgXa5` we wszystkich 8 wariantach (poprzednio `DMKJhpPHdaeHE1VTV4JJ4Luo41c` - rysunek piórkiem v4); wymiary 186 % / 93 % bez zmian. **ED Official:** warstwa `J0UKK4bEs` w map frame `R9mXNEqJ8`, 4 warianty (poprzednio `2NppDRUUpYUp9fcIvXkC38bQbB4` - „4 pelza” 3230 × 1930); wymiary wróciły z 162,9 % / 81,45 % na **186 % / 93 %**, bo nowy plik jest szerszy (prostokąt warstwy x = 0, 1484 × 775,5 przy ramce 798 px). Alt: „Hand-drawn ink illustration of the Pełzacze site in Zawoja: mountain ridge, wooded hill, meadow with a road and shrubs”. Bez publikacji; cofnięcie w historii wersji Framera.
+
+### 2026-12-15 · Pełzacze v7c - jaśniejsze drzewa za wzgórzem - 🟡
+Prośba Piotra: „ciemne drzewa za tym wzgórzem trochę jaśniej”. `pelz_lighten.py` (siła 0,32) rozjaśnia gęste ciemne kępy na zboczu nad zalesionym wzgórzem i na lewo od niego; cienkie kreski i obrysy zostają ciemne, wzgórze bez zmian. Nadpisuje `content/mapy/testy/location-pelz-v7-map-hatch.webp`. Framer bez zmian.
+
+### 2026-12-15 · Pełzacze v7b - las w kresce reszty rysunku - 🟡
+Uwaga Piotra do v7 (korony z kratką): „za bardzo odróżnia się stylem od reszty obrazka”. Próby z osobnymi koronami (kratka, szare korony z obrysem) wyglądały jak bruk/łuski. Nowa wersja `pelz_forest.py`: układ jasnych i ciemnych miejsc z oryginału, wygładzony (bez kwadratów z JPG), brzegi plam falują wokół drobnych koron, plamy obrysowane ciemną falistą kreską i wypełnione szarością/tuszem - jak liście na zboczu po lewej. Nadpisuje plik `content/mapy/testy/location-pelz-v7-map-hatch.webp`. Framer bez zmian.
+
+### 2026-12-15 · Pełzacze v7 - wzgórze z koron drzew zamiast plam - 🟡
+Uwaga Piotra do v6: zalesione wzgórze „za bardzo w postaci plam, powinno być bardziej szczegółowo rozrysowane”. `pelz_forest.py` (na wyniku v6) zastępuje plamy wewnątrz obrysu wzgórza rysunkiem ~900 pojedynczych koron: górna krawędź korony obrysowana, cień z prawej-dołu szrafowany (w ciemnych partiach krzyżowo), przerwy między koronami ciemne, polanki jasne. Układ jasnych i ciemnych miejsc wzięty z oryginału; średnia jasność wzgórza jak w v6 (154 vs 150), czyli nie jaśniej. Plik: `content/mapy/testy/location-pelz-v7-map-hatch.webp`. Framer bez zmian (tylko podgląd).
+
+### 2026-12-15 · Pełzacze v6 - szczegółowiej i ciemniej - 🟡
+Uwaga Piotra do v5: „bardziej szczegółowo i dokładnie, nie jaśniej - obrazki we Framerze też są ciemne”. W `pelz_restyle.py` (v5 zostaje jako `pelz_restyle_v5.py` w scratchpadzie) cały rysunek zostaje bez wycinania faktury, kreska ciemna (czerń ~40, jak tusz), do wyniku AI domieszane delikatne kreski z oryginału (min z 70 % oryginału), prawie bez rozmycia (0,35); szraf '\' co ~6 px i płaska szarość cieni dokładane tylko w jasnych przerwach zacienionych kształtów. Plik: `content/mapy/testy/location-pelz-v6-map-hatch.webp`. Framer bez zmian.
+
+### 2026-12-15 · /prace Locations: Pełzacze - nowy rysunek przerobiony na kreskowanie pozostałych map - 🟡
+Piotr przysłał drugi rysunek Pełzaczy (`content/mapy/zrodla/pelz-rysunek-2-oryginal.jpg`, 2000 × 1195) z prośbą o dopasowanie stylu kreskowania; wybrał: jak Herd / Słoneczny / Kłos, na razie tylko podgląd. Kadr przycięty do 1,914 (wiersze 128-1173, bez bladej sygnatury i znaku z lewej), powiększony Real-ESRGAN x4plus do 3720 × 1944, potem `pelz_restyle.py`: szare linie (obrysy ~130, faktura ~170), w zakreskowanych kształtach zamiast gęstej faktury ukośny szraf '\' co ~6,5 px, najciemniejsze cienie płaska jasna szarość, blady szraf terenu, papier i zanik krawędzi jak w v3 (prawa krawędź tylko ostatnie 380 px). Plik: `content/mapy/testy/location-pelz-v5-map-hatch.webp`. **Framer bez zmian** - czeka na decyzję (obecnie we Framerze rysunek piórkiem v4).
+
+### 2026-12-15 · ED Official `/projects`: pinezki od nowa - pinezka 1 (Herd) - ✅ do sprawdzenia w Preview
+Ustalenia Piotra: pinezka ma delikatnie spadać z góry, od opacity 0 do 100, bez odbicia; na wszystkich breakpointach; znaczniki pomocnicze OK. **Pinezka 1 niezależnie od reszty:** ma się pojawić, gdy mapa przy scrollu zatrzyma się na sticky. Sticky `xvrSBsd1Q` (top 0) staje, gdy górna krawędź sekcji Locations `sB2PiVwIF` dojdzie do góry ekranu.
+Zrobione: wariant **Start** `lUwdp6Vsq` (kopia Variant 1, pinezka Herd opacity 0, translateY -40 px) jest domyślnym wariantem instancji `sfWs_OIYt` (D/T/P); w Scroll variant na początku listy dodane **sekcja Locations (`#locations-start`) → Variant 1**. Pinezka Herd `mKOdqZRCM`: transition tween 0,6 s, ease-out (0, 0, 0,2, 1), bez opóźnienia. Reszta listy Piotra bez zmian (zawiera zdublowany wpis #tile4 - do decyzji). **Poprawka (Piotr: pinezka już stoi, gdy dojeżdża się do mapy):** Framer pokazuje wariant pierwszej pozycji listy także zanim jej cel dojdzie do góry ekranu, więc Start nigdy się nie pokazywał. Na początek listy dodane **Intro-section `S26bLNKJM` (`#projects-intro`) → Start** - od góry strony do sekcji Locations mapa jest w Start, a Locations → Variant 1 zrzuca pinezkę. Zasada: wariant „przed” musi mieć własną, wcześniejszą pozycję na liście. **Poprawka 2 (Piotr: pinezka pojawia się w złym miejscu i bez ruchu w dół):** w Variant 1 pinezka miała translateY puste (brak wartości), a w Start -40 px - Framer nie animował przesunięcia do „pustej” wartości i pinezka zostawała 40 px wyżej. Ustawione jawnie **translateY 0 px** w Variant 1. Zasada: przy animacji między wariantami obie strony muszą mieć wpisaną wartość. **Poprawka 3 (Piotr: dalej bez ruchu):** przesunięcie (translateY) najwyraźniej nie jest animowane przy zmianie wariantu. Teraz w Start pinezka jest podniesiona **pozycją**: centerAnchorY **49,9 %** zamiast 55,06 % (~40 px wyżej), translateY 0 w obu wariantach - zmianę pozycji Framer animuje przejściem wariantu. Nie sprawdzone na żywo (strona nieopublikowana, Preview niedostępny z API).
+Jak działa Scroll variant („Section in view”, Viewport: góra): przełącza wariant, gdy wskazana ramka zaczyna zakrywać górną krawędź ekranu = poprzednia ramka zjeżdża za górę (ramki kafelków stykają się). Kafelek jest wtedy ~600 px pod górą ekranu (padding ramek tile2-4).
+Próba bez wariantu (appear pinezki z celem „scroll target” przez zmienną komponentu typu scroll section) odrzucona - instancja nie przyjęła wartości zmiennej przez API.
+Pinezki 2-4: czekają na odpowiedzi (linia 20% od dołu = 80% od góry? przenieść zmianę obrazka na tę linię? znikanie przy scrollu w górę?).
+
+### 2026-12-15 · ED Official `/projects`: animacja opadania pinezek USUNIĘTA - do zrobienia od nowa
+Piotr: „Efekt animacji pinezek trzeba zrobić od początku - usuń go na początku”. Cofnięte wszystko z wpisu niżej: wariant Start usunięty, instancje map frame (D/T/P) znów startują od Variant 1, Scroll Variant znów tylko tile1-4 → Variant 1-4, sekcja `sB2PiVwIF` bez elementId / scroll target, pinezki we wszystkich wariantach opacity 1 bez przesunięcia, transition jak wcześniej (tween 0,3 s). **Zostaje:** appear „layer in view” na map frame i procentowe przypięcie pinezek. Nowej animacji nie robić, dopóki Piotr nie opisze, jak ma wyglądać. Wpis niżej zostaje jako historia (wnioski: pierwszy cel Scroll Variant nie przełącza wariantu).
+
+### 2026-12-15 · ED Official `/projects`: animacja opadania pinezek - ❌ cofnięta (wpis wyżej)
+Prośba Piotra: każda pinezka ma opadać osobno, bez dokładania wielu elementów; pierwsza w momencie, gdy pierwszy kafelek jest już trochę widoczny, pozostałe z lekkim opóźnieniem po pokazaniu się mapy. Rozwiązanie wyłącznie stanami wariantów (zero nowych warstw):
+- w każdym wariancie pinezka aktywnej mapy ma opacity 1 / translateY 0, pozostałe opacity 0 / **translateY -40 px** (podniesione);
+- wszystkie 4 pinezki mają własny transition: **spring 0,6 s, bounce 0,35, delay 0,6 s** (mapa przenika się springiem 0,8 s z delay 0,2 s, więc pinezka spada chwilę po pokazaniu się obrazka);
+- nowy wariant **Start** `Y_vX7uHDl` (kopia Variant 1 = mapa Herd, ale pinezka Herd podniesiona/ukryta) jest domyślnym wariantem instancji `sfWs_OIYt` na Desktop, Tablet i Phone. Scroll Variant bez zmian: gdy cel tile1 (padding górny 600) minie górę ekranu, mapa przechodzi Start → Variant 1 i pinezka Herd opada - wtedy kafelek Herd jest już częściowo widoczny.
+Strojenie: wysokość opadania = translateY pinezek (-40 px), tempo/opóźnienie = transition pinezek.
+**Poprawka po nagraniu Piotra (2026-12-15):** pierwsza pinezka spadała dopiero przy wjeździe kafelka 2, a zaraz po niej druga. Z klatek nagrania: przejście Start → Variant 1 w ogóle się nie odpaliło - Framer nie przełącza wariantu dla pierwszej sekcji listy Scroll Variant (traktuje ją jako stan startowy). Poprawka: na początku listy dodana sekcja `sB2PiVwIF` (sekcja Locations, nadane elementId `locations-start` + scroll target) → wariant Start; dopiero potem tile1 → Variant 1 itd. (Desktop, Tablet, Phone). Pinezka Herd ma krótsze opóźnienie (delay **0,2 s**), bo jej mapa jest już widoczna; pozostałe zostają na 0,6 s. Do sprawdzenia w Preview.
+**Appear mapy (prośba Piotra, 2026-12-15):** instancja map frame `sfWs_OIYt` ma Appear „layer in view” (próg 0,3, bez replay): wjeżdża z opacity 0 i y +40 px, tween 0,8 s. Appear i spadanie pinezki to osobne mechanizmy Framera (appear nie może przełączyć wariantu), więc pinezka Herd dalej spada od celu tile1 - kolejność: mapa się pojawia → po chwili scrolla, gdy kafelek Herd wjeżdża, spada pinezka.
+
+### 2026-12-15 · ED Official `/projects`: pinezki przypięte procentowo (nie w px) - ✅
+Piotr zauważył, że na realnym podglądzie pinezka Herd nie stoi tam, gdzie powinna (górna polana w kształcie łzy pod drogą). Przyczyna: pinezka miała stałą pozycję w px (left 386), a warstwa mapy skaluje się procentowo z szerokością ekranu, więc na innych szerokościach pinezka „odjeżdżała” od rysunku. Poprawka we wszystkich 4 pinezkach (`mKOdqZRCM`, `LaV5DKJaj`, `rLVHG2MJR`, `Z3e7CfwP6`) i ich replikach: ramka pinezki ma **height 0, width 25, centerAnchorX 29,73 %, centerAnchorY 55,06 %** warstwy (= czubek pinezki w punkcie rysunku 386,5 × 427 px przy warstwie 1300 × 775,5), a SVG w środku jest przypięte **bottom 0, centerAnchorX 50 %** - czubek zawsze trafia w ten sam punkt rysunku, niezależnie od rozmiaru mapy. Sprawdzone na Desktop i Tablet. Przesunięcie pinezki = zmień tylko centerAnchorX / centerAnchorY (w %).
+
 ### 2026-12-14 · ED Official `/projects`: pinezka na każdej mapie - ✅
 Na prośbę Piotra każda warstwa mapy w **map frame** `R9mXNEqJ8` ma pinezkę w tym samym miejscu co Herd (left 386 px, ten sam rozmiar 25 × 34 i animacja; warstwy mają identyczne wymiary, więc pozycja jest ta sama): Herd `mKOdqZRCM` (przemianowana z „pin: Pełzacze” na „pin: Herd”), Słoneczny Stwór `LaV5DKJaj`, Kłos `rLVHG2MJR`, Pełzacze `Z3e7CfwP6`. Pinezki są dziećmi warstw, więc pojawiają się i znikają razem z mapą.
 
@@ -2612,3 +2672,72 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **2026-12-13 - ED Official, Home: tło po bokach hero = kolor hero** (zgłoszenie Piotra, poprawił sam we Framerze). Na szerokich ekranach hero `m7co9cwAL` (maxWidth 1680, bez własnego wypełnienia) nie wypełnia całej szerokości, więc po bokach widać tło pod spodem. Ma być ten sam szary co hero: token **Night** (#1B1B1B) na kontenerze Main `s4sW0h3St` (stan odczytany 13.12), nie czarny Ink. Zasada: tła za sekcjami o ograniczonej szerokości z tokenu sekcji, nie wpisane ręcznie.
 - **2026-12-14 - ED Official: „Grafika · Słoneczny Stwór” - cieńszy zewnętrzny obrys grzywy** (prośba Piotra: „najgrubsza kreska” ma być jak okoliczne). Falisty obrys grzywy miał 2,7 (przy 100 %), teraz **1,62** = jak wewnętrzny okrąg grzywy obok. Podmienione maski SVG we wszystkich 6 wariantach (proporcjonalnie: 50 % 0,81 · 75 % 1,215 · 100 % 1,62 · 150 % 2,43 · 200 % 3,24 · 300 % 4,86), reszta kresek i viewBox bez zmian. Zmiana widoczna we wszystkich instancjach (m.in. intro `/projects` `yOAI03oU_`). Rysunek w kodzie 404 w ED robocze bez zmian.
 - **2026-12-14 - ED Official `/projects`, intro: Słoneczny Stwór i Stado jako edytowalne wektory** (prośba Piotra: „w edytowalnym SVG”). Instancje komponentów „Grafika · Słoneczny Stwór” (`yOAI03oU_`) i „Grafika · Stado” (`N99T2itDc`) - obrazki z maską SVG - usunięte ze strony, w ich miejscu natywne wektory Framera (każda kreska to osobna ścieżka z obrysem, kolor token **Night**, końcówki zaokrąglone): ramka **Słoneczny Stwór** `WheF2hMkF` z wektorem `FsIqu9jCc` (247 × 383, 37 ścieżek z nazwami: obrys grzywy, promienie, okrąg, twarz, oczy, nos, usta, tułów, fale) i ramka **Stado** `tXRDEnB9y` z wektorem `kp_KWRP8Q` (345 × 112, grupy „Dzik duży”, „Dzik mały 1”, „Dzik mały 2”, po 24 ścieżki). Ramki mają te same piny co dawne instancje (absolutne, bottom / center), więc grafiki są w tym samym miejscu; wygląd i grubości kresek = dawny wariant 50 % (z cieńszym obrysem grzywy z tego samego dnia). Wektor Framera nie skaluje się z ramką i nie przyjmuje `scale`, więc na **Phone** ramka Słonecznego Stwora ma skalę 0,42 (punkt odniesienia: dół, środek) zamiast mniejszego rozmiaru; Tablet: ramka 244 px, wektor 247 px. Komponenty „Grafika · …” zostają w Assets (używane na stronie „grafiki”). Uwaga: na Phone duży dzik nachodzi na Słonecznego Stwora - tak było też przed zmianą.
+<<<<<<< HEAD
+=======
+
+## 2026-12-15 - Pinezki 2–4 spadają chwilę po zmianie obrazka
+
+- Decyzja Piotra: obrazki zmieniają się jak dotąd (Scroll variant), pinezka spada chwilę po zmianie.
+- Realizacja (bez nowych elementów): pinezki Słoneczny `LaV5DKJaj`, Kłos `rLVHG2MJR`, Pełzacze `Z3e7CfwP6` w wariantach przed swoim obrazkiem mają opacity 0 i centerAnchorY 49.9% (uniesione), od swojego wariantu w górę 1 i 55.06%. Przejście: tween ease [0,0,0.2,1], 0.6 s, opóźnienie 0.3 s.
+- Przy scrollu w górę pinezka znika razem ze swoim obrazkiem. Do sprawdzenia w podglądzie (wymaga zalogowania Piotra w przeglądarce Claude).
+
+## 2026-12-15 - Łagodniejsza zmiana obrazków mapy
+
+- Piotr: zmiana obrazków była za szybka i gwałtowna. Przejście wariantów map frame zmienione ze spring 0.8 s (bounce 0.1, opóźnienie 0.2 s) na tween ease-in-out [0.45,0,0.55,1], 1.4 s, bez opóźnienia (we wszystkich 5 wariantach).
+- Pinezki 2–4 dopasowane: 0.7 s, opóźnienie 0.9 s, żeby spadały, gdy nowy obrazek jest już prawie widoczny.
+
+## 2026-12-15 - Pinezki znikają szybciej niż obrazek
+
+- Piotr: pinezki mają zanikać trochę szybciej niż obrazek mapy. Każda pinezka jest widoczna tylko w swoim wariancie; w pozostałych ma opacity 0 i przejście 0.5 s bez opóźnienia (obrazek przenika się 1.4 s).
+- Przed swoim wariantem pinezka jest uniesiona (centerAnchorY 49.9%), po nim zostaje na miejscu (55.06%) i tylko gaśnie. Pojawienie: pinezka 1 - 0.6 s bez opóźnienia, pinezki 2–4 - 0.7 s z opóźnieniem 0.9 s.
+
+## 2026-12-15 - Ostatni kafelek kończy się na środku ekranu
+
+- Piotr wybrał wersję dokładną (50vh). Mapa jest sticky do końca sekcji, więc o miejscu ostatniego kafelka decyduje odstęp pod nim.
+- tile 4 `QMnQqNo52`: padding 600/0/0/0, wysokość stała 774.5 px (600 + pół kafelka 174.5), wyrównanie do góry, overflow visible - środek kafelka wypada na dolnej krawędzi ramki. Pod nią spacer `Of71Gj26a` o wysokości 50vh (Framer nie przyjmuje calc). Efekt: środek kafelka na środku ekranu przy każdej wysokości ekranu, na wszystkich breakpointach. Wcześniej dolny padding 340 px.
+- (2026-12-15, cd.) Piotr: pinezki mają znikać wcześniej. Zanikanie skrócone do 0.25 s z ease-out [0,0,0.2,1] (wcześniej 0.5 s ease-in), więc pinezka gaśnie od razu na początku zmiany obrazka. Jeszcze wcześniej (przed zmianą obrazka) wymagałoby osobnego wyzwalacza scrolla.
+
+## 2026-12-15 - Zatrzymanie sekcji po ostatnim kafelku
+
+- Piotr: po dojechaniu ostatniego kafelka sekcja ma jeszcze chwilę stać w miejscu podczas scrolla.
+- Kafelek Pełzacze przeniesiony do ramki `fxEDoUXzu` (100vh, sticky top 0, kafelek wyśrodkowany) w tile 4; pod nią `c9ZHhaq5e` 300 px = długość zatrzymania (zmień wysokość, by wydłużyć/skrócić). Spacer 50vh `Of71Gj26a` usunięty - sekcja kończy się razem z zatrzymaniem. tile 4: stos pionowy, padding góra 175 (odstęp od Kłosa ok. 600 px przy typowym ekranie, na wyższych ekranach trochę większy).
+- Framer przyjmuje sticky top tylko w px, dlatego środek ekranu daje ramka 100vh.
+- Żeby sticky działał, ramki `tiles` `sAbBP7wMc` i `text` `TaKRtC7tX` mają overflow visible (wcześniej clip).
+- (2026-12-15, cd.) Piotr: mniejsze opóźnienie pojawiania się pinezek 2–4 - z 0.9 s na 0.4 s (spadanie 0.7 s bez zmian).
+- (2026-12-15, cd.) Piotr: odstęp między kafelkami 1000 px (wcześniej 600). tile 2 i tile 3 padding góra 1000, tile 4 575 (+ wyśrodkowanie w ramce 100vh ≈ 1000 przy typowym ekranie). Skutek: zmiana mapy i pinezki następuje, gdy kolejny kafelek jest ok. 1000 px pod górą ekranu, czyli zwykle zanim wjedzie na ekran.
+- (2026-12-15, cd.) Piotr: każda ramka tile ma 100vh, a pusta przestrzeń jest pod kafelkiem, nie nad nim (wzór: projekt „M02 G 63 Effects copy”, ramka text - tylko podgląd, bez zmian). tile 1–3: height 100vh, padding 0, stackAlignment start. tile 4: padding 0, zostaje ramka sticky 100vh z kafelkiem na środku + 300 px zatrzymania. Ramka `tiles` `sAbBP7wMc` miała na Desktopie stałą wysokość 5022 px (kafelki się przesuwały) - ustawiona na auto.
+- (2026-12-15, cd.) Piotr: obrazek mapy (i pinezka) zmienia się, gdy kafelek wjeżdża od dołu. Lista Scroll variant przesunięta: tile1→V2, tile2→V3, tile3→V4 na wszystkich breakpointach.
+- (2026-12-15, cd.) Piotr: prędkość przejścia między obrazkami jak we wzorze „M02 G 63 Effects copy” (komponent image): spring 0.8 s, bounce 0.1, opóźnienie 0.2 s we wszystkich 5 wariantach map frame (zastępuje tween 1.4 s). Różnica wobec wzoru: we wzorze nowy obrazek nakłada się na poprzedni (stare warstwy zostają widoczne), u nas poprzedni jednocześnie gaśnie.
+- (2026-12-15, cd.) Piotr: grafiki w kafelkach Locations za jasne. W SVG (kreska #1F1F1F) przezroczystość grupy podniesiona z 0.2 na 0.35 - nowe pliki wgrane i ustawione w kontrolce Graphic 4 kafelków na wszystkich breakpointach (komponent bez zmian). Stare pliki do ewentualnego cofnięcia: Herd 969u2WoN6wpYoTF7OzVcLBln6UE, Słoneczny TpTQlp6pTDRsjcXQSmMKByif3I0, Kłos rbwF87PNoEkasfYsf0H5bzU2IE, Pełzacze xWHbeqydjft0lzO1SP6RX0Kyr7k. Nowe: DbhmF8gL6qg7fGUDlxVaMA2M0, DmXJMoYicEtxMcHMMQAsncQ5M, 3v37xi9CZge322272TapWsiZY, 4k0kk6fV0G4S6sT28zBFGzy8aM.
+
+## 2026-12-15 - Grafiki kafelków jako komponent SVG z wariantami
+
+- Piotr: grafika w każdym kafelku ma być komponentem SVG z wariantami (każdy wariant inna grafika), ułożonym absolutnie na kafelku.
+- Nowy komponent **tile graphic** `ToV51AwcH` (502 × 349): warianty Herd `vKL7bIgqM`, Słoneczny Stwór `ANohPeMnl`, Kłos `GJBbadbYk`, Pełzacze `RL4Y7lpMY`. W środku 4 warstwy SVG (krycie kreski 35%), w każdym wariancie widoczna jedna.
+- W komponencie Locations tile `U5tFslXt5` dodana instancja `sopXkqx8f` (absolute, prawy górny róg, 502 × 349, pod treścią) i kontrolka **Grafika** `EiGaaPBIj` (wybór wariantu). Kafelki 01–04 mają ustawione swoje warianty na wszystkich breakpointach.
+- Stara ramka „work graphic” `Jp1TJqwEc` (obrazek z kontrolki Graphic) ukryta, nie usunięta; kontrolka Graphic została, ale nie jest używana.
+
+## 2026-12-15 - Kafelki skalują się proporcjonalnie
+
+- Zasada (zgoda Piotra): o rozmiarze kafelka decyduje tylko szerokość, reszta skaluje się w proporcji.
+- Instancje kafelków 01–04 (Desktop i Tablet): aspectRatio 1.438 (502:349) zamiast stałej wysokości. Na Phone proporcja wyłączona (stałe 349 px), bo kolumna kafelków ma tam tylko ok. 155 px - do rozwiązania osobno.
+- Komponent tile graphic: warianty 274 × 349 px (Piotr przyciął do prawej części; 274 zamiast 268, żeby nie uciąć pyska dzika). SVG przycięte viewBox="228 0 274 349", warstwy SVG 100% × 100%.
+- Instancja grafiki w kafelku `sopXkqx8f`: absolute, prawy dolny róg, szerokość 54.6% kafelka, aspectRatio 0.785 - zmniejsza się razem z kafelkiem bez zniekształceń.
+- (2026-12-15, cd.) Piotr: górny rząd kafelka („01 / 04” i materiał) nie dopasowywał się do szerokości. Ramka „top” `MOBOElp5g` w komponencie Locations tile miała stałe 446 px - teraz 100% (w obu wariantach), rząd space-between rozciąga się na całą szerokość kafelka.
+- (2026-12-15, cd.) Piotr: pinezki - opóźnienie 2–4 z 0.4 na 0.2 s, spadanie wszystkich z 0.6/0.7 na 0.5 s, wysokość spadania mniejsza: pozycja uniesiona centerAnchorY 51.9% (ok. 25 px nad miejscem, wcześniej 49.9% ≈ 40 px).
+- (2026-12-15, cd.) Pinezka na mapie Pełzacze lądowała w innym miejscu, bo warstwa „4 Pełzacze" ma teraz szerokość 186% (Piotr), a nie 162.9%. Pinezka `Z3e7CfwP6` dostała centerAnchorX 26.04% (= 29.73% × 162.9/186) we wszystkich wariantach - na ekranie ląduje w tym samym miejscu co pozostałe. Przy zmianie szerokości warstwy trzeba przeliczyć ten procent.
+
+## 2026-12-15 - Sekcja rusza, gdy ostatni kafelek zniknie
+
+- Piotr: zamiast zatrzymania ostatniego kafelka na środku sekcja Locations ma ruszyć dopiero, gdy ostatni kafelek zniknie za górną krawędzią ekranu.
+- Usunięte ramki `fxEDoUXzu` (sticky 100vh) i `c9ZHhaq5e` (300 px zatrzymania). Kafelek Pełzacze wrócił do tile 4 (szerokość 76% / Tablet 100%), pod nim spacer `Z9WQGTWHJ` 100vh. Mapa jest sticky do końca kolumny, więc puszcza dokładnie wtedy, gdy dolna krawędź kafelka minie górę ekranu.
+- `tiles` i `text` z powrotem overflow clip (sticky kafelka już niepotrzebny).
+
+- 2026-12-15 - Kafelki Locations: proporcja 3 : 2 (aspectRatio 1.5, było 1.44) na Desktop i Tablet; Phone bez zmian (stała wysokość 349px, układ telefonu do ustalenia). Grafika w komponencie Locations tile: szerokość 52.3% (= 0.785 / 1.5), żeby przy wysokości 100% trzymała proporcje. Powód: prośba Piotra o ładniejsze proporcje.
+
+- 2026-12-15 - Grafiki w kafelkach Locations w kolorze stylu „Colors/Night” (qx5IP1e3g) z regulowanym kryciem. Framer nie pozwala przekolorować warstwy SVG stylem koloru, więc w komponencie „tile graphic” jest teraz jedna ramka „graphic” (alZ8MvF7n): wypełnienie Night + maska z pliku SVG grafiki (osobny plik w każdym wariancie, maska alpha). Stare warstwy SVG (BCkcXoRt6, o5LDd_LpY, plOCWe2Hv, b0SKOhQxy) są ukryte. Krycie: zmienna „Opacity” w „tile graphic” (gbLLnPIPp, domyślnie 0.35) i zmienna „Krycie grafiki” w „Locations tile” (QxWpwYc7n, domyślnie 0.35) - można je zmieniać w każdym kafelku osobno albo zmienić wartość domyślną dla wszystkich. Powód: prośba Piotra.
+>>>>>>> 470c58ff9fcda76772df5ac521e8d7e81738367e
+
+## 2026-12-15 - ED Official `/projects`, intro (Tablet): cieńsze linie wektorów
+- Decyzja (prośba Piotra): na breakpoincie Tablet grubość linii w Słonecznym Stworze i Stadzie: 2.3 px → 1.8 px (37 ścieżek Stwora), 2 px → 1.66 px (23 ścieżki Stada). Ścieżki 2.1 px bez zmian. Desktop (2.3 / 2.1 / 2) i Phone bez zmian.
+- Zmiana tylko jako override replik Tablet (`eVsIWaTfQ<id ścieżki>`).
