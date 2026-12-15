@@ -2646,3 +2646,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Decyzja Piotra: obrazki zmieniają się jak dotąd (Scroll variant), pinezka spada chwilę po zmianie.
 - Realizacja (bez nowych elementów): pinezki Słoneczny `LaV5DKJaj`, Kłos `rLVHG2MJR`, Pełzacze `Z3e7CfwP6` w wariantach przed swoim obrazkiem mają opacity 0 i centerAnchorY 49.9% (uniesione), od swojego wariantu w górę 1 i 55.06%. Przejście: tween ease [0,0,0.2,1], 0.6 s, opóźnienie 0.3 s.
 - Przy scrollu w górę pinezka znika razem ze swoim obrazkiem. Do sprawdzenia w podglądzie (wymaga zalogowania Piotra w przeglądarce Claude).
+
+## 2026-12-15 - Łagodniejsza zmiana obrazków mapy
+
+- Piotr: zmiana obrazków była za szybka i gwałtowna. Przejście wariantów map frame zmienione ze spring 0.8 s (bounce 0.1, opóźnienie 0.2 s) na tween ease-in-out [0.45,0,0.55,1], 1.4 s, bez opóźnienia (we wszystkich 5 wariantach).
+- Pinezki 2–4 dopasowane: 0.7 s, opóźnienie 0.9 s, żeby spadały, gdy nowy obrazek jest już prawie widoczny.
