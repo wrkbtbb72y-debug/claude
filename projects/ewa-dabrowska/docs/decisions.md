@@ -2672,3 +2672,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Kafelek Pełzacze przeniesiony do ramki `fxEDoUXzu` (100vh, sticky top 0, kafelek wyśrodkowany) w tile 4; pod nią `c9ZHhaq5e` 300 px = długość zatrzymania (zmień wysokość, by wydłużyć/skrócić). Spacer 50vh `Of71Gj26a` usunięty - sekcja kończy się razem z zatrzymaniem. tile 4: stos pionowy, padding góra 175 (odstęp od Kłosa ok. 600 px przy typowym ekranie, na wyższych ekranach trochę większy).
 - Framer przyjmuje sticky top tylko w px, dlatego środek ekranu daje ramka 100vh.
 - Żeby sticky działał, ramki `tiles` `sAbBP7wMc` i `text` `TaKRtC7tX` mają overflow visible (wcześniej clip).
+- (2026-12-15, cd.) Piotr: mniejsze opóźnienie pojawiania się pinezek 2–4 - z 0.9 s na 0.4 s (spadanie 0.7 s bez zmian).
