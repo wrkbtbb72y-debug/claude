@@ -2676,3 +2676,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Framer przyjmuje sticky top tylko w px, dlatego środek ekranu daje ramka 100vh.
 - Żeby sticky działał, ramki `tiles` `sAbBP7wMc` i `text` `TaKRtC7tX` mają overflow visible (wcześniej clip).
 - (2026-12-15, cd.) Piotr: mniejsze opóźnienie pojawiania się pinezek 2–4 - z 0.9 s na 0.4 s (spadanie 0.7 s bez zmian).
+- (2026-12-15, cd.) Piotr: odstęp między kafelkami 1000 px (wcześniej 600). tile 2 i tile 3 padding góra 1000, tile 4 575 (+ wyśrodkowanie w ramce 100vh ≈ 1000 przy typowym ekranie). Skutek: zmiana mapy i pinezki następuje, gdy kolejny kafelek jest ok. 1000 px pod górą ekranu, czyli zwykle zanim wjedzie na ekran.
