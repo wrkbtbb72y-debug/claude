@@ -2772,3 +2772,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-15 - ED Official, Home hero (Phone): napisy wyrównane do lewej
 - Decyzja (prośba Piotra): na Phone „Land-Art”, „& Sculpture” i „Explore Works” nie przesuwają się przy zmianie szerokości ekranu. Ich stacki (`heading-01` `VmutxADdi`, `heading-02` `iRHoJAOY3`, `subtext` `WBZmTzWqw` w `typo` `tDQIwBjha`) miały rozkład „end” z prawym paddingiem (181 / 135 / 135) i min/max szerokości 358-400 px, więc tekst jechał razem z prawą krawędzią. Teraz: rozkład „start”, lewy padding 13 / 16 / 16 px, bez prawego paddingu i bez min/max szerokości.
 - Przy 390 px wygląd bez zmian (te same pozycje). Sprawdzone przy 340 / 390 / 500 px - pozycje stałe. Desktop i Tablet bez zmian (tylko override replik Phone).
+
+## 2026-12-15 - ED Official: „Back to top” na `/projects` przewija na górę strony zamiast przenosić na Home
+- Problem (zgłoszenie Piotra): przycisk w stopce szablonu Navi-Footer miał na sztywno link `/`, więc na `/projects` przenosił na Home.
+- Decyzja: nowa zmienna szablonu **Back to top link** (`FBzsbSnLS`, typ link), przycisk `axbVNZODY` (wszystkie breakpointy szablonu) bierze z niej link, z płynnym przewijaniem. Wartości na stronach: Home `/`, Projects `/projects#projects-intro` (górna sekcja Intro).
+- Każda nowa strona na tym szablonie musi mieć ustawioną tę zmienną (Strona → ustawienia szablonu → Back to top link).
+- Bez kodu. Do sprawdzenia w Preview przez Piotra (przeglądarka Claude nie była zalogowana do Framera).
