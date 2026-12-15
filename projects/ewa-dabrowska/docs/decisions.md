@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-15 · ED Official `/projects`: Słoneczny Stwór w intro zmniejszony do 230 px - 🟢
+Wektor `FsIqu9jCc` (w ramce `WheF2hMkF`, Desktop) 247 × 383 → 230 × 356,64 px; ramka `WheF2hMkF` ta sama wielkość (dół zostaje przypięty). Ścieżki przeskalowane współrzędnymi (×230/247), grubość linii bez zmian (2,3 / 2,1 px). Zmiana w głównej wersji (bez brancha) - Tablet i Phone dziedziczą (Phone dalej skala 0,42). Cofnięcie: historia wersji Framera.
+
+### 2026-12-15 · Pełzacze v8 - ciemne plamy zamienione na ukośny szraf - 🟡
+Tylko podgląd, Framer bez zmian (dalej v7c). Szerokie ciemne plamy (otwarcie 9 px) zastąpione równoległymi kreskami pod -45°, gęstość wg ciemności: co 16 / 8 / 4 px; cienkie kreski rysunku zostają. Całość nieco jaśniejsza od v7c (średnia 222 vs 215). Plik `content/mapy/testy/location-pelz-v8-map-hatch.webp`, skrypt `rozszerzenia-skrypty/pelz_hatchfill.py`.
+
 ### 2026-12-15 · ED Official `/projects`: na telefonie lista projektów bez efektu hover - ✅ do sprawdzenia w Preview
 Prośba Piotra: „na mobile wyłącz efekt hover na liście projektów”. W komponencie **work-image-reveal** `mgqTauKA6` dodany wariant **Static (bez hover)** `lGKF24aRz` - kopia Rest bez gestu Hover (wygląd identyczny jak Rest). Na Phone 4 instancje w kolumnach Grid (`oDR5W1m24cgODXPdx0`, `…L4o0WtZ42`, `…IlN1Oz2E0`, `…fc9vCf4cs`) przełączone na ten wariant; Desktop i Tablet dalej Rest z hoverem. Widok List: kurtyna hover `VQeNYxDrF` była już ukryta na Phone. Komponent poza tym bez zmian. Przy nowych instancjach na Phone ustawiać wariant Static.
 
