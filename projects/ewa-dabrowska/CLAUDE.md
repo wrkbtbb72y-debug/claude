@@ -56,6 +56,7 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
   „po”, i powiedz Piotrowi, że cofnięcie jest w historii wersji Framera.
 - CMS: kolekcje **Works** (28 prac) i **Exhibitions** (18 wystaw) — ID pól w `docs/framer-map.md`.
   Prace na Home są nadal wpięte ręcznie na canvasie (nie z CMS).
+- **Animacje i efekty scrolla sprawdzaj zawsze w podglądzie (Preview), nie tylko na canvasie** (stała zasada Piotra, 2026-12-15). Screenshoty z canvasu nie pokazują animacji ani efektów scrolla. Sposób: przeglądarka w aplikacji Claude na komputerze Piotra (narzędzia `Claude_Browser`) - otwórz projekt we Framerze, uruchom Preview, przewiń i nagraj/obejrzyj klatki. Wymaga zalogowania Piotra do Framera w tej przeglądarce. Strony nie publikować bez wyraźnego polecenia.
 - **Bez kodowych overridów** (prośba Piotra, 2026-12-05) - efekty robić wbudowanymi narzędziami Framera.
 - Skill Framera **`ewa-brand`** trzyma zasady marki dla AI we Framerze — aktualizuj go razem z design-system.md.
 
