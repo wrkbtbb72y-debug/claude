@@ -2665,3 +2665,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Piotr wybrał wersję dokładną (50vh). Mapa jest sticky do końca sekcji, więc o miejscu ostatniego kafelka decyduje odstęp pod nim.
 - tile 4 `QMnQqNo52`: padding 600/0/0/0, wysokość stała 774.5 px (600 + pół kafelka 174.5), wyrównanie do góry, overflow visible - środek kafelka wypada na dolnej krawędzi ramki. Pod nią spacer `Of71Gj26a` o wysokości 50vh (Framer nie przyjmuje calc). Efekt: środek kafelka na środku ekranu przy każdej wysokości ekranu, na wszystkich breakpointach. Wcześniej dolny padding 340 px.
 - (2026-12-15, cd.) Piotr: pinezki mają znikać wcześniej. Zanikanie skrócone do 0.25 s z ease-out [0,0,0.2,1] (wcześniej 0.5 s ease-in), więc pinezka gaśnie od razu na początku zmiany obrazka. Jeszcze wcześniej (przed zmianą obrazka) wymagałoby osobnego wyzwalacza scrolla.
+
+## 2026-12-15 - Zatrzymanie sekcji po ostatnim kafelku
+
+- Piotr: po dojechaniu ostatniego kafelka sekcja ma jeszcze chwilę stać w miejscu podczas scrolla.
+- Kafelek Pełzacze przeniesiony do ramki `fxEDoUXzu` (100vh, sticky top 0, kafelek wyśrodkowany) w tile 4; pod nią `c9ZHhaq5e` 300 px = długość zatrzymania (zmień wysokość, by wydłużyć/skrócić). Spacer 50vh `Of71Gj26a` usunięty - sekcja kończy się razem z zatrzymaniem. tile 4: stos pionowy, padding góra 175 (odstęp od Kłosa ok. 600 px przy typowym ekranie, na wyższych ekranach trochę większy).
+- Framer przyjmuje sticky top tylko w px, dlatego środek ekranu daje ramka 100vh.
+- Żeby sticky działał, ramki `tiles` `sAbBP7wMc` i `text` `TaKRtC7tX` mają overflow visible (wcześniej clip).
