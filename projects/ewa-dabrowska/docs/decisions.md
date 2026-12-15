@@ -2730,3 +2730,5 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Piotr: zamiast zatrzymania ostatniego kafelka na środku sekcja Locations ma ruszyć dopiero, gdy ostatni kafelek zniknie za górną krawędzią ekranu.
 - Usunięte ramki `fxEDoUXzu` (sticky 100vh) i `c9ZHhaq5e` (300 px zatrzymania). Kafelek Pełzacze wrócił do tile 4 (szerokość 76% / Tablet 100%), pod nim spacer `Z9WQGTWHJ` 100vh. Mapa jest sticky do końca kolumny, więc puszcza dokładnie wtedy, gdy dolna krawędź kafelka minie górę ekranu.
 - `tiles` i `text` z powrotem overflow clip (sticky kafelka już niepotrzebny).
+
+- 2026-12-15 - Kafelki Locations: proporcja 3 : 2 (aspectRatio 1.5, było 1.44) na Desktop i Tablet; Phone bez zmian (stała wysokość 349px, układ telefonu do ustalenia). Grafika w komponencie Locations tile: szerokość 52.3% (= 0.785 / 1.5), żeby przy wysokości 100% trzymała proporcje. Powód: prośba Piotra o ładniejsze proporcje.
