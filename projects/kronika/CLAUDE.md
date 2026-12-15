@@ -2579,6 +2579,15 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   linków tekstowych, nic do zmiany. Do decyzji: „Strona obiektu” (szare tło + strzałka), „Powrót” (outline), przełącznik
   „Obiekty / Kolekcje” (zakładki).
 
+- **2026-12-15 - ORYGINAŁ (link użytkownika do strony „- E-MAIL TEMPLATES” `766:7344`, której nie ma w kopii): dwa
+  nowe szablony e-mail** jako propozycja, na prawo od „9. Wygaśnięcie migracji”: **„10. Wniosek zaakceptowany”**
+  `11733:2` (x 13546) i **„11. Wniosek odrzucony”** `11733:128` (x 14966). Kopie szablonu „7. Instytucja zablokowana”
+  (ten sam układ, logo, stopka z logotypami, przycisk „PRZEJDŹ DO SERWISU”); ilustracja budynku z szarym kółkiem
+  z ptaszkiem / krzyżykiem (geometria lucide circle-check / circle-x) zamiast kłódki. Treść od użytkownika, zmienne
+  `{{ NAZWA_INSTYTUCJI }}` i `{{ POWÓD_ODRZUCENIA }}` pogrubione (Inter Medium, jak dane w innych szablonach); powód
+  odrzucenia jako osobny akapit (odstęp 12, jak w szablonie 9). Uwaga: numer w nagłówku szablonu 7 był listą numerowaną
+  Figmy - w kopiach wyłączona, numer wpisany ręcznie.
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
