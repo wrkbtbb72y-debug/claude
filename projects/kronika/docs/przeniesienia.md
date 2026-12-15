@@ -350,3 +350,7 @@ pozycja dostaje `[x]`.
       2026-12-15: kopia bez białego tła kafelków (prośba użytkownika): „Aktualności - Desktop Large - jedna sekcja, bez tła
       kafelków” `12260:6828` (x 5648, y 3800) - karty i kafelek wyróżniony bez tła i paddingów (tekst 20 pod zdjęciem,
       wyróżniona: odstęp zdjęcie-tekst 20), odstęp między rzędami kart 48.
+      2026-12-15 (ta sama ramka `12260:6828`, prośby użytkownika): pod wyróżnioną odstęp 60 + kreska 1 px #1A1A1A 20 %
+      + 60 do kart (rzędy kart co 60); paginacja zastąpiona przyciskiem „Zobacz więcej” na środku (instancja „Przycisk
+      CTA 46 px”, Styl=Secondary, odstęp 40 nad przyciskiem). W oryginale nie ma przycisku „Zobacz/Pokaż więcej” - jest
+      tylko link „Zobacz wszystkie”, więc użyty istniejący przycisk drugorzędny (jak „Anuluj” w rejestracji).
