@@ -2599,6 +2599,14 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   **#E09A9E** - znaczek ✕ w szablonie 11 oraz kłódka w „7. Instytucja zablokowana” (`1275:5930` i druga wersja
   `2247:15612`), wcześniej szara.
 
+- **2026-12-15 - ORYGINAŁ (prośba użytkownika): stany checkboxa.** W ramce „Zalążki pól…” `11654:2` (użytkownik ją
+  przerobił: zostały grupy Sortowanie i Select - 1 Domyślny + 2 jego ramki „checkbox section”) pod jego checkboxem
+  `11651:20726` nowa ramka **„Checkbox - stany”** `11744:1481` (zawijany rząd, klony jego ramki, pole 20 px jako ramka
+  „Pole”): Domyślny, Hover (nakładka #1A1A1A 6 %), Focus (pierścień 2 px #1A1A1A, 2 px od pola), Zaznaczony (tło
+  #1A1A1A + biały lucide/check 14 px), Błąd (ramka Kronika Red, gwiazdka, komunikat Table Thin „Zaznacz to pole, aby
+  przejść dalej.” - treść wymyślona, do akceptacji), Tylko do odczytu (tło #F6F6F6, zaznaczony, check i etykieta #656766),
+  Nieaktywne (krycie 50 %). Konwencje jak w „Pole formularza”. Zwykłe ramki, nie komponent.
+
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
