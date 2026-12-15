@@ -2710,3 +2710,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Instancje kafelków 01–04 (Desktop i Tablet): aspectRatio 1.438 (502:349) zamiast stałej wysokości. Na Phone proporcja wyłączona (stałe 349 px), bo kolumna kafelków ma tam tylko ok. 155 px - do rozwiązania osobno.
 - Komponent tile graphic: warianty 274 × 349 px (Piotr przyciął do prawej części; 274 zamiast 268, żeby nie uciąć pyska dzika). SVG przycięte viewBox="228 0 274 349", warstwy SVG 100% × 100%.
 - Instancja grafiki w kafelku `sopXkqx8f`: absolute, prawy dolny róg, szerokość 54.6% kafelka, aspectRatio 0.785 - zmniejsza się razem z kafelkiem bez zniekształceń.
+- (2026-12-15, cd.) Piotr: górny rząd kafelka („01 / 04” i materiał) nie dopasowywał się do szerokości. Ramka „top” `MOBOElp5g` w komponencie Locations tile miała stałe 446 px - teraz 100% (w obu wariantach), rząd space-between rozciąga się na całą szerokość kafelka.
