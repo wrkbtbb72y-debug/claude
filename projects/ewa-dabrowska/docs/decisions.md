@@ -2703,3 +2703,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Nowy komponent **tile graphic** `ToV51AwcH` (502 × 349): warianty Herd `vKL7bIgqM`, Słoneczny Stwór `ANohPeMnl`, Kłos `GJBbadbYk`, Pełzacze `RL4Y7lpMY`. W środku 4 warstwy SVG (krycie kreski 35%), w każdym wariancie widoczna jedna.
 - W komponencie Locations tile `U5tFslXt5` dodana instancja `sopXkqx8f` (absolute, prawy górny róg, 502 × 349, pod treścią) i kontrolka **Grafika** `EiGaaPBIj` (wybór wariantu). Kafelki 01–04 mają ustawione swoje warianty na wszystkich breakpointach.
 - Stara ramka „work graphic” `Jp1TJqwEc` (obrazek z kontrolki Graphic) ukryta, nie usunięta; kontrolka Graphic została, ale nie jest używana.
+
+## 2026-12-15 - Kafelki skalują się proporcjonalnie
+
+- Zasada (zgoda Piotra): o rozmiarze kafelka decyduje tylko szerokość, reszta skaluje się w proporcji.
+- Instancje kafelków 01–04 (Desktop i Tablet): aspectRatio 1.438 (502:349) zamiast stałej wysokości. Na Phone proporcja wyłączona (stałe 349 px), bo kolumna kafelków ma tam tylko ok. 155 px - do rozwiązania osobno.
+- Komponent tile graphic: warianty 274 × 349 px (Piotr przyciął do prawej części; 274 zamiast 268, żeby nie uciąć pyska dzika). SVG przycięte viewBox="228 0 274 349", warstwy SVG 100% × 100%.
+- Instancja grafiki w kafelku `sopXkqx8f`: absolute, prawy dolny róg, szerokość 54.6% kafelka, aspectRatio 0.785 - zmniejsza się razem z kafelkiem bez zniekształceń.
