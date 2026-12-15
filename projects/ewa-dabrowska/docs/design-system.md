@@ -24,23 +24,23 @@
 
 Kontener nawigacji: 1168px (16px marginesu na 1200). Hero: padding `60px 40px 0 40px`.
 Pasek „Explore projects”: wysokość 59px, padding poziomy 100px.
-**Boczny margines sekcji (od 2026-12-10):** Desktop 40 px, Tablet 24 px, Phone 16 px (od 2026-12-10, wszędzie; było 60 / 32 / 20).
+**Boczny margines sekcji:** Desktop 40 px, Tablet 24 px, **Phone 12 px** (Phone od 2026-12-15, wcześniej 16; od 2026-12-10 wszędzie, było 60 / 32 / 20).
 **Kontener `main` nigdy nie ma paddingów** (zasada Piotra, 2026-12-13) - boczne paddingi dostają sekcje w `main`, nie `main`.
 
 **Stała zasada (Piotr, 2026-12-12), oba projekty Framer:** treść każdej podstrony, pasek nawigacji i stopka zaczynają się
-**40 px** od krawędzi na Desktop, **24 px** na Tablet, **16 px** na Phone. Liczy się suma paddingów zagnieżdżonych ramek
+**40 px** od krawędzi na Desktop, **24 px** na Tablet, **12 px** na Phone (od 2026-12-15, wcześniej 16). Liczy się suma paddingów zagnieżdżonych ramek
 (np. sekcja 24 + ramka w środku 0 = 24, a nie 24 + 60). W ED Official:
 - navi-top: kontrolka *Navi-main-padding* na instancji w szablonie = 36 / 20 / 12, bo `navi-row` w komponencie ma własne 4 px;
-- szablon Navi-Footer ma 5 breakpointów: Desktop → 40, Tablet i Tablet landscape → 24, Phone L i Phone S → 16;
+- szablon Navi-Footer ma 5 breakpointów: Desktop → 40, Tablet i Tablet landscape → 24, Phone L i Phone S → 12 (footer-top, footer-bottom, kontrolka paddingNavi na top-bar = 12);
 - kreski też są równo z treścią (od 2026-12-12): pod paskiem nawigacji kontrolka *Line inset* = 39 / 23 / 15 (gap wokół kreski
   + rozpórki 1 px po bokach, bo Framer nie podpina zmiennej pod padding ani piny); kreski w paskach sekcji Home i w Footer Bar
-  mają piny L/R 40 / 24 / 16.
+  mają piny L/R 40 / 24 / 12 (Footer Bar: warianty Phone - text&icon padding 12, bar-line piny 12).
 
 **Maksymalna szerokość treści: 1600 px (zasada tymczasowa, Piotr, 2026-12-12).** Na razie ustawiona **tylko w pasku nawigacji** (ED Official, komponent
 navi-top `kXt1_NbzS`, oba warianty): `navi-row` `n3k_QFjY7` maxWidth **1608 px** (1600 + własne 4 px paddingu z każdej strony), kreska
 `Navi-line` `nfJXqgJk7` maxWidth **1600 px**, a `navi-line-wrap` `ErEdWOD9N` ma rozkład „center”. Logo, hamburger i kreska trzymają tę samą
 lewą i prawą krawędź przy każdej szerokości. Powyżej 1680 px okna całość jest wyśrodkowana, np. przy 2000 px zaczyna się na 200 px.
-Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekcja listy prac 1520, intro, stopka) jeszcze bez zmian.
+Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 12. Reszta strony (sekcja listy prac 1520, intro, stopka) jeszcze bez zmian.
 
 **ED Official - presety i komponenty listy prac (2026-12-12):** nowy preset **Works List Title** `B1A7GIm58` (Instrument Serif 400, 28 px,
 interlinia 110%, Night, h3 - tytuły w widoku List na `/projects`); reszta listy na istniejących presetach Official (Heading 2, Caption, Heading 3).
