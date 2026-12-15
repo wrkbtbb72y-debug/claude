@@ -35,7 +35,7 @@ Breakpointy Desktop `ZjEaaStc1`, Tablet `eVsIWaTfQ`, Phone `oDR5W1m24`; szablon 
 → znaczniki scrolla `y8qrb77MH` (`switch-line-show`, 0-30 px) i `hZT1YmLMo` (`switch-line-hide`) dla kreski pod przełącznikiem.
 - przełącznik `zJWrx6eck`: Grid `w78pDJNZW` / List `klgXCk_om` (Set Variable View), preset Heading 2 `XuT79LtD0`; bar-line `WFixoUnFc`.
 - **works-columns** `c71iNjLDr` (widok Grid): 4 listy CMS z paralaksą 88/92/96/100 - `F3hhrDhwL`, `Akx3aOsV0`, `QWE0OrqFt`, `M_65dwicC`
-  (filtr Show on Works = On i Works column = 1/2/3/4), w każdej instancja work-image-reveal. Phone: siatka 2 kolumny, bez paralaksy, kolumny width 100%.
+  (filtr Show on Works = On i Works column = 1/2/3/4), w każdej instancja work-image-reveal. Phone: siatka 2 kolumny, bez paralaksy, kolumny width 100%. **Od 2026-12-15 na Phone:** kolumny 3-4 ukryte, kolumna 1 pokazuje prace z kolumn 1+3, kolumna 2 z 2+4 (filtr + sortowanie po Works column: kol. 1 malejąco, kol. 2 rosnąco) - szczegóły w decisions.md.
   **Tablet (2026-12-12): 3 kolumny** - kolumna 4 `M_65dwicC` ukryta, repliki kolumn 1-3 (`eVsIWaTfQ<id>`) filtrują po polu **Works column (tablet)** `qpj73toNT`.
 - **works-list** `uUEzf1run` (widok List, `<ul>`): wiersz `r4inptKm3` z kurtyną hover, tytułem (Works List Title), miejscem · rokiem, kategorią i zdjęciami.
 - **Bez linków do stron prac** (w Official nie ma jeszcze `/prace/:slug`), więc bez kursora „pointer”.
