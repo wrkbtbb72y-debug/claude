@@ -309,3 +309,10 @@ pozycja dostaje `[x]`.
       20 px #656766, odstęp 8), pod etykietą 12, H4 + Body 3 (odstęp 6), między grupami 28 + linia 1 px #1A1A1A 12 %.
       2026-12-15: mapa w wariancie E („kronika mapa 1” `12223:25509` w ramce `12223:25508`) przesunięta o 40 px w górę
       (y −109 → −149), żeby biały kafelek wyszukiwarki Google Maps nie był widoczny (prośba użytkownika).
+
+- [ ] 2026-12-15 - **Kontakt: przycisk kopiowania adresu e-mail** (prośba użytkownika, wzór ze screena, ramka w stylu Kroniki).
+      Nowy zestaw komponentów **„Przycisk Kopiuj (ikona)”** `12229:3870` (Stan=Domyślny / Hover): 36×36, białe tło, ramka
+      1 px #1A1A1A 80 %, narożniki 0, hover tło #1A1A1A 6 %, ikona lucide/copy 18 px #1A1A1A. Kopia: strona „Buttons”,
+      tabela „Nowe przyciski” - nowa sekcja „Strona: Kontakt” + wiersz „Przycisk Kopiuj (ikona)”. Na aktualnej makiecie
+      Kontakt `12223:26236` instancja obok linku e-mail (ramka „E-mail + kopiuj” `12229:3871`, odstęp 12, wyśrodkowane).
+      Oryginał: przenieść zestaw do tabeli „Nowe przyciski” na „Buttons”, potem makietę.
