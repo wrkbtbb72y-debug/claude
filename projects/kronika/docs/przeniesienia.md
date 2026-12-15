@@ -301,3 +301,6 @@ pozycja dostaje `[x]`.
       w tle sekcji” `12214:7120`, „Mapa B - mapa na grafice” `12214:7632`, „Mapa C - karta na grafice” `12214:8144`,
       „Mapa D - mapa po lewej” `12214:8657`. Okno mapy = ramka „Okno Google Maps” z grafiką `12210:14984` (miejsce na
       osadzenie), ramka 1 px #1A1A1A 20 %. Grafika liniowa = obraz z „kronika kontakt 3” (tło obrazu #F6F6F6 = tło strony).
+      2026-12-15 dodany wariant wg opisu użytkownika: „Mapa E - trzy kafelki” `12215:9324` (x 3773, y 8000) - 3 białe
+      kafelki po 4 kolumny, 427×318 (Adres, E-mail, okno mapy na całą powierzchnię kafelka), pod sekcją grafika liniowa
+      1440 na całą szerokość, tuż nad stopką (dolny padding sekcji 60).
