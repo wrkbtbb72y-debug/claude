@@ -70,9 +70,7 @@ for x, y in cand:
     if not mask[yi, xi]:
         continue
     dp = depth01(x, y)
-    r = (8 + 10 * dp) * rng.uniform(0.7, 1.45)
-    if rng.random() > np.clip((T[yi, xi] - 0.12) / 0.22, 0, 1):   # polanki zostają jasne
-        continue
+    r = (5 + 6 * dp) * rng.uniform(0.75, 1.35)
     if ok(x, y, r):
         crowns.append((x, y, r))
         grid.setdefault((int(x // CS), int(y // CS)), []).append((x, y, r))
@@ -110,45 +108,50 @@ def lines(spacing, angle_deg, width):
 inside = ids > 0
 dx = (XXs - cx_a[ids]) / r_a[ids]
 dy = (YYs - cy_a[ids]) / r_a[ids]
-# światło z lewej-góry: jasna czapa korony biała, cień (prawy-dół) gęsto szrafowany
-s = 0.45 * dx + 0.95 * dy + 2.3 * (Tl - 0.30)
-h1 = lines(4.6 * SS, -45, 0.30)
-h2 = lines(4.6 * SS, 45, 0.26)
-h3 = lines(3.4 * SS, -60, 0.32)
-out = np.full((h, w), 242.0, np.float32)
-c1 = inside & (s > -0.1)
-out -= 150 * c1 * h1
-c2 = inside & (s > 0.55)
-out -= 110 * c2 * h2
-c3 = inside & (s > 1.15)
-out -= 45 * c3 + 60 * c3 * h3
-# przerwy między koronami = głęboki cień; na polankach jasno z bladym szrafem
-gap = (~inside) & mk
-dark = np.clip((Tl - 0.05) / 0.4, 0, 1)
-gv = 240 - 40 * lines(6.0 * SS, -45, 0.3) - dark * (150 * np.maximum(h3, h2) + 75)
-out[gap] = gv[gap]
-# drobne „ząbki” liści na oświetlonej czapie
-leaf = Image.new('L', (w, h), 0)
-ld = ImageDraw.Draw(leaf)
-for i, (x, y, r) in enumerate(crowns, start=1):
-    for _ in range(int(rng.integers(1, 4))):
-        a = rng.uniform(np.pi * 1.0, np.pi * 1.9)
-        rr = r * rng.uniform(0.2, 0.6)
-        px = (x - X0 + rr * np.cos(a)) * SS
-        py = (y - Y0 + 0.82 * rr * np.sin(a) + r * 0.15) * SS
-        L = r * rng.uniform(0.18, 0.3) * SS
-        ld.arc([px - L, py - L * 0.7, px + L, py + L * 0.7], 200, 340, fill=255, width=2)
-lf = np.asarray(leaf).astype(np.float32) / 255
-lf *= (ids == ndi.grey_dilation(ids, size=(5, 5)))
-out -= 150 * lf * inside
+# v8: plamy z oryginału zostają (to układ rysunku), ale wygładzone i z brzegiem falującym wokół koron,
+# obrysowane jak liście na zboczu po lewej
+noise = ndi.gaussian_filter(rng.standard_normal((h, w)).astype(np.float32), 3 * SS)
+noise /= noise.std() + 1e-6
+Ds = ndi.gaussian_filter(d, 2.2)[Y0:Y1, X0:X1]
+Ds = np.asarray(Image.fromarray((np.clip(Ds, 0, 1) * 255).astype(np.uint8)).resize((w, h), Image.BICUBIC)).astype(np.float32) / 255
+B = np.zeros((h, w), np.float32)
+for (x, y, r) in crowns:
+    cx, cy, R = (x - X0) * SS, (y - Y0) * SS, r * SS
+    x0, x1 = int(max(cx - R, 0)), int(min(cx + R + 1, w)); y0, y1 = int(max(cy - R, 0)), int(min(cy + R + 1, h))
+    if x1 <= x0 or y1 <= y0:
+        continue
+    yy, xx = np.mgrid[y0:y1, x0:x1]
+    v = 1 - ((xx - cx) ** 2 + ((yy - cy) / 0.82) ** 2) / R ** 2
+    B[y0:y1, x0:x1] = np.maximum(B[y0:y1, x0:x1], v)
+F = Ds + 0.30 * (B - 0.5) + 0.03 * noise
 
-# obrys tylko górnej (oświetlonej) krawędzi korony; dolna ginie w cieniu
-nb = np.zeros_like(ids, bool)
-for sy, sx in [(-1, 0), (-2, 0), (-3, 0), (0, 1), (0, -1), (0, 2), (0, -2), (-1, 1), (-1, -1), (-2, 2), (-2, -2)]:
-    sh = np.roll(np.roll(ids, -sy, 0), -sx, 1)
-    nb |= (ids > 0) & (sh != ids) & (sh < ids)
-nb &= dy < 0.35
-out[nb] = 36
+
+def sstep(x, a, b):
+    t = np.clip((x - a) / (b - a), 0, 1)
+    return t * t * (3 - 2 * t)
+
+
+m1 = F > 0.47            # szara plama (drzewa w półcieniu)
+m2 = F > 0.72            # ciemny tusz
+out = np.full((h, w), 240.0, np.float32)
+out[m1] = 186 - 20 * lines(6.0 * SS, -45, 0.3)[m1] - 30 * np.clip((Ds[m1] - 0.3) / 0.3, 0, 1)
+out[m2] = 96 + 12 * noise[m2]
+out[~m1] -= 16 * lines(6.0 * SS, -45, 0.3)[~m1]
+
+
+def outline(m, wbase, col):
+    e = m & ~ndi.binary_erosion(m)
+    dist = ndi.distance_transform_edt(~e)
+    wid = (wbase + 0.6 * noise.clip(-1.5, 1.5)) * SS
+    k = sstep(wid - dist, -0.7, 0.7)
+    return k, col
+
+
+k1, c1 = outline(m1, 1.5, 58)
+out = out * (1 - k1) + c1 * k1
+k2, c2 = outline(m2, 1.0, 45)
+out = out * (1 - k2) + c2 * k2
+out = ndi.gaussian_filter(out, 0.6 * SS)
 
 # z powrotem do pełnej rozdzielczości
 o = np.asarray(Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).resize((X1 - X0, Y1 - Y0), Image.LANCZOS)).astype(np.float32)
