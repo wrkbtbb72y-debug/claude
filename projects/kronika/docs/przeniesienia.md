@@ -316,3 +316,6 @@ pozycja dostaje `[x]`.
       tabela „Nowe przyciski” - nowa sekcja „Strona: Kontakt” + wiersz „Przycisk Kopiuj (ikona)”. Na aktualnej makiecie
       Kontakt `12223:26236` instancja obok linku e-mail (ramka „E-mail + kopiuj” `12229:3871`, odstęp 12, wyśrodkowane).
       Oryginał: przenieść zestaw do tabeli „Nowe przyciski” na „Buttons”, potem makietę.
+      2026-12-15: obraz „kronika mapa 2” `12235:27009` - zasłonięty kafelek adresu Google Maps („2225 Alpine Blvd”):
+      nowa grupa „kronika mapa 2” `12241:11` = oryginalny obraz + nałożony retusz „Retusz (bez kafelka Google)” (323×150,
+      lewy górny róg, odtworzone ścieżki parku). Przy przenoszeniu kopiować całą grupę.
