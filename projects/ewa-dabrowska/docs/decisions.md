@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-15 · ED Official: przy stopce wysuwa się pasek nawigacji (top-bar) zamiast Footer Bara - 🟡 do sprawdzenia w Preview
+- Prośba Piotra: na stopce nie wysuwa się pasek „FORM FOLLOWS WORDS” (Footer Bar), tylko pasek nawigacji; po wysunięciu, przy scrollu w górę pasek zostaje na miejscu (bez ponownego wysuwania).
+- Szablon Navi-Footer `eXZyJj6ik`: `footer-bar` `DzU_jFctR` bez override'u `withFooterReveal` (zostaje w wariancie Hidden, czyli niewidoczny; jego 68 px na górze stopki zostaje jako miejsce pod nawigację).
+- `top-bar` `k71iw8WZV` (wszystkie breakpointy szablonu): usunięty Appear „Scroll Direction”, zamiast niego **code override `withNaviReveal`** w tym samym pliku `Overrides/FooterReveal.tsx`: chowa się przy scrollu w dół (Y −40 px + opacity 0, 0,4 s, ease 0.44/0/0.56/1 - jak wcześniej), wraca przy scrollu w górę i na samej górze, a gdy do końca strony zostają ≤ 4 px (stopka odsłonięta) wysuwa się i zostaje. Na stopce wymusza wariant **Navi black** `X9aezXAzQ` (ciemny napis na jasnej stopce); poza stopką wariant jak dotąd z efektu scrolla (czarny/biały od sekcji).
+- Dlaczego kod: wbudowany Appear „Scroll Direction” nie da się połączyć z warunkiem „koniec strony”. Ten sam plik override'u już obsługiwał pasek stopki (wpis o `withFooterReveal`), więc to rozszerzenie istniejącego wyjątku od zasady „bez kodu”.
+- Funkcja `withFooterReveal` zostaje w pliku (nieużywana) - powrót: przypiąć ją znów do `footer-bar`, a z `top-bar` zdjąć `withNaviReveal` i przywrócić Appear „Scroll Direction”. Albo historia wersji Framera.
+
 ### 2026-12-15 · ED Official `/projects`: Słoneczny Stwór w intro zmniejszony do 230 px - 🟢
 Wektor `FsIqu9jCc` (w ramce `WheF2hMkF`, Desktop) 247 × 383 → 230 × 356,64 px; ramka `WheF2hMkF` ta sama wielkość (dół zostaje przypięty). Ścieżki przeskalowane współrzędnymi (×230/247), grubość linii bez zmian (2,3 / 2,1 px). Zmiana w głównej wersji (bez brancha) - Tablet i Phone dziedziczą (Phone dalej skala 0,42). Cofnięcie: historia wersji Framera.
 
