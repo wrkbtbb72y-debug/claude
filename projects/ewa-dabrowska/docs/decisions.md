@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-15 · ED Official `/projects`: na telefonie lista projektów bez efektu hover - ✅ do sprawdzenia w Preview
+Prośba Piotra: „na mobile wyłącz efekt hover na liście projektów”. W komponencie **work-image-reveal** `mgqTauKA6` dodany wariant **Static (bez hover)** `lGKF24aRz` - kopia Rest bez gestu Hover (wygląd identyczny jak Rest). Na Phone 4 instancje w kolumnach Grid (`oDR5W1m24cgODXPdx0`, `…L4o0WtZ42`, `…IlN1Oz2E0`, `…fc9vCf4cs`) przełączone na ten wariant; Desktop i Tablet dalej Rest z hoverem. Widok List: kurtyna hover `VQeNYxDrF` była już ukryta na Phone. Komponent poza tym bez zmian. Przy nowych instancjach na Phone ustawiać wariant Static.
+
 ### 2026-12-15 · Pełzacze v6 - szczegółowiej i ciemniej - 🟡
 Uwaga Piotra do v5: „bardziej szczegółowo i dokładnie, nie jaśniej - obrazki we Framerze też są ciemne”. W `pelz_restyle.py` (v5 zostaje jako `pelz_restyle_v5.py` w scratchpadzie) cały rysunek zostaje bez wycinania faktury, kreska ciemna (czerń ~40, jak tusz), do wyniku AI domieszane delikatne kreski z oryginału (min z 70 % oryginału), prawie bez rozmycia (0,35); szraf '\' co ~6 px i płaska szarość cieni dokładane tylko w jasnych przerwach zacienionych kształtów. Plik: `content/mapy/testy/location-pelz-v6-map-hatch.webp`. Framer bez zmian.
 
