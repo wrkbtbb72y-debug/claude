@@ -12,7 +12,13 @@ from scipy import ndimage as ndi
 
 src, alpha_src, dst, prev = sys.argv[1:5]
 W, H = 3720, 1944
+from PIL import ImageFilter
 g = np.asarray(Image.open(src).convert('L').resize((W, H), Image.LANCZOS)).astype(np.float32)
+# delikatne kreski z oryginału (AI część z nich gubi) - jak przy wersji piórkiem
+if len(sys.argv) > 5:
+    bic = Image.open(sys.argv[5]).convert('L').resize((W, H), Image.LANCZOS).filter(ImageFilter.UnsharpMask(3, 120, 2))
+    bic = np.asarray(bic).astype(np.float32)
+    g = np.minimum(g, 255 - (255 - bic) * 0.7)
 g[1680:1735, 0:28] = 255                      # znak na lewej krawędzi
 d = np.clip((250 - g) / 250, 0, 1)            # tusz 0..1
 
@@ -41,29 +47,30 @@ first = ndi.median_filter(first, 61)
 first = ndi.gaussian_filter1d(first, 25)
 ground = YY > first[None, :] + 10
 
-# 1) gęstość -> ile oryginalnej faktury zostaje (w gęstych miejscach mało, zastępuje ją szraf)
-#    szraf tylko wewnątrz zakreskowanych kształtów (bez aureoli wokół krzewów)
 shape = ndi.binary_closing(d > 0.22, structure=np.ones((7, 7)))
 shape = ndi.binary_opening(shape, structure=np.ones((3, 3)))
 shape = ndi.binary_fill_holes(shape) & (ndi.gaussian_filter(d, 2.5) > 0.10)
 shp = ndi.gaussian_filter(shape.astype(np.float32), 1.2)
 t3 = ndi.gaussian_filter(d, 3.5)
-k = np.clip((t3 - 0.12) / 0.30, 0, 1) * shp
-out = 247 - 118 * strong * (1 - 0.35 * k) - 80 * thin * (1 - 0.8 * k)
+k = np.clip((t3 - 0.10) / 0.30, 0, 1) * shp
 
-# 2) szraf tonalny '\' (ok. 6,5 px), osobne kreski jak w Herd/Kłos
-h1 = lines(6.5, -45, 0.32)
-out -= 60 * k * h1
-# najciemniejsze cienie: płaska jasna szarość (jak plamy cienia w Słonecznym)
-k2 = np.clip((ndi.gaussian_filter(d, 5) - 0.38) / 0.2, 0, 1) * shp
-out -= 28 * k2
+# 1) cały rysunek zostaje - ciemna, szara kreska (czerń ~40), bez wycinania faktury
+out = 246 - 206 * np.power(d, 0.9)
+
+# 2) szraf '\' ok. 6 px dokładany w zacienionych kształtach - tylko w jasnych przerwach
+h1 = lines(6.0, -45, 0.34)
+gap = np.clip((out - 120) / 100, 0, 1)
+out -= 62 * k * h1 * gap
+# najgłębsze cienie: płaska szarość
+k2 = np.clip((ndi.gaussian_filter(d, 5) - 0.35) / 0.2, 0, 1) * shp
+out -= 22 * k2 * gap
 
 # 3) blady szraf terenu wszędzie poniżej horyzontu (jak pola w Kłosie)
 out -= 10 * ground * lines(6.5, -45, 0.3)
 # niebo: lekko szare jak papier pozostałych map
 out = np.where(ground, out, np.minimum(out, 246))
 
-out = ndi.gaussian_filter(np.clip(out, 60, 250), 0.6)
+out = ndi.gaussian_filter(np.clip(out, 30, 250), 0.35)
 
 A0 = np.asarray(Image.open(alpha_src).convert('RGBA'))[..., 3].astype(np.float32)
 prof = A0[:, 800:1600].mean(1)

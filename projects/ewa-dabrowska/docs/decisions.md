@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-15 · Pełzacze v6 - szczegółowiej i ciemniej - 🟡
+Uwaga Piotra do v5: „bardziej szczegółowo i dokładnie, nie jaśniej - obrazki we Framerze też są ciemne”. W `pelz_restyle.py` (v5 zostaje jako `pelz_restyle_v5.py` w scratchpadzie) cały rysunek zostaje bez wycinania faktury, kreska ciemna (czerń ~40, jak tusz), do wyniku AI domieszane delikatne kreski z oryginału (min z 70 % oryginału), prawie bez rozmycia (0,35); szraf '\' co ~6 px i płaska szarość cieni dokładane tylko w jasnych przerwach zacienionych kształtów. Plik: `content/mapy/testy/location-pelz-v6-map-hatch.webp`. Framer bez zmian.
+
 ### 2026-12-15 · /prace Locations: Pełzacze - nowy rysunek przerobiony na kreskowanie pozostałych map - 🟡
 Piotr przysłał drugi rysunek Pełzaczy (`content/mapy/zrodla/pelz-rysunek-2-oryginal.jpg`, 2000 × 1195) z prośbą o dopasowanie stylu kreskowania; wybrał: jak Herd / Słoneczny / Kłos, na razie tylko podgląd. Kadr przycięty do 1,914 (wiersze 128-1173, bez bladej sygnatury i znaku z lewej), powiększony Real-ESRGAN x4plus do 3720 × 1944, potem `pelz_restyle.py`: szare linie (obrysy ~130, faktura ~170), w zakreskowanych kształtach zamiast gęstej faktury ukośny szraf '\' co ~6,5 px, najciemniejsze cienie płaska jasna szarość, blady szraf terenu, papier i zanik krawędzi jak w v3 (prawa krawędź tylko ostatnie 380 px). Plik: `content/mapy/testy/location-pelz-v5-map-hatch.webp`. **Framer bez zmian** - czeka na decyzję (obecnie we Framerze rysunek piórkiem v4).
 
