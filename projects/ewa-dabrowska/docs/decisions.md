@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-15 · ED Official `/projects`: pinezki znikają szybciej - ✅ do sprawdzenia w Preview
+Prośba Piotra („niech pinezki znikają szybciej”). Map frame `R9mXNEqJ8`: w każdym wariancie pinezki ukryte (opacity 0) mają transition tween **0,25 → 0,1 s** (ease bez zmian). Pojawianie się bez zmian (0,5 s, w wariantach 2-4 opóźnienie 0,2 s). Zasada: czas znikania pinezki = transition pinezki w wariancie, do którego mapa przechodzi.
+
 ### 2026-12-15 · ED Official `/projects`: kreska pod przełącznikiem nie znika w widoku List + Phone: jedno kwadratowe zdjęcie po prawej w liście - ✅ do sprawdzenia w Preview
 Prośby Piotra: „bar-line nie ma znikać podczas scrolla, gdy lista projektów jest w widoku list” i „na mobile w widoku list tylko jeden obrazek dla każdego projektu, każdy kwadratowy”.
 - Kreska: oryginał `bar-line` `WFixoUnFc` (efekt Scroll Variant, znika po 30 px) widoczny tylko gdy View ≠ list. Obok nowa instancja **`bar-line (list, static)`** `om5ycbTjT` (ten sam komponent, wariant Visible, bez efektu scrolla) widoczna tylko gdy View = list. Na Phone oryginał miał nadpisane `visible: true` - ustawione to samo wiązanie z View. Powód: Framer nie pozwala uzależnić samego efektu scrolla od zmiennej, więc dwie instancje przełączane widocznością (bez kodu).
