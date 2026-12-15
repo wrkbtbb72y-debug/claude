@@ -19,6 +19,7 @@ Prośby Piotra: „bar-line nie ma znikać podczas scrolla, gdy lista projektów
   - Korekta Piotra: wysokość zdjęcia **Desktop 132 px (198 × 132), Tablet i Phone 80 px (120 × 80)**. Padding górny i dolny wiersza listy **16 px** na D/T/P (było 20). Phone: wiersz `16 132 16 0`, minHeight 112, zdjęcie top 16.
   - Korekta Piotra 2: **Tablet też 132 px (198 × 132)**; Phone zostaje 120 × 80.
 - CMS Works, pole Location (prośba Piotra, zrzut z listy: „tutaj samo Warsaw i rok”): Rekonstrukcja drzewa „Wola Culture Centre, Warsaw” → „Warsaw”, Homo empathicus „Galeria Promocyjna, Warsaw” → „Warsaw”. Nazwy miejsc zapisane tu na wypadek, gdyby były potrzebne np. na stronie pracy. Do siebie „ASP, Warsaw” → „Warsaw” (Piotr: „tu też”). Nowy gatunek „Chłopków, Podlasie” → „Chłopków, Poland” (Piotr). Billboard „Orońsko Sculpture Centre” → „Orońsko, Poland” (Piotr).
+- **Zasada zapisu lokalizacji (Piotr, 2026-12-15): „miejscowość, KOD”** - po każdej lokalizacji przecinek i dwuliterowy kod kraju wielkimi literami (PL, DE, FR, SK, HU, AM), oprócz „Private Collection”. Kod wzięty z pola CMS Country (Slovakia → SK, ARM → AM wg ISO). Zmienione 19 prac, np. Warsaw, PL · Rouen, FR · Oravská Polhora, SK · Gyux Tandzaver, AM · Zawoja, PL.
 Preview niesprawdzony (przeglądarka w aplikacji Claude nie jest zalogowana do Framera). Cofnięcie: historia wersji Framera.
 
 ### 2026-12-15 · ED Official: boczny padding na Phone 16 → 12 px - ✅ do sprawdzenia w Preview
