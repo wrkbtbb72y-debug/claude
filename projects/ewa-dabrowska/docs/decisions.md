@@ -2778,3 +2778,6 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Decyzja: nowa zmienna szablonu **Back to top link** (`FBzsbSnLS`, typ link), przycisk `axbVNZODY` (wszystkie breakpointy szablonu) bierze z niej link, z płynnym przewijaniem. Wartości na stronach: Home `/`, Projects `/projects#projects-intro` (górna sekcja Intro).
 - Każda nowa strona na tym szablonie musi mieć ustawioną tę zmienną (Strona → ustawienia szablonu → Back to top link).
 - Bez kodu. Do sprawdzenia w Preview przez Piotra (przeglądarka Claude nie była zalogowana do Framera).
+
+## 2026-12-15 - ED Official `/projects`, intro (Desktop): grubości linii jak na Tablet
+- Decyzja (prośba Piotra): Desktop ma te same grubości co Tablet - Słoneczny Stwór 1.8 px, Stado 1.66 px i 2.1 px. Zmienione wartości główne (Desktop), Tablet dziedziczy te same. Phone bez zmian (jego dotychczasowe grubości przypięte jako override).
