@@ -33,11 +33,11 @@ Breakpointy Desktop `ZjEaaStc1`, Tablet `eVsIWaTfQ`, Phone `oDR5W1m24`; szablon 
   Od 2026-12-15 (kafelki 100vh) lista Scroll variant jest przesunięta o jeden: tile1→V2, tile2→V3, tile3→V4 (Intro→Start, Locations→V1, tile4→V4 ×2 bez zmian). Cel aktywuje się, gdy jego góra minie górę ekranu; ramki mają 100vh, więc obrazek N zmienia się, gdy kafelek N wjeżdża od dołu ekranu.
 → **scroll-markers** `OiIJwYL_Y` (2026-12-13, absolutny w `main`, góra/dół 0, szer. 1 px, ukryty) - grupa znaczników scrolla dla kreski `bar-line` `WFixoUnFc` pod przełącznikiem widoku: `switch-line-show` `y8qrb77MH` (0-30 px, kreska widoczna) i `switch-line-hide` `hZT1YmLMo` (od 30 px do końca, kreska znika). Nie usuwać - to cele efektu zmiany wariantu.
 → znaczniki scrolla `y8qrb77MH` (`switch-line-show`, 0-30 px) i `hZT1YmLMo` (`switch-line-hide`) dla kreski pod przełącznikiem.
-- przełącznik `zJWrx6eck`: Grid `w78pDJNZW` / List `klgXCk_om` (Set Variable View), preset Heading 2 `XuT79LtD0`; bar-line `WFixoUnFc`.
+- przełącznik `zJWrx6eck`: Grid `w78pDJNZW` / List `klgXCk_om` (Set Variable View), preset Heading 2 `XuT79LtD0`; bar-line `WFixoUnFc` (widoczna gdy View ≠ list, znika przy scrollu) + **bar-line (list, static)** `om5ycbTjT` (od 2026-12-15, widoczna gdy View = list, zawsze Visible).
 - **works-columns** `c71iNjLDr` (widok Grid): 4 listy CMS z paralaksą 88/92/96/100 - `F3hhrDhwL`, `Akx3aOsV0`, `QWE0OrqFt`, `M_65dwicC`
   (filtr Show on Works = On i Works column = 1/2/3/4), w każdej instancja work-image-reveal. Phone: siatka 2 kolumny, bez paralaksy, kolumny width 100%. **Od 2026-12-15 na Phone:** kolumny 3-4 ukryte, kolumna 1 pokazuje prace z kolumn 1+3, kolumna 2 z 2+4 (filtr + sortowanie po Works column: kol. 1 malejąco, kol. 2 rosnąco) - szczegóły w decisions.md.
   **Tablet (2026-12-12): 3 kolumny** - kolumna 4 `M_65dwicC` ukryta, repliki kolumn 1-3 (`eVsIWaTfQ<id>`) filtrują po polu **Works column (tablet)** `qpj73toNT`.
-- **works-list** `uUEzf1run` (widok List, `<ul>`): wiersz `r4inptKm3` z kurtyną hover, tytułem (Works List Title), miejscem · rokiem, kategorią i zdjęciami.
+- **works-list** `uUEzf1run` (widok List, `<ul>`): wiersz `r4inptKm3` z kurtyną hover, tytułem (Works List Title), miejscem · rokiem, kategorią i zdjęciami. Phone (od 2026-12-15): tylko okładka `OU2Gwmczb` 76 × 76, kafelki galerii `lcKPX0T4x` / `WJRS6rDUQ` ukryte.
 - **Bez linków do stron prac** (w Official nie ma jeszcze `/prace/:slug`), więc bez kursora „pointer”.
 
 - **Kafelki Locations (2026-12-13)** - luzem na canvasie strony, poza breakpointami (jeszcze nie na stronie): 4 instancje komponentu **Locations tile** `U5tFslXt5`: Herd `HzIxPxGhj` (wariant No border), Słoneczny Stwór `ujoc3CVyY`, Kłos `aQ0xjeyzh`, Pełzacze `qh3HM8b4D`.
