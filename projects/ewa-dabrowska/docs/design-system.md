@@ -65,6 +65,8 @@ Inne przyciski (Back to top, Grid / List, Explore projects) są nadal na Heading
 Stan 12.12: Intro Statement nieużywany; font bez presetu (Instrument Sans, dawniej ABC Diatype) w practice-num-01..04 (Home), Footer Bar „Reach out”, 
 work-image-reveal Title (Intro Subtext label od 12.12 na presecie Button). Przy zmianie presetów popraw na tablicy i opisy, i próbki (nie zmieniają się same).
 
+**Caption big Underline** `fl31KKH4U` (ED Official, 2026-12-15): kopia Caption big (Instrument Sans 15 / 15 / 14 px, 140 %, -0,02 em, Text Black) + podkreślenie offset 3 px, grubość 0,05 em. Użycie: adres (link do mapy) w Locations tile. Na tablicy Fonty jeszcze bez wiersza.
+
 ## Kolory
 
 **ED Official - kolory tekstu (stała zasada Piotra, 2026-12-12):** każdy czarny tekst ma token **Text Black** (`2f9d9b90-2398-41eb-84b8-65541b7b1da3`, rgb(27,27,27)),

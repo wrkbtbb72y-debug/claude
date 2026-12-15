@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-15 · ED Official: adres w kafelkach Locations podkreślony - ✅
+Prośba Piotra („adres w kafelkach podkreślony”). Komponent **Locations tile** `U5tFslXt5`, „place text” `g_6SbkYc0` (link do mapy) dostał nowy preset **Caption big Underline** `fl31KKH4U` = kopia „Caption big” `LGS6bhelZ` + podkreślenie (offset 3 px, grubość 0,05 em, kolor tekstu). Caption big bez zmian (używany w 10 miejscach). Preset w tym samym folderze Assets co Caption big. Wariant „No border” dziedziczy. W komponencie leży też luźna stara ramka `top` `jgDwHdJ6C` (poza wariantami) - do skasowania ręcznie, jeśli niepotrzebna.
+
 ### 2026-12-15 · ED Official `/projects`: nowa mapa Pełzaczy od Piotra (v9) - ✅ do sprawdzenia w Preview
 Piotr przysłał „4 pelzacze.png” (3230 × 1930, przezroczyste pasy u góry i dołu) do podmiany. Webp q85 (3,3 MB) w repo: `content/mapy/location-pelz-v9-map.webp`, we Framerze `N5jfgai5MWqt8FXJn1c9Nb8XzI.webp`. Warstwa „4 Pełzacze” `J0UKK4bEs`, wszystkie 5 wariantów: fill podmieniony, wymiary jak pozostałe mapy 3230 px - **width 162,9 %, centerAnchorX 81,45 %** (było 186 % / 93 %), height 150 % bez zmian (translateY 20 px potem cofnięty do 0). Pinezka `Z3e7CfwP6` (wszystkie warianty): ten sam punkt rysunku, przeliczony dopasowaniem obrazów (SIFT): nowy = stary × 0,868 + 161 px w pionie → **centerAnchorX 26,04 % (bez zmian), centerAnchorY 51,9 → 53,76 %**. Poprzedni fill: `b9IQrDsFZuOcjLcmSMdsp3DzXY` (v7c).
 
