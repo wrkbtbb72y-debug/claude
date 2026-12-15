@@ -335,3 +335,12 @@ pozycja dostaje `[x]`.
       Table Thin (#656766), tytuł H3/H4, zajawka Body 3, „Czytaj więcej” (instancja, nadpisany kolor #173EA3 +
       podkreślenie). Zdjęcia = obrazy z „1. Główna 2.0” (lupa = pierwsza aktualność z oryginału `7373:101071`).
       Treść aktualności 2-8 wymyślona (przykładowa). Oryginał: strona „3. O Nas/Aktualności”.
+
+- [ ] 2026-12-15 - **Aktualności: wybrany wariant B na 4 breakpointy** (wybór użytkownika). Kopia: strona „Aktualności”,
+      rząd y 3800 (odstęp 48): DL `12257:12748` (x 0), DS `12258:10440` (x 1488), Tablet `12258:11271` (x 2560), Mobile
+      `12258:12027` (x 3418). Nawigacja, hero i stopka z makiet Kontakt danego breakpointu (grafika hero usunięta).
+      Nazwy sekcji z kreską zmienione (prośba „dopracować nazwy sekcji z kreską”): „Najnowsza aktualność” → „Polecamy”,
+      „Wcześniejsze aktualności” → „Wszystkie aktualności” (w wariancie B z rzędu wariantów zostały stare nazwy).
+      Sekcja 140/140/120/100, odstęp między grupami 100/100/80/60. Wyróżniona: DL 650×366 i DS 466×262 obok tekstu,
+      Tablet 778×438 i Mobile 358×201 nad tekstem. Karty: 3 / 3 / 2 / 1 w rzędzie (DL 427, DS 304, T 381, M 358; zdjęcie
+      16:9), Pagination: DL/DS „Desktop Large i Small”, T/M „Tablet i Mobile”. Mobile: lead hero na szerokość (Fill).
