@@ -2609,6 +2609,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Potem (prośba użytkownika): jego 2 ramki „checkbox section” (`11651:20720` duży nagłówek H3, `11651:20726` mały - Table
   Bold) w jednym rzędzie **„Checkbox - warianty nagłówka”** `11745:2` z podpisami „Duży nagłówek” / „Mały nagłówek”, nad
   „Checkbox - stany”.
+  Potem (prośba użytkownika): wszystko przeniesione do **„Przypadki użycia”** `11261:14662` we wzorniku i pogrupowane po
+  typie - pod nagłówkiem sekcji instancje „Section subheading” (Desktop Large) **„Pole tekstowe”** (nad dotychczasową
+  „Siatką przypadków” `11606:2087`), **„Select”** (siatka „Siatka przypadków / Select”: przypadki „Sortowanie”, „Lista
+  rozwijana (Wybierz jednostkę)”) i **„Checkbox”** („Siatka przypadków / Checkbox”: „Warianty nagłówka” `11745:2`, „Stany”
+  `11744:1481`). Nowe przypadki z kreską u góry jak dotychczasowe; siatki z dolnym paddingiem 80, nagłówek sekcji padding
+  dolny 8 → 40. Pusta ramka „Zalążki pól…” `11654:2` usunięta.
 
 ## Do zrobienia
 
