@@ -321,3 +321,16 @@ pozycja dostaje `[x]`.
       lewy górny róg, odtworzone ścieżki parku). Przy przenoszeniu kopiować całą grupę.
 
 - 2026-12-15, Kontakt (`12223:26236`): nad długim budynkiem na grafice liniowej (`12235:27016`) dodana pinezka z ikoną lucide/landmark i etykietą „Ministerstwo Cyfryzacji” (ramka `12243:979`, pozycja absolutna w `12223:26402`). Pinezka #173EA3, ikona biała 20 px, etykieta biała z cieniem, Body 3 #1A1A1A.
+
+- [ ] 2026-12-15 - **Nowa strona Aktualności - 4 warianty, tylko Desktop Large** (prośba użytkownika; do wyboru, potem
+      dopracować wybrany na 4 breakpointy i przenieść). Kopia: strona „Aktualności” `12173:2`, rząd y 0, odstęp 200:
+      „Wariant A - Lista z miniaturami” `12254:967` (x 0, jak si2pem.gov.pl/blog: zdjęcie 4 kolumny + tekst, linie,
+      „Pokaż więcej”), „B - Wyróżniona i siatka” `12255:1521` (x 1640: najnowsza 650×366 jak sekcja na Głównej + siatka
+      3 białych kart + Pagination), „C - Wyszukiwarka i filtry” `12255:2212` (x 3280: Pasek wyszukiwarki + 2× Sortowanie
+      jako filtry „Wszystkie kategorie” / „Od najnowszych”, licznik, białe karty poziome, Pagination), „D - Oś czasu”
+      `12255:2915` (x 4920: grupy miesięcy, data 2 kolumny / tekst 7 / miniatura 3).
+      Wspólne: Podwójna nawigacja, ciemne hero jak Kontakt (bez grafiki; okruszki „KRONIK@ / Aktualności”, H1, lead),
+      sekcja 140/60/140/60, Section heading, Footer desktop, siatka 12 kolumn. Karta: kategoria Uppercase S + data
+      Table Thin (#656766), tytuł H3/H4, zajawka Body 3, „Czytaj więcej” (instancja, nadpisany kolor #173EA3 +
+      podkreślenie). Zdjęcia = obrazy z „1. Główna 2.0” (lupa = pierwsza aktualność z oryginału `7373:101071`).
+      Treść aktualności 2-8 wymyślona (przykładowa). Oryginał: strona „3. O Nas/Aktualności”.
