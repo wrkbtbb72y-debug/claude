@@ -2722,3 +2722,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Komponent tile graphic: warianty 274 × 349 px (Piotr przyciął do prawej części; 274 zamiast 268, żeby nie uciąć pyska dzika). SVG przycięte viewBox="228 0 274 349", warstwy SVG 100% × 100%.
 - Instancja grafiki w kafelku `sopXkqx8f`: absolute, prawy dolny róg, szerokość 54.6% kafelka, aspectRatio 0.785 - zmniejsza się razem z kafelkiem bez zniekształceń.
 - (2026-12-15, cd.) Piotr: górny rząd kafelka („01 / 04” i materiał) nie dopasowywał się do szerokości. Ramka „top” `MOBOElp5g` w komponencie Locations tile miała stałe 446 px - teraz 100% (w obu wariantach), rząd space-between rozciąga się na całą szerokość kafelka.
+- (2026-12-15, cd.) Piotr: pinezki - opóźnienie 2–4 z 0.4 na 0.2 s, spadanie wszystkich z 0.6/0.7 na 0.5 s, wysokość spadania mniejsza: pozycja uniesiona centerAnchorY 51.9% (ok. 25 px nad miejscem, wcześniej 49.9% ≈ 40 px).
