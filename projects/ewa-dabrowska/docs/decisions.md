@@ -8,6 +8,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-15 · ED Official `/projects`: na telefonie lista projektów bez efektu hover - ✅ do sprawdzenia w Preview
 Prośba Piotra: „na mobile wyłącz efekt hover na liście projektów”. W komponencie **work-image-reveal** `mgqTauKA6` dodany wariant **Static (bez hover)** `lGKF24aRz` - kopia Rest bez gestu Hover (wygląd identyczny jak Rest). Na Phone 4 instancje w kolumnach Grid (`oDR5W1m24cgODXPdx0`, `…L4o0WtZ42`, `…IlN1Oz2E0`, `…fc9vCf4cs`) przełączone na ten wariant; Desktop i Tablet dalej Rest z hoverem. Widok List: kurtyna hover `VQeNYxDrF` była już ukryta na Phone. Komponent poza tym bez zmian. Przy nowych instancjach na Phone ustawiać wariant Static.
 
+### 2026-12-15 · Pełzacze v7c - jaśniejsze drzewa za wzgórzem - 🟡
+Prośba Piotra: „ciemne drzewa za tym wzgórzem trochę jaśniej”. `pelz_lighten.py` (siła 0,32) rozjaśnia gęste ciemne kępy na zboczu nad zalesionym wzgórzem i na lewo od niego; cienkie kreski i obrysy zostają ciemne, wzgórze bez zmian. Nadpisuje `content/mapy/testy/location-pelz-v7-map-hatch.webp`. Framer bez zmian.
+
 ### 2026-12-15 · Pełzacze v7b - las w kresce reszty rysunku - 🟡
 Uwaga Piotra do v7 (korony z kratką): „za bardzo odróżnia się stylem od reszty obrazka”. Próby z osobnymi koronami (kratka, szare korony z obrysem) wyglądały jak bruk/łuski. Nowa wersja `pelz_forest.py`: układ jasnych i ciemnych miejsc z oryginału, wygładzony (bez kwadratów z JPG), brzegi plam falują wokół drobnych koron, plamy obrysowane ciemną falistą kreską i wypełnione szarością/tuszem - jak liście na zboczu po lewej. Nadpisuje plik `content/mapy/testy/location-pelz-v7-map-hatch.webp`. Framer bez zmian.
 
