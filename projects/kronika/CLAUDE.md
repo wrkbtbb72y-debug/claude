@@ -2593,6 +2593,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   `11734:20`), **B** - budynek instytucji ze znaczkiem w rogu (`11734:35`, `11734:50`). Podgląd 2×, w e-mailu 125 × 120.
   **Użytkownik wybrał wariant A** - wstawiony do szablonów 10 i 11 (ramki `11733:31`, `11733:157`, 125 × 120), tablica
   propozycji usunięta.
+  Kolory (prośba użytkownika): znaczek ✓ zielony jak ikona w „8. Instytucja odblokowana” (`1275:5918`: wypełnienie
+  #75B16E przy kryciu 42 %, linia #9CC698) - w znaczku pełne #C5DEC2 (żeby nie prześwitywał dokument), obwódki #9CC698,
+  ptaszek #75B16E. Czerwień dobrana do tej zieleni: **#C9696F** (wypełnienie 42 %, w znaczku pełne #E8C0C3) i linia
+  **#E09A9E** - znaczek ✕ w szablonie 11 oraz kłódka w „7. Instytucja zablokowana” (`1275:5930` i druga wersja
+  `2247:15612`), wcześniej szara.
 
 ## Do zrobienia
 
