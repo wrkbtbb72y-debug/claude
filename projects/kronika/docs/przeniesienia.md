@@ -354,3 +354,5 @@ pozycja dostaje `[x]`.
       + 60 do kart (rzędy kart co 60); paginacja zastąpiona przyciskiem „Zobacz więcej” na środku (instancja „Przycisk
       CTA 46 px”, Styl=Secondary, odstęp 40 nad przyciskiem). W oryginale nie ma przycisku „Zobacz/Pokaż więcej” - jest
       tylko link „Zobacz wszystkie”, więc użyty istniejący przycisk drugorzędny (jak „Anuluj” w rejestracji).
+      2026-12-15: nad „Zobacz więcej” taka sama kreska (prośba użytkownika): karty → 60 → kreska → 40 → przycisk
+      (ramka „Zobacz więcej” `12262:7412`: obrys górny 1 px, padding górny 40; „Siatka kart” padding dolny 20).
