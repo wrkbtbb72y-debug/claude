@@ -2591,7 +2591,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   pod szablonami (x 13546, y −11836), w stylu ilustracji z szablonu 9 (szara linia #A3A4A3 1,5, wypełnienia #D2D2D2 /
   białe, znaczek w kółku w prawym dolnym rogu): **A** - dokument wniosku z budynkiem i znaczkiem ✓ / ✕ (`11734:8`,
   `11734:20`), **B** - budynek instytucji ze znaczkiem w rogu (`11734:35`, `11734:50`). Podgląd 2×, w e-mailu 125 × 120.
-  Czeka na wybór użytkownika; potem podmienić ilustrację w szablonach 10 i 11 (ramki `11733:31`, `11733:157`).
+  **Użytkownik wybrał wariant A** - wstawiony do szablonów 10 i 11 (ramki `11733:31`, `11733:157`, 125 × 120), tablica
+  propozycji usunięta.
 
 ## Do zrobienia
 
