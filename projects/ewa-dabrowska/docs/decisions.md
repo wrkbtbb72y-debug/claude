@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-15 · ED Official `/projects`: animacja opadania pinezek - ✅ (do sprawdzenia w Preview)
+Prośba Piotra: każda pinezka ma opadać osobno, bez dokładania wielu elementów; pierwsza w momencie, gdy pierwszy kafelek jest już trochę widoczny, pozostałe z lekkim opóźnieniem po pokazaniu się mapy. Rozwiązanie wyłącznie stanami wariantów (zero nowych warstw):
+- w każdym wariancie pinezka aktywnej mapy ma opacity 1 / translateY 0, pozostałe opacity 0 / **translateY -40 px** (podniesione);
+- wszystkie 4 pinezki mają własny transition: **spring 0,6 s, bounce 0,35, delay 0,6 s** (mapa przenika się springiem 0,8 s z delay 0,2 s, więc pinezka spada chwilę po pokazaniu się obrazka);
+- nowy wariant **Start** `Y_vX7uHDl` (kopia Variant 1 = mapa Herd, ale pinezka Herd podniesiona/ukryta) jest domyślnym wariantem instancji `sfWs_OIYt` na Desktop, Tablet i Phone. Scroll Variant bez zmian: gdy cel tile1 (padding górny 600) minie górę ekranu, mapa przechodzi Start → Variant 1 i pinezka Herd opada - wtedy kafelek Herd jest już częściowo widoczny.
+Strojenie: wysokość opadania = translateY pinezek (-40 px), tempo/opóźnienie = transition pinezek.
+
 ### 2026-12-15 · ED Official `/projects`: pinezki przypięte procentowo (nie w px) - ✅
 Piotr zauważył, że na realnym podglądzie pinezka Herd nie stoi tam, gdzie powinna (górna polana w kształcie łzy pod drogą). Przyczyna: pinezka miała stałą pozycję w px (left 386), a warstwa mapy skaluje się procentowo z szerokością ekranu, więc na innych szerokościach pinezka „odjeżdżała” od rysunku. Poprawka we wszystkich 4 pinezkach (`mKOdqZRCM`, `LaV5DKJaj`, `rLVHG2MJR`, `Z3e7CfwP6`) i ich replikach: ramka pinezki ma **height 0, width 25, centerAnchorX 29,73 %, centerAnchorY 55,06 %** warstwy (= czubek pinezki w punkcie rysunku 386,5 × 427 px przy warstwie 1300 × 775,5), a SVG w środku jest przypięte **bottom 0, centerAnchorX 50 %** - czubek zawsze trafia w ten sam punkt rysunku, niezależnie od rozmiaru mapy. Sprawdzone na Desktop i Tablet. Przesunięcie pinezki = zmień tylko centerAnchorX / centerAnchorY (w %).
 
