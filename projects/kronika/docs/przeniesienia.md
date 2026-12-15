@@ -356,3 +356,11 @@ pozycja dostaje `[x]`.
       tylko link „Zobacz wszystkie”, więc użyty istniejący przycisk drugorzędny (jak „Anuluj” w rejestracji).
       2026-12-15: nad „Zobacz więcej” taka sama kreska (prośba użytkownika): karty → 60 → kreska → 40 → przycisk
       (ramka „Zobacz więcej” `12262:7412`: obrys górny 1 px, padding górny 40; „Siatka kart” padding dolny 20).
+
+- [ ] 2026-12-15 - **Aktualności - wersja końcowa na 4 breakpointy** (prośby użytkownika z rozmowy; poprzednie wersje zostają
+      wyżej jako historia). Kopia: strona „Aktualności”, rząd y 8000: DL `12264:7383` (x 0), DS `12265:7968` (x 1488),
+      Tablet `12265:8657` (x 2560), Mobile `12265:9319` (x 3418). Układ: hero → jedna sekcja „Najnowsze aktualności”
+      (Section heading) → wyróżniona (DL/DS zdjęcie obok tekstu, T/M nad tekstem) → odstęp + kreska 1 px #1A1A1A 20 % +
+      odstęp (DL/DS 60, T 48, M 40; ten sam odstęp między rzędami kart) → karty bez tła i paddingów (tekst 20 pod
+      zdjęciem, M 16; 3/3/2/1 w rzędzie) → 40 → „Zobacz więcej” (Przycisk CTA 46 px, Secondary; Mobile Fill) → 40 →
+      kreska → 40 → Pagination (DL/DS „Desktop Large i Small”, T/M „Tablet i Mobile”, „z 2”).
