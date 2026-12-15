@@ -344,3 +344,6 @@ pozycja dostaje `[x]`.
       Sekcja 140/140/120/100, odstęp między grupami 100/100/80/60. Wyróżniona: DL 650×366 i DS 466×262 obok tekstu,
       Tablet 778×438 i Mobile 358×201 nad tekstem. Karty: 3 / 3 / 2 / 1 w rzędzie (DL 427, DS 304, T 381, M 358; zdjęcie
       16:9), Pagination: DL/DS „Desktop Large i Small”, T/M „Tablet i Mobile”. Mobile: lead hero na szerokość (Fill).
+      2026-12-15: nowa wersja DL z jedną sekcją z kreską „Najnowsze aktualności” (prośba użytkownika):
+      „Aktualności - Desktop Large - jedna sekcja” `12259:6244` (x 4008, y 3800) - wyróżniona jako szeroki biały kafelek
+      (zdjęcie 650×366 + tekst, padding 40) na górze siatki, pod nim karty po 3. Poprzednia wersja DL `12257:12748` bez zmian.
