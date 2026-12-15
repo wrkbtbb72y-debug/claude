@@ -17,6 +17,11 @@
 - [ ] Rozważyć pasek stopki (footer-bar-fixed) jak na `/prace`.
 - [ ] Opis (Description, rich text): brak stylu dla H1/H2 w tekście - dodać, gdy opisy będą miały nagłówki.
 
+## ED Official: pasek nawigacji przy stopce (2026-12-15)
+
+- [ ] Sprawdzić w Preview (Home i /projects, Desktop / Tablet / Phone): na stopce wysuwa się top-bar (ciemny), Footer Bar się nie pokazuje, przy scrollu w górę pasek zostaje; czy przełączenie wariantu biały/czarny nie odpala ponownie animacji wejścia (load-in) - szczegóły w decisions.md.
+- [ ] Po akceptacji: skasować nieużywaną funkcję `withFooterReveal` i ewentualnie sam komponent Footer Bar ze stopki.
+
 ## ED Official: strona Projects (2026-12-12)
 
 - [x] Lista prac z robocze (Grid / List, CMS Works) w miejsce „next section” (2026-12-12).
