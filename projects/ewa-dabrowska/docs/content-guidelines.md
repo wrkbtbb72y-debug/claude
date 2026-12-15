@@ -56,3 +56,6 @@ Na stronie projektu — pod galerią lub w metadanych pracy. Brak autora → pyt
 
 Nie wymyślamy dat, materiałów, wymiarów, miejsc, nagród, wystaw. Brak danych → `TODO`
 w `content/` i pytanie do Piotra/artystki.
+
+## Lokalizacja pracy (pole CMS Location, 2026-12-15)
+Zapis „miejscowość, KOD” - dwuliterowy kod kraju ISO wielkimi literami (PL, DE, FR, SK, HU, AM). Wyjątek: „Private Collection” bez kodu. Bez nazw instytucji (np. samo „Warsaw, PL”, nie „ASP, Warsaw”).
