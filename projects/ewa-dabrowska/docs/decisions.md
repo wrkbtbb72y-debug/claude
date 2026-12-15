@@ -11,6 +11,7 @@ Prośby Piotra: „bar-line nie ma znikać podczas scrolla, gdy lista projektów
 - Phone, wiersz listy `r4inptKm3`: ukryte kafelki galerii `lcKPX0T4x` i `WJRS6rDUQ` - zostaje sama okładka (thumb `OU2Gwmczb`, 76 × 76 px, kwadrat). Desktop/Tablet bez zmian.
 - Phone, układ wiersza (kolejna prośba Piotra: „tekst po lewej w jednej kolumnie, pod sobą, obrazki po prawej”): wiersz pionowy z paddingiem `20 88 20 0`, gap 8 - tytuł, miejsce · rok i kategoria pod sobą po lewej; ramka zdjęć `rARqY8Wli` absolutna 76 × 76 px, top 20, right 0 (przy prawej krawędzi, na wysokości tytułu). Przy więcej niż jednym zdjęciu trzeba poszerzyć tę ramkę i prawy padding wiersza.
 - Phone, bez kategorii (prośba Piotra „na mobile bez kategorii w widoku list”): ukryta ramka `side` `cq4sXRKa4` (kategoria + ukryte status/strzałka). Wiersz dostał minHeight 116 px (20 + zdjęcie 76 + 20), żeby zdjęcie nie dotykało linii następnego wiersza.
+- Phone, bez kropki i roku (prośba Piotra): ukryte separator `fLwEHBEw7` i Year `hUJD5oSux` - pod tytułem zostaje samo miejsce.
 Preview niesprawdzony (przeglądarka w aplikacji Claude nie jest zalogowana do Framera). Cofnięcie: historia wersji Framera.
 
 ### 2026-12-15 · ED Official: boczny padding na Phone 16 → 12 px - ✅ do sprawdzenia w Preview
