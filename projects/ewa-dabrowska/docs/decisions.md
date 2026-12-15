@@ -13,6 +13,7 @@ Prośby Piotra: „bar-line nie ma znikać podczas scrolla, gdy lista projektów
 - Phone, bez kategorii (prośba Piotra „na mobile bez kategorii w widoku list”): ukryta ramka `side` `cq4sXRKa4` (kategoria + ukryte status/strzałka). Wiersz dostał minHeight 116 px (20 + zdjęcie 76 + 20), żeby zdjęcie nie dotykało linii następnego wiersza.
 - Phone, bez kropki i roku (prośba Piotra): ukryte separator `fLwEHBEw7` i Year `hUJD5oSux` - pod tytułem zostaje samo miejsce.
 - **Wszystkie breakpointy: jedno zdjęcie 3:2** (prośba Piotra: „na każdym breakpoincie w widoku list jedno zdjęcie o tej samej wysokości, proporcja 3:2”). Kafelki galerii `lcKPX0T4x` / `WJRS6rDUQ` ukryte na D/T/P, zostaje okładka `OU2Gwmczb`: Desktop 180 × 120, Tablet i Phone 114 × 76 (wysokości bez zmian względem poprzednich miniatur). Ramka `rARqY8Wli` szer. auto (D/T), na Phone 114 px; prawy padding wiersza na Phone 126 px. Jeśli „ta sama wysokość” ma znaczyć jedną wysokość na wszystkich breakpointach - do zmiany.
+  - Korekta Piotra: wysokość zdjęcia **Desktop 132 px (198 × 132), Tablet i Phone 80 px (120 × 80)**. Padding górny i dolny wiersza listy **16 px** na D/T/P (było 20). Phone: wiersz `16 132 16 0`, minHeight 112, zdjęcie top 16.
 Preview niesprawdzony (przeglądarka w aplikacji Claude nie jest zalogowana do Framera). Cofnięcie: historia wersji Framera.
 
 ### 2026-12-15 · ED Official: boczny padding na Phone 16 → 12 px - ✅ do sprawdzenia w Preview
