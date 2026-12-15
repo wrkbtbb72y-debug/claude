@@ -2724,3 +2724,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - (2026-12-15, cd.) Piotr: górny rząd kafelka („01 / 04” i materiał) nie dopasowywał się do szerokości. Ramka „top” `MOBOElp5g` w komponencie Locations tile miała stałe 446 px - teraz 100% (w obu wariantach), rząd space-between rozciąga się na całą szerokość kafelka.
 - (2026-12-15, cd.) Piotr: pinezki - opóźnienie 2–4 z 0.4 na 0.2 s, spadanie wszystkich z 0.6/0.7 na 0.5 s, wysokość spadania mniejsza: pozycja uniesiona centerAnchorY 51.9% (ok. 25 px nad miejscem, wcześniej 49.9% ≈ 40 px).
 - (2026-12-15, cd.) Pinezka na mapie Pełzacze lądowała w innym miejscu, bo warstwa „4 Pełzacze" ma teraz szerokość 186% (Piotr), a nie 162.9%. Pinezka `Z3e7CfwP6` dostała centerAnchorX 26.04% (= 29.73% × 162.9/186) we wszystkich wariantach - na ekranie ląduje w tym samym miejscu co pozostałe. Przy zmianie szerokości warstwy trzeba przeliczyć ten procent.
+
+## 2026-12-15 - Sekcja rusza, gdy ostatni kafelek zniknie
+
+- Piotr: zamiast zatrzymania ostatniego kafelka na środku sekcja Locations ma ruszyć dopiero, gdy ostatni kafelek zniknie za górną krawędzią ekranu.
+- Usunięte ramki `fxEDoUXzu` (sticky 100vh) i `c9ZHhaq5e` (300 px zatrzymania). Kafelek Pełzacze wrócił do tile 4 (szerokość 76% / Tablet 100%), pod nim spacer `Z9WQGTWHJ` 100vh. Mapa jest sticky do końca kolumny, więc puszcza dokładnie wtedy, gdy dolna krawędź kafelka minie górę ekranu.
+- `tiles` i `text` z powrotem overflow clip (sticky kafelka już niepotrzebny).
