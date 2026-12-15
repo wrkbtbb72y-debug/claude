@@ -8,6 +8,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-15 · ED Official `/projects`: na telefonie lista projektów bez efektu hover - ✅ do sprawdzenia w Preview
 Prośba Piotra: „na mobile wyłącz efekt hover na liście projektów”. W komponencie **work-image-reveal** `mgqTauKA6` dodany wariant **Static (bez hover)** `lGKF24aRz` - kopia Rest bez gestu Hover (wygląd identyczny jak Rest). Na Phone 4 instancje w kolumnach Grid (`oDR5W1m24cgODXPdx0`, `…L4o0WtZ42`, `…IlN1Oz2E0`, `…fc9vCf4cs`) przełączone na ten wariant; Desktop i Tablet dalej Rest z hoverem. Widok List: kurtyna hover `VQeNYxDrF` była już ukryta na Phone. Komponent poza tym bez zmian. Przy nowych instancjach na Phone ustawiać wariant Static.
 
+### 2026-12-15 · Pełzacze v7c we Framerze (ED robocze i ED Official) - 🟢
+Piotr: „jest dobrze, podmień we Framerze”. Plik `location-pelz-v7-map-hatch.webp` (3720 × 1944) wgrany jako `b9IQrDsFZuOcjLcmSMdsp3DzXY.webp`. **ED robocze:** warstwa `MEAXbgXa5` we wszystkich 8 wariantach (poprzednio `DMKJhpPHdaeHE1VTV4JJ4Luo41c` - rysunek piórkiem v4); wymiary 186 % / 93 % bez zmian. **ED Official:** warstwa `J0UKK4bEs` w map frame `R9mXNEqJ8`, 4 warianty (poprzednio `2NppDRUUpYUp9fcIvXkC38bQbB4` - „4 pelza” 3230 × 1930); wymiary wróciły z 162,9 % / 81,45 % na **186 % / 93 %**, bo nowy plik jest szerszy (prostokąt warstwy x = 0, 1484 × 775,5 przy ramce 798 px). Alt: „Hand-drawn ink illustration of the Pełzacze site in Zawoja: mountain ridge, wooded hill, meadow with a road and shrubs”. Bez publikacji; cofnięcie w historii wersji Framera.
+
 ### 2026-12-15 · Pełzacze v7c - jaśniejsze drzewa za wzgórzem - 🟡
 Prośba Piotra: „ciemne drzewa za tym wzgórzem trochę jaśniej”. `pelz_lighten.py` (siła 0,32) rozjaśnia gęste ciemne kępy na zboczu nad zalesionym wzgórzem i na lewo od niego; cienkie kreski i obrysy zostają ciemne, wzgórze bez zmian. Nadpisuje `content/mapy/testy/location-pelz-v7-map-hatch.webp`. Framer bez zmian.
 
