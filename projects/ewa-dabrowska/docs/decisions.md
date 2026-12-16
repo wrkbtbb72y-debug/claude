@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: stopka na Desktop - PL / EN równo z dołem zdjęcia, mail na środku zdjęcia - ✅
+- Prośba Piotra: na Desktop przełącznik języków ma stać przy dolnej krawędzi zdjęcia (w lewej kolumnie), a stack „Get in touch” + mail ma być wyśrodkowany pionowo względem zdjęcia po prawej.
+- Zmiana (szablon Navi-Footer, tylko Desktop): wiersz i kolumna wideo mają wysokość zdjęcia (auto), lewa kolumna 100 % tej wysokości, PL / EN na jej dole, mail wyśrodkowany (padding górny 32 px w info-center równoważy przełącznik). Tablet, Tablet landscape i telefony bez zmian. Szczegóły i ID: framer-map.md.
+- Próba z przełącznikiem `absolute` odrzucona: repliki breakpointów renderowały go jako absolute mimo nadpisania na relative.
+
 ### 2026-12-16 · ED Official: paski Safari na iPhonie w kolorze tła strony (stopka bez własnego tła) - 🟡 do sprawdzenia na iPhonie
 - Prośba Piotra: na iPhonie (Safari) paski nad i pod stroną były szare, w kolorze stopki, zamiast w kolorze tła strony.
 - Przyczyna: Safari 26 (iOS 26) nie czyta już `theme-color`. Kolor pasków bierze z tła elementu `fixed`/`sticky` dotykającego krawędzi ekranu (liczy się tylko tło samego elementu, nie dzieci), a dopiero potem z tła `body` (= tło breakpointu strony: /projects Paper, Home Ink). Stopka szablonu Navi-Footer `Ov5Codofq` jest sticky, 100vh, przyklejona pod treścią - zajmuje cały ekran, więc Safari brało jej szare tło (Line) na górę i dół, mimo że jej nie widać.
