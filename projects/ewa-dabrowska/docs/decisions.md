@@ -2981,6 +2981,6 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Tempo zmiany map (Phone 0,8 s, reszta 1,2 s) - jeszcze nieustalone.
 
 ## 2026-12-16 - Figma: ryciny map Locations do porównania
-- Na prośbę Piotra w Figmie „E.D. Web”, strona `logo`, ramka `855:454` („Ryciny map Locations - porównanie (PNG, 1:1)”) leży 5 rycin map jako PNG w oryginalnych wymiarach, z podpisami: Herd, Słoneczny Stwór, Kłos (3230 × 1930), Pełzacze z Framera (3230 × 1930), Pełzacze `mapa-4-pelzacze` (3720 × 1944).
-- `herd3` (2745 × 1623, stara wersja Herd) usunięty z ramki i z plików projektu (Piotr, 2026-12-16) - strona używa `mapa-1-herd` 3230 × 1930.
+- Na prośbę Piotra w Figmie „E.D. Web”, strona `logo`, ramka `855:454` („Ryciny map Locations - porównanie (PNG, 1:1)”) leżą 4 ryciny map jako PNG w oryginalnych wymiarach (wszystkie 3230 × 1930, te same co na stronie), z podpisami: Herd, Słoneczny Stwór, Kłos, Pełzacze (`mapa-4-pelzacze-v9`).
+- `herd3` (2745 × 1623, stara wersja Herd) i Pełzacze 3720 × 1944 (`mapa-4-pelzacze.webp`) usunięte z ramki i z plików projektu (Piotr, 2026-12-16) - strona używa `mapa-1-herd` 3230 × 1930.
 - Sprawdzone: we Framerze (ED Official, komponent map frame) Herd, Słoneczny Stwór i Kłos to piksel w piksel te same pliki co w `/mnt/project-files/locations-mapa/`. Pełzacze we Framerze to inny plik: `mapa-4-pelzacze-v9.webp`, 3230 × 1930 - ten sam rozmiar co pozostałe. `mapa-4-pelzacze.webp` i `pelzacze-mapa-framer.webp` (3720 × 1944) mają identyczne piksele.
