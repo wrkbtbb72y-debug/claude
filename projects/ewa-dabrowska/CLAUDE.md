@@ -18,7 +18,7 @@ są względem tego folderu** (np. `docs/brief.md` = `projects/ewa-dabrowska/docs
   - **Przenoszenie z robocze do Official (zasada Piotra, 2026-12-12):** każdy przeniesiony preset tekstu („font”) trafia tymczasowo do folderu
     **fonty robocze** w Assets → Text Styles (`cMbWcaX_C`), a przeniesione komponenty do folderu w Assets → Components (np. „Projects”).
 - **Figma „E.D. Web”** (makiety, logo, grafiki): https://www.figma.com/design/vsT7YlvsonKK7PozxBOnsw/E.D.-Web (file key `vsT7YlvsonKK7PozxBOnsw`).
-  Strony m.in.: `stopka` (605:2), **`footer`** (818:2, 2026-12-16: odwzorowanie obecnej stopki + warianty mobile), `logo`, `grafiki`, `Aktualna strona`.
+  Strony m.in.: `stopka` (605:2), **`footer`** (818:2, 2026-12-16: odwzorowanie obecnej stopki + warianty mobile), **`About`** (822:2, 2026-12-16: 3 warianty podstrony About, opis w `docs/about-inspiracje.md`), `logo`, `grafiki`, `Aktualna strona`.
 - **Produkcja:** jeszcze nieopublikowana — domena: _TODO_
 - **Materiały od artystki (Google Drive):** portfolio PDF, zdjęcia Ewy, zdjęcia prac —
   https://drive.google.com/drive/folders/1ODdjKarffSbNv4YrUwelKkm0PLBD317T
