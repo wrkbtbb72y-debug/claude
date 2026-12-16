@@ -7,7 +7,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ### 2026-12-16 · ED Official: stopka na Desktop - PL / EN równo z dołem zdjęcia, mail na środku zdjęcia - ✅
 - Prośba Piotra: na Desktop przełącznik języków ma stać przy dolnej krawędzi zdjęcia (w lewej kolumnie), a stack „Get in touch” + mail ma być wyśrodkowany pionowo względem zdjęcia po prawej.
-- Zmiana (szablon Navi-Footer, tylko Desktop): wiersz i kolumna wideo mają wysokość zdjęcia (auto), lewa kolumna 100 % tej wysokości, PL / EN na jej dole, mail wyśrodkowany (padding górny 32 px w info-center równoważy przełącznik). Tablet, Tablet landscape i telefony bez zmian. Szczegóły i ID: framer-map.md.
+- Zmiana (szablon Navi-Footer, tylko Desktop): wiersz i kolumna wideo mają wysokość zdjęcia (auto), lewa kolumna 100 % tej wysokości, PL / EN na jej dole, mail wyśrodkowany (padding górny 32 px w info-center równoważy przełącznik). Tablet i telefony bez zmian. Tablet landscape (druga prośba Piotra): tylko mail wyśrodkowany względem zdjęcia, PL / EN zostaje na dole stopki. Szczegóły i ID: framer-map.md.
 - Próba z przełącznikiem `absolute` odrzucona: repliki breakpointów renderowały go jako absolute mimo nadpisania na relative.
 
 ### 2026-12-16 · ED Official: paski Safari na iPhonie w kolorze tła strony (stopka bez własnego tła) - 🟡 do sprawdzenia na iPhonie
