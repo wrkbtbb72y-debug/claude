@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · Figma: logo navi - ścieżki uproszczone (mniej punktów) - 🟡 do akceptacji
+- Prośba Piotra: ścieżki SVG logo „Ewa Dąbrowska” (Figma „E.D. Web”, strona `logo`, ramka `834:426`) z jak najmniejszą liczbą punktów.
+- Wynik: **329 → 89 punktów** (3 wektory: 134 → 35, 123 → 35, 72 → 19). Krzywe dopasowane na nowo (Bézier), końce kresek bez zmian, odchylenie maks. ok. 0,15 jednostki (ok. ¼ grubości kreski 0,65) - na oko nie do odróżnienia. Grubość, zaokrąglone końce i łączenia jak w oryginale.
+- Oryginał zostaje obok jako kopia zapasowa: ramka `839:2` „… - oryginał (kopia zapasowa)”. Porównanie: `/mnt/project-files/logo/logo-navi-uproszczone-porownanie.png`.
+- Pliki SVG logo w Framerze i w `/mnt/project-files/logo/` nie były zmieniane.
+
 ### 2026-12-16 · ED Official: paski Safari - szary przy stopce, Home przerobione na ramki - 🟡 do sprawdzenia na iPhonie
 - Piotr po publikacji: na Projects działa, tylko na stopce paski zostają białe.
 - Szablon Navi-Footer (wszystkie breakpointy): znacznik **footer-zone** `ntWvrGSLT` (absolute, dół, 1 px × 100vh = miejsce stopki, Scroll Section `#footer-zone`) + szare ramki fixed 12 px, kolor Line, z-index 11: góra `rZkZ_n4F_` (Appear na footer-zone, próg 0), dół `u2_vC49jU` (próg 1). Działa na każdej stronie z szablonem.
