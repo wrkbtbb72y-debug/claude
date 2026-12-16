@@ -2974,3 +2974,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Powód: na 1600 px mapa (z wystającymi rycinami) sięgała prawie do dolnej krawędzi ekranu; 1400 px wyglądało dobrze, więc limit = rozmiar mapy przy 1400 px.
 - Phone: limit zdjęty (override), żeby nie zwężał mapy na szerokich telefonach. Tablet i tak nie dochodzi do 740 px. Pinezki są w komponencie przypięte procentowo, więc zostają w tych samych miejscach rysunków.
 - Zmiana limitu: Framer → Projects → Locations → map frame → Max Width.
+
+## 2026-12-16 - ED Official, Locations: pinezka obraca się na wszystkich breakpointach
+- Decyzja (Piotr: „pinezka wszedzie obrot”): w komponencie map frame `R9mXNEqJ8` pinezki w wariantach Desktop/Tablet (Start, V1–V4) dostały tę samą animację co na Phone: obrót wokół osi pionowej (perspektywa 400 px, ukryta -180°, opacity 0, bez przejścia przy chowaniu; pokazana 0°, 0,6 s, opóźnienie 0,2 s). Zniknął stary „spadek” pinezki z góry.
+- Położenie mapy i nagłówka zostaje jak jest (Piotr): nagłówek i mapa przy lewej krawędzi; na Phone układ pionowy jak dotąd.
+- Tempo zmiany map (Phone 0,8 s, reszta 1,2 s) - jeszcze nieustalone.
