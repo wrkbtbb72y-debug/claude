@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: paski Safari - komponent nie działał, Projects przerobione na zwykłe ramki - 🟡 do sprawdzenia na iPhonie
+- Piotr po publikacji (iPhone, /projects): paski cały czas szare. Wersja z komponentem Safari edge była opublikowana (sprawdzone w HTML strony).
+- Przyczyna: Framer opakowuje każdą instancję komponentu w ramkę `…-container`. To ona jest `position: fixed`, ale nie ma tła - kolor ma dopiero jej dziecko. Safari czyta tylko tło samego elementu fixed, więc komponent pomijało i brało kolor skądinąd (najpewniej z szarej stopki sticky).
+- Poprawka na Projects (natywnie): instancje `zo2mDOBIs`, `gY1uMwDcE` usunięte. Zamiast nich zwykłe ramki fixed, 100 % × 12 px, z kolorem na samej ramce: góra Paper `AwzSoxzIP` (z 9) + Locations `KqnWWlAK0` (z 10, rgb 243 241 237); dół Paper `LwuVupJEB` + Locations `Cm5GBOQqA`. Beżowe mają Appear „Scroll Section” na Locations `sB2PiVwIF` (góra próg 0, dół próg 1, replay, schowane = opacity 0, 0,15 s). Safari pomija elementy z opacity < 1, więc liczy się zawsze ta widoczna.
+- Przy stopce na Projects paski zostaną białe (bez szarego) - świadome uproszczenie na próbę.
+- Home ma jeszcze stare instancje komponentu (`D0Drp5MFM`, `sE17Zi2x_`) - nie działają w Safari, ale nic nie psują. Po udanej próbie na Projects przerobić Home tak samo i usunąć komponent `iuDLCYsIJ`.
+- **Zasada:** element, od którego Safari ma brać kolor, musi być zwykłą ramką fixed z wypełnieniem na sobie - nie instancją komponentu.
+
 ### 2026-12-16 · ED Official: logo w pasku nawigacji na Phone 145 px szerokości - ✅
 - Prośba Piotra: logo na telefonie węższe, 145 px, wysokość proporcjonalnie. Komponent navi-top `kXt1_NbzS`: nowa zmienna **Logo scale** `Sc8xjDeeB` (liczba, domyślnie 1) podpięta pod skalę ramki `Nav-logo` `xeSFL77uw` (oba warianty), punkt zaczepienia skali lewo / środek, żeby logo zostało przy lewej krawędzi. W szablonie Navi-Footer instancja `top-bar` na Phone S `WqXfnilYrk71iw8WZV`: Logo scale **0,96** (151 × 27 → ok. 145 × 26 px). Desktop / Tablet: 1, bez zmian. Pasek dalej 68 px.
 - Dlaczego skala, a nie szerokość: Framer nie pozwala podpiąć zmiennej pod szerokość / wysokość ramki („Expected a CSS size”). Skala nie zmienia miejsca zajmowanego w układzie, ale logo stoi samo przy lewej krawędzi, więc nic się nie przesuwa.
