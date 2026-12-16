@@ -18,6 +18,7 @@ Kopia Home (2026-12-06) w osobnym projekcie **Heavy Professionals** (`1pgu05VffC
 
 Breakpointy Desktop `ZjEaaStc1`, Tablet `eVsIWaTfQ`, Phone `oDR5W1m24`; szablon Navi-Footer `eXZyJj6ik`. Zmienna strony **View** `yCNS6gv4T`
 (string, `gallery` / `list`, query param `view`).
+**Stopka szablonu Navi-Footer** `Ov5Codofq` (sticky dół, 100vh, z-index 4) od 2026-12-16 **bez własnego tła** - szare tło Line daje ramka **footer-bg** `GkfSMSAFU` w środku (absolute, z-index 0). Powód: kolor pasków Safari na iPhonie (decisions.md, 2026-12-16). Nie przywracać fill na `Ov5Codofq`.
 **„Back to top” w stopce szablonu Navi-Footer** (przycisk `axbVNZODY`) od 2026-12-15 bierze link ze zmiennej szablonu **Back to top link** `FBzsbSnLS`:
 Home = `/`, Projects = `/projects#projects-intro` (Intro-section `S26bLNKJM`). **Nowa strona na tym szablonie musi dostać własną wartość tej zmiennej** (link do górnej sekcji tej strony), inaczej przycisk nie zadziała. W main `xOk9Itpre`: Intro-section `S26bLNKJM` → **projects list** `Ka5q2LxFK`
 (przeniesiona z ED robocze, sekcja `US1iUm93C` w wersji Desktop Large; maxWidth 1520, padding boczny D 40 / T 24 / P 16; main bez paddingów od 2026-12-13)
