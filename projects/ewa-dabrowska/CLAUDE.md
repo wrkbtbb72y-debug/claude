@@ -34,6 +34,7 @@ są względem tego folderu** (np. `docs/brief.md` = `projects/ewa-dabrowska/docs
 | `docs/content-guidelines.md` | Język PL/EN, ton, alt-teksty, nazewnictwo prac | Przy pisaniu copy |
 | `docs/decisions.md` | Log decyzji (co, dlaczego, kiedy) | Gdy coś wydaje się „dziwne” — może było celowe |
 | `docs/ustalenia/` | Dokument ustaleń z klientką (HTML → PDF, najnowsza wersja = najwyższy numer) | Gdy trzeba wysłać artystce aktualny stan ustaleń |
+| `docs/jak-zrobic-paski-safari.md` | Instrukcja: paski Safari na iPhonie w kolorze sekcji (natywnie) | Przy nowej stronie lub sekcji o innym tle |
 | `docs/backlog.md` | Znane problemy i plan prac z priorytetami | Na start sesji roboczej |
 | `docs/zaliczenie-klika.md` | **Wymagania zaliczenia kursu KLIKA** (21 punktów) ze statusami ✅ / 🟡 / ⬜ / ❓ | Gdy Piotr pyta, co zostało do zaliczenia; przy planowaniu prac; po każdej zmianie we Framerze, która spełnia punkt |
 | `content/works.csv` | Baza prac — źródło prawdy dla przyszłego CMS „Works” | Przy dodawaniu/edycji prac |
@@ -59,7 +60,7 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
 - CMS: kolekcje **Works** (28 prac) i **Exhibitions** (18 wystaw) — ID pól w `docs/framer-map.md`.
   Prace na Home są nadal wpięte ręcznie na canvasie (nie z CMS).
 - **Animacje i efekty scrolla sprawdzaj zawsze w podglądzie (Preview), nie tylko na canvasie** (stała zasada Piotra, 2026-12-15). Screenshoty z canvasu nie pokazują animacji ani efektów scrolla. Sposób: przeglądarka w aplikacji Claude na komputerze Piotra (narzędzia `Claude_Browser`) - otwórz projekt we Framerze, uruchom Preview, przewiń i nagraj/obejrzyj klatki. Wymaga zalogowania Piotra do Framera w tej przeglądarce. Strony nie publikować bez wyraźnego polecenia.
-- **Bez kodowych overridów** (prośba Piotra, 2026-12-05) - efekty robić wbudowanymi narzędziami Framera.
+- **Bez kodu: tylko natywne narzędzia Framera** (prośba Piotra, 2026-12-05; potwierdzone 2026-12-16 - projekt na zaliczenie kursu KLIKA) - bez komponentów kodowych, code overrides i custom code. Jeśli czegoś naprawdę nie da się zrobić natywnie, **najpierw powiedz Piotrowi, zanim zaczniesz**.
 - Skill Framera **`ewa-brand`** trzyma zasady marki dla AI we Framerze — aktualizuj go razem z design-system.md.
 
 ## Kluczowe fakty (skrót — szczegóły w docs/)

@@ -9,6 +9,26 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Prośba Piotra: wstępna propozycja podstrony About w Figmie, kilka wariantów; start od wyśrodkowanego tekstu jak na `/projects`, potem zdjęcie Ewy z sekcji About na Home, potem tekst o niej.
 - Figma „E.D. Web”, nowa strona **About** `822:2`: A klasyczny `823:4`, B esej `824:4`, C podział + fakty `825:4`. Opis i przegląd 12 stron About innych artystów: `docs/about-inspiracje.md`.
 - Teksty robocze z portfolio (bio.md, awards-press.md), EN; nagłówki-hasła na próbę. Autor zdjęcia: TODO. Framer bez zmian. Czeka na wybór Piotra.
+### 2026-12-16 · ED Official: paski Safari zmieniają kolor razem z tłem sekcji (Home, Projects) - 🟡 do sprawdzenia na iPhonie
+- Piotr się zgodził („to zróbmy tak”). Natywnie, bez kodu. Zastępuje rozwiązanie z szablonu z wpisu niżej (instancja `uBd4H7b__` i znaczniki `LDiiiwTcx`, `VKalGbj_d` usunięte).
+- Komponent **Safari edge** `iuDLCYsIJ` (6 px wysokości): warianty Brak `j48yH7474` (przezroczysty), Line `D6LYxcaiZ`, **Night** `dH04BCMxx`, **Paper** `OGIXGtXy6`, **Locations** `JlXwwisLc` (rgb 243 241 237 = beż sekcji Locations rgba(224,219,210,0,4) na białym, bo Safari pomija półprzezroczyste tła).
+- Na każdej stronie (breakpoint Desktop, Tablet/Phone dziedziczą) dwie instancje fixed, 100 % × 6 px, z-index 9, pointer events none, Scroll Variant (Scroll Target, replay): **góra** (threshold 0 = sekcja dochodzi do góry ekranu) i **dół** (threshold 1 = sekcja wchodzi od dołu ekranu). Znacznik końca treści: absolute 1 px na dole main (`#content-end`) → Line (stopka).
+  - Home: góra `D0Drp5MFM`, dół `sE17Zi2x_`; Hero `m7co9cwAL` → Night, Scroll runway `KWZ3Trn6Y` → Paper, About `cMqXr8Vbj` → Night, koniec `do8NAihLk` → Line.
+  - Projects: góra `zo2mDOBIs`, dół `gY1uMwDcE`; Intro `S26bLNKJM` → Paper, Locations `sB2PiVwIF` → Locations, koniec `f55JhkIZo` → Line.
+- Wysokość 6 px: Safari podobno wymaga min. 3-6 px (12 px uznawane za pewne). Jeśli paski nie łapią koloru - podnieść do 12 px w komponencie. Pasek ma kolor sekcji pod nim, więc widać go tylko na zdjęciu przy samej krawędzi.
+- Nowa strona lub nowa sekcja o innym tle: dodać jej cel do Scroll Variant obu instancji (i ewentualnie wariant koloru).
+- Próg: 0 = góra ekranu, 1 = dół (jak „Align to Viewport” w mapie, framer-map). Sprawdzalne tylko na iPhonie po publikacji.
+
+### 2026-12-16 · Zasada: tylko natywne narzędzia Framera, bez kodu (projekt na zaliczenie kursu) - ✅
+- Piotr: w tym projekcie unikamy komponentów kodowych, code overrides i custom code, bo strona idzie na zaliczenie kursu KLIKA, który ma swoje wymagania. Wszystko robimy natywnie we Framerze.
+- Jeśli coś naprawdę nie da się zrobić bez kodu - **najpierw powiedzieć Piotrowi i zapytać, zanim zaczniemy**. (Istniejące wyjątki z wcześniejszych wpisów, np. `withNaviReveal`, zostają do decyzji Piotra.)
+
+### 2026-12-16 · ED Official: ciemny pasek pod stopką na iPhonie - szary pasek Safari, gdy widać stopkę - 🟡 do sprawdzenia na iPhonie
+- Uwaga Piotra po publikacji: na Home, gdy jest na stopce i przesunie ją w górę, między stopką a dolnym paskiem iPhone'a prześwituje ciemne tło strony.
+- Przyczyna: skutek uboczny wpisu niżej (stopka bez tła). Gdy widać stopkę, Safari bierze kolor dolnego paska i obszaru „odbicia” przy przewinięciu za koniec z tła strony (`body`), a na Home to ciemne Night (zmienna szablonu „tło strony”). Wcześniej robiła to szara stopka - ale wtedy szaro było na całej stronie.
+- Zmiana (natywnie, bez kodu): nowy komponent **Safari edge (kolor paska iPhone)** `iuDLCYsIJ`, warianty **Brak** `j48yH7474` (bez tła - Safari go pomija) i **Line (stopka)** `D6LYxcaiZ` (szare tło Line). W szablonie Navi-Footer (wszystkie breakpointy): instancja **safari-edge-bottom** `uBd4H7b__` (fixed, dół, 100 % × 12 px, z-index 9, pointer events none) z Scroll Variant (Scroll Target, threshold 0, replay): znacznik **safari-edge-off** `LDiiiwTcx` (absolute, góra strony, 1 px) → Brak; znacznik **safari-edge-footer** `VKalGbj_d` (absolute, dół strony, wysokość 200vh, czyli jego góra jest ekran przed końcem treści) → Line. Efekt: pasek 12 px jest szary tylko wtedy, gdy stopka zaczyna wychodzić od dołu; leży na szarym dole stopki, więc go nie widać.
+- Ryzyka: moment przełączenia zależy od tego, jak Framer liczy Scroll Target (próg 0 = góra ekranu, jak przy top-barze); przy stopce niższej niż ekran (min 670 px) może przełączyć trochę za wcześnie lub za późno. Sprawdzić na iPhonie po publikacji. Cofnięcie: usunąć `uBd4H7b__`, `LDiiiwTcx`, `VKalGbj_d` i komponent `iuDLCYsIJ`, albo historia wersji Framera.
+- **Paski zmieniające kolor razem z tłem przy scrollu (ocena, nie zrobione):** da się natywnie tym samym sposobem - dodać do komponentu warianty Night i Paper, dać drugi pasek u góry i przełączać oba od sekcji (zmienne szablonu typu sekcja, jak „Navi czarny/biały od sekcji” przy top-barze). Koszt: u góry i u dołu ekranu jest pasek 12 px w pełnym kolorze sekcji, który zasłania zdjęcia przewijane pod nim; Safari czasem zmienia kolor z opóźnieniem. Czeka na decyzję Piotra.
 
 ### 2026-12-16 · Figma: stopka na mobile - odwzorowanie obecnej i 4 warianty - 🟡 propozycja
 - Prośba Piotra: na telefonie i małym tablecie wideo w stopce zajmuje za dużo wysokości i elementy się nie mieszczą. Inspiracja: stopka Carolyn Lee (footer.design, kategoria Photographic).
