@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: przycisk „See the work” odłączony od ED robocze - ✅
+Piotr zgłosił „problem” z przyciskiem w kafelku Locations. Przyczyna: komponent **Tile button (pill)** był w Official tylko podlinkowany z ED robocze (`ek4jHcxpT`), więc Framer nie pozwalał go edytować. Decyzja Piotra: „Unlink & replace all” (kliknął sam, bo narzędzie AI nie umiało odłączyć - przy okazji powstały 2 nieużywane kopie, skasowane). Teraz lokalny komponent **Tile button (pill)** `LYr1HoRY6` w Assets → Components → Projects; oba użycia (Locations tile `rnow3FHeK` i stara ramka `jgDwHdJ6C`) na nim. Zmiany przycisku w robocze nie trafiają już do Official.
+Po odłączeniu zniknęła strzałka (zestaw ikon robocze „Icon Set” nie istnieje w Official) - nowa ikona `be1h2vw7L`: Lucide **Arrow Right** 16 px, grubość 1,5, bez obrotu (→, jak przed odłączeniem); kolor biały, w wariancie Outline token jak napis (`y6um7al0w`), Outline hover biały. Warianty komponentu rozsunięte na canvasie (nachodziły na siebie).
+
 ### 2026-12-15 · ED Official: adres w kafelkach Locations podkreślony - ✅
 Prośba Piotra („adres w kafelkach podkreślony”). Komponent **Locations tile** `U5tFslXt5`, „place text” `g_6SbkYc0` (link do mapy) dostał nowy preset **Caption big Underline** `fl31KKH4U` = kopia „Caption big” `LGS6bhelZ` + podkreślenie (offset 3 px, grubość 0,05 em, kolor tekstu). Caption big bez zmian (używany w 10 miejscach). Preset w tym samym folderze Assets co Caption big. Wariant „No border” dziedziczy. W komponencie leży też luźna stara ramka `top` `jgDwHdJ6C` (poza wariantami) - do skasowania ręcznie, jeśli niepotrzebna.
 
