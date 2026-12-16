@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: logo w pasku nawigacji na Phone 145 px szerokości - ✅
+- Prośba Piotra: logo na telefonie węższe, 145 px, wysokość proporcjonalnie. Komponent navi-top `kXt1_NbzS`: nowa zmienna **Logo scale** `Sc8xjDeeB` (liczba, domyślnie 1) podpięta pod skalę ramki `Nav-logo` `xeSFL77uw` (oba warianty), punkt zaczepienia skali lewo / środek, żeby logo zostało przy lewej krawędzi. W szablonie Navi-Footer instancja `top-bar` na Phone S `WqXfnilYrk71iw8WZV`: Logo scale **0,96** (151 × 27 → ok. 145 × 26 px). Desktop / Tablet: 1, bez zmian. Pasek dalej 68 px.
+- Dlaczego skala, a nie szerokość: Framer nie pozwala podpiąć zmiennej pod szerokość / wysokość ramki („Expected a CSS size”). Skala nie zmienia miejsca zajmowanego w układzie, ale logo stoi samo przy lewej krawędzi, więc nic się nie przesuwa.
+- Bez publikacji; cofnięcie w historii wersji Framera.
+
 ### 2026-12-16 · Figma: strona About - 3 warianty Desktop 1200 - 🟡 propozycja
 - Prośba Piotra: wstępna propozycja podstrony About w Figmie, kilka wariantów; start od wyśrodkowanego tekstu jak na `/projects`, potem zdjęcie Ewy z sekcji About na Home, potem tekst o niej.
 - Figma „E.D. Web”, nowa strona **About** `822:2`: A klasyczny `823:4`, B esej `824:4`, C podział + fakty `825:4`. Opis i przegląd 12 stron About innych artystów: `docs/about-inspiracje.md`.
