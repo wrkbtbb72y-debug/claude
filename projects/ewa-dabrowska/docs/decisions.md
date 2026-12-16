@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · Figma: strona About - 3 warianty Desktop 1200 - 🟡 propozycja
+- Prośba Piotra: wstępna propozycja podstrony About w Figmie, kilka wariantów; start od wyśrodkowanego tekstu jak na `/projects`, potem zdjęcie Ewy z sekcji About na Home, potem tekst o niej.
+- Figma „E.D. Web”, nowa strona **About** `822:2`: A klasyczny `823:4`, B esej `824:4`, C podział + fakty `825:4`. Opis i przegląd 12 stron About innych artystów: `docs/about-inspiracje.md`.
+- Teksty robocze z portfolio (bio.md, awards-press.md), EN; nagłówki-hasła na próbę. Autor zdjęcia: TODO. Framer bez zmian. Czeka na wybór Piotra.
+
 ### 2026-12-16 · Figma: stopka na mobile - odwzorowanie obecnej i 4 warianty - 🟡 propozycja
 - Prośba Piotra: na telefonie i małym tablecie wideo w stopce zajmuje za dużo wysokości i elementy się nie mieszczą. Inspiracja: stopka Carolyn Lee (footer.design, kategoria Photographic).
 - Figma „E.D. Web”, nowa strona **footer** `818:2`: odwzorowanie obecnej stopki z ED Official - Tablet 810 `818:4`, Phone 390 `818:69` (ze screenów, wartości przybliżone) oraz warianty Phone 390:

@@ -257,6 +257,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
       i w komponentach (24 miejsca) oraz w presecie Caption (2026-11-15).
 - [ ] **Strona Publications / Press** (ustalona nazwa; dawniej „Awards”).
 - [ ] **[KLIKA]** **About** — osobna podstrona (ustalone 2026-11-14); „Read more” na Home ma do niej prowadzić.
+      2026-12-16: 3 warianty makiety w Figmie (strona About `822:2`, `docs/about-inspiracje.md`) - czeka na wybór Piotra; potem tekst About z artystką i autor zdjęcia (TODO).
 - [x] Decyzja PL/EN — najpierw EN, PL na końcu z przełącznikiem (2026-11-14).
 - [ ] Ujednolicić `Copyright`: w stopce są dwa warianty („© 2026 Ewa Dąbrowska” i „… All rights reserved.”).
 
