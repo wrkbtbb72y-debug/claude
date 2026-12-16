@@ -2979,3 +2979,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Decyzja (Piotr: „pinezka wszedzie obrot”): w komponencie map frame `R9mXNEqJ8` pinezki w wariantach Desktop/Tablet (Start, V1–V4) dostały tę samą animację co na Phone: obrót wokół osi pionowej (perspektywa 400 px, ukryta -180°, opacity 0, bez przejścia przy chowaniu; pokazana 0°, 0,6 s, opóźnienie 0,2 s). Zniknął stary „spadek” pinezki z góry.
 - Położenie mapy i nagłówka zostaje jak jest (Piotr): nagłówek i mapa przy lewej krawędzi; na Phone układ pionowy jak dotąd.
 - Tempo zmiany map (Phone 0,8 s, reszta 1,2 s) - jeszcze nieustalone.
+
+## 2026-12-16 - Figma: ryciny map Locations do porównania
+- Na prośbę Piotra w Figmie „E.D. Web”, strona `logo`, ramka `855:454` („Ryciny map Locations - porównanie (PNG, 1:1)”) leży 6 rycin map jako PNG w oryginalnych wymiarach, z podpisami: Herd, Słoneczny Stwór, Kłos (3230 × 1930), Pełzacze z Framera (3230 × 1930), Pełzacze `mapa-4-pelzacze` (3720 × 1944), `herd3` (2745 × 1623).
+- Sprawdzone: we Framerze (ED Official, komponent map frame) Herd, Słoneczny Stwór i Kłos to piksel w piksel te same pliki co w `/mnt/project-files/locations-mapa/`. Pełzacze we Framerze to inny plik: `mapa-4-pelzacze-v9.webp`, 3230 × 1930 - ten sam rozmiar co pozostałe. `mapa-4-pelzacze.webp` i `pelzacze-mapa-framer.webp` (3720 × 1944) mają identyczne piksele.
