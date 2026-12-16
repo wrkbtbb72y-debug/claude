@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: paski Safari przy stopce + tylko na telefonie - 🟡 do sprawdzenia na iPhonie
+- Piotr: działa wszędzie poza stopką (przy stopce białe paski). Prośba: ukryć paski na innych breakpointach.
+- Przyczyny: (1) Framer nie wypisuje ID celów scrolla z szablonu (`#footer-zone` nie było w HTML), więc szare ramki się nie pokazywały; (2) białe ramki bazowe stron były zawsze widoczne i leżały nad stopką (widać było białe paski 12 px).
+- Poprawka: ramki bazowe (Projects Paper `AwzSoxzIP`/`LwuVupJEB`, Home Night `yBQcvohvy`/`cnTuqL8sT`) mają Appear na całym `main` strony (Projects `#main` `xOk9Itpre`, Home `#home-main` `s4sW0h3St`; góra próg 0, dół 1, chowanie przesunięciem). Gdy `main` zjeżdża z krawędzi (odsłania się stopka), ramka się chowa i spod spodu wychodzi szara ramka szablonu (`rZkZ_n4F_`/`u2_vC49jU`, zawsze widoczna, z-index 8, bez efektu). Znacznik `ntWvrGSLT` usunięty.
+- Wszystkie ramki Safari widoczne tylko na telefonie (szablon: Phone S; strony: Phone), ukryte na Desktop i tabletach.
+- **Zasada:** cele scrolla dla efektów dawać na stronie, nie w szablonie (szablon używa zmiennych typu sekcja).
+
 ### 2026-12-16 · ED Official: paski Safari - chowanie przesunięciem zamiast przezroczystości - 🟡 do sprawdzenia na iPhonie
 - Piotr po publikacji: wszędzie białe paski (także Home przy ciemnym Hero i przy stopce).
 - Wniosek: Safari bierze kolor z **najwyższego** elementu fixed przy krawędzi. Jeśli on jest przezroczysty (opacity 0), Safari nie schodzi niżej, tylko rezygnuje (biały). Szare ramki stopki (z 11, schowane opacity 0) były na wierzchu na każdej stronie - stąd biel wszędzie. Wcześniej na Projects biały wynikał z tego samego, a nie z białej ramki.
