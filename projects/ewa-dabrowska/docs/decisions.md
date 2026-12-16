@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: paski Safari - szary przy stopce, Home przerobione na ramki - 🟡 do sprawdzenia na iPhonie
+- Piotr po publikacji: na Projects działa, tylko na stopce paski zostają białe.
+- Szablon Navi-Footer (wszystkie breakpointy): znacznik **footer-zone** `ntWvrGSLT` (absolute, dół, 1 px × 100vh = miejsce stopki, Scroll Section `#footer-zone`) + szare ramki fixed 12 px, kolor Line, z-index 11: góra `rZkZ_n4F_` (Appear na footer-zone, próg 0), dół `u2_vC49jU` (próg 1). Działa na każdej stronie z szablonem.
+- Home: ramki Night (zawsze, z 9) góra `yBQcvohvy` / dół `cnTuqL8sT` i Paper (Appear na Scroll runway `KWZ3Trn6Y`, z 10) góra `nhnsMZ7Ol` / dół `i796UaRFY`.
+- Usunięte: instancje komponentu na Home, znaczniki `#content-end` (Home, Projects) i komponent Safari edge `iuDLCYsIJ`.
+- Na canvasie wszystkie paski widać naraz (Appear działa dopiero w podglądzie / na stronie) - to normalne.
+
 ### 2026-12-16 · ED Official: paski Safari - komponent nie działał, Projects przerobione na zwykłe ramki - 🟡 do sprawdzenia na iPhonie
 - Piotr po publikacji (iPhone, /projects): paski cały czas szare. Wersja z komponentem Safari edge była opublikowana (sprawdzone w HTML strony).
 - Przyczyna: Framer opakowuje każdą instancję komponentu w ramkę `…-container`. To ona jest `position: fixed`, ale nie ma tła - kolor ma dopiero jej dziecko. Safari czyta tylko tło samego elementu fixed, więc komponent pomijało i brało kolor skądinąd (najpewniej z szarej stopki sticky).
