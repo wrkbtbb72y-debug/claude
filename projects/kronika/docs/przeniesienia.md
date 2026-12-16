@@ -368,3 +368,4 @@ pozycja dostaje `[x]`.
       na końcu listy zostaje „Zobacz więcej” i kreska pod nim.
       2026-12-16: kreska przeniesiona nad „Zobacz więcej” (prośba użytkownika), 4 breakpointy: karty → odstęp jak pod
       wyróżnioną (60 / 60 / 48 / 40) → kreska → 40 → przycisk; pod przyciskiem bez kreski.
+- 2026-12-16, Kontakt (`12223:26236`): pinezka na mapie w kafelku (`12284:35104`) zmieniona z kształtu kropli na koło 31 px (#1A1A1A, ikona landmark wyśrodkowana), w stylu ikon miejsc w Google Maps.
