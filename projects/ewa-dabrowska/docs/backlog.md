@@ -17,6 +17,10 @@
 - [ ] Rozważyć pasek stopki (footer-bar-fixed) jak na `/prace`.
 - [ ] Opis (Description, rich text): brak stylu dla H1/H2 w tekście - dodać, gdy opisy będą miały nagłówki.
 
+## ED Official: paski Safari na iPhonie (2026-12-16)
+
+- [ ] Po najbliższej publikacji sprawdzić na iPhonie (Safari): /projects - paski białe; Home - czarne; przy odsłoniętej stopce. Jeśli nadal szare - wrócić do decisions.md (wpis 2026-12-16).
+
 ## ED Official: pasek nawigacji przy stopce (2026-12-15)
 
 - [ ] Sprawdzić w Preview (Home i /projects, Desktop / Tablet / Phone): na stopce wysuwa się top-bar (ciemny), Footer Bar się nie pokazuje, przy scrollu w górę pasek zostaje; czy przełączenie wariantu biały/czarny nie odpala ponownie animacji wejścia (load-in) - szczegóły w decisions.md.

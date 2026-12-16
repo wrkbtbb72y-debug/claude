@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: paski Safari na iPhonie w kolorze tła strony (stopka bez własnego tła) - 🟡 do sprawdzenia na iPhonie
+- Prośba Piotra: na iPhonie (Safari) paski nad i pod stroną były szare, w kolorze stopki, zamiast w kolorze tła strony.
+- Przyczyna: Safari 26 (iOS 26) nie czyta już `theme-color`. Kolor pasków bierze z tła elementu `fixed`/`sticky` dotykającego krawędzi ekranu (liczy się tylko tło samego elementu, nie dzieci), a dopiero potem z tła `body` (= tło breakpointu strony: /projects Paper, Home Ink). Stopka szablonu Navi-Footer `Ov5Codofq` jest sticky, 100vh, przyklejona pod treścią - zajmuje cały ekran, więc Safari brało jej szare tło (Line) na górę i dół, mimo że jej nie widać.
+- Zmiana (natywnie, bez kodu): `Ov5Codofq` bez wypełnienia (wszystkie breakpointy szablonu), a szare tło Line daje nowa ramka **footer-bg** `GkfSMSAFU` w stopce (absolute, 100 % × 100 %, z-index 0, pointer events none). Wygląd stopki bez zmian (screenshoty Desktop / Tablet / Phone L).
+- Spodziewany efekt: paski w kolorze tła strony (/projects biały, Home czarny). Elementy sticky z tłem na Home (np. Pinned stage `xp4Beghb6` biały, About bar `ajV8mxNu0`) nadal mogą zmieniać kolor pasków, gdy są na ekranie - to tło aktualnej sekcji, więc zgodne z celem.
+- Sprawdzenie możliwe tylko na prawdziwym iPhonie po publikacji (podgląd we Framerze i Chrome nie pokazują pasków Safari). Cofnięcie: przywrócić fill Line na `Ov5Codofq` i usunąć `GkfSMSAFU`, albo historia wersji Framera.
+- **Zasada na przyszłość:** duże elementy sticky/fixed (np. stopka z odsłanianiem) nie powinny mieć własnego tła innego niż tło strony - tło dawać ramce w środku.
+
 ### 2026-12-16 · ED Official: mapa Locations na środku, kafelki na przemian lewo / prawo - ✅
 Prośba Piotra: ramka komponentu map frame wyśrodkowana względem rycin (nie przy ich lewej krawędzi), mapa na środku sekcji, kafelki na przemian w lewej i prawej kolumnie. Zrobione: ryciny w komponencie `R9mXNEqJ8` wyśrodkowane w poziomie (centerAnchorX 50 % we wszystkich wariantach Start i 1-4 - najpierw tylko w Variant 1, poprawka po uwadze Piotra; dotyczy wszystkich breakpointów - na Phone widać teraz środek rysunku, pinezka bliżej lewej krawędzi, ok. 17 % szerokości), sticky `xvrSBsd1Q` wyrównanie do środka (Desktop, Tablet), kafelki 1 i 3 po lewej, 2 i 4 po prawej (Desktop 38 %, Tablet 53 % szerokości). Technicznie: zamiast przenosić kafelki do „column 1” ukryta pusta kolumna, a „column 2” ma pełną szerokość - ramki tile 1-4 (cele scrolla) bez zmian. Phone bez zmian - do decyzji Piotra. Cofnięcie: historia wersji Framera.
 **Tego samego dnia (Piotr):** kafelki przywrócone do poprzedniego układu (wszystkie w prawej kolumnie, Desktop 76 %, Tablet 80 %, column 1 znów widoczna na D/T); wyśrodkowanie map zostaje. Nagłówek sekcji „Discover the art on site” przy lewej krawędzi (D/T/P).
