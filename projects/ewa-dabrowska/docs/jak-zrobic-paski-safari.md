@@ -8,31 +8,23 @@ Safari nie czyta już ustawienia „theme color”. Kolor paska u góry i u doł
 (position fixed albo sticky, prawie na całą szerokość, pełny kolor - bez przezroczystości). Liczy się tylko tło samego elementu, nie jego dzieci.
 Jak takiego elementu nie ma, bierze tło strony. Wniosek: wystarczy cienki, przyklejony pasek, który zmienia kolor razem z sekcją.
 
-## Ważne (poprawka 2026-12-16)
+## Krok po kroku (sposób, który działa)
 
-**Nie używaj komponentu.** Framer wkłada instancję komponentu w niewidoczną ramkę bez tła i to ona jest „fixed” - Safari jej kolor pomija.
-Działający sposób: dla każdego koloru osobna **zwykła ramka** fixed (12 px, kolor na samej ramce), a dodatkowe kolory pokazuj efektem
-**Appear** z triggerem **Scroll Section** (sekcja), stan schowany = opacity 0, Replay włączony. Safari pomija ramki z opacity mniejszym niż 1.
-Opis z komponentem niżej zostawiony jako historia - nie działa w Safari.
-
-## Krok po kroku (wersja z komponentem - NIE działa w Safari)
-
-1. **Komponent z kolorami.** Zrób ramkę 390 × 6 px i zamień ją w komponent (np. „Safari edge”). Pierwszy wariant: bez wypełnienia
-   (Safari go pomija). Kolejne warianty: po jednym na każdy kolor tła sekcji (Night, Paper, beż Locations, szary stopki). Kolor musi być
-   **pełny**, bez przezroczystości - jeśli sekcja ma tło półprzezroczyste (Locations: 40 %), wpisz kolor, jaki wychodzi na białym tle.
-2. **Dwie instancje na stronie.** Wstaw komponent dwa razy do breakpointu strony (nie do sekcji): Position **Fixed**, szerokość 100 %,
-   wysokość 6 px; jedna przypięta do **góry**, druga do **dołu**. Z-index wysoko (np. 9), Pointer events: None. Tablet i Phone dziedziczą to z Desktopu.
-3. **Sekcje jako cele scrolla.** Na każdej sekcji, przy której kolor ma się zmienić, włącz w prawym panelu **Scroll Section** (cel scrolla, z nazwą / ID).
-   Na końcu treści (dół `main`, tuż nad stopką) dodaj niewidoczny znacznik: ramka 1 × 1 px, Absolute, przypięta do dołu, też jako Scroll Section.
-4. **Przełączanie wariantów scrollem.** Zaznacz instancję i w Effects dodaj **Scroll Variant** z triggerem **Scroll Section / Scroll Target**:
-   lista „sekcja → wariant” (np. Intro → Paper, Locations → beż, znacznik końca → szary). Włącz **Replay**, żeby wracało przy scrollu w górę.
-5. **Próg (Threshold).** Górna instancja: **0** - zmienia kolor, gdy sekcja dojdzie do góry ekranu. Dolna: **1** - gdy sekcja wejdzie od dołu ekranu.
-   Dzięki temu każdy pasek zmienia się dokładnie wtedy, gdy przy jego krawędzi zaczyna się nowa sekcja.
-6. **Sprawdzenie.** Tylko na iPhonie po publikacji (podgląd Framera i Chrome nie pokazują pasków Safari). Jeśli pasek nie łapie koloru,
-   zwiększ wysokość w komponencie do 12 px.
+1. **Kolor bazowy.** Do breakpointu strony (nie do sekcji) wstaw zwykłą ramkę: Position **Fixed**, przypięta do góry, szerokość 100 %,
+   wysokość **12 px**, wypełnienie w kolorze tła strony, Pointer events: None, z-index 9. Drugą taką samą przypnij do dołu.
+   **Nie używaj komponentu** - Framer wkłada go w niewidoczną ramkę bez tła i Safari koloru nie widzi.
+2. **Kolor sekcji.** Dla sekcji o innym tle dodaj kolejną parę ramek (góra i dół) w jej kolorze, z-index wyżej (10). Kolor pełny, bez
+   przezroczystości (dla tła półprzezroczystego wpisz kolor, jaki wychodzi na tle strony).
+3. **Scroll Section.** Na tej sekcji włącz w prawym panelu Scroll Section (cel scrolla).
+4. **Appear.** Na ramkach sekcji dodaj efekt **Appear**, trigger **Scroll Section** = ta sekcja, stan schowany: **opacity 0**, włącz **Replay**.
+   Próg: górna ramka **0** (kolor zmienia się, gdy sekcja dojdzie do góry ekranu), dolna **1** (gdy sekcja wejdzie od dołu).
+   Safari pomija ramki z opacity mniejszym niż 1, więc liczy się zawsze ta widoczna.
+5. **Stopka.** W szablonie jest niewidoczny znacznik „strefa stopki” (ostatnie 100vh strony) i para szarych ramek z Appear na ten znacznik -
+   działa sama na każdej stronie z szablonem.
+6. **Sprawdzenie.** Tylko na iPhonie po publikacji. Na canvasie widać wszystkie paski naraz - to normalne, Appear działa dopiero na stronie.
 
 ## Na co uważać
 
 - Duże elementy sticky / fixed z własnym tłem (np. stopka odsłaniana spod treści) też zmieniają kolor pasków, nawet gdy ich nie widać.
   Takiemu elementowi zdejmij tło, a kolor daj ramce w środku.
-- Nowa sekcja o innym tle = nowy cel na liście w obu instancjach (i ewentualnie nowy wariant koloru).
+- Nowa sekcja o innym tle = nowa para ramek z Appear na tę sekcję.
