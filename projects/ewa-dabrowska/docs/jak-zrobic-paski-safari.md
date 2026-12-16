@@ -8,7 +8,14 @@ Safari nie czyta już ustawienia „theme color”. Kolor paska u góry i u doł
 (position fixed albo sticky, prawie na całą szerokość, pełny kolor - bez przezroczystości). Liczy się tylko tło samego elementu, nie jego dzieci.
 Jak takiego elementu nie ma, bierze tło strony. Wniosek: wystarczy cienki, przyklejony pasek, który zmienia kolor razem z sekcją.
 
-## Krok po kroku
+## Ważne (poprawka 2026-12-16)
+
+**Nie używaj komponentu.** Framer wkłada instancję komponentu w niewidoczną ramkę bez tła i to ona jest „fixed” - Safari jej kolor pomija.
+Działający sposób: dla każdego koloru osobna **zwykła ramka** fixed (12 px, kolor na samej ramce), a dodatkowe kolory pokazuj efektem
+**Appear** z triggerem **Scroll Section** (sekcja), stan schowany = opacity 0, Replay włączony. Safari pomija ramki z opacity mniejszym niż 1.
+Opis z komponentem niżej zostawiony jako historia - nie działa w Safari.
+
+## Krok po kroku (wersja z komponentem - NIE działa w Safari)
 
 1. **Komponent z kolorami.** Zrób ramkę 390 × 6 px i zamień ją w komponent (np. „Safari edge”). Pierwszy wariant: bez wypełnienia
    (Safari go pomija). Kolejne warianty: po jednym na każdy kolor tła sekcji (Night, Paper, beż Locations, szary stopki). Kolor musi być
