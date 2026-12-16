@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: mapa Locations na środku, kafelki na przemian lewo / prawo - ✅
+Prośba Piotra: ramka komponentu map frame wyśrodkowana względem rycin (nie przy ich lewej krawędzi), mapa na środku sekcji, kafelki na przemian w lewej i prawej kolumnie. Zrobione: ryciny w komponencie `R9mXNEqJ8` wyśrodkowane w poziomie (centerAnchorX 50 %, dotyczy wszystkich breakpointów - na Phone widać teraz środek rysunku, pinezka bliżej lewej krawędzi, ok. 17 % szerokości), sticky `xvrSBsd1Q` wyrównanie do środka (Desktop, Tablet), kafelki 1 i 3 po lewej, 2 i 4 po prawej (Desktop 38 %, Tablet 53 % szerokości). Technicznie: zamiast przenosić kafelki do „column 1” ukryta pusta kolumna, a „column 2” ma pełną szerokość - ramki tile 1-4 (cele scrolla) bez zmian. Phone bez zmian - do decyzji Piotra. Cofnięcie: historia wersji Framera.
+
 ### 2026-12-16 · ED Official: Locations tile - warianty Desktop / Tablet / Phone - ✅
 Prośba Piotra: edytować wygląd kafelków w jednym miejscu, osobno na każdym breakpoincie. Komponent **Locations tile** `U5tFslXt5`: wariant Default przemianowany na **Desktop** `DIpVA1LJK`, nowe **Tablet** `ZjpzlqB7o` i **Phone** `fLsQZm3mo`. 4 kafelki w sekcji Locations mają na Desktop / Tablet / Phone odpowiedni wariant, a nadpisania wyglądu (padding, krycie grafiki, odstęp tytuł-adres, wariant przycisku) usunięte z instancji. Instancje trzymają tylko treść (numer, materiał, tytuł, miejsce, linki, wybór grafiki) i rozmiar w kolumnie (szerokość, proporcja).
 Wartości: Desktop i Tablet padding 24, krycie grafiki 0,8, przycisk Outline; odstęp tytuł-adres Desktop 12, Tablet 8. Phone: padding 16, odstęp 8, wysokość 217, przycisk „Bez ramki”. Przed zmianą kafelki różniły się między sobą (Tablet: Herd odstęp 8, reszta 12; Phone: Herd wysokość 217 i odstęp 8, reszta 349 i 12, Pełzacze padding 24) - przyjęte wartości Herd (kafelek 01).
