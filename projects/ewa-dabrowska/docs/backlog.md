@@ -19,7 +19,9 @@
 
 ## ED Official: paski Safari na iPhonie (2026-12-16)
 
-- [ ] Po najbliższej publikacji sprawdzić na iPhonie (Safari): /projects - paski białe; Home - czarne; przy odsłoniętej stopce. Jeśli nadal szare - wrócić do decisions.md (wpis 2026-12-16).
+- [x] ~~Sprawdzić na iPhonie: paski w kolorze tła~~ (Piotr 2026-12-16: działa, ale przy stopce na Home ciemny pasek pod spodem).
+- [ ] Po publikacji sprawdzić na iPhonie: przy stopce (Home i /projects, także przy przewinięciu za koniec) dolny pasek szary, wyżej na stronie bez zmian. Szczegóły: decisions.md 2026-12-16 (Safari edge).
+- [ ] Decyzja Piotra: czy paski mają zmieniać kolor razem z tłem sekcji przy scrollu (natywnie: pasek 12 px u góry i u dołu przełączany od sekcji).
 
 ## ED Official: pasek nawigacji przy stopce (2026-12-15)
 
