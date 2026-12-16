@@ -21,7 +21,8 @@
 
 - [x] ~~Sprawdzić na iPhonie: paski w kolorze tła~~ (Piotr 2026-12-16: działa, ale przy stopce na Home ciemny pasek pod spodem).
 - [ ] Po publikacji sprawdzić na iPhonie: przy stopce (Home i /projects, także przy przewinięciu za koniec) dolny pasek szary, wyżej na stronie bez zmian. Szczegóły: decisions.md 2026-12-16 (Safari edge).
-- [ ] Decyzja Piotra: czy paski mają zmieniać kolor razem z tłem sekcji przy scrollu (natywnie: pasek 12 px u góry i u dołu przełączany od sekcji).
+- [x] ~~Decyzja: paski zmieniają kolor z sekcją~~ (Piotr: tak, 2026-12-16 - zrobione, decisions.md).
+- [ ] Po publikacji sprawdzić na iPhonie: górny i dolny pasek zmieniają kolor z sekcją (Home: ciemny / biały / ciemny / szary przy stopce; Projects: biały / beż / szary). Jeśli nie łapią - pasek 6 → 12 px w komponencie Safari edge.
 
 ## ED Official: pasek nawigacji przy stopce (2026-12-15)
 

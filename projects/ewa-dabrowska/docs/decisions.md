@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: paski Safari zmieniają kolor razem z tłem sekcji (Home, Projects) - 🟡 do sprawdzenia na iPhonie
+- Piotr się zgodził („to zróbmy tak”). Natywnie, bez kodu. Zastępuje rozwiązanie z szablonu z wpisu niżej (instancja `uBd4H7b__` i znaczniki `LDiiiwTcx`, `VKalGbj_d` usunięte).
+- Komponent **Safari edge** `iuDLCYsIJ` (6 px wysokości): warianty Brak `j48yH7474` (przezroczysty), Line `D6LYxcaiZ`, **Night** `dH04BCMxx`, **Paper** `OGIXGtXy6`, **Locations** `JlXwwisLc` (rgb 243 241 237 = beż sekcji Locations rgba(224,219,210,0,4) na białym, bo Safari pomija półprzezroczyste tła).
+- Na każdej stronie (breakpoint Desktop, Tablet/Phone dziedziczą) dwie instancje fixed, 100 % × 6 px, z-index 9, pointer events none, Scroll Variant (Scroll Target, replay): **góra** (threshold 0 = sekcja dochodzi do góry ekranu) i **dół** (threshold 1 = sekcja wchodzi od dołu ekranu). Znacznik końca treści: absolute 1 px na dole main (`#content-end`) → Line (stopka).
+  - Home: góra `D0Drp5MFM`, dół `sE17Zi2x_`; Hero `m7co9cwAL` → Night, Scroll runway `KWZ3Trn6Y` → Paper, About `cMqXr8Vbj` → Night, koniec `do8NAihLk` → Line.
+  - Projects: góra `zo2mDOBIs`, dół `gY1uMwDcE`; Intro `S26bLNKJM` → Paper, Locations `sB2PiVwIF` → Locations, koniec `f55JhkIZo` → Line.
+- Wysokość 6 px: Safari podobno wymaga min. 3-6 px (12 px uznawane za pewne). Jeśli paski nie łapią koloru - podnieść do 12 px w komponencie. Pasek ma kolor sekcji pod nim, więc widać go tylko na zdjęciu przy samej krawędzi.
+- Nowa strona lub nowa sekcja o innym tle: dodać jej cel do Scroll Variant obu instancji (i ewentualnie wariant koloru).
+- Próg: 0 = góra ekranu, 1 = dół (jak „Align to Viewport” w mapie, framer-map). Sprawdzalne tylko na iPhonie po publikacji.
+
 ### 2026-12-16 · Zasada: tylko natywne narzędzia Framera, bez kodu (projekt na zaliczenie kursu) - ✅
 - Piotr: w tym projekcie unikamy komponentów kodowych, code overrides i custom code, bo strona idzie na zaliczenie kursu KLIKA, który ma swoje wymagania. Wszystko robimy natywnie we Framerze.
 - Jeśli coś naprawdę nie da się zrobić bez kodu - **najpierw powiedzieć Piotrowi i zapytać, zanim zaczniemy**. (Istniejące wyjątki z wcześniejszych wpisów, np. `withNaviReveal`, zostają do decyzji Piotra.)
