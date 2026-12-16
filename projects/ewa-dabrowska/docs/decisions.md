@@ -128,6 +128,9 @@ Decyzja Piotra: „zmieńmy jednak wszędzie na mobile padding boczny strony: 16
 - Sprawdzenie możliwe tylko na prawdziwym iPhonie po publikacji (podgląd we Framerze i Chrome nie pokazują pasków Safari). Cofnięcie: przywrócić fill Line na `Ov5Codofq` i usunąć `GkfSMSAFU`, albo historia wersji Framera.
 - **Zasada na przyszłość:** duże elementy sticky/fixed (np. stopka z odsłanianiem) nie powinny mieć własnego tła innego niż tło strony - tło dawać ramce w środku.
 
+### 2026-12-16 · ED Official: Pełzacze przedostatnie w Locations - ✅ (do sprawdzenia w Preview)
+Prośba Piotra: „niech pełzacze będą wszędzie przedostatnie w sekcji location”. Nowa kolejność kafelków: Herd · Słoneczny Stwór · **Pełzacze · Kłos** (D/T/P). Zrobione przez zamianę treści instancji Locations tile (materiał, tytuł, miejsce, link do mapy, grafika) - ramki tile 3 `NBaJwlsrV` / tile 4 `QMnQqNo52` i numery „03 / 04”, „04 / 04” bez zmian. Instancja `dU6cgQFwd` = teraz „tile 03 - Pełzacze”, `WBzJCjg2z` = „tile 04 - Kłos”. Mapa (Scroll Variant, D/T i Phone) przestawiona tak, żeby ryciny szły za kafelkami: tile2 → wariant 4 Pełzacze (Phone `HY6a_7d30`), tile3 i tile4 → wariant 3 Kłos (Phone `aqMSMwmKQ`). Warianty map frame bez zmian (Variant 3 = Kłos, Variant 4 = Pełzacze). Cofnięcie: historia wersji Framera.
+
 ### 2026-12-16 · ED Official: szybsza zmiana map na Phone - ✅
 Prośba Piotra („na mobile zmiana obrazków z trochę szybszą tranzycją”). Przejście w komponencie map frame jest ustawione w wariantach i nie da się go zmienić osobno dla breakpointu, więc powstało 5 wariantów „(Phone)” z przejściem 0,8 s / opóźnienie 0,1 s (zamiast 1,2 s / 0,2 s), a instancja mapy na Phone przełącza się między nimi. Desktop i Tablet bez zmian. Koszt: zmiany rycin i pinezek trzeba robić w obu zestawach. Do sprawdzenia w Preview.
 
