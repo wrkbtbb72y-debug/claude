@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: token Text Grey ciemniejszy - #8E8E8E → #707070 - ✅
+- Piotr: „Text Grey jest trochę za jasny”, zaakceptował #707070. Zmieniona wartość samego tokenu `ddd15e2b-5a19-4c64-b16d-584d754d4ba3`, więc wszystkie wyszarzone teksty (presety, strony, komponenty) ciemnieją naraz. Bez publikacji; cofnięcie w historii wersji Framera.
+
 ### 2026-12-16 · ED Official: pasek nawigacji na Phone 68 px (było 80) - ✅ do sprawdzenia w Preview
 - Prośba Piotra. Szablon Navi-Footer `eXZyJj6ik`, breakpoint Phone S: instancja `top-bar` `WqXfnilYrk71iw8WZV` wysokość auto → **68 px** (komponent navi-top `kXt1_NbzS` ma 80 px; Desktop / Tablet / Tablet landscape bez zmian, 80 px). Działa na każdej stronie z szablonem. Boczny padding 16 px bez zmian.
 - Override `withNaviReveal` (`Overrides/FooterReveal.tsx`) owijał pasek w `motion.div` bez wysokości, więc przy stałej wysokości instancji pasek znikał (wysokość 0). Poprawka: `height: "100%"` w stylu tego `motion.div`. Przy wysokości auto (D/T) bez różnicy.
