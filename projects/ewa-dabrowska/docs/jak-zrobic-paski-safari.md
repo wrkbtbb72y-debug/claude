@@ -21,7 +21,7 @@ Jak takiego elementu nie ma, bierze tło strony. Wniosek: wystarczy cienki, przy
 4. **Appear.** Na ramkach sekcji dodaj efekt **Appear**, trigger **Scroll Section** = ta sekcja, włącz **Replay**. Stan schowany:
    **przesunięcie poza ekran** (górna ramka Y −60, dolna Y +60), opacity zostaw 1, czas bardzo krótki. **Nie chowaj przez opacity** -
    Safari bierze kolor z najwyższej ramki przy krawędzi, a gdy ta jest przezroczysta, rezygnuje i pokazuje biały.
-   Próg: górna ramka **0** (kolor zmienia się, gdy sekcja dojdzie do góry ekranu), dolna **1** (gdy sekcja wejdzie od dołu).
+   Próg (Threshold) **0** na obu ramkach. Próg to część sekcji, która musi być na ekranie (1 = cała) - przy dużej sekcji 1 nigdy nie zadziała.
 5. **Stopka.** W szablonie są dwie szare ramki (góra, dół) bez efektu, z-index 8 - niżej niż ramki strony. Gdy ramki strony się schowają
    (odsłania się stopka), Safari widzi szare. Uwaga: cele scrolla z szablonu nie działają na stronie - cele dawaj zawsze na stronie.
 6. **Sprawdzenie.** Tylko na iPhonie po publikacji. Na canvasie widać wszystkie paski naraz - to normalne, Appear działa dopiero na stronie.

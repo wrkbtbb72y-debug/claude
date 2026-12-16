@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: dolny pasek Safari cały czas szary - próg 1 → 0 - 🟡 do sprawdzenia na iPhonie
+- Piotr: górny pasek zmienia się dobrze, dolny cały czas szary.
+- Przyczyna: próg (threshold) w Appear „Scroll Section” to część celu, która musi być na ekranie (0 = dowolny kawałek, 1 = cały). `main` nigdy nie mieści się cały na ekranie, więc dolne ramki nigdy się nie pokazywały. Moje założenie „1 = dół ekranu” było błędne.
+- Poprawka: dolne ramki (`LwuVupJEB`, `Cm5GBOQqA`, `cnTuqL8sT`, `i796UaRFY`) mają próg 0, jak górne.
+
 ### 2026-12-16 · ED Official: logo w pasku nawigacji = uproszczone SVG z Figmy - ✅
 - Prośba Piotra: podmienić logo we Framerze na wersję z Figmy „E.D. Web” ramka `834:426` (uproszczone ścieżki, litery osobno, z poprawkami Piotra: mniejsze E i D, nowe „o”, ogonek ą).
 - Komponent navi-top `kXt1_NbzS`: maska ramki `logo` w obu wariantach (`CyqmIFAYB`, `X9aezXAzQCyqmIFAYB`) = nowy asset **`EBdQgE6F20IGx6oXJRTSRTfgY.svg`** („Ewa Dabrowska logo navi uproszczone.svg”). Plik w repo: `content/logo/ewa-dabrowska-logo-navi-uproszczone.svg`.
