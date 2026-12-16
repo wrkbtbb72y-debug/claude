@@ -2796,3 +2796,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ## 2026-12-15 - ED Official `/projects`, intro (Desktop): grubości linii jak na Tablet
 - Decyzja (prośba Piotra): Desktop ma te same grubości co Tablet - Słoneczny Stwór 1.8 px, Stado 1.66 px i 2.1 px. Zmienione wartości główne (Desktop), Tablet dziedziczy te same. Phone bez zmian (jego dotychczasowe grubości przypięte jako override).
+
+## 2026-12-16 - ED Official `/projects`, Locations: limit rozmiaru mapy na szerokich ekranach
+- Decyzja (prośba Piotra): mapa (instancja `sfWs_OIYt`) nie rośnie powyżej **740 px szerokości** (ok. 480 px wysokości przy proporcji 1,54). Ustawione jako maxWidth na Desktop; szerokość dalej 56 %, więc do ok. 1400 px ekranu nic się nie zmienia, a powyżej mapa zostaje w tym rozmiarze.
+- Powód: na 1600 px mapa (z wystającymi rycinami) sięgała prawie do dolnej krawędzi ekranu; 1400 px wyglądało dobrze, więc limit = rozmiar mapy przy 1400 px.
+- Phone: limit zdjęty (override), żeby nie zwężał mapy na szerokich telefonach. Tablet i tak nie dochodzi do 740 px. Pinezki są w komponencie przypięte procentowo, więc zostają w tych samych miejscach rysunków.
+- Zmiana limitu: Framer → Projects → Locations → map frame → Max Width.
