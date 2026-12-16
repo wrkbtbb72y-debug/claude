@@ -109,6 +109,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-16 · ED Official: boczny padding na Phone z powrotem 16 px - ✅ do sprawdzenia w Preview
 Decyzja Piotra: „zmieńmy jednak wszędzie na mobile padding boczny strony: 16 px” (cofa próbę z 15.12, niżej). Na Phone 12 → 16 w tych samych miejscach: Home (Hero, v, Scroll runway, About + sticky-scope, piny „bottom elements” i bar-line), `/projects` (Intro-section, Projects, Locations, ukryta ramka `OtSxet19v`), szablon Navi-Footer Phone S (footer-top, footer-bottom, top-bar paddingNavi) i Footer Bar (warianty Phone: text&icon, bar-line). Ramka footer-bg (absolute 100 %) i kafelki Locations nie mają bocznych paddingów strony - bez zmian. Ramka „status” w `/projects` zostaje 12 (to wewnętrzny odstęp, był 12 przed próbą).
 
+### 2026-12-16 · ED Official: ikony Instagram / Facebook w stopce na telefonie - styl outlined - ✅
+- Prośba Piotra („te ikony bardziej w stylu outlined”). Ikony `Ql98d2pri` / `vLnP2vZwM` (mobile-meta, szablon Navi-Footer, widoczne tylko na Phone S): podmieniona tylko maska SVG - zamiast pełnego zaokrąglonego kwadratu z wyciętym wzorem jest sam obrys (kwadrat r 5,5, kreska 1,6 w siatce 24, czyli ok. 1,3 px przy 20 px). Instagram: kwadrat + kółko + kropka; Facebook: kwadrat + litera f z kresek. Kolor bez zmian (Fill = token Text Black), rozmiar 20×20, aria-label bez zmian. Natywnie, bez kodu. Bez publikacji; cofnięcie w historii wersji Framera.
+
 ### 2026-12-16 · ED Official: dolny pas stopki na telefonie wg makiety Figma - ✅
 - Prośba Piotra: na mobile wiersz „↑ Back to top” + EN / PL, linia, wiersz ©2026 · SITE CREDITS · ikony Instagram i Facebook (makieta E.D. Web, node 826:79). Zrobione osobnymi wierszami widocznymi tylko na Phone S, bo repliki breakpointów nie pozwalają przenosić warstw. Ikony na razie bez linków (brak adresów profili). ID: framer-map.md.
 
