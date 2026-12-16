@@ -37,6 +37,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   A `818:134` wideo na dole na całą szerokość bez paddingów, paski (linki, meta) nad nim; B `819:4` dwie kolumny linków (Pages / Say hi) + wideo na dole;
   C `819:80` wideo jako tło całej stopki, biały tekst; D `819:148` jak desktop: mniejsze wideo 4:5 obok linków. Plusy i minusy opisane pod każdą ramką.
 - Framer bez zmian. Czeka na wybór Piotra.
+- Ten sam dzień (prośba Piotra): w ramce Phone 390 `826:79` (pasek `826:130`) zamiast napisów INSTAGRAM / FACEBOOK ikony 20×20 px `827:2` / `827:4` - pełny zaokrąglony kwadrat z wyciętym wzorem (Instagram jak na screenie Piotra, Facebook dobrany w tym samym stylu), kolor #121212.
 
 ### 2026-12-16 · ED Official: token Text Grey ciemniejszy - #8E8E8E → #707070 - ✅
 - Piotr: „Text Grey jest trochę za jasny”, zaakceptował #707070. Zmieniona wartość samego tokenu `ddd15e2b-5a19-4c64-b16d-584d754d4ba3`, więc wszystkie wyszarzone teksty (presety, strony, komponenty) ciemnieją naraz. Bez publikacji; cofnięcie w historii wersji Framera.
