@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: Locations tile - warianty Desktop / Tablet / Phone - ✅
+Prośba Piotra: edytować wygląd kafelków w jednym miejscu, osobno na każdym breakpoincie. Komponent **Locations tile** `U5tFslXt5`: wariant Default przemianowany na **Desktop** `DIpVA1LJK`, nowe **Tablet** `ZjpzlqB7o` i **Phone** `fLsQZm3mo`. 4 kafelki w sekcji Locations mają na Desktop / Tablet / Phone odpowiedni wariant, a nadpisania wyglądu (padding, krycie grafiki, odstęp tytuł-adres, wariant przycisku) usunięte z instancji. Instancje trzymają tylko treść (numer, materiał, tytuł, miejsce, linki, wybór grafiki) i rozmiar w kolumnie (szerokość, proporcja).
+Wartości: Desktop i Tablet padding 24, krycie grafiki 0,8, przycisk Outline; odstęp tytuł-adres Desktop 12, Tablet 8. Phone: padding 16, odstęp 8, wysokość 217, przycisk „Bez ramki”. Przed zmianą kafelki różniły się między sobą (Tablet: Herd odstęp 8, reszta 12; Phone: Herd wysokość 217 i odstęp 8, reszta 349 i 12, Pełzacze padding 24) - przyjęte wartości Herd (kafelek 01).
+**Zasada:** wygląd kafelków zmieniaj w komponencie (wariant danego breakpointu), nie w pojedynczym kafelku na stronie. Wariant „No border” `sOO6Gp3fz` został (używa go luźny kafelek poza breakpointami).
+
 ### 2026-12-16 · ED Official: „See the work” bez ramki na Phone - ✅
 Prośba Piotra („na mobile chce by ten przycisk był bez ramki”). Tile button (pill) `LYr1HoRY6`: nowy wariant **Bez ramki** `J9oUM7eXP` (kopia Outline bez ramki, padding 10 / 0, żeby napis równał się z tekstem kafelka). Locations tile `U5tFslXt5`: nowa kontrolka **Przycisk** `qUaq2T2Sv` (wybór wariantu przycisku, domyślnie Outline). Na Phone 4 kafelki w sekcji Locations mają ustawione „Bez ramki”; Desktop i Tablet bez zmian (Outline z ramką).
 
