@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: paski Safari - chowanie przesunięciem zamiast przezroczystości - 🟡 do sprawdzenia na iPhonie
+- Piotr po publikacji: wszędzie białe paski (także Home przy ciemnym Hero i przy stopce).
+- Wniosek: Safari bierze kolor z **najwyższego** elementu fixed przy krawędzi. Jeśli on jest przezroczysty (opacity 0), Safari nie schodzi niżej, tylko rezygnuje (biały). Szare ramki stopki (z 11, schowane opacity 0) były na wierzchu na każdej stronie - stąd biel wszędzie. Wcześniej na Projects biały wynikał z tego samego, a nie z białej ramki.
+- Poprawka: 6 ramek z Appear (Projects Locations `KqnWWlAK0`/`Cm5GBOQqA`, Home Paper `nhnsMZ7Ol`/`i796UaRFY`, szablon Line `rZkZ_n4F_`/`u2_vC49jU`) chowa się teraz **przesunięciem poza ekran** (góra y −60, dół y +60, opacity 1, 0,01 s), a nie przezroczystością.
+- **Zasada:** ramek dla Safari nie chować przez opacity - zawsze przesunięciem poza ekran.
+
 ### 2026-12-16 · Figma: logo navi - ścieżki uproszczone (mniej punktów) - 🟡 do akceptacji
 - Prośba Piotra: ścieżki SVG logo „Ewa Dąbrowska” (Figma „E.D. Web”, strona `logo`, ramka `834:426`) z jak najmniejszą liczbą punktów.
 - Wynik: **329 → 89 punktów** (3 wektory: 134 → 35, 123 → 35, 72 → 19). Krzywe dopasowane na nowo (Bézier), końce kresek bez zmian, odchylenie maks. ok. 0,15 jednostki (ok. ¼ grubości kreski 0,65) - na oko nie do odróżnienia. Grubość, zaokrąglone końce i łączenia jak w oryginale.
