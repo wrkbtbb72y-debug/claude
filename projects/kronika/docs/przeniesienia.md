@@ -369,3 +369,6 @@ pozycja dostaje `[x]`.
       2026-12-16: kreska przeniesiona nad „Zobacz więcej” (prośba użytkownika), 4 breakpointy: karty → odstęp jak pod
       wyróżnioną (60 / 60 / 48 / 40) → kreska → 40 → przycisk; pod przyciskiem bez kreski.
 - 2026-12-16, Kontakt (`12223:26236`): pinezka na mapie w kafelku (`12284:35104`) zmieniona z kształtu kropli na koło 31 px (#1A1A1A, ikona landmark wyśrodkowana), w stylu ikon miejsc w Google Maps.
+      2026-12-16: zajawki kart (szary tekst Body 3) skrócone do maks. **150 znaków** ze spacjami (prośba użytkownika: na
+      Desktop Large maks. 3 linie; przy szerokości karty 427 px linia mieści ok. 55 znaków, 165+ znaków dawało 4 linie).
+      Nowe teksty 126–143 znaki, te same na 4 breakpointach (na DS przy węższej karcie mogą zająć 4 linie).
