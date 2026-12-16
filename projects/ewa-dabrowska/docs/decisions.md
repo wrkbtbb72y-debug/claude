@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: logo w pasku nawigacji = uproszczone SVG z Figmy - ✅
+- Prośba Piotra: podmienić logo we Framerze na wersję z Figmy „E.D. Web” ramka `834:426` (uproszczone ścieżki, litery osobno, z poprawkami Piotra: mniejsze E i D, nowe „o”, ogonek ą).
+- Komponent navi-top `kXt1_NbzS`: maska ramki `logo` w obu wariantach (`CyqmIFAYB`, `X9aezXAzQCyqmIFAYB`) = nowy asset **`EBdQgE6F20IGx6oXJRTSRTfgY.svg`** („Ewa Dabrowska logo navi uproszczone.svg”). Plik w repo: `content/logo/ewa-dabrowska-logo-navi-uproszczone.svg`.
+- SVG ma viewBox 88 × 16 (proporcja 5,5 jak poprzednia maska), bez przycinania - końcówki kresek E i ostatniego „a” nie są ucinane (w eksporcie z Figmy ramka 87 × 14 ucinała je o ok. 0,3 jednostki). Rozmiar, kolor (zmienna wypełnienia), link i Logo scale 0,96 na telefonie bez zmian.
+- Poprzednia maska: `5r9O4FjRm503l5MEon5W96m3tY.svg` (v2.2). Bez publikacji; cofnięcie w historii wersji Framera.
+- Uwaga: ramka w Figmie ma włączone przycinanie (Clip content) i krawędzie kresek lekko wychodzą poza nią.
+
 ### 2026-12-16 · ED Official: paski Safari przy stopce + tylko na telefonie - 🟡 do sprawdzenia na iPhonie
 - Piotr: działa wszędzie poza stopką (przy stopce białe paski). Prośba: ukryć paski na innych breakpointach.
 - Przyczyny: (1) Framer nie wypisuje ID celów scrolla z szablonu (`#footer-zone` nie było w HTML), więc szare ramki się nie pokazywały; (2) białe ramki bazowe stron były zawsze widoczne i leżały nad stopką (widać było białe paski 12 px).

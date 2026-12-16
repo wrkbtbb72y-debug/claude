@@ -878,7 +878,7 @@ Na Home: instancja `OIeRrf3DF` (od 2026-12-09 **w ramce `TRBJ2F7uj` „navi-top 
   Strzałka „Go Back” `BwLaXhweS` (w Nav-back `e6ebM4i7A`) = maska SVG `arrow-left-flat.svg` **20 × 13 px** (od 2026-12-03: ogonek prawie płaski, lekko wznosi się i opada na końcu - wg szkicu użytkownika; wcześniej 27 × 13, dłuższy i stromszy), kolor z fill.
   Zmienne **Arrow scale** `g2KIBxSx6` (skala strzałki, origin lewo-środek, domyślnie 1) i **Back gap** `noROmk2tM` (gap w Nav-back, domyślnie 8). Na Phone (instancje `dHjtNw9CSOIeRrf3DF`, `aMSgMokL0dJPtTooH5`, `UQEhNHaLXh8gHb7oaJ`, `RO5gjRpuHkOddSwree`) = 0,7 i 2 - strzałka o 30% mniejsza, a widoczny odstęp do tekstu zostaje ok. 8 px (skala nie zmienia miejsca w layoucie, więc gap kompensuje 6 px). Nowa instancja na Phone - ustaw te dwie wartości ręcznie.
   Zmienna **Line opacity** `GtlTTBMmi` (2026-12-01) steruje przezroczystością Navi-line w menu-closed (domyślnie 0,1; na `/404` = 0 - pasek bez kreski).
-  Od 2026-12-01 maska logo = **`Ewa Dabrowska (stroke) v2.2.svg`** (asset `5r9O4FjRm503l5MEon5W96m3tY.svg`, 87,24 × 15,87,
+  **Od 2026-12-16 maska logo = `Ewa Dabrowska logo navi uproszczone.svg`** (asset `EBdQgE6F20IGx6oXJRTSRTfgY.svg`, viewBox 88 × 16, z Figmy `834:426`; zob. decisions.md). Wcześniej, od 2026-12-01, maska = **`Ewa Dabrowska (stroke) v2.2.svg`** (asset `5r9O4FjRm503l5MEon5W96m3tY.svg`, 87,24 × 15,87,
   podpis v2.2 „dopracowany” z Figmy „E.D. Web” `545:2`, plik w repo `content/logo/podpis-v2-1-dopracowany.svg`; zob. decisions.md).
   Skala jak przy poprzedniej wersji (ok. 1,73 px na jednostkę), więc „E” i „D” mają tę samą wielkość, a logo jest szersze
   przez większe małe litery. Maska ustawiona w obu wariantach (`ue2xEXXLt`, `lmfEqZApaue2xEXXLt`). Kolor nadal ze zmiennej
