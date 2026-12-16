@@ -2740,3 +2740,5 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
       „Wybierz sposób logowania” ma tekst „Wymagane podanie nazwy użytkownika i hasła.” + przycisk „Zaloguj się loginem
       i hasłem”, a „Logowanie formularzem” pole „Nazwa użytkownika” (4 breakpointy) - zmienić na e-mail? (pytanie z 2026-12-09)
 - [ ] Figma: stan „po ponownym wysłaniu” (krok 2 rejestracji) jest tylko na Desktop Large - dorobić pozostałe breakpointy?
+
+- **Grafiki (`assets/`):** `panorama-warszawy.svg` - wektor (potrace) z rysunku panoramy Warszawy z Affinity, 2026-12-16. Zrobiony ze screena 2000 px; z oryginalnego PNG 2880 px wyjdzie dokładniej. Same czarne wypełnione kontury, bez obrysów (stroke).
