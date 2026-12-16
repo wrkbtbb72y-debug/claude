@@ -12,7 +12,9 @@ Jak takiego elementu nie ma, bierze tło strony. Wniosek: wystarczy cienki, przy
 
 1. **Kolor bazowy.** Do breakpointu strony (nie do sekcji) wstaw zwykłą ramkę: Position **Fixed**, przypięta do góry, szerokość 100 %,
    wysokość **12 px**, wypełnienie w kolorze tła strony, Pointer events: None, z-index 9. Drugą taką samą przypnij do dołu.
+   Daj im Appear (jak w kroku 4) z celem = cały `main` strony - wtedy chowają się, gdy odsłania się stopka.
    **Nie używaj komponentu** - Framer wkłada go w niewidoczną ramkę bez tła i Safari koloru nie widzi.
+   Ramki pokazuj tylko na breakpoincie telefonu (na Desktopie ukryte, na Phone widoczne).
 2. **Kolor sekcji.** Dla sekcji o innym tle dodaj kolejną parę ramek (góra i dół) w jej kolorze, z-index wyżej (10). Kolor pełny, bez
    przezroczystości (dla tła półprzezroczystego wpisz kolor, jaki wychodzi na tle strony).
 3. **Scroll Section.** Na tej sekcji włącz w prawym panelu Scroll Section (cel scrolla).
@@ -20,8 +22,8 @@ Jak takiego elementu nie ma, bierze tło strony. Wniosek: wystarczy cienki, przy
    **przesunięcie poza ekran** (górna ramka Y −60, dolna Y +60), opacity zostaw 1, czas bardzo krótki. **Nie chowaj przez opacity** -
    Safari bierze kolor z najwyższej ramki przy krawędzi, a gdy ta jest przezroczysta, rezygnuje i pokazuje biały.
    Próg: górna ramka **0** (kolor zmienia się, gdy sekcja dojdzie do góry ekranu), dolna **1** (gdy sekcja wejdzie od dołu).
-5. **Stopka.** W szablonie jest niewidoczny znacznik „strefa stopki” (ostatnie 100vh strony) i para szarych ramek z Appear na ten znacznik -
-   działa sama na każdej stronie z szablonem.
+5. **Stopka.** W szablonie są dwie szare ramki (góra, dół) bez efektu, z-index 8 - niżej niż ramki strony. Gdy ramki strony się schowają
+   (odsłania się stopka), Safari widzi szare. Uwaga: cele scrolla z szablonu nie działają na stronie - cele dawaj zawsze na stronie.
 6. **Sprawdzenie.** Tylko na iPhonie po publikacji. Na canvasie widać wszystkie paski naraz - to normalne, Appear działa dopiero na stronie.
 
 ## Na co uważać
