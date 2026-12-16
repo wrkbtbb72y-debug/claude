@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: „See the work” bez ramki na Phone - ✅
+Prośba Piotra („na mobile chce by ten przycisk był bez ramki”). Tile button (pill) `LYr1HoRY6`: nowy wariant **Bez ramki** `J9oUM7eXP` (kopia Outline bez ramki, padding 10 / 0, żeby napis równał się z tekstem kafelka). Locations tile `U5tFslXt5`: nowa kontrolka **Przycisk** `qUaq2T2Sv` (wybór wariantu przycisku, domyślnie Outline). Na Phone 4 kafelki w sekcji Locations mają ustawione „Bez ramki”; Desktop i Tablet bez zmian (Outline z ramką).
+
 ### 2026-12-16 · ED Official: przycisk „See the work” odłączony od ED robocze - ✅
 Piotr zgłosił „problem” z przyciskiem w kafelku Locations. Przyczyna: komponent **Tile button (pill)** był w Official tylko podlinkowany z ED robocze (`ek4jHcxpT`), więc Framer nie pozwalał go edytować. Decyzja Piotra: „Unlink & replace all” (kliknął sam, bo narzędzie AI nie umiało odłączyć - przy okazji powstały 2 nieużywane kopie, skasowane). Teraz lokalny komponent **Tile button (pill)** `LYr1HoRY6` w Assets → Components → Projects; oba użycia (Locations tile `rnow3FHeK` i stara ramka `jgDwHdJ6C`) na nim. Zmiany przycisku w robocze nie trafiają już do Official.
 Po odłączeniu zniknęła strzałka (zestaw ikon robocze „Icon Set” nie istnieje w Official) - nowa ikona `be1h2vw7L`: Lucide **Arrow Right** 16 px, grubość 1,5, bez obrotu (→, jak przed odłączeniem); kolor biały, w wariancie Outline token jak napis (`y6um7al0w`), Outline hover biały. Warianty komponentu rozsunięte na canvasie (nachodziły na siebie).
