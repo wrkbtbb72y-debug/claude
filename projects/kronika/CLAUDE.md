@@ -228,6 +228,21 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Etykiety Table Bold, pole 48 px (ramka #E5E5E5, placeholder Button Thin #656766), ikony Lucide („Info”, „Eye Off”).
   Linki „Zaloguj się”, „Regulaminem”, „zasady RODO” → `/moje-konto` (tymczasowo, jak inne linki logowania; brak stron
   logowania / regulaminu / RODO), preset „In-body Link”.
+- **Aktualności** (`SeyISiW2H`, `/aktualnosci`) - przeniesione z Figmy 2026-12-16 (makiety „AKTUALNE”: DL `12264:7383`,
+  DS `12265:7968`, Tablet `12265:8657`, Mobile `12265:9319`). Kopia układu „O portalu”. Breakpointy: **Desktop Large**
+  `WnrAdN_6l` (primary, ≥1440), **Desktop Small** `fvGRKZA8W`, **Tablet** `uueEygk6C` (768-1023), **Mobile** `prTjTNGAc`.
+  Hero (tło z Figmy, okruszki „KRONIK@ / Aktualności”) → „Section / Aktualności” `hXedRHcf2` („tytuł sekcji” „Najnowsze
+  aktualności”, odstęp do treści 40/40/36/32, padding 60/36/16/16) → „Aktualności / treść” `aes0izvJS`: lista CMS
+  „Wyróżniona aktualność” `yKdV2aNhe` (1 wpis, najnowszy; DL/DS zdjęcie obok tekstu, T/M nad tekstem; kreska 1 px
+  #1A1A1A 20 %), siatka CMS „Siatka aktualności” `ouOiy9vHX` (od 2. wpisu; 3/3/2/1 kolumny, odstępy 60×20 / T 48×16 /
+  M 40), „Zobacz więcej” `dxFfjpLJs` (kreska + 40 + Przycisk CTA Secondary, na Mobile Fill). „Zobacz więcej” na razie
+  bez akcji (po wyróżnionym jest tylko 6 wpisów, wszystkie widoczne).
+- **Kolekcja CMS „Aktualności”** (`K89nhV_N5`): Tytuł, Slug, Kategoria (tekst, wielkie litery robi preset), Data
+  (data, wyświetlana jako dd.mm.rrrr), Zajawka, Zdjęcie (z alt). 7 wpisów z makiety. Sortowanie po dacie malejąco.
+- **Aktualność - strona wpisu** (`c6TLSg9xy`, `/aktualnosci/:K89nhV_N5`): hero z tytułem wpisu, okruszek „Aktualności”
+  → `/aktualnosci` (preset Link White), „Artykuł” `B1cJXRGhe` (maks. 870: kategoria · data, zdjęcie, zajawka) i przycisk
+  „Wróć do aktualności” (ramka z linkiem `OkEYhiJQ0`). Makiety strony wpisu w Figmie nie ma - układ roboczy Claude.
+- Nowy preset linku **„In-body Link + hover”** `nff77b6iB` (jak In-body Link + hover #193680) - linki „Czytaj więcej”.
 - **Komponent „Przycisk CTA 46 px”** (`bT8q02SAV`, Framer, 2026-12-07; odpowiednik Figmy `10090:448`): warianty
   **Primary** `FSVM0NTh_` (#1A1A1A, tekst biały) i **Secondary** `X7KKMspUI` (białe, ramka 1 px #1A1A1A) + hover
   (Primary #333333, Secondary #F6F6F6 - kolory hover dobrane przez Claude, do akceptacji); 46 px, padding 0/32
@@ -323,6 +338,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   wersalików). Wada: wyszukiwarka stron nie znajdzie ich po zwykłym tekście.
 
 ## Ustalenia i decyzje
+
+- 2026-12-16 - Strona /aktualnosci przeniesiona z Figmy do Framera (prośba użytkownika): wpisy w nowej kolekcji CMS,
+  „Czytaj więcej” prowadzi do prostej strony wpisu. Hover linków przez nowy preset „In-body Link + hover”, bez zmiany
+  istniejącego „In-body Link”. Strony nie są szkicami, ale nic nie opublikowano (zmiany w `main`, Framer bez branchy).
 
 - 2026-11-15 — Sekcja „O Portalu‑section 4” na Tablecie ma wyglądać jak na Desktop Primary:
   zresetowano wszystkie nadpisania tabletu w tej sekcji (szerokość bloku licznika 527→468 px,
