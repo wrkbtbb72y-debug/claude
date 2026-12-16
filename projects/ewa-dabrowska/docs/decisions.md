@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: przełącznik języków w kolejności EN / PL - ✅
+- Prośba Piotra: najpierw EN (aktywny, strona jest najpierw po angielsku), potem PL. Zmieniona kolejność w language-links `Nf50TIfo2` stopki szablonu Navi-Footer: EN `EDsAPgCO8` → „/” `OzS48b9TA` → PL `DrgnK7imY`, na wszystkich breakpointach. To jedyny przełącznik języków w projekcie (stan na 2026-12-16).
+
 ### 2026-12-16 · ED Official: stopka na Desktop - PL / EN równo z dołem zdjęcia, mail na środku zdjęcia - ✅
 - Prośba Piotra: na Desktop przełącznik języków ma stać przy dolnej krawędzi zdjęcia (w lewej kolumnie), a stack „Get in touch” + mail ma być wyśrodkowany pionowo względem zdjęcia po prawej.
 - Zmiana (szablon Navi-Footer, tylko Desktop): wiersz i kolumna wideo mają wysokość zdjęcia (auto), lewa kolumna 100 % tej wysokości, PL / EN na jej dole, mail wyśrodkowany (padding górny 32 px w info-center równoważy przełącznik). Tablet i telefony bez zmian. Tablet landscape (druga prośba Piotra): tylko mail wyśrodkowany względem zdjęcia, PL / EN zostaje na dole stopki. Szczegóły i ID: framer-map.md.
