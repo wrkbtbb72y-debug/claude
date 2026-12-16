@@ -50,6 +50,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-16 · ED Official: boczny padding na Phone z powrotem 16 px - ✅ do sprawdzenia w Preview
 Decyzja Piotra: „zmieńmy jednak wszędzie na mobile padding boczny strony: 16 px” (cofa próbę z 15.12, niżej). Na Phone 12 → 16 w tych samych miejscach: Home (Hero, v, Scroll runway, About + sticky-scope, piny „bottom elements” i bar-line), `/projects` (Intro-section, Projects, Locations, ukryta ramka `OtSxet19v`), szablon Navi-Footer Phone S (footer-top, footer-bottom, top-bar paddingNavi) i Footer Bar (warianty Phone: text&icon, bar-line). Ramka footer-bg (absolute 100 %) i kafelki Locations nie mają bocznych paddingów strony - bez zmian. Ramka „status” w `/projects` zostaje 12 (to wewnętrzny odstęp, był 12 przed próbą).
 
+### 2026-12-16 · ED Official: dolny pas stopki na telefonie wg makiety Figma - ✅
+- Prośba Piotra: na mobile wiersz „↑ Back to top” + EN / PL, linia, wiersz ©2026 · SITE CREDITS · ikony Instagram i Facebook (makieta E.D. Web, node 826:79). Zrobione osobnymi wierszami widocznymi tylko na Phone S, bo repliki breakpointów nie pozwalają przenosić warstw. Ikony na razie bez linków (brak adresów profili). ID: framer-map.md.
+
 ### 2026-12-16 · ED Official: przełącznik języków w kolejności EN / PL - ✅
 - Prośba Piotra: najpierw EN (aktywny, strona jest najpierw po angielsku), potem PL. Zmieniona kolejność w language-links `Nf50TIfo2` stopki szablonu Navi-Footer: EN `EDsAPgCO8` → „/” `OzS48b9TA` → PL `DrgnK7imY`, na wszystkich breakpointach. To jedyny przełącznik języków w projekcie (stan na 2026-12-16).
 
