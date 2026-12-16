@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · Zasada: tylko natywne narzędzia Framera, bez kodu (projekt na zaliczenie kursu) - ✅
+- Piotr: w tym projekcie unikamy komponentów kodowych, code overrides i custom code, bo strona idzie na zaliczenie kursu KLIKA, który ma swoje wymagania. Wszystko robimy natywnie we Framerze.
+- Jeśli coś naprawdę nie da się zrobić bez kodu - **najpierw powiedzieć Piotrowi i zapytać, zanim zaczniemy**. (Istniejące wyjątki z wcześniejszych wpisów, np. `withNaviReveal`, zostają do decyzji Piotra.)
+
+### 2026-12-16 · ED Official: ciemny pasek pod stopką na iPhonie - szary pasek Safari, gdy widać stopkę - 🟡 do sprawdzenia na iPhonie
+- Uwaga Piotra po publikacji: na Home, gdy jest na stopce i przesunie ją w górę, między stopką a dolnym paskiem iPhone'a prześwituje ciemne tło strony.
+- Przyczyna: skutek uboczny wpisu niżej (stopka bez tła). Gdy widać stopkę, Safari bierze kolor dolnego paska i obszaru „odbicia” przy przewinięciu za koniec z tła strony (`body`), a na Home to ciemne Night (zmienna szablonu „tło strony”). Wcześniej robiła to szara stopka - ale wtedy szaro było na całej stronie.
+- Zmiana (natywnie, bez kodu): nowy komponent **Safari edge (kolor paska iPhone)** `iuDLCYsIJ`, warianty **Brak** `j48yH7474` (bez tła - Safari go pomija) i **Line (stopka)** `D6LYxcaiZ` (szare tło Line). W szablonie Navi-Footer (wszystkie breakpointy): instancja **safari-edge-bottom** `uBd4H7b__` (fixed, dół, 100 % × 12 px, z-index 9, pointer events none) z Scroll Variant (Scroll Target, threshold 0, replay): znacznik **safari-edge-off** `LDiiiwTcx` (absolute, góra strony, 1 px) → Brak; znacznik **safari-edge-footer** `VKalGbj_d` (absolute, dół strony, wysokość 200vh, czyli jego góra jest ekran przed końcem treści) → Line. Efekt: pasek 12 px jest szary tylko wtedy, gdy stopka zaczyna wychodzić od dołu; leży na szarym dole stopki, więc go nie widać.
+- Ryzyka: moment przełączenia zależy od tego, jak Framer liczy Scroll Target (próg 0 = góra ekranu, jak przy top-barze); przy stopce niższej niż ekran (min 670 px) może przełączyć trochę za wcześnie lub za późno. Sprawdzić na iPhonie po publikacji. Cofnięcie: usunąć `uBd4H7b__`, `LDiiiwTcx`, `VKalGbj_d` i komponent `iuDLCYsIJ`, albo historia wersji Framera.
+- **Paski zmieniające kolor razem z tłem przy scrollu (ocena, nie zrobione):** da się natywnie tym samym sposobem - dodać do komponentu warianty Night i Paper, dać drugi pasek u góry i przełączać oba od sekcji (zmienne szablonu typu sekcja, jak „Navi czarny/biały od sekcji” przy top-barze). Koszt: u góry i u dołu ekranu jest pasek 12 px w pełnym kolorze sekcji, który zasłania zdjęcia przewijane pod nim; Safari czasem zmienia kolor z opóźnieniem. Czeka na decyzję Piotra.
+
 ### 2026-12-16 · Figma: stopka na mobile - odwzorowanie obecnej i 4 warianty - 🟡 propozycja
 - Prośba Piotra: na telefonie i małym tablecie wideo w stopce zajmuje za dużo wysokości i elementy się nie mieszczą. Inspiracja: stopka Carolyn Lee (footer.design, kategoria Photographic).
 - Figma „E.D. Web”, nowa strona **footer** `818:2`: odwzorowanie obecnej stopki z ED Official - Tablet 810 `818:4`, Phone 390 `818:69` (ze screenów, wartości przybliżone) oraz warianty Phone 390:
