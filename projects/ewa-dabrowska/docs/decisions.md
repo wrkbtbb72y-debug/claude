@@ -9,6 +9,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Prośba Piotra: wstępna propozycja podstrony About w Figmie, kilka wariantów; start od wyśrodkowanego tekstu jak na `/projects`, potem zdjęcie Ewy z sekcji About na Home, potem tekst o niej.
 - Figma „E.D. Web”, nowa strona **About** `822:2`: A klasyczny `823:4`, B esej `824:4`, C podział + fakty `825:4`. Opis i przegląd 12 stron About innych artystów: `docs/about-inspiracje.md`.
 - Teksty robocze z portfolio (bio.md, awards-press.md), EN; nagłówki-hasła na próbę. Autor zdjęcia: TODO. Framer bez zmian. Czeka na wybór Piotra.
+
 ### 2026-12-16 · ED Official: paski Safari zmieniają kolor razem z tłem sekcji (Home, Projects) - 🟡 do sprawdzenia na iPhonie
 - Piotr się zgodził („to zróbmy tak”). Natywnie, bez kodu. Zastępuje rozwiązanie z szablonu z wpisu niżej (instancja `uBd4H7b__` i znaczniki `LDiiiwTcx`, `VKalGbj_d` usunięte).
 - Komponent **Safari edge** `iuDLCYsIJ` (6 px wysokości): warianty Brak `j48yH7474` (przezroczysty), Line `D6LYxcaiZ`, **Night** `dH04BCMxx`, **Paper** `OGIXGtXy6`, **Locations** `JlXwwisLc` (rgb 243 241 237 = beż sekcji Locations rgba(224,219,210,0,4) na białym, bo Safari pomija półprzezroczyste tła).
