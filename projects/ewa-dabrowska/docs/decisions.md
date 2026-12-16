@@ -131,6 +131,9 @@ Decyzja Piotra: „zmieńmy jednak wszędzie na mobile padding boczny strony: 16
 ### 2026-12-16 · ED Official: Pełzacze przedostatnie w Locations - ✅ (do sprawdzenia w Preview)
 Prośba Piotra: „niech pełzacze będą wszędzie przedostatnie w sekcji location”. Nowa kolejność kafelków: Herd · Słoneczny Stwór · **Pełzacze · Kłos** (D/T/P). Zrobione przez zamianę treści instancji Locations tile (materiał, tytuł, miejsce, link do mapy, grafika) - ramki tile 3 `NBaJwlsrV` / tile 4 `QMnQqNo52` i numery „03 / 04”, „04 / 04” bez zmian. Instancja `dU6cgQFwd` = teraz „tile 03 - Pełzacze”, `WBzJCjg2z` = „tile 04 - Kłos”. Mapa (Scroll Variant, D/T i Phone) przestawiona tak, żeby ryciny szły za kafelkami: tile2 → wariant 4 Pełzacze (Phone `HY6a_7d30`), tile3 i tile4 → wariant 3 Kłos (Phone `aqMSMwmKQ`). Warianty map frame bez zmian (Variant 3 = Kłos, Variant 4 = Pełzacze). Cofnięcie: historia wersji Framera.
 
+### 2026-12-16 · ED Official: Locations na Phone - mapa na środku ekranu, tytuł nad nią - ✅
+Prośba Piotra: na telefonie mapa wyśrodkowana względem wysokości ekranu, a „Discover the art on site” na środku odcinka od góry ekranu do górnej krawędzi mapy. Ramka sticky na Phone: padding 0, gap 0; ramka tytułu i spacer pod mapą mają wysokość 1fr (dzielą wolne miejsce po równo). Działa przy każdej wysokości ekranu. Desktop i Tablet bez zmian (tytuł 120 px od góry).
+
 ### 2026-12-16 · ED Official: szybsza zmiana map na Phone - ✅
 Prośba Piotra („na mobile zmiana obrazków z trochę szybszą tranzycją”). Przejście w komponencie map frame jest ustawione w wariantach i nie da się go zmienić osobno dla breakpointu, więc powstało 5 wariantów „(Phone)” z przejściem 0,8 s / opóźnienie 0,1 s (zamiast 1,2 s / 0,2 s), a instancja mapy na Phone przełącza się między nimi. Desktop i Tablet bez zmian. Koszt: zmiany rycin i pinezek trzeba robić w obu zestawach. Do sprawdzenia w Preview.
 
