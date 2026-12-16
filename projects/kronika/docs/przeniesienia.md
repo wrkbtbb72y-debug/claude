@@ -372,3 +372,6 @@ pozycja dostaje `[x]`.
       2026-12-16: zajawki kart (szary tekst Body 3) skrócone do maks. **150 znaków** ze spacjami (prośba użytkownika: na
       Desktop Large maks. 3 linie; przy szerokości karty 427 px linia mieści ok. 55 znaków, 165+ znaków dawało 4 linie).
       Nowe teksty 126–143 znaki, te same na 4 breakpointach (na DS przy węższej karcie mogą zająć 4 linie).
+      2026-12-16: wersja końcowa (4 makiety) przeniesiona na samą górę strony „Aktualności” (y −5543) i oznaczona etykietą
+      „AKTUALNE” `12297:9554` (zielony napis 48 px + gruba zielona kreska 16 px nad całym rzędem) - prośba użytkownika,
+      żeby było widać, która wersja jest najnowsza. Etykieta tylko w kopii roboczej, do oryginału jej nie przenosić.
