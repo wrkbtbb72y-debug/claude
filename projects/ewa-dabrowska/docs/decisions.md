@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · Figma: stopka na mobile - odwzorowanie obecnej i 4 warianty - 🟡 propozycja
+- Prośba Piotra: na telefonie i małym tablecie wideo w stopce zajmuje za dużo wysokości i elementy się nie mieszczą. Inspiracja: stopka Carolyn Lee (footer.design, kategoria Photographic).
+- Figma „E.D. Web”, nowa strona **footer** `818:2`: odwzorowanie obecnej stopki z ED Official - Tablet 810 `818:4`, Phone 390 `818:69` (ze screenów, wartości przybliżone) oraz warianty Phone 390:
+  A `818:134` wideo na dole na całą szerokość bez paddingów, paski (linki, meta) nad nim; B `819:4` dwie kolumny linków (Pages / Say hi) + wideo na dole;
+  C `819:80` wideo jako tło całej stopki, biały tekst; D `819:148` jak desktop: mniejsze wideo 4:5 obok linków. Plusy i minusy opisane pod każdą ramką.
+- Framer bez zmian. Czeka na wybór Piotra.
+
 ### 2026-12-16 · ED Official: token Text Grey ciemniejszy - #8E8E8E → #707070 - ✅
 - Piotr: „Text Grey jest trochę za jasny”, zaakceptował #707070. Zmieniona wartość samego tokenu `ddd15e2b-5a19-4c64-b16d-584d754d4ba3`, więc wszystkie wyszarzone teksty (presety, strony, komponenty) ciemnieją naraz. Bez publikacji; cofnięcie w historii wersji Framera.
 
