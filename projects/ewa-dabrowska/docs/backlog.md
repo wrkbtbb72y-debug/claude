@@ -35,7 +35,6 @@
   - [x] ~~**Mapa przełącza się za późno**~~ (poprawione 2026-12-13; sprawdzić w Preview) (tile 2 wjeżdża, mapa dalej Herd) - przyczyna i propozycja poprawki w decisions.md (2026-12-13); czeka na zgodę Piotra.
   - [x] ~~**Tytuł sticky nad mapą**~~ (zrobione 2026-12-13) (prośba Piotra, 2026-12-13): Piotr dodał „section heading” `OI6w7GG5B` (tytuł `tBi7njlhK`) nad image. Propozycja: owinąć section heading + image w nową ramkę (pion, wys. 100vh, sticky top 0, z 1); tytuł wypełnia resztę (1fr), image 80 % i bez własnego sticky; mapę w image wyśrodkować w pionie (teraz piny top 142 / bottom 141). 
   - [x] ~~Ramki~~ - wszystkie kafelki bez ramki (2026-12-13). Herd nadal ma dolny padding 36 zamiast 28 (wariant No border).
-  - [ ] Mapa na środku, nagłówek do lewej (2026-12-16) - sprawdzić w Preview.
   - [ ] Tablet / Phone: grafika (502 px, przypięta z prawej) nachodzi na tekst w węższych kafelkach - dobrać rozmiar grafiki na mniejsze ekrany.
   - [ ] Podpiąć „See the work link”, gdy będą strony prac; dodać link lokalizacji Słonecznego Stwora.
   - [ ] Kolory tekstu w kafelku: numer i materiał rgba(27,27,27,0.6), tytuł i miejsce token Night - wg zasady powinny być Text Grey / Text Black (nie zmienione, bo to zmienia wygląd).
