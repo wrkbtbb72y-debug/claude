@@ -43,9 +43,9 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
 
 ## Specyfika Framera w tym projekcie
 
-- **Boczne paddingi stron (stała zasada Piotra, 2026-12-12; Phone 12 px od 2026-12-15, wcześniej 16): Desktop 40 px, Tablet 24 px, Phone 12 px** - na każdej podstronie,
+- **Boczne paddingi stron (stała zasada Piotra, 2026-12-12; potwierdzone 2026-12-16 po próbie z 12 px): Desktop 40 px, Tablet 24 px, Phone 16 px** - na każdej podstronie,
   także w pasku nawigacji i stopce. Nowa strona / sekcja / zmiana w szablonie ma od razu te wartości. Szczegóły: `docs/design-system.md`.
-- **Kontener `main` nigdy nie ma paddingów (stała zasada Piotra, 2026-12-13)** - na żadnym breakpoincie. Boczne paddingi (40 / 24 / 12) ustawiamy na sekcjach wewnątrz `main`, dzięki temu tła sekcji mogą iść od krawędzi do krawędzi.
+- **Kontener `main` nigdy nie ma paddingów (stała zasada Piotra, 2026-12-13)** - na żadnym breakpoincie. Boczne paddingi (40 / 24 / 16) ustawiamy na sekcjach wewnątrz `main`, dzięki temu tła sekcji mogą iść od krawędzi do krawędzi.
 - **Kolory tekstu (stała zasada Piotra, 2026-12-12, ED Official):** czarny tekst = token **Text Black**, wyszarzony = token **Text Grey** - w presetach,
   tekstach i komponentach, na każdym breakpoincie. Nigdy kolor tekstu wpisany ręcznie. Szczegóły: `docs/design-system.md` → Kolory.
   To samo dotyczy elementów przy czarnym tekście (podkreślenia, strzałki, ikony, linie pod paskami) - kolor Text Black (2026-12-12).
