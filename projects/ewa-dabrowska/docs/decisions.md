@@ -74,6 +74,9 @@ Decyzja Piotra: „zmieńmy jednak wszędzie na mobile padding boczny strony: 16
 - Sprawdzenie możliwe tylko na prawdziwym iPhonie po publikacji (podgląd we Framerze i Chrome nie pokazują pasków Safari). Cofnięcie: przywrócić fill Line na `Ov5Codofq` i usunąć `GkfSMSAFU`, albo historia wersji Framera.
 - **Zasada na przyszłość:** duże elementy sticky/fixed (np. stopka z odsłanianiem) nie powinny mieć własnego tła innego niż tło strony - tło dawać ramce w środku.
 
+### 2026-12-16 · ED Official: szybsza zmiana map na Phone - ✅
+Prośba Piotra („na mobile zmiana obrazków z trochę szybszą tranzycją”). Przejście w komponencie map frame jest ustawione w wariantach i nie da się go zmienić osobno dla breakpointu, więc powstało 5 wariantów „(Phone)” z przejściem 0,8 s / opóźnienie 0,1 s (zamiast 1,2 s / 0,2 s), a instancja mapy na Phone przełącza się między nimi. Desktop i Tablet bez zmian. Koszt: zmiany rycin i pinezek trzeba robić w obu zestawach. Do sprawdzenia w Preview.
+
 ### 2026-12-16 · ED Official: nagłówek Locations w stałej odległości od góry ekranu - 🟡 (na próbę)
 Prośba Piotra: „Discover the art on site” zawsze w tej samej odległości od górnej krawędzi ekranu. Ramka sticky `xvrSBsd1Q`: wyrównanie zawartości do góry zamiast do środka, padding górny 120 px (D/T/P; wcześniej 40 i centrowanie, mapa ok. 20 px poniżej środka ekranu). Mapa stoi 40 px pod nagłówkiem. Piotr: „zobaczmy jak to wyjdzie” - do oceny w Preview (także moment wjazdu kafelków względem mapy). Cofnięcie: distribution center + padding górny 40.
 
