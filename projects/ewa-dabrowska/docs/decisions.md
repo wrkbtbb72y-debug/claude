@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: pasek nawigacji na Phone 68 px (było 80) - ✅ do sprawdzenia w Preview
+- Prośba Piotra. Szablon Navi-Footer `eXZyJj6ik`, breakpoint Phone S: instancja `top-bar` `WqXfnilYrk71iw8WZV` wysokość auto → **68 px** (komponent navi-top `kXt1_NbzS` ma 80 px; Desktop / Tablet / Tablet landscape bez zmian, 80 px). Działa na każdej stronie z szablonem. Boczny padding 16 px bez zmian.
+- Override `withNaviReveal` (`Overrides/FooterReveal.tsx`) owijał pasek w `motion.div` bez wysokości, więc przy stałej wysokości instancji pasek znikał (wysokość 0). Poprawka: `height: "100%"` w stylu tego `motion.div`. Przy wysokości auto (D/T) bez różnicy.
+- Nie sprawdzone w Preview (przeglądarka w aplikacji Claude nie była zalogowana do Framera). Cofnięcie: historia wersji Framera.
+
 ### 2026-12-16 · ED Official: boczny padding na Phone z powrotem 16 px - ✅ do sprawdzenia w Preview
 Decyzja Piotra: „zmieńmy jednak wszędzie na mobile padding boczny strony: 16 px” (cofa próbę z 15.12, niżej). Na Phone 12 → 16 w tych samych miejscach: Home (Hero, v, Scroll runway, About + sticky-scope, piny „bottom elements” i bar-line), `/projects` (Intro-section, Projects, Locations, ukryta ramka `OtSxet19v`), szablon Navi-Footer Phone S (footer-top, footer-bottom, top-bar paddingNavi) i Footer Bar (warianty Phone: text&icon, bar-line). Ramka footer-bg (absolute 100 %) i kafelki Locations nie mają bocznych paddingów strony - bez zmian. Ramka „status” w `/projects` zostaje 12 (to wewnętrzny odstęp, był 12 przed próbą).
 
