@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-16 · ED Official: paski Safari zmieniające kolor - wycofane, paski zawsze białe - ✅ (decyzja Piotra)
+- Piotr: „nie działa, usuń to wszystko i zrób tak, by te paski były zawsze białe”.
+- Usunięte wszystkie ramki Safari (szablon i strony) i cele scrolla na `main` (Home `s4sW0h3St`, Projects `xOk9Itpre`). Zostaje stopka bez własnego tła (`footer-bg` `GkfSMSAFU`, wpis o stopce niżej) - inaczej paski byłyby szare.
+- Zmienna szablonu **tło strony** `yXDZGbUSD` (tło `body`) na Home i Projects = **Paper** (było Night). Safari bierze z niej kolor pasków, gdy przy krawędzi nie ma elementu fixed/sticky z tłem. Widać ją tylko przy przeciągnięciu strony za koniec.
+- Uwaga: przyklejone elementy z własnym tłem na Home (np. pasek About `ajV8mxNu0` - Night) mogą nadal chwilowo przyciemnić górny pasek, gdy są przy krawędzi.
+- Wpisy wyżej o ramkach Safari są historią; instrukcja `jak-zrobic-paski-safari.md` usunięta.
+
 ### 2026-12-16 · ED Official: dolny pasek Safari cały czas szary - próg 1 → 0 - 🟡 do sprawdzenia na iPhonie
 - Piotr: górny pasek zmienia się dobrze, dolny cały czas szary.
 - Przyczyna: próg (threshold) w Appear „Scroll Section” to część celu, która musi być na ekranie (0 = dowolny kawałek, 1 = cały). `main` nigdy nie mieści się cały na ekranie, więc dolne ramki nigdy się nie pokazywały. Moje założenie „1 = dół ekranu” było błędne.
