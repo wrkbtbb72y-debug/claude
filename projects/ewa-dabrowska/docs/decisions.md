@@ -2988,3 +2988,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-16 - ED Official, Locations: ramka map frame = wymiar rycin
 - Decyzja (Piotr, dla łatwiejszej pracy we Framerze): ramka komponentu map frame `R9mXNEqJ8` ma teraz wymiar rycin (wszystkie 3230 × 1930). Warianty 1300 × 775,5 px, ryciny 100 %, Pełzacze 114,18 % (zostaje powiększona dla pinezki). Instancja na stronie i niewidoczna kopia: 91,224 % / maxWidth 1205,5 px na D/T, 162,9 % na Phone, proporcje 1,67 - ryciny w tym samym miejscu i rozmiarze, skalują się jak wcześniej.
 - Phone (wybór Piotra na karcie „Ramka = ryciny, telefon wyżej”): ramka jest wyższa, więc wyśrodkowany w pionie blok nagłówek + mapa podjechał ok. 58 px w górę (przy 390 px). Teraz środkowana jest prawdziwa rycina, nie mniejsza ramka.
+
+## 2026-12-16 - ED Official, Locations: niższy limit mapy na dużych ekranach
+- Zgłoszenie Piotra: na dużych ekranach ryciny wystają poza dolną krawędź ekranu. Limit szerokości mapy (instancja `sfWs_OIYt` i kopia `Xz6xhrCud`, D/T) zmniejszony z 1205,5 px (= dawne 740 px ramki) do **1040 px** szerokości ryciny (ok. 620 px wysokości, Pełzacze ok. 710). Przy nagłówku 120 px od góry najniższa rycina kończy się ok. 920 px od góry, czyli mieści się w oknie przeglądarki na ekranie 1920 × 1080.
+- Do ok. 1240 px szerokości ekranu nic się nie zmienia; powyżej mapa zostaje w tym rozmiarze. Framer nie pozwala ustawić limitu zależnego od wysokości ekranu (maxWidth przyjmuje tylko px i %), więc na niskich ekranach (np. laptop 1440 × 900) ryciny mogą dalej sięgać dołu.
