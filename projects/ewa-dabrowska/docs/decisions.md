@@ -16,6 +16,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Wynik: **329 → 89 punktów** (3 wektory: 134 → 35, 123 → 35, 72 → 19). Krzywe dopasowane na nowo (Bézier), końce kresek bez zmian, odchylenie maks. ok. 0,15 jednostki (ok. ¼ grubości kreski 0,65) - na oko nie do odróżnienia. Grubość, zaokrąglone końce i łączenia jak w oryginale.
 - Oryginał zostaje obok jako kopia zapasowa: ramka `839:2` „… - oryginał (kopia zapasowa)”. Porównanie: `/mnt/project-files/logo/logo-navi-uproszczone-porownanie.png`.
 - Pliki SVG logo w Framerze i w `/mnt/project-files/logo/` nie były zmieniane.
+- Potem (prośba Piotra): **każda litera osobnym kształtem** - 12 wektorów w ramce `834:426`, nazwanych literami: E `841:2`, w `841:3`, a `841:4`, D `841:5`, ą `841:6` (z ogonkiem), b `841:7`, r `841:8`, o `841:9`, w `841:10`, s `841:11`, k `841:12`, a `841:13`. Kreski łączące litery zostały przy literze, z której wychodzą (np. wyjście „w” do „s”). Dawne 3 wektory usunięte. Podgląd: `/mnt/project-files/logo/logo-navi-litery-osobno.png`.
 
 ### 2026-12-16 · ED Official: paski Safari - szary przy stopce, Home przerobione na ramki - 🟡 do sprawdzenia na iPhonie
 - Piotr po publikacji: na Projects działa, tylko na stopce paski zostają białe.
