@@ -181,7 +181,7 @@ Powód „Błędne dane o dostępie do Internetu” skrócony do „Błędne dan
 Statusy korekt w liczbie mnogiej, jak weryfikacje: **Nowe, Odebrane, W toku, Zamknięte** (było Nowa / Odebrana / Zamknięta).
 2026-12-17, uwaga p.bender w Figmie, zaakceptowana przez użytkownika. Zmienione w ramce „mc” `9634:310` (DL `9634:311`,
 Tablet `9634:638`, Mobile `9634:939`): teksty legend i nazwy warstw w kartach „Wszystkie korekty” i „Ostatnie 5 dni (korekty)”.
-Starsza ramka „mc” `9511:1735` (DL `9509:238`) ma jeszcze formy żeńskie.
+Tak samo w starszej ramce „mc” `9511:1735` (DL `9509:238`, Tablet `9521:310`, Mobile `9521:767`).
 
 ## Otwarte pytania (TODO)
 
