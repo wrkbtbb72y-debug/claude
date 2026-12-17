@@ -2635,6 +2635,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   `11744:1481`). Nowe przypadki z kreską u góry jak dotychczasowe; siatki z dolnym paddingiem 80, nagłówek sekcji padding
   dolny 8 → 40. Pusta ramka „Zalążki pól…” `11654:2` usunięta.
 
+- **2026-12-17 - ORYGINAŁ (prośba użytkownika, wybór „Przypisz wszystkie style”): style tekstowe na makietach „2. O Nas/O Portalu”** (`514:9098`; makiety DL `3971:53575`, DS `3971:54346`, T `3971:52341`, M `3971:53091`). Żaden tekst nie miał stylu; przypisane 92 teksty wg presetów strony O portalu we Framerze (`MREPYZ1D5`), style z grupy breakpointu: okruszki → Breadcrumbs, tytuł → H1, lead → Body 2, „Portal KRONIK@” / „Cyfrowa archiwizacja” / „Dowiedz się więcej” → H2, nagłówki kart i „Zintegrowana wyszukiwarka…” → H4, opisy kart i 3 akapity → Body 3, „Skorzystaj z bazy wiedzy…” → Body 1, przycisk „Pomoc” → Button. Wygląd części tekstów się zmienił (H1 42 → 38, H2 DL 32 → 28, interlinie 140/172 → 120/150 %) - świadoma decyzja użytkownika. Menu, stopka i pasek gov.pl bez zmian (bez styli, jak we Framerze).
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
