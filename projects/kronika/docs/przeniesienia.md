@@ -413,3 +413,4 @@ pozycja dostaje `[x]`.
 - 2026-12-17, wyróżniona aktualność (4 breakpointy): tytuł ze stylu „H2 - Nazwy sekcji” na „H4 - Nagłówki” z grupy breakpointu (jak tytuły kart; prośba użytkownika). „Czytaj więcej” w „Frame 2” przesunięte, żeby zostało 20 pod zajawką.
 - 2026-12-17, karta „Jak szybko znaleźć obiekt?” (4 breakpointy): tytuł skrócony do „Jak szybko znaleźć obiekt? Przewodnik po wyszukiwarce” (bez „zaawansowanej”), żeby na DS mieścił się w 2 linijkach. We Framerze (CMS Aktualności) tytuł nadal stary.
 - 2026-12-17 (prośba użytkownika): „Czytaj więcej” 12 px pod zajawką wszędzie (wyróżniona + 24 karty, 4 breakpointy; było 20).
+- 2026-12-17 (prośba użytkownika): odstęp data → tytuł 12 px wszędzie (odstęp w „Tekst” / „Treść”, wyróżniona + 24 karty, 4 breakpointy; było 16). Teraz: data → tytuł 12, tytuł → zajawka 16, zajawka → „Czytaj więcej” 12.
