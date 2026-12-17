@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-17 · ED Official: pasek nawigacji 68 px na wszystkich breakpointach - ✅ do sprawdzenia w Preview
+- Prośba Piotra. Szablon Navi-Footer: instancja `top-bar` (`k71iw8WZV` i jej odpowiedniki na Tablet, Tablet landscape, Phone S) ma wysokość **68 px** wszędzie (Desktop i oba Tablety: było auto = 80 px z komponentu). Komponent navi-top bez zmian (80 px domyślnie).
+- Pasek jest `fixed`, nad treścią, więc nie zmienia układu stron: mapa w Locations (sticky `xvrSBsd1Q`, padding górny 100 px na D/T) stoi tam, gdzie stała. Pod paskiem jest teraz o 12 px więcej wolnego miejsca.
+- Bez publikacji; cofnięcie w historii wersji Framera.
+
 ### 2026-12-17 · ED Official `/projects`: Pełzacze v10 na stronie - ✅ (do sprawdzenia w Preview)
 Piotr: „podmień”. Plik `content/mapy/location-pelz-v10-map.webp` wgrany jako `Adl7drgpP5YIn2XrY0avgp66n0.webp`. Warstwa „4 Pełzacze” `J0UKK4bEs` w map frame `R9mXNEqJ8` - fill podmieniony we **wszystkich 10 wariantach** (Variant 1-4, Start i kopie Phone). Wymiary warstwy, alt-text i pinezka `Z3e7CfwP6` bez zmian (v10 ma ten sam kadr co v9, pinezka w tym samym punkcie rysunku - sprawdzone screenshotem Variant 4 i Variant 4 (Phone)). Poprzedni fill: `N5jfgai5MWqt8FXJn1c9Nb8XzI` (v9). Cofnięcie: historia wersji Framera.
 
