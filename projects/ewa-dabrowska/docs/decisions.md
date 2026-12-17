@@ -3030,3 +3030,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-17 - ED Official, Locations: szerokie ryciny od Piotra (3540 × 1570)
 - Piotr przygotował szersze ryciny „na całą szerokość” (proporcje ok. 2,25 : 1): `1_herd-szerokie.webp`, `2_sloneczny-szerokie.webp`, `3_klos-szerokie.webp`, `4_pelzacze-szerokie.webp` (kopie w project-files `ewa-dabrowska/mapa-przyciecie/`). Herd, Słoneczny i Kłos mają względem poprzednich obcięte 124 px z lewej i dorysowaną prawą część; Pełzacze bez przesunięcia.
 - Map frame `R9mXNEqJ8`: warianty 1424,8 × 631,9 px (wysokość bez zmian). Pinezki X: Herd/Słoneczny/Kłos **23,62 %**, Pełzacze **23,76 %** (Y bez zmian 44,76 / 43,16 %) - te same miejsca rysunku. Instancja i kopia `Xz6xhrCud`: D/T szer. **100 %**, maxWidth **1403 px**, proporcje 2,25; Phone **178,5 %**. Wysokość mapy taka jak wcześniej, szerokość wypełnia sekcję (do limitu).
+
+## 2026-12-17 - ED Official, Locations: nowa rycina Herd („1 herd 2”)
+- Piotr podmienił pierwszą rycinę: `1_herd-2.webp` (3540 × 1570, kopia w project-files `ewa-dabrowska/mapa-przyciecie/`). Rysunek przesunięty o 44 px w lewo względem poprzedniego szerokiego pliku, więc pinezka Herd `mKOdqZRCM` X **22,38 %** (Y bez zmian 44,76 %) - to samo miejsce rysunku, wszystkie 10 wariantów.
+- Przy okazji rozstawione warianty map frame na canvasie komponentu (co 1524 px, Phone w drugim rzędzie, top 800), bo po poszerzeniu nachodziły na siebie.
