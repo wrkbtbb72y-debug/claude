@@ -392,3 +392,4 @@ pozycja dostaje `[x]`.
 - 2026-12-17, Kontakt Mobile: grupa pinezki `12302:4918` naprawiona (usunięta zagnieżdżona ramka z pozycją absolutną). Teraz auto layout pionowy, wyśrodkowany: link „Zobacz jak dojechać” nad pinezką, odstęp 6, ostrze pinezki w tym samym miejscu na grafice.
 - 2026-12-17, Kontakt (4 breakpointy w sekcji `12306:9562`): link „Zobacz jak dojechać” ma styl „Wszystkie breakpointy/Button” (15 px, 450). Styl jest jeden dla wszystkich breakpointów, podkreślenie zostawione jako nadpisanie (zasada: linki zawsze podkreślone).
 - 2026-12-17, Kontakt (4 breakpointy): pole linku „Zobacz jak dojechać” ma padding 10 góra/dół (było 6), boki 16, wysokość 36.
+- 2026-12-17, Kontakt, sekcja `12306:9562`: odstęp między makietami breakpointów 48 px (zasada projektu), sekcja zwężona do 4208 px.
