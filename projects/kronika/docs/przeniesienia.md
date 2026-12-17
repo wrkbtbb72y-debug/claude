@@ -380,3 +380,9 @@ pozycja dostaje `[x]`.
 - Na stronie „Aktualności” (`12173:2`) przy makietach „AKTUALNE” dodana grupa „Strzałki - teksty bez stylu tekstowego” (`12300:10704`, 39 czerwonych strzałek). Labelka „AKTUALNE” przesunięta 220 px wyżej, żeby zrobić miejsce na strzałki.
 - Wszystkie teksty bez stylu siedzą w komponentach „Podwójna nawigacja” (gov.pl, Serwis RP, Mój Gov, menu, A+, EN, Zaloguj się) i „Footer desktop” na DS/T/M (nagłówki kolumn i teksty prawne). Treść strony ma style wszędzie.
 - Strzałki to znacznik roboczy - nie przenosić do oryginału.
+- 2026-12-17, Kontakt (strona `12173:3`), grafika miasta niższa (szefowa: za wysoka), dwie wersje na kopiach `12223:26236`:
+  - wersja 1 `12299:2`: odstęp kafelki → grafika 200 → 80, dół grafiki wygaszony maską z gradientem (ramka 430 px, „Maska - wygaszenie dołu”);
+  - wersja 2 `12299:187`: bez maski, kreski drzew skrócone od dołu o ok. 70 px (retusz nałożony na obraz, grupa „Grafika liniowa - skrócone kreski”), ramka przycięta do 490 px.
+- 2026-12-17, Kontakt układ Mapa E na pozostałych breakpointach (na bazie wersji 1): Desktop Small `12302:1537` (kafelki 1fr + mapa 2fr), Tablet `12302:2707` (kafelki obok siebie, mapa pod nimi), Mobile `12302:3803` (wszystko w kolumnie, mapa 300 px, grafika przycięta do środka). Style tekstu przełączone na grupy breakpointu. Nawigacja, hero i stopka z ramek `12179:*`.
+- 2026-12-17, czerwone strzałki (grupy „Teksty bez stylu - …”) przy tekstach bez stylu tekstowego na makietach Kontakt: teksty w kafelkach (nazwa, adres, „Adres e-mail”) oraz teksty w komponentach nawigacji gov.pl/Kronika i stopki.
+- Uwaga techniczna: `clone()` i `currentPage` w Figma MCP potrafią trafić na stronę otwartą przez inny wątek. Po utworzeniu węzła sprawdzaj jego stronę i przenoś na właściwą.
