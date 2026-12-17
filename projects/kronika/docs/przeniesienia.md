@@ -435,3 +435,8 @@ pozycja dostaje `[x]`.
 - Zmiany w kopiach: data→tytuł 8, tytuł→zajawka 12, zajawka→„Czytaj więcej” 20 (auto layout); „Czytaj więcej” wyrównane do dołu kart w rzędzie (najwyższa karta hug, pozostałe fill + space-between); tytuły łamane ręcznie (bez wdów i jednoliterowych spójników na końcu linii).
 - Zajawka wyróżnionej aktualności bez zmian szerokości (na DL już ok. 600 px, ok. 75 znaków).
 - Zrzut: /mnt/project-files/kronika-aktualnosci/Aktualnosci-wariant-typografia-wszystkie-breakpointy.png. Czeka na decyzję użytkownika.
+
+## 2026-12-17 - Aktualności: wariant typografii kart przyjęty jako aktualny
+- Użytkownik zatwierdził wariant typografii kart. Kopie przeniesione pod etykietę „AKTUALNE” jako „Aktualności - <bp> (wersja końcowa)”: DL 11876:6037, DS 11876:6685, T 11876:7328, M 11876:7959.
+- Poprzednie makiety (11799:9043, 8738, 8838, 8939) w sekcji 11876:6036 „ARCHIWUM - Aktualności przed zmianą typografii kart (17.12)”. Nic nie usunięto.
+- Uwaga: stare ID z wcześniejszych notatek (np. 11799:9061, 11822:3831) dotyczą teraz wersji archiwalnej.
