@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-17 · ED robocze `/prace`: hover kafelków = przechył 3D z 9 strefami (bez kodu) - ✅ do sprawdzenia w Preview
+- Prośba Piotra (nagranie z efektem „kartki” za kursorem, wybór wersji z 9 strefami, projekt ED robocze). Natywnie, bez komponentów kodowych.
+- Komponent **work-image-reveal** `JdB4oBX5E`: w `media` nowa warstwa **hover-zones (9 stref)** `M0QsAfK3t` (absolute, piny 0, siatka 3×3, zIndex 2, przezroczysta). Każda strefa (`zone TL…BR`) ma Mouse Enter → Set Variant na swój wariant **Tilt TL…BR**. `media` ma Mouse Leave → Rest.
+- 9 nowych wariantów (Tilt TL `XkhB3oj97`, TC `DG7U1rW9Q`, TR `dxtvBlpfF`, ML `aDzBXKiZp`, MC `i42dKhZZ6`, MR `WTaWRZdnK`, BL `T07GlApza`, BC `P3ZYiY7sY`, BR `oK9ZaA4bB`): okienko `wZbDNpTba` ma perspektywę 1200 px, w wariancie rotateX ±8° (góra/dół) i rotateY ±8° (lewo/prawo) - strona pod kursorem odchodzi w głąb, środek tylko scale 1.02. Przejście: sprężyna (stiffness 260, damping 26) na okienku i wariancie Rest.
+- **Stary hover (gest) `IWTWSFIQt` usunięty**, bo kolidował z przechyłem. Miał: okienko boki i dół −6 px, image scale 1.01, podpis translateX −6 px, 0,3 s. Cofnięcie całości: historia wersji Framera.
+- Uwaga: na dotyku stuknięcie może zostawić przechył do kolejnego stuknięcia obok. ED Official bez zmian (tam hover usunięty, wariant Static).
+- Preview nie sprawdzony przez Claude (przeglądarka Claude nie jest zalogowana do Framera) - sprawdza Piotr.
+
 ### 2026-12-17 · ED Official `/projects`: lista w widoku Grid bez efektu hover - ✅ (do sprawdzenia w Preview)
 Prośba Piotra: „usuń obecny efekt na hover na liście w widoku kafelkowym”. 4 instancje **work-image-reveal** w kolumnach Grid (`cgODXPdx0`, `L4o0WtZ42`, `IlN1Oz2E0`, `fc9vCf4cs`) przełączone na Desktop na wariant **Static (bez hover)** `lGKF24aRz` (Tablet dziedziczy, Phone miał go już od 15.12). Komponent bez zmian - wariant Rest z hoverem `QId4wbNB4` zostaje do ewentualnego nowego efektu (inspiracje: `docs/hover-inspiracje.md`). Wygląd w spoczynku identyczny. Widok List (kurtyna hover) bez zmian. Cofnięcie: wariant Rest na tych 4 instancjach albo historia wersji Framera. Preview nie sprawdzony przez Claude - przeglądarka Claude nie jest zalogowana do Framera.
 
