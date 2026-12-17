@@ -375,3 +375,8 @@ pozycja dostaje `[x]`.
       2026-12-16: wersja końcowa (4 makiety) przeniesiona na samą górę strony „Aktualności” (y −5543) i oznaczona etykietą
       „AKTUALNE” `12297:9554` (zielony napis 48 px + gruba zielona kreska 16 px nad całym rzędem) - prośba użytkownika,
       żeby było widać, która wersja jest najnowsza. Etykieta tylko w kopii roboczej, do oryginału jej nie przenosić.
+
+### 2026-12-17 - Aktualności: strzałki przy tekstach bez stylu tekstowego (tylko kopia)
+- Na stronie „Aktualności” (`12173:2`) przy makietach „AKTUALNE” dodana grupa „Strzałki - teksty bez stylu tekstowego” (`12300:10704`, 39 czerwonych strzałek). Labelka „AKTUALNE” przesunięta 220 px wyżej, żeby zrobić miejsce na strzałki.
+- Wszystkie teksty bez stylu siedzą w komponentach „Podwójna nawigacja” (gov.pl, Serwis RP, Mój Gov, menu, A+, EN, Zaloguj się) i „Footer desktop” na DS/T/M (nagłówki kolumn i teksty prawne). Treść strony ma style wszędzie.
+- Strzałki to znacznik roboczy - nie przenosić do oryginału.
