@@ -3020,3 +3020,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ## 2026-12-17 - ED Official, Locations: szersza mapa na dużych ekranach, środek pod menu
 - Decyzja (Piotr, karta „Środek pod menu, 1280 px”): limit szerokości mapy (instancja `sfWs_OIYt` i kopia `Xz6xhrCud`, D/T) **1280 px** (wcześniej 1040). Żeby nagłówek nie wjeżdżał pod menu z logo, ramki sticky `xvrSBsd1Q` i `xqzW9nrhj` na D/T mają padding górny **100 px** (miejsce na menu) - mapa jest wyśrodkowana w przestrzeni pod menu, nie na całej wysokości ekranu. Phone bez zmian.
+
+## 2026-12-17 - Figma: ryciny z Framera do dorysowania z prawej
+- Prośba Piotra: ryciny mają być dorysowane z prawej, żeby mogły iść na całą szerokość ekranu przy tej samej wysokości. W Figmie „E.D. Web”, strona `logo`, ramka `880:6` (nad `855:454`): 4 ryciny PNG dokładnie z ED Official (`*-ciete2` / `mapa-4-pelzacze-v10-ciete2`, 3230 × 1570), a obok każdej czerwony prostokąt **311 × 1570 px** = brakujące 8,8 % (mapa ma 91,224 % szerokości, 3230 × 8,776 / 91,224 ≈ 311).
+- Uwaga: powyżej ok. 1403 px szerokości okna mapa ma limit 1280 px, więc pas po prawej jest tam szerszy niż 8,8 %.
