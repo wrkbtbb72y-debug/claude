@@ -3046,3 +3046,6 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-17 - ED Official, Locations: odstęp na końcu sekcji
 - Zgłoszenie Piotra (nagranie): na końcu sekcji stopka podjeżdżała pod ostatnią rycinę i ją przycinała. Wrapper `pLJXWn4ta` dostał padding dolny **160 px** (D/T) / **120 px** (Phone), więc mapa odkleja się wcześniej i pod nią zostaje wolne miejsce przed stopką.
 - Ramka z nagłówkiem nad kafelkami `yJ0fsTUQF`: bottom = ten sam padding (160 / 120), żeby nagłówek odklejał się razem z mapą. Zasada: top i bottom `yJ0fsTUQF` = padding górny i dolny Wrappera na danym breakpoincie.
+
+## 2026-12-17 - ED Official, Locations: pinezki 30 px w lewo
+- Prośba Piotra: wszystkie 4 pinezki przesunięte o 30 px w lewo (liczone w komponencie map frame, szer. 1424,8 px = 2,11 %; na stronie przesunięcie skaluje się z mapą). Nowe X: Herd **20,27 %**, Słoneczny i Kłos **21,51 %**, Pełzacze **21,65 %**, we wszystkich 10 wariantach.
