@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-17 · ED robocze `/prace`: podkreślenie tytułu kafelka na hover - ✅ do sprawdzenia w Preview
+- Prośba Piotra: podkreślenie wjeżdża od lewej do prawej na hover, po zjechaniu wyjeżdża od prawej do lewej. Natywnie.
+- work-image-reveal `JdB4oBX5E`: Title `sRhF6RjZR` (szerokość auto) przeniesiony do nowej ramki **title + underline** `rbLYDWOzl` (stack pionowy, gap 2 px, szerokość auto), pod nim **underline** `kmf_neYhW` (1 px, kolor Ink, przejście 0,4 s). Rest: szerokość 0 px; wszystkie warianty Tilt i nowy **Hover caption** `VSG0e8v3k`: 100 %. Linia rośnie od lewej i chowa się w lewo.
+- Podpis `Q2xrulhUm` ma Mouse Enter → Hover caption (podkreślenie bez przechyłu zdjęcia). Mouse Leave przeniesiony z `media` na cały wariant Rest `CrL47b_tc` - kafelek wraca do spoczynku po zjechaniu z całości (zdjęcie + podpis).
+- Uwaga: `scaleX` nie jest dostępne w API, dlatego animowana jest szerokość.
+
 ### 2026-12-17 · ED robocze `/prace`: hover kafelków = przechył 3D z 9 strefami (bez kodu) - ✅ do sprawdzenia w Preview
 - Prośba Piotra (nagranie z efektem „kartki” za kursorem, wybór wersji z 9 strefami, projekt ED robocze). Natywnie, bez komponentów kodowych.
 - Komponent **work-image-reveal** `JdB4oBX5E`: w `media` nowa warstwa **hover-zones (9 stref)** `M0QsAfK3t` (absolute, piny 0, siatka 3×3, zIndex 2, przezroczysta). Każda strefa (`zone TL…BR`) ma Mouse Enter → Set Variant na swój wariant **Tilt TL…BR**. `media` ma Mouse Leave → Rest.
