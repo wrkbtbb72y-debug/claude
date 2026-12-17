@@ -226,7 +226,7 @@ Pole Works offset na Desktop Large już nie działa (nie ma rzędów) - zostaje 
 column 2 **92** · column 3 **96** · column 4 **100** (krok 4 pkt; Scroll Speed ustawiony jawnie; 2026-12-01 próba 89 / 93 / 95 / 100 wycofana). Testowane też: schody 100 / 92 / 84 / 76,
 schody odwrócone z krokiem 8: 76 / 84 / 92 / 100. Testowane wcześniej: łuk 100 / 86 / 78 / 94, fala 100 / 82 / 94 / 76. Lenis `z2yv6jO9T` włączony także na Desktop.
 Komponent **work-image-reveal** `JdB4oBX5E` (używany tylko na `/prace`, 4 instancje):
-- **od 2026-12-17 hover = przechył 3D z 9 strefami** (stary gest Hover `IWTWSFIQt` usunięty): warstwa hover-zones `M0QsAfK3t` (siatka 3×3 w `media`, zIndex 2) → Mouse Enter → warianty Tilt TL…BR (okienko perspektywa 1200 px, rotateX/rotateY ±5° (było 8°), sprężyna); `media` Mouse Leave → Rest. ID wariantów w decisions.md.
+- **od 2026-12-17 hover = przechył 3D z 9 strefami** (stary gest Hover `IWTWSFIQt` usunięty): warstwa hover-zones `M0QsAfK3t` (siatka 3×3 w `media`, zIndex 2) → Mouse Enter → warianty Tilt TL…BR (okienko perspektywa 1200 px, rotateX/rotateY ±4° (było 8°, potem 5°), sprężyna); `media` Mouse Leave → Rest. ID wariantów w decisions.md.
 - `ooxklHie1` image (większe o 6 px) - pozycja jak przed 2026-11-30 (Rest góra 0 / boki i dół −6, Hover piny 0 + scale 1.01),
   **bez** Scroll Speed (głębia w kadrze usunięta 2026-11-30, zob. decisions.md), bez wypełnienia - zdjęcie jest w dziecku:
 - w nim **photo** `KVkKJJlzH` (Cover image, piny 0), bez efektów;
