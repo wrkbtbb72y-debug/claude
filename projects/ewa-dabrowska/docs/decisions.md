@@ -3059,3 +3059,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ## 2026-12-17 - ED Official, Locations: mniejsza pinezka na telefonie
 - Wybór Piotra (karta): na Phone pinezka **20 × 27 px** (wcześniej 25 × 34, Desktop/Tablet bez zmian). Zmienione w 5 wariantach „(Phone)” map frame: ramka pinezki szer. 20 px, SVG 20 × 27 px (przypięte do dołu, więc czubek zostaje w tym samym miejscu).
+
+## 2026-12-17 - ED Official, Locations (Phone): koniec sekcji w połowie odstępu pod mapą
+- Prośba Piotra: na telefonie na koniec scrolla sekcji tło poniżej ma podjechać do połowy odległości między dolną krawędzią ryciny a dolną krawędzią ekranu (mapa jeszcze stoi). Rozwiązanie bez kodu: ramki sticky `oDR5W1m24xvrSBsd1Q` i kopia `oDR5W1m24xqzW9nrhj` mają na Phone wysokość **85vh** i padding górny **104 px** (mapa dalej mniej więcej na środku ekranu), Wrapper bez dolnego paddingu, `yJ0fsTUQF` bottom 0. Sekcja kończy się więc na 85 % wysokości ekranu, a mapa zaczyna odjeżdżać dopiero wtedy.
+- Przybliżenie: dokładne „pół odstępu” zależy od proporcji ekranu (Framer nie liczy wzorów); dobrane pod typowy telefon ok. 390 × 750, na bardzo wysokich ekranach różnica do ok. 25 px.
