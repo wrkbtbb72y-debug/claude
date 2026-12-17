@@ -407,3 +407,4 @@ pozycja dostaje `[x]`.
 ### 2026-12-17 - Aktualności w oryginale: bez kategorii w metadanych
 - Od 17.12 Aktualności są w oryginale (`XvZvAuEpnnShbbxSqZoseo`, strona „3. O Nas/Aktualności”, ramki DL `11799:9043`, DS `11799:8738`, T `11799:8838`, M `11799:8939`) i tam trwa praca.
 - Z ramek „Meta” we wszystkich artykułach (także wyróżnionym) usunięte etykiety kategorii i kropka; zostaje sama data.
+- 2026-12-17, wyróżniona aktualność, ramka „Tekst”: na DS, Tablecie i Mobile ta sama struktura co na DL (`11799:9063`): „Meta” + „Frame 2” (bez auto layoutu) z „Frame 1” (auto layout pionowy: tytuł + zajawka, teksty o stałej szerokości) i „Czytaj więcej” pod spodem. Odstępy bez zmian (DS 20, T 16, M 12), wygląd identyczny. Nowe ramki: DS `11822:3831`/`11822:3832`, T `11822:3833`/`11822:3834`, M `11822:3835`/`11822:3836`.
