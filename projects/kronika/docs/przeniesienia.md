@@ -403,3 +403,7 @@ pozycja dostaje `[x]`.
 - 2026-12-17, Kontakt (4 breakpointy): pole linku „Zobacz jak dojechać” ma padding 10 góra/dół (było 6), boki 16, wysokość 36.
 - 2026-12-17, Kontakt, sekcja `12306:9562`: odstęp między makietami breakpointów 48 px (zasada projektu), sekcja zwężona do 4208 px.
 - 2026-12-17 (później): strzałki usunięte na prośbę użytkownika, labelka „AKTUALNE” wróciła na poprzednie miejsce.
+
+### 2026-12-17 - Aktualności w oryginale: bez kategorii w metadanych
+- Od 17.12 Aktualności są w oryginale (`XvZvAuEpnnShbbxSqZoseo`, strona „3. O Nas/Aktualności”, ramki DL `11799:9043`, DS `11799:8738`, T `11799:8838`, M `11799:8939`) i tam trwa praca.
+- Z ramek „Meta” we wszystkich artykułach (także wyróżnionym) usunięte etykiety kategorii i kropka; zostaje sama data.
