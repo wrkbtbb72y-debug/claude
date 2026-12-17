@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-17 · ED Official `/projects`: cieńsze linie w grafikach Intro (Słoneczny Stwór, Stado) - ✅
+- Prośba Piotra: „odrobinę mniejsza grubość linii” w grafikach liniowych Intro-section `S26bLNKJM`.
+- Wszystkie ścieżki w wektorach `FsIqu9jCc` (Słoneczny Stwór) i `kp_KWRP8Q` (Stado) pocienione ×0,85. Desktop (Tablet dziedziczy): 1,8 → 1,53, 2,1 → 1,79, 1,66 → 1,41 px. Phone ma własne grubości (override), też ×0,85: 1,48 → 1,26, 1,35 → 1,15, 2,3 → 1,95, 2 → 1,7 px. Kolor, kształty i rozmiary bez zmian. Ukryta ramka `OtSxet19v` (instancja Stado) nie ruszana.
+- Sprawdzone w Preview (Desktop 1200, Phone 390) i na screenshotach wszystkich breakpointów. Bez publikacji; cofnięcie w historii wersji Framera.
+
 ### 2026-12-17 · ED Official: pasek nawigacji 68 px na wszystkich breakpointach - ✅ do sprawdzenia w Preview
 - Prośba Piotra. Szablon Navi-Footer: instancja `top-bar` (`k71iw8WZV` i jej odpowiedniki na Tablet, Tablet landscape, Phone S) ma wysokość **68 px** wszędzie (Desktop i oba Tablety: było auto = 80 px z komponentu). Komponent navi-top bez zmian (80 px domyślnie).
 - Pasek jest `fixed`, nad treścią, więc nie zmienia układu stron: mapa w Locations (sticky `xvrSBsd1Q`, padding górny 100 px na D/T) stoi tam, gdzie stała. Pod paskiem jest teraz o 12 px więcej wolnego miejsca.
