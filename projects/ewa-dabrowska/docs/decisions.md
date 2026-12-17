@@ -3056,3 +3056,6 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-17 - ED Official, Locations: zanik dołu Kłosa, słabszy zanik Pełzaczy
 - Korekta Piotra: zanik dołu miał dostać Kłos (czwarta mapa w obecnej kolejności). Kłos: `3_klos-zanik.webp`, przezroczystość maleje od 1000 do 1500 px (z 1570), jak w Słonecznym Stworze.
 - Pełzacze: zanik zostaje, ale słabszy - `4_pelzacze-zanik2.webp`, zaczyna się dopiero od 1200 px i łagodniej schodzi do dolnej krawędzi. Oba pliki we wszystkich 10 wariantach; kopie i podgląd w project-files `ewa-dabrowska/mapa-przyciecie/`.
+
+## 2026-12-17 - ED Official, Locations: mniejsza pinezka na telefonie
+- Wybór Piotra (karta): na Phone pinezka **20 × 27 px** (wcześniej 25 × 34, Desktop/Tablet bez zmian). Zmienione w 5 wariantach „(Phone)” map frame: ramka pinezki szer. 20 px, SVG 20 × 27 px (przypięte do dołu, więc czubek zostaje w tym samym miejscu).
