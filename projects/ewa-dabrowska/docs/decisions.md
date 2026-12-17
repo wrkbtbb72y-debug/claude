@@ -3012,3 +3012,6 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-17 - ED Official, Locations: Pełzacze bez powiększenia o 14 %
 - Decyzja (Piotr: „tak, ale niech pinezka się nie ruszy”): rycina Pełzaczy ma ten sam rozmiar co pozostałe (warstwa 100 % × 100 %, bez przesunięcia 6 px). Pinezka stoi w tym samym miejscu rysunku (przeliczona).
 - Przy okazji wszystkie 4 ryciny przycięte jeszcze raz wspólną linią **360 px** (zamiast 378), bo bez powiększenia rysunek Pełzaczy zaczyna się najwyżej (grzbiet gór). Pliki `*-ciete2.webp`, 3230 × 1570 (kopie w project-files `ewa-dabrowska/mapa-przyciecie/`). Warianty map frame 1300 × 631,9 px, pinezki Y 44,76 % (Pełzacze 43,16 %), instancje proporcje 2,06.
+
+## 2026-12-17 - ED Official, Locations: szersza mapa na dużych ekranach, środek pod menu
+- Decyzja (Piotr, karta „Środek pod menu, 1280 px”): limit szerokości mapy (instancja `sfWs_OIYt` i kopia `Xz6xhrCud`, D/T) **1280 px** (wcześniej 1040). Żeby nagłówek nie wjeżdżał pod menu z logo, ramki sticky `xvrSBsd1Q` i `xqzW9nrhj` na D/T mają padding górny **100 px** (miejsce na menu) - mapa jest wyśrodkowana w przestrzeni pod menu, nie na całej wysokości ekranu. Phone bez zmian.
