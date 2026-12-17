@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-17 · Figma: Pełzacze v10 - dorysowany dół i cieńsze linie (kopia) - 🟡
+Prośba Piotra: kopia ryciny Pełzaczy (Figma „E.D. Web”, strona logo, ramka porównania `855:454`, oryginał `857:17` bez zmian) z dorysowanym dołem, żeby rysunek kończył się na równi z Kłosem, i cieńszymi liniami jak w pozostałych 3 rycinach. Kopia: ramka **`867:2`** (obraz `867:5`), na prawo od oryginału. Jak: dół dorysowany z fragmentów łąki z tej samej ryciny (trawy, kreski, krzewinka, kamienie; większa skala bliżej widza), łączonych po szwach omijających kreski; rysunek kończy się ok. 1853 px (Kłos 1862 px) postrzępionym zanikiem. Potem całość pocieniona (szerokie kreski o ok. 2 px, cienkie o ok. 1 px; mediana grubości ok. 4 → 2,8 px, Kłos / Herd 2-2,8 px). Reszta rysunku nie przesunięta, więc pinezka byłaby w tym samym miejscu. Plik `content/mapy/location-pelz-v10-map.webp`, skrypty `rozszerzenia-skrypty/pelz_v10_extend.py` i `pelz_v10_thin.py`. **Framer bez zmian** (dalej v9) - czeka na decyzję Piotra.
+
 ### 2026-12-16 · ED Official: paski Safari zmieniające kolor - wycofane, paski zawsze białe - ✅ (decyzja Piotra)
 - Piotr: „nie działa, usuń to wszystko i zrób tak, by te paski były zawsze białe”.
 - Usunięte wszystkie ramki Safari (szablon i strony) i cele scrolla na `main` (Home `s4sW0h3St`, Projects `xOk9Itpre`). Zostaje stopka bez własnego tła (`footer-bg` `GkfSMSAFU`, wpis o stopce niżej) - inaczej paski byłyby szare.
