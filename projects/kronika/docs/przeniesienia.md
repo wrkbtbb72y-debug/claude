@@ -16,6 +16,15 @@ pozycja dostaje `[x]`.
       Uwagi: np. nowe komponenty, które trzeba przenieść razem z makietą.
 -->
 
+- [ ] 2026-12-17 - **Kontakt - aktualna wersja (4 breakpointy)** do oryginału.
+      Kopia: strona „Kontakt” `12173:3`, sekcja „KONTAKT - AKTUALNA WERSJA (wszystkie breakpointy)” `12306:9562`
+      (DL `12299:2`, DS `12302:1537`, T `12302:2707`, M `12302:3803`). Oryginał: strona „4. O Nas/Kontakt” `10925:60652`
+      (pusta w dniu wpisu) - wkleić całą sekcję.
+      Uwagi: po wklejeniu sprawdzić, czy instancje (Navi, gov_top_bar, Section heading, Breadcrumbs, stopka, ikony lucide,
+      przycisk Kopiuj) i style tekstu wskazują na oryginał. Przycisk „Przycisk Kopiuj (ikona)” `12229:3870` jest nowy -
+      przenieść też do tabeli „Nowe przyciski” na stronie Buttons.
+
+
 - [ ] 2026-12-01 - **Makiety strony głównej zsynchronizowane z Framerem (4 breakpointy)**: odstępy, paddingi,
       wymiary kart, kolumn i kafelków, tytuły sekcji, kolory tekstów (szczegóły w `../CLAUDE.md`, wpis 2026-12-01).
       Kopia: strona „1. Główna 2.0”, ramka „Frame 427319918” `10388:87095` z 4 makietami (Desktop Large `7373:100781`,
