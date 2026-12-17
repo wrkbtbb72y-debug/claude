@@ -3037,3 +3037,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ## 2026-12-17 - ED Official, Locations: zanik dolnej krawędzi ryciny Pełzaczy
 - Prośba Piotra: dół czwartej ryciny ma łagodnie zanikać na całej szerokości, jak w Słonecznym Stworze. Zrobione w pliku: przezroczystość maleje płynnie od wys. 1000 px do 1500 px (z 1570), krzywa dobrana do zaniku Słonecznego. Plik `4_pelzacze-zanik.webp` (kopia i podgląd w project-files `ewa-dabrowska/mapa-przyciecie/`), podmieniony we wszystkich 10 wariantach map frame. Pinezka bez zmian.
+
+## 2026-12-17 - ED Official, Locations: odstęp na końcu sekcji
+- Zgłoszenie Piotra (nagranie): na końcu sekcji stopka podjeżdżała pod ostatnią rycinę i ją przycinała. Wrapper `pLJXWn4ta` dostał padding dolny **160 px** (D/T) / **120 px** (Phone), więc mapa odkleja się wcześniej i pod nią zostaje wolne miejsce przed stopką.
+- Ramka z nagłówkiem nad kafelkami `yJ0fsTUQF`: bottom = ten sam padding (160 / 120), żeby nagłówek odklejał się razem z mapą. Zasada: top i bottom `yJ0fsTUQF` = padding górny i dolny Wrappera na danym breakpoincie.
