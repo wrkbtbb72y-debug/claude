@@ -3034,3 +3034,6 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-17 - ED Official, Locations: nowa rycina Herd („1 herd 2”)
 - Piotr podmienił pierwszą rycinę: `1_herd-2.webp` (3540 × 1570, kopia w project-files `ewa-dabrowska/mapa-przyciecie/`). Rysunek przesunięty o 44 px w lewo względem poprzedniego szerokiego pliku, więc pinezka Herd `mKOdqZRCM` X **22,38 %** (Y bez zmian 44,76 %) - to samo miejsce rysunku, wszystkie 10 wariantów.
 - Przy okazji rozstawione warianty map frame na canvasie komponentu (co 1524 px, Phone w drugim rzędzie, top 800), bo po poszerzeniu nachodziły na siebie.
+
+## 2026-12-17 - ED Official, Locations: zanik dolnej krawędzi ryciny Pełzaczy
+- Prośba Piotra: dół czwartej ryciny ma łagodnie zanikać na całej szerokości, jak w Słonecznym Stworze. Zrobione w pliku: przezroczystość maleje płynnie od wys. 1000 px do 1500 px (z 1570), krzywa dobrana do zaniku Słonecznego. Plik `4_pelzacze-zanik.webp` (kopia i podgląd w project-files `ewa-dabrowska/mapa-przyciecie/`), podmieniony we wszystkich 10 wariantach map frame. Pinezka bez zmian.
