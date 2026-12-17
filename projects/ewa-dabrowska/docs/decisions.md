@@ -2998,3 +2998,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-16 - ED Official, Locations: niższy limit mapy na dużych ekranach
 - Zgłoszenie Piotra: na dużych ekranach ryciny wystają poza dolną krawędź ekranu. Limit szerokości mapy (instancja `sfWs_OIYt` i kopia `Xz6xhrCud`, D/T) zmniejszony z 1205,5 px (= dawne 740 px ramki) do **1040 px** szerokości ryciny (ok. 620 px wysokości, Pełzacze ok. 710). Przy nagłówku 120 px od góry najniższa rycina kończy się ok. 920 px od góry, czyli mieści się w oknie przeglądarki na ekranie 1920 × 1080.
 - Do ok. 1240 px szerokości ekranu nic się nie zmienia; powyżej mapa zostaje w tym rozmiarze. Framer nie pozwala ustawić limitu zależnego od wysokości ekranu (maxWidth przyjmuje tylko px i %), więc na niskich ekranach (np. laptop 1440 × 900) ryciny mogą dalej sięgać dołu.
+
+## 2026-12-17 - ED Official, Locations (Phone): nagłówek przestał „latać”
+- Zgłoszenie Piotra (nagranie): na telefonie nagłówek „Discover the art on site” przesuwał się względem mapy przy scrollu. Przyczyna: Wrapper `pLJXWn4ta` ma na Phone padding górny 120 px, a ramka z nagłówkiem nad kafelkami (title layer `yJ0fsTUQF`) była przypięta 200 px od góry (wartość z Desktop). Kopia sticky z nagłówkiem zaczynała się więc 80 px niżej niż sticky z mapą i odklejała się w innym momencie. Poprawka: `yJ0fsTUQF` na Phone top **120 px** (D/T dalej 200).
+- Zasada: top ramki `yJ0fsTUQF` = padding górny Wrappera na danym breakpoincie.
+- Ramka map frame na Phone jest szersza od ekranu (162,9 %), bo ryciny na telefonie zawsze wystawały w prawo (widać ok. 61 % ryciny). Na D/T ramka mieści się w szerokości strony - stąd inny wygląd ramki w edytorze.
