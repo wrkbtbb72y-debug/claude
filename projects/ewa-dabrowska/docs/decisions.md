@@ -3052,3 +3052,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ## 2026-12-17 - ED Official, Locations: pinezki w jednym miejscu na wszystkich mapach
 - Zgłoszenie Piotra: „na każdym obrazku pinezki są w innym miejscu”. Po podmianie na szerokie ryciny pinezki były przeliczane osobno pod każdy rysunek, więc na ekranie stały w różnych miejscach. Teraz wszystkie 4 mają tę samą pozycję: X **21,51 %**, Y **44,76 %** (pozycja Słonecznego i Kłosa), we wszystkich 10 wariantach. Herd przesunął się o ok. 18 px w prawo, Pełzacze o ok. 10 px w dół (w skali komponentu).
+
+## 2026-12-17 - ED Official, Locations: zanik dołu Kłosa, słabszy zanik Pełzaczy
+- Korekta Piotra: zanik dołu miał dostać Kłos (czwarta mapa w obecnej kolejności). Kłos: `3_klos-zanik.webp`, przezroczystość maleje od 1000 do 1500 px (z 1570), jak w Słonecznym Stworze.
+- Pełzacze: zanik zostaje, ale słabszy - `4_pelzacze-zanik2.webp`, zaczyna się dopiero od 1200 px i łagodniej schodzi do dolnej krawędzi. Oba pliki we wszystkich 10 wariantach; kopie i podgląd w project-files `ewa-dabrowska/mapa-przyciecie/`.
