@@ -277,6 +277,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   nimi zwykły odstęp siatki **20** (DL 315 / 20 / 985; DS 223 / 20 / 709); ramka nawigacji bez prawego paddingu,
   elementy w środku Fill; na Tablecie i Mobile nawigacja nad treścią, treść na całą szerokość. (2026-12-07 sprawdzone
   po kolei 3 + 1 pusta + 8, 3 + 9, 4 + 8 z zawartością na 3 kolumny - ostatecznie użytkownik: **3 + 9**.)
+  **Starsze makiety z odstępem 16 na desktopach (2026-12-17, do decyzji):** siatki kafelków na „5. Zasoby/Obiekty” i
+  „6. Zasoby/Kolekcje” mają odstęp 16 (kafelki DL 318, DS 307). Warianty z odstępem 20 (kafelki DL 315, DS 304) są w oryginale
+  w sekcjach „WARIANT - odstęp siatki 20 px (desktop)” na prawo od makiet: Obiekty `11813:22183`, Kolekcje `11813:28091`
+  (kopie DL/DS widoku przed wyszukaniem i wyników; oryginalne makiety bez zmian).
 - **Odstęp ostatniej sekcji od stopki - zawsze (stała zasada użytkownika, 2026-11-26):** od dolnej krawędzi treści
   ostatniej sekcji strony do stopki: Desktop Large **140 px**, Desktop Small **140 px**, Tablet **120 px**,
   Mobile **100 px** (w makietach = dolny padding ostatniej sekcji, stopka bez odstępu nad sobą).
