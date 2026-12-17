@@ -414,4 +414,4 @@ pozycja dostaje `[x]`.
 - 2026-12-17, karta „Jak szybko znaleźć obiekt?” (4 breakpointy): tytuł skrócony do „Jak szybko znaleźć obiekt? Przewodnik po wyszukiwarce” (bez „zaawansowanej”), żeby na DS mieścił się w 2 linijkach. We Framerze (CMS Aktualności) tytuł nadal stary.
 - 2026-12-17 (prośba użytkownika): „Czytaj więcej” 12 px pod zajawką wszędzie (wyróżniona + 24 karty, 4 breakpointy; było 20).
 - 2026-12-17 (prośba użytkownika): odstęp data → tytuł 12 px wszędzie (odstęp w „Tekst” / „Treść”, wyróżniona + 24 karty, 4 breakpointy; było 16). Teraz: data → tytuł 12, tytuł → zajawka 16, zajawka → „Czytaj więcej” 12.
-- 2026-12-17 (prośba użytkownika): zajawka wyróżnionej aktualności z „Body 2” na „Body 3” z grupy breakpointu (jak w kartach). Kolor bez zmian (ciemny, w kartach szary).
+- 2026-12-17: zajawka wyróżnionej aktualności na chwilę zmieniona na „Body 3”, potem cofnięte (prośba użytkownika) - zostaje „Body 2” z grupy breakpointu.
