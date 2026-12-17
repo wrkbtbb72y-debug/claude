@@ -49,7 +49,7 @@ Home = `/`, Projects = `/projects#projects-intro` (Intro-section `S26bLNKJM`). *
 
 - **Kafelki Locations (2026-12-13)** - luzem na canvasie strony, poza breakpointami (jeszcze nie na stronie): 4 instancje komponentu **Locations tile** `U5tFslXt5`: Herd `HzIxPxGhj` (wariant No border), Słoneczny Stwór `ujoc3CVyY`, Kłos `aQ0xjeyzh`, Pełzacze `qh3HM8b4D`.
 
-Komponenty (Official, 2026-12-12): **work-image-reveal** `mgqTauKA6` (Rest `KiyCdCMQm`, hover `QId4wbNB4`, **Static (bez hover)** `lGKF24aRz` - od 2026-12-15 używany na Phone), **bar-line (switch)** `njZpInVQw`
+Komponenty (Official, 2026-12-12): **work-image-reveal** `mgqTauKA6` (Rest `KiyCdCMQm`, hover `QId4wbNB4`, **Static (bez hover)** `lGKF24aRz` - od 2026-12-15 używany na Phone, od 2026-12-17 na wszystkich breakpointach), **bar-line (switch)** `njZpInVQw`
 (Visible `bMvGiCha0`, Hidden `Gw1NccVAS`), **work-row curtain** `y1tAX1jJE` (Rest `LUF6s6v8j`, Active `lILmpthBx`).
 
 CMS w Official: **Works** `FFbJUpHDa` - 27 prac (bez pustego szkicu), te same pola co w robocze, inne ID. Najważniejsze: Title `W9dTpoMPQ`,

@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-17 · ED Official `/projects`: lista w widoku Grid bez efektu hover - ✅ (do sprawdzenia w Preview)
+Prośba Piotra: „usuń obecny efekt na hover na liście w widoku kafelkowym”. 4 instancje **work-image-reveal** w kolumnach Grid (`cgODXPdx0`, `L4o0WtZ42`, `IlN1Oz2E0`, `fc9vCf4cs`) przełączone na Desktop na wariant **Static (bez hover)** `lGKF24aRz` (Tablet dziedziczy, Phone miał go już od 15.12). Komponent bez zmian - wariant Rest z hoverem `QId4wbNB4` zostaje do ewentualnego nowego efektu (inspiracje: `docs/hover-inspiracje.md`). Wygląd w spoczynku identyczny. Widok List (kurtyna hover) bez zmian. Cofnięcie: wariant Rest na tych 4 instancjach albo historia wersji Framera. Preview nie sprawdzony przez Claude - przeglądarka Claude nie jest zalogowana do Framera.
+
 ### 2026-12-17 · ED Official `/projects`: cieńsze linie w grafikach Intro (Słoneczny Stwór, Stado) - ✅
 - Prośba Piotra: „odrobinę mniejsza grubość linii” w grafikach liniowych Intro-section `S26bLNKJM`.
 - Wszystkie ścieżki w wektorach `FsIqu9jCc` (Słoneczny Stwór) i `kp_KWRP8Q` (Stado) pocienione ×0,85. Desktop (Tablet dziedziczy): 1,8 → 1,53, 2,1 → 1,79, 1,66 → 1,41 px. Phone ma własne grubości (override), też ×0,85: 1,48 → 1,26, 1,35 → 1,15, 2,3 → 1,95, 2 → 1,7 px. Kolor, kształty i rozmiary bez zmian. Ukryta ramka `OtSxet19v` (instancja Stado) nie ruszana.
