@@ -9,10 +9,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Prośba Piotra: dwie grafiki liniowe Ewy na podstawie zdjęć z wernisażu „Słonecznego Stwora”, w stylu rysunków 404 i grafik Intro na `/projects`; na obu uśmiechnięta i patrzy na wprost.
 - Pliki: `content/grafiki/ewa-linia-1-bukiet.svg` (bukiet stokrotek, ręka przy uchu, fartuch i torba) i `ewa-linia-2-rece-na-biodrach.svg` (ręce na biodrach, brzoza z lewej). Kopie SVG + PNG (960 × 1760, przezroczyste tło) w plikach projektu `ewa-dabrowska/grafiki-ewa-liniowe/`.
 - Styl jak ikony prac: tusz #1F1F1F, zaokrąglone końce, kontur 1,6-1,7, kreskowanie 0,8-1,0 z kryciem 0,5-0,75, faliste „plisy” bluzki jak fale na Słonecznym Stworze, linia gruntu. Rysowane ręcznie jako ścieżki SVG (viewBox 120 × 220). Nie wstawione jeszcze do Figmy ani Framera.
+- **v2 (18.12, po uwadze Piotra „bardziej wiernie oddaj wygląd i pozę”):** kontury odrysowane wprost ze zdjęć (zdjęcie jako podkład, viewBox w pikselach zdjęcia). Twarz nadal na wprost i uśmiechnięta. Bukiet jako chmura drobnych kwiatków, linie bluzki za bukietem ukryte maską; fig. 2: szerokie rękawy-nietoperze z miękkimi fałdami, szeroki rozkrok, brzoza z ciemnymi plamkami. PNG szer. 1000 px, przezroczyste tło.
 
 ### 2026-12-18 · Figma: strona About - wariant D (tekst po lewej, zdjęcie po prawej) - 🟡 propozycja
 - Prośba Piotra: nowy wariant na bazie C - to samo zdjęcie w prawej kolumnie na początku, po lewej sam tekst opisowy; nawigacja i stopka jak aktualnie we Framerze.
-- Figma „E.D. Web”, strona About `822:2`, ramka **D** `906:138` (obok C). Lewa kolumna: zdanie wstępne + 4 akapity biogramu (Instrument Serif 24 / 130 %). Prawa: zdjęcie Ewy, podpis, tabela faktów, nagrody i stypendia. Cytat, wystawy - jak w C.
+- Figma „E.D. Web”, strona About `822:2`, ramka **D** `906:138` (obok C). Lewa kolumna: zdanie wstępne (Instrument Serif 26 / 125 %) + 4 akapity biogramu (Instrument Serif 19 / 145 %) - zmniejszone 18.12 na prośbę Piotra (było 32 i 24 px, „tekst za duży”). Prawa: zdjęcie Ewy, podpis, tabela faktów, nagrody i stypendia. Cytat, wystawy - jak w C.
 - Nawigacja `906:139`: ciemne logo (wektor z `818:6`) + hamburger, 68 px, paddingi 40 - jak `/projects` w ED Official. Stopka `906:222`: odwzorowanie szablonu Navi-Footer (Desktop 1200, 1000 px, tło Line, wideo 560 × 373 - kadr ze stopki Tablet, przycięty trochę inaczej niż we Framerze). Stan z 18.12.2026.
 - Teksty robocze z portfolio, EN. Framer bez zmian.
 
