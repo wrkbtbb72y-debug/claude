@@ -270,6 +270,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] Dane strukturalne JSON-LD (`Person`, `VisualArtwork`) dla SEO.
 - [ ] Wydajność: rozmiary zdjęć i wideo (Bandwidth), `prefers-reduced-motion` dla efektów scrolla.
 - [ ] Porządek w design page „Robocze”.
+- [ ] Temat na później (prośba Piotra, 2026-12-18): zmiana grubości linii wszystkich grafik liniowych naraz (About, Intro na Projects, komponenty „Grafika · …”), natywnie, bez kodu. Kolor już jest wspólny (token „Grafiki liniowe” `nsNStuS4a`), grubość nie - każda ścieżka ma własny Stroke. Wymaga wcześniej ustalenia kilku innych tematów (Piotr). Nic nie zmieniać we Framerze, dopóki nie wrócimy do tematu.
 - [x] Framer project skill **`ewa-brand`** z zasadami marki i listą kotwic scrolla (2026-11-15).
 - [x] Pole **Gallery** w CMS Works uzupełnione zdjęciami z Google Drive (2026-12-08, 26 zdjęć w 14 pracach, alt po angielsku, bez duplikatów okładki).
 - [ ] Gallery - brak dodatkowych zdjęć: Płanetnik, Płomyki, Zwierzę, Liście, Rekonstrukcja drzewa, Wirowanie, Singers from Cered, Nowy gatunek, Ślad, Billboard (na Drive tylko zdjęcie okładki). Kłos uzupełniony 2026-12-08 (3 zdjęcia z czatu). Słoneczny Stwór uzupełniony 2026-12-08 (6 zdjęć z czatu).
