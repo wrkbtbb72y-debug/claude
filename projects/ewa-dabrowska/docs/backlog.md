@@ -289,3 +289,4 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] About sekcja 2: potwierdzić w Preview, że sticky tekstu działa (naprawione 2026-12-18 przez positionStickyTop).
 - [ ] Lenis: sprawdzić, czy jest na wszystkich pozostałych stronach (poza Projects i About), i dodać tam, gdzie brakuje.
 - [ ] About: Piotr wybiera wariant układu drzew (serie A/B, 8 propozycji z 2026-12-18), potem wdrożyć we Framerze.
+- [ ] About: wybrać układ treści sekcji 2 i dalszych z 6 makiet (`docs/about-inspiracje.md`, 2026-12-18), potem wdrożyć we Framerze (ED Official).
