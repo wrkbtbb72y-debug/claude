@@ -345,6 +345,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 ## Ustalenia i decyzje
 
+- **2026-12-18 - Home hero: podtytuł pod H1 i większy odstęp do wyszukiwarki** (prośba użytkownika). Nowy RichText `FRR2WSVjj` „Podtytuł hero” w `GBODUX4te` (pod H1, gap 12), preset „Body 2 - pod H1” `gHM2ei7YH` (istniejący), maxWidth 560, twarda spacja „w\u00A0jednym”. Tekst: „Ponad 19 milionów obiektów nauki i kultury w jednym miejscu.” (liczba z placeholdera wyszukiwarki). Gap `KM9YQPE6j` (blok tekstu -> pasek) 40/40/32/28 -> 56/56/44/36. Pasek na Dużym desktopie 638 px (= szerokość zdjęcia w Aktualnościach, prośba użytkownika).
+
 - **2026-12-18 - Home: nagłówek hero „Odkrywaj zbiory polskich instytucji”** (wybór użytkownika; po teście „Zajrzyj do zbiorów polskich instytucji” - „zajrzyj” nie pasowało) (użytkownik: „Odkryj polskie zasoby nauki i kultury” w jednej linii za długie, a łamanie 5 słów słabe; tekst ma się łamać na 2 linie). Łamanie po „zbiory”: maxWidth `HSEELVM2q` 380/330/297/248 (DL/DS/T/M).
 
 - **2026-12-18 - Home: nagłówek hero zmieniony na „Odkryj polskie zasoby nauki i kultury”** (decyzja użytkownika, wzór: Wellcome Collection; wcześniej „Otwarte Zasoby Polskiej Nauki i Kultury”). Tekst podmieniony na wszystkich 4 breakpointach (repliki mają własny tekst). Łamanie (prośba użytkownika: 5 słów źle się łamało): desktopy i Tablet w jednej linii (bez maxWidth, szerokość ≈ wyszukiwarka), Mobile maxWidth 274 px -> „Odkryj polskie / zasoby nauki i kultury” (okno działa tylko ok. 271–279 px). Pełną starą nazwę warto zostawić w tytule strony/SEO. Propozycja podtytułu (niewdrożona): „Ponad 19 milionów obiektów z muzeów, bibliotek i archiwów w jednym miejscu.”
