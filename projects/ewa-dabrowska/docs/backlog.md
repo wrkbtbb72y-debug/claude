@@ -286,5 +286,5 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] Trawa na linii ziemi i kępki przy brzozie są ukryte na prośbę Piotra - „tymczasowo”. Do decyzji: przywrócić czy usunąć (decisions.md, 2026-12-18).
 
 - [ ] About: Section 3 jest pusta (wypełniacz) - do zaprojektowania; kolumna 3 w „Images Absolute” intro czeka na grafikę.
-- [ ] About sekcja 2: potwierdzić w Preview, że sticky tekstu działa.
+- [ ] About sekcja 2: potwierdzić w Preview, że sticky tekstu działa (naprawione 2026-12-18 przez positionStickyTop).
 - [ ] Lenis: sprawdzić, czy jest na wszystkich pozostałych stronach (poza Projects i About), i dodać tam, gdzie brakuje.
