@@ -345,7 +345,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 ## Ustalenia i decyzje
 
-- **2026-12-18 - Home: nagłówek hero zmieniony na „Odkryj polskie zasoby nauki i kultury”** (decyzja użytkownika, wzór: Wellcome Collection; wcześniej „Otwarte Zasoby Polskiej Nauki i Kultury”). Tekst podmieniony na wszystkich 4 breakpointach (repliki mają własny tekst). maxWidth `HSEELVM2q` 440/383/345/300 trzyma łamanie po „zasoby”. Pełną starą nazwę warto zostawić w tytule strony/SEO. Propozycja podtytułu (niewdrożona): „Ponad 19 milionów obiektów z muzeów, bibliotek i archiwów w jednym miejscu.”
+- **2026-12-18 - Home: nagłówek hero zmieniony na „Odkryj polskie zasoby nauki i kultury”** (decyzja użytkownika, wzór: Wellcome Collection; wcześniej „Otwarte Zasoby Polskiej Nauki i Kultury”). Tekst podmieniony na wszystkich 4 breakpointach (repliki mają własny tekst). Łamanie (prośba użytkownika: 5 słów źle się łamało): desktopy i Tablet w jednej linii (bez maxWidth, szerokość ≈ wyszukiwarka), Mobile maxWidth 274 px -> „Odkryj polskie / zasoby nauki i kultury” (okno działa tylko ok. 271–279 px). Pełną starą nazwę warto zostawić w tytule strony/SEO. Propozycja podtytułu (niewdrożona): „Ponad 19 milionów obiektów z muzeów, bibliotek i archiwów w jednym miejscu.”
 
 - **2026-12-18 - Home: padding boczny 72 px (Duży desktop ≥1440) i 60 px (Desktop Small 1024–1439)** (prośba użytkownika, dotyczy tej strony). Zmienione we Framerze: treść hero `RH_NmA3yK`, link „Wyszukiwanie zaawansowane” `WLBy6NnXY` (left) i wszystkie sekcje w `Main` (Aktualności, Polecane, Nasze Zasoby, Dołącz do Nas - lewy padding, Kategorie, O Portalu ×5). Tablet 24 / Mobile 16 bez zmian. Nawigacja i stopka to komponenty wspólne z innymi stronami - nie ruszane.
 
