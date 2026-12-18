@@ -3248,3 +3248,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Wykonanie Projects: `p9JAqmb4w` „view-switch-bar” padding-bottom 40 (wszystkie breakpointy dziedziczą).
 - Wykonanie About (wszystko +12 px): ziemia `kc3MFFlN1` bottom 37.2 (Phone 37.7), „Images Absolute” `tlQJg0rqY` bottom 38.5 (Phone 39), padding-bottom sekcji intro `fNRC4CKvW` 69 → 81 (żeby tekst intro też został na wysokości tekstu z Projects).
 - Zasada: zmiana wysokości/paddingu paska z kreską na Projects = ta sama poprawka trzech wartości na About.
+
+## 2026-12-18 - About sekcja 2: prawdziwa przyczyna niedziałającego sticky
+- Przyczyna: „Tekst (sticky)” `lbBjgSq6I` miał `position: sticky`, ale odstęp był wpisany jako zwykły pin `top`, który Framer przy sticky ignoruje. Sticky potrzebuje osobnej właściwości `positionStickyTop` (w panelu: Position → Sticky → Top). Bez niej element się nie przykleja. Stopka w szablonie działa, bo ma `positionStickyBottom: 0`.
+- Naprawa: `positionStickyTop` 80 px (Desktop), 56 px (Tablet), pin `top` usunięty. Phone bez sticky (układ pionowy). Po zmianie zrzut samej sekcji pokazuje tekst odsunięty o 80 px od góry widoku, czyli sticky jest aktywne; pełne przewijanie do potwierdzenia w Preview.
+- Zasada dla API Framera: sticky = `position: "sticky"` + `positionStickyTop/Bottom/Left/Right`, nigdy `top/bottom`.
+- Wcześniejsze próby (overflow visible na Main, pusta sekcja 3) nie były przyczyną; zostają, bo nie szkodzą, a sekcja 3 jest potrzebna jako wypełniacz.
