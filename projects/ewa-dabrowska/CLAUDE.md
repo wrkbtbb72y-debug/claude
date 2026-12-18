@@ -77,6 +77,7 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
 - **Practice (4 obszary = kategorie prac):** Land Art & Happenings · Sculpture ·
   Drawing & stop-motion · Sound.
 - **Zewnętrzne moduły:** Lenis (smooth scroll), Video, override `withLinksAfterSection`.
+- **Lenis na każdej stronie** (zasada Piotra, 2026-12-18): każda strona projektu ma instancję komponentu „Lenis” jako pierwsze dziecko breakpointu Desktop, nad stackiem „Main” - position absolute, top 0, zIndex 1, smooth włączony, intensity 10, infinite wyłączony (wzór: Projects `h8TRcVQHk`, About `M7tS7BLk4`). To istniejący moduł Piotra, wyjątek od zasady „bez kodu”. Nowa strona = od razu dodaj Lenis.
 - **Ustalenia z artystką (v3, 2026-11-14)** — `docs/ustalenia/ustalenia-strony-v3.pdf`, streszczone
   w `docs/brief.md` i `docs/decisions.md`: najpierw EN (PL później), CTA „Zobacz realizacje” +
   „Kontakt” (+ „Gdzie zobaczyć moje prace”), docelowe menu Work · Exhibitions ·

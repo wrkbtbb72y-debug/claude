@@ -3237,3 +3237,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-18 - About: sekcja 2 - sticky, padding tekstu, pusta sekcja 3
 - Zgłoszenie (Piotr): sticky tekstu w sekcji 2 nie działa w Preview. Sprawdzone: struktura poprawna (kolumna tekstu ma pełną wysokość zdjęcia, „Tekst (sticky)” position sticky). Poprawki: Main `Iew9J7iGT` overflow ustawiony jawnie na visible; pod sekcją 2 dodana pusta „Section 3” `Nhg7RsXEU` (600 px, Tablet 480, Phone 320), żeby strona miała dokąd się przewijać. Działania sticky nie da się potwierdzić na zrzutach - do sprawdzenia w Preview.
 - Decyzja (Piotr): +40 px górnego paddingu dla grupy tekstu w lewej kolumnie. `lbBjgSq6I` padding-top 40 (Desktop, Tablet); sticky top zmniejszony o 40 (120 → 80, Tablet 96 → 56), żeby przyklejony tekst stał w tym samym miejscu ekranu co wcześniej. Phone bez paddingu (układ pionowy).
+
+## 2026-12-18 - Lenis na każdej stronie; dodany na About
+- Decyzja (Piotr): komponent Lenis (smooth scroll) ma być na wszystkich stronach projektu, ustawiony jak na Projects.
+- Wykonanie: na About dodana instancja `M7tS7BLk4` jako pierwsze dziecko breakpointu, nad „Main”: absolute, top 0 (+ left 0, bo API wymaga pinu poziomego), zIndex 1, smooth on, intensity 10, infinite off. Zasada dopisana do CLAUDE.md projektu.
+- Do zrobienia: sprawdzić pozostałe strony (Home, strony prac itd.), czy mają Lenis - zob. backlog.
