@@ -3314,3 +3314,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Kreska ziemi nie jest częścią komponentu (jest wspólna dla wszystkich wariantów, zostaje osobnym elementem strony).
 - Technicznie: w wariancie głównym są dwa ukryte elementy zapasowe (Brzoza 4, Krzew 2), pokazywane w wariantach A2 i A7. Rysunek drzewa nie skaluje się sam ze zmianą rozmiaru ramki - inny rozmiar drzewa w wariancie = nadpisane ścieżki `d` (przeliczone współrzędne) + rozmiar ramki. Ewa jest najwyżej w kolejności warstw (zasłania drzewa).
 - Pozycje w wariantach A: x lokalny = x z makiety - 133 (na Desktopie układ pokrywa się z propozycjami). W A2 i A7 elementy z lewej wychodzą poza lewą krawędź na Phone - do poprawy, jeśli któryś z nich zostanie wybrany.
+
+## 2026-12-18 (późno) - About: prześwity pod pachami Ewy, wariant 10 (ED Official)
+
+- Wypełnienie sylwetki Ewy (`WFQukdqi0` w komponencie `s6HLGVkdg`) nie zakrywa już prześwitów między rękami a tułowiem (prośba Piotra) - widać przez nie drzewa. Framer przyjmuje tylko jedną zamkniętą ścieżkę na warstwę, więc wycięcia są zrobione „szczeliną”: obrys wchodzi do prześwitu od łokcia i wraca tą samą drogą (punkty `10.5 96.75` i `152 93.5`).
+- Piotr sam dodał wariant „Variant 10” (`VxbW3NPY5`). Na jego prośbę, bez zmiany pozycji pni: najmniejsza brzoza (Brzoza 2) skrócona z 212 do 175 px, żeby czubek nie chował się za łokciem; ostatnia brzoza z prawej (Brzoza 3) skrócona o 40 px (351 → 311 px).
+- Przypomnienie: zmiana wysokości drzewa w wariancie = przeliczone ścieżki `d` + rozmiar ramki (sama zmiana rozmiaru ramki przycina rysunek).
