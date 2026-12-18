@@ -8,6 +8,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-18 · Framer ED Official: /about - sekcja Intro jak na /projects
 - Prośba Piotra: pierwsza sekcja About taka jak Intro na `/projects` (`S26bLNKJM`): mały napis „About”, duży „A Sculptor Working with the Forest Floor”.
 - Strona About `py5pHOe8e` (draft, szablon Navi-Footer, na razie tylko breakpoint Desktop): `Main` `Iew9J7iGT` > `Intro-section` `fNRC4CKvW` (85vh, max 1520, padding 40, elementId `about-intro`) > wrapper `m6OCgPfPT` z `label` `QsYIyes8a` (preset XuT79LtD0, h2) i `statement` `ZGuGpUgzZ` (preset SMF_u1Uak, h1, max 417 px, balance). Bez grafik prac z Projects - miejsce na grafikę Ewy z brzozą.
+- Pod nią pusta sekcja **Section 2** `sO7OTbyM1` (800 px, max 1520, padding 40) - wypełniacz na prośbę Piotra, do zastąpienia treścią.
 - Projekt bez branchy: zmiana od razu w głównej wersji, nieopublikowana.
 
 ### 2026-12-18 · Grafiki liniowe Ewy (do About) - 🟡 propozycja
