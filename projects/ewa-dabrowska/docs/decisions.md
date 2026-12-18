@@ -3276,3 +3276,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Kreska ziemi `kc3MFFlN1`: pełna długość jak na Projects - left/right 40 (Tablet 24), szerokość 100 px przy obu pinach (tak jak Phone). Uwaga: `width: auto` chowa kreskę, `width: null` jest odrzucane.
 - Sticky tekstu w sekcji 2 `lbBjgSq6I`: `positionStickyTop` 80 -> 56 (Tablet 56 -> 40), żeby tekst zatrzymywał się wyżej.
 - Propozycje kompozycji drzew wokół Ewy: 8 wariantów jako obrazki (bez zmian we Framerze), w dwóch seriach: A z kreską ziemi, B bez kreski z samą trawą. Głębia tylko w wariantach 3, 5 i 7. Pliki: `/mnt/project-files/ewa-dabrowska/about-propozycje-A-kreska.png` i `about-propozycje-B-trawa.png`. Czekamy na wybór Piotra.
+
+## 2026-12-18 - About sekcja 2: zdjęcie Ewy w ramce, przycięte tylko z lewej (ED Official)
+- Zdjęcie `cBNhnxdUx` włożone w nowy stack `pFjenpbkA` „Zdjęcie Ewy - ramka (przycina tylko z lewej)”: szerokość 1fr, wysokość auto (fit), stack poziomy z rozkładem „end”, overflow hidden.
+- Zdjęcie: szerokość 107,5 %, wysokość fit-image. Dzięki wyrównaniu do prawej nadmiar ucinany jest tylko z lewej (ok. 7 % szerokości), dół, góra i prawa strona zostają całe. Dłoń Ewy nieprzycięta (zapas ok. 15-20 px na Desktop). Nie zwiększać powyżej ok. 108,5 %, bo utnie dłoń.
+- Zdjęcie jest przez to wyższe (Desktop ok. 875 zamiast 810 px) - Piotr to akceptuje, dłuższy efekt sticky tekstu.
+- `aspectRatio` na ramce z wysokością auto jest odrzucane przez Framera.
