@@ -444,3 +444,4 @@ pozycja dostaje `[x]`.
 ## 2026-12-18 - Aktualności: grafika linearna w hero (jak na „8. Pomoc”)
 - W „Section / Hero” makiet „wersja końcowa” (oryginał) dodana ramka „Grafika hero” z tą samą grafiką co „Hero2” na stronie Pomoc (obraz, krycie 50 %, 457×325, nad tłem, pod okruszkami; pozycja absolutna, przyklejona do prawej): DL `11908:12949` (x 923, y 7), DS `11908:12950` (x 507, y 7), Tablet `11908:12951` (x 428, y 98 - dół przycięty przez hero, jak w Pomocy).
 - Mobile bez grafiki, bo na Pomocy Mobile jej nie ma (do decyzji użytkownika).
+- 2026-12-18 (prośba użytkownika „popraw układ na tablet”): na Tablecie grafika zmniejszona do 340×242 (jak na Pomocy „Instrukcje obsługi” Tablet) i cała mieści się w hero: x 454 (16 px od prawej), y 90 (8 px od dołu).
