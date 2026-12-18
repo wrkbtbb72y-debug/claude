@@ -3200,3 +3200,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-18 - ED Official, About: trawa na ziemi tymczasowo ukryta
 - Prośba Piotra: ukryć tymczasowo trawę na ziemi na About.
 - Ukryte (visible = false, nic nie usunięte): wszystkie ścieżki kępek w kształtach ziemi `YdYlA8qD4` i `DE9hM31K_` (wszystkie dzieci poza pierwszą ścieżką, czyli samą linią) oraz 4 kępki u nasady brzozy (`k4zWLi12w`, `PUfc_E7jd`, `VAvdjiNTZ`, `Xoo4goVju`). Przywrócenie: włączyć widoczność tych ścieżek.
+
+## 2026-12-18 - ED Official, About: Ewa + brzoza jako jedna grupa absolute, w miejscu Słonecznego Stwora
+- Prośby Piotra: (1) grupa Ewa + drzewo ma stać mniej więcej tam, gdzie Słoneczny Stwór w intro na Projects; (2) ma to być jedna grupa kształtów wypozycjonowana absolutnie. Kolejność w grupie ustawił sam Piotr: **Ewa, potem brzoza**. To zastępuje wcześniejsze ustalenie „pień w przerwie między nogami stwora”.
+- Budowa: nowa ramka `tlQJg0rqY` „Pozycja grafiki (jak kontener grafik na Projects)” w sekcji `fNRC4CKvW`: absolute, wyśrodkowana, 1120 × 1 px (Tablet 746 px, Phone 100 %), bottom 26,5 px (Phone 27). W niej grupa `i3pP5QGYM` „Ewa i brzoza (grupa)”: absolute, szerokość auto, bez paddingu, bottom 0, left 72 px (Tablet 6,7, Phone 14). Lewa krawędź grupy = lewa krawędź stwora na Projects (grupa ma 229,8 px, stwór 230 px), przy każdej szerokości okna. Na Phone left 14, żeby but Ewy nie wychodził przed początek linii ziemi.
+- Linia ziemi `kc3MFFlN1`: padding-right 233,2 px (Tablet 95,5), czyli kończy się 65 px za brzozą.
