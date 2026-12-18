@@ -3350,3 +3350,13 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Uśmiech** `R1_z4FsQe`: jedna łagodniejsza krzywa, kreska 1,41 px; dwie kreski kącików usunięte.
 - **Lekcja:** kontener kształtu z nadpisanym rozmiarem w wariancie potrafi pokazywać stary render po zmianie ścieżek w wariancie głównym; pomaga minimalna zmiana
   rozmiaru (np. szerokość 157 -> 156,5).
+
+## 2026-12-19 - About: sekcja 2 na pełną szerokość jak Intro, podział 2/3 + 1/3 płynny (ED Official)
+
+- Piotr: sekcje pod Intro nie mogą być węższe niż Intro (w podglądzie na ok. 1678 px było widać węższą kolumnę 1120). **Zasada: sekcje About mają tę samą
+  szerokość co Intro** (padding boczny 40 / 24 / 16, maks. 1680), bez własnego węższego `maxWidth`.
+- Wrapper `PptwEq4DA` bez `maxWidth`. Podział zrobiony proporcjami zamiast pikseli: kolumna tekstu i tytuły kategorii `2fr`, zdjęcie i opisy `1fr`, odstęp 24 px
+  (Desktop i Tablet; Phone bez zmian, w pionie). Limit szerokości leadu przeniesiony na sam tekst (`N6gdawDie` maks. 620 px, Tablet 440).
+- Zdjęcie `pFjenpbkA`: szerokość `1fr`, wysokość auto - pokazuje cały kadr 2:3 (wcześniej przycięte do 360 × 460). Na bardzo szerokim ekranie rośnie razem z kolumną
+  (ok. 525 px szerokości przy 1680).
+- Nie sprawdzone w Preview powyżej 1200 (zrzuty tylko 1200 i 810).
