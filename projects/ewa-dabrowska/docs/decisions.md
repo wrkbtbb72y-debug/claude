@@ -3326,3 +3326,13 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Piotr ustawił na stronie About wariant „Variant 10” (`VxbW3NPY5`) na wszystkich breakpointach.
 - Mała brzoza nie była widoczna na stronie, bo wariant 10 ma szerokość 275 px, instancja na stronie 230 px, a brzozy i krzew były w nim przypięte do prawej krawędzi - na stronie przesuwały się o 45 px w lewo i mała brzoza chowała się za nogą Ewy. Naprawa: w wariancie 10 elementy przypięte do lewej (te same pozycje co na canvasie komponentu).
 - Zasada dla tego komponentu: elementy w wariantach przypinać do lewej i do dołu, nie do prawej - wtedy strona wygląda tak samo jak canvas komponentu, niezależnie od szerokości ramki wariantu.
+
+## 2026-12-19 - About: sekcja 2 przebudowana wg makiety C z rundy 2 (ED Official)
+
+- Decyzja Piotra: wariant C, bez numerków przy kategoriach; duży tekst z etykietą „The Artist” trochę wyżej niż w makiecie (padding górny kolumny tekstu 80 px zamiast 150; zdjęcie nadal zaczyna się wyżej).
+- Sekcja 2 `sO7OTbyM1`: stack pionowy, wyśrodkowany, padding 120 / 40 / 140 / 40 (Tablet 96 / 24, Phone 64 / 16 - bez zmian). W środku „Treść (wąska, maks. 920)” `PptwEq4DA` (gap 120 / 96 / 64):
+  - wiersz „The Artist” `Zl7x1yq0C`: kolumna tekstu `ORiib6YUZ` (maks. 540, Tablet 440) z etykietą `Y9DGd1fO7` (preset Heading 2) i leadem `N6gdawDie` (preset Body 1, 36 px); zdjęcie w ramce `pFjenpbkA` 270 × 345 (Tablet i Phone 240 × 306), kadr od góry, dół przycięty. Na Phone tekst nad zdjęciem.
+  - „Kategorie (wiersze)” `qQJeHEu18`: Media `BTFDkXL16`, Themes `Ixa5Auf6g`, Materials `MZr2ix3zl` - kreska 1 px, tytuł (Body 1, h3, szer. 360 / 240, na Phone nad opisem) i opis (Heading 4, kolor Night).
+- Usunięte: efekt sticky i stara kolumna tekstu; z leada zdanie „Her installations, happenings, sculptures, drawings and land art have been made in various places around Europe.”; akapit „Her work invites reflection on the condition of the planet and on how we treat the environment and other living beings. She looks for ways to bring her two main fields, music and sculpture, into one creative process.” (treść jest teraz w wierszach Media i Themes; zdania zachowane tutaj, gdyby miały wrócić).
+- Sekcja 3 „pusta, na później” `Nhg7RsXEU` ukryta (nie usunięta).
+- W makiecie lead miał 46 px, a opisy bezszeryfowe 16 px; na stronie użyte istniejące presety (36 px szeryf, 18 px szeryf). Do decyzji Piotra, czy robić nowe presety.
