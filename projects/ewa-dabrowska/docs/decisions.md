@@ -3291,3 +3291,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - 2026-12-18: sticky tekstu w sekcji 2 About `lbBjgSq6I` jeszcze wyżej: `positionStickyTop` 56 -> 32 (Tablet 40 -> 24). Ramka ma też 40 px górnego paddingu, więc etykieta staje 72 px (Tablet 64 px) od góry okna.
 - 2026-12-18: ramka tekstu sticky `lbBjgSq6I` - górny padding 40 -> 12 px (Desktop i Tablet). Etykieta „Biography” staje teraz 44 px od góry okna (Tablet 36 px). Skutek uboczny: w spoczynku tekst zaczyna się 28 px wyżej, bliżej górnej krawędzi zdjęcia.
 - 2026-12-18: usunięta etykieta „Biography” (`hfDp1fDum`) z tekstu w lewej kolumnie sekcji 2 About (prośba Piotra). Tekst zaczyna się od akapitu wstępnego.
+
+## 2026-12-18 - ED Official: cieńsza kreska ziemi, kolejność i odstęp linków w nawigacji
+- Kreska ziemi 1,53 -> 1,2 px na About (`mIey9nvc8`, `FwDVdveYP`) i Projects (`MW1z7WwjH`), wszystkie breakpointy (prośba Piotra: kreska wyglądała nierówno).
+- navi-top (`kXt1_NbzS`), ramka `nav-links` `X8S4AIqjW`: kolejność linków zamieniona na Projects, About (oba warianty Navi white / Navi black).
+- Odstęp linków od hamburgera (zmienna komponentu „Links-hamburger gap” `vb3meuboG`) na instancji top-bar w szablonie Navi-Footer: 24 -> 144 px na Desktop `k71iw8WZV`, Tablet landscape `JtKXhT5kRk71iw8WZV` i Tablet `HP104kvZBk71iw8WZV`. Phone `WqXfnilYrk71iw8WZV` bez zmian (18 px).
+- Do obserwacji: pasek nawigacji jest fixed (68 px) i wraca przy scrollu w górę, a tekst sticky w sekcji 2 About staje 44 px od góry - może wtedy wchodzić pod logo.
