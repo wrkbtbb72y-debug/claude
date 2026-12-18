@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-18 · ED Official /about: krótka linia ziemi na Desktop i Tablet - ✅
+- Prośba Piotra (podgląd `about-ziemia-krotka-v2.png`, zatwierdzony): linia ziemi zaczyna się **180 px przed lewą krawędzią pnia** i kończy **120 px za butem Ewy po prawej stronie ekranu** (anatomicznie jej lewy but).
+- Nowa ramka **Ziemia krótka** `wZDKkDWCW` w `Brzoza i Ewa` `i3pP5QGYM` (pierwsze dziecko): absolute, left **-160 px**, right **-65 px**, bottom -1,3 px, wys. 15,6, overflow clip; w środku kopia kształtu ziemi z trawą `YdYlA8qD4` (do lewej). Linia jest przypięta do grupy brzoza+Ewa, więc idzie razem z nią. Zmiana odstępu pnia albo szerokości Ewy = przeliczyć left/right.
+- Stara linia na szerokość kolumny `kc3MFFlN1` ukryta na Desktop i Tablet, **widoczna tylko na Phone** (tam oba odstępy wychodzą poza ekran, więc linia dalej idzie od krawędzi do krawędzi treści). Krótka ukryta na Phone.
+
 ### 2026-12-18 · ED Official: pierwsza sekcja na /about i /projects - wysokość 80vh - ✅
 - Prośba Piotra (próba): Intro-section na `/about` `fNRC4CKvW` i na `/projects` `S26bLNKJM` 85vh → **80vh** na Desktop i Tablet (Phone na `/projects` miał już 80vh; na `/about` Phone też 80vh). Screeny wszystkich breakpointów OK, nic się nie rozjechało. Wcześniejsze wpisy z „85vh” są nieaktualne.
 
