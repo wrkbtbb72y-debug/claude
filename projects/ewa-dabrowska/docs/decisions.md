@@ -10,6 +10,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Strona About `py5pHOe8e` (draft, szablon Navi-Footer, na razie tylko breakpoint Desktop): `Main` `Iew9J7iGT` > `Intro-section` `fNRC4CKvW` (85vh, max 1520, padding 40, elementId `about-intro`) > wrapper `m6OCgPfPT` z `label` `QsYIyes8a` (preset XuT79LtD0, h2) i `statement` `ZGuGpUgzZ` (preset SMF_u1Uak, h1, max 417 px, balance). Bez grafik prac z Projects - miejsce na grafikę Ewy z brzozą.
 - Pod nią pusta sekcja **Section 2** `sO7OTbyM1` (800 px, max 1520, padding 40) - wypełniacz na prośbę Piotra, do zastąpienia treścią.
 - Ustawienia szablonu Navi-Footer na About jak na Projects: naviVariant `X9aezXAzQ` (ciemny pasek na jasnym tle; był `UM2pca82o` - jasny, niewidoczny na białym), tło strony token `qchUt9AVM` (było Night), backToTopLink `/about#about-intro`. Nowa strona z szablonem dostaje domyślnie jasny pasek - trzeba to przestawić.
+- Grafika Ewy z brzozą w Intro (wg Figmy `914:769`): ramka absolute `XZ1tdgag4` 1120 × 371, środek X 50 %, Y 54,6 %, wypełnienie obrazem SVG `content/grafiki/ewa-brzoza-intro.svg` (wycinek wersji szerokiej, brzoza ~ x 710), alt-text, pod tekstem (zIndex 0). Duży napis jak w Figmie: wyrównany do prawej, 378 px, prawa krawędź tuż przed brzozą - wiersz `WZddDpn9t` 1120 px, padding prawy 442. Etykieta „About” dalej na środku.
 - Projekt bez branchy: zmiana od razu w głównej wersji, nieopublikowana.
 
 ### 2026-12-18 · Grafiki liniowe Ewy (do About) - 🟡 propozycja
