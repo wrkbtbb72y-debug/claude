@@ -12,7 +12,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ### 2026-12-17 · ED robocze `/prace`: podkreślenie tytułu kafelka na hover - ✅ do sprawdzenia w Preview
 - Prośba Piotra: podkreślenie wjeżdża od lewej do prawej na hover, po zjechaniu wyjeżdża od prawej do lewej. Natywnie.
-- work-image-reveal `JdB4oBX5E`: Title `sRhF6RjZR` (szerokość auto) przeniesiony do nowej ramki **title + underline** `rbLYDWOzl` (stack pionowy, gap 2 px, szerokość auto), pod nim **underline** `kmf_neYhW` (0,8 px jak kreska wektora Read More Underline `KuMTn25HX`, kolor Ink z opacity 0,8 jak strzałka „View selected works” - prośba Piotra; przejście 0,4 s). Rest: szerokość 0 px; wszystkie warianty Tilt i nowy **Hover caption** `VSG0e8v3k`: 100 %. Linia rośnie od lewej i chowa się w lewo.
+- work-image-reveal `JdB4oBX5E`: Title `sRhF6RjZR` (szerokość auto) przeniesiony do nowej ramki **title + underline** `rbLYDWOzl` (stack pionowy, gap 2 px, szerokość auto), pod nim **underline** `kmf_neYhW` (0,8 px jak kreska wektora Read More Underline `KuMTn25HX`, kolor Ink z opacity 0,8 jak strzałka „View selected works” - prośba Piotra; przejście 0,4 s). Rest: szerokość 0 px; wszystkie warianty Tilt i nowy **Hover caption** `VSG0e8v3k`: **33 px** (od 2026-12-18 na prośbę Piotra, wcześniej 100 % = długość tytułu). Linia rośnie od lewej i chowa się w lewo.
 - Podpis `Q2xrulhUm` ma Mouse Enter → Hover caption (podkreślenie bez przechyłu zdjęcia). Mouse Leave przeniesiony z `media` na cały wariant Rest `CrL47b_tc` - kafelek wraca do spoczynku po zjechaniu z całości (zdjęcie + podpis).
 - Uwaga: `scaleX` nie jest dostępne w API, dlatego animowana jest szerokość.
 
