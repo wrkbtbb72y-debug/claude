@@ -3192,3 +3192,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Prośba Piotra: linia z kreskami trawy ma stać w miejscu (względem drzewa i Ewy), a przy poszerzaniu okna ma się tylko odsłaniać jej ucięta część z lewej.
 - Zmiana: w ramce przycinającej `wZDKkDWCW` kształt ziemi (1801 px) jest dosunięty do prawej (distribution end) na Desktop i Tablet. Prawy koniec linii jest związany ze środkiem strony tak jak grafika, lewy jest ucinany na marginesie strony. Phone: kształt dosunięty do lewej (grafika też trzyma się lewej krawędzi).
 - Stan canvasu po ręcznych zmianach Piotra w tej samej chwili (nie ruszać bez pytania): w `i3pP5QGYM` kolejność to teraz **Ewa, potem Brzoza**, a padding-left na Desktopie = 60 px. Pień nie wypada już w przerwie między nogami stwora z Projects (Desktop ok. 306 px zamiast 246). Prawy koniec linii kończy się ok. 186 px za pniem (Desktop). Do ustalenia z Piotrem.
+
+## 2026-12-18 - ED Official, Projects: kreska pod grafikami w kolorze linii ziemi z About
+- Prośba Piotra: kreska w intro na Projects ma mieć ten sam kolor co linia ziemi na About.
+- Zmiana: w komponencie „bar-line (switch)” `njZpInVQw` wypełnienie kreski (`zY2DMM6gd`, oba warianty) = token „Grafiki liniowe” `nsNStuS4a` (było Text Black). Obie instancje na Projects (`WFixoUnFc`, `om5ycbTjT`) mają krycie 100 % zamiast 36 % na D/T/P - to krycie robiło szary kolor. Komponent jest używany tylko na Projects. Grubość kreski (3 px, maska) bez zmian.
