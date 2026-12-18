@@ -64,3 +64,4 @@ Warianty 1-3 w klimacie inspiracji (po obejrzeniu strony przerysowane: zdjęcie 
 - Potem trzy kategorie w kolejności: **Media** (wyliczenie dziedzin, wcześniej „Forms”), **Themes**, **Materials**. To ustalenie dotyczy kolejności treści, nie wyglądu.
 - Piotrowi podoba się rysunek liniowy dzika (ikona `content/ikony/herd.svg`) - używać w części wariantów.
 - Makiety w plikach projektu `ewa-dabrowska/about-uklad/runda-2/`: A schodki 01-03 (jak dawny wariant 2), B trzy kolumny pod kreską, C wiersze (duża nazwa z lewej, treść z prawej), D duże zdania szeryfem różnie wyrównane, E Media jako lista słów + Themes i Materials obok. Wybór układu kategorii: czeka na Piotra.
+- Dodany wariant **F** (prośba Piotra): początek jak w dawnym wariancie 1 - duże zdanie wyśrodkowane, zdjęcie obok, lekko nachodzi; niżej trzy kategorie w kolumnach ustawionych schodkowo, z rysunkiem dzika.
