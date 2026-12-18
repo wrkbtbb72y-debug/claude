@@ -3282,3 +3282,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Zdjęcie: szerokość 107,5 %, wysokość fit-image. Dzięki wyrównaniu do prawej nadmiar ucinany jest tylko z lewej (ok. 7 % szerokości), dół, góra i prawa strona zostają całe. Dłoń Ewy nieprzycięta (zapas ok. 15-20 px na Desktop). Nie zwiększać powyżej ok. 108,5 %, bo utnie dłoń.
 - Zdjęcie jest przez to wyższe (Desktop ok. 875 zamiast 810 px) - Piotr to akceptuje, dłuższy efekt sticky tekstu.
 - `aspectRatio` na ramce z wysokością auto jest odrzucane przez Framera.
+
+## 2026-12-18 - About: druga runda propozycji drzew
+- Piotr odrzucił głębię (drzewa w tle) i świerki. Zostają tylko istniejące brzozy i istniejący krzew, w jednym planie, różnie ułożone po bokach Ewy.
+- Nowe 8 propozycji (obrazki, bez zmian we Framerze): `/mnt/project-files/ewa-dabrowska/about-propozycje-2-A-kreska.png` (z kreską) i `about-propozycje-2-B-trawa.png` (bez kreski, z trawą). Czekamy na wybór.
