@@ -1007,6 +1007,7 @@ Z-indeksy wewnątrz Main (np. sticky pasek About `sHRNN4Tvd` = 11) działają ty
 | `hero` | `tkpbRnmVq` (dawniej `MbHe0i_sG`) | sekcja Hero (sticky, 100vh) |
 | `work` | `RPSCNyuOK` | Scroll runway sekcji Projects |
 | `intro-drift-start`, `intro-drift-range` | `T6L4lW1Dn`, `V5E8g6o5q` | dryf tekstu intro |
+| `intro-drift-start-phone` (ED Official) | `EPV5gjzSB` | start dryfu tekstu intro na Phone - w Scroll runway, nie w sticky scenie (2026-12-18) |
 | `outro-text-start`, `subtext-switch-2`, `outro-text-range` | `ic_jEqNBV`, `inbImJfKA`, `g0NW1oRvX` | podmiana/wysuw subtextu |
 | `projects-bar-hide` | `OuREZSX6m` | chowanie sticky paska |
 | `depth-entry-range`, `depth-pin-range`, `depth-exit-range` | `c5UF32hjk`, `NTao4VVko`, `hQgWpsbXb` | wejście / przypięcie / wyjście zdjęć |
