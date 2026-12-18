@@ -440,3 +440,7 @@ pozycja dostaje `[x]`.
 - Użytkownik zatwierdził wariant typografii kart. Kopie przeniesione pod etykietę „AKTUALNE” jako „Aktualności - <bp> (wersja końcowa)”: DL 11876:6037, DS 11876:6685, T 11876:7328, M 11876:7959.
 - Poprzednie makiety (11799:9043, 8738, 8838, 8939) w sekcji 11876:6036 „ARCHIWUM - Aktualności przed zmianą typografii kart (17.12)”. Nic nie usunięto.
 - Uwaga: stare ID z wcześniejszych notatek (np. 11799:9061, 11822:3831) dotyczą teraz wersji archiwalnej.
+
+## 2026-12-18 - Aktualności: grafika linearna w hero (jak na „8. Pomoc”)
+- W „Section / Hero” makiet „wersja końcowa” (oryginał) dodana ramka „Grafika hero” z tą samą grafiką co „Hero2” na stronie Pomoc (obraz, krycie 50 %, 457×325, nad tłem, pod okruszkami; pozycja absolutna, przyklejona do prawej): DL `11908:12949` (x 923, y 7), DS `11908:12950` (x 507, y 7), Tablet `11908:12951` (x 428, y 98 - dół przycięty przez hero, jak w Pomocy).
+- Mobile bez grafiki, bo na Pomocy Mobile jej nie ma (do decyzji użytkownika).
