@@ -3228,3 +3228,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-18 - Projects: grafiki w intro 10 px niżej
 - Decyzja (Piotr): Słoneczny Stwór przypięty do dołu -42 (było -32.5), Stado -37 (było -27.5).
 - Wykonanie: `WheF2hMkF` bottom -42 (Desktop), `tXRDEnB9y` bottom -37 (Desktop; Tablet dziedziczy). Tablet miał własną wartość stwora (-33), więc dla spójności ze Stadem też przesunięty o 10: -43. Phone bez zmian (stwór -34, stado 12.5 - inny układ, grafiki nad przełącznikiem Grid/List).
+
+## 2026-12-18 - About intro: grafiki w trzech kolumnach jak na Projects
+- Decyzja (Piotr): grafiki w intro About mają się przesuwać przy skalowaniu tak samo jak na Projects, więc ten sam podział na 3 kolumny. Ewa z brzozą w kolumnie 1, kolumna 3 na coś później.
+- Wykonanie: ramka `tlQJg0rqY` przemianowana na „Images Absolute”: absolute, stack poziomy, left/right 40 (Tablet 24, Phone 40 = margines 16 + 24 jak na Projects), bottom 26.5 (Phone 27), wysokość 1 px. Kolumny 1fr: `FXZCkmLaG` „1 - Ewa i brzoza”, `AOOexWtKP` „2 - Space Middle”, `cpFshhLvo` „3 - (puste, na później)”.
+- Grupa `i3pP5QGYM` w kolumnie 1, przypięcia jak Słoneczny Stwór: Desktop środek kolumny (centerAnchorX 50%), Tablet right 9.5 (stwór ma right 12), Phone left -26 (stwór left -52.5). Pozycje przy 1200/810/390 praktycznie bez zmian (do 3 px).
+
+## 2026-12-18 - About: sekcja 2 - sticky, padding tekstu, pusta sekcja 3
+- Zgłoszenie (Piotr): sticky tekstu w sekcji 2 nie działa w Preview. Sprawdzone: struktura poprawna (kolumna tekstu ma pełną wysokość zdjęcia, „Tekst (sticky)” position sticky). Poprawki: Main `Iew9J7iGT` overflow ustawiony jawnie na visible; pod sekcją 2 dodana pusta „Section 3” `Nhg7RsXEU` (600 px, Tablet 480, Phone 320), żeby strona miała dokąd się przewijać. Działania sticky nie da się potwierdzić na zrzutach - do sprawdzenia w Preview.
+- Decyzja (Piotr): +40 px górnego paddingu dla grupy tekstu w lewej kolumnie. `lbBjgSq6I` padding-top 40 (Desktop, Tablet); sticky top zmniejszony o 40 (120 → 80, Tablet 96 → 56), żeby przyklejony tekst stał w tym samym miejscu ekranu co wcześniej. Phone bez paddingu (układ pionowy).
