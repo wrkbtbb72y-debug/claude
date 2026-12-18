@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-18 · ED Official `/projects`: przełącznik Grid / List (view-switch-bar) w sekcji Intro - ✅
+- Prośba Piotra: view-switch-bar `p9JAqmb4w` ma być w sekcji Intro, a nie w sekcji Projects; wygląd strony bez zmian.
+- Zrobione: w Intro-section `S26bLNKJM` nowa ramka **Intro hero (80vh)** `xgvf_nXYu` (stack pionowy, środek, gap 16, wys. 80vh; Phone padding dolny 140) - do niej przeniesione grafiki `DBzEnhWhR`, napisy `KeeLMyGQQ` i ukryta ramka `OtSxet19v`. Pod nią view-switch-bar. Sekcja ma teraz wys. auto (80vh + pasek), gap 0, Phone padding dolny 0 (przeniesiony do hero).
+- Dlaczego tak, a nie przez zmianę vh sekcji i przesuwanie grafik: część 80vh zostaje dokładnie taka sama, a pasek ma stałą wysokość - zmiana vh dawałaby inny wynik przy każdej wysokości okna.
+- Grafiki (absolute) przypięte do hero: left/right Desktop i Tablet 0 (było 40 / 24 = padding sekcji), Phone 24 (było 40). `OtSxet19v` right 0 na Tablet/Phone.
+- Screeny Desktop / Tablet / Phone: wygląd i wysokość stron identyczne jak przed zmianą. Kotwica `projects-intro` i cele scrolla bez zmian. Projekt bez branchy - zmiana od razu w głównej wersji (cofnięcie w historii wersji Framera). Do sprawdzenia w Preview: kreska pod przełącznikiem i efekty scrolla.
+
 ### 2026-12-18 · ED Official /about: krótka linia ziemi na Desktop i Tablet - ✅
 - Prośba Piotra (podgląd `about-ziemia-krotka-v2.png`, zatwierdzony): linia ziemi zaczyna się **180 px przed lewą krawędzią pnia** i kończy **120 px za butem Ewy po prawej stronie ekranu** (anatomicznie jej lewy but).
 - Nowa ramka **Ziemia krótka** `wZDKkDWCW` w `Brzoza i Ewa` `i3pP5QGYM` (pierwsze dziecko): absolute, left **-160 px**, right **-65 px**, bottom -1,3 px, wys. 15,6, overflow clip; w środku kopia kształtu ziemi z trawą `YdYlA8qD4` (do lewej). Linia jest przypięta do grupy brzoza+Ewa, więc idzie razem z nią. Zmiana odstępu pnia albo szerokości Ewy = przeliczyć left/right.
