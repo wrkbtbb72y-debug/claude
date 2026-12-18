@@ -3297,3 +3297,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - navi-top (`kXt1_NbzS`), ramka `nav-links` `X8S4AIqjW`: kolejność linków zamieniona na Projects, About (oba warianty Navi white / Navi black).
 - Odstęp linków od hamburgera (zmienna komponentu „Links-hamburger gap” `vb3meuboG`) na instancji top-bar w szablonie Navi-Footer: 24 -> 144 px na Desktop `k71iw8WZV`, Tablet landscape `JtKXhT5kRk71iw8WZV` i Tablet `HP104kvZBk71iw8WZV`. Phone `WqXfnilYrk71iw8WZV` bez zmian (18 px).
 - Do obserwacji: pasek nawigacji jest fixed (68 px) i wraca przy scrollu w górę, a tekst sticky w sekcji 2 About staje 44 px od góry - może wtedy wchodzić pod logo.
+- 2026-12-18, układ drzew na About, piąta runda: Piotr odrzucił 7a, 7b, 6b i 2b. W grze zostają 1a (obecny układ), 1b, 2a i 6a: `/mnt/project-files/ewa-dabrowska/about-propozycje-5-A-kreska.png` i `about-propozycje-5-B-trawa.png`. Czekamy na wybór.
