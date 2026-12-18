@@ -3242,3 +3242,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Decyzja (Piotr): komponent Lenis (smooth scroll) ma być na wszystkich stronach projektu, ustawiony jak na Projects.
 - Wykonanie: na About dodana instancja `M7tS7BLk4` jako pierwsze dziecko breakpointu, nad „Main”: absolute, top 0 (+ left 0, bo API wymaga pinu poziomego), zIndex 1, smooth on, intensity 10, infinite off. Zasada dopisana do CLAUDE.md projektu.
 - Do zrobienia: sprawdzić pozostałe strony (Home, strony prac itd.), czy mają Lenis - zob. backlog.
+
+## 2026-12-18 - Projects: padding pod kreską 28 → 40; About dopasowane
+- Decyzja (Piotr): dolny padding pod kreską na Projects 40 px (było 28); grafika na About ma pójść za tym, bo kreski muszą być w tym samym miejscu.
+- Wykonanie Projects: `p9JAqmb4w` „view-switch-bar” padding-bottom 40 (wszystkie breakpointy dziedziczą).
+- Wykonanie About (wszystko +12 px): ziemia `kc3MFFlN1` bottom 37.2 (Phone 37.7), „Images Absolute” `tlQJg0rqY` bottom 38.5 (Phone 39), padding-bottom sekcji intro `fNRC4CKvW` 69 → 81 (żeby tekst intro też został na wysokości tekstu z Projects).
+- Zasada: zmiana wysokości/paddingu paska z kreską na Projects = ta sama poprawka trzech wartości na About.
