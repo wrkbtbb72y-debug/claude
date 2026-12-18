@@ -3254,3 +3254,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Naprawa: `positionStickyTop` 80 px (Desktop), 56 px (Tablet), pin `top` usunięty. Phone bez sticky (układ pionowy). Po zmianie zrzut samej sekcji pokazuje tekst odsunięty o 80 px od góry widoku, czyli sticky jest aktywne; pełne przewijanie do potwierdzenia w Preview.
 - Zasada dla API Framera: sticky = `position: "sticky"` + `positionStickyTop/Bottom/Left/Right`, nigdy `top/bottom`.
 - Wcześniejsze próby (overflow visible na Main, pusta sekcja 3) nie były przyczyną; zostają, bo nie szkodzą, a sekcja 3 jest potrzebna jako wypełniacz.
+
+## 2026-12-18 - About: kurtka Ewy z wypełnieniem, Ewa nad brzozą
+- Stan po ręcznych zmianach Piotra: grupa `i3pP5QGYM` nie jest już stackiem (230 × 365.5 px), Ewa `BjxA2B3Vf` left 9 / bottom -0.5, Brzoza `xKaK4bjH9` right 58 - pień wchodzi za prawe ramię Ewy. „Images Absolute” ma wysokość 200 px i wyrównanie end, kolumna 1 wysokość 1 px.
+- Decyzja (Piotr): kurtka (tułów + ramiona) ma mieć wypełnienie i zasłaniać drzewo; cała Ewa nad drzewem.
+- Wykonanie: w wektorze Ewy nowa ścieżka `lQCeVuaZz` „Kurtka - wypełnienie (zasłania drzewo)” jako najniższa warstwa: zamknięty obrys złożony z istniejących linii kurtki (zewnętrzne krawędzie rękawów, mankiety, wewnętrzne krawędzie przedramion, boki tułowia, dół, kołnierz), fill = token tła strony `qchUt9AVM`, bez obrysu. Szczeliny między przedramieniem a tułowiem i dekolt bez wypełnienia. Linie bez zmian. Kolejność w grupie: Brzoza, potem Ewa (Ewa na wierzchu).
+- Poprawka przy okazji: repliki grupy na Tablecie i Phone miały szerokość auto (pozostałość po stacku) i grafika się rozjechała - ustawione 230 px jak na Desktopie.
+- Uwaga: dłonie, spodnie i głowa nie mają wypełnienia; jeśli drzewo trafi za nie, będzie prześwitywać.
