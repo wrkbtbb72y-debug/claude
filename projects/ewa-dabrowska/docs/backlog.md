@@ -5,6 +5,9 @@
 >
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
+## ED Official: linki About / Projects w pasku na telefonie - tymczasowe (2026-12-18)
+- [ ] Linki About i Projects w pasku na Phone S są **rozwiązaniem tymczasowym** (zmienne Links gap / Links-hamburger gap = 18 na instancji `top-bar` `WqXfnilYrk71iw8WZV`). Piotr sam je potem usunie z telefonu - nie traktować jako docelowego układu. Szczegóły: decisions.md, 2026-12-18.
+
 ## Strona projektu `/prace/:slug` (2026-12-09)
 
 - [ ] Uzupełnić w CMS: **Portrait image** (pionowe zdjęcie; ma tylko Słoneczny Stwór - stwór 3, reszta pokazuje Cover przycięty do 4:5), **Gallery** (12 prac bez zdjęć - galeria się nie pokazuje; pełny układ potrzebuje 6-7 zdjęć), wybrać **Gallery row 4** (Pair / Wide).
