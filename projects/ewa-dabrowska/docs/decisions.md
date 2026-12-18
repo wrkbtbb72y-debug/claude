@@ -3088,3 +3088,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ## 2026-12-18 - ED Official, Locations (D/T): większy odstęp na końcu sekcji
 - Zgłoszenie Piotra (nagranie, Desktop, niskie okno): przy końcu strony i scrollu w górę dolny pasek stopki zasłaniał dół ryciny. Pasek wysuwa się na końcu strony i chowa z opóźnieniem 0,8 s (override `withFooterReveal`), więc przez chwilę leży na mapie. Wrapper `pLJXWn4ta` na D/T: padding dolny **320 px** (wcześniej 160), `yJ0fsTUQF` bottom 320 - mapa odjeżdża w górę wcześniej i zostaje wolne tło nad stopką. Phone bez zmian (85vh, wpis z 2026-12-17).
+
+## 2026-12-18 - ED Official, Home (Phone): tekst „A multidisciplinary art…” skakał przy scrollu - 🟡 do sprawdzenia w Preview
+- Zgłoszenie Piotra (nagranie, Phone): tekst intro w sekcji Projects przy przyklejaniu sceny podskakiwał w górę (wychodził za pasek „Explore projects”) i wracał.
+- Przyczyna: na Phone Scroll Transform tekstu (`lMfzssFrBuhIbD45Iz`, viewport start) zaczynał się od znacznika `intro-drift-start` `nrVv4bzW4`, który siedzi wewnątrz sticky „Pinned stage”. Cel w ramce sticky zmienia położenie w trakcie przyklejania (ta sama lekcja co przy Hero 2026-11-29).
+- Poprawka: nowy znacznik **`intro-drift-start-phone`** `EPV5gjzSB` (1 px, absolute, top 0) bezpośrednio w Scroll runway (nie sticky). Na Phone pierwszy krok efektu celuje w niego (y −340 px), drugi bez zmian (`depth-entry-range`, y 0). Desktop / Tablet bez zmian (dalej `nrVv4bzW4` → `intro-drift-range`). Cofnięcie: historia wersji Framera.
