@@ -3360,3 +3360,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Zdjęcie `pFjenpbkA`: szerokość `1fr`, wysokość auto - pokazuje cały kadr 2:3 (wcześniej przycięte do 360 × 460). Na bardzo szerokim ekranie rośnie razem z kolumną
   (ok. 525 px szerokości przy 1680).
 - Nie sprawdzone w Preview powyżej 1200 (zrzuty tylko 1200 i 810).
+
+## 2026-12-19 - About: label „Ewa Dąbrowska” i nowy początek leadu (ED Official)
+
+- Label `Y9DGd1fO7`: „The Artist” -> „Ewa Dąbrowska”. Lead `N6gdawDie`: „Sculptor and land artist working with light, found materials: paper, old upholstery foam
+  and sticks gathered from the forest floor.” (bez „Ewa Dąbrowska is a”). Decyzja Piotra.
+- **Uwaga techniczna:** lead ma osobne kopie tekstu na Tablet i Phone (skutek ręcznych rozmiarów na breakpointach) - przy zmianie treści poprawiać wszystkie trzy
+  (`N6gdawDie`, `PF3Ja7o5PN6gdawDie`, `HQkBcs2hPN6gdawDie`) i sprawdzać.
