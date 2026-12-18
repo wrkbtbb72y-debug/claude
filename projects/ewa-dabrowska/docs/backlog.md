@@ -290,3 +290,5 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] Lenis: sprawdzić, czy jest na wszystkich pozostałych stronach (poza Projects i About), i dodać tam, gdzie brakuje.
 - [ ] About: Piotr wybiera wariant układu drzew (serie A/B, 8 propozycji z 2026-12-18), potem wdrożyć we Framerze.
 - [x] About: układ treści sekcji 2 - wybrany wariant C z rundy 2, wdrożony 2026-12-19 (ED Official).
+
+- [ ] **Porządki w typografii (na koniec projektu)** - słowa Piotra (2026-12-18, rozmowa głosowa): „na końcu będziemy musieli się poważnie zastanowić nad uporządkowaniem typografii… żeby był jakiś ciąg logiczny styli tekstowych… żeby one też nie były za dużo”. M.in. teksty sekcji 2 About są teraz ustawione ręcznie, bez presetów.
