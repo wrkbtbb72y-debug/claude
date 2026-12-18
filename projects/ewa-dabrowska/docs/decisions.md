@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-18 · ED Official: linki About i Projects w pasku nawigacji - 🟡 Phone do decyzji
+- Prośba Piotra: na lewo od hamburgera dwa linki, About → `/about`, Projects → `/projects`.
+- Komponent navi-top `kXt1_NbzS`, w `hamburger-wrapper` `Ir4TLi2E5` przed hamburgerem: **nav-links** `X8S4AIqjW` (stack poziomy, gap 32, padding prawy 14) z ramkami-linkami `PahSkIvHN` (About) i `R8FL3377K` (Projects). Link jest na ramce, nie na tekście, żeby link style nie nadpisywał koloru wariantów.
+- Teksty `NYAiQO8T1` / `vhC2TL65T`: preset **Footer CAPI** `ru57XDykO` (Instrument Sans 14, 0,06 em, jak linki w stopce). Kolor: Navi white = zmienna Bar color (jak hamburger), Navi black = token `qx5IP1e3g` (jak hamburger).
+- Bez hovera i bez stanu „aktywna strona” (na razie).
+- Logo już linkuje do `/` w obu wariantach (sprawdzone, bez zmian).
+- Desktop i Tablet OK. Na Phone (390) linki się nie mieszczą (dotykają logo) - czeka na decyzję Piotra: ukryć na telefonie czy ścieśnić.
+
 ### 2026-12-18 · Zasada: szerokość sekcji na Desktopie (ED Official)
 - Zasada Piotra: na breakpoincie Desktop każda sekcja ma **max width 1680 px** i **padding boczny 40 px**, więc treść w sekcji ma maksymalnie **1600 px**. Ustawiać tak przy każdej nowej sekcji.
 - Padding boczny sekcji (Piotr 18.12): **Desktop 40 px, Tablet 24 px, Phone 16 px**.
