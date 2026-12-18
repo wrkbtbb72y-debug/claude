@@ -345,6 +345,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 ## Ustalenia i decyzje
 
+- **2026-12-18 - Szare nagłówki podstron 380 px (Framer).** Prośba użytkownika: wszystkie szare hero na podstronach mają 380 px na Desktop Large, Desktop Small i Tablet; Mobile bez zmian (420/340/280). Ustawione na: /o-portalu `RdZOxDIg1` (wewnętrzny `MLvQTY5XU` 1fr), /instytucje `T2t2s4Qn1`, /pomoc `LworG7Q_N`, /pomoc/filmy-instruktazowe `Rd92RntVb` (też dodatkowy breakpoint `keR43jyQ5`), /pomoc/instrukcje `j4frnnfVu`, /aktualnosci `qMf2BSoXh`, /aktualnosci/:slug `MK5wEiZ2O`; /kolekcje `nhd7zbaRB` już miało 380. Absolutne tła 340 w środku -> 100 %. Uwaga: zmiana na ID głównym przechodzi na Mobile, jeśli nie ma własnej wartości - Mobile /instytucje cofnięte ręcznie do 340. Zasada: Tablet ma 24 px paddingu bocznego na wszystkich stronach.
+
 - 2026-12-18 - **Framer, Home: hero - większy nagłówek i mniejszy odstęp do wyszukiwarki** (prośba użytkownika; z 4 propozycji
   zaakceptowane punkty 1 i 2, makiety przed/po w plikach projektu `hero-strona-glowna/`). Nowy preset tekstu **„Nagłówek hero”**
   `r1CshVsYF` (Aspekta 400, interlinia 115 %, -0.02em, biały, h1): **52 / 44 / 38 / 32 px** (≥1440 / ≥1024 / ≥768 / mniej);
