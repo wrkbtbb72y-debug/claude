@@ -5,13 +5,18 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-18 · ED Official: linki About i Projects w pasku nawigacji - 🟡 Phone do decyzji
+### 2026-12-18 · ED Official /about: brzoza wyrasta z ziemi (wariant 2) - ✅
+- Prośba Piotra: styk pnia z ziemią ma nie wyglądać jak wbity słup. Wybrany wariant 2 z obrazka `brzoza-nasada-warianty.png`: obie linie pnia przy ziemi delikatnie się rozchylają (lewa do ok. 5 px, prawa ok. 5 px na zewnątrz) + kępka trawy po każdej stronie (dwie kreski jak na linii ziemi, 1,41 px, token Grafiki liniowe).
+- Brzoza `xKaK4bjH9`: szerokość 32 → **49 px**, wszystkie ścieżki przesunięte o 17 px w prawo (Framer przycina wektory poza ramką, a lewa nasada i kępka wychodziły w lewo). Kępki: `k4zWLi12w`, `PUfc_E7jd` (lewa), `VAvdjiNTZ`, `Xoo4goVju` (prawa).
+- Żeby nic się nie przesunęło: gap `Tekst i grafika (stack)` `Rx4SJMEK8` 41,4 → **24,4** (Desktop i Tablet), a na Phone `Brzoza i Ewa` padding prawy **17** (grupa zostaje wyśrodkowana jak wcześniej). Symetria tekst-pień-ręka bez zmian.
+
+### 2026-12-18 · ED Official: linki About i Projects w pasku nawigacji - ✅
 - Prośba Piotra: na lewo od hamburgera dwa linki, About → `/about`, Projects → `/projects`.
-- Komponent navi-top `kXt1_NbzS`, w `hamburger-wrapper` `Ir4TLi2E5` przed hamburgerem: **nav-links** `X8S4AIqjW` (stack poziomy, gap 32, padding prawy 14) z ramkami-linkami `PahSkIvHN` (About) i `R8FL3377K` (Projects). Link jest na ramce, nie na tekście, żeby link style nie nadpisywał koloru wariantów.
+- Komponent navi-top `kXt1_NbzS`, w `hamburger-wrapper` `Ir4TLi2E5` przed hamburgerem: **nav-links** `X8S4AIqjW` (stack poziomy, bez paddingu) z ramkami-linkami `PahSkIvHN` (About) i `R8FL3377K` (Projects). Link jest na ramce, nie na tekście, żeby link style nie nadpisywał koloru wariantów.
 - Teksty `NYAiQO8T1` / `vhC2TL65T`: preset **Footer CAPI** `ru57XDykO` (Instrument Sans 14, 0,06 em, jak linki w stopce). Kolor: Navi white = zmienna Bar color (jak hamburger), Navi black = token `qx5IP1e3g` (jak hamburger).
 - Bez hovera i bez stanu „aktywna strona” (na razie).
 - Logo już linkuje do `/` w obu wariantach (sprawdzone, bez zmian).
-- Desktop i Tablet OK. Na Phone (390) linki się nie mieszczą (dotykają logo) - czeka na decyzję Piotra: ukryć na telefonie czy ścieśnić.
+- Odstępy przez zmienne komponentu: **Links gap** `VyGydYDfE` (gap między linkami, domyślnie 32) i **Links-hamburger gap** `vb3meuboG` (gap `hamburger-wrapper`, domyślnie 24). Na Phone S (instancja `top-bar` `WqXfnilYrk71iw8WZV`) obie = **18** - decyzja Piotra: na telefonie zostawić, ale ciaśniej (ok. 20 px od logo). Zmienna „Links padding” `XYVWdtE4n` nieużywana (Framer nie podpiął jej pod padding; API nie pozwala jej usunąć - można skasować ręcznie).
 
 ### 2026-12-18 · Zasada: szerokość sekcji na Desktopie (ED Official)
 - Zasada Piotra: na breakpoincie Desktop każda sekcja ma **max width 1680 px** i **padding boczny 40 px**, więc treść w sekcji ma maksymalnie **1600 px**. Ustawiać tak przy każdej nowej sekcji.
