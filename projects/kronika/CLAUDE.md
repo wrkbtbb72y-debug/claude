@@ -345,6 +345,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 ## Ustalenia i decyzje
 
+- **2026-12-18 - Home hero: kreska między H1 a podtytułem + kreska pod paskiem gov.pl (DL)** (prośby użytkownika). Kreska `A3_H1Nw82` (1 px, biel 40 %) w `GBODUX4te` między H1 a podtytułem, na pełną szerokość treści (między paddingami); `KM9YQPE6j` i `GBODUX4te` mają teraz width 100 % (Mobile 1fr), gap w `GBODUX4te` 16. Na Dużym desktopie ramka paska gov.pl `DECzMPjEO` ma paddingBottom 1 px (kreska pod paskiem nie chowa się), druga nawigacja `HvuB1ukJ_` top 61, sticky `AfmwaXWuF` top -61. Na Dużym desktopie użytkownik ręcznie zmienił H1 na „Odkryj nasze zbiory”.
+
 - **2026-12-18 - Home hero: etykieta nad paskiem wyszukiwarki** (prośba użytkownika, wzór Wellcome). Nowa ramka `CxITyK0hd` „Search_group” (pionowy stack, gap 12) w `KM9YQPE6j`, w niej etykieta `Fk2Oo3A6q` i przeniesiony pasek `m7QfL64bS` (szerokości 638/620/600/1fr zachowane; Mobile grupa 1fr). Tekst: „Szukaj tekstów, muzealiów, dzieł sztuki, filmów, muzyki i nie tylko” (kategorie z sekcji Kategorie). Nowy preset „Etykieta wyszukiwarki” `Q5uSSIKJF`: Aspekta 500, 130 %, biały, 16/16/15/15 px (≥1440/≥1024/≥768/mniej).
 
 - **2026-12-18 - Home hero: podtytuł pod H1 i większy odstęp do wyszukiwarki** (prośba użytkownika). Nowy RichText `FRR2WSVjj` „Podtytuł hero” w `GBODUX4te` (pod H1, gap 12), preset „Body 2 - pod H1” `gHM2ei7YH` (istniejący), maxWidth 560, twarda spacja „w\u00A0jednym”. Tekst: „Ponad 19 milionów obiektów nauki i kultury w jednym miejscu.” (liczba z placeholdera wyszukiwarki). Gap `KM9YQPE6j` (blok tekstu -> pasek) 40/40/32/28 -> 56/56/44/36. Pasek na Dużym desktopie 638 px (= szerokość zdjęcia w Aktualnościach, prośba użytkownika).
