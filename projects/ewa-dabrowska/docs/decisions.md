@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-18 · ED Official Home: przycisk „Explore Works” ze strzałką - ✅
+Wybór Piotra po 2 rundach propozycji (`explore-works/runda-2/`, wariant C + kolor z D, strzałka 4 px niżej). Zgodnie z zasadą „minimum zmian w strukturze Home”: bez przebudowy, doszła tylko ramka **hero-explore-arrow** `FkWyMEgp5` (absolute, 34 × 9, `pointerEvents: none`, ten sam efekt pojawiania co tekst) z SVG `yoY9cEqCH` w środku, w istniejącej ramce subtext `WBZmTzWqw`. Ramka jest potrzebna, bo SVG nie przyjmuje przesunięcia ani efektu pojawiania.
+- Odstęp od „& Sculpture”: subtext padding top 8 → **24** (Desktop, Tablet); padding bottom 4 → **8** (wszystkie breakpointy), żeby ogonek strzałki nie był przycinany (ramka ma overflow clip - maska animacji tekstu). Phone: padding top bez zmian (20).
+- Tekst `eBvZBRowr`: kolor Text Grey → token **Line** (196), link **/projects**, nowy preset linku **Hero CTA Link** `yoqWV7iY_` (Line, hover Paper/biały, bez podkreślenia). Strzałka ma ten sam kolor wpisany w SVG (rgb 196).
+- Strzałka = odręczna strzałka z „View selected works” w 34 px, ogonek 14 px pod końcem „Works”. Pozycja: Desktop i Tablet `centerAnchorX 50%` + translateX (Desktop −36, Tablet +34 - tekst stoi w stałej odległości od środka ramki), top 37; Phone left 102, top 33. **Jeśli zmieni się padding-left subtextu lub szerokość tekstu, trzeba przeliczyć translateX.**
+- Przy okazji: Piotr zmienił Desktop na min-width 1200 (Tablet 810-1199).
+- Niesprawdzone w Preview - przeglądarka Claude nie była zalogowana do Framera. Cofnięcie: historia wersji Framera.
+
 ### 2026-12-18 · ED Official `/projects`: przełącznik Grid / List (view-switch-bar) w sekcji Intro - ✅
 - Prośba Piotra: view-switch-bar `p9JAqmb4w` ma być w sekcji Intro, a nie w sekcji Projects; wygląd strony bez zmian.
 - Zrobione: w Intro-section `S26bLNKJM` nowa ramka **Intro hero (80vh)** `xgvf_nXYu` (stack pionowy, środek, gap 16, wys. 80vh; Phone padding dolny 140) - do niej przeniesione grafiki `DBzEnhWhR`, napisy `KeeLMyGQQ` i ukryta ramka `OtSxet19v`. Pod nią view-switch-bar. Sekcja ma teraz wys. auto (80vh + pasek), gap 0, Phone padding dolny 0 (przeniesiony do hero).
