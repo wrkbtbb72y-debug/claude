@@ -8,6 +8,9 @@
 ## ED Official: linki About / Projects w pasku na telefonie - tymczasowe (2026-12-18)
 - [ ] Linki About i Projects w pasku na Phone S są **rozwiązaniem tymczasowym** (zmienne Links gap / Links-hamburger gap = 18 na instancji `top-bar` `WqXfnilYrk71iw8WZV`). Piotr sam je potem usunie z telefonu - nie traktować jako docelowego układu. Szczegóły: decisions.md, 2026-12-18.
 
+## ED Official: przycisk „Explore Works” w hero na Home (2026-12-18)
+- [ ] 🟡 Propozycje A-D (obrazki w plikach projektu: `ewa-dabrowska/explore-works/`) - czekają na wybór Piotra. Stan teraz: zwykły szary tekst `eBvZBRowr` (preset `hlV5_YYPM`, Text Grey) w ramce `WBZmTzWqw`, 8 px pod „& Sculpture”, **bez linku**; na Desktopie słowo „Explore” chowa się za rzeźbą. Wszystkie warianty: większy odstęp (24-36 px), wyrównanie do litery „S” w „Sculpture”, odręczna strzałka z „View selected works” (komponent Intro Subtext `vTPnZsDE8`, SVG `G2iXyB9XD`, 46 px) zmniejszona do 20-40 px. A: szary + strzałka 24 px; B: jaśniejszy + 34 px; C: biały z podkreśleniem + 40 px; D: odręczna ramka + 26 px. Po wyborze: podpiąć link (np. /projects) i sprawdzić Tablet / Phone.
+
 ## Strona projektu `/prace/:slug` (2026-12-09)
 
 - [ ] Uzupełnić w CMS: **Portrait image** (pionowe zdjęcie; ma tylko Słoneczny Stwór - stwór 3, reszta pokazuje Cover przycięty do 4:5), **Gallery** (12 prac bez zdjęć - galeria się nie pokazuje; pełny układ potrzebuje 6-7 zdjęć), wybrać **Gallery row 4** (Pair / Wide).
