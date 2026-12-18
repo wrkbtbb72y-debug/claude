@@ -42,7 +42,7 @@ Autor zdjęcia: TODO.
 Powód (Piotr): obecna sekcja 2 (tekst sticky + duże zdjęcie) jest za szeroka, zdjęcie za duże, a przy scrollu uwaga kończy na butach Ewy.
 Kierunek: sekcje treści węższe niż reszta strony (większe paddingi), układ nieregularny (tekst na środku, tekst z lewej, zdjęcie lekko z prawej,
 niżej 3 kolumny z kategoriami). Inspiracja klimatu, nie kopia: https://anniedowning.com/about/ (duże zdanie + portret, numerowane kroki 01-02 na zmianę,
-szerokie zdjęcie, siatka). Strony nie dało się obejrzeć wizualnie z sesji (host zablokowany) - znana tylko struktura z tekstu.
+szerokie zdjęcie, siatka). Obejrzana 2026-12-18 (host dopuszczony przez Piotra w środowisku Default). Co z niej bierzemy: duże zdanie szeryfem na środku, małe zdjęcie nachodzące na tekst, elementy przesunięte względem siebie, wielkie numery „01.”, luźno rozrzucone rysunki liniowe (u nas ikony prac z `content/ikony/`), siatka 3 kolumn: tytuł szeryfem + etykieta wersalikami + drobny szary tekst.
 
 **Kategorie treści (wyłącznie fakty z `content/bio.md` i `content/awards-press.md`):**
 Lead (kim jest) · Practice / Themes (kondycja planety, stosunek do środowiska i istot żywych, muzyka + rzeźba) · Materials · Forms (dziedziny) ·
@@ -56,4 +56,4 @@ ewentualnie Selected exhibitions (link do Exhibitions) i współpraca z Janem Sa
 4. Wąski esej: jedna kolumna 640 px, zdjęcie poziome, cytat, fakty w wierszach.
 5. Indeks: lead + małe zdjęcie, niżej etykiety z lewej i treść w wierszach z kreskami (960 px).
 6. Cytat na start, zdjęcie i tekst obok siebie, fakty w 3 kolumnach (900 px).
-Warianty 1-3 wzorowane na inspiracji, 4-6 inne. Wybór: czeka na Piotra.
+Warianty 1-3 w klimacie inspiracji (po obejrzeniu strony przerysowane: zdjęcie nachodzi na tekst, duże numery, ikony prac), 4-6 inne. Tytuły kolumn („Light, found matter” itd.) i tłumaczenie cytatu są robocze. Wybór: czeka na Piotra.
