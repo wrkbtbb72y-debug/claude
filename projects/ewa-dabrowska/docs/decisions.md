@@ -3270,3 +3270,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   - `gHae9avB5` „Krzew (do kolan)”: nowy rysunek 56 × 90 px (5 łodyg + 7 gałązek, stroke 1.53 / 1.41, token `nsNStuS4a`); left 298, bottom 0.9.
 - Uwagi z API: nowy ShapeContainerNode dostaje domyślnie biały fill (zasłania linię ziemi) - trzeba ustawić `fill: null`; pin `bottom` działa dopiero po `top: null`. Nowa PathNode z fill dostaje domyślny obrys #AAA - ustawić `strokeColor: null`.
 - Elementy wystają w prawo poza ramkę grupy (230 px) - celowo, żeby nie zmieniać przypięcia grupy. Phone: krzew kończy się ok. 22 px przed prawą krawędzią.
+
+## 2026-12-18 - About: sylwetka Ewy, pełna kreska, sticky wyżej, propozycje drzew (ED Official)
+- Ewa `BjxA2B3Vf`: nowa ścieżka `Y0JdXZSIK` „Sylwetka - wypełnienie (zasłania drzewa)” jako najniższe dziecko - zamknięty obrys całej postaci (głowa, kurtka, dłonie, spodnie, buty) z wypełnieniem kolorem tła, bez obrysu. Dzięki temu Ewa zasłania drzewa w każdym położeniu. Przerwa między nogami zostaje pusta. Stare wypełnienie kurtki `lQCeVuaZz` zostało (nie przeszkadza).
+- Kreska ziemi `kc3MFFlN1`: pełna długość jak na Projects - left/right 40 (Tablet 24), szerokość 100 px przy obu pinach (tak jak Phone). Uwaga: `width: auto` chowa kreskę, `width: null` jest odrzucane.
+- Sticky tekstu w sekcji 2 `lbBjgSq6I`: `positionStickyTop` 80 -> 56 (Tablet 56 -> 40), żeby tekst zatrzymywał się wyżej.
+- Propozycje kompozycji drzew wokół Ewy: 8 wariantów jako obrazki (bez zmian we Framerze), w dwóch seriach: A z kreską ziemi, B bez kreski z samą trawą. Głębia tylko w wariantach 3, 5 i 7. Pliki: `/mnt/project-files/ewa-dabrowska/about-propozycje-A-kreska.png` i `about-propozycje-B-trawa.png`. Czekamy na wybór Piotra.
