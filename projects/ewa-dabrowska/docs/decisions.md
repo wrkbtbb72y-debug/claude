@@ -7,7 +7,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ### 2026-12-18 · Zasada: szerokość sekcji na Desktopie (ED Official)
 - Zasada Piotra: na breakpoincie Desktop każda sekcja ma **max width 1680 px** i **padding boczny 40 px**, więc treść w sekcji ma maksymalnie **1600 px**. Ustawiać tak przy każdej nowej sekcji.
-- Stan 18.12: na `/projects` spełnione (Intro i Projects). Na `/about` jeszcze nie: Intro `fNRC4CKvW` i Section 2 `sO7OTbyM1` mają max width 1520 px (padding 40 px jest OK) - do poprawy po zgodzie Piotra.
+- Padding boczny sekcji (Piotr 18.12): **Desktop 40 px, Tablet 24 px, Phone 16 px**.
+- Stan 18.12: na `/projects` spełnione (Intro i Projects, wszystkie breakpointy). Na `/about` jeszcze nie - do poprawy po zgodzie Piotra: max width obu sekcji 1520 zamiast 1680; Tablet: obie sekcje padding 40 zamiast 24; Phone: Section 2 padding 40 zamiast 16 (Intro ma 16, OK).
 
 ### 2026-12-18 · Framer ED Official: /about - sekcja Intro jak na /projects
 - Prośba Piotra: pierwsza sekcja About taka jak Intro na `/projects` (`S26bLNKJM`): mały napis „About”, duży „A Sculptor Working with the Forest Floor”.
