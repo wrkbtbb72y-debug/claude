@@ -287,3 +287,4 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 
 - [ ] About: Section 3 jest pusta (wypełniacz) - do zaprojektowania; kolumna 3 w „Images Absolute” intro czeka na grafikę.
 - [ ] About sekcja 2: potwierdzić w Preview, że sticky tekstu działa.
+- [ ] Lenis: sprawdzić, czy jest na wszystkich pozostałych stronach (poza Projects i About), i dodać tam, gdzie brakuje.
