@@ -343,6 +343,22 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 ## Ustalenia i decyzje
 
+- 2026-12-18 - **Framer: komponent „Navi” (`SWJhT9Gb9`) dopasowany co do piksela do Figmy** (prośba użytkownika; wzór: zestaw
+  „Navi Kronika ” `6075:40683` w oryginale, 9 wariantów). Zmiany na wszystkich 13 wariantach (pary Translucent / White BG mają
+  identyczny układ, żeby przełączanie przy przewijaniu nie skakało):
+  - Linki: piguły hover mają padding 10 po bokach (rozwijane „Przycisk nav rozwijany” `Wh6ZYci5u`: 13,5/10, odstęp tekst-ikona 2;
+    „Instytucje”/„Pomoc”: 14,5/10), odstępy między nimi 0 - teksty stoją jak w Figmie (odstęp 20). Wszystkie piguły 43 px.
+  - DL (Translucent, White BG, zalogowany): wys. 97, „Logo+Navi” padding 3/4/3/4, linki → kreska 42 (od krawędzi piguły),
+    kreska 21 px, A+ 18 px / 600, przełącznik koloru 20 px (padding 1, SVG 18), odstępy w „accessibility” 23.
+  - DS (1024): wys. 92, wyrównanie do góry jak w Figmie: wariant padding góra 16,5, ramka „Logo” padding góra 7,5,
+    odstęp linki → hamburger 110. Uwaga: DS Translucent to wariant główny - zmiany tylko dla DS trzeba zerować w pozostałych.
+  - Tablet: padding boczny 16 → **24** (jak w Figmie), Mobile 12 → **16** (też w wariantach Open).
+  - White BG: tło #F6F6F6 → **#FFFFFF**, teksty #1A1A1A → **#000000** (jak w Figmie).
+  - „Przycisk konta” (`Ciul4n55V`): Zaloguj 111×43 (padding 19), ramka biała 80 % / #222 60 %, tekst White BG #222;
+    Zalogowany 154×43 (padding 21/18, odstęp 2). Zmiana widoczna też w „Menu boczne (Tablet)” i „Przyciski – przegląd”.
+  Sprawdzone pikselowo na zrzutach wariantów i strony Home (DL/DS/T/M): położenia zgodne z Figmą ±1 px. Zmiana od razu w `main`,
+  nieopublikowana.
+
 - 2026-12-16 - Strona /aktualnosci przeniesiona z Figmy do Framera (prośba użytkownika): wpisy w nowej kolekcji CMS,
   „Czytaj więcej” prowadzi do prostej strony wpisu. Hover linków przez nowy preset „In-body Link + hover”, bez zmiany
   istniejącego „In-body Link”. Strony nie są szkicami, ale nic nie opublikowano (zmiany w `main`, Framer bez branchy).
