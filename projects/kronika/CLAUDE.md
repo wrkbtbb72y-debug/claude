@@ -349,7 +349,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 - 2026-12-18 - **Framer, Home: hero - większy nagłówek i mniejszy odstęp do wyszukiwarki** (prośba użytkownika; z 4 propozycji
   zaakceptowane punkty 1 i 2, makiety przed/po w plikach projektu `hero-strona-glowna/`). Nowy preset tekstu **„Nagłówek hero”**
-  `r1CshVsYF` (Aspekta 400, interlinia 115 %, -0.02em, biały, h1): **46 / 40 / 36 / 30 px** (najpierw 52 / 44 / 38 / 32 - użytkownik: „tekst za duży”) (≥1440 / ≥1024 / ≥768 / mniej);
+  `r1CshVsYF` (Aspekta 400, interlinia 120 % (wcześniej 115 %; użytkownik 18.12: duży tekst = 120 %), -0.02em, biały, h1): **46 / 40 / 36 / 30 px** (najpierw 52 / 44 / 38 / 32 - użytkownik: „tekst za duży”) (≥1440 / ≥1024 / ≥768 / mniej);
   „Nagłówek stron” (`xWRm1h_av`) bez zmian, bo używają go inne podstrony. Tytuł hero `HSEELVM2q` podpięty na 4 breakpointach,
   maxWidth (łamanie po „Zasoby”) 453 / 394 / 355 / 309 px. Odstęp tytuł - wyszukiwarka (`KM9YQPE6j`) 60 / 60 / 60 / 48 →
   **40 / 40 / 32 / 28**. Tablet hero zostaje z paddingiem 24 (nowa zasada). Niezaakceptowane na razie: szerokość/wysokość
