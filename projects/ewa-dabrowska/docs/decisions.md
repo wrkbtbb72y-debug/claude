@@ -3224,3 +3224,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Wykonanie: ta sama nowa ścieżka `d` w trzech miejscach: Projects `MW1z7WwjH` (komponent bar-line), About `mIey9nvc8` oraz About Phone `FwDVdveYP`. Szczyt przy x≈712 obniżony z 9.6 do 10.6 i dołek za nim złagodzony (12.4 → 11.9, przesunięty na x≈783); pozostałe skrajne falki ściśnięte (dołki 12.4 → 12.22, szczyty 10.2 → 10.38). Rozpiętość falowania: ok. 3 px → ok. 1.8 px. Początek linii (y 11.3) bez zmian, więc wysokość linii na obu stronach została ta sama.
 - Zasada: linia na Projects i About ma mieć zawsze identyczną ścieżkę - zmiana kształtu = patch wszystkich trzech węzłów.
 - Dopisek (Piotr, ten sam dzień): „wypłaszcz jeszcze z 10%”. Wszystkie odchylenia ścieżki od poziomu 11.3 pomnożone przez 0.9 (dołki 12.22 → 12.13, szczyty 10.38 → 10.47; rozpiętość ok. 1.65 px). Te same trzy węzły.
+
+## 2026-12-18 - Projects: grafiki w intro 10 px niżej
+- Decyzja (Piotr): Słoneczny Stwór przypięty do dołu -42 (było -32.5), Stado -37 (było -27.5).
+- Wykonanie: `WheF2hMkF` bottom -42 (Desktop), `tXRDEnB9y` bottom -37 (Desktop; Tablet dziedziczy). Tablet miał własną wartość stwora (-33), więc dla spójności ze Stadem też przesunięty o 10: -43. Phone bez zmian (stwór -34, stado 12.5 - inny układ, grafiki nad przełącznikiem Grid/List).
