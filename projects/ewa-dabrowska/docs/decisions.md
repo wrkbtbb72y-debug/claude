@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-18 · Grafiki liniowe Ewy (do About) - 🟡 propozycja
+- Prośba Piotra: dwie grafiki liniowe Ewy na podstawie zdjęć z wernisażu „Słonecznego Stwora”, w stylu rysunków 404 i grafik Intro na `/projects`; na obu uśmiechnięta i patrzy na wprost.
+- Pliki: `content/grafiki/ewa-linia-1-bukiet.svg` (bukiet stokrotek, ręka przy uchu, fartuch i torba) i `ewa-linia-2-rece-na-biodrach.svg` (ręce na biodrach, brzoza z lewej). Kopie SVG + PNG (960 × 1760, przezroczyste tło) w plikach projektu `ewa-dabrowska/grafiki-ewa-liniowe/`.
+- Styl jak ikony prac: tusz #1F1F1F, zaokrąglone końce, kontur 1,6-1,7, kreskowanie 0,8-1,0 z kryciem 0,5-0,75, faliste „plisy” bluzki jak fale na Słonecznym Stworze, linia gruntu. Rysowane ręcznie jako ścieżki SVG (viewBox 120 × 220). Nie wstawione jeszcze do Figmy ani Framera.
+
 ### 2026-12-18 · Figma: strona About - wariant D (tekst po lewej, zdjęcie po prawej) - 🟡 propozycja
 - Prośba Piotra: nowy wariant na bazie C - to samo zdjęcie w prawej kolumnie na początku, po lewej sam tekst opisowy; nawigacja i stopka jak aktualnie we Framerze.
 - Figma „E.D. Web”, strona About `822:2`, ramka **D** `906:138` (obok C). Lewa kolumna: zdanie wstępne + 4 akapity biogramu (Instrument Serif 24 / 130 %). Prawa: zdjęcie Ewy, podpis, tabela faktów, nagrody i stypendia. Cytat, wystawy - jak w C.
