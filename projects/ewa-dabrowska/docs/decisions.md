@@ -3213,3 +3213,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Efekty nietknięte: warianty Visible / Hidden (skala 0, przejście 0,9 s), efekt scrolla na instancji `WFixoUnFc` (widok Grid) i statyczna instancja `om5ycbTjT` (widok List) oraz ich warunki widoczności.
 - About: kształt ziemi w `wZDKkDWCW` znów dosunięty do lewej (distribution start), żeby linia zaczynała się tym samym fragmentem rysunku co na Projects - przy przejściu między stronami linia się nie zmienia. Uwaga: gdyby trawa wróciła, kępki będą się przesuwać względem Ewy przy zmianie szerokości okna (to zastępuje wpis „linia nie przesuwa się…”).
 - Uwaga: ścieżka jest skopiowana, nie współdzielona. Zmiana rysunku linii na jednej stronie = ta sama zmiana na drugiej.
+
+## 2026-12-18 - About: linia podłogi sięga 20 px za lewą krawędź zdjęcia w sekcji 2
+- Decyzja (Piotr): kreska podłogi w intro About ma kończyć się odrobinę dalej niż lewa krawędź zdjęcia w sekcji 2.
+- Wykonanie: ramka „Ziemia (od lewego marginesu)” `kc3MFFlN1` - padding-right 233.2 (Desktop) / 95.5 (Tablet) zmieniony na 0. Ramka ma left = margines strony i szerokość 50%, więc koniec linii = środek strony + margines; zdjęcie zaczyna się w środku + pół odstępu kolumn. Wynik: Desktop 20 px za krawędź zdjęcia, Tablet 12 px, przy każdej szerokości okna. Phone bez zmian (linia na całą szerokość, układ pionowy).
+- Uwaga: jeśli zmieni się margines lub odstęp kolumn sekcji 2, zapas zmieni się razem z nimi (margines - pół odstępu).
