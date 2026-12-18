@@ -3336,3 +3336,17 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Usunięte: efekt sticky i stara kolumna tekstu; z leada zdanie „Her installations, happenings, sculptures, drawings and land art have been made in various places around Europe.”; akapit „Her work invites reflection on the condition of the planet and on how we treat the environment and other living beings. She looks for ways to bring her two main fields, music and sculpture, into one creative process.” (treść jest teraz w wierszach Media i Themes; zdania zachowane tutaj, gdyby miały wrócić).
 - Sekcja 3 „pusta, na później” `Nhg7RsXEU` ukryta (nie usunięta).
 - W makiecie lead miał 46 px, a opisy bezszeryfowe 16 px; na stronie użyte istniejące presety (36 px szeryf, 18 px szeryf). Do decyzji Piotra, czy robić nowe presety.
+
+## 2026-12-19 - About: sekcja 2 szersza (podział 2/3 + 1/3), teksty ręczne, noga i uśmiech Ewy (ED Official)
+
+- **Szerokość i podział:** wrapper `PptwEq4DA` maks. 1120 px (cała szerokość treści przy 1200, było 920). Jedna oś pionowa na 2/3 szerokości:
+  zdjęcie zajmuje prawą 1/3 (360 × 460, Tablet 254 × 325, Phone 280 × 358), a opisy kategorii zaczynają się dokładnie na lewej krawędzi zdjęcia
+  (tytuły kategorii mają szerokość 736 px Desktop / 484 px Tablet, opis = reszta). Kolumna leadu maks. 620 px. Powód: Piotr - kolumna za wąska, zdjęcie za małe,
+  ma być proporcjonalnie i z wyraźnym podziałem.
+- **Teksty jak na makiecie C bez nowych stylów (prośba Piotra):** lead, tytuły i opisy kategorii NIE mają presetu (`textStylePreset: null`), wartości ręczne:
+  lead Instrument Serif 46 / 36 / 28 px, interlinia 1.08; tytuły Instrument Serif 44 / 34 / 28 px, interlinia 1.1; opisy Instrument Sans 400 16 px / 24 px.
+  Label „The Artist” zostaje na Heading 2. Do uporządkowania przy porządkach typografii (backlog).
+- **Lewa noga Ewy** (komponent `s6HLGVkdg`): ścieżki lewej nogi i buta przesunięte w dół (do 3,2 px, płynnie od biodra), obie podeszwy na y 312,8 - but dotyka ziemi.
+- **Uśmiech** `R1_z4FsQe`: jedna łagodniejsza krzywa, kreska 1,41 px; dwie kreski kącików usunięte.
+- **Lekcja:** kontener kształtu z nadpisanym rozmiarem w wariancie potrafi pokazywać stary render po zmianie ścieżek w wariancie głównym; pomaga minimalna zmiana
+  rozmiaru (np. szerokość 157 -> 156,5).
