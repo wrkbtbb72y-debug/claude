@@ -10,6 +10,7 @@
 
 ## ED Official: przycisk „Explore Works” w hero na Home (2026-12-18)
 - [ ] 🟡 Propozycje A-D (obrazki w plikach projektu: `ewa-dabrowska/explore-works/`) - czekają na wybór Piotra. Stan teraz: zwykły szary tekst `eBvZBRowr` (preset `hlV5_YYPM`, Text Grey) w ramce `WBZmTzWqw`, 8 px pod „& Sculpture”, **bez linku**; na Desktopie słowo „Explore” chowa się za rzeźbą. Wszystkie warianty: większy odstęp (24-36 px), wyrównanie do litery „S” w „Sculpture”, odręczna strzałka z „View selected works” (komponent Intro Subtext `vTPnZsDE8`, SVG `G2iXyB9XD`, 46 px) zmniejszona do 20-40 px. A: szary + strzałka 24 px; B: jaśniejszy + 34 px; C: biały z podkreśleniem + 40 px; D: odręczna ramka + 26 px. Po wyborze: podpiąć link (np. /projects) i sprawdzić Tablet / Phone.
+- [ ] 🟡 **Runda 2 (2026-12-18, `explore-works/runda-2/`)** - wytyczne Piotra: widok Desktop 1200 px (w Framerze to breakpoint Tablet 810-1439), przycisk **zostaje dokładnie w obecnym miejscu** (bez przesuwania w bok), strzałka **34 px** (jak B z rundy 1), jej ogonek lekko wchodzi pod słowo „Works”. Warianty: A odstęp bez zmian (8 px), B 16 px, C 24 px, D 16 px + jaśniejszy tekst i strzałka. Obrazki to rekonstrukcja (nie zrzut z Framera). Czeka na wybór.
 
 ## Strona projektu `/prace/:slug` (2026-12-09)
 
