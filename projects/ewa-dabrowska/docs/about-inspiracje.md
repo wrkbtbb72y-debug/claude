@@ -36,3 +36,24 @@ Plik „E.D. Web”, strona **About** `822:2` (Desktop 1200). Wspólne: nawigacj
 
 Teksty: robocze, z portfolio (`content/bio.md`, `content/awards-press.md`), po angielsku; nagłówki-hasła wymyślone na próbę.
 Autor zdjęcia: TODO.
+
+## Nowy układ treści About - sekcja 2 i dalsze (2026-12-18, propozycje, nic nie wdrożone)
+
+Powód (Piotr): obecna sekcja 2 (tekst sticky + duże zdjęcie) jest za szeroka, zdjęcie za duże, a przy scrollu uwaga kończy na butach Ewy.
+Kierunek: sekcje treści węższe niż reszta strony (większe paddingi), układ nieregularny (tekst na środku, tekst z lewej, zdjęcie lekko z prawej,
+niżej 3 kolumny z kategoriami). Inspiracja klimatu, nie kopia: https://anniedowning.com/about/ (duże zdanie + portret, numerowane kroki 01-02 na zmianę,
+szerokie zdjęcie, siatka). Strony nie dało się obejrzeć wizualnie z sesji (host zablokowany) - znana tylko struktura z tekstu.
+
+**Kategorie treści (wyłącznie fakty z `content/bio.md` i `content/awards-press.md`):**
+Lead (kim jest) · Practice / Themes (kondycja planety, stosunek do środowiska i istot żywych, muzyka + rzeźba) · Materials · Forms (dziedziny) ·
+Places (Europa / 8 krajów) · Education (dyplom 2018) · Awards (3) · Grants (3) · Cytat z wiersza z portfolio (tłumaczenie EN robocze, do akceptacji) ·
+ewentualnie Selected exhibitions (link do Exhibitions) i współpraca z Janem Sajdakiem.
+
+**Makiety (obrazki, Desktop 1200)** w plikach projektu `ewa-dabrowska/about-uklad/`:
+1. Nieregularny: lead na środku, tekst z lewej, zdjęcie z prawej, 3 kolumny Materials / Forms / Themes (maks. 880 px).
+2. Schodki 01-03: lead + małe zdjęcie, kategorie numerowane na zmianę z lewej i prawej, cytat (920 px).
+3. Małe zdjęcie w środku, teksty wokół, lead pod spodem, 3 kolumny (960 px).
+4. Wąski esej: jedna kolumna 640 px, zdjęcie poziome, cytat, fakty w wierszach.
+5. Indeks: lead + małe zdjęcie, niżej etykiety z lewej i treść w wierszach z kreskami (960 px).
+6. Cytat na start, zdjęcie i tekst obok siebie, fakty w 3 kolumnach (900 px).
+Warianty 1-3 wzorowane na inspiracji, 4-6 inne. Wybór: czeka na Piotra.
