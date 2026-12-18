@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-18 · ED Official `/projects`: grafiki Intro na Tablecie z tą samą grubością linii co Desktop - ✅
+- Prośba Piotra. Na Tablecie zostały stare override'y grubości z 2026-12-15 (1,8 / 1,66 px), więc pocienienie z 2026-12-17 (×0,85) nie objęło Tabletu.
+- 60 ścieżek w Słonecznym Stworze `FsIqu9jCc` i Stadzie `kp_KWRP8Q` (repliki `eVsIWaTfQ<id>`) ma teraz grubość jak Desktop: 1,53 / 1,79 / 1,41 px. Rozmiar grafik na Tablecie = Desktop, więc linie wyglądają identycznie. Desktop i Phone bez zmian.
+- Wpis z 2026-12-15 (osobne grubości na Tablecie) jest nieaktualny. Bez publikacji; cofnięcie w historii wersji Framera.
+
 ### 2026-12-17 · ED robocze `/prace`: podkreślenie tytułu kafelka na hover - ✅ do sprawdzenia w Preview
 - Prośba Piotra: podkreślenie wjeżdża od lewej do prawej na hover, po zjechaniu wyjeżdża od prawej do lewej. Natywnie.
 - work-image-reveal `JdB4oBX5E`: Title `sRhF6RjZR` (szerokość auto) przeniesiony do nowej ramki **title + underline** `rbLYDWOzl` (stack pionowy, gap 2 px, szerokość auto), pod nim **underline** `kmf_neYhW` (0,8 px jak kreska wektora Read More Underline `KuMTn25HX`, kolor Ink z opacity 0,8 jak strzałka „View selected works” - prośba Piotra; przejście 0,4 s). Rest: szerokość 0 px; wszystkie warianty Tilt i nowy **Hover caption** `VSG0e8v3k`: 100 %. Linia rośnie od lewej i chowa się w lewo.
