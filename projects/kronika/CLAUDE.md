@@ -345,7 +345,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 ## Ustalenia i decyzje
 
-- **2026-12-18 - Home: nagłówek hero testowo „Zajrzyj do zbiorów polskich instytucji”** (użytkownik: „Odkryj polskie zasoby nauki i kultury” w jednej linii za długie, a łamanie 5 słów słabe; tekst ma się łamać na 2 linie). Łamanie po „zbiorów”: maxWidth `HSEELVM2q` 380/330/297/248 (DL/DS/T/M). Wybór ostatecznego tekstu jeszcze otwarty.
+- **2026-12-18 - Home: nagłówek hero „Odkrywaj zbiory polskich instytucji”** (wybór użytkownika; po teście „Zajrzyj do zbiorów polskich instytucji” - „zajrzyj” nie pasowało) (użytkownik: „Odkryj polskie zasoby nauki i kultury” w jednej linii za długie, a łamanie 5 słów słabe; tekst ma się łamać na 2 linie). Łamanie po „zbiory”: maxWidth `HSEELVM2q` 380/330/297/248 (DL/DS/T/M).
 
 - **2026-12-18 - Home: nagłówek hero zmieniony na „Odkryj polskie zasoby nauki i kultury”** (decyzja użytkownika, wzór: Wellcome Collection; wcześniej „Otwarte Zasoby Polskiej Nauki i Kultury”). Tekst podmieniony na wszystkich 4 breakpointach (repliki mają własny tekst). Łamanie (prośba użytkownika: 5 słów źle się łamało): desktopy i Tablet w jednej linii (bez maxWidth, szerokość ≈ wyszukiwarka), Mobile maxWidth 274 px -> „Odkryj polskie / zasoby nauki i kultury” (okno działa tylko ok. 271–279 px). Pełną starą nazwę warto zostawić w tytule strony/SEO. Propozycja podtytułu (niewdrożona): „Ponad 19 milionów obiektów z muzeów, bibliotek i archiwów w jednym miejscu.”
 
