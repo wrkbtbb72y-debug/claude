@@ -3286,3 +3286,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-18 - About: druga runda propozycji drzew
 - Piotr odrzucił głębię (drzewa w tle) i świerki. Zostają tylko istniejące brzozy i istniejący krzew, w jednym planie, różnie ułożone po bokach Ewy.
 - Nowe 8 propozycji (obrazki, bez zmian we Framerze): `/mnt/project-files/ewa-dabrowska/about-propozycje-2-A-kreska.png` (z kreską) i `about-propozycje-2-B-trawa.png` (bez kreski, z trawą). Czekamy na wybór.
+- Trzecia runda (2026-12-18): Piotrowi najbliższy jest obecny układ (Ewa przed trzema brzozami + krzew), ale „czegoś brakuje”. 8 iteracji tego układu: `/mnt/project-files/ewa-dabrowska/about-propozycje-3-A-kreska.png` i `about-propozycje-3-B-trawa.png`. Świerki (dawny wariant A6) odrzucone na stałe.
