@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-18 · ED Official: pierwsza sekcja na /about i /projects - wysokość 80vh - ✅
+- Prośba Piotra (próba): Intro-section na `/about` `fNRC4CKvW` i na `/projects` `S26bLNKJM` 85vh → **80vh** na Desktop i Tablet (Phone na `/projects` miał już 80vh; na `/about` Phone też 80vh). Screeny wszystkich breakpointów OK, nic się nie rozjechało. Wcześniejsze wpisy z „85vh” są nieaktualne.
+
 ### 2026-12-18 · ED Official /about: brzoza wyrasta z ziemi (wariant 2) - ✅
 - Prośba Piotra: styk pnia z ziemią ma nie wyglądać jak wbity słup. Wybrany wariant 2 z obrazka `brzoza-nasada-warianty.png`: obie linie pnia przy ziemi delikatnie się rozchylają (lewa do ok. 5 px, prawa ok. 5 px na zewnątrz) + kępka trawy po każdej stronie (dwie kreski jak na linii ziemi, 1,41 px, token Grafiki liniowe).
 - Brzoza `xKaK4bjH9`: szerokość 32 → **49 px**, wszystkie ścieżki przesunięte o 17 px w prawo (Framer przycina wektory poza ramką, a lewa nasada i kępka wychodziły w lewo). Kępki: `k4zWLi12w`, `PUfc_E7jd` (lewa), `VAvdjiNTZ`, `Xoo4goVju` (prawa).
