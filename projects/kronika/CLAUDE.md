@@ -345,6 +345,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 ## Ustalenia i decyzje
 
+- **2026-12-18 - Home: padding boczny 72 px (Duży desktop ≥1440) i 60 px (Desktop Small 1024–1439)** (prośba użytkownika, dotyczy tej strony). Zmienione we Framerze: treść hero `RH_NmA3yK`, link „Wyszukiwanie zaawansowane” `WLBy6NnXY` (left) i wszystkie sekcje w `Main` (Aktualności, Polecane, Nasze Zasoby, Dołącz do Nas - lewy padding, Kategorie, O Portalu ×5). Tablet 24 / Mobile 16 bez zmian. Nawigacja i stopka to komponenty wspólne z innymi stronami - nie ruszane.
+
 - **2026-12-18 - Szare nagłówki podstron 380 px (Framer).** Prośba użytkownika: wszystkie szare hero na podstronach mają 380 px na Desktop Large, Desktop Small i Tablet; Mobile bez zmian (420/340/280). Ustawione na: /o-portalu `RdZOxDIg1` (wewnętrzny `MLvQTY5XU` 1fr), /instytucje `T2t2s4Qn1`, /pomoc `LworG7Q_N`, /pomoc/filmy-instruktazowe `Rd92RntVb` (też dodatkowy breakpoint `keR43jyQ5`), /pomoc/instrukcje `j4frnnfVu`, /aktualnosci `qMf2BSoXh`, /aktualnosci/:slug `MK5wEiZ2O`; /kolekcje `nhd7zbaRB` już miało 380. Absolutne tła 340 w środku -> 100 %. Uwaga: zmiana na ID głównym przechodzi na Mobile, jeśli nie ma własnej wartości - Mobile /instytucje cofnięte ręcznie do 340. Zasada: Tablet ma 24 px paddingu bocznego na wszystkich stronach.
 
 - 2026-12-18 - **Framer, Home: hero - większy nagłówek i mniejszy odstęp do wyszukiwarki** (prośba użytkownika; z 4 propozycji
