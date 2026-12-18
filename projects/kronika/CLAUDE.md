@@ -266,10 +266,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „Section heading” Property 1), stylami tekstu z grupy breakpointu („Desktop 1024–1439” / „Tablet 768–1023” /
   „Mobile ≤767”).
 - **Paddingi boczne - zawsze (stała zasada użytkownika, 2026-11-26):** Desktop Large **60 px**, Desktop Small
-  **36 px**, Tablet **16 px**, Mobile **16 px** (lewy i prawy, w każdej sekcji z treścią na każdej makiecie).
+  **36 px**, Tablet **24 px** (zmiana 2026-12-18, zasada użytkownika: „tablet niech ma na wszystkich stronach 24px padding
+  boczny”; wcześniej 16), Mobile **16 px** (lewy i prawy, w każdej sekcji z treścią na każdej makiecie i stronie Framera).
+  Starsze makiety i strony z Tabletem 16 px trzeba będzie przestawić (jeszcze nie zrobione).
 - **Siatka kolumn - zawsze (stała zasada użytkownika, 2026-12-07):** szerokości elementów układamy na siatce:
   Desktop Large **12 kolumn**, odstęp **20**, margines 60 (kolumna 91,67 px w treści 1320); Desktop Small **12 kolumn**,
-  odstęp **20**, margines 36 (kolumna 61 px w treści 952); Tablet **8 kolumn**, odstęp **16**, margines 16; Mobile
+  odstęp **20**, margines 36 (kolumna 61 px w treści 952); Tablet **8 kolumn**, odstęp **16**, margines **24** (od 2026-12-18; kolumna 81,25 px w treści 762); Mobile
   **4 kolumny**, odstęp **16**, margines 16. Style siatek w Figmie (oryginał): „Siatka/Desktop Large - 12 kolumn”,
   „Siatka/Desktop Small - 12 kolumn”, „Siatka/Tablet - 8 kolumn”, „Siatka/Mobile - 4 kolumny” - przypisywać do ramki
   makiety (kolor kolumn czerwony, krycie 2 % - zmiany użytkownika: 8 → 4 % 2026-12-07, 4 → 2 % 2026-12-08). Szerokość elementu = n kolumn + (n − 1) odstępów (np. DL 3 kolumny = 315, DS 3 kolumny = 223, DS 4 = 304).
@@ -342,6 +344,15 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   wersalików). Wada: wyszukiwarka stron nie znajdzie ich po zwykłym tekście.
 
 ## Ustalenia i decyzje
+
+- 2026-12-18 - **Framer, Home: hero - większy nagłówek i mniejszy odstęp do wyszukiwarki** (prośba użytkownika; z 4 propozycji
+  zaakceptowane punkty 1 i 2, makiety przed/po w plikach projektu `hero-strona-glowna/`). Nowy preset tekstu **„Nagłówek hero”**
+  `r1CshVsYF` (Aspekta 400, interlinia 115 %, -0.02em, biały, h1): **52 / 44 / 38 / 32 px** (≥1440 / ≥1024 / ≥768 / mniej);
+  „Nagłówek stron” (`xWRm1h_av`) bez zmian, bo używają go inne podstrony. Tytuł hero `HSEELVM2q` podpięty na 4 breakpointach,
+  maxWidth (łamanie po „Zasoby”) 512 / 434 / 376 / 318 px. Odstęp tytuł - wyszukiwarka (`KM9YQPE6j`) 60 / 60 / 60 / 48 →
+  **40 / 40 / 32 / 28**. Tablet hero zostaje z paddingiem 24 (nowa zasada). Niezaakceptowane na razie: szerokość/wysokość
+  wyszukiwarki (762 / 709 / 679, 64 px na desktopach) i przeniesienie „Wyszukiwanie zaawansowane” pod pole. Zmiana od razu w `main`,
+  nieopublikowana. Do zrobienia w Figmie: makiety Home (styl + odstęp).
 
 - 2026-12-18 - **Framer: komponent „Navi” (`SWJhT9Gb9`) dopasowany co do piksela do Figmy** (prośba użytkownika; wzór: zestaw
   „Navi Kronika ” `6075:40683` w oryginale, 9 wariantów). Zmiany na wszystkich 13 wariantach (pary Translucent / White BG mają
