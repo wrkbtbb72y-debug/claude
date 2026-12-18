@@ -5,7 +5,7 @@
 - **Google Drive projektu** (portfolio, zdjęcia Ewy, zdjęcia prac):
   https://drive.google.com/drive/folders/1ODdjKarffSbNv4YrUwelKkm0PLBD317T
   - `zdjęcia/portfolio_Ewa_Dąbrowska.pdf` — portfolio z 09.2026 → przepisane do `sources/portfolio-2026-09.md`
-  - `zdjęcia/WhatsApp Image 2026-10-03 …` (2 pliki) — zdjęcia Ewy (portret) — _do potwierdzenia, które na About_
+  - `zdjęcia/WhatsApp Image 2026-10-03 …` (2 pliki) - zdjęcia Ewy (portret). Kopie w folderze plików projektu `ewa-dabrowska/zdjecia-ewy/` (2026-12-18): `ewa-portret-pionowy-stado-las.jpg` (1067 × 1600, Ewa w lesie między rzeźbami „Herd”, cała postać) - **Piotr prawdopodobnie chce go na About**; `ewa-portret-poziomy-stado-las.jpg` (1600 × 1067, kadr do pasa - to zdjęcie jest dziś w sekcji About na Home i w makietach About A-D). Autor zdjęć: TODO
   - `zdjęcia/images/<praca>/` — 13 folderów ze zdjęciami prac (72 pliki, stan 2026-11-14)
 - `sources/` — przepisane materiały źródłowe (słowa artystki). Nie edytujemy ich; redakcje idą do `works.csv` / `bio.md`.
 
