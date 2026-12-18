@@ -57,3 +57,10 @@ ewentualnie Selected exhibitions (link do Exhibitions) i współpraca z Janem Sa
 5. Indeks: lead + małe zdjęcie, niżej etykiety z lewej i treść w wierszach z kreskami (960 px).
 6. Cytat na start, zdjęcie i tekst obok siebie, fakty w 3 kolumnach (900 px).
 Warianty 1-3 w klimacie inspiracji (po obejrzeniu strony przerysowane: zdjęcie nachodzi na tekst, duże numery, ikony prac), 4-6 inne. Tytuły kolumn („Light, found matter” itd.) i tłumaczenie cytatu są robocze. Wybór: czeka na Piotra.
+
+### Runda 2 makiet (2026-12-18, późno) - ustalenia Piotra co do treści
+
+- Początek jak w wariancie 2: etykieta **„The Artist”** (na razie) nad dużym zdaniem „Ewa Dąbrowska is a sculptor…”, zdjęcie po prawej, **zdjęcie zaczyna się wyżej niż tekst**.
+- Potem trzy kategorie w kolejności: **Media** (wyliczenie dziedzin, wcześniej „Forms”), **Themes**, **Materials**. To ustalenie dotyczy kolejności treści, nie wyglądu.
+- Piotrowi podoba się rysunek liniowy dzika (ikona `content/ikony/herd.svg`) - używać w części wariantów.
+- Makiety w plikach projektu `ewa-dabrowska/about-uklad/runda-2/`: A schodki 01-03 (jak dawny wariant 2), B trzy kolumny pod kreską, C wiersze (duża nazwa z lewej, treść z prawej), D duże zdania szeryfem różnie wyrównane, E Media jako lista słów + Themes i Materials obok. Wybór układu kategorii: czeka na Piotra.
