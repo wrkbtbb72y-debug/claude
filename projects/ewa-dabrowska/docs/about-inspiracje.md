@@ -31,7 +31,8 @@ Plik „E.D. Web”, strona **About** `822:2` (Desktop 1200). Wspólne: nawigacj
 (etykieta ABOUT + zdanie Body 3 48 px), zdjęcie Ewy z sekcji About na Home, stopka jako szara zaślepka.
 - **A - klasyczny** `823:4` (typ 1): szerokie zdjęcie, cytat obok biogramu, Practice 01-04, CV w wierszach z kreskami.
 - **B - esej** `824:4` (typ 2): mniejsze zdjęcie na środku, wąska kolumna tekstu 640 px, duży cytat, CV w 3 kolumnach, lista wystaw.
-- **C - podział + fakty** `825:4` (typ 1 + 3): pionowy kadr portretu po lewej (sticky), tabela faktów, biogram, nagrody; ciemny pas z cytatem.
+- **C - podział + fakty** `825:4` (typ 1 + 3): pionowy kadr portretu (sticky), tabela faktów, biogram, nagrody; ciemny pas z cytatem.
+- **D - tekst + zdjęcie** `906:138` (2026-12-18, na bazie C): po lewej sam tekst opisowy, po prawej zdjęcie na początku kolumny, pod nim fakty i nagrody. Jako jedyny ma prawdziwą nawigację (`906:139`) i stopkę (`906:222`) odwzorowane z ED Official (szablon Navi-Footer, Desktop).
 
 Teksty: robocze, z portfolio (`content/bio.md`, `content/awards-press.md`), po angielsku; nagłówki-hasła wymyślone na próbę.
 Autor zdjęcia: TODO.
