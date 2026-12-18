@@ -3320,3 +3320,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Wypełnienie sylwetki Ewy (`WFQukdqi0` w komponencie `s6HLGVkdg`) nie zakrywa już prześwitów między rękami a tułowiem (prośba Piotra) - widać przez nie drzewa. Framer przyjmuje tylko jedną zamkniętą ścieżkę na warstwę, więc wycięcia są zrobione „szczeliną”: obrys wchodzi do prześwitu od łokcia i wraca tą samą drogą (punkty `10.5 96.75` i `152 93.5`).
 - Piotr sam dodał wariant „Variant 10” (`VxbW3NPY5`). Na jego prośbę, bez zmiany pozycji pni: najmniejsza brzoza (Brzoza 2) skrócona z 212 do 175 px, żeby czubek nie chował się za łokciem; ostatnia brzoza z prawej (Brzoza 3) skrócona o 40 px (351 → 311 px).
 - Przypomnienie: zmiana wysokości drzewa w wariancie = przeliczone ścieżki `d` + rozmiar ramki (sama zmiana rozmiaru ramki przycina rysunek).
+
+## 2026-12-19 - About: wariant 10 na stronie, znikająca mała brzoza (ED Official)
+
+- Piotr ustawił na stronie About wariant „Variant 10” (`VxbW3NPY5`) na wszystkich breakpointach.
+- Mała brzoza nie była widoczna na stronie, bo wariant 10 ma szerokość 275 px, instancja na stronie 230 px, a brzozy i krzew były w nim przypięte do prawej krawędzi - na stronie przesuwały się o 45 px w lewo i mała brzoza chowała się za nogą Ewy. Naprawa: w wariancie 10 elementy przypięte do lewej (te same pozycje co na canvasie komponentu).
+- Zasada dla tego komponentu: elementy w wariantach przypinać do lewej i do dołu, nie do prawej - wtedy strona wygląda tak samo jak canvas komponentu, niezależnie od szerokości ramki wariantu.
