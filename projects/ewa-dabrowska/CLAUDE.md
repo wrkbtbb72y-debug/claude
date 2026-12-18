@@ -52,6 +52,7 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
 - **Kolory tekstu (stała zasada Piotra, 2026-12-12, ED Official):** czarny tekst = token **Text Black**, wyszarzony = token **Text Grey** - w presetach,
   tekstach i komponentach, na każdym breakpoincie. Nigdy kolor tekstu wpisany ręcznie. Szczegóły: `docs/design-system.md` → Kolory.
   To samo dotyczy elementów przy czarnym tekście (podkreślenia, strzałki, ikony, linie pod paskami) - kolor Text Black (2026-12-12).
+- **Home: minimum zmian w układzie i strukturze warstw (stała zasada Piotra, 2026-12-18).** Nie przebudowuj układu ani drzewa warstw strony Home (nie przenoś, nie owijaj w nowe ramki, nie zmieniaj nazw) - Piotr musi się w niej dalej łatwo odnaleźć. Zmiany rób na istniejących warstwach; jeśli trzeba coś dodać, to jak najmniej nowych warstw, w miejscu, gdzie logicznie pasują. Większą zmianę struktury najpierw opisz Piotrowi i poczekaj na zgodę.
 - Strona Home ma rozbudowane triggery scrolla — po każdej zmianie sprawdź, czy kotwice
   z `docs/framer-map.md` nadal istnieją.
 - **Plan Framera nie obejmuje branchy** — każda zmiana trafia od razu do głównej wersji projektu.
