@@ -3261,3 +3261,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Wykonanie: w wektorze Ewy nowa ścieżka `lQCeVuaZz` „Kurtka - wypełnienie (zasłania drzewo)” jako najniższa warstwa: zamknięty obrys złożony z istniejących linii kurtki (zewnętrzne krawędzie rękawów, mankiety, wewnętrzne krawędzie przedramion, boki tułowia, dół, kołnierz), fill = token tła strony `qchUt9AVM`, bez obrysu. Szczeliny między przedramieniem a tułowiem i dekolt bez wypełnienia. Linie bez zmian. Kolejność w grupie: Brzoza, potem Ewa (Ewa na wierzchu).
 - Poprawka przy okazji: repliki grupy na Tablecie i Phone miały szerokość auto (pozostałość po stacku) i grafika się rozjechała - ustawione 230 px jak na Desktopie.
 - Uwaga: dłonie, spodnie i głowa nie mają wypełnienia; jeśli drzewo trafi za nie, będzie prześwitywać.
+
+## 2026-12-18 - About: dwie dodatkowe brzozy i krzew
+- Decyzja (Piotr): po prawej od brzozy dodać dwa drzewa (jedno prawie takie samo, jedno mniejsze) i krzew do kolan. Dłoni Ewy nie wypełniać.
+- Wykonanie (w grupie `i3pP5QGYM`, wszystko przypięte left + bottom, bez wypełnienia kontenera):
+  - `sYvpSR9N3` „Brzoza 2”: kopia ścieżek brzozy w skali 0.94, odbita w poziomie; left 205, bottom 0.2.
+  - `hZ7q_pkRk` „Brzoza 3 (mniejsza)”: kopia w skali 0.6; left 262, bottom 1.2.
+  - `gHae9avB5` „Krzew (do kolan)”: nowy rysunek 56 × 90 px (5 łodyg + 7 gałązek, stroke 1.53 / 1.41, token `nsNStuS4a`); left 298, bottom 0.9.
+- Uwagi z API: nowy ShapeContainerNode dostaje domyślnie biały fill (zasłania linię ziemi) - trzeba ustawić `fill: null`; pin `bottom` działa dopiero po `top: null`. Nowa PathNode z fill dostaje domyślny obrys #AAA - ustawić `strokeColor: null`.
+- Elementy wystają w prawo poza ramkę grupy (230 px) - celowo, żeby nie zmieniać przypięcia grupy. Phone: krzew kończy się ok. 22 px przed prawą krawędzią.
