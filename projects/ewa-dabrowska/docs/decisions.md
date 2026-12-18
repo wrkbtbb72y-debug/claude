@@ -3196,3 +3196,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-18 - ED Official, Projects: kreska pod grafikami w kolorze linii ziemi z About
 - Prośba Piotra: kreska w intro na Projects ma mieć ten sam kolor co linia ziemi na About.
 - Zmiana: w komponencie „bar-line (switch)” `njZpInVQw` wypełnienie kreski (`zY2DMM6gd`, oba warianty) = token „Grafiki liniowe” `nsNStuS4a` (było Text Black). Obie instancje na Projects (`WFixoUnFc`, `om5ycbTjT`) mają krycie 100 % zamiast 36 % na D/T/P - to krycie robiło szary kolor. Komponent jest używany tylko na Projects. Grubość kreski (3 px, maska) bez zmian.
+
+## 2026-12-18 - ED Official, About: trawa na ziemi tymczasowo ukryta
+- Prośba Piotra: ukryć tymczasowo trawę na ziemi na About.
+- Ukryte (visible = false, nic nie usunięte): wszystkie ścieżki kępek w kształtach ziemi `YdYlA8qD4` i `DE9hM31K_` (wszystkie dzieci poza pierwszą ścieżką, czyli samą linią) oraz 4 kępki u nasady brzozy (`k4zWLi12w`, `PUfc_E7jd`, `VAvdjiNTZ`, `Xoo4goVju`). Przywrócenie: włączyć widoczność tych ścieżek.

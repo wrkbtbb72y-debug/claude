@@ -281,3 +281,6 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] /prace Phone: sekcja Locations (mapa + panele sticky) - osobny układ mobilny (np. mapa nad listą 4 kart, bez animacji). Na Tablet sprawdzić w Preview. (2026-12-09)
   - Research wzorców (2026-12-15): 3 sposoby spotykane na stronach - (A) mapa przyklejona u góry ekranu (ok. 40-50 % wysokości), kafelki przewijają się pod nią; (B) mapa na cały ekran w tle, kafelki jako półprzezroczyste karty przewijane po niej (wyśrodkowane - tak robi szablon Mapbox Storytelling poniżej 750 px); (C) bez sticky - każdy kafelek z własną mapą nad sobą. Odradzane: przełączanie kart klikaniem/swipe. Źródło: pudding.cool/process/responsive-scrollytelling. Decyzja Piotra - TODO.
   - Przykłady do podejrzenia (2026-12-15): darmowe komponenty Framera z układem Tablet/Phone - scrollytellingsplit.framer.website, scroll-synced-showcase.framer.website, webx-bodilum.framer.website/components/demo/sticky-editorial; mapa sticky z boku: nbcnews.com/specials/ukraine-attacked-sites-targeted-russia-invasion.
+
+## ED Official, About: trawa na ziemi ukryta tymczasowo (2026-12-18)
+- [ ] Trawa na linii ziemi i kępki przy brzozie są ukryte na prośbę Piotra - „tymczasowo”. Do decyzji: przywrócić czy usunąć (decisions.md, 2026-12-18).
