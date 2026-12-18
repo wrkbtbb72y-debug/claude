@@ -5,6 +5,11 @@
 >
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
+## ED Official: paski sekcji „Explore bar” i „About bar” na Home (2026-12-18)
+- [ ] 🟡 Propozycje A-D (obrazki w plikach projektu: `ewa-dabrowska/paski-sekcji/`) - czekają na wybór Piotra. Problem: paski na całą szerokość wyglądają jak druga nawigacja, a przy scrollu w górę (nawigacja wraca) logo „Ewa Dąbrowska” zasłania „Explore projects” / „My Journey”.
+  - **Wytyczne Piotra:** zamiast paska - etykieta (napis + ikona blisko siebie, w ramce), na środku ekranu; bez tła i kreski na całą szerokość. **Zmiany tylko wewnątrz** stacków Explore bar `ZdUJ_Njfj` i About bar `ajV8mxNu0` - same stacki i ich sticky (top 0, wys. 68, z-index) bez zmian. Struktura Home jak najmniej ruszana.
+  - A: pigułka z obrysem na środku pasa; B: pigułka z cieniem zsunięta 84 px w dół, pod nawigację; C: prostokątna etykieta „galeryjna” z pionową kreską między napisem a ikoną; D: półprzezroczysta pigułka z Background Blur. Obrazki to rekonstrukcja (nie zrzut z Framera).
+
 ## ED Official: linki About / Projects w pasku na telefonie - tymczasowe (2026-12-18)
 - [ ] Linki About i Projects w pasku na Phone S są **rozwiązaniem tymczasowym** (zmienne Links gap / Links-hamburger gap = 18 na instancji `top-bar` `WqXfnilYrk71iw8WZV`). Piotr sam je potem usunie z telefonu - nie traktować jako docelowego układu. Szczegóły: decisions.md, 2026-12-18.
 
