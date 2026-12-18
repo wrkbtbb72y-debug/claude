@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-18 · Figma: strona About - wariant D (tekst po lewej, zdjęcie po prawej) - 🟡 propozycja
+- Prośba Piotra: nowy wariant na bazie C - to samo zdjęcie w prawej kolumnie na początku, po lewej sam tekst opisowy; nawigacja i stopka jak aktualnie we Framerze.
+- Figma „E.D. Web”, strona About `822:2`, ramka **D** `906:138` (obok C). Lewa kolumna: zdanie wstępne + 4 akapity biogramu (Instrument Serif 24 / 130 %). Prawa: zdjęcie Ewy, podpis, tabela faktów, nagrody i stypendia. Cytat, wystawy - jak w C.
+- Nawigacja `906:139`: ciemne logo (wektor z `818:6`) + hamburger, 68 px, paddingi 40 - jak `/projects` w ED Official. Stopka `906:222`: odwzorowanie szablonu Navi-Footer (Desktop 1200, 1000 px, tło Line, wideo 560 × 373 - kadr ze stopki Tablet, przycięty trochę inaczej niż we Framerze). Stan z 18.12.2026.
+- Teksty robocze z portfolio, EN. Framer bez zmian.
+
 ### 2026-12-18 · ED Official `/projects`: grafiki Intro na Tablecie z tą samą grubością linii co Desktop - ✅
 - Prośba Piotra. Na Tablecie zostały stare override'y grubości z 2026-12-15 (1,8 / 1,66 px), więc pocienienie z 2026-12-17 (×0,85) nie objęło Tabletu.
 - 60 ścieżek w Słonecznym Stworze `FsIqu9jCc` i Stadzie `kp_KWRP8Q` (repliki `eVsIWaTfQ<id>`) ma teraz grubość jak Desktop: 1,53 / 1,79 / 1,41 px. Rozmiar grafik na Tablecie = Desktop, więc linie wyglądają identycznie. Desktop i Phone bez zmian.
