@@ -3305,3 +3305,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - 2026-12-18: oba akapity bio na About (`N6gdawDie`, `SjW000TfW`) mają maksymalną szerokość 560 px (szerokość 1fr bez zmian). Na oknie 1200 px kolumna ma 460 px, więc limit działa dopiero na szerszych ekranach.
 - 2026-12-18: nawigacja, Desktop `k71iw8WZV`: „Links-hamburger gap” 144 -> 204 px (kolejne +60 px). Tablety 144, Phone 18 bez zmian. Odstęp między linkami („Links gap”) to nadal 32 px - Piotr prosił o „zwiększenie do 24”, co się wyklucza, czekamy na doprecyzowanie.
 - 2026-12-18: nawigacja, Desktop `k71iw8WZV`: odstęp między linkami Projects i About („Links gap” `VyGydYDfE`) 32 -> 40 px (decyzja Piotra). Tablety 32, Phone 18 bez zmian.
+
+## 2026-12-18 - About: grafika z Ewą i drzewami jako komponent z wariantami (ED Official)
+
+- Grupa „Ewa i brzoza” na stronie About to teraz natywny komponent Framera „About - grafika (Ewa i drzewa)” (`s6HLGVkdg`), instancja na stronie: `yW_kYintS` (repliki Tablet/Phone zachowały swoje pozycje). Bez kodu.
+- Warianty: „Obecny” (`jhdhrSHOT`, układ sprzed zamiany), A1a `H5Sj3ajto`, A1b `bY1NKFlvj`, A2a `eGNuM8XNP`, A2b `E9VjFsy0_`, A6a `JiPjpHZMm`, A6b `sgoLr9A9N`, A7a `esBNysRE5`, A7b `D4HFv2RXE` (z ostatniej serii propozycji A).
+- Na stronie wybrany na razie wariant **A6b** (wszystkie breakpointy). Ostateczny wybór nadal otwarty.
+- Kreska ziemi nie jest częścią komponentu (jest wspólna dla wszystkich wariantów, zostaje osobnym elementem strony).
+- Technicznie: w wariancie głównym są dwa ukryte elementy zapasowe (Brzoza 4, Krzew 2), pokazywane w wariantach A2 i A7. Rysunek drzewa nie skaluje się sam ze zmianą rozmiaru ramki - inny rozmiar drzewa w wariancie = nadpisane ścieżki `d` (przeliczone współrzędne) + rozmiar ramki. Ewa jest najwyżej w kolejności warstw (zasłania drzewa).
+- Pozycje w wariantach A: x lokalny = x z makiety - 133 (na Desktopie układ pokrywa się z propozycjami). W A2 i A7 elementy z lewej wychodzą poza lewą krawędź na Phone - do poprawy, jeśli któryś z nich zostanie wybrany.
