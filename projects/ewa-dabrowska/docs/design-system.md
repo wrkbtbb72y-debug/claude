@@ -98,6 +98,7 @@ Tabela niżej opisuje głównie ED robocze.
 | **Card Straw** `KfYmvQBEz` - `#E0DBD2` | tło karty 2 IN SITU na `/prace` | token (2026-12-01); słoma / piasek |
 | **Card Lichen** `rTRAQlZzz` - `#D8DBD3` | tło karty 3 IN SITU | token (2026-12-01); porost / szałwia |
 | **Card Clay** `TACQiqhiP` - `#DFD8D3` | tło karty 4 IN SITU | token (2026-12-01); glina / kamień |
+| **Grafiki liniowe** `nsNStuS4a` (ED Official) - `#1B1B1B` | kreski grafik liniowych (na razie grafika Ewy z brzozą na About) | token (2026-12-18), osobny kolor tylko dla grafik; ta sama wartość co Night |
 
 Karty IN SITU: karta 1 = **Card Stone** (jaśniejsza szarość stopki; Line zostaje dla stopki), karty 2-4 = tokeny Card *. To przygaszone powierzchnie z materiałów prac,
 nie kolory akcentowe - nie używać do tekstu ani przycisków. Kreski między faktami na kartach: Night 20% (`rgba(27,27,27,0.2)`).
