@@ -3218,3 +3218,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Decyzja (Piotr): kreska podłogi w intro About ma kończyć się odrobinę dalej niż lewa krawędź zdjęcia w sekcji 2.
 - Wykonanie: ramka „Ziemia (od lewego marginesu)” `kc3MFFlN1` - padding-right 233.2 (Desktop) / 95.5 (Tablet) zmieniony na 0. Ramka ma left = margines strony i szerokość 50%, więc koniec linii = środek strony + margines; zdjęcie zaczyna się w środku + pół odstępu kolumn. Wynik: Desktop 20 px za krawędź zdjęcia, Tablet 12 px, przy każdej szerokości okna. Phone bez zmian (linia na całą szerokość, układ pionowy).
 - Uwaga: jeśli zmieni się margines lub odstęp kolumn sekcji 2, zapas zmieni się razem z nimi (margines - pół odstępu).
+
+## 2026-12-18 - Linia podłogi (Projects i About): wypłaszczone najwyższe falki
+- Decyzja (Piotr): linia jest ok, ale najwyższe falki w górę i w dół mają być odrobinę wypłaszczone (płynnie, bez płaskich odcięć); najbardziej raziła falka w okolicy przełącznika Grid/List.
+- Wykonanie: ta sama nowa ścieżka `d` w trzech miejscach: Projects `MW1z7WwjH` (komponent bar-line), About `mIey9nvc8` oraz About Phone `FwDVdveYP`. Szczyt przy x≈712 obniżony z 9.6 do 10.6 i dołek za nim złagodzony (12.4 → 11.9, przesunięty na x≈783); pozostałe skrajne falki ściśnięte (dołki 12.4 → 12.22, szczyty 10.2 → 10.38). Rozpiętość falowania: ok. 3 px → ok. 1.8 px. Początek linii (y 11.3) bez zmian, więc wysokość linii na obu stronach została ta sama.
+- Zasada: linia na Projects i About ma mieć zawsze identyczną ścieżkę - zmiana kształtu = patch wszystkich trzech węzłów.
