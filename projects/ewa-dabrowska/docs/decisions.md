@@ -3482,3 +3482,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   (słowo ciemnieje dokładnie wraz z przewijaniem). Wersja „przyklejona do scrolla” wymagałaby osobnej warstwy na każde słowo ze Scroll Transform albo kodu - nie robione.
 - Stan zastany: Piotr sam przywrócił leadowi preset Body 1 `XPPeAIioJ` (maks. szer. 540, Tablet 440) i zmienił górny padding kolumny tekstu na 40 px - zostawione bez zmian.
   Poprzedni wpis o ręcznych rozmiarach leadu (46 / 36 / 28) jest więc nieaktualny dla leadu.
+
+## 2026-12-19 - About: grubszy kok Ewy z białym środkiem (ED Official)
+
+- Prośba Piotra: warianty fryzury A-E odrzucone; zamiast tego mała poprawka obecnej głowy - kok wystający z lewej grubszy, z bielą w środku (wcześniej obie kreski prawie się pokrywały). Wybrany wariant 1 z `ewa-dabrowska/glowa-ewy-wlosy/kok-grubszy-propozycje.png` (ok. +2 px szerokości).
+- Komponent `s6HLGVkdg`, Ewa `cjO5Z2q8J` (wariant główny, dziedziczą wszystkie warianty): ścieżki `ltib2v9zT` „Kok - zewnętrzna kreska” i `g007fQ6VM` „Kok - wewnętrzna kreska” mają nowe `d` (obie kończą się w 67.7 30.8 i 66.4 50.2, więc kok jest zamknięty).
+- Nowa ścieżka `v_Ruft5Aa` „Kok - wypełnienie (biały środek)”: zamknięty kształt koka, fill token tła `qchUt9AVM`, bez obrysu, tuż nad wypełnieniem sylwetki (indeks 1) - zasłania drzewa za kokiem tam, gdzie kok wychodzi poza sylwetkę; ucho i kolczyk są rysowane nad kokiem.
+- Nie sprawdzone w Preview (statyczna grafika, brak animacji); zrzuty canvasu D / T / P bez problemów, kształt potwierdzony w SVG komponentu.

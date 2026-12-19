@@ -7,7 +7,7 @@
 
 ## Analiza i plan na 2026-12-19 / 20 (bez zmian we Framerze)
 Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `ewa-dabrowska/`).
-- [ ] **About - głowa Ewy - kok (2026-12-19, Piotr):** warianty A-E odrzucone. Zamiast tego mała poprawka obecnej głowy: kok wystający z lewej (ścieżki `ltib2v9zT`, `g007fQ6VM`) grubszy i puszystszy, z białym środkiem (dziś obie kreski się pokrywają). Propozycje 1-3: `ewa-dabrowska/glowa-ewy-wlosy/kok-grubszy-propozycje.png`, skrypt `tools/glowa-ewy-kok.py`. Czeka na wybór; Framera nie zmieniać przed akceptacją. Przy wdrożeniu: kok za uchem i kolczykiem, poszerzyć wypełnienie sylwetki `WFQukdqi0` po lewej.
+- [x] ✅ 2026-12-19 wdrożony wariant 1 (decisions.md). **About - głowa Ewy - kok (2026-12-19, Piotr):** warianty A-E odrzucone. Zamiast tego mała poprawka obecnej głowy: kok wystający z lewej (ścieżki `ltib2v9zT`, `g007fQ6VM`) grubszy i puszystszy, z białym środkiem (dziś obie kreski się pokrywają). Propozycje 1-3: `ewa-dabrowska/glowa-ewy-wlosy/kok-grubszy-propozycje.png`, skrypt `tools/glowa-ewy-kok.py`. Czeka na wybór; Framera nie zmieniać przed akceptacją. Przy wdrożeniu: kok za uchem i kolczykiem, poszerzyć wypełnienie sylwetki `WFQukdqi0` po lewej.
 - [x] ~~**About - głowa Ewy:** włosy wyglądają jak czapka (pozioma linia nad czołem `b_r4RAq8Y`, „szwy”, dwa kosmyki). Propozycje A-E (kok, bob z grzywką, długie, warkocz, wyraźna czapka) w `ewa-dabrowska/glowa-ewy-wlosy/propozycje-fryzury.png`, skrypt `tools/glowa-ewy-fryzury.py`. Rekomendacja: A lub E. Odrzucone przez Piotra 2026-12-19.~~
 - [ ] About Phone: lead sekcji 2 wyśrodkowany, reszta do lewej - ujednolicić.
 - [ ] About: pusta przestrzeń pod „Materials” (Section 3 ukryta) - zaprojektować domknięcie przed stopką.
