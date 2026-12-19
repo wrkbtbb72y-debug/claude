@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-19 · Machanie ręką Ewy (About): nazwy części ręki i 4 warianty - 🟡 propozycja
+- Nazwy do rozmowy o ruchu (propozycja dla Piotra): **1 dłoń**, **2 przedramię** (dłoń-łokieć), **3 ramię** (łokieć-bark);
+  stawy: nadgarstek, łokieć, bark; **4 kreska pachy kurtki** (kreska od łokcia do dołu kurtki, „zwisająca pacha”).
+- Ręka machająca: lewa patrząc na Ewę (jej prawa). Szkic na boku, strona i komponent `s6HLGVkdg` bez zmian (polecenie Piotra).
+- Warianty: A przechył z ręką nisko (przedramię idzie do patrzącego, dłoń macha przy pasie), B sama dłoń,
+  C „cześć” przy ramieniu, D ręka wysoko. Kreska pachy reaguje: wydłuża się, spłaszcza, zwisa, lekko się spóźnia.
+- Kod i podgląd: `tools/ewa-machanie/`. Czeka na wybór wariantu przez Piotra.
+- Propozycja kontrolek do komponentu kodowego (do budowy później): wariant ruchu, wysokość uniesienia ramienia,
+  zgięcie łokcia, liczba machnięć, tempo machania, zakres ruchu dłoni, przerwa między machaniami (s),
+  reakcja kreski pachy (zwis, opóźnienie), start: sam co X s / po najechaniu / po wejściu sekcji w ekran.
+
 ### 2026-12-19 · Animacja grafik intro (About, Projects): wolno użyć kodu - ✅ wyjątek
 - Decyzja Piotra (rozmowa głosowa): „Tutaj jak najbardziej. Będziemy mogli korzystać z elementów kodowych, które będziesz mógł zrobić.”
 - Wyjątek od zasady „bez kodowych overridów / komponentów” (2026-12-05) tylko dla animacji grafik w sekcjach intro na `/about` i `/projects`
