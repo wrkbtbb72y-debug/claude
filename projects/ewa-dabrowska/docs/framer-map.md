@@ -864,6 +864,8 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
   Wobble, Line boil, Autoplay (tymczasowo wyłączony), Hover pause, zdarzenia Next / Previous.
 - Linter: kontrast „404 (tło)” - celowo (dekoracja).
 
+> **ED Official, navi-top `kXt1_NbzS` (2026-12-19):** warianty Navi white `UM2pca82o`, Navi black `X9aezXAzQ` i próbny **Navi black - logo odręczne** `WyPiokuKx` (odręczny napis, włączony na `/projects` i `/about`; cofnięcie w decisions.md).
+
 ## navi-top `TResx8GqO` — nowy pasek z menu „roletą” (2026-11-21)
 
 Na Home: instancja `OIeRrf3DF` (od 2026-12-09 **w ramce `TRBJ2F7uj` „navi-top load-in (tylko Home)”**: absolute, piny L/R/T = 0, 100%, z-index 10, Appear **On Load** y −60, opacity 0, 1 s, opóźnienie 1,6 s, ease [0.22,1,0.36,1] - przeniesione z wariantu menu-closed komponentu; sama instancja relative, 100%). Wysuwa się tylko na samej górze strony: appear **In View**, próg 0, replay, schowany = Y −40 px + opacity 0, 0,4 s (2026-11-28; wcześniej fixed + Scroll Direction). Warianty: **navi-open** `uSok_Ju8O`

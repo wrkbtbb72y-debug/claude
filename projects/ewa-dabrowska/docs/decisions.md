@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-19 · ED Official: próba odręcznego logo w pasku nawigacji (wariant „Navi black - logo odręczne”) - 🟡 próba
+- Prośba Piotra: zobaczyć na stronie odręczny napis „ewa dąbrowska” (plik `content/logo/ewa-dabrowska-napis-odreczny.svg`, viewBox 1882 × 265) zamiast obecnego logo, z łatwym powrotem.
+- Komponent navi-top `kXt1_NbzS`: nowy wariant **Navi black - logo odręczne** `WyPiokuKx` (kopia Navi black). Różni się tylko logo: maska ramki `logo` = asset `7PR9t3Bj8n6P2A0iHK5Ixwgj9Y.svg`, ramka 168 × 23,66 px (proporcja 7,1, wyśrodkowana w pionie), `Nav-logo` 168 px. Kolor jak w Navi black (token Text Black). Warianty Navi white i Navi black bez zmian.
+- Rozmiar: 168 px szerokości (obecne logo 151) - napis ma podobną wysokość liter; 180 px na telefonie prawie dotykało linku „Projects”.
+- Włączone na `/projects` i `/about`: ustawienie strony (szablon Navi-Footer) **Navi variant** = „Navi black - logo odręczne” (było Navi black). Home bez zmian (po przewinięciu dalej przełącza się na zwykłe Navi black).
+- **Cofnięcie:** na `/projects` i `/about` w ustawieniach szablonu przestawić Navi variant z powrotem na **Navi black**. Wariant można potem usunąć z komponentu (nic innego go nie używa).
+
 ### 2026-12-18 · ED Official Home: przycisk „Explore Works” ze strzałką - ✅
 Wybór Piotra po 2 rundach propozycji (`explore-works/runda-2/`, wariant C + kolor z D, strzałka 4 px niżej). Zgodnie z zasadą „minimum zmian w strukturze Home”: bez przebudowy, doszła tylko ramka **hero-explore-arrow** `FkWyMEgp5` (absolute, 34 × 9, `pointerEvents: none`, ten sam efekt pojawiania co tekst) z SVG `yoY9cEqCH` w środku, w istniejącej ramce subtext `WBZmTzWqw`. Ramka jest potrzebna, bo SVG nie przyjmuje przesunięcia ani efektu pojawiania.
 - Odstęp od „& Sculpture”: subtext padding top 8 → **24** (Desktop, Tablet); padding bottom 4 → **8** (wszystkie breakpointy), żeby ogonek strzałki nie był przycinany (ramka ma overflow clip - maska animacji tekstu). Phone: padding top bez zmian (20).
