@@ -69,8 +69,9 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 - [ ] Intro-section i lista: sprawdzić odstępy na Tablet / Phone w Preview (intro ma własny padding 40 + main 24 / 16).
 - [ ] Kłos nie ma roku - w liście zostaje samotna kropka „·” po miejscu (też w robocze); uzupełnić rok albo ukrywać kropkę.
 - [ ] **Brakujące podstrony w ED Official (przegląd ustaleń v3, 2026-12-19):** są Home, `/projects`, `/about`. Brakuje: strona projektu
-  (`/projects/:slug`, linki z listy i z Home), Contact (e-mail + formularz), Publications / Press, Exhibitions (z mapą prac),
-  Film / Performance, Privacy Policy (wymagana przy formularzu). Menu w ED robocze: Work · About · Press · Contact. Kolejność - do decyzji Piotra.
+  (`/projects/:slug`, linki z listy i z Home), Publications / Press, Exhibitions (z mapą prac), Film / Performance,
+  Privacy Policy (była wymagana przy formularzu na Contact - do sprawdzenia, czy nadal potrzebna).
+  ~~Contact~~ - nie robimy osobnej strony (2026-12-19, decisions.md): link Contact w menu przewija do stopki na bieżącej stronie. Menu w ED robocze: Work · About · Press · Contact. Kolejność - do decyzji Piotra.
 - [ ] **Ekran menu po kliknięciu w ikonę hamburgera** (prośba Piotra, 2026-12-19) - w ED Official menu jeszcze nie ma. Przy budowie
   wrócić do: blokady scrolla przy otwartym menu i pozycji menu (np. czy „Awards”).
 
@@ -274,7 +275,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
       Do potwierdzenia z Ewą: dokładne punkty, które prace nadal stoją (`can_visit`), Galeria Promocyjna (adres).
 - [ ] **Home:** dodać sekcję logotypów instytucji + przyciski „Zobacz realizacje” / „Kontakt” /
       „Gdzie zobaczyć moje prace” (ten trzeci — do ustalenia, czy zostaje; prowadziłby do Exhibitions).
-- [ ] **Contact:** podstrona z widocznym e-mailem + formularzem (formularz ⇒ Privacy Policy).
+- [x] ~~**Contact:** podstrona z widocznym e-mailem + formularzem~~ - 2026-12-19: bez osobnej strony; Contact w menu przewija do stopki na bieżącej stronie (decisions.md).
 - [ ] `/prace` IN SITU: dane od artystki - „Słoneczny Stwór” (opis, kontekst, materiał, link) i „Kłos” (wszystko poza linkiem);
       mapy dla Słonecznego Stwora, Kłosa i Pełzaczy (zrzut widoku 3D Google Maps → `tools/map-engrave.py`).
 - [ ] **Materiały tymczasowe w CMS „Works” (Piotr, 2026-12-02):** „Kłos” i „Państwo Gąbczakowie” - wpisane materiały
