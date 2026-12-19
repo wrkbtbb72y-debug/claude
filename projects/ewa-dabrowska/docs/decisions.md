@@ -3466,3 +3466,6 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   40 -> **24 px** (Tablet 48 -> **32**; Phone 40 bez zmian). Kolumna tekstu `ORiib6YUZ`: górny padding 80 -> **32 px** (Tablet 60 -> 32), a `positionStickyTop`
   −36 -> **12 px** (Tablet −24 -> **4 px**), żeby postój sticky został 44 / 36 px od góry okna. Wyliczenie dla okna 800 px: widać ok. 72 px zdjęcia i ok. 40 px tekstu
   (pierwsza linijka prawie cała); 900 px: 84 / 52 px. Nie sprawdzone w Preview.
+- 2026-12-19: lead sekcji 2 About - wybór Piotra (żeby nie powtarzać „working with” z nagłówka intro; „making work” odrzucone): **„Sculptor and land artist drawing on
+  light and found materials: paper, old upholstery foam and sticks gathered from the forest floor.”** Zmienione na wszystkich trzech kopiach tekstu (D / T / P).
+  Uwaga: „light and found materials” (z „and”) czyta się jako „światło i materiały znalezione”, wcześniej „light, found” znaczyło „lekkie, znalezione” - zgłoszone Piotrowi.
