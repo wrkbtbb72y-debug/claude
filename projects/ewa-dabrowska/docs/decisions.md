@@ -3489,3 +3489,13 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Komponent `s6HLGVkdg`, Ewa `cjO5Z2q8J` (wariant główny, dziedziczą wszystkie warianty): ścieżki `ltib2v9zT` „Kok - zewnętrzna kreska” i `g007fQ6VM` „Kok - wewnętrzna kreska” mają nowe `d` (obie kończą się w 67.7 30.8 i 66.4 50.2, więc kok jest zamknięty).
 - Nowa ścieżka `v_Ruft5Aa` „Kok - wypełnienie (biały środek)”: zamknięty kształt koka, fill token tła `qchUt9AVM`, bez obrysu, tuż nad wypełnieniem sylwetki (indeks 1) - zasłania drzewa za kokiem tam, gdzie kok wychodzi poza sylwetkę; ucho i kolczyk są rysowane nad kokiem.
 - Nie sprawdzone w Preview (statyczna grafika, brak animacji); zrzuty canvasu D / T / P bez problemów, kształt potwierdzony w SVG komponentu.
+
+## 2026-12-19 - About, sekcja 2: lead ciemniejący słowo po słowie ze scrollem (metoda Piotra)
+
+- **Decyzja:** efekt zbudowany natywnie, bez kodu, sposobem podanym przez Piotra: każde słowo to instancja komponentu z dwoma wariantami, a wariant przełącza scroll section.
+- **Komponent:** „Słowo leadu (jasne / czarne)” `GaHOswr6g`, zmienna tekstowa „Słowo” `VuneOzuL0`, warianty „Jasne” `SXlCI_LA_` (opacity 0.25) i „Czarne” `u9xSzeUF_` (opacity 1), przejście tween 0.35 s, tekst na presecie Body 1 `XPPeAIioJ`.
+- **Na stronie:** stack `t9yR2kN9M` „lead - słowa (ciemnieją ze scrollem)” w kolumnie sticky `ORiib6YUZ` (wrap, gap 8, Tablet 6, maxWidth 540 / 440), 19 instancji. Każda ma `scrollVariantEffect` (onScrollTarget, threshold 0, replay) wskazujący własny znacznik i wariant „Czarne”.
+- **Znaczniki:** 19 ramek 1 px w sekcji `sO7OTbyM1`, absolutne, `elementId` `lead-word-0…18`, top `k*18` px (Tablet `k*10` px), bottom 0. Krok to szacunek drogi sticky - do dostrojenia po obejrzeniu w Preview.
+- **Phone:** stack słów ukryty, zostaje zwykły lead `N6gdawDie` (wyśrodkowany, z natywnym Text Effect). Na Desktop i Tablet zwykły lead jest ukryty (`visible:false`), nie usunięty.
+- **Uwaga przy zmianie treści leadu:** tekst trzeba zmienić w trzech kopiach `N6gdawDie` (Phone) i w instancjach słów (Desktop, Tablet).
+- **Ograniczenia:** odstępy między słowami to gap stacka, nie naturalna spacja; efekt niesprawdzony w przewijanym Preview (tu się nie da) - do potwierdzenia przez Piotra.
