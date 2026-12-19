@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-19 · ED Official, strona projektu (CMS): zdjęcie po prawej, opis po lewej - ✅
+- Ustalenie Piotra (rozmowa głosowa) przy planowaniu strony pojedynczego projektu w ED Official (wzór: `/prace/:slug` w ED robocze, gdzie zdjęcie jest po lewej).
+- W sekcji „zdjęcie + informacje” pionowe (przyklejone przy przewijaniu) zdjęcie ma być w **prawej** kolumnie, a opis i fakty (rok, miejsce, materiał) w **lewej**.
+- Wzór z robocze: tytuł i materiał w nagłówku wyśrodkowane (preset „Project Title”, Instrument Serif 56 / 46 / 32 px; materiał „tytuły stron małe”, Instrument Sans 18 px). Budowa jeszcze nie ruszyła (czeka na zgodę Piotra).
+
 ### 2026-12-19 · Machanie ręką Ewy (About): nazwy części ręki i 4 warianty - 🟡 propozycja
 - Nazwy do rozmowy o ruchu (propozycja dla Piotra): **1 dłoń**, **2 przedramię** (dłoń-łokieć), **3 ramię** (łokieć-bark);
   stawy: nadgarstek, łokieć, bark; **4 kreska pachy kurtki** (kreska od łokcia do dołu kurtki, „zwisająca pacha”).
