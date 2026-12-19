@@ -5,6 +5,16 @@
 >
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
+## Analiza i plan na 2026-12-19 / 20 (bez zmian we Framerze)
+Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `ewa-dabrowska/`).
+- [ ] **About - głowa Ewy:** włosy wyglądają jak czapka (pozioma linia nad czołem `b_r4RAq8Y`, „szwy”, dwa kosmyki). Propozycje A-E (kok, bob z grzywką, długie, warkocz, wyraźna czapka) w `ewa-dabrowska/glowa-ewy-wlosy/propozycje-fryzury.png`, skrypt `tools/glowa-ewy-fryzury.py`. Rekomendacja: A lub E. Czeka na wybór Piotra; wdrożenie w komponencie `s6HLGVkdg` (Ewa `cjO5Z2q8J`), w C/D trzeba poszerzyć wypełnienie `WFQukdqi0`.
+- [ ] About Phone: lead sekcji 2 wyśrodkowany, reszta do lewej - ujednolicić.
+- [ ] About: pusta przestrzeń pod „Materials” (Section 3 ukryta) - zaprojektować domknięcie przed stopką.
+- [ ] Home: `Main` `s4sW0h3St` bez znacznika `main` (Projects i About mają) - KLIKA #19.
+- [ ] Home Tablet: nagłówek hero na rzeźbie, „Explore Works” prawie niewidoczne - sprawdzić w Preview 1024 / 1200.
+- [ ] `zaliczenie-klika.md` nieaktualne: szablon „Navi-Footer” (top-bar + stopka) jest na Home, Projects i About (#11), About to zalinkowana podstrona (#4) - zaktualizować po sprawdzeniu.
+- [ ] Sesja w Preview: lista 7 punktów w dokumencie analizy (pigułki D2, Explore Works, pasek przy stopce, sticky About, koniec About, Locations T/P, Back to top).
+
 ## ED Official: paski sekcji „Explore bar” i „About bar” na Home (2026-12-18)
 - [x] ✅ 2026-12-18 wdrożone (decisions.md). Propozycje A-D (obrazki w plikach projektu: `ewa-dabrowska/paski-sekcji/`) - czekają na wybór Piotra. Problem: paski na całą szerokość wyglądają jak druga nawigacja, a przy scrollu w górę (nawigacja wraca) logo „Ewa Dąbrowska” zasłania „Explore projects” / „My Journey”.
   - **Wytyczne Piotra:** zamiast paska - etykieta (napis + ikona blisko siebie, w ramce), na środku ekranu; bez tła i kreski na całą szerokość. **Zmiany tylko wewnątrz** stacków Explore bar `ZdUJ_Njfj` i About bar `ajV8mxNu0` - same stacki i ich sticky (top 0, wys. 68, z-index) bez zmian. Struktura Home jak najmniej ruszana.
