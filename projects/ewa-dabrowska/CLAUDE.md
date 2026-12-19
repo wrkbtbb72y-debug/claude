@@ -101,3 +101,6 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
 
 **Struktura stron (kurs Klika):** każdą stronę buduj wg `docs/zasady-klika-struktura.md`
 (main bez paddingu → section z paddingami i tłem → wrapper z max width i treścią).
+**Stała zasada Piotra (2026-12-19): przestrzegaj tej struktury na wszystkich stronach i sprawdzaj ją przy każdej zmianie** (main: bez paddingu, gap 0, Fit;
+section: pełna szerokość, paddingi 40 / 24 / 16, tło i ozdoby; wrapper: max width, treść; jeden H1; opisowe nazwy warstw).
+Na Home tylko poprawki bez przebudowy układu (zasada niżej). Wynik ostatniego audytu: `docs/zasady-klika-struktura.md` → „Audyt ED Official”.
