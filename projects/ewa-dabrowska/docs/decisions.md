@@ -3499,3 +3499,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Phone:** stack słów ukryty, zostaje zwykły lead `N6gdawDie` (wyśrodkowany, z natywnym Text Effect). Na Desktop i Tablet zwykły lead jest ukryty (`visible:false`), nie usunięty.
 - **Uwaga przy zmianie treści leadu:** tekst trzeba zmienić w trzech kopiach `N6gdawDie` (Phone) i w instancjach słów (Desktop, Tablet).
 - **Ograniczenia:** odstępy między słowami to gap stacka, nie naturalna spacja; efekt niesprawdzony w przewijanym Preview (tu się nie da) - do potwierdzenia przez Piotra.
+
+## 2026-12-19 - ED Official, Locations: dymki z lokalizacją przy pinezkach
+- Prośba Piotra (rozmowa głosowa): po prawej stronie każdej pinezki na mapie dymek z nazwą lokalizacji, a za nią ikona „external link” (ta sama co w przyciskach zewnętrznych w Kronice: Lucide **External Link**, kwadrat ze strzałką w prawy górny róg).
+- Pinezki są osobnymi warstwami w komponencie map frame `R9mXNEqJ8`, więc dymki to zwykłe warstwy natywne (bez kodu). Każdy dymek siedzi **w ramce swojej pinezki**, więc pojawia się i znika razem z nią (ten sam obrót i przejście).
+- Dymki (w wariancie głównym Variant 1, reszta dziedziczy): Herd `PxXmE8sci` „Rouen, France”, Słoneczny Stwór `p7x6Db1yG` „Warsaw, Poland”, Pełzacze `wWlU4Cs6H` „Zawoja, Poland”, Kłos `gIzFXZDXH` „Bug Meadow, Poland”. Teksty i linki Google Maps wzięte z kafelków Locations tile.
+- Wygląd: absolute, left 33 px (pinezka 25 + 8), bottom 8 px, stos poziomy gap 6, padding 5/10, tło Paper, delikatny cień, bez zaokrągleń (jak kafelki). Tekst preset **Caption big** `LGS6bhelZ`, ikona Lucide 14 px, kolor Text Black, grubość 1,5. Cały dymek jest linkiem do Google Maps (nowa karta, aria-label „… - open in Google Maps”).
+- Phone (5 wariantów „(Phone)”, pinezka 20 px): left 27, bottom 6, padding 4/8, gap 5.
+- **Warsaw bez linku i bez ikony** - kafelek Słonecznego Stwora nie ma linku do Map (TODO: link od Piotra).
+- Zmiana nazwy miejsca = zmień tekst w dymku (komponent map frame) i w kafelku.
