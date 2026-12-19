@@ -36,6 +36,7 @@
 - Dymki przy pinezkach w Locations (link do Map dla Warszawy), kopiowanie maila i komunikat „Copied to clipboard”.
 
 **3c. Na później**
+- Animacja grafik w sekcjach intro na `/about` i `/projects` (Piotr, 2026-12-19) - do zaprojektowania.
 - Własny kursor (custom cursor) na stronie (Piotr, 2026-12-19) - wygląd do ustalenia.
 - Pomysł do rozważenia (Piotr, 2026-12-19): po najechaniu na kafelek projektu (widok Grid na `/projects`) dymek rozwijający się na prawo od kursora; łączy się z custom cursorem.
 
