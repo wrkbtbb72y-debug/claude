@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-19 · Bez strony Exhibitions; menu z 3 pozycjami - ✅
+- Decyzja Piotra (rozmowa głosowa): podstrony Exhibitions nie robimy.
+- Menu hamburgera w ED Official: 3 pozycje - Projects (lub Work, nazwa do pytania Ewy), About, Contact (przewija do stopki).
+- Z podstron do zrobienia zostaje tylko strona pojedynczego projektu (priorytet nr 1).
+
 ### 2026-12-19 · Bez strony Press z formularzem dla prasy - ✅
 - Decyzja Piotra (rozmowa głosowa): osobnego formularza kontaktowego dla prasy (strona Press) nie robimy.
 - Otwarte na później: gdzie umieścić publikacje / artykuły o Ewie (backlog.md).
