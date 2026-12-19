@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-19 · Figma: aktualne makiety About z ED Official, stare warianty w archiwum - ✅
+- Prośba Piotra: makiety About w Figmie są nieaktualne, bo strona About powstała już we Framerze. Stare warianty zamknąć w jednej ramce „nieaktualny”, nic nie usuwać; nad nią zrobić aktualne makiety wg Framera na breakpointy 1200 / 810 / 390.
+- Figma „E.D. Web”, strona About `822:2`: ramka **Nieaktualne** `946:2` - w niej warianty A `823:4`, B `824:4`, C `825:4`, D `906:138` z opisami i materiałami (nic nie usunięte). Wybór wariantu i wersje Tablet/Phone wariantów - odpadają.
+- Nad nią aktualne makiety (odwzorowanie opublikowanej strony `/about` z ED Official, stan 19.12.2026): **Desktop 1200** `950:194`, **Tablet 810** `950:494`, **Phone 390** `950:814`, nagłówek `950:1140`.
+- Edytowalne warstwy: teksty w Instrument Serif / Instrument Sans (rozmiary jak we Framerze), ikony Media / Themes / Materials i grafika „Ewa i drzewa” (wariant 10 komponentu) jako wektory z Framera, linia ziemi, zdjęcie Ewy, odręczne logo w nawigacji. Stopki to kopie `608:2` (Desktop), `818:4` (Tablet), `826:79` (Phone).
+- Lead na Desktop i Tablet pokazany w stanie wyjściowym (szary); na stronie słowa ciemnieją przy scrollu. Wysokość intro (vh) dobrana do zrzutów z canvasu Framera.
+
 ### 2026-12-19 · Termin: strona gotowa do 31.12.2026 - ✅
 - Prośba Piotra: do 31 grudnia 2026 strona skończona albo przynajmniej w formie, która pozwala ją opublikować i wysłać na zaliczenie kursu KLIKA.
 - Po 31.12 możliwe dalsze zmiany. Przy planowaniu prac najpierw to, co blokuje publikację i zaliczenie (backlog P0 i [KLIKA]).

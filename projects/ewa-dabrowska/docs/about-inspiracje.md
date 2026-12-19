@@ -1,5 +1,7 @@
 # About - inspiracje i warianty (2026-12-16)
 
+> **2026-12-19:** warianty A-D poniżej są nieaktualne - strona About powstała we Framerze (ED Official). W Figmie leżą w ramce „Nieaktualne” `946:2`; aktualne makiety strony: Desktop `950:194`, Tablet `950:494`, Phone `950:814` (strona About `822:2`).
+
 Przegląd stron About artystów (land art, rzeźba) i studiów designu, zebrany do projektu podstrony About.
 Linki prowadzą bezpośrednio na podstronę About / Biography (sprawdzone 2026-12-16).
 
