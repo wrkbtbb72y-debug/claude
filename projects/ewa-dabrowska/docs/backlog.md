@@ -74,6 +74,8 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
   ~~Contact~~ - nie robimy osobnej strony (2026-12-19, decisions.md): link Contact w menu przewija do stopki na bieżącej stronie. Menu w ED robocze: Work · About · Press · Contact. Kolejność - do decyzji Piotra.
 - [ ] **Ekran menu po kliknięciu w ikonę hamburgera** (prośba Piotra, 2026-12-19) - w ED Official menu jeszcze nie ma. Przy budowie
   wrócić do: blokady scrolla przy otwartym menu i pozycji menu (np. czy „Awards”).
+  Pamiętać (decyzja 2026-12-19): link **Contact** w menu przewija do stopki na bieżącej stronie (bez osobnej strony Contact).
+  Na razie nie budujemy - najpierw musi powstać samo menu.
 
 - [x] ~~Komponent kafelka Locations~~ (2026-12-13) - **Locations tile** `U5tFslXt5`, 4 instancje na canvasie Projects. Do zrobienia:
   - [x] ~~Wstawić kafelki do sekcji Locations `sB2PiVwIF`~~ (Piotr, 2026-12-13). Tablet / Phone - do sprawdzenia.
