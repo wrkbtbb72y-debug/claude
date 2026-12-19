@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-19 · Bez osobnej strony Contact - link przewija do stopki - ✅
+- Decyzja Piotra (rozmowa głosowa, zgoda: „Dobrze, to tak zróbmy”). Osobnej podstrony Contact nie robimy.
+- Link Contact w menu hamburgera (ED Official) przewija do stopki **na tej samej stronie, na której jest użytkownik** (nie przenosi na stronę główną). Kontakt (e-mail z kopiowaniem) jest w stopce każdej strony.
+- Odchodzi formularz kontaktowy z ustaleń v3 - do sprawdzenia, czy strona Privacy Policy jest nadal potrzebna (była wymagana właśnie przez formularz).
+
 ### 2026-12-19 · Figma About: sekcja Biography (oś czasu) - 🟡 propozycja
 - Prośba Piotra (rozmowa głosowa): na About brakuje bio - edukacja, dyplom i obrona (promotor), potem najważniejsze dokonania; forma osi czasu: rok po lewej, jedna linijka po prawej. Na razie tylko w Figmie, **Framera nie ruszać**, dopóki nie ustali wyglądu.
 - Dodane w aktualnych makietach About (strona `822:2`) pod wierszem Materials, przed stopką: Desktop `951:2`, Tablet `951:46`, Phone `951:90`. Styl jak wiersze Media / Themes / Materials (czarna kreska, ikona, tytuł „Biography” w Instrument Serif), lista: rok Instrument Serif, opis Instrument Sans 16/24, jasne kreski między pozycjami; na Desktop/Tablet opis od 1/3 szerokości, na Phone 64 px od lewej.
