@@ -35,6 +35,9 @@
 **3b. Do sprawdzenia w podglądzie**
 - Dymki przy pinezkach w Locations (link do Map dla Warszawy), kopiowanie maila i komunikat „Copied to clipboard”.
 
+**3c. Na później**
+- Własny kursor (custom cursor) na stronie (Piotr, 2026-12-19) - wygląd do ustalenia.
+
 **4. Porządki**
 - Style tekstowe: ręcznie ustawione teksty (głównie `/about`) podpiąć pod istniejące style albo dodać nowe; mniej stylów, logiczny ciąg.
 
