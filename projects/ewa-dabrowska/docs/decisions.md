@@ -3508,3 +3508,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Phone (5 wariantów „(Phone)”, pinezka 20 px): left 27, bottom 6, padding 4/8, gap 5.
 - **Warsaw bez linku i bez ikony** - kafelek Słonecznego Stwora nie ma linku do Map (TODO: link od Piotra).
 - Zmiana nazwy miejsca = zmień tekst w dymku (komponent map frame) i w kafelku.
+- 2026-12-19 (poprawka): Piotr - wariant 1 jeszcze o 2 px grubszy. Zewnętrzna kreska `ltib2v9zT` i wypełnienie `v_Ruft5Aa` przesunięte na zewnątrz (najdalszy punkt x 60.8 zamiast 62.8); wewnętrzna kreska bez zmian. Podgląd: `ewa-dabrowska/glowa-ewy-wlosy/kok-wdrozony.png`.
