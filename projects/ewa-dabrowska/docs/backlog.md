@@ -37,6 +37,7 @@
 
 **3c. Na później**
 - Własny kursor (custom cursor) na stronie (Piotr, 2026-12-19) - wygląd do ustalenia.
+- Pomysł do rozważenia (Piotr, 2026-12-19): po najechaniu na kafelek projektu (widok Grid na `/projects`) dymek rozwijający się na prawo od kursora; łączy się z custom cursorem.
 
 **4. Porządki**
 - Style tekstowe: ręcznie ustawione teksty (głównie `/about`) podpiąć pod istniejące style albo dodać nowe; mniej stylów, logiczny ciąg.
