@@ -74,6 +74,8 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
   Do zastanowienia, gdzie je dać na stronie (osobnej strony Press z formularzem dla prasy nie robimy).
   Możliwe w przyszłości: nowa podstrona **Publications** - ale nie teraz (Piotr, 2026-12-19).
 - [ ] **Pytanie do Ewy (na później, 2026-12-19):** jak woli nazwać stronę z pracami - „Projects” czy „Work”? A po polsku: „Projekty” czy „Prace”? (dziś w Official: Projects `/projects`)
+  Potem **ujednolicić na całej stronie** (Piotr, 2026-12-19: teraz raz jest „work”, raz „project”) - teksty, przyciski
+  (np. „Explore Works”, „See the work”), menu, adresy stron (`/projects`, `/prace`).
 - [ ] **Wygląd listy projektów w widoku List** na `/projects` (prośba Piotra, 2026-12-19) - opracować projekt wyglądu.
 - [ ] Intro-section i lista: sprawdzić odstępy na Tablet / Phone w Preview (intro ma własny padding 40 + main 24 / 16).
 - [ ] Kłos nie ma roku - w liście zostaje samotna kropka „·” po miejscu (też w robocze); uzupełnić rok albo ukrywać kropkę.
