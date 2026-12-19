@@ -5,6 +5,11 @@
 >
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
+## ED Official, Locations: dymki przy pinezkach (2026-12-19)
+- [x] Dymek z nazwą miejsca + ikona external link przy każdej pinezce (map frame `R9mXNEqJ8`).
+- [ ] Link Google Maps dla „Warsaw, Poland” (Słoneczny Stwór) - wtedy dodać ikonę i link w dymku `p7x6Db1yG` i w kafelku.
+- [ ] Sprawdzić dymki w Preview (scroll, klikanie, Phone).
+
 ## Analiza i plan na 2026-12-19 / 20 (bez zmian we Framerze)
 Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `ewa-dabrowska/`).
 - [x] ✅ 2026-12-19 wdrożony wariant 1 (decisions.md). **About - głowa Ewy - kok (2026-12-19, Piotr):** warianty A-E odrzucone. Zamiast tego mała poprawka obecnej głowy: kok wystający z lewej (ścieżki `ltib2v9zT`, `g007fQ6VM`) grubszy i puszystszy, z białym środkiem (dziś obie kreski się pokrywają). Propozycje 1-3: `ewa-dabrowska/glowa-ewy-wlosy/kok-grubszy-propozycje.png`, skrypt `tools/glowa-ewy-kok.py`. Czeka na wybór; Framera nie zmieniać przed akceptacją. Przy wdrożeniu: kok za uchem i kolczykiem, poszerzyć wypełnienie sylwetki `WFQukdqi0` po lewej.
