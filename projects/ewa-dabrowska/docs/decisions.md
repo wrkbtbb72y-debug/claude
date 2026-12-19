@@ -3462,3 +3462,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   Tytuł i ikona siedzą w nowej ramce „nagłówek (ikona + tytuł)” (`ujY6WPLco`, `NUgqovurV`, `tt3pY8taF`): stack poziomy, gap 16 (Phone 12), szerokość 2fr (Phone 1fr);
   tytuły mają teraz szerokość 1fr wewnątrz tej ramki. Oś 2/3 + 1/3 bez zmian.
 - Motywy ikon to moja propozycja - do akceptacji Piotra.
+- 2026-12-19: Piotr - zdjęcie jeszcze trochę wyżej i tekst wyżej, żeby po załadowaniu strony wystawał też kawałek tekstu. Górny padding sekcji `sO7OTbyM1`
+  40 -> **24 px** (Tablet 48 -> **32**; Phone 40 bez zmian). Kolumna tekstu `ORiib6YUZ`: górny padding 80 -> **32 px** (Tablet 60 -> 32), a `positionStickyTop`
+  −36 -> **12 px** (Tablet −24 -> **4 px**), żeby postój sticky został 44 / 36 px od góry okna. Wyliczenie dla okna 800 px: widać ok. 72 px zdjęcia i ok. 40 px tekstu
+  (pierwsza linijka prawie cała); 900 px: 84 / 52 px. Nie sprawdzone w Preview.
