@@ -43,7 +43,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 - [ ] SEO strony: tytuł / opis z pól CMS (Settings strony) - KLIKA #16 dla podstron.
 - [x] ~~Podpiąć „See the work” w panelach Locations~~ (2026-12-09).
 - [ ] Strona 404 → strony projektów; ewentualnie nawigacja Previous / Next.
-- [ ] „See the work” ma strzałkę ↗ (sugeruje link zewnętrzny), choć otwiera stronę w tej samej karcie - do decyzji, czy zmienić ikonę.
+- [x] ~~„See the work” ma strzałkę ↗ - do decyzji, czy zmienić ikonę~~ - zamknięte 2026-12-19: nie trzeba, do strony projektu prowadzi klik w kafelek / jego nazwę (decisions.md).
 - [ ] Rozważyć pasek stopki (footer-bar-fixed) jak na `/prace`.
 - [ ] Opis (Description, rich text): brak stylu dla H1/H2 w tekście - dodać, gdy opisy będą miały nagłówki.
 
