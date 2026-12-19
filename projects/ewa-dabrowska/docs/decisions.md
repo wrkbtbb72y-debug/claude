@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-19 · Figma About: sekcja Biography (oś czasu) - 🟡 propozycja
+- Prośba Piotra (rozmowa głosowa): na About brakuje bio - edukacja, dyplom i obrona (promotor), potem najważniejsze dokonania; forma osi czasu: rok po lewej, jedna linijka po prawej. Na razie tylko w Figmie, **Framera nie ruszać**, dopóki nie ustali wyglądu.
+- Dodane w aktualnych makietach About (strona `822:2`) pod wierszem Materials, przed stopką: Desktop `951:2`, Tablet `951:46`, Phone `951:90`. Styl jak wiersze Media / Themes / Materials (czarna kreska, ikona, tytuł „Biography” w Instrument Serif), lista: rok Instrument Serif, opis Instrument Sans 16/24, jasne kreski między pozycjami; na Desktop/Tablet opis od 1/3 szerokości, na Phone 64 px od lewej.
+- Treść prawdziwa, z `content/bio.md` i `content/awards-press.md` (dyplom 2018 u prof. A.J. Pastwy, nagrody 2018, wybrane wystawy i stypendia 2020-2025), po angielsku. Wybór pozycji i pisownia do sprawdzenia z artystką. Zrzuty: pliki projektu `ewa-dabrowska/about-bio/`.
+
 ### 2026-12-19 · Figma: aktualne makiety About z ED Official, stare warianty w archiwum - ✅
 - Prośba Piotra: makiety About w Figmie są nieaktualne, bo strona About powstała już we Framerze. Stare warianty zamknąć w jednej ramce „nieaktualny”, nic nie usuwać; nad nią zrobić aktualne makiety wg Framera na breakpointy 1200 / 810 / 390.
 - Figma „E.D. Web”, strona About `822:2`: ramka **Nieaktualne** `946:2` - w niej warianty A `823:4`, B `824:4`, C `825:4`, D `906:138` z opisami i materiałami (nic nie usunięte). Wybór wariantu i wersje Tablet/Phone wariantów - odpadają.
