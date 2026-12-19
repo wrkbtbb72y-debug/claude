@@ -65,6 +65,9 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 - [ ] Strona projektu `/prace/:slug` (lub `/projects/:slug`) w Official i linki z kafelków / wierszy listy.
 - [ ] Intro-section i lista: sprawdzić odstępy na Tablet / Phone w Preview (intro ma własny padding 40 + main 24 / 16).
 - [ ] Kłos nie ma roku - w liście zostaje samotna kropka „·” po miejscu (też w robocze); uzupełnić rok albo ukrywać kropkę.
+- [ ] **Brakujące podstrony w ED Official (przegląd ustaleń v3, 2026-12-19):** są Home, `/projects`, `/about`. Brakuje: strona projektu
+  (`/projects/:slug`, linki z listy i z Home), Contact (e-mail + formularz), Publications / Press, Exhibitions (z mapą prac),
+  Film / Performance, Privacy Policy (wymagana przy formularzu). Menu w ED robocze: Work · About · Press · Contact. Kolejność - do decyzji Piotra.
 - [ ] **Ekran menu po kliknięciu w ikonę hamburgera** (prośba Piotra, 2026-12-19) - w ED Official menu jeszcze nie ma. Przy budowie
   wrócić do: blokady scrolla przy otwartym menu i pozycji menu (np. czy „Awards”).
 
