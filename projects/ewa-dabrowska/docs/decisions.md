@@ -3405,3 +3405,5 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Piotr: usunąć nagłówek „Ewa Dąbrowska” nad dużym tekstem. Label `Y9DGd1fO7` ukryty (`visible: false`, nie skasowany) na wszystkich breakpointach.
   Lead zaczyna się teraz w miejscu labela, więc sticky bez zmian (górna krawędź tekstu staje 44 px od góry okna, Tablet 36).
 - Zdjęcie bez zmian - Piotr: „Nic na razie ze zdjęciem na About. Jest okej.”
+- 2026-12-19: większy odstęp między kreskami w wierszach Media / Themes / Materials (prośba Piotra; animacja Appear potwierdzona w Preview jako działająca).
+  Padding treści wierszy (`feZ2D3Cqi`, `NRBtBL7rt`, `R6NboXjEB`): 26/34 -> **40/56 px** (Desktop, Tablet), Phone 20/28 -> **28/40 px**.
