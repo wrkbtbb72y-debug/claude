@@ -70,7 +70,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 - [ ] Kłos nie ma roku - w liście zostaje samotna kropka „·” po miejscu (też w robocze); uzupełnić rok albo ukrywać kropkę.
 - [ ] **Brakujące podstrony w ED Official (przegląd ustaleń v3, 2026-12-19):** są Home, `/projects`, `/about`. Brakuje: strona projektu
   (`/projects/:slug`, linki z listy i z Home), Publications / Press, Exhibitions (z mapą prac), Film / Performance,
-  Privacy Policy (była wymagana przy formularzu na Contact - do sprawdzenia, czy nadal potrzebna).
+  Privacy Policy (na razie nie robimy - otwarte pytanie, czy wymagana prawnie; punkt w P0).
   ~~Contact~~ - nie robimy osobnej strony (2026-12-19, decisions.md): link Contact w menu przewija do stopki na bieżącej stronie. Menu w ED robocze: Work · About · Press · Contact. Kolejność - do decyzji Piotra.
 - [ ] **Ekran menu po kliknięciu w ikonę hamburgera** (prośba Piotra, 2026-12-19) - w ED Official menu jeszcze nie ma. Przy budowie
   wrócić do: blokady scrolla przy otwartym menu i pozycji menu (np. czy „Awards”).
@@ -108,8 +108,9 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 - [ ] **E-mail kontaktowy:** `e.dabrowska@mail.com` to **adres przykładowy** (potwierdzone 2026-11-14) —
       podmienić na prawdziwy, gdy artystka go poda (stopka, Contact, `mailto:`, odbiorca formularza).
       **Uwaga:** adres jest też w polu „content” komponentu Copy Clipboard `cHDd3U0I3` (przycisk kopiowania w stopce) - zmień w obu miejscach.
-- [ ] **Privacy Policy:** link w stopce, strony brak. Ustalono formularz kontaktowy, więc
-      podstrona `/privacy` jest **wymagana** (nie usuwamy linku).
+- [ ] **Privacy Policy - otwarte pytanie na później (Piotr, 2026-12-19):** na razie strony nie robimy (formularz kontaktowy odpadł razem
+      ze stroną Contact). Do sprawdzenia: czy prawo UE / RODO wymaga jej na tej stronie (np. przy analityce, cookies, osadzonych
+      filmach YouTube, mapach). Wcześniej: podstrona `/privacy` uznana za wymaganą przez formularz.
 - [x] **Usunięto draft `/home`** (`PkrJvvJdu`, 2026-11-15) — w razie potrzeby do odzyskania z historii wersji Framera.
 - [ ] Domena i pierwsza publikacja.
 - [x] **Footer Bar nie pojawiał się przy stopce** — warianty *Desktop Visible* / *Phone Visible*
