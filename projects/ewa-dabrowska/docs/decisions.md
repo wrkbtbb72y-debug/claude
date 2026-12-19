@@ -3399,3 +3399,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Co zmienione (D / T / P):** ramki „Content-wrapper” (`C9Lm4Kt5r`, `L3ltpStgn`, nazwy bez zmian) są teraz pigułkami: szer. auto, wys. 42, padding 8/12/8/20, gap 12, środek, radius 999, overflow visible, Background Blur 14 px. Explore: fill biel 55 %, ramka 1 px rgba(27,27,27,0,1) (Text Black 10 %), cień 0 1 2 / 0 4 14 (jak wariant B), zIndex 1. About: fill rgba(40,40,40,0,55), ramka 1 px biel 14 %. Ikony: Explore 16×26, My Journey 22×22. Kreski `bar-line` (`D23WtL5gY`, `oOnsCDydb`) ukryte (nie usunięte). Stacki bez tła (fill usunięty); About bar rozkład center.
 - **Nowa warstwa `bar-bg` `LiPR87xT4`** (pierwsze dziecko Explore bar, absolute, piny 0, Paper, bez kliknięć): Main ma ciemne tło (Night), więc bez niej między hero a Projects był ciemny pas 68 px. Scroll Transform: krycie 1 na start, 0 od znacznika `dVDQYPoId` („Trigger · subtext start”, 160 px po przyklejeniu paska), tween 0,4 s - po przyklejeniu tło znika i pod pigułką widać rozmyte zdjęcia.
 - Cofnięcie: historia wersji Framera (stan sprzed 2026-12-19 00:00 UTC).
+
+## 2026-12-19 - About sekcja 2: label nad leadem ukryty (ED Official)
+
+- Piotr: usunąć nagłówek „Ewa Dąbrowska” nad dużym tekstem. Label `Y9DGd1fO7` ukryty (`visible: false`, nie skasowany) na wszystkich breakpointach.
+  Lead zaczyna się teraz w miejscu labela, więc sticky bez zmian (górna krawędź tekstu staje 44 px od góry okna, Tablet 36).
+- Zdjęcie bez zmian - Piotr: „Nic na razie ze zdjęciem na About. Jest okej.”
