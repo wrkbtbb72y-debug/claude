@@ -3437,3 +3437,5 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Tablet: instancja grafiki przypięta teraz do lewej (`left` 14,5 px zamiast `right` 9,5) - wcześniej przesuwała się o 1/3 zmiany szerokości okna względem linii.
   Na Desktop i Phone grafika i linia były już przypięte do lewej.
 - Znane: na Tablet i Phone skrajne lewe kępki wychodzą poza początek linii ziemi (linia zaczyna się na marginesie strony).
+- 2026-12-19: trawa `R50udZi92` przerzedzona (Piotr: kępki za gęsto) z 16 do **8 kępek** (19 kresek): pozycje −8, 70, 122, 166, 229, 258, 288, 330 px względem lewej
+  krawędzi komponentu. Lewy skraj skrócony do −8 px, więc na Tablet i Phone żadna kępka nie wychodzi przed początek linii ziemi.
