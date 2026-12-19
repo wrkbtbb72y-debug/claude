@@ -36,7 +36,9 @@
 - Dymki przy pinezkach w Locations (link do Map dla Warszawy), kopiowanie maila i komunikat „Copied to clipboard”.
 
 **3c. Na później**
-- Animacja grafik w sekcjach intro na `/about` i `/projects` (Piotr, 2026-12-19) - do zaprojektowania.
+- Animacja grafik w sekcjach intro na `/about` i `/projects` (Piotr, 2026-12-19) - do zaprojektowania, na wzór animacji grafik na stronie 404
+  w ED robocze. Uwaga: tamta animacja to komponent kodowy (`ArtworkMorph404.tsx`), a w Official obowiązuje „bez kodu” - ustalić z Piotrem,
+  czy robimy natywnie (warianty / efekty Framera), czy potrzebny wyjątek.
 - Własny kursor (custom cursor) na stronie (Piotr, 2026-12-19) - wygląd do ustalenia.
 - Pomysł do rozważenia (Piotr, 2026-12-19): po najechaniu na kafelek projektu (widok Grid na `/projects`) dymek rozwijający się na prawo od kursora; łączy się z custom cursorem.
 
