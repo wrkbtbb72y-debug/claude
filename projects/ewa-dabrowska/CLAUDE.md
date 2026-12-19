@@ -98,3 +98,6 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
 - Tytuły prac: oryginalny polski tytuł jest nadrzędny; angielski jako tłumaczenie.
 - Nie wymyślaj faktów o artystce (dat, nagród, wystaw, materiałów). Brak danych → `TODO`
   i pytanie do użytkownika.
+
+**Struktura stron (kurs Klika):** każdą stronę buduj wg `docs/zasady-klika-struktura.md`
+(main bez paddingu → section z paddingami i tłem → wrapper z max width i treścią).
