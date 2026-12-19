@@ -3418,3 +3418,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - 2026-12-19, Phone, About sekcja 2 - rytm pionowy (prośba Piotra o dopracowanie odstępów na mobile), siatka co 8 px: lead -> zdjęcie 32 -> **40**;
   zdjęcie -> pierwsza kreska 64 -> **72**; wiersze kategorii padding 28/40 -> **32/40**, tytuł -> opis 10 -> **12**; dół sekcji 64 -> **72**; góra sekcji 64 bez zmian.
   Intro na Phone bez zmian. Desktop i Tablet bez zmian.
+
+## 2026-12-19 - About intro: trawa na ziemi znów widoczna (ED Official)
+
+- Prośba Piotra: pokazać trawę na ziemi w intro. Włączona widoczność 40 ścieżek kępek w obu kształtach ziemi (`YdYlA8qD4` i `DE9hM31K_`; sam kształt `DE9hM31K_` nadal ukryty jak wcześniej).
+  Dawne 4 kępki u nasady brzozy już nie istnieją (grafika jest teraz komponentem `s6HLGVkdg`).
+- Uwaga: kępki są przypięte do linii, nie do grafiki - pojedyncza kępka wypada tuż przy butach Ewy i przesuwa się względem niej przy zmianie szerokości okna.
