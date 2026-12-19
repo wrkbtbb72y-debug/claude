@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-19 · Bez strony Press z formularzem dla prasy - ✅
+- Decyzja Piotra (rozmowa głosowa): osobnego formularza kontaktowego dla prasy (strona Press) nie robimy.
+- Otwarte na później: gdzie umieścić publikacje / artykuły o Ewie (backlog.md).
+
 ### 2026-12-19 · Bez strony Film / Performance - filmy na stronach projektów - ✅
 - Decyzja Piotra (rozmowa głosowa): strony Film nie robimy. Filmy z YouTube lub od Ewy osadzamy na wybranych stronach projektów.
 - Animacje poklatkowe: na stronie projektu, którego dotyczą; 1-2 zamiast zdjęć w kafelkach listy projektów (widok Grid). Szczegóły w backlog.md.
