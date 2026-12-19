@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-19 · Termin: strona gotowa do 31.12.2026 - ✅
+- Prośba Piotra: do 31 grudnia 2026 strona skończona albo przynajmniej w formie, która pozwala ją opublikować i wysłać na zaliczenie kursu KLIKA.
+- Po 31.12 możliwe dalsze zmiany. Przy planowaniu prac najpierw to, co blokuje publikację i zaliczenie (backlog P0 i [KLIKA]).
+
 ### 2026-12-19 · ED Official: próba odręcznego logo w pasku nawigacji (wariant „Navi black - logo odręczne”) - 🟡 próba
 - Prośba Piotra: zobaczyć na stronie odręczny napis „ewa dąbrowska” (plik `content/logo/ewa-dabrowska-napis-odreczny.svg`, viewBox 1882 × 265) zamiast obecnego logo, z łatwym powrotem.
 - Komponent navi-top `kXt1_NbzS`: nowy wariant **Navi black - logo odręczne** `WyPiokuKx` (kopia Navi black). Różni się tylko logo: maska ramki `logo` = asset `7PR9t3Bj8n6P2A0iHK5Ixwgj9Y.svg`, ramka 168 × 23,66 px (proporcja 7,1, wyśrodkowana w pionie), `Nav-logo` 168 px. Kolor jak w Navi black (token Text Black). Warianty Navi white i Navi black bez zmian.

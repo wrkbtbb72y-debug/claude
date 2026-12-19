@@ -19,6 +19,7 @@ są względem tego folderu** (np. `docs/brief.md` = `projects/ewa-dabrowska/docs
     **fonty robocze** w Assets → Text Styles (`cMbWcaX_C`), a przeniesione komponenty do folderu w Assets → Components (np. „Projects”).
 - **Figma „E.D. Web”** (makiety, logo, grafiki): https://www.figma.com/design/vsT7YlvsonKK7PozxBOnsw/E.D.-Web (file key `vsT7YlvsonKK7PozxBOnsw`).
   Strony m.in.: `stopka` (605:2), **`footer`** (818:2, 2026-12-16: odwzorowanie obecnej stopki + warianty mobile), **`About`** (822:2, 2026-12-16: warianty A-C podstrony About, 2026-12-18: wariant D `906:138`, opis w `docs/about-inspiracje.md`), `logo`, `grafiki`, `Aktualna strona`.
+- **Termin (priorytet przy planowaniu prac):** **do 31.12.2026** strona skończona albo przynajmniej gotowa do publikacji i wysłania na zaliczenie kursu KLIKA (Piotr, 2026-12-19); po 31.12 możliwe dalsze zmiany.
 - **Produkcja:** jeszcze nieopublikowana — domena: _TODO_
 - **Materiały od artystki (Google Drive):** portfolio PDF, zdjęcia Ewy, zdjęcia prac —
   https://drive.google.com/drive/folders/1ODdjKarffSbNv4YrUwelKkm0PLBD317T
