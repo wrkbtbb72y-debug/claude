@@ -26,6 +26,15 @@
 - Publikacje / artykuły o Ewie - gdzie je umieścić (kiedyś może podstrona Publications, nie teraz).
 - CMS: opisy prac do akceptacji Ewy, brak zdjęć pionowych i galerii w części prac.
 
+**3a. About**
+- Oś czasu bio w Figmie - do akceptacji; przejrzeć przykłady stron About.
+- Sprawdzić w podglądzie: ciemniejące słowa przy scrollu (tempo), kok Ewy, tekst „drawing on light materials”.
+- Próby do decyzji: odręczne logo w nawigacji, trawa, ikonki, szklane etykiety.
+- Pod Materials za dużo pustego miejsca; na telefonie wyrównanie dużego tekstu.
+
+**3b. Do sprawdzenia w podglądzie**
+- Dymki przy pinezkach w Locations (link do Map dla Warszawy), kopiowanie maila i komunikat „Copied to clipboard”.
+
 **4. Porządki**
 - Style tekstowe: ręcznie ustawione teksty (głównie `/about`) podpiąć pod istniejące style albo dodać nowe; mniej stylów, logiczny ciąg.
 
