@@ -10,6 +10,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - W sekcji „zdjęcie + informacje” pionowe (przyklejone przy przewijaniu) zdjęcie ma być w **prawej** kolumnie, a opis i fakty (rok, miejsce, materiał) w **lewej**.
 - Wzór z robocze: tytuł i materiał w nagłówku wyśrodkowane (preset „Project Title”, Instrument Serif 56 / 46 / 32 px; materiał „tytuły stron małe”, Instrument Sans 18 px). Budowa jeszcze nie ruszyła (czeka na zgodę Piotra).
 - Pod sekcją z dwiema kolumnami ma być **galeria** - jej rodzaj jeszcze nieustalony (otwarte pytanie w backlog.md).
+- W galerii ma zostać **duży napis (cytat) między zdjęciami**, jak w ED robocze (pole CMS Short text pod pierwszym szerokim zdjęciem) - jako przerwa w rytmie zdjęć.
 
 ### 2026-12-19 · Machanie ręką Ewy (About): nazwy części ręki i 4 warianty - 🟡 propozycja
 - Nazwy do rozmowy o ruchu (propozycja dla Piotra): **1 dłoń**, **2 przedramię** (dłoń-łokieć), **3 ramię** (łokieć-bark);
