@@ -65,11 +65,17 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 - [ ] ED robocze `/prace`: przechył 3D z 9 strefami zrobiony 2026-12-17 (decisions.md) - Piotr sprawdza w Preview; jeśli OK, przenieść do ED Official.
 - [ ] **PRIORYTET NR 1 (Piotr, 2026-12-19):** strona pojedynczego projektu `/prace/:slug` (lub `/projects/:slug`) w Official i linki z kafelków / wierszy listy.
   Start po zamknięciu bieżących wątków. Do strony prowadzi klik w kafelek / nazwę projektu.
+- [ ] **Filmy i animacje poklatkowe (Piotr, 2026-12-19):**
+  - Filmy (YouTube lub pliki od Ewy) osadzić na wybranych stronach projektów (zamiast strony Film). YouTube = cookies → wiąże się z pytaniem o Privacy Policy.
+  - Animacja poklatkowa (ma przyjść od Ewy) na stronie projektu, którego dotyczy.
+  - 1-2 animacje poklatkowe zamiast zdjęć w kafelkach listy projektów (widok Grid na `/projects`).
+  - **Przypomnieć Ewie**, żeby wysłała jeszcze jedną animację poklatkową (czeka na artystkę).
 - [ ] **Wygląd listy projektów w widoku List** na `/projects` (prośba Piotra, 2026-12-19) - opracować projekt wyglądu.
 - [ ] Intro-section i lista: sprawdzić odstępy na Tablet / Phone w Preview (intro ma własny padding 40 + main 24 / 16).
 - [ ] Kłos nie ma roku - w liście zostaje samotna kropka „·” po miejscu (też w robocze); uzupełnić rok albo ukrywać kropkę.
 - [ ] **Brakujące podstrony w ED Official (przegląd ustaleń v3, 2026-12-19):** są Home, `/projects`, `/about`. Brakuje: strona projektu
-  (`/projects/:slug`, linki z listy i z Home), Publications / Press, Exhibitions (z mapą prac), Film / Performance,
+  (`/projects/:slug`, linki z listy i z Home), Publications / Press, Exhibitions (z mapą prac),
+  ~~Film / Performance~~ (nie robimy - filmy na stronach projektów, 2026-12-19),
   Privacy Policy (na razie nie robimy - otwarte pytanie, czy wymagana prawnie; punkt w P0).
   ~~Contact~~ - nie robimy osobnej strony (2026-12-19, decisions.md): link Contact w menu przewija do stopki na bieżącej stronie. Menu w ED robocze: Work · About · Press · Contact. Kolejność - do decyzji Piotra.
 - [ ] **Ekran menu po kliknięciu w ikonę hamburgera** (prośba Piotra, 2026-12-19) - w ED Official menu jeszcze nie ma. Przy budowie
@@ -110,7 +116,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
       **Uwaga:** adres jest też w polu „content” komponentu Copy Clipboard `cHDd3U0I3` (przycisk kopiowania w stopce) - zmień w obu miejscach.
 - [ ] **Privacy Policy - otwarte pytanie na później (Piotr, 2026-12-19):** na razie strony nie robimy (formularz kontaktowy odpadł razem
       ze stroną Contact). Do sprawdzenia: czy prawo UE / RODO wymaga jej na tej stronie (np. przy analityce, cookies, osadzonych
-      filmach YouTube, mapach). Wcześniej: podstrona `/privacy` uznana za wymaganą przez formularz.
+      filmach YouTube - planowane na stronach projektów, mapach). Wcześniej: podstrona `/privacy` uznana za wymaganą przez formularz.
 - [x] **Usunięto draft `/home`** (`PkrJvvJdu`, 2026-11-15) — w razie potrzeby do odzyskania z historii wersji Framera.
 - [ ] Domena i pierwsza publikacja.
 - [x] **Footer Bar nie pojawiał się przy stopce** — warianty *Desktop Visible* / *Phone Visible*
