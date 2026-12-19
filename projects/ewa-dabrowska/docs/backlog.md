@@ -301,7 +301,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] **Strona Publications / Press** (ustalona nazwa; dawniej „Awards”).
 - [ ] **[KLIKA]** **About** — osobna podstrona (ustalone 2026-11-14); „Read more” na Home ma do niej prowadzić.
       2026-12-18: druga sekcja zbudowana w ED Official (tekst sticky + pionowe zdjęcie, `sO7OTbyM1`) - czeka na sprawdzenie scrolla w Preview przez Piotra, ostateczny tekst bio i autora zdjęcia (decisions.md, 2026-12-18).
-      2026-12-16: 3 warianty makiety w Figmie (strona About `822:2`, `docs/about-inspiracje.md`); 2026-12-18: wariant D `906:138` (tekst po lewej, zdjęcie po prawej, prawdziwa nawigacja i stopka) - czeka na wybór Piotra; na About prawdopodobnie pionowe zdjęcie Ewy (`content/README.md`, folder plików `ewa-dabrowska/zdjecia-ewy/`); potem tekst About z artystką i autor zdjęcia (TODO).
+      2026-12-16: 3 warianty makiety w Figmie (strona About `822:2`, `docs/about-inspiracje.md`); 2026-12-18: wariant D `906:138`. **2026-12-19: warianty nieaktualne** (strona About zrobiona we Framerze; w Figmie w ramce „Nieaktualne” `946:2`, nad nią aktualne makiety 1200/810/390 `950:194` / `950:494` / `950:814`) - wybór wariantu odpada; na About prawdopodobnie pionowe zdjęcie Ewy (`content/README.md`, folder plików `ewa-dabrowska/zdjecia-ewy/`); potem tekst About z artystką i autor zdjęcia (TODO).
 - [x] Decyzja PL/EN — najpierw EN, PL na końcu z przełącznikiem (2026-11-14).
 - [ ] Ujednolicić `Copyright`: w stopce są dwa warianty („© 2026 Ewa Dąbrowska” i „… All rights reserved.”).
 
