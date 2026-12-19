@@ -3415,3 +3415,6 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Ograniczenie: to pin w pikselach, więc idealny środek jest przy 390 px; na węższych / szerszych telefonach przesunięcie o połowę różnicy szerokości.
   Próba z `centerAnchorX` 50% nie zadziałała przez API (instancja zostaje bez pinu poziomego) - prawdziwe centrowanie do ustawienia ręcznie w panelu (pin środkowy).
 - 2026-12-19, Phone: lead sekcji 2 wyśrodkowany (`HQkBcs2hPN6gdawDie` `textAlignment: center`) i zdjęcie pod nim na środku (`HQkBcs2hPZl7x1yq0C` `stackAlignment: center`). Prośba Piotra, tylko mobile; Desktop i Tablet bez zmian.
+- 2026-12-19, Phone, About sekcja 2 - rytm pionowy (prośba Piotra o dopracowanie odstępów na mobile), siatka co 8 px: lead -> zdjęcie 32 -> **40**;
+  zdjęcie -> pierwsza kreska 64 -> **72**; wiersze kategorii padding 28/40 -> **32/40**, tytuł -> opis 10 -> **12**; dół sekcji 64 -> **72**; góra sekcji 64 bez zmian.
+  Intro na Phone bez zmian. Desktop i Tablet bez zmian.
