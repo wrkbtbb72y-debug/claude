@@ -3515,5 +3515,5 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Framer nie ma natywnej akcji „kopiuj do schowka”. Piotr zgodził się na **gotowy komponent Framera Copy Clipboard** (menu Insert) jako wyjątek od zasady „bez kodu” - nie piszemy kodu.
 - Wdrożenie: niewidoczna instancja `cHDd3U0I3` nałożona na Email-button `F94DteMKJ` w szablonie Navi-Footer (szczegóły w framer-map.md). Nie zmieniono wyglądu ani struktury przycisku.
 - Projekt Karoliny Hess (wzór od Piotra) nie był dostępny na koncie Framera - do ewentualnego porównania później.
-- Brak komunikatu „skopiowano” (pole success puste, żeby wygląd się nie zmieniał). Jeśli Piotr zechce potwierdzenie, trzeba je dodać osobno.
+- Pole success komponentu puste (jego wbudowany napis zmieniałby wygląd przycisku). Zamiast tego, na prośbę Piotra, **natywny dymek „Copied”** (Relative Overlay nad przyciskiem, znika po 1,5 s) - Piotr chce sam dopracować jego wygląd i zachowanie, więc to zwykłe warstwy Framera (szczegóły w framer-map.md).
 
