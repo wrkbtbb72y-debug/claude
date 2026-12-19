@@ -3384,3 +3384,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   (80 − 36 = 44; 60 − 24 = 36). Phone: relative, bez sticky. Droga postoju = wysokość zdjęcia minus wysokość kolumny tekstu.
 - Zdjęcia nie poszerzano - Piotr jeszcze nie wybrał sposobu (szerszy oryginał / Generative Expand / inne przycięcie).
 - Nie sprawdzone w Preview ze scrollem (brak takiego narzędzia w wątku).
+
+## 2026-12-19 - ED Official: paski sekcji na Home jako szklane pigułki (wariant D2, na próbę)
+- **Prośba Piotra:** paski „Explore bar” `ZdUJ_Njfj` i „About bar” `ajV8mxNu0` za bardzo przypominały nawigację, a przy scrollu w górę logo zasłaniało napisy. Wybrany wariant D2 (obrazek `paski-sekcji/D2-szklana-pigulka-ramka.png`), wprowadzony na próbę.
+- **Zasada:** zmiany tylko wewnątrz stacków. Sticky (top 0), wysokość 68 px, z-index i efekty stacków bez zmian.
+- **Co zmienione (D / T / P):** ramki „Content-wrapper” (`C9Lm4Kt5r`, `L3ltpStgn`, nazwy bez zmian) są teraz pigułkami: szer. auto, wys. 42, padding 8/12/8/20, gap 12, środek, radius 999, overflow visible, Background Blur 14 px. Explore: fill biel 55 %, ramka 1 px rgba(27,27,27,0,1) (Text Black 10 %), cień 0 1 2 / 0 4 14 (jak wariant B), zIndex 1. About: fill rgba(40,40,40,0,55), ramka 1 px biel 14 %. Ikony: Explore 16×26, My Journey 22×22. Kreski `bar-line` (`D23WtL5gY`, `oOnsCDydb`) ukryte (nie usunięte). Stacki bez tła (fill usunięty); About bar rozkład center.
+- **Nowa warstwa `bar-bg` `LiPR87xT4`** (pierwsze dziecko Explore bar, absolute, piny 0, Paper, bez kliknięć): Main ma ciemne tło (Night), więc bez niej między hero a Projects był ciemny pas 68 px. Scroll Transform: krycie 1 na start, 0 od znacznika `dVDQYPoId` („Trigger · subtext start”, 160 px po przyklejeniu paska), tween 0,4 s - po przyklejeniu tło znika i pod pigułką widać rozmyte zdjęcia.
+- Cofnięcie: historia wersji Framera (stan sprzed 2026-12-19 00:00 UTC).
