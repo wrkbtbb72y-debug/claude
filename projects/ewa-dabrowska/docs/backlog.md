@@ -62,7 +62,9 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 - [x] Phone: lista projektów bez efektu hover (wariant Static work-image-reveal, 2026-12-15) - sprawdzić w Preview.
 - [ ] Obecny hover kafelków Grid usunięty 2026-12-17 (wariant Static na D/T/P). Nowy efekt hover kafelków w widoku Grid - inspiracje i ocena „natywnie / kod” w `docs/hover-inspiracje.md` (2026-12-17). Decyzja Piotra - TODO.
 - [ ] ED robocze `/prace`: przechył 3D z 9 strefami zrobiony 2026-12-17 (decisions.md) - Piotr sprawdza w Preview; jeśli OK, przenieść do ED Official.
-- [ ] Strona projektu `/prace/:slug` (lub `/projects/:slug`) w Official i linki z kafelków / wierszy listy.
+- [ ] **PRIORYTET NR 1 (Piotr, 2026-12-19):** strona pojedynczego projektu `/prace/:slug` (lub `/projects/:slug`) w Official i linki z kafelków / wierszy listy.
+  Start po zamknięciu bieżących wątków. Do strony prowadzi klik w kafelek / nazwę projektu.
+- [ ] **Wygląd listy projektów w widoku List** na `/projects` (prośba Piotra, 2026-12-19) - opracować projekt wyglądu.
 - [ ] Intro-section i lista: sprawdzić odstępy na Tablet / Phone w Preview (intro ma własny padding 40 + main 24 / 16).
 - [ ] Kłos nie ma roku - w liście zostaje samotna kropka „·” po miejscu (też w robocze); uzupełnić rok albo ukrywać kropkę.
 - [ ] **Brakujące podstrony w ED Official (przegląd ustaleń v3, 2026-12-19):** są Home, `/projects`, `/about`. Brakuje: strona projektu
