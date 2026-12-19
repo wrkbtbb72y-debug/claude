@@ -5,6 +5,43 @@
 >
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
+## PRZEGLĄD TEMATÓW - ED Official (2026-12-19, lista Piotra)
+
+> Skrót wszystkich otwartych wątków, pogrupowany tematycznie. Szczegóły w sekcjach niżej. Termin: do 31.12.2026 strona gotowa do publikacji i zaliczenia.
+
+**1. Strony**
+- **Strona pojedynczego projektu - PRIORYTET NR 1** (klik w kafelek / nazwę na `/projects`). Jedyna brakująca podstrona.
+- Wygląd listy projektów w widoku List na `/projects`.
+- Nie robimy: Contact (link przewija do stopki), Press, Film / Performance, Exhibitions.
+
+**2. Nawigacja (menu)**
+- Ekran menu po kliknięciu w hamburgera - 3 pozycje: Projects (lub Work) · About · Contact (→ stopka bieżącej strony).
+- Przy menu: blokada przewijania strony, gdy menu jest otwarte.
+- Uwagi mentorki KLIKA: nawigacja dostępna przez cały scroll; pasek „Explore projects” nie może wyglądać jak nieklikalny przycisk.
+- Po decyzji Ewy: ujednolicić „Work” / „Projects” na całej stronie (teksty, przyciski, menu, adresy).
+
+**3. Treści i multimedia**
+- Filmy (YouTube / od Ewy) na wybranych stronach projektów.
+- Animacja poklatkowa na stronie projektu, którego dotyczy; 1-2 animacje zamiast zdjęć w kafelkach (widok Grid).
+- Publikacje / artykuły o Ewie - gdzie je umieścić (kiedyś może podstrona Publications, nie teraz).
+- CMS: opisy prac do akceptacji Ewy, brak zdjęć pionowych i galerii w części prac.
+
+**4. Porządki**
+- Style tekstowe: ręcznie ustawione teksty (głównie `/about`) podpiąć pod istniejące style albo dodać nowe; mniej stylów, logiczny ciąg.
+
+**5. Publikacja i zaliczenie KLIKA**
+- Favicon i obraz do udostępniania (OG).
+- Linki w menu i stopce (+ aria-label przy ikonach), SEO tytuł / opis podstron.
+- Prawdziwy e-mail zamiast przykładowego.
+- Privacy Policy - otwarte pytanie, czy prawo UE / RODO jej wymaga (YouTube, cookies, analityka).
+- Domena i pierwsza publikacja.
+
+**6. Czeka na Ewę**
+- Przypomnieć: jeszcze jedna animacja poklatkowa.
+- Nazwa strony z pracami: Projects czy Work? Projekty czy Prace?
+- Prawdziwy e-mail, linki Instagram / Facebook.
+- Dane Słonecznego Stwora, Kłosa, Wszechkarmicielki; akceptacja tytułów EN i opisów prac.
+
 ## ED Official, Locations: dymki przy pinezkach (2026-12-19)
 - [x] Dymek z nazwą miejsca + ikona external link przy każdej pinezce (map frame `R9mXNEqJ8`).
 - [ ] Link Google Maps dla „Warsaw, Poland” (Słoneczny Stwór) - wtedy dodać ikonę i link w dymku `p7x6Db1yG` i w kafelku.
