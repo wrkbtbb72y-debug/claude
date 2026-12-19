@@ -3453,3 +3453,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Górny padding `sO7OTbyM1`: Desktop 120 -> **40 px**, Tablet 96 -> **48 px**, Phone 64 -> **40 px**. Wyliczenie (nie sprawdzone w Preview): okno 800 px - widać ok. 56 px zdjęcia,
   900 px - ok. 68 px, tablet 1080 px - ok. 82 px. Okno niższe niż ok. 340 px (Desktop) nie pokaże zdjęcia. Na Phone pod intro jest najpierw duży tekst, więc
   wystaje tekst (ok. 85 px przy 844 px), nie zdjęcie.
+
+## 2026-12-19 - About sekcja 2: jeszcze większe odstępy wierszy i ikonki przy nagłówkach (ED Official)
+
+- Odstępy między kreskami (druga prośba Piotra o zwiększenie): padding treści wierszy 40/56 -> **56/80 px** (Desktop, Tablet), Phone 32/40 -> **40/56 px**.
+- **Ikonki kreskowe przy Media / Themes / Materials** (prośba Piotra: mała grafika przy każdym nagłówku): natywne kształty wektorowe 36 × 36 px, kreska 1,41 px,
+  kolor linii, fill null. Media = ołówek z kreską `kNvzmpz5z`, Themes = kiełek `QqTjFPFvQ`, Materials = wiązka patyków `xT8KPYrDp`.
+  Tytuł i ikona siedzą w nowej ramce „nagłówek (ikona + tytuł)” (`ujY6WPLco`, `NUgqovurV`, `tt3pY8taF`): stack poziomy, gap 16 (Phone 12), szerokość 2fr (Phone 1fr);
+  tytuły mają teraz szerokość 1fr wewnątrz tej ramki. Oś 2/3 + 1/3 bez zmian.
+- Motywy ikon to moja propozycja - do akceptacji Piotra.
