@@ -3472,3 +3472,13 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - 2026-12-19: Piotr potwierdził, że „light” w leadzie About znaczy **lekkie materiały** („Zmieńmy na light materials, czyli lekkie materiały”). Lead wraca do przecinka:
   **„Sculptor and land artist drawing on light, found materials: paper, old upholstery foam and sticks gathered from the forest floor.”** (D / T / P).
   Słowo „found” zostawione (moja decyzja - Piotr powiedział tylko „light materials”; zgłoszone mu do potwierdzenia).
+
+## 2026-12-19 - About sekcja 2: lead bez „found”, próba efektu „słowo po słowie” (ED Official)
+
+- Lead `N6gdawDie` (D / T / P), decyzja Piotra: **„Sculptor and land artist drawing on light materials: paper, old upholstery foam and sticks gathered from the forest floor.”**
+- **Efekt tekstu (próba, natywny Text Effect):** `textEffect` na leadzie - słowo po słowie (`tokenization: word`), start opacity 0,25, każde słowo dochodzi do pełnej czerni
+  (tween 0,5 s, kolejne słowa co 0,09 s, całość ok. 2 s), trigger `onInView` z progiem 1 (cały tekst w oknie), bez powtórki. Dziedziczone na Tablet i Phone.
+- **Ograniczenie natywne:** Text Effect przyjmuje tylko triggery `onInView`, `onMount`, `onScrollTarget` - animacja biegnie w czasie, NIE da się jej powiązać z postępem scrolla
+  (słowo ciemnieje dokładnie wraz z przewijaniem). Wersja „przyklejona do scrolla” wymagałaby osobnej warstwy na każde słowo ze Scroll Transform albo kodu - nie robione.
+- Stan zastany: Piotr sam przywrócił leadowi preset Body 1 `XPPeAIioJ` (maks. szer. 540, Tablet 440) i zmienił górny padding kolumny tekstu na 40 px - zostawione bez zmian.
+  Poprzedni wpis o ręcznych rozmiarach leadu (46 / 36 / 28) jest więc nieaktualny dla leadu.
