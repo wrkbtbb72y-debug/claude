@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-19 · Strzałka ↗ przy „See the work” - bez zmian - ✅
+- Decyzja Piotra (rozmowa głosowa): „nie trzeba - wystarczy kliknąć na kafelek, na jego nazwę, żeby przejść na stronę projektu”.
+  Punkt z backlogu (zmiana ikony / dodawanie strzałki) zamknięty.
+
 ### 2026-12-19 · Termin: strona gotowa do 31.12.2026 - ✅
 - Prośba Piotra: do 31 grudnia 2026 strona skończona albo przynajmniej w formie, która pozwala ją opublikować i wysłać na zaliczenie kursu KLIKA.
 - Po 31.12 możliwe dalsze zmiany. Przy planowaniu prac najpierw to, co blokuje publikację i zaliczenie (backlog P0 i [KLIKA]).
