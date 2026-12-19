@@ -3375,3 +3375,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   and sticks gathered from the forest floor.” (bez „Ewa Dąbrowska is a”). Decyzja Piotra.
 - **Uwaga techniczna:** lead ma osobne kopie tekstu na Tablet i Phone (skutek ręcznych rozmiarów na breakpointach) - przy zmianie treści poprawiać wszystkie trzy
   (`N6gdawDie`, `PF3Ja7o5PN6gdawDie`, `HQkBcs2hPN6gdawDie`) i sprawdzać.
+
+## 2026-12-19 - About sekcja 2: tekst sticky przy zdjęciu (ED Official)
+
+- Prośba Piotra: tekst (label + lead) stoi, zdjęcie się przewija, „tak jak wcześniej”; tekst ma się zatrzymać, gdy jego górna krawędź dojedzie do górnej krawędzi
+  (zdjęcia). Moja interpretacja (do potwierdzenia przez Piotra w Preview): górna krawędź tekstu zatrzymuje się 44 px od góry okna, czyli tam, gdzie wcześniej ustalony postój.
+- Kolumna `ORiib6YUZ` „Tekst (sticky)”: `position: sticky`, `positionStickyTop` **-36 px** (Tablet **-24 px**), bo kolumna ma górny padding 80 / 60 px
+  (80 − 36 = 44; 60 − 24 = 36). Phone: relative, bez sticky. Droga postoju = wysokość zdjęcia minus wysokość kolumny tekstu.
+- Zdjęcia nie poszerzano - Piotr jeszcze nie wybrał sposobu (szerszy oryginał / Generative Expand / inne przycięcie).
+- Nie sprawdzone w Preview ze scrollem (brak takiego narzędzia w wątku).
