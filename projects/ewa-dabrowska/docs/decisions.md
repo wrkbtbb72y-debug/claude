@@ -3407,3 +3407,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Zdjęcie bez zmian - Piotr: „Nic na razie ze zdjęciem na About. Jest okej.”
 - 2026-12-19: większy odstęp między kreskami w wierszach Media / Themes / Materials (prośba Piotra; animacja Appear potwierdzona w Preview jako działająca).
   Padding treści wierszy (`feZ2D3Cqi`, `NRBtBL7rt`, `R6NboXjEB`): 26/34 -> **40/56 px** (Desktop, Tablet), Phone 20/28 -> **28/40 px**.
+
+## 2026-12-19 - About intro: grafika wyśrodkowana na Phone (ED Official)
+
+- Prośba Piotra: na mobile grafika (Ewa i drzewa, wariant 10) w intro ma być na środku. Instancja `HQkBcs2hPyW_kYintS`: `left` -26 -> **24 px** (szer. 230 bez zmian).
+  Rysunek zajmuje teraz ok. 72-326 px z 390, drzewa mieszczą się w ekranie. Desktop (left 113) i Tablet (right 9,5) bez zmian.
+- Ograniczenie: to pin w pikselach, więc idealny środek jest przy 390 px; na węższych / szerszych telefonach przesunięcie o połowę różnicy szerokości.
+  Próba z `centerAnchorX` 50% nie zadziałała przez API (instancja zostaje bez pinu poziomego) - prawdziwe centrowanie do ustawienia ręcznie w panelu (pin środkowy).
