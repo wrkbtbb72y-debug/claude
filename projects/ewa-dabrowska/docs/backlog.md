@@ -96,6 +96,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
       czekają na utworzenie podstron** (wstrzymane na prośbę Piotra).
 - [ ] **E-mail kontaktowy:** `e.dabrowska@mail.com` to **adres przykładowy** (potwierdzone 2026-11-14) —
       podmienić na prawdziwy, gdy artystka go poda (stopka, Contact, `mailto:`, odbiorca formularza).
+      **Uwaga:** adres jest też w polu „content” komponentu Copy Clipboard `cHDd3U0I3` (przycisk kopiowania w stopce) - zmień w obu miejscach.
 - [ ] **Privacy Policy:** link w stopce, strony brak. Ustalono formularz kontaktowy, więc
       podstrona `/privacy` jest **wymagana** (nie usuwamy linku).
 - [x] **Usunięto draft `/home`** (`PkrJvvJdu`, 2026-11-15) — w razie potrzeby do odzyskania z historii wersji Framera.

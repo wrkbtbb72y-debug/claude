@@ -3509,3 +3509,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Warsaw bez linku i bez ikony** - kafelek Słonecznego Stwora nie ma linku do Map (TODO: link od Piotra).
 - Zmiana nazwy miejsca = zmień tekst w dymku (komponent map frame) i w kafelku.
 - 2026-12-19 (poprawka): Piotr - wariant 1 jeszcze o 2 px grubszy. Zewnętrzna kreska `ltib2v9zT` i wypełnienie `v_Ruft5Aa` przesunięte na zewnątrz (najdalszy punkt x 60.8 zamiast 62.8); wewnętrzna kreska bez zmian. Podgląd: `ewa-dabrowska/glowa-ewy-wlosy/kok-wdrozony.png`.
+
+## 2026-12-19 - Kopiowanie maila w stopce (ED Official)
+- Piotr chciał, żeby przycisk z ikoną obok maila w stopce kopiował adres do schowka, z wyglądem dokładnie jak teraz.
+- Framer nie ma natywnej akcji „kopiuj do schowka”. Piotr zgodził się na **gotowy komponent Framera Copy Clipboard** (menu Insert) jako wyjątek od zasady „bez kodu” - nie piszemy kodu.
+- Wdrożenie: niewidoczna instancja `cHDd3U0I3` nałożona na Email-button `F94DteMKJ` w szablonie Navi-Footer (szczegóły w framer-map.md). Nie zmieniono wyglądu ani struktury przycisku.
+- Projekt Karoliny Hess (wzór od Piotra) nie był dostępny na koncie Framera - do ewentualnego porównania później.
+- Brak komunikatu „skopiowano” (pole success puste, żeby wygląd się nie zmieniał). Jeśli Piotr zechce potwierdzenie, trzeba je dodać osobno.
+
