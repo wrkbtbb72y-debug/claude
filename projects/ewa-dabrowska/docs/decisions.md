@@ -3414,3 +3414,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   Rysunek zajmuje teraz ok. 72-326 px z 390, drzewa mieszczą się w ekranie. Desktop (left 113) i Tablet (right 9,5) bez zmian.
 - Ograniczenie: to pin w pikselach, więc idealny środek jest przy 390 px; na węższych / szerszych telefonach przesunięcie o połowę różnicy szerokości.
   Próba z `centerAnchorX` 50% nie zadziałała przez API (instancja zostaje bez pinu poziomego) - prawdziwe centrowanie do ustawienia ręcznie w panelu (pin środkowy).
+- 2026-12-19, Phone: lead sekcji 2 wyśrodkowany (`HQkBcs2hPN6gdawDie` `textAlignment: center`) i zdjęcie pod nim na środku (`HQkBcs2hPZl7x1yq0C` `stackAlignment: center`). Prośba Piotra, tylko mobile; Desktop i Tablet bez zmian.
