@@ -3424,3 +3424,16 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Prośba Piotra: pokazać trawę na ziemi w intro. Włączona widoczność 40 ścieżek kępek w obu kształtach ziemi (`YdYlA8qD4` i `DE9hM31K_`; sam kształt `DE9hM31K_` nadal ukryty jak wcześniej).
   Dawne 4 kępki u nasady brzozy już nie istnieją (grafika jest teraz komponentem `s6HLGVkdg`).
 - Uwaga: kępki są przypięte do linii, nie do grafiki - pojedyncza kępka wypada tuż przy butach Ewy i przesuwa się względem niej przy zmianie szerokości okna.
+
+## 2026-12-19 - About intro: trawa jako część grafiki, gęsta przy Ewie, rzednie na boki (ED Official)
+
+- Uwagi Piotra: (1) trawa nie może się przesuwać względem grafiki przy zmianie szerokości okna; (2) ma być jej najwięcej przy Ewie i drzewach, potem szybko coraz mniej,
+  tylko trochę poza grupę, na pewno nie na całą szerokość ekranu.
+- Kępki na linii ziemi (`YdYlA8qD4`, `DE9hM31K_`) znów ukryte - zostaje sama linia. To zastępuje wpis z tego samego dnia o przywróceniu trawy na linii.
+- Nowy kształt **„Trawa”** `R50udZi92` w komponencie `s6HLGVkdg` (wariant główny, dziedziczony przez wszystkie warianty; pod Ewą w kolejności warstw): 16 kępek
+  (36 kresek, kreska 1,41 px, kolor linii), left −70, bottom 1,5, 410 × 12 px, **fill musi być null** (domyślnie API daje biały i zasłania linię), `top` musi być null.
+  Kępki od −62 do 330 px względem lewej krawędzi komponentu; odstępy rosną na boki (14 -> 22 px), wysokość maleje. Pozycje dobrane pod wariant 10;
+  w innych wariantach nie sprawdzane.
+- Tablet: instancja grafiki przypięta teraz do lewej (`left` 14,5 px zamiast `right` 9,5) - wcześniej przesuwała się o 1/3 zmiany szerokości okna względem linii.
+  Na Desktop i Phone grafika i linia były już przypięte do lewej.
+- Znane: na Tablet i Phone skrajne lewe kępki wychodzą poza początek linii ziemi (linia zaczyna się na marginesie strony).
