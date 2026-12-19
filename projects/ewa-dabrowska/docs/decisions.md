@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-19 · Animacja grafik intro (About, Projects): wolno użyć kodu - ✅ wyjątek
+- Decyzja Piotra (rozmowa głosowa): „Tutaj jak najbardziej. Będziemy mogli korzystać z elementów kodowych, które będziesz mógł zrobić.”
+- Wyjątek od zasady „bez kodowych overridów / komponentów” (2026-12-05) tylko dla animacji grafik w sekcjach intro na `/about` i `/projects`
+  w ED Official - na wzór komponentu `ArtworkMorph404` ze strony 404 w ED robocze. Reszta strony nadal natywnie.
+
 ### 2026-12-19 · Bez strony Exhibitions; menu z 3 pozycjami - ✅
 - Decyzja Piotra (rozmowa głosowa): podstrony Exhibitions nie robimy.
 - Menu hamburgera w ED Official: 3 pozycje - Projects (lub Work, nazwa do pytania Ewy), About, Contact (przewija do stopki).
