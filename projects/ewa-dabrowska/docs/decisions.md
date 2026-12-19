@@ -3499,3 +3499,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Phone:** stack słów ukryty, zostaje zwykły lead `N6gdawDie` (wyśrodkowany, z natywnym Text Effect). Na Desktop i Tablet zwykły lead jest ukryty (`visible:false`), nie usunięty.
 - **Uwaga przy zmianie treści leadu:** tekst trzeba zmienić w trzech kopiach `N6gdawDie` (Phone) i w instancjach słów (Desktop, Tablet).
 - **Ograniczenia:** odstępy między słowami to gap stacka, nie naturalna spacja; efekt niesprawdzony w przewijanym Preview (tu się nie da) - do potwierdzenia przez Piotra.
+- 2026-12-19 (poprawka): Piotr - wariant 1 jeszcze o 2 px grubszy. Zewnętrzna kreska `ltib2v9zT` i wypełnienie `v_Ruft5Aa` przesunięte na zewnątrz (najdalszy punkt x 60.8 zamiast 62.8); wewnętrzna kreska bez zmian. Podgląd: `ewa-dabrowska/glowa-ewy-wlosy/kok-wdrozony.png`.
