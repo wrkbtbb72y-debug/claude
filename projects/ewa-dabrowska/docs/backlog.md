@@ -62,8 +62,9 @@
 - Dane Słonecznego Stwora, Kłosa, Wszechkarmicielki; akceptacja tytułów EN i opisów prac.
 
 ## ED Official: poprawki struktury warstw wg Klika (2026-12-19)
-- [ ] Czeka na zgodę Piotra: lista niezgodności i propozycji w `zasady-klika-struktura.md` → „Audyt ED Official”
-  (tagi main/section/footer, jeden H1 na Home i Projects, nagłówki na About, max width na wrapperach, nazwy warstw).
+- [ ] **NA KONIEC (decyzja Piotra 19.12: teraz nic nie poprawiać):** sprawdzić tagi i strukturę na wszystkich stronach
+  (też na nowej stronie projektu) i poprawić wg listy w `zasady-klika-struktura.md` → „Audyt ED Official”:
+  tagi main/section/footer, jeden H1 na Home i Projects, kolejność nagłówków na About, max width na wrapperach, nazwy warstw.
 
 ## ED Official, Locations: dymki przy pinezkach (2026-12-19)
 - [x] Dymek z nazwą miejsca + ikona external link przy każdej pinezce (map frame `R9mXNEqJ8`).
