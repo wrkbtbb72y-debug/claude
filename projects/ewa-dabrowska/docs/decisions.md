@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-19 · Bez strony Film / Performance - filmy na stronach projektów - ✅
+- Decyzja Piotra (rozmowa głosowa): strony Film nie robimy. Filmy z YouTube lub od Ewy osadzamy na wybranych stronach projektów.
+- Animacje poklatkowe: na stronie projektu, którego dotyczą; 1-2 zamiast zdjęć w kafelkach listy projektów (widok Grid). Szczegóły w backlog.md.
+
 ### 2026-12-19 · Bez osobnej strony Contact - link przewija do stopki - ✅
 - Decyzja Piotra (rozmowa głosowa, zgoda: „Dobrze, to tak zróbmy”). Osobnej podstrony Contact nie robimy.
 - Link Contact w menu hamburgera (ED Official) przewija do stopki **na tej samej stronie, na której jest użytkownik** (nie przenosi na stronę główną). Kontakt (e-mail z kopiowaniem) jest w stopce każdej strony.
