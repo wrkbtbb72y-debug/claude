@@ -3385,6 +3385,14 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Zdjęcia nie poszerzano - Piotr jeszcze nie wybrał sposobu (szerszy oryginał / Generative Expand / inne przycięcie).
 - Nie sprawdzone w Preview ze scrollem (brak takiego narzędzia w wątku).
 
+## 2026-12-19 - About sekcja 2: wiersze Media / Themes / Materials pojawiają się przy scrollu (ED Official)
+
+- Prośba Piotra: natywnie, bez kodu, wiersze mają się pojawiać jeden po drugim podczas przewijania.
+- Na wierszach `BTFDkXL16`, `Ixa5Auf6g`, `MZr2ix3zl` natywny **Appear** (`appearEffect`): trigger `onInView`, próg 0,4, bez powtórki; start opacity 0 i y +32 px;
+  tween 1,1 s, ease [0.16, 1, 0.3, 1]; opóźnienie 0 / 0,15 / 0,3 s (żeby wchodziły po kolei także wtedy, gdy wszystkie trzy są w oknie naraz).
+  Dziedziczone na Tablet i Phone. Kreska nad wierszem wjeżdża razem z wierszem.
+- Nie sprawdzone w Preview ze scrollem.
+
 ## 2026-12-19 - ED Official: paski sekcji na Home jako szklane pigułki (wariant D2, na próbę)
 - **Prośba Piotra:** paski „Explore bar” `ZdUJ_Njfj` i „About bar” `ajV8mxNu0` za bardzo przypominały nawigację, a przy scrollu w górę logo zasłaniało napisy. Wybrany wariant D2 (obrazek `paski-sekcji/D2-szklana-pigulka-ramka.png`), wprowadzony na próbę.
 - **Zasada:** zmiany tylko wewnątrz stacków. Sticky (top 0), wysokość 68 px, z-index i efekty stacków bez zmian.
