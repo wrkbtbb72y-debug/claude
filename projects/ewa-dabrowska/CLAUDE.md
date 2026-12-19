@@ -63,6 +63,7 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
   Prace na Home są nadal wpięte ręcznie na canvasie (nie z CMS).
 - **Animacje i efekty scrolla sprawdzaj zawsze w podglądzie (Preview), nie tylko na canvasie** (stała zasada Piotra, 2026-12-15). Screenshoty z canvasu nie pokazują animacji ani efektów scrolla. Sposób: przeglądarka w aplikacji Claude na komputerze Piotra (narzędzia `Claude_Browser`) - otwórz projekt we Framerze, uruchom Preview, przewiń i nagraj/obejrzyj klatki. Wymaga zalogowania Piotra do Framera w tej przeglądarce. Strony nie publikować bez wyraźnego polecenia.
 - **Bez kodu: tylko natywne narzędzia Framera** (prośba Piotra, 2026-12-05; potwierdzone 2026-12-16 - projekt na zaliczenie kursu KLIKA) - bez komponentów kodowych, code overrides i custom code. Jeśli czegoś naprawdę nie da się zrobić natywnie, **najpierw powiedz Piotrowi, zanim zaczniesz**.
+  Wyjątki (2026-12-19, decisions.md): gotowy komponent Copy Clipboard przy mailu w stopce oraz komponenty kodowe do animacji grafik intro na `/about` i `/projects`.
   **Wyjątek (zgoda Piotra, 2026-12-19):** gotowy komponent Framera **Copy Clipboard** (z menu Insert, bez pisania kodu) - przycisk kopiowania maila w stopce.
 - Skill Framera **`ewa-brand`** trzyma zasady marki dla AI we Framerze — aktualizuj go razem z design-system.md.
 
