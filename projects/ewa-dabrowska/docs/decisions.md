@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-19 · Strony w ED Official budujemy wg struktury z kursu Klika (koncept wrappera) - ✅
+- Prośba Piotra: strona projektu (CMS) i kolejne strony mają mieć strukturę warstw z kursu.
+- main bez paddingu (tylko ramka, gap 0) → section (pełna szerokość, paddingi 40/24/16, tła) → wrapper (max width, treść).
+- Szczegóły i schemat: `zasady-klika-struktura.md`, `img/klika-schemat-wrapper.jpg`.
+
+
 ### 2026-12-19 · ED Official, strona projektu (CMS): zdjęcie po prawej, opis po lewej - ✅
 - Ustalenie Piotra (rozmowa głosowa) przy planowaniu strony pojedynczego projektu w ED Official (wzór: `/prace/:slug` w ED robocze, gdzie zdjęcie jest po lewej).
 - W sekcji „zdjęcie + informacje” pionowe (przyklejone przy przewijaniu) zdjęcie ma być w **prawej** kolumnie, a opis i fakty (rok, miejsce, materiał) w **lewej**.
