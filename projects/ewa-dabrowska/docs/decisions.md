@@ -12,6 +12,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Edytowalne warstwy: teksty w Instrument Serif / Instrument Sans (rozmiary jak we Framerze), ikony Media / Themes / Materials i grafika „Ewa i drzewa” (wariant 10 komponentu) jako wektory z Framera, linia ziemi, zdjęcie Ewy, odręczne logo w nawigacji. Stopki to kopie `608:2` (Desktop), `818:4` (Tablet), `826:79` (Phone).
 - Lead na Desktop i Tablet pokazany w stanie wyjściowym (szary); na stronie słowa ciemnieją przy scrollu. Wysokość intro (vh) dobrana do zrzutów z canvasu Framera.
 
+### 2026-12-19 · Strzałka ↗ przy „See the work” - bez zmian - ✅
+- Decyzja Piotra (rozmowa głosowa): „nie trzeba - wystarczy kliknąć na kafelek, na jego nazwę, żeby przejść na stronę projektu”.
+  Punkt z backlogu (zmiana ikony / dodawanie strzałki) zamknięty.
+
 ### 2026-12-19 · Termin: strona gotowa do 31.12.2026 - ✅
 - Prośba Piotra: do 31 grudnia 2026 strona skończona albo przynajmniej w formie, która pozwala ją opublikować i wysłać na zaliczenie kursu KLIKA.
 - Po 31.12 możliwe dalsze zmiany. Przy planowaniu prac najpierw to, co blokuje publikację i zaliczenie (backlog P0 i [KLIKA]).
