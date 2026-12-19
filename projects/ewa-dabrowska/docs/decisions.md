@@ -3446,3 +3446,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Znane: na Tablet i Phone skrajne lewe kępki wychodzą poza początek linii ziemi (linia zaczyna się na marginesie strony).
 - 2026-12-19: trawa `R50udZi92` przerzedzona (Piotr: kępki za gęsto) z 16 do **8 kępek** (19 kresek): pozycje −8, 70, 122, 166, 229, 258, 288, 330 px względem lewej
   krawędzi komponentu. Lewy skraj skrócony do −8 px, więc na Tablet i Phone żadna kępka nie wychodzi przed początek linii ziemi.
+
+## 2026-12-19 - About sekcja 2: mniejszy górny padding, zdjęcie wygląda zza dolnej krawędzi ekranu (ED Official)
+
+- Prośba Piotra: po załadowaniu strony góra zdjęcia ma lekko wystawać nad dolną krawędź okna. Intro ma 88vh (Phone 85vh), więc pod nim zostaje 12 % wysokości okna.
+- Górny padding `sO7OTbyM1`: Desktop 120 -> **40 px**, Tablet 96 -> **48 px**, Phone 64 -> **40 px**. Wyliczenie (nie sprawdzone w Preview): okno 800 px - widać ok. 56 px zdjęcia,
+  900 px - ok. 68 px, tablet 1080 px - ok. 82 px. Okno niższe niż ok. 340 px (Desktop) nie pokaże zdjęcia. Na Phone pod intro jest najpierw duży tekst, więc
+  wystaje tekst (ok. 85 px przy 844 px), nie zdjęcie.
