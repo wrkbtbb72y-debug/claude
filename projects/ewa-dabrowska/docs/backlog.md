@@ -61,6 +61,10 @@
 - Prawdziwy e-mail, linki Instagram / Facebook.
 - Dane Słonecznego Stwora, Kłosa, Wszechkarmicielki; akceptacja tytułów EN i opisów prac.
 
+## ED Official: poprawki struktury warstw wg Klika (2026-12-19)
+- [ ] Czeka na zgodę Piotra: lista niezgodności i propozycji w `zasady-klika-struktura.md` → „Audyt ED Official”
+  (tagi main/section/footer, jeden H1 na Home i Projects, nagłówki na About, max width na wrapperach, nazwy warstw).
+
 ## ED Official, Locations: dymki przy pinezkach (2026-12-19)
 - [x] Dymek z nazwą miejsca + ikona external link przy każdej pinezce (map frame `R9mXNEqJ8`).
 - [ ] Link Google Maps dla „Warsaw, Poland” (Słoneczny Stwór) - wtedy dodać ikonę i link w dymku `p7x6Db1yG` i w kafelku.

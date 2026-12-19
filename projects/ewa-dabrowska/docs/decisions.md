@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-19 · Struktura z kursu Klika obowiązuje na wszystkich stronach i jest sprawdzana przy każdej zmianie - ✅
+- Prośba Piotra (rozmowa głosowa): zapisać zasadę w instrukcjach projektu i pilnować jej na wszystkich stronach.
+- Pierwszy audyt ED Official (bez zmian): `zasady-klika-struktura.md` → „Audyt ED Official”. Poprawki czekają na zgodę.
+
 ### 2026-12-19 · Strony w ED Official budujemy wg struktury z kursu Klika (koncept wrappera) - ✅
 - Prośba Piotra: strona projektu (CMS) i kolejne strony mają mieć strukturę warstw z kursu.
 - main bez paddingu (tylko ramka, gap 0) → section (pełna szerokość, paddingi 40/24/16, tła) → wrapper (max width, treść).
