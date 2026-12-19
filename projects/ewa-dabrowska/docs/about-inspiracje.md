@@ -4,6 +4,9 @@
 
 Przegląd stron About artystów (land art, rzeźba) i studiów designu, zebrany do projektu podstrony About.
 Linki prowadzą bezpośrednio na podstronę About / Biography (sprawdzone 2026-12-16).
+**Zrzuty całych stron w 1200 px (2026-12-19):** pliki projektu `ewa-dabrowska/about-przyklady-1200/` (01-13, w kolejności jak niżej + Annie Downing). Faye Toogood bez zdjęcia (host obrazków niedostępny w środowisku).
+
+**Wnioski dla bio / osi czasu (2026-12-19):** nikt nie robi graficznej osi czasu - wszędzie zwykła lista: wąska kolumna z rokiem po lewej, wpis po prawej, cienkie kreski (Faye Toogood, Nils-Udo, Wolfgang Buttress, Sabine Marcelis - tabela nagród). Najpierw krótka proza (urodzenie, studia, gdzie pracuje), potem osobne listy: edukacja, wystawy, nagrody, granty - od najnowszych. Długie listy zwinięte (Chris Drury - akordeony) albo „selected”. Dla Ewy (dyplom 2018, 3 nagrody, 3 granty) wystarczy jedna krótka lista rok | wpis, bez zwijania.
 
 ## Typy układów
 
