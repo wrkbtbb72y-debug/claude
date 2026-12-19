@@ -6,7 +6,7 @@
 >
 > - **Wytyczne (źródło):** https://woolen-bit-4cb.notion.site/Projekt-ko-cowy-1d9dbf94db1080b68090ec7b99369b7a
 >   — przepisane dosłownie ze screena strony (2026-11-15). Jeśli wytyczne się zmienią, zaktualizuj ten plik.
-> - **Termin i sposób oddania:** _TODO_ — nie ma ich na stronie z wytycznymi; uzupełnić z kursu.
+> - **Termin:** cel Piotra - strona gotowa do publikacji i wysłania na zaliczenie **do 31.12.2026** (2026-12-19). Oficjalny termin i sposób oddania z kursu: _TODO_.
 
 ## Jak sprawdzić, co zostało
 
