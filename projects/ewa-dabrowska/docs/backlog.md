@@ -11,7 +11,7 @@
 
 **1. Strony**
 - **Strona pojedynczego projektu - PRIORYTET NR 1** (klik w kafelek / nazwę na `/projects`). Jedyna brakująca podstrona.
-- Wygląd listy projektów w widoku List na `/projects`.
+- Wygląd listy projektów w widoku List na `/projects` - w tym przemyśleć animację po najechaniu na wiersz (teraz wysuwa się czarne tło; Piotr nie jest pewien, czy to najlepsze rozwiązanie, 2026-12-19).
 - Nie robimy: Contact (link przewija do stopki), Press, Film / Performance, Exhibitions.
 
 **2. Nawigacja (menu)**
@@ -127,6 +127,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
   Potem **ujednolicić na całej stronie** (Piotr, 2026-12-19: teraz raz jest „work”, raz „project”) - teksty, przyciski
   (np. „Explore Works”, „See the work”), menu, adresy stron (`/projects`, `/prace`).
 - [ ] **Wygląd listy projektów w widoku List** na `/projects` (prośba Piotra, 2026-12-19) - opracować projekt wyglądu.
+  Przemyśleć też animację po najechaniu na wiersz (teraz wysuwa się czarne tło).
 - [ ] Intro-section i lista: sprawdzić odstępy na Tablet / Phone w Preview (intro ma własny padding 40 + main 24 / 16).
 - [ ] Kłos nie ma roku - w liście zostaje samotna kropka „·” po miejscu (też w robocze); uzupełnić rok albo ukrywać kropkę.
 - [ ] **Brakujące podstrony w ED Official (przegląd ustaleń v3, 2026-12-19):** są Home, `/projects`, `/about`. Brakuje: strona projektu
