@@ -114,7 +114,9 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
   (wykryte 2026-11-29).
 - [x] Hero: lekkie przyciemnienie + zjazd 80 px przy scrollu przywrócone (2026-11-29, decisions.md).
 
-- [ ] **ODŁOŻONE przez Piotra (2026-11-29) - przypomnieć na starcie kolejnej sesji:** blokada scrolla strony, gdy otwarte
+- [ ] **NIEAKTUALNE (Piotr, 2026-12-19) - nie przypominać:** dotyczy tylko menu w ED robocze; w ED Official menu jeszcze nie ma,
+  więc blokada scrolla nie jest teraz potrzebna. Wrócić do tematu, gdy powstanie menu w Official.
+  ~~ODŁOŻONE przez Piotra (2026-11-29)~~ - blokada scrolla strony, gdy otwarte
   jest menu navi-top (roleta). Framer nie ma natywnej blokady scrolla dla komponentu z wariantami (menu = wariant
   navi-open komponentu `TResx8GqO`); natywnie scroll blokuje tylko **Overlay** (Fixed Overlay → Backdrop → Scroll: Block).
   Opcje: (a) mały **code override** (nie komponent kodowy) na warstwie widocznej tylko w navi-open - po otwarciu blokuje
@@ -226,6 +228,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] **Ustalić widoczne pozycje menu** — na canvasie: Work · About · Awards (Exhibitions, Film / Performance,
       Publications / Press ukryte); ustalone menu: Work · Exhibitions · Film / Performance · Publications / Press ·
       About · Contact. Czy „Awards” wraca do menu? (pytanie do Piotra, 2026-11-20)
+      ⚠ 2026-12-19: to dotyczy menu w ED robocze; w ED Official menu jeszcze nie ma - wrócić przy budowie menu w Official.
 - [ ] **Podstrona Exhibitions** — dane gotowe w CMS „Exhibitions” (18 wystaw); zostaje zbudować stronę z listą
       **+ mapa prac i lista miejsc** (dawne „Where to see”, 2026-11-20).
 - [x] **Menu (hamburger)** — działa na desktopie, tablecie i telefonie jako wariant Open komponentu Nav Bar
