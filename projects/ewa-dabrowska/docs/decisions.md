@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-20 · ED Official: powrót do poprzedniego logo w pasku nawigacji - ✅
+- Prośba Piotra: przywrócić poprzednie logo „Ewa Dąbrowska” zamiast odręcznego napisu.
+- `/projects` i `/about`: Navi variant z powrotem = **Navi black** `X9aezXAzQ` (logo uproszczone SVG). Wariant „Navi black - logo odręczne” `WyPiokuKx` został w komponencie jako zapas, nic go nie używa - można go usunąć.
+- Sprawdzone na screenach z canvasu (Desktop `/projects`, Phone `/about`); Preview nie sprawdzony - przeglądarka na komputerze Piotra nie była podłączona.
+
 ### 2026-12-20 · Strona projektu (ED Official): intro jak na About - ✅
 - Prośba Piotra (rozmowa głosowa): materiał (np. „REED”) nad tytułem, tym samym stylem co „ABOUT” na About (Heading 2), a mały i duży napis ustawione w tym samym miejscu co w intro About (88vh, te same marginesy, wyśrodkowane). „Go Back” zostaje u góry po lewej.
 - Tego samego dnia (prośba Piotra): nad tytułem **lokalizacja** z CMS zamiast materiału.
@@ -88,7 +93,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Prośba Piotra: do 31 grudnia 2026 strona skończona albo przynajmniej w formie, która pozwala ją opublikować i wysłać na zaliczenie kursu KLIKA.
 - Po 31.12 możliwe dalsze zmiany. Przy planowaniu prac najpierw to, co blokuje publikację i zaliczenie (backlog P0 i [KLIKA]).
 
-### 2026-12-19 · ED Official: próba odręcznego logo w pasku nawigacji (wariant „Navi black - logo odręczne”) - 🟡 próba
+### 2026-12-19 · ED Official: próba odręcznego logo w pasku nawigacji (wariant „Navi black - logo odręczne”) - ❌ cofnięte 2026-12-20
 - Prośba Piotra: zobaczyć na stronie odręczny napis „ewa dąbrowska” (plik `content/logo/ewa-dabrowska-napis-odreczny.svg`, viewBox 1882 × 265) zamiast obecnego logo, z łatwym powrotem.
 - Komponent navi-top `kXt1_NbzS`: nowy wariant **Navi black - logo odręczne** `WyPiokuKx` (kopia Navi black). Różni się tylko logo: maska ramki `logo` = asset `7PR9t3Bj8n6P2A0iHK5Ixwgj9Y.svg`, ramka 168 × 23,66 px (proporcja 7,1, wyśrodkowana w pionie), `Nav-logo` 168 px. Kolor jak w Navi black (token Text Black). Warianty Navi white i Navi black bez zmian.
 - Rozmiar: 168 px szerokości (obecne logo 151) - napis ma podobną wysokość liter; 180 px na telefonie prawie dotykało linku „Projects”.

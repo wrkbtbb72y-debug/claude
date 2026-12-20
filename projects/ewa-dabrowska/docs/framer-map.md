@@ -876,7 +876,7 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
   Wobble, Line boil, Autoplay (tymczasowo wyłączony), Hover pause, zdarzenia Next / Previous.
 - Linter: kontrast „404 (tło)” - celowo (dekoracja).
 
-> **ED Official, navi-top `kXt1_NbzS` (2026-12-19):** warianty Navi white `UM2pca82o`, Navi black `X9aezXAzQ` i próbny **Navi black - logo odręczne** `WyPiokuKx` (odręczny napis, włączony na `/projects` i `/about`; cofnięcie w decisions.md).
+> **ED Official, navi-top `kXt1_NbzS` (2026-12-19):** warianty Navi white `UM2pca82o`, Navi black `X9aezXAzQ` i próbny **Navi black - logo odręczne** `WyPiokuKx` (odręczny napis, od 2026-12-20 nieużywany - `/projects` i `/about` wróciły na Navi black).
 
 ## navi-top `TResx8GqO` — nowy pasek z menu „roletą” (2026-11-21)
 
