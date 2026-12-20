@@ -138,7 +138,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 - [ ] Obecny hover kafelków Grid usunięty 2026-12-17 (wariant Static na D/T/P). Nowy efekt hover kafelków w widoku Grid - inspiracje i ocena „natywnie / kod” w `docs/hover-inspiracje.md` (2026-12-17). Decyzja Piotra - TODO.
 - [ ] ED robocze `/prace`: przechył 3D z 9 strefami zrobiony 2026-12-17 (decisions.md) - Piotr sprawdza w Preview; jeśli OK, przenieść do ED Official.
 - [ ] **PRIORYTET NR 1 (Piotr, 2026-12-19):** strona pojedynczego projektu `/prace/:slug` (lub `/projects/:slug`) w Official i linki z kafelków / wierszy listy.
-  - Układ (2026-12-19): zdjęcie pionowe po prawej, opis i fakty po lewej (decisions.md). ❓ **Otwarte:** jaka galeria pod sekcją z dwiema kolumnami - Piotr jeszcze nie wie.
+  - Układ (2026-12-19): zdjęcie pionowe po prawej, opis i fakty po lewej (decisions.md). ❓ **Otwarte:** jaka galeria pod sekcją z dwiema kolumnami - Piotr jeszcze nie wie. Przykłady i propozycja (2026-12-20): `docs/galeria-inspiracje.md`.
     Pewne: w galerii duży cytat (Short text) między zdjęciami, jak w ED robocze.
   Start po zamknięciu bieżących wątków. Do strony prowadzi klik w kafelek / nazwę projektu.
 - [ ] **Filmy i animacje poklatkowe (Piotr, 2026-12-19):**

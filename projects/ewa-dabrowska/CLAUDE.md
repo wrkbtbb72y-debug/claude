@@ -33,6 +33,7 @@ są względem tego folderu** (np. `docs/brief.md` = `projects/ewa-dabrowska/docs
 | `docs/design-system.md` | Kolory, typografia (ID presetów), komponenty, ruch | Przed każdą zmianą wizualną |
 | `docs/framer-map.md` | Strony, sekcje, ID węzłów, kotwice, triggery scrolla | Przed edycją we Framerze |
 | `docs/content-guidelines.md` | Język PL/EN, ton, alt-teksty, nazewnictwo prac | Przy pisaniu copy |
+| `docs/galeria-inspiracje.md` | 8 przykładów galerii ze stron projektów artystów (zrzuty 1200 px, ocena natywności) + propozycja układu | Przy projektowaniu galerii na stronie projektu |
 | `docs/hover-inspiracje.md` | Przykłady hover dla kafelków listy projektów (z oceną, czy natywnie we Framerze) | Przy zmianie hovera na `/projects` |
 | `docs/decisions.md` | Log decyzji (co, dlaczego, kiedy) | Gdy coś wydaje się „dziwne” — może było celowe |
 | `docs/ustalenia/` | Dokument ustaleń z klientką (HTML → PDF, najnowsza wersja = najwyższy numer) | Gdy trzeba wysłać artystce aktualny stan ustaleń |
