@@ -8,7 +8,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-20 · Strona projektu (ED Official): intro jak na About - ✅
 - Prośba Piotra (rozmowa głosowa): materiał (np. „REED”) nad tytułem, tym samym stylem co „ABOUT” na About (Heading 2), a mały i duży napis ustawione w tym samym miejscu co w intro About (88vh, te same marginesy, wyśrodkowane). „Go Back” zostaje u góry po lewej.
 - Tego samego dnia (prośba Piotra): nad tytułem **lokalizacja** z CMS zamiast materiału.
-- Przy różnej długości tytułu mały napis przesuwa się o kilkadziesiąt px (wyśrodkowanie). Otwarte pytanie: czy tytuł ma mieć czcionkę nagłówka About (Body 3, 48 px) zamiast Project Title 56 px.
+- Przy różnej długości tytułu mały napis przesuwa się o kilkadziesiąt px (wyśrodkowanie). Tytuł ma czcionkę nagłówka About (Body 3, 48 px) - zgoda Piotra 2026-12-20.
+- Skróty krajów w CMS (Warsaw, PL) i lokalizacja w faktach zostają - „na razie nie zmieniaj i nie usuwaj” (Piotr, 2026-12-20).
+- Grafika (rysunek) pracy w intro, w tym samym miejscu co Ewa na About; na start Słoneczny Stwór. Na telefonie rysunek lekko przesunięty, by nie był ucięty.
 
 ### 2026-12-19 · Strona projektu (ED Official) zbudowana; kafelki i wiersze /projects linkują do niej - ✅
 - Nowe presety: **Project Title** `OKDL7wDij`, **Project Label** `UUGsMB4w5`, link preset **Back Link** `d0WMtOXWj`. Szczegóły i ID: `framer-map.md`.
