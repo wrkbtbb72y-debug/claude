@@ -52,7 +52,7 @@ Home = `/`, Projects = `/projects#projects-intro` (Intro section `S26bLNKJM` (do
 
 ### ED Official: strona projektu (CMS) `/projects/:FFbJUpHDa` `oVFwZQrX5` (2026-12-19)
 
-Szablon Navi-Footer (zmienne strony od 2026-12-20 jak na About: Navi variant `WyPiokuKx` - widoczny górny pasek, tło strony Paper; Back to top link jeszcze pusty); breakpointy Desktop `xlxcDBEOM`, Tablet `pMXHuYRoD`, Phone `R8PTYx1SJ`; Lenis `D7jieyo_r`. Struktura Klika: **main** `trElzeY57` (Paper, z 8, gap 0, bez paddingu) →
+Szablon Navi-Footer (zmienne strony od 2026-12-20 jak na About: Navi variant `X9aezXAzQ` „Navi black” (jak About i Projects od 2026-12-20; wcześniej `WyPiokuKx` „logo odręczne”) - widoczny górny pasek, tło strony Paper; Back to top link jeszcze pusty); breakpointy Desktop `xlxcDBEOM`, Tablet `pMXHuYRoD`, Phone `R8PTYx1SJ`; Lenis `D7jieyo_r`. Struktura Klika: **main** `trElzeY57` (Paper, z 8, gap 0, bez paddingu) →
 - **Intro section** `U9LcI5qSU` (do 2026-12-20 „hero”) (`<header>`; od 2026-12-20 ustawiony jak intro About: 88vh / Phone 85vh, padding 0/40/81/40, T 24, P 16, treść wyśrodkowana) → wrapper `fszUDL4p9` (max 1600, padding-top 40, Phone padding-bottom 140) →
   „Go Back” `S4FEtybGJ` w ramce `Q96Lx9fY4` (absolute, top 108 / Phone 92, link `/projects`, preset Caption big + link preset **Back Link** `d0WMtOXWj`) i title block `aD6GMs4vo` (gap 12 / P 8):
   lokalizacja `ivBVvWS9o` „Location (eyebrow)” (od 2026-12-20 pole Location `awK3BngDg`, wcześniej Materials; **nad** tytułem, preset Heading 2 `XuT79LtD0` jak „ABOUT”, Text Black, widoczny gdy ustawiony) → tytuł `cytPwhT64` (H1, Title (EN) `GjhOOZsyf`; od 2026-12-20 preset **Body 3** `SMF_u1Uak` 48 px jak nagłówek About, Text Black, max 417, balance; wcześniej Project Title `OKDL7wDij`).
