@@ -5,11 +5,44 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-20 · ED Official: powrót do poprzedniego logo w pasku nawigacji - ✅
+- Prośba Piotra: przywrócić poprzednie logo „Ewa Dąbrowska” zamiast odręcznego napisu.
+- `/projects` i `/about`: Navi variant z powrotem = **Navi black** `X9aezXAzQ` (logo uproszczone SVG). Wariant „Navi black - logo odręczne” `WyPiokuKx` został w komponencie jako zapas, nic go nie używa - można go usunąć.
+- Sprawdzone na screenach z canvasu (Desktop `/projects`, Phone `/about`); Preview nie sprawdzony - przeglądarka na komputerze Piotra nie była podłączona.
+
+### 2026-12-20 · Strona projektu (ED Official): intro jak na About - ✅
+- Prośba Piotra (rozmowa głosowa): materiał (np. „REED”) nad tytułem, tym samym stylem co „ABOUT” na About (Heading 2), a mały i duży napis ustawione w tym samym miejscu co w intro About (88vh, te same marginesy, wyśrodkowane). „Go Back” zostaje u góry po lewej.
+- Tego samego dnia (prośba Piotra): nad tytułem **lokalizacja** z CMS zamiast materiału.
+- Przy różnej długości tytułu mały napis przesuwa się o kilkadziesiąt px (wyśrodkowanie). Tytuł ma czcionkę nagłówka About (Body 3, 48 px) - zgoda Piotra 2026-12-20.
+- Skróty krajów w CMS (Warsaw, PL) i lokalizacja w faktach zostają - „na razie nie zmieniaj i nie usuwaj” (Piotr, 2026-12-20).
+- Górny pasek nawigacji na stronie projektu jak na About (zmienne szablonu). Grafiki prac: ta sama grubość linii i kolor (token „Grafiki liniowe”) co na About i Projects - używać wektorów, nie komponentów „Grafika · …” skalowanych w górę.
+- Pierwsza sekcja na Projects, About i stronie projektu nazywa się jednakowo **„Intro section”** (bez myślnika, section małą literą) (prośba Piotra; wcześniej „Intro-section” i „hero”). Wysokość wszędzie ta sama: 88vh / Phone 85vh.
+- Audyt struktury strony projektu wg Klika (2026-12-20): main bez paddingu → 3 sekcje (Intro / Details / Gallery section) z paddingami → w każdej wrapper; jeden H1 (tytuł). Poprawki: nazwy sekcji, Intro section jako `<section>`. Kreska podłogi i rysunek są absolute poza wrapperem, jak na About.
+- Details section: podział kolumn 2/3 (opis) + 1/3 (zdjęcie), gap 24 - jak druga sekcja na About (prośba Piotra). Na telefonie bez zmian (kolumny jedna pod drugą).
+- W Intro section strony projektu kreska podłogi jak na About (prośba Piotra). Mały napis stoi ok. 28 px niżej niż na About/Projects, bo tytuł ma jedną linię (kompozycja wyśrodkowana).
+- Pierwszy tekst w sekcji opisu (Short text) wielkości leadu z About (Body 1, 36 px) - prośba Piotra.
+- Grafika (rysunek) pracy w intro, w tym samym miejscu co Ewa na About; na start Słoneczny Stwór. Na telefonie rysunek lekko przesunięty, by nie był ucięty.
+
+### 2026-12-19 · Strona projektu (ED Official) zbudowana; kafelki i wiersze /projects linkują do niej - ✅
+- Nowe presety: **Project Title** `OKDL7wDij`, **Project Label** `UUGsMB4w5`, link preset **Back Link** `d0WMtOXWj`. Szczegóły i ID: `framer-map.md`.
+- CMS: w Official są wszystkie zdjęcia z robocze (okładki, portret, galerie - sprawdzone 2026-12-19). Short text Słonecznego Stwora to tekst Płanetnika (błąd treści, do poprawy).
+
+### 2026-12-19 · Struktura z kursu Klika obowiązuje na wszystkich stronach i jest sprawdzana przy każdej zmianie - ✅
+- Prośba Piotra (rozmowa głosowa): zapisać zasadę w instrukcjach projektu i pilnować jej na wszystkich stronach.
+- Pierwszy audyt ED Official (bez zmian): `zasady-klika-struktura.md` → „Audyt ED Official”. Poprawki czekają na zgodę.
+
+### 2026-12-19 · Strony w ED Official budujemy wg struktury z kursu Klika (koncept wrappera) - ✅
+- Prośba Piotra: strona projektu (CMS) i kolejne strony mają mieć strukturę warstw z kursu.
+- main bez paddingu (tylko ramka, gap 0) → section (pełna szerokość, paddingi 40/24/16, tła) → wrapper (max width, treść).
+- Szczegóły i schemat: `zasady-klika-struktura.md`, `img/klika-schemat-wrapper.jpg`.
+
+
 ### 2026-12-19 · ED Official, strona projektu (CMS): zdjęcie po prawej, opis po lewej - ✅
 - Ustalenie Piotra (rozmowa głosowa) przy planowaniu strony pojedynczego projektu w ED Official (wzór: `/prace/:slug` w ED robocze, gdzie zdjęcie jest po lewej).
 - W sekcji „zdjęcie + informacje” pionowe (przyklejone przy przewijaniu) zdjęcie ma być w **prawej** kolumnie, a opis i fakty (rok, miejsce, materiał) w **lewej**.
 - Wzór z robocze: tytuł i materiał w nagłówku wyśrodkowane (preset „Project Title”, Instrument Serif 56 / 46 / 32 px; materiał „tytuły stron małe”, Instrument Sans 18 px). Budowa jeszcze nie ruszyła (czeka na zgodę Piotra).
 - Pod sekcją z dwiema kolumnami ma być **galeria** - jej rodzaj jeszcze nieustalony (otwarte pytanie w backlog.md).
+- W galerii ma zostać **duży napis (cytat) między zdjęciami**, jak w ED robocze (pole CMS Short text pod pierwszym szerokim zdjęciem) - jako przerwa w rytmie zdjęć.
 
 ### 2026-12-19 · Machanie ręką Ewy (About): nazwy części ręki i 4 warianty - 🟡 propozycja
 - Nazwy do rozmowy o ruchu (propozycja dla Piotra): **1 dłoń**, **2 przedramię** (dłoń-łokieć), **3 ramię** (łokieć-bark);
@@ -65,7 +98,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Prośba Piotra: do 31 grudnia 2026 strona skończona albo przynajmniej w formie, która pozwala ją opublikować i wysłać na zaliczenie kursu KLIKA.
 - Po 31.12 możliwe dalsze zmiany. Przy planowaniu prac najpierw to, co blokuje publikację i zaliczenie (backlog P0 i [KLIKA]).
 
-### 2026-12-19 · ED Official: próba odręcznego logo w pasku nawigacji (wariant „Navi black - logo odręczne”) - 🟡 próba
+### 2026-12-19 · ED Official: próba odręcznego logo w pasku nawigacji (wariant „Navi black - logo odręczne”) - ❌ cofnięte 2026-12-20
 - Prośba Piotra: zobaczyć na stronie odręczny napis „ewa dąbrowska” (plik `content/logo/ewa-dabrowska-napis-odreczny.svg`, viewBox 1882 × 265) zamiast obecnego logo, z łatwym powrotem.
 - Komponent navi-top `kXt1_NbzS`: nowy wariant **Navi black - logo odręczne** `WyPiokuKx` (kopia Navi black). Różni się tylko logo: maska ramki `logo` = asset `7PR9t3Bj8n6P2A0iHK5Ixwgj9Y.svg`, ramka 168 × 23,66 px (proporcja 7,1, wyśrodkowana w pionie), `Nav-logo` 168 px. Kolor jak w Navi black (token Text Black). Warianty Navi white i Navi black bez zmian.
 - Rozmiar: 168 px szerokości (obecne logo 151) - napis ma podobną wysokość liter; 180 px na telefonie prawie dotykało linku „Projects”.

@@ -61,6 +61,24 @@
 - Prawdziwy e-mail, linki Instagram / Facebook.
 - Dane Słonecznego Stwora, Kłosa, Wszechkarmicielki; akceptacja tytułów EN i opisów prac.
 
+## ED Official: strona projektu `/projects/:slug` (2026-12-19/20)
+- [x] Budowa wg struktury Klika: nagłówek, zdjęcie + opis, galeria z dużym napisem
+- [x] Kafelki i wiersze na /projects linkują do strony projektu
+- [x] Intro jak na About: materiał nad tytułem (styl „ABOUT”), to samo ustawienie (2026-12-20)
+- [x] Tytuł czcionką nagłówka About (Body 3, 48 px) (2026-12-20)
+- [ ] Rodzaj galerii - nieustalony (na razie: szerokie zdjęcie → napis → pary)
+- [ ] Zmienna szablonu „Back to top link” i metadata title dla strony projektu
+- [ ] Treść: Short text Słonecznego Stwora to tekst Płanetnika; puste Description w Official
+- [ ] Ewentualnie: link do poprzedniej / następnej pracy
+- [x] Nad tytułem lokalizacja (Location) zamiast materiału (2026-12-20, prośba Piotra)
+- [x] Skróty krajów i lokalizacja w faktach zostają na razie (Piotr, 2026-12-20)
+- [ ] **Cel (Piotr, 2026-12-20):** przy większości projektów grafika (rysunek) danej pracy, np. rysunek Słonecznego Stwora. Miejsce: intro, jak Ewa na About. [x] Słoneczny Stwór (2026-12-20). [ ] Kolejne prace - potrzebne rysunki.
+
+## ED Official: poprawki struktury warstw wg Klika (2026-12-19)
+- [ ] **NA KONIEC (decyzja Piotra 19.12: teraz nic nie poprawiać):** sprawdzić tagi i strukturę na wszystkich stronach
+  (też na nowej stronie projektu) i poprawić wg listy w `zasady-klika-struktura.md` → „Audyt ED Official”:
+  tagi main/section/footer, jeden H1 na Home i Projects, kolejność nagłówków na About, max width na wrapperach, nazwy warstw.
+
 ## ED Official, Locations: dymki przy pinezkach (2026-12-19)
 - [x] Dymek z nazwą miejsca + ikona external link przy każdej pinezce (map frame `R9mXNEqJ8`).
 - [ ] Link Google Maps dla „Warsaw, Poland” (Słoneczny Stwór) - wtedy dodać ikonę i link w dymku `p7x6Db1yG` i w kafelku.
@@ -121,6 +139,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 - [ ] ED robocze `/prace`: przechył 3D z 9 strefami zrobiony 2026-12-17 (decisions.md) - Piotr sprawdza w Preview; jeśli OK, przenieść do ED Official.
 - [ ] **PRIORYTET NR 1 (Piotr, 2026-12-19):** strona pojedynczego projektu `/prace/:slug` (lub `/projects/:slug`) w Official i linki z kafelków / wierszy listy.
   - Układ (2026-12-19): zdjęcie pionowe po prawej, opis i fakty po lewej (decisions.md). ❓ **Otwarte:** jaka galeria pod sekcją z dwiema kolumnami - Piotr jeszcze nie wie. Przykłady i propozycja (2026-12-20): `docs/galeria-inspiracje.md`.
+    Pewne: w galerii duży cytat (Short text) między zdjęciami, jak w ED robocze.
   Start po zamknięciu bieżących wątków. Do strony prowadzi klik w kafelek / nazwę projektu.
 - [ ] **Filmy i animacje poklatkowe (Piotr, 2026-12-19):**
   - Filmy (YouTube lub pliki od Ewy) osadzić na wybranych stronach projektów (zamiast strony Film). YouTube = cookies → wiąże się z pytaniem o Privacy Policy.
