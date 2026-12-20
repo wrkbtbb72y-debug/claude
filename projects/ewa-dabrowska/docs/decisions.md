@@ -17,6 +17,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Skróty krajów w CMS (Warsaw, PL) i lokalizacja w faktach zostają - „na razie nie zmieniaj i nie usuwaj” (Piotr, 2026-12-20).
 - Górny pasek nawigacji na stronie projektu jak na About (zmienne szablonu). Grafiki prac: ta sama grubość linii i kolor (token „Grafiki liniowe”) co na About i Projects - używać wektorów, nie komponentów „Grafika · …” skalowanych w górę.
 - Pierwsza sekcja na Projects, About i stronie projektu nazywa się jednakowo **„Intro section”** (bez myślnika, section małą literą) (prośba Piotra; wcześniej „Intro-section” i „hero”). Wysokość wszędzie ta sama: 88vh / Phone 85vh.
+- W Intro section strony projektu kreska podłogi jak na About (prośba Piotra). Mały napis stoi ok. 28 px niżej niż na About/Projects, bo tytuł ma jedną linię (kompozycja wyśrodkowana).
 - Pierwszy tekst w sekcji opisu (Short text) wielkości leadu z About (Body 1, 36 px) - prośba Piotra.
 - Grafika (rysunek) pracy w intro, w tym samym miejscu co Ewa na About; na start Słoneczny Stwór. Na telefonie rysunek lekko przesunięty, by nie był ucięty.
 
