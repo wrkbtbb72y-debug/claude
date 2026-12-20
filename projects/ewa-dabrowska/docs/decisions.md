@@ -18,6 +18,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Górny pasek nawigacji na stronie projektu jak na About (zmienne szablonu). Grafiki prac: ta sama grubość linii i kolor (token „Grafiki liniowe”) co na About i Projects - używać wektorów, nie komponentów „Grafika · …” skalowanych w górę.
 - Pierwsza sekcja na Projects, About i stronie projektu nazywa się jednakowo **„Intro section”** (bez myślnika, section małą literą) (prośba Piotra; wcześniej „Intro-section” i „hero”). Wysokość wszędzie ta sama: 88vh / Phone 85vh.
 - Audyt struktury strony projektu wg Klika (2026-12-20): main bez paddingu → 3 sekcje (Intro / Details / Gallery section) z paddingami → w każdej wrapper; jeden H1 (tytuł). Poprawki: nazwy sekcji, Intro section jako `<section>`. Kreska podłogi i rysunek są absolute poza wrapperem, jak na About.
+- Details section: podział kolumn 2/3 (opis) + 1/3 (zdjęcie), gap 24 - jak druga sekcja na About (prośba Piotra). Na telefonie bez zmian (kolumny jedna pod drugą).
 - W Intro section strony projektu kreska podłogi jak na About (prośba Piotra). Mały napis stoi ok. 28 px niżej niż na About/Projects, bo tytuł ma jedną linię (kompozycja wyśrodkowana).
 - Pierwszy tekst w sekcji opisu (Short text) wielkości leadu z About (Body 1, 36 px) - prośba Piotra.
 - Grafika (rysunek) pracy w intro, w tym samym miejscu co Ewa na About; na start Słoneczny Stwór. Na telefonie rysunek lekko przesunięty, by nie był ucięty.
