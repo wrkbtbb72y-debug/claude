@@ -7,6 +7,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ### 2026-12-20 · Strona projektu (ED Official): intro jak na About - ✅
 - Prośba Piotra (rozmowa głosowa): materiał (np. „REED”) nad tytułem, tym samym stylem co „ABOUT” na About (Heading 2), a mały i duży napis ustawione w tym samym miejscu co w intro About (88vh, te same marginesy, wyśrodkowane). „Go Back” zostaje u góry po lewej.
+- Tego samego dnia (prośba Piotra): nad tytułem **lokalizacja** z CMS zamiast materiału.
 - Przy różnej długości tytułu mały napis przesuwa się o kilkadziesiąt px (wyśrodkowanie). Otwarte pytanie: czy tytuł ma mieć czcionkę nagłówka About (Body 3, 48 px) zamiast Project Title 56 px.
 
 ### 2026-12-19 · Strona projektu (ED Official) zbudowana; kafelki i wiersze /projects linkują do niej - ✅

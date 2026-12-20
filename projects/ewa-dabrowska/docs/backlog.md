@@ -70,6 +70,9 @@
 - [ ] Zmienna szablonu „Back to top link” i metadata title dla strony projektu
 - [ ] Treść: Short text Słonecznego Stwora to tekst Płanetnika; puste Description w Official
 - [ ] Ewentualnie: link do poprzedniej / następnej pracy
+- [x] Nad tytułem lokalizacja (Location) zamiast materiału (2026-12-20, prośba Piotra)
+- [ ] Pytanie do Piotra: w CMS pełne nazwy krajów zamiast skrótów (Warsaw, Poland zamiast Warsaw, PL)? Usunąć lokalizację z faktów (jest dwa razy)?
+- [ ] **Cel (Piotr, 2026-12-20):** przy większości projektów grafika (rysunek) danej pracy, np. rysunek Słonecznego Stwora. Miejsce na stronie jeszcze nieustalone - nic nie budować przed ustaleniem.
 
 ## ED Official: poprawki struktury warstw wg Klika (2026-12-19)
 - [ ] **NA KONIEC (decyzja Piotra 19.12: teraz nic nie poprawiać):** sprawdzić tagi i strukturę na wszystkich stronach
