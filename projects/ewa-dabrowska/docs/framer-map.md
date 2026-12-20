@@ -46,9 +46,19 @@ Home = `/`, Projects = `/projects#projects-intro` (Intro-section `S26bLNKJM`). *
   (filtr Show on Works = On i Works column = 1/2/3/4), w każdej instancja work-image-reveal. Phone: siatka 2 kolumny, bez paralaksy, kolumny width 100%. **Od 2026-12-15 na Phone:** kolumny 3-4 ukryte, kolumna 1 pokazuje prace z kolumn 1+3, kolumna 2 z 2+4 (filtr + sortowanie po Works column: kol. 1 malejąco, kol. 2 rosnąco) - szczegóły w decisions.md.
   **Tablet (2026-12-12): 3 kolumny** - kolumna 4 `M_65dwicC` ukryta, repliki kolumn 1-3 (`eVsIWaTfQ<id>`) filtrują po polu **Works column (tablet)** `qpj73toNT`.
 - **works-list** `uUEzf1run` (widok List, `<ul>`): wiersz `r4inptKm3` z kurtyną hover, tytułem (Works List Title), miejscem · rokiem, kategorią i zdjęciami. Od 2026-12-15 na D/T/P tylko okładka `OU2Gwmczb` w proporcji 3:2 (D/T 198 × 132, P 138 × 92; padding wiersza góra/dół 16), kafelki galerii `lcKPX0T4x` / `WJRS6rDUQ` ukryte. Phone: tekst w kolumnie po lewej (padding wiersza 16 150 16 0, minHeight 124), zdjęcie `rARqY8Wli` absolutnie po prawej (top 16, right 0). Kategoria (`side` `cq4sXRKa4`), kropka `fLwEHBEw7` i rok `hUJD5oSux` ukryte (pod tytułem samo miejsce), 
-- **Bez linków do stron prac** (w Official nie ma jeszcze `/prace/:slug`), więc bez kursora „pointer”.
+- **Linki do stron prac (2026-12-19):** ramki `work` w 4 kolumnach (`bHAhv447D`, `QC3V2BGfJ`, `cb39nHQ29`, `aWIOUmtlR`) i wiersz `r4inptKm3` linkują do `/projects/:FFbJUpHDa` (collectionItem = Slug `LvhSEknoj` z danej listy). Repliki Tablet/Phone dziedziczą.
 
 - **Kafelki Locations (2026-12-13)** - luzem na canvasie strony, poza breakpointami (jeszcze nie na stronie): 4 instancje komponentu **Locations tile** `U5tFslXt5`: Herd `HzIxPxGhj` (wariant No border), Słoneczny Stwór `ujoc3CVyY`, Kłos `aQ0xjeyzh`, Pełzacze `qh3HM8b4D`.
+
+### ED Official: strona projektu (CMS) `/projects/:FFbJUpHDa` `oVFwZQrX5` (2026-12-19)
+
+Szablon Navi-Footer; breakpointy Desktop `xlxcDBEOM`, Tablet `pMXHuYRoD`, Phone `R8PTYx1SJ`; Lenis `D7jieyo_r`. Struktura Klika: **main** `trElzeY57` (Paper, z 8, gap 0, bez paddingu) →
+- **hero** `U9LcI5qSU` (`<header>`; od 2026-12-20 ustawiony jak intro About: 88vh / Phone 85vh, padding 0/40/81/40, T 24, P 16, treść wyśrodkowana) → wrapper `fszUDL4p9` (max 1600, padding-top 40, Phone padding-bottom 140) →
+  „Go Back” `S4FEtybGJ` w ramce `Q96Lx9fY4` (absolute, top 108 / Phone 92, link `/projects`, preset Caption big + link preset **Back Link** `d0WMtOXWj`) i title block `aD6GMs4vo` (gap 12 / P 8):
+  materiał `ivBVvWS9o` (Materials `kKODlYd_c`, **nad** tytułem, preset Heading 2 `XuT79LtD0` jak „ABOUT”, Text Black, widoczny gdy ustawiony) → tytuł `cytPwhT64` (H1, Title (EN) `GjhOOZsyf`, preset **Project Title** `OKDL7wDij` 56/46/32).
+- **details** `DeadeFaKh` → wrapper `fHbIvaXmA` (poziomo, na Phone pion i zdjęcie na górze): lewa kolumna `pm9ps1diP` (sticky `aNM2B7nm5`: Description `UqSrBgo9h`, zastępczo Short text `wVjEKuoYh`, fakty `AdNowhqb2` z etykietami **Project Label** `UUGsMB4w5`, linki `NMxwfHWXv`, Credits `hgfvsKQHi`) i prawa `Jr4tuVqWH` (sticky `tv2Au6LvW`: Portrait image `uqE_yOOWk`, zastępczo Cover `PeUVNdUlo`).
+- **gallery** `DCgNK3Uzp` (widoczna, gdy Gallery ma zdjęcia) → wrapper `Wg9mUrFkz`: szerokie zdjęcie `Kat5EjQBL` (pierwsze z galerii) → duży napis `KboyxFzNI` (Short text, Body 1, po prawej) → pary `VtmPBIJGI` (reszta zdjęć, 2 kolumny / Phone 1).
+- Do zrobienia: zmienna szablonu Back to top link dla tej strony, metadata title.
 
 Komponenty (Official, 2026-12-12): **work-image-reveal** `mgqTauKA6` (Rest `KiyCdCMQm`, hover `QId4wbNB4`, **Static (bez hover)** `lGKF24aRz` - od 2026-12-15 używany na Phone, od 2026-12-17 na wszystkich breakpointach), **bar-line (switch)** `njZpInVQw`
 (Visible `bMvGiCha0`, Hidden `Gw1NccVAS`), **work-row curtain** `y1tAX1jJE` (Rest `LUF6s6v8j`, Active `lILmpthBx`).
