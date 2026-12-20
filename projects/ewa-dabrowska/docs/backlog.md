@@ -65,14 +65,14 @@
 - [x] Budowa wg struktury Klika: nagłówek, zdjęcie + opis, galeria z dużym napisem
 - [x] Kafelki i wiersze na /projects linkują do strony projektu
 - [x] Intro jak na About: materiał nad tytułem (styl „ABOUT”), to samo ustawienie (2026-12-20)
-- [ ] Pytanie do Piotra: tytuł czcionką nagłówka About (48 px) zamiast 56 px?
+- [x] Tytuł czcionką nagłówka About (Body 3, 48 px) (2026-12-20)
 - [ ] Rodzaj galerii - nieustalony (na razie: szerokie zdjęcie → napis → pary)
 - [ ] Zmienna szablonu „Back to top link” i metadata title dla strony projektu
 - [ ] Treść: Short text Słonecznego Stwora to tekst Płanetnika; puste Description w Official
 - [ ] Ewentualnie: link do poprzedniej / następnej pracy
 - [x] Nad tytułem lokalizacja (Location) zamiast materiału (2026-12-20, prośba Piotra)
-- [ ] Pytanie do Piotra: w CMS pełne nazwy krajów zamiast skrótów (Warsaw, Poland zamiast Warsaw, PL)? Usunąć lokalizację z faktów (jest dwa razy)?
-- [ ] **Cel (Piotr, 2026-12-20):** przy większości projektów grafika (rysunek) danej pracy, np. rysunek Słonecznego Stwora. Miejsce na stronie jeszcze nieustalone - nic nie budować przed ustaleniem.
+- [x] Skróty krajów i lokalizacja w faktach zostają na razie (Piotr, 2026-12-20)
+- [ ] **Cel (Piotr, 2026-12-20):** przy większości projektów grafika (rysunek) danej pracy, np. rysunek Słonecznego Stwora. Miejsce: intro, jak Ewa na About. [x] Słoneczny Stwór (2026-12-20). [ ] Kolejne prace - potrzebne rysunki.
 
 ## ED Official: poprawki struktury warstw wg Klika (2026-12-19)
 - [ ] **NA KONIEC (decyzja Piotra 19.12: teraz nic nie poprawiać):** sprawdzić tagi i strukturę na wszystkich stronach
