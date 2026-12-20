@@ -61,6 +61,16 @@
 - Prawdziwy e-mail, linki Instagram / Facebook.
 - Dane Słonecznego Stwora, Kłosa, Wszechkarmicielki; akceptacja tytułów EN i opisów prac.
 
+## ED Official: strona projektu `/projects/:slug` (2026-12-19/20)
+- [x] Budowa wg struktury Klika: nagłówek, zdjęcie + opis, galeria z dużym napisem
+- [x] Kafelki i wiersze na /projects linkują do strony projektu
+- [x] Intro jak na About: materiał nad tytułem (styl „ABOUT”), to samo ustawienie (2026-12-20)
+- [ ] Pytanie do Piotra: tytuł czcionką nagłówka About (48 px) zamiast 56 px?
+- [ ] Rodzaj galerii - nieustalony (na razie: szerokie zdjęcie → napis → pary)
+- [ ] Zmienna szablonu „Back to top link” i metadata title dla strony projektu
+- [ ] Treść: Short text Słonecznego Stwora to tekst Płanetnika; puste Description w Official
+- [ ] Ewentualnie: link do poprzedniej / następnej pracy
+
 ## ED Official: poprawki struktury warstw wg Klika (2026-12-19)
 - [ ] **NA KONIEC (decyzja Piotra 19.12: teraz nic nie poprawiać):** sprawdzić tagi i strukturę na wszystkich stronach
   (też na nowej stronie projektu) i poprawić wg listy w `zasady-klika-struktura.md` → „Audyt ED Official”:
