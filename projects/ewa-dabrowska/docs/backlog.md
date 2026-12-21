@@ -132,6 +132,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 ## ED Official: pasek nawigacji zawsze widoczny (2026-12-21)
 
 - [ ] Sprawdzić w Preview (D / T / P): pasek nie chowa się przy scrollu w dół, kolor zmienia się od sekcji, na stopce ciemny.
+- [ ] (2026-12-21) Preview: link Contact w pasku przewija do stopki na Home, /work, /about i stronie projektu.
 - [ ] (2026-12-21) Pasek z tłem sekcji: Piotr dodaje ręcznie w top-bar → Effects sekcję „Navi szary od sekcji” → „Navi grey (Locations)”; potem Preview na Home (Night → Paper → Night → stopka), /work (Paper → szary), /about i stronie projektu.
 
 ## ED Official: pasek nawigacji przy stopce (2026-12-15)
