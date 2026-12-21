@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`, widok List: numer | tytuł z lokalizacją | rok | strzałka - ✅ (Preview do sprawdzenia przez Piotra)
+- Prośba Piotra: „kolumnę z lokalizacją daj w tej samej kolumnie co tytuł pracy, pod tytułem. Zamiast kolumny z lokalizacją daj kolumnę z rokiem. Zamiast pierwszej kolumny z rokiem daj kolumnę z numeracją od 01 do tyle, ile jest prac”.
+- Desktop / Tablet: 01, 02… (numer pozycji na liście, liczony automatycznie - po zmianie kolejności w CMS numery same się przesuną) | tytuł, pod nim lokalizacja ze skrótem państwa | rok | strzałka.
+- Phone: tytuł, pod nim lokalizacja (teraz też ze skrótem państwa), rok po prawej; bez numeru i strzałki.
+
 ### 2026-12-21 · ED Official `/work`, widok List: rok na początku, strzałka na końcu - ✅ (Preview do sprawdzenia przez Piotra)
 - Prośba Piotra (zrzut cienkich długich strzałek →): „kolumnę z latami daj jako pierwszą od lewej, a ostatnią od prawej daj kolumnę ze strzałkami”.
 - Desktop / Tablet: rok | tytuł | lokalizacja | strzałka. Strzałka to cienka długa „→” (SVG 44 × 12, potem na prośbę Piotra „ogonek trochę krótszy” 32 × 12, kreska 1 px w kolorze Text Black #1B1B1B), dekoracyjna (ariaHidden), cały wiersz dalej jest linkiem.
