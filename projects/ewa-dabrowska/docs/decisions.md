@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`, widok List: kolumna lokalizacji zamiast kategorii - ✅ (Preview do sprawdzenia przez Piotra)
+- Prośba Piotra (zrzut kolumny kategorii): „zamiast tej kolumny daj kolumnę lokalizacji”.
+- Desktop / Tablet: w środkowej kolumnie lokalizacja (`Vrx8uPONV`) zamiast kategorii; pod tytułem już nic (lokalizacja nie powtarza się), więc wiersze są niższe. Układ: tytuł | lokalizacja | rok.
+- Phone: bez zmian w wyglądzie - lokalizacja pod tytułem, rok po prawej (środkowej kolumny na telefonie nie ma).
+- Kategoria tylko ukryta (można przywrócić). Cofnięcie: historia wersji Framera.
+
 ### 2026-12-21 · ED Official `/work`, widok List: bez zdjęć, w ich miejscu rok - ✅ (Preview do sprawdzenia przez Piotra)
 - Prośba Piotra: „na liście w widoku list ukryj zdjęcia i w ich miejsce daj rok”.
 - Zdjęcia (`rARqY8Wli`) ukryte na Desktop / Tablet / Phone. Po prawej nowy tekst z rokiem `Joc0JAvEg` (stała szerokość 64 px, wyrównany do prawej), więc kategorie w środku stoją w jednej kolumnie także wtedy, gdy praca nie ma roku.
