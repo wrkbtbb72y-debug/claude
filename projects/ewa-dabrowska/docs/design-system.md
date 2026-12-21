@@ -67,6 +67,7 @@ Stan 12.12: Intro Statement nieużywany; font bez presetu (Instrument Sans, dawn
 work-image-reveal Title (Intro Subtext label od 12.12 na presecie Button). Przy zmianie presetów popraw na tablicy i opisy, i próbki (nie zmieniają się same).
 
 **Caption big Underline** `fl31KKH4U` (ED Official, 2026-12-15): kopia Caption big (Instrument Sans 15 / 15 / 14 px, 140 %, -0,02 em, Text Black) + podkreślenie offset 3 px, grubość 0,05 em. Użycie: adres (link do mapy) w Locations tile. Na tablicy Fonty jeszcze bez wiersza.
+**Links** `DqNWHRW9F` (ED Official, 2026-12-21, prośba Piotra): Instrument Sans 400, 15 px Desktop / 14 px Tablet i Phone, 140 %, -0,02 em, Text Black, podkreślenie offset 3 px, grubość 0,05 em. Folder Text Styles › Body. Użycie: linki tekstowe, na razie dymki przy pineskach w Locations (map frame).
 
 ## Kolory
 
