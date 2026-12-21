@@ -16,7 +16,7 @@ Kopia Home (2026-12-06) w osobnym projekcie **Heavy Professionals** (`1pgu05VffC
 
 ### ED Official: strona Projects `/projects` `Fpug2BJ7t` (2026-12-12)
 
-**2026-12-21: nazwy warstw „Projects” → „Work”** (strona w panelu Pages: „Work”, sekcja `Ka5q2LxFK`: „work list”, strona CMS `oVFwZQrX5`: „Work detail”, presety „Work Title” / „Work Label”, folder „Work”). Mały nagłówek intro `pgBCekDg0` = „Selected Works”. Adres `/projects` bez zmian (decisions.md 2026-12-21).
+**2026-12-21: nazwy warstw „Projects” → „Work”** (strona w panelu Pages: „Work”, sekcja `Ka5q2LxFK`: „work list”, strona CMS `oVFwZQrX5`: „Work detail”, presety „Work Title” / „Work Label”, folder „Work”). Mały nagłówek intro `pgBCekDg0` = „Selected Works”. Od 2026-12-21 adres **`/work`** (strona pracy `/work/:FFbJUpHDa`), kotwica intro `work-intro` (było `projects-intro`), na Home `work-bar-hide` (było `projects-bar-hide`); w starszych wpisach niżej stare nazwy (decisions.md 2026-12-21).
 
 Breakpointy Desktop `ZjEaaStc1`, Tablet `eVsIWaTfQ`, Phone `oDR5W1m24`; szablon Navi-Footer `eXZyJj6ik`. Zmienna strony **View** `yCNS6gv4T`
 (string, `gallery` / `list`, query param `view`).

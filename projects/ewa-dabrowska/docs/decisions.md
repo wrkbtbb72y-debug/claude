@@ -10,7 +10,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Mały nagłówek w intro `/projects`** (`pgBCekDg0`, Heading 2, D/T/P): „Projects” → **„Selected Works”** (zgoda Piotra 21.12).
   **Wersja polska:** w tym miejscu musi się pojawić **„Wybrane prace”** (słowo „praca”) - ustalenie Piotra 21.12.
 - Nazwy warstw zmienione od razu (porządek): Home `dQYZirZP5` „Work”, `NIDGqjSho` „Work text”, `TKyIamanV` „Button Work”; strona `/projects` „Work”, sekcja `Ka5q2LxFK` „work list”; strona CMS `/projects/:slug` „Work detail”; navi-top `R8FL3377K` „nav-link Work”, `vhC2TL65T` „Work”; presety „Work Title” `OKDL7wDij`, „Work Label” `UUGsMB4w5`; folder komponentów „Work” `NXOT5LX6e`.
-- Pozostałe widoczne teksty, adresy URL (`/projects`) i kotwice (`projects-intro`, `projects-bar-hide`) - tylko propozycje, czekają na zgodę (backlog).
+- Tego samego dnia (zgoda Piotra „Tak”): menu navi-top „Projects” → **„Work”**; pasek na Home „Explore projects” → **„Explore Works”**; ukryty napis `AU0dkQtXN` obok strony → „Selected Works”. „project” w opisach dwóch prac w CMS (Magic Forest, OPWA - nazwy cudzych projektów) zostaje.
+- **Adresy:** `/projects` → **`/work`**, strona pracy `/projects/:slug` → **`/work/:slug`** (Framer sam poprawił wszystkie linki: Hero, menu, Go Back, kafelki i wiersze). Kotwice: `projects-intro` → **`work-intro`**, `projects-bar-hide` → **`work-bar-hide`** (Home; efekty scrolla wskazują węzeł, nie nazwę - bez wpływu). Back to top na `/work` = `/work#work-intro`.
+- Sprawdzone na screenach canvasu; Preview nie sprawdzony (przeglądarka w aplikacji Claude niedostępna w tym wątku). Strona nieopublikowana, więc przekierowanie ze starego adresu niepotrzebne.
 
 ### 2026-12-20 · ED Official: powrót do poprzedniego logo w pasku nawigacji - ✅
 - Prośba Piotra: przywrócić poprzednie logo „Ewa Dąbrowska” zamiast odręcznego napisu.
