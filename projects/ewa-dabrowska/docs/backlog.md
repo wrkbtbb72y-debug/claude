@@ -438,3 +438,4 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   Doprecyzowane 2026-12-19 (Piotr): przejrzeć ręcznie ustawione teksty (głównie na `/about` w ED Official) - które da się podpiąć
   pod istniejące style tekstowe, a dla których naprawdę trzeba dodać nowe style.
   2026-12-21: ✅ Piotr wybrał wersję bez wielkich liter, 8 stylów wdrożone w ED Official (`docs/typografia.md`). Zostało: obejrzeć w podglądzie.
+  2026-12-21: 🟡 nazwa pracy pod zdjęciem: bezszeryf (jak teraz) czy szeryf 24 px - decyzja Piotra (`docs/typografia.md`).

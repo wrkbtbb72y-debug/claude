@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official: menu zostaje w Sans Medium - ✅ (bez zmian)
+- Piotrowi menu wydało się za grube. Po liście miejsc z tym samym stylem (nazwy prac, numery, Grid / List) zdecydował: „Zostawiamy”.
+
+### 2026-12-21 · Szeryf czy bezszeryf: nazwa pracy pod zdjęciem - 🟡
+- Analiza 11 stron i zasada: `typografia.md`. Rekomendacja: bez zmian (mała nazwa sans, duża szeryf). Czeka na wybór Piotra.
+
 ### 2026-12-21 · ED Official: 8 stylów tekstu, nigdzie wielkich liter - ✅ (wdrożone, bez publikacji)
 - Piotr czuł, że traci kontrolę nad fontami, i pytał, czy gdziekolwiek mają być wielkie litery. Z dwóch wersji (A nigdzie, B tylko w etykiecie nad nagłówkiem) wybrał **A**.
 - Te same dwa kroje, 8 stylów zamiast 22, wszystkie teksty podpięte. Lista i ID: `design-system.md`; mapowanie, tagi i drobne zmiany tekstów: `typografia.md`.

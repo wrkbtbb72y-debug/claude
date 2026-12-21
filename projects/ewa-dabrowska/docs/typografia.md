@@ -77,3 +77,28 @@ Dwa kroje: Instrument Serif 400, Instrument Sans 400/500. To zostaje. Presetów:
 - Bez wersalików w etykietach: jupiterartland.org, kemperart.org, calder.org, openhouse-magazine.com
 - Wersaliki w małej etykiecie: anuchome.com (te same dwa fonty co u nas), ignant.com, themodernhouse.com, heathceramics.com, theinvisiblecollection.com
 - Wersaliki w szeryfie (nie polecam): caiyawen.art, kinfolk.com
+
+## Szeryf czy bezszeryf: analiza 11 stron (21.12)
+
+Strona dla Piotra: https://claude.ai/artifact/KiKmdDT69LveDgaS4Q6jAM (pliki: `/mnt/project-files/ewa-dabrowska/szeryf-czy-sans/`).
+Podstawa: strona główna i jedna podstrona każdego serwisu; w tabeli krój, który przeważa.
+
+**Zasada:** o kroju decyduje rola, potem rozmiar. Szeryf opowiada (tytuł, hasło, cytat, nazwa pracy), bezszeryf informuje (menu, przycisk, data, miejsce, materiał, numer, etykieta).
+
+| Strona | Duży nagłówek | Nazwa pod zdjęciem | Dłuższy tekst | Daty, etykiety | Menu, przyciski |
+|---|---|---|---|---|---|
+| Kemper | szeryf | szeryf (kursywa) | sans | sans | **szeryf** |
+| Jupiter Artland | szeryf | sans | sans | sans | sans |
+| Calder | **sans** | sans | szeryf | sans | sans |
+| Openhouse | szeryf | sans | szeryf | sans | sans |
+| Anuc Home | szeryf | szeryf | nie widać | sans | sans |
+| IGNANT | szeryf | szeryf | szeryf | sans | sans |
+| The Modern House | szeryf | szeryf | szeryf | sans | sans |
+| Heath Ceramics | szeryf | sans | sans | sans | sans |
+| Invisible Collection | szeryf | szeryf | sans | sans | sans |
+| CaiYawen | szeryf | szeryf | sans | sans | sans |
+| Kinfolk | szeryf | sans | szeryf | sans | sans |
+
+- Strona Ewy zgadza się z większością. Instrument Serif to font nagłówkowy, u nas od ok. 22 px w górę.
+- 🟡 Czeka na Piotra: nazwa pracy pod zdjęciem i na liście. A (rekomendacja): zostaje Sans Medium, szeryf dopiero na stronie pracy, jak Openhouse i Jupiter. B: szeryf 24 px, jak Kemper.
+- Menu zostaje w Sans Medium (Piotr, 21.12: „Zostawiamy”).
