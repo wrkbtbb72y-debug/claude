@@ -211,6 +211,20 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   (kolekcja `ieFZEvO29`; 4 / 3 / 2 / 1 kolumny, odstęp 16); „Pagination section”. Zmienna strony „Stan
   Wyszukiwania” (`RzifO176z`): 0 = przed wyszukaniem (start), 1 = po wyszukaniu (blok „Wynik wyszukiwania”
   `gX5UFBu0f` i tytuł „Pozostałe”).
+- **Obiekty** (`KvesRcQtm`, `/obiekty`, 2026-12-21) - zbudowana z makiet Figmy „Lista obiektów” Cards (ramka `11969:52877`: DL `8670:4812`,
+  DS `9044:8436`, T `9044:10606`, M `9044:12750`; widok przed wyszukaniem) jako kopia /kolekcje, z ustaleniami Framera (paddingi 72/60/32/16,
+  hero 380, H1 „Nagłówek stron”). Breakpointy: **Desktop Large** `EmLPHDfxc` (primary), **Desktop Small** `mMNvTCCbn`, **Tablet** `QSKqbZEXI`,
+  **Mobile** `P9MPa2HeN`. Hero: okruszki „KRONIK@ / Zasoby / Obiekty”, „Przeglądaj obiekty”, wyszukiwarka „Wyszukaj z ponad 19 milionów zbiorów”
+  (bez pola sortowania z /kolekcje). Przełącznik `EMZG5f92N`: aktywne „Obiekty” `vYBne7EZI`, „Kolekcje” `Y1iY0emox` → `/kolekcje` (na /kolekcje
+  zakładka „Obiekty” `ocd7iSu0F` → `/obiekty`). Baner „Zarejestruj konto” ukryty (brak w makiecie). „tytuł sekcji” `MqysXmxml` „Lista obiektów”,
+  pod nim „Filtry” `K97EJqU79` (siatka 5 / 5 / 3 / 2 kolumny, odstęp 8; pola Kategoria, Instytucja, Autor, Data publikacji, Więcej - tylko wizualne:
+  etykieta Uppercase S #1A1A1A, wartość Button Thin, ikona Chevron Down, białe tło, ramka 1 px #E5E5E5). Pasek wyników „16 683 572 obiektów”.
+  Siatka CMS „Objects grid” `IahXDPJof` (4 / 3 / 2 / 1 kolumny, odstęp 16), karta „Object tile” `eYk2fIxEx` jak w Figmie: zdjęcie 3:2, etykieta
+  kategorii (preset Badge, kolor tła z CMS), „Przycisk Dodaj do kolekcji” `l7zOX8ZyX`, tytuł „Nagłówki” (h3), autor Body 4 Thin, kreska, instytucja
+  z ikoną Landmark (Table Thin). Karty bez linku (brak strony obiektu). Paginacja = komponent „Pagination section” (jak /kolekcje).
+- **Kolekcja CMS „Obiekty”** (`zk221QK6b`): Tytuł, Slug, Autor, Kategoria (wielkimi literami w treści), Kolor kategorii (Sztuki wizualne
+  rgb(242,239,225), Film rgb(195,217,230), Tekst rgb(214,218,223)), Instytucja, Zdjęcie (z alt). 12 obiektów z makiety, w kolejności makiety;
+  zdjęcia = te same pliki co okładki kolekcji; instytucja wszędzie „Muzeum Wojska Polskiego” (jak w makiecie - placeholder).
 - **Formularz rejestracyjny - krok 1** (`kkxZgyyC9`, `/form-rejestracyjny`, szkic/draft) - przeniesiony z Figmy
   2026-12-07 (makiety oryginału: DL `10925:72022`, DS `10925:72442`, Tablet `10925:72532`, Mobile `10925:72622`).
   Breakpointy: **Desktop Large** `guf2H9ij8` (primary, ≥1440), **Desktop Small** `aaGOxvvO_` (1024-1439), **Tablet**
@@ -345,6 +359,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 ## Ustalenia i decyzje
 
+- 2026-12-21 - Nowa strona /obiekty we Framerze z makiet Figmy (prośba użytkownika: według makiet, ale z ustaleniami Framera - paddingi, wysokość ciemnego headera itd.). Odstępy pionowe jak na /kolekcje (np. nagłówek sekcji → wyniki 80), nie z Figmy. Strona nieopublikowana, zmiany od razu w `main`.
 - 2026-12-21 - Usunięte strony robocze wariantów hero /robocze-hero-a … -g (prośba użytkownika). „Home - obecna wersja” (/home-obecna-wersja) zostaje.
 - 2026-12-21 (później) - Cofnięcie wspólnego stylu: nowy preset „Podtytuł hero” (TYbcJx9s3, 20 / 18 / 17 / 16 px, 350, interlinia 150 %) tylko dla podtytułu na Home (FRR2WSVjj). „Body 2 - pod H1” (gHM2ei7YH) przywrócony do 18 / 18 / 16 / 16 px na podstronach. Powód: na podstronach 20 px było za duże (decyzja użytkownika). Warianty robocze A-G zostają na „Body 2 - pod H1”.
 - 2026-12-21 - Hero Home: „H1_text wrapper” i „Search_group” w jednym stacku „Treść hero” (suWQAHq2I, gap 120 / 120 / 96 / 80 px DL / DS / T / M), wyśrodkowanym w pionie w Search_section (od dolnej krawędzi nawigacji do dołu hero). Zastępuje zasadę odstępów 1 : 1 : 1,5 (spacery usunięte). Etykieta nad wyszukiwarką ukryta na wszystkich breakpointach.
