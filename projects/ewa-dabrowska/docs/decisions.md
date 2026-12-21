@@ -3633,3 +3633,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** Piotr przysłał wyższą wersję zdjęcia Ewy („ewa about photo .jpg”, 1067 × 1952 px, więcej lasu u góry i buty u dołu) i kazał podmienić. Podmienione w ED Official w `cBNhnxdUx` (asset `LZ88cYkhq91IhYtjVsGJoukdCuc.jpg`), alt-text bez zmian.
 - Poprzednie zdjęcie (1067 × 1600, asset `lwptAGCCDi3JWlQsyGf9c79wrA.jpg`) zostaje w plikach projektu: `about-zdjecie/ewa-dabrowska-about-oryginal.jpg`.
 - Desktop i Tablet pokazują całe zdjęcie (ramka `pFjenpbkA` ma wysokość auto, więc jest teraz wyższa). Phone bez zmian: ramka 280 × 358 przycina kadr.
+- (cd., 2026-12-21) Prośba Piotra: dymek bez opóźnienia względem pineski. Ramki „dymek (bez obrotu)” mają teraz to samo przejście co pineska (tween 0,6 s, opóźnienie 0,2 s) - dymek rozjaśnia się równo z obrotem pineski (wcześniej 0,4 s po 0,6 s).
