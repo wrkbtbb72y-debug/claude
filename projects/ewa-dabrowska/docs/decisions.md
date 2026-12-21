@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`, Grid: odstęp zdjęcie-podpis 10px - ✅
+- Prośba Piotra: odległość od nazwy do obrazka kafelka z 8 na 10 px. Gap wariantów komponentu work-image-reveal (`KiyCdCMQm`, `QId4wbNB4`, `lGKF24aRz`) = 10px.
+
 ### 2026-12-21 · Nazwy prac: każde słowo wielką literą - ✅ (zasada stała)
 - Piotr: „nazwy projektów, jeśli składają się z dwóch słów, to każde słowo powinno się zaczynać od wielkiej litery”.
 - Zmienione w CMS Works (pole Title), więc działa na całej stronie: Taniec Deszczu, Rzeźby Kameralne, Rekonstrukcja Drzewa, Homo Empathicus, Do Siebie, Nowy Gatunek oraz ukryte: Panna z Kokiem, Głowa Olmecka, Głowy i Popiersia, Micro Voyagers.
