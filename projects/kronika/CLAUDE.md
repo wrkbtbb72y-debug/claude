@@ -345,6 +345,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 ## Ustalenia i decyzje
 
+- **2026-12-21 - Nagłówek hero „Odkryj nasze zbiory” na wszystkich breakpointach Home** (prośba użytkownika). H1 `HSEELVM2q` (DS/T/M, DL już miał) - tekst zmieniony, maxWidth usunięty (mieści się w jednej linii). To samo w roboczych wariantach C i F.
 - **2026-12-21 - Pasek gov.pl na Home na całą szerokość (Framer).** Na Home (`augiA20Il`) ramka `DECzMPjEO` w „navi-wrapper” miała stałe 678 px (Desktop Small, Tablet, Mobile), więc pasek „Pasek gov.pl” (`Ic8CIX6K5`, przycisk „Mój Gov”) nie wypełniał ekranu. Ustawione 1fr. Na Dużym desktopie instancja miała przezroczystość 0,21 i wariant „Desktop big” - zmienione na 1 i wariant „Desktop”, jak na podstronach.
 
 - **2026-12-21 - Warianty hero rozdzielone na osobne strony robocze** (prośba użytkownika: każdy wariant osobno w podglądzie, na pełną wysokość ekranu). Strona „Robocze - Hero warianty” `STs7YsEew` usunięta. Teraz 7 stron draft (jeden breakpoint 1440, tło #111): `/robocze-hero-a` `XodFygfeW` (obecny), `-b` `ZycvdJGyw` (wyśrodkowany), `-c` `BV4eCjvv0` (treść przy dolnej krawędzi), `-d` `AW23t_QhG` (z kategoriami), `-e` `liXK4KAE1` (ciemny panel), `-f` `DhTqPK6cE` (jeden rząd), `-g` `Gy0NXo7Gv` (karta). Ramka wariantu: width 100 %, height 100vh, min 720 px; hero, kontener i Search_section height 100 %. Bez podpisów (nazwa strony mówi, który to wariant).
