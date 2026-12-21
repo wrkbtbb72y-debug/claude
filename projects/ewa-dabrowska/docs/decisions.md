@@ -3693,3 +3693,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-21 - Taniec deszczu: 2 nowe zdjęcia w galerii CMS
 
 - Piotr dodał 2 zdjęcia (DSC01167, DSC01149; zimą, wśród drzew). Wgrane w 2400 × 1600 px do pola Gallery pracy Taniec deszczu (ma teraz 3 zdjęcia), z alt-tekstami EN. W układzie galerii trafiają do pary pod cytatem, więc poziome kadry są przycięte do pionu.
+
+## 2026-12-21 - Strona projektu: pełne nazwy krajów i rysunki bez linii ziemi
+
+- **Lokalizacja (Piotr):** w polu CMS Location kraj pełną nazwą po angielsku zamiast skrótu („Warsaw, PL” → „Warsaw, Poland”), 20 prac. Pole pokazuje się też w widoku listy na /projects. Osobne pole Country (kody) bez zmian.
+- **Rysunki w polu „Graphic (line drawing)” (Piotr):** bez narysowanej linii ziemi, bo stoją na kresce podłogi intro. Wyjątki z linią/terenem: Płomyki, Pełzacze, Ślad, Billboard. Linię usunięto w 14 rysunkach (Animal, Do siebie, Duch sowy, Karmiąca, Kłos, Kroppemann, Leżąca bogini, Liście, Nowy gatunek, Płanetnik, Rekonstrukcja drzewa, Taniec deszczu, Wirowanie, Wszechkarmicielka); kępki trawy przy Kłosie i korzenie Rekonstrukcji zostały. Dół rysunków wyrównany do 344 px w pudełku 270 × 356. Herd, Państwo Gąbczakowie, Singers from Cered i Słoneczny Stwór nie miały linii.
