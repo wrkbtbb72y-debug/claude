@@ -3707,3 +3707,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - Piotr przysłał 10 zdjęć (Leżąca bogini 02/03, Głowa olmecka 01/02, Płaskorzeźba 02, Głowa jesion 01/02, Głowa sosna 01, Głowa gips 02, Popiersie I malowane 02). Wszystkie dodane do galerii „Rzeźby kameralne” (11 zdjęć) - praca zbiera kameralne rzeźby. Pliki małe (425-800 px szer.), na dużych ekranach mogą wyglądać miękko - lepiej dostać większe od Ewy.
 - Pozycje CMS Płaskorzeźba, Głowa olmecka, Głowy i popiersia ukryte jako Draft (decyzja Piotra, nie usunięte; i tak miały „Show on Works” wyłączone). Ich strony nie wejdą do publikacji.
+- 2026-12-21 (Piotr): Portrait image Rzeźb kameralnych = Leżąca bogini 03 (to samo zdjęcie jest też w galerii). Short text pusty, więc lewa kolumna sekcji Details jest pusta.
