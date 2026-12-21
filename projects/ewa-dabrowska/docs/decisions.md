@@ -3493,6 +3493,13 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   Dziedziczone na Tablet i Phone. Kreska nad wierszem wjeżdża razem z wierszem.
 - Nie sprawdzone w Preview ze scrollem.
 
+## 2026-12-21 - ED Official: etykiety Explore Projects i My Journey kwadratowe, delikatniejszy cień
+
+- Prośba Piotra: „nie z zaokrągleniem, tylko kwadratowe” i „cień pod nimi trochę delikatniejszy”.
+- `C9Lm4Kt5r` (Explore) i `L3ltpStgn` (My Journey), wszystkie breakpointy: radius 999px → 0px.
+- Cień Explore: było `0 1px 2px rgba(0,0,0,.1)`, `0 4px 14px rgba(0,0,0,.08)`; jest `0 1px 2px rgba(0,0,0,.05)`, `0 2px 8px rgba(0,0,0,.04)`. My Journey nadal bez cienia.
+- Reszta wariantu D2 (rozmycie, półprzezroczystość, ramki) bez zmian.
+
 ## 2026-12-19 - ED Official: paski sekcji na Home jako szklane pigułki (wariant D2, na próbę)
 - **Prośba Piotra:** paski „Explore bar” `ZdUJ_Njfj` i „About bar” `ajV8mxNu0` za bardzo przypominały nawigację, a przy scrollu w górę logo zasłaniało napisy. Wybrany wariant D2 (obrazek `paski-sekcji/D2-szklana-pigulka-ramka.png`), wprowadzony na próbę.
 - **Zasada:** zmiany tylko wewnątrz stacków. Sticky (top 0), wysokość 68 px, z-index i efekty stacków bez zmian.
