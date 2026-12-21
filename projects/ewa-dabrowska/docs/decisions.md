@@ -3592,6 +3592,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   Dziedziczone na Tablet i Phone. Kreska nad wierszem wjeżdża razem z wierszem.
 - Nie sprawdzone w Preview ze scrollem.
 
+## 2026-12-21 - ED Official: etykiety Explore Projects i My Journey ukryte (na razie)
+
+- Prośba Piotra (głosowo): wyłączyć na razie widoczność tych kafelków na Home.
+- `C9Lm4Kt5r` i `L3ltpStgn` (wszystkie breakpointy): visible false. Nic nie usunięte. Same paski `ZdUJ_Njfj` / `ajV8mxNu0` (sticky, 68 px) zostają, więc w ich miejscu jest puste miejsce.
+- Przywrócenie: włączyć widoczność tych dwóch warstw.
+
 ## 2026-12-21 - ED Official: etykiety Explore Projects i My Journey kwadratowe, delikatniejszy cień
 
 - Prośba Piotra: „nie z zaokrągleniem, tylko kwadratowe” i „cień pod nimi trochę delikatniejszy”.
