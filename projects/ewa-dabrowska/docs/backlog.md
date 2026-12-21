@@ -438,4 +438,4 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   Doprecyzowane 2026-12-19 (Piotr): przejrzeć ręcznie ustawione teksty (głównie na `/about` w ED Official) - które da się podpiąć
   pod istniejące style tekstowe, a dla których naprawdę trzeba dodać nowe style.
   2026-12-21: ✅ Piotr wybrał wersję bez wielkich liter, 8 stylów wdrożone w ED Official (`docs/typografia.md`). Zostało: obejrzeć w podglądzie.
-  2026-12-21: ✅ nazwy prac na `/work` (List i Grid) szeryfem (Serif S). Zostało: 🟡 to samo na Home (decyzja Piotra), obejrzeć w podglądzie.
+  2026-12-21: ✅ nazwy prac na `/work` (List i Grid) i na Home szeryfem (Serif S). Zostało: obejrzeć w podglądzie.
