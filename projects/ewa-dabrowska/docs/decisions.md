@@ -3641,3 +3641,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - **Decyzja (Piotr):** kreska pod Ewą (`kc3MFFlN1` „Ziemia”) dostała ten sam Scroll Transform co ramka grafiki `FXZCkmLaG` „1 - Ewa i brzoza”: onScroll, viewport start, y 0 → -160 px. Dzięki temu linia i grafika jadą razem. Wszystkie trzy breakpointy.
 - Niesprawdzone w przewijanym Preview (tu się nie da); statyczne zrzuty bez zmian.
+- (cd., 2026-12-21) Prośba Piotra: dymek wyśrodkowany względem **całej wysokości pineski** (nie kółka). Desktop/Tablet bottom **0 px** (było 4), Phone **-2 px** (było 2).
