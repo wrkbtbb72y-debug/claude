@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`: nazwy prac wersalikami (Grid i List) - ✅
+- Piotr: nazwy projektów na liście w obu widokach pisane wielkimi literami. Tylko wygląd (textTransform uppercase), teksty w CMS bez zmian (dalej „Taniec Deszczu” itd.).
+- List: preset Caption big L (lista) `LJseoCv22` dostał uppercase. Grid: nowy preset **Caption big Upper (tytuł Grid)** `U4oNHXQUs` (kopia Caption big 15/15/14 + uppercase) na tytule `ZozyjWv8S` w 3 wariantach work-image-reveal. Caption big `LGS6bhelZ` bez zmian, bo używają go też Home, stopka i lokalizacje.
+
 ### 2026-12-21 · ED Official `/work`, List: równiejsze odstępy między kolumnami - ✅
 - Piotr: odstęp między kolumną lat a strzałkami był nieproporcjonalnie duży; wyrównać bez ruszania odstępu numer-nazwa (8px).
 - Szerokości kolumn Desktop/Tablet: numer+nazwa `QwMIvc487` 2fr, lokalizacja `cq4sXRKa4` 2fr, rok `Joc0JAvEg` 1fr (było 1fr / 1fr / 1fr), strzałka 64px. Puste miejsce między kolumnami wyszło podobne (Desktop ok. 210-270px). Phone bez zmian.
