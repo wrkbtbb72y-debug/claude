@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`: numery z kropką, w foncie i kolorze tytułu - ✅
+- Prośba Piotra: „dodaj kropkę po każdym numerku i daj numeracji ten sam font co nazwie projektu”.
+- Format „01.”, „02.”… (transform suffix „.”) w List (`eXFwda7xu`) i Grid (kontrolka Number 4 instancji). Numer: preset `LGS6bhelZ` i Text Black - jak tytuł (wcześniej Text Grey).
+
 ### 2026-12-21 · ED Official `/work`: ten sam numer pracy w Grid i List + tytuł listy fontem z Grid - ✅
 - Prośby Piotra: „na widoku grid na lewo od nazwy projektu dodaj ten sam numerek co na liście” i „font nazwy projektu w widoku list taki sam jak w widoku grid”.
 - Grid ma 4 osobne listy CMS (kolumny), więc automatyczny numer pozycji byłby w każdej kolumnie inny. Dlatego nowe pole CMS **Works no.** (liczba) wypełnione 1-22 wg obecnej kolejności prac w CMS; z niego biorą numer obie wersje (format 01, 02…).
