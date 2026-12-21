@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`, widok List: rok na początku, strzałka na końcu - ✅ (Preview do sprawdzenia przez Piotra)
+- Prośba Piotra (zrzut cienkich długich strzałek →): „kolumnę z latami daj jako pierwszą od lewej, a ostatnią od prawej daj kolumnę ze strzałkami”.
+- Desktop / Tablet: rok | tytuł | lokalizacja | strzałka. Strzałka to cienka długa „→” (SVG 44 × 12, kreska 1 px w kolorze Text Black #1B1B1B), dekoracyjna (ariaHidden), cały wiersz dalej jest linkiem.
+- Phone bez zmian (tytuł, pod nim lokalizacja, rok po prawej; strzałka ukryta, bo brak miejsca).
+- Kolor strzałki wpisany w SVG (#1B1B1B), bo SVG nie bierze tokenu - przy zmianie Text Black trzeba zmienić też tu.
+
 ### 2026-12-21 · ED Official `/work`, widok List: skróty państw w kolumnie lokalizacji - ✅
 - Prośba Piotra: „tutaj skrótowo pisz nazwy państw” (kolumna lokalizacji, Desktop / Tablet).
 - Kody ISO: Poland → PL, France → FR, Slovakia → SK, Germany → DE, Hungary → HU, Armenia → AM (np. „Warsaw, PL”). „Private Collection” bez zmian.
