@@ -3597,6 +3597,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Prośba Piotra (głosowo): wyłączyć na razie widoczność tych kafelków na Home.
 - `C9Lm4Kt5r` i `L3ltpStgn` (wszystkie breakpointy): visible false. Nic nie usunięte. Same paski `ZdUJ_Njfj` / `ajV8mxNu0` (sticky, 68 px) zostają, więc w ich miejscu jest puste miejsce.
 - Przywrócenie: włączyć widoczność tych dwóch warstw.
+- Tego samego wieczoru, na prośbę Piotra („na razie tak”): ukryte też całe paski `ZdUJ_Njfj` (Explore bar) i `ajV8mxNu0` (About bar), wszystkie breakpointy, visible false. Puste miejsce zniknęło. Przywrócenie: włączyć widoczność pasków i etykiet.
 
 ## 2026-12-21 - ED Official: etykiety Explore Projects i My Journey kwadratowe, delikatniejszy cień
 
