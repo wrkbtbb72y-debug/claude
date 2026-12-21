@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`, List: numer-nazwa stałe 8px jak w Grid - ✅
+- Piotr: „daj tyle samo, ile na widoku grid”. Numer `eXFwda7xu` przeniesiony do info `QwMIvc487` (pierwsze dziecko), szerokość auto; info na Desktop/Tablet poziome z gap 8px, na Phone pionowe (numer tam ukryty). Nazwy nie stoją już w równej kolumnie: każda zaczyna się 8px za swoim numerem (świadomie, decyzja Piotra). Zastępuje wcześniejszą stałą kolumnę numeru (64 → 40 → 32px).
+
 ### 2026-12-21 · ED Official `/work`, List: mniejszy odstęp numer-nazwa - ✅
 - Prośba Piotra: „zmniejsz odległość od numerka do nazwy projektu”. Kolumna numeru `eXFwda7xu` 64px → 40px, potem na prośbę Piotra („daj 12”) → **32px** (Desktop i Tablet): za najszerszym numerem (np. „02.”) ok. 12px wolnego miejsca, przy wąskich („11.”) trochę więcej, bo nazwy stoją w równej kolumnie.
 
