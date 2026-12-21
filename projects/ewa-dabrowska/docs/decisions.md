@@ -11,7 +11,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-21 · Nazwy prac: każde słowo wielką literą - ✅ (zasada stała)
 - Piotr: „nazwy projektów, jeśli składają się z dwóch słów, to każde słowo powinno się zaczynać od wielkiej litery”.
 - Zmienione w CMS Works (pole Title), więc działa na całej stronie: Taniec Deszczu, Rzeźby Kameralne, Rekonstrukcja Drzewa, Homo Empathicus, Do Siebie, Nowy Gatunek oraz ukryte: Panna z Kokiem, Głowa Olmecka, Głowy i Popiersia, Micro Voyagers.
-- Krótkie spójniki i przyimki (z, i, from) zostają małą literą, np. Singers from Cered. Slugi (adresy stron) bez zmian. Pole „Original title” nieruszane.
+- Krótkie spójniki i przyimki (z, i, from) zostają małą literą, np. Singers from Cered, Panna z Kokiem (potwierdził Piotr 21.12). Slugi (adresy stron) bez zmian. Pole „Original title” nieruszane.
 - Nowe prace dodawać już w tej formie.
 
 ### 2026-12-21 · ED Official `/work`, widok List: nazwa i numer o stopień większe - ✅
