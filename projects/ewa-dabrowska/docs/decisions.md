@@ -3689,3 +3689,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Pliki rysunków:** Framer usuwa z SVG `vector-effect`, więc każdy rysunek jest zapisany w stałym pudełku 270 × 356 (rysunek dosunięty do dołu, wyśrodkowany), z grubością linii już przeliczoną na ok. 1,35-2,2 px i kolorem #1B1B1B wpisanym w plik. Nowy rysunek trzeba przygotować tak samo (inaczej linie wyjdą grubsze / cieńsze).
 - **Uwaga:** zmiana koloru tokenu „Grafiki liniowe” nie zmieni tych obrazków (kolor jest w pliku).
 - Tego samego dnia: sekcja Details - kolumna zdjęcia 1.33fr jak na About; z info content usunięte rok / lokalizacja / materiały / linki / credits (Piotr umieści je gdzie indziej), został duży napis.
+
+## 2026-12-21 - Taniec deszczu: 2 nowe zdjęcia w galerii CMS
+
+- Piotr dodał 2 zdjęcia (DSC01167, DSC01149; zimą, wśród drzew). Wgrane w 2400 × 1600 px do pola Gallery pracy Taniec deszczu (ma teraz 3 zdjęcia), z alt-tekstami EN. W układzie galerii trafiają do pary pod cytatem, więc poziome kadry są przycięte do pionu.
