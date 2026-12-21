@@ -169,6 +169,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Zestaw na stronie Buttons ma tło dzielone (góra biała, dół #222222, gradient z twardym przejściem) tylko po to, żeby
   oba warianty były widoczne - tło nie jest częścią komponentu.
   Makiety w kopii roboczej (np. rejestracja) mają jeszcze okruszki jako ramki - po przeniesieniu do oryginału podmienić.
+- **Modale (2026-12-21, propozycja do akceptacji):** strona „Modale” `11969:53922` w oryginale; system opisany w `docs/modale.md`.
 - **Ikony w Figmie:** wszystkie ikony w przyciskach bierz **wyłącznie** z kolekcji na stronie
   „- ICONS LUCIDE” (`31:782`, ramka „Lucide Icons” `39:784`, nazwy `lucide/<nazwa>`) —
   polecenie użytkownika, 2026-11-16.
