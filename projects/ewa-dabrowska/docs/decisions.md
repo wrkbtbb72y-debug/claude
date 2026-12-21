@@ -3698,3 +3698,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - **Lokalizacja (Piotr):** w polu CMS Location kraj pełną nazwą po angielsku zamiast skrótu („Warsaw, PL” → „Warsaw, Poland”), 20 prac. Pole pokazuje się też w widoku listy na /projects. Osobne pole Country (kody) bez zmian.
 - **Rysunki w polu „Graphic (line drawing)” (Piotr):** bez narysowanej linii ziemi, bo stoją na kresce podłogi intro. Wyjątki z linią/terenem: Płomyki, Pełzacze, Ślad, Billboard. Linię usunięto w 14 rysunkach (Animal, Do siebie, Duch sowy, Karmiąca, Kłos, Kroppemann, Leżąca bogini, Liście, Nowy gatunek, Płanetnik, Rekonstrukcja drzewa, Taniec deszczu, Wirowanie, Wszechkarmicielka); kępki trawy przy Kłosie i korzenie Rekonstrukcji zostały. Dół rysunków wyrównany do 344 px w pudełku 270 × 356. Herd, Państwo Gąbczakowie, Singers from Cered i Słoneczny Stwór nie miały linii.
+
+## 2026-12-21 - „Leżąca bogini” → „Rzeźby kameralne”
+
+- **Decyzja (Piotr):** praca zmienia nazwę. W CMS: Title i Original title „Rzeźby kameralne”, Title (EN) „Chamber Sculptures”, alt-teksty (Cover, Gallery, rysunek) poprawione. Slug i Key zostają `lezaca-bogini` (adres /projects/lezaca-bogini bez zmian) - do decyzji Piotra.
