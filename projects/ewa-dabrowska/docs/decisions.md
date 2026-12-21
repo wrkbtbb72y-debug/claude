@@ -8,7 +8,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-21 · ED Official `/work`: aktywna pozycja przełącznika Grid / List grubsza + numer widoczny w komponencie - ✅
 - Prośba Piotra: „zaznaczona pozycja niech ma font o jeden stopień grubszy”. Nowy preset **Button Medium (aktywny)** `dLjCxsBfF` (kopia „Button”, Instrument Sans 15px, waga 500 zamiast 400). Każda etykieta przełącznika ma dwie wersje: „label (active, medium)” (`v97J11Kcw` Grid, `SPhftXLJD` List) i „label (inactive)” (`KkzAOajDP`, `xwoIjN8ck`); widoczność zależy od zmiennej View.
 - Piotr: „na komponencie kafelka nie ma numerku”. Kontrolka Number w work-image-reveal ma teraz domyślnie „01.” (podgląd na canvasie komponentu); instancje na `/work` i tak biorą numer z CMS.
-- Odstęp numer-tytuł: Grid 12px (gap captionu); List: kolumna numeru 64px + gap wiersza 4px.
+- Odstęp numer-tytuł: Grid 8px (gap captionu; Piotr zmienił z 12 na 8); List: kolumna numeru 64px + gap wiersza 4px.
 
 ### 2026-12-21 · ED Official `/work`: numery z kropką, w foncie i kolorze tytułu - ✅
 - Prośba Piotra: „dodaj kropkę po każdym numerku i daj numeracji ten sam font co nazwie projektu”.
