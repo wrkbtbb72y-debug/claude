@@ -3610,3 +3610,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Projekt Karoliny Hess (wzór od Piotra) nie był dostępny na koncie Framera - do ewentualnego porównania później.
 - Pole success komponentu puste (jego wbudowany napis zmieniałby wygląd przycisku). Zamiast tego, na prośbę Piotra, **natywny dymek „Copied to clipboard”** (Relative Overlay nad przyciskiem, znika po 1,5 s) - Piotr chce sam dopracować jego wygląd i zachowanie, więc to zwykłe warstwy Framera (szczegóły w framer-map.md).
 
+
+## 2026-12-21 - ED Official, Locations: dymki niżej + link dla Warszawy
+- Prośba Piotra: dymki wyśrodkowane względem białego kółka w pinesce. Środek kółka jest 22 px nad czubkiem pineski (Phone 17,5 px), więc dymki: bottom **6 px** (było 8), w wariantach „(Phone)” **4 px** (było 6).
+- Prośba Piotra: „Warsaw, Poland” prowadzi do Łąk Golędzinowskich - link Google Maps (wyszukiwanie „Łąki Golędzinowskie, Warszawa”) w dymku `p7x6Db1yG` (dodana ikona External Link `rmHVlb1J1`) i w kafelku Słonecznego Stwora `Ytv86yZmw` (pole locationLink). Teraz wszystkie 4 dymki mają link i ikonę.
