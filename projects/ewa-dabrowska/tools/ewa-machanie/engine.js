@@ -45,16 +45,29 @@ function foldPts(A1,Alag,P){
       return [A[0]+u*c1[0]+v*k*v1[0]+g*s*gp[0]/gl, A[1]+u*c1[1]+v*k*v1[1]+g*s*gp[1]/gl];});};
   const a=make(A1),b=make(Alag);return a.map((p,i)=>{const w=P.lag*Math.sin(Math.PI*FOLD_T[i]);return [p[0]+(b[i][0]-p[0])*w,p[1]+(b[i][1]-p[1])*w];});
 }
+
+// Otwarta dłoń (1) widziana od wewnątrz, jak na szkicu Piotra z 21.12. Układ: v w prawo, u w górę od nadgarstka.
+const PALM_FINGERS=[[-7.2,12.5,-11.5,22,3.6],[-3.6,14.5,-5.6,28,3.8],[0.2,15,0.4,30,3.9],[4,14,6.3,27.5,3.8]];
+const PALM_THUMB=[7.6,5.5,13.6,13.4,4.2];
+function fingerPts(f){const [bv,bu,tv,tu,w]=f;let dv=tv-bv,du=tu-bu;const L=Math.hypot(dv,du);dv/=L;du/=L;const nl=[-du,dv],h=w/2;const c=[tv-dv*h,tu-du*h];const out=[[bv+nl[0]*h,bu+nl[1]*h]];
+  for(let k=0;k<=10;k++){const th=Math.PI*k/10;out.push([c[0]+h*(Math.cos(th)*nl[0]+Math.sin(th)*dv),c[1]+h*(Math.cos(th)*nl[1]+Math.sin(th)*du)]);}out.push([bv-nl[0]*h,bu-nl[1]*h]);return out;}
+const PALM_LOCAL=(()=>{const P=[[-5.8,0.5],[-6.6,4],[-7.6,8],[-8.6,11.2]];PALM_FINGERS.forEach(f=>P.push(...fingerPts(f)));P.push([7.2,12.6],[8.2,10.4]);
+  const t=fingerPts(PALM_THUMB);P.push(...t.slice(0,-1));P.push([7.2,4.2],[6.6,2.2],[6.2,0.5]);return P;})();
+const PALM_MARKS=[[[-15,26],[-17.6,22],[-17,18]],[[-19.2,24.5],[-20.8,21.8],[-20.2,19]],[[16,27],[18.4,23.5],[17.6,20]],[[19.6,25.5],[21.2,23],[20.6,20.4]]];
+const PALM_CUFF_SN=project([28.5,127.7]);
+function palmFrame(sp,scale){const O=mapPt(PALM_CUFF_SN,sp),a=mapPt([REST_SPINE.B[6],0],sp),b=mapPt([REST_SPINE.B[6]+20,0],sp);let d=[b[0]-a[0],b[1]-a[1]];const L=Math.hypot(...d);d=[d[0]/L,d[1]/L];const pr=[-d[1],d[0]];
+  return ([v,u])=>[O[0]+(u*d[0]+v*pr[0])*scale,O[1]+(u*d[1]+v*pr[1])*scale];}
+function quad(p0,p1,p2,n=8){const o=[];for(let k=0;k<=n;k++){const t=k/n,u=1-t;o.push([u*u*p0[0]+2*u*t*p1[0]+t*t*p2[0],u*u*p0[1]+2*u*t*p1[1]+t*t*p2[1]]);}return o;}
 const ease=x=>x<=0?0:x>=1?1:(x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2);
 const clamp01=x=>Math.max(0,Math.min(1,x));
 // Poza w chwili t (sekundy od początku cyklu)
 function pose(v,t){
   const R=v.raise,W=v.wave.n*v.wave.T,P=v.pause,L=v.lower||R,total=P+R+W+L;t=((t%total)+total)%total;
-  let kS=0,kE=0,kW=0,o=0,ow=0,os=0;
+  let kS=0,kE=0,kW=0,o=0,ow=0,os=0,env=0;
   if(t<P){}else if(t<P+R){const u=(t-P)/R;kS=ease(u*1.25);kE=ease((u-.1)*1.25);kW=ease((u-.2)*1.25);}
-  else if(t<P+R+W){kS=kE=kW=1;const u=t-P-R,T=v.wave.T,ph=u/T*2*Math.PI,env=clamp01(Math.min(u/(T*.5),(W-u)/(T*.5)));o=Math.sin(ph)*env;ow=Math.sin(ph-.9)*env;os=Math.sin(ph+.6)*env;}
+  else if(t<P+R+W){kS=kE=kW=1;const u=t-P-R,T=v.wave.T,ph=u/T*2*Math.PI;env=clamp01(Math.min(u/(T*.5),(W-u)/(T*.5)));o=Math.sin(ph)*env;ow=Math.sin(ph-.9)*env;os=Math.sin(ph+.6)*env;}
   else{const u=(t-P-R-W)/L;kS=1-ease(u*1.25);kE=1-ease((u-.05)*1.25);kW=1-ease((u-.2)*1.25);}
-  return {t:{s:REST.s+kS*v.d.s+os*(v.wave.s||0),e:REST.e+kE*v.d.e+o*v.wave.e,w:REST.w+kW*v.d.w+ow*v.wave.w},fore:1+(Math.min(kE,kS)*((v.fore||1)-1)),dip:1-(v.dip||0)*Math.sin(Math.PI*kE),total};
+  return {t:{s:REST.s+kS*v.d.s+os*(v.wave.s||0),e:REST.e+kE*v.d.e+o*v.wave.e,w:REST.w+kW*v.d.w+ow*v.wave.w},fore:1+(Math.min(kE,kS)*((v.fore||1)-1)),dip:1-(v.dip||0)*Math.sin(Math.PI*kE),kW,env,total};
 }
 function frame(v,t){
   const ps=pose(v,t),sp=buildSpine(ps.t,ps.fore,ps.dip);const pl=pose(v,t-.12),spl=buildSpine(pl.t,pl.fore,pl.dip);
@@ -63,11 +76,13 @@ function frame(v,t){
   const outer=pts(ARMP.outer,sp),under=pts(ARMP.under,sp),inner=pts(ARMP.inner,sp),handU=pts(ARMP.handU,sp),handL=pts(ARMP.handL,sp),cuff=pts(ARMP.cuff,sp);
   const sleeveFill=[...outer,...cuff,[...inner].pop(),...[...inner].reverse(),...under];
   const handFill=[...handL,...[...handU].reverse(),...[...cuff].reverse()];
+  const palmOn=!!v.palm&&ps.kW>=.55,PF=palmOn?palmFrame(sp,v.palmScale||1):null;
   const bodyMid=[...[...under].reverse(),...fold];
   return {
     body:FILL1_A+toD(bodyMid).replace('M','L')+FILL1_B,
     sleeveFill:toD(sleeveFill,true),handFill:toD(handFill,true),
     sleeve:[[toD(outer),1.53],[toD(inner),1.41],...ARMP.stripes.map(s=>[toD(pts(s,sp)),1.41])],
-    hand:[[toD(handU),1.53],[toD(handL),1.53],...ARMP.fingers.map(s=>[toD(pts(s,sp)),1.41]),[toD(cuff),1.53]],
+    hand:[[toD(handU),1.53],[toD(handL),1.53],...ARMP.fingers.map(s=>[toD(pts(s,sp)),1.41])],cuff:toD(cuff),
+    palm:palmOn?toD(PALM_LOCAL.map(PF),true):'',marks:palmOn?PALM_MARKS.map(m=>toD(quad(...m.map(PF)))):[],marksOpacity:ps.env,palmOn,
     fold:toD(fold),total:ps.total};
 }

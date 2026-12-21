@@ -41,7 +41,7 @@
   w ED robocze. Tamta animacja to komponent kodowy (`ArtworkMorph404.tsx`) - **tu wolno użyć komponentów kodowych**
   (wyjątek od „bez kodu”, decyzja Piotra 2026-12-19, decisions.md).
   Pomysł na własny ruch (niezależny od kursora): postać Ewy w pierwszej sekcji `/about` co jakiś czas delikatnie macha ręką.
-  Szkic 4 wariantów gotowy (2026-12-19, `tools/ewa-machanie/`, decisions.md) - czeka na wybór; potem komponent kodowy z kontrolkami.
+  Szkic wariantów w `tools/ewa-machanie/`; wybrany kierunek C, poprawiony jako C2 według szkicu Piotra (2026-12-21) - do akceptacji; potem komponent kodowy z kontrolkami.
   Oprócz własnego ruchu: interaktywność na kursor - postać podąża za kursorem wzrokiem albo ręką (do ustalenia później).
 - Animacja ładowania stron / podstron (Piotr, 2026-12-21): przy przejściu między stronami (np. z Projects na About) najpierw rysuje się kreska od lewej do prawej, a dopiero po niej pojawia się grafika. Na razie tylko zapisane - nic nie wdrażać; sposób (natywnie czy komponent) do ustalenia.
 - Własny kursor (custom cursor) na stronie (Piotr, 2026-12-19) - wygląd do ustalenia.
