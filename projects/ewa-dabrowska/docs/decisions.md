@@ -3635,3 +3635,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Desktop i Tablet pokazują całe zdjęcie (ramka `pFjenpbkA` ma wysokość auto, więc jest teraz wyższa). Phone bez zmian: ramka 280 × 358 przycina kadr.
 - (cd., 2026-12-21) Prośba Piotra: dymek bez opóźnienia względem pineski. Ramki „dymek (bez obrotu)” mają teraz to samo przejście co pineska (tween 0,6 s, opóźnienie 0,2 s) - dymek rozjaśnia się równo z obrotem pineski (wcześniej 0,4 s po 0,6 s).
 - (cd., 2026-12-21) Prośba Piotra: większy padding góra/dół w dymkach. Desktop/Tablet padding **7 / 10** (było 5 / 10), bottom **4 px** (było 6, żeby środek dymka został na wysokości kółka pineski); Phone padding **6 / 8** (było 4 / 8), bottom **2 px** (było 4). Ikona External Link: grubość kreski 1,5 (w skali ikony Lucide 24 px; przy 14 px wygląda na ok. 0,9 px).
+- (cd., 2026-12-21) Prośba Piotra: ikona External Link w dymkach grubsza - kreska **1,7** (było 1,5), we wszystkich 4 dymkach.
