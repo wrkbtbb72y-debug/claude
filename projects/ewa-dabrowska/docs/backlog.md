@@ -18,7 +18,7 @@
 - Ekran menu po kliknięciu w hamburgera - 3 pozycje: Projects (lub Work) · About · Contact (→ stopka bieżącej strony).
 - Przy menu: blokada przewijania strony, gdy menu jest otwarte.
 - Uwagi mentorki KLIKA: nawigacja dostępna przez cały scroll; pasek „Explore projects” nie może wyglądać jak nieklikalny przycisk.
-- Po decyzji Ewy: ujednolicić „Work” / „Projects” na całej stronie (teksty, przyciski, menu, adresy).
+- 21.12 Piotr: wszędzie „Work”, nigdzie „Projects” (decisions.md 2026-12-21). Zrobione: nagłówek intro /projects → „Selected Works”, nazwy warstw. Czeka na zgodę: reszta tekstów, URL /projects, kotwice.
 
 **3. Treści i multimedia**
 - Filmy (YouTube / od Ewy) na wybranych stronach projektów.

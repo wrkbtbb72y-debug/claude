@@ -16,6 +16,8 @@ Kopia Home (2026-12-06) w osobnym projekcie **Heavy Professionals** (`1pgu05VffC
 
 ### ED Official: strona Projects `/projects` `Fpug2BJ7t` (2026-12-12)
 
+**2026-12-21: nazwy warstw „Projects” → „Work”** (strona w panelu Pages: „Work”, sekcja `Ka5q2LxFK`: „work list”, strona CMS `oVFwZQrX5`: „Work detail”, presety „Work Title” / „Work Label”, folder „Work”). Mały nagłówek intro `pgBCekDg0` = „Selected Works”. Adres `/projects` bez zmian (decisions.md 2026-12-21).
+
 Breakpointy Desktop `ZjEaaStc1`, Tablet `eVsIWaTfQ`, Phone `oDR5W1m24`; szablon Navi-Footer `eXZyJj6ik`. Zmienna strony **View** `yCNS6gv4T`
 (string, `gallery` / `list`, query param `view`).
 **Stopka szablonu Navi-Footer** `Ov5Codofq` (sticky dół, 100vh, z-index 4) od 2026-12-16 **bez własnego tła** - szare tło Line daje ramka **footer-bg** `GkfSMSAFU` w środku (absolute, z-index 0). Powód: kolor pasków Safari na iPhonie (decisions.md, 2026-12-16). Nie przywracać fill na `Ov5Codofq`.
