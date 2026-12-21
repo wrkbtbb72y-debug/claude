@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official: pasek nawigacji nie chowa się przy scrollu w dół - ✅ (Preview do sprawdzenia)
+- Prośba Piotra: „Nie chowaj paska nawigacyjnego podczas scroll w dół.”
+- Override `withNaviReveal` (`Overrides/FooterReveal.tsx`, na `top-bar` `k71iw8WZV` w szablonie Navi-Footer, wszystkie breakpointy): usunięta linia chowająca pasek przy scrollu w dół. Pasek jest zawsze widoczny na każdej stronie z szablonem. Reszta bez zmian: kolor biały/czarny od sekcji, na stopce wariant Navi black.
+- Powrót: przywrócić w override linię `else if (y > lastY + 1) setShown(false)` (komentarz w kodzie) albo historia wersji Framera.
+
 ### 2026-12-21 · ED Official `/work`, widok List: jasne tło hover tylko na szerokość kreski - ✅ (Preview do sprawdzenia przez Piotra)
 - Prośby Piotra: „kolor rozwija się tylko na szerokość taką jak kreska” i „ładny jasny kolor, żeby nie zmieniać koloru fontu”.
 - Kurtyna hover `VQeNYxDrF` (D/T/P): left/right −3000 → **0 px** - tło kończy się tam, gdzie kreska między wierszami (paddingi sekcji 40 / 24 px), a nie na krawędziach ekranu.
