@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`, widok List: nazwa i numer o stopień większe - ✅
+- Prośba Piotra: „powiększ [nazwę pracy na liście] o jedną wartość”.
+- Nowy preset **Caption big L (lista)** `LJseoCv22`: kopia Caption big (Instrument Sans 500), 16 / 16 / 15 px (było 15 / 15 / 14). Dostały go tytuł `hpqjD0NJd` i numer `eXFwda7xu` w liście, żeby numer i nazwa dalej miały ten sam styl. Grid zostaje na Caption big (15 px).
+
 ### 2026-12-21 · ED Official `/work`, widok List: lokalizacja znów osobną kolumną - ✅
 - Prośba Piotra: „na liście zrób z lokalizacji osobną kolumnę na prawo od nazwy pracy”.
 - Desktop / Tablet: numer | tytuł | lokalizacja (skrót państwa) | rok | strzałka. Technicznie: meta pod tytułem (`xs1PkgvUY`) ukryta, kolumna side (`cq4sXRKa4`, Location `Vrx8uPONV`) widoczna.

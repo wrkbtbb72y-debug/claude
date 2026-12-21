@@ -209,3 +209,6 @@ Ikony: zestaw z ikonami `Copy`, `Arrow Down`, `Facebook`, `Instagram` (+ własne
   logotyp „Ewa Dąbrowska” + przyszły znak artystki. Docelowo 6 pozycji menu (zob. brief.md).
 - **Menu = wariant komponentu, nie overlay** (2026-11-20). Nowe pozycje menu dodawaj w `nav-menu` wariantu
   primary (Desktop White) — trafią do wszystkich wariantów.
+
+- Preset tekstu **Caption big L (lista)** `LJseoCv22` (2026-12-21): Instrument Sans 500, 16/16/15 px; tytuł i numer w widoku List na `/work`.
+- Preset tekstu **Button Medium (aktywny)** `dLjCxsBfF` (2026-12-21): Instrument Sans 500, 15 px; aktywna pozycja przełącznika Grid / List.
