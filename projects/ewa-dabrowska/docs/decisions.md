@@ -11,7 +11,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-21 · ED Official `/work`, Grid: nazwy prac tym samym szeryfem co na liście - ✅ (bez publikacji)
 - Piotr: nazwy w kafelkach i na liście „muszą być pisane tym samym fontem, bo to byłaby duża niekonsekwencja”.
 - Komponent work-image-reveal: tytuł `ZozyjWv8S` na Serif S, tag p. Numer `ttbJ9smC3` zostaje Sans Medium, wysokość 28px i wyrównanie tekstu do środka, żeby stał w linii z nazwą także przy nazwie w dwóch wierszach (telefon).
-- 🟡 Home: 4 nazwy pod zdjęciami (`r8ch3aLFh`, `YHfuqJGDs`, `RucdMe4HQ`, `lJuMJJDg5`) nadal Sans Medium. Rekomendacja: też Serif S. Czeka na Piotra.
+- ✅ Home: 4 nazwy pod zdjęciami (`r8ch3aLFh`, `YHfuqJGDs`, `RucdMe4HQ`, `lJuMJJDg5`) też Serif S (zgoda Piotra). Warunek Piotra: zdjęcia nie mogą się przesunąć. Dlatego podpisy mają **stałą wysokość 22.4px (Phone 21px)**, jak przed zmianą; tekst wystaje kilka px w dół, bez przycinania. Nie zmieniać na auto: część ramek jest przypięta do dołu i zdjęcia przesuną się o ok. 6px. Pozycje przed i po identyczne na D / T / P; Preview jeszcze nie.
 
 ### 2026-12-21 · ED Official `/work`, List: nazwy prac szeryfem - ✅ (bez publikacji)
 - Piotr po analizie 11 stron (`typografia.md`): „na liście ja też chcę mieć nazwy prac szeryfem pisane”.
