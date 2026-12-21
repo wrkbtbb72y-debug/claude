@@ -3868,3 +3868,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja (Piotr):** lewa kolumna 1fr i zdjęcie 1fr (było 2fr + 1.33fr), na desktopie.
 - **Wykonanie:** `ORiib6YUZ` width 1fr, `pFjenpbkA` width 1fr (Desktop). Sposób na blokadę Framera: przełączyć kolumnę na `position: relative`, ustawić 1fr, przywrócić `sticky` + `positionStickyTop` 12 - wartość zostaje.
 - Tablet zostawiony na 2fr + 1.33fr (60/40): przy 810 px połowa to ok. 369 px, lead (max 440) łamałby się gęściej. Phone bez zmian. Do decyzji Piotra, czy Tablet też pół na pół.
+
+## 2026-12-21 (wieczór) - About, sekcja 2: sticky tekst zatrzymuje się pod paskiem nawigacji
+
+- **Powód (Piotr):** pasek nawigacji ma teraz 60 px, ma tło i nie chowa się przy scrollu - góra leadu wchodziła pod niego.
+- **Wykonanie:** `ORiib6YUZ` `positionStickyTop` 12 → 44 (Tablet 4 → 52). Z paddingiem kolumny (40 / 32) góra tekstu staje 84 px od góry ekranu, czyli 24 px pod paskiem.
+- **Animacja słów przesunięta o tyle samo**, żeby zaczynała się w chwili zatrzymania tekstu: `hqKBeMT4B` top -44, bottom 244 (Tablet -52 / 292); `hE8iPE1wl` wysokość 264 (Tablet 312). Zasada: zmiana sticky top o X = top kontenera -X, bottom i wysokość znacznika końca +X.
+- Niesprawdzone w przewijanym Preview.
