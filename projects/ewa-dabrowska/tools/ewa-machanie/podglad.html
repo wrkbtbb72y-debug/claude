@@ -30,7 +30,9 @@ const VARIANTS=[
   d:{s:8,e:-39.7,w:-48},fore:.72,wave:{e:5,w:18,s:1.5,n:3,T:.6},raise:1.1,pause:3},
  {id:'B',name:'B. Sama dłoń',desc:'Najdelikatniejszy. Ręka prawie się nie rusza, dłoń (1) odrywa się od biodra i macha z nadgarstka.',
   d:{s:3,e:-12.7,w:-45},wave:{e:3,w:22,n:3,T:.45},raise:.8,pause:3.4},
- {id:'C',name:'C. „Cześć” przy ramieniu',desc:'Ramię (3) unosi się trochę w bok, przedramię (2) obraca się w górę, dłoń (1) macha na wysokości twarzy. Kreska pachy (4) wydłuża się i spłaszcza.',
+ {id:'C2',name:'C2. „Cześć” jak na szkicu',desc:'Poprawiony C według szkicu z 21.12: ramię (3) zostaje przy ciele, łokieć nisko, przedramię (2) pionowo w górę, otwarta dłoń (1) od wewnątrz z rozstawionymi palcami. Przy machaniu pojawiają się kreski ruchu.',
+  d:{s:-3,e:204.8,w:40},fore:1.9,dip:.5,palm:true,palmScale:1.08,wave:{e:5,w:16,n:3,T:.55},raise:1.2,pause:2.4},
+ {id:'C',name:'C. „Cześć” przy ramieniu (poprzedni)',desc:'Ramię (3) unosi się trochę w bok, przedramię (2) obraca się w górę, dłoń (1) macha na wysokości twarzy. Kreska pachy (4) wydłuża się i spłaszcza.',
   d:{s:18.6,e:161.8,w:62},wave:{e:7,w:20,n:3,T:.55},raise:1.2,pause:2.6,dip:.45},
  {id:'D',name:'D. Ręka wysoko',desc:'Ramię (3) prawie poziomo, przedramię (2) pionowo w górze i macha jak wycieraczka. Kreska pachy (4) mocno się wyciąga i lekko zwisa.',
   d:{s:58.6,e:131.8,w:58},wave:{e:16,w:10,n:3,T:.7},raise:1.3,pause:2.2,dip:.5},
@@ -51,17 +53,19 @@ for(const v of VARIANTS){
   el('path',{d:'M 89.5 27.2 C 89.5 27.7 89.1 28.2 88.5 28.2 C 88 28.2 87.5 27.7 87.5 27.2 C 87.5 26.6 88 26.2 88.5 26.2 C 89.1 26.2 89.5 26.6 89.5 27.2 Z',fill:K},ew);
   const fold=el('path',stroke('',1.41),ew);
   const sf=el('path',{fill:'#fff'},ew);const sl=[0,1,2,3,4,5,6].map(()=>el('path',stroke('',1),ew));
-  const hf=el('path',{fill:'#fff'},ew);const hl=[0,1,2,3,4].map(()=>el('path',stroke('',1),ew));
+  const hand=el('g',{},ew);const hf=el('path',{fill:'#fff'},hand);const hl=[0,1,2,3].map(()=>el('path',stroke('',1),hand));
+  const palm=el('path',{fill:'#fff',stroke:K,'stroke-width':1.53,'stroke-linejoin':'round'},ew);const marks=[0,1,2,3].map(()=>el('path',stroke('',1.41),ew));const cuff=el('path',stroke('',1.53),ew);
   const h2=document.createElement('h2');h2.textContent=v.name;card.appendChild(h2);
   const p=document.createElement('p');p.textContent=v.desc;card.appendChild(p);
   const b=document.createElement('button');b.textContent='Pomachaj teraz';card.appendChild(b);
   document.getElementById('grid').appendChild(card);
-  const c={v,body,fold,sf,sl,hf,hl,start:performance.now()/1000-(reduce?0:Math.random()*1.5)};
+  const c={v,body,fold,sf,sl,hf,hl,hand,palm,marks,cuff,start:performance.now()/1000-(reduce?0:Math.random()*1.5)};
   b.onclick=()=>{c.start=performance.now()/1000-v.pause;c.play=true;};
   cards.push(c);
 }
 function draw(c,t){const f=frame(c.v,t);c.body.setAttribute('d',f.body);c.fold.setAttribute('d',f.fold);c.sf.setAttribute('d',f.sleeveFill);c.hf.setAttribute('d',f.handFill);
-  f.sleeve.forEach(([d,w],i)=>{c.sl[i].setAttribute('d',d);c.sl[i].setAttribute('stroke-width',w);});f.hand.forEach(([d,w],i)=>{c.hl[i].setAttribute('d',d);c.hl[i].setAttribute('stroke-width',w);});return f;}
+  f.sleeve.forEach(([d,w],i)=>{c.sl[i].setAttribute('d',d);c.sl[i].setAttribute('stroke-width',w);});f.hand.forEach(([d,w],i)=>{c.hl[i].setAttribute('d',d);c.hl[i].setAttribute('stroke-width',w);});
+  c.cuff.setAttribute('d',f.cuff);c.hand.style.display=f.palmOn?'none':'';c.palm.setAttribute('d',f.palm);c.marks.forEach((m,i)=>{m.setAttribute('d',f.marks[i]||'');m.setAttribute('opacity',f.marksOpacity.toFixed(2));});return f;}
 window.renderAt=(t)=>cards.forEach(c=>draw(c,t));window.__manual=false;
 function loop(){if(!window.__manual){const now=performance.now()/1000;cards.forEach(c=>{let t=now-c.start;if(reduce&&!c.play)t=0;const f=draw(c,t);if(reduce&&c.play&&t>f.total){c.play=false;}});}requestAnimationFrame(loop);}
 loop();

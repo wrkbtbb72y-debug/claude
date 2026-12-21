@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · Machanie: kierunek = wariant C, poza jak na szkicu Piotra - ✅
+- Piotr: „C jest chyba najbliżej”, ale moment machania ma wyglądać jak na jego szkicu: ramię (3) przy ciele, łokieć nisko
+  (na wysokości dołu kurtki), przedramię (2) pionowo w górę, otwarta dłoń (1) od wewnątrz z rozstawionymi palcami
+  na wysokości twarzy, po bokach dłoni krótkie kreski ruchu.
+- Zrobione jako wariant C2 w `tools/ewa-machanie/` (dłoń przy podnoszeniu podmienia się z profilu na otwartą).
+  Następny krok: dopracowanie C2, potem komponent kodowy z kontrolkami.
+
 ### 2026-12-21 · ED Official `/work`: numery prac ukryte (Grid i List) - ✅
 - Piotr: „numeracja na liście jest już niepotrzebna”, w kafelkach i na liście też. Numery tylko ukryte (visible false), nie usunięte: List `eXFwda7xu` (D/T/P), Grid `ttbJ9smC3` w 3 wariantach work-image-reveal. Pole CMS Works no. i podpięcia zostają, więc łatwo przywrócić.
 
