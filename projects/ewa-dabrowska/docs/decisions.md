@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`: numery prac ukryte (Grid i List) - ✅
+- Piotr: „numeracja na liście jest już niepotrzebna”, w kafelkach i na liście też. Numery tylko ukryte (visible false), nie usunięte: List `eXFwda7xu` (D/T/P), Grid `ttbJ9smC3` w 3 wariantach work-image-reveal. Pole CMS Works no. i podpięcia zostają, więc łatwo przywrócić.
+
 ### 2026-12-21 · ED Official: menu zostaje w Sans Medium - ✅ (bez zmian)
 - Piotrowi menu wydało się za grube. Po liście miejsc z tym samym stylem (nazwy prac, numery, Grid / List) zdecydował: „Zostawiamy”.
 
