@@ -48,7 +48,7 @@
 - Pomysł do rozważenia (Piotr, 2026-12-19): po najechaniu na kafelek projektu (widok Grid na `/projects`) dymek rozwijający się na prawo od kursora; łączy się z custom cursorem.
 
 **4. Porządki**
-- Style tekstowe: ręcznie ustawione teksty (głównie `/about`) podpiąć pod istniejące style albo dodać nowe; mniej stylów, logiczny ciąg.
+- ✅ (21.12) Style tekstowe: 8 stylów, wszystkie teksty podpięte (`typografia.md`).
 
 **5. Publikacja i zaliczenie KLIKA**
 - Favicon i obraz do udostępniania (OG).
@@ -434,7 +434,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] About: Piotr wybiera wariant układu drzew (serie A/B, 8 propozycji z 2026-12-18), potem wdrożyć we Framerze.
 - [x] About: układ treści sekcji 2 - wybrany wariant C z rundy 2, wdrożony 2026-12-19 (ED Official).
 
-- [ ] **Porządki w typografii (na koniec projektu)** - słowa Piotra (2026-12-18, rozmowa głosowa): „na końcu będziemy musieli się poważnie zastanowić nad uporządkowaniem typografii… żeby był jakiś ciąg logiczny styli tekstowych… żeby one też nie były za dużo”. M.in. teksty sekcji 2 About są teraz ustawione ręcznie, bez presetów.
+- [x] **Porządki w typografii (na koniec projektu)** - słowa Piotra (2026-12-18, rozmowa głosowa): „na końcu będziemy musieli się poważnie zastanowić nad uporządkowaniem typografii… żeby był jakiś ciąg logiczny styli tekstowych… żeby one też nie były za dużo”. M.in. teksty sekcji 2 About są teraz ustawione ręcznie, bez presetów.
   Doprecyzowane 2026-12-19 (Piotr): przejrzeć ręcznie ustawione teksty (głównie na `/about` w ED Official) - które da się podpiąć
   pod istniejące style tekstowe, a dla których naprawdę trzeba dodać nowe style.
-  2026-12-21: audyt i propozycja 8 stylów gotowe (`docs/typografia.md`), czeka na wybór Piotra; wdrożenie we Framerze po zgodzie.
+  2026-12-21: ✅ Piotr wybrał wersję bez wielkich liter, 8 stylów wdrożone w ED Official (`docs/typografia.md`). Zostało: obejrzeć w podglądzie.

@@ -5,9 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-21 · ED Official: uporządkowanie typografii - 🟡 propozycja, czeka na wybór Piotra
-- Piotr czuje, że traci kontrolę nad fontami, i zastanawia się, czy gdziekolwiek mają być wielkie litery. Chciał kompleksowej oceny i inspiracji.
-- Propozycja: te same dwa kroje, 8 stylów zamiast 22. Wersaliki: A nigdzie (rekomendacja) albo B tylko w etykiecie nad nagłówkiem. We Framerze nic nie zmienione. Szczegóły: `docs/typografia.md`.
+### 2026-12-21 · ED Official: 8 stylów tekstu, nigdzie wielkich liter - ✅ (wdrożone, bez publikacji)
+- Piotr czuł, że traci kontrolę nad fontami, i pytał, czy gdziekolwiek mają być wielkie litery. Z dwóch wersji (A nigdzie, B tylko w etykiecie nad nagłówkiem) wybrał **A**.
+- Te same dwa kroje, 8 stylów zamiast 22, wszystkie teksty podpięte. Lista i ID: `design-system.md`; mapowanie, tagi i drobne zmiany tekstów: `typografia.md`.
+- Powód: odręczne logo i szeryf są miękkie, wersaliki konkurowały z pracami; mniej wyjątków do pilnowania.
 
 ### 2026-12-21 · ED Official `/work`: nazwy prac wersalikami (Grid i List) - ❌ cofnięte tego samego wieczoru (Piotrowi nie pasowało; wrócił zwykły zapis, preset `U4oNHXQUs` usunięty, Grid znów na Caption big, `LJseoCv22` bez uppercase)
 - Piotr: nazwy projektów na liście w obu widokach pisane wielkimi literami. Tylko wygląd (textTransform uppercase), teksty w CMS bez zmian (dalej „Taniec Deszczu” itd.).

@@ -50,7 +50,7 @@ Strona projektu `/projects/:slug` pominięta (buduje ją osobny wątek).
 | Home `/` | „Main” `s4sW0h3St` bez tagu `main`; sekcje (Hero, Explore bar, Projects, footer-reveal-wrap) bez tagu `section` | dodać tagi (bez zmian układu) |
 | Home | dwa H1: „Land-Art” `tzLoNX_Bq` i „& Sculpture” `vpPlstIgh` | „& Sculpture” → P z tym samym wyglądem (albo jeden H1 z dwiema liniami) |
 | Home | max width 1680 na sekcjach Hero `m7co9cwAL` i About-wrapper `cMqXr8Vbj→section` (zamiast na wrapperze) | zostawić (zasada „Home minimum zmian”, bez tła - nic nie psuje) |
-| Projects `/projects` | brak H1 - „Projects” `pgBCekDg0` jest H2 | zmienić na H1 (wygląd bez zmian) |
+| Projects `/projects` (teraz `/work`) - ✅ 21.12: H1 to napis `kmO2Y0n7v`, etykieta to P | brak H1 - „Projects” `pgBCekDg0` jest H2 | zmienić na H1 (wygląd bez zmian) |
 | Projects | sekcje Intro-section i Projects mają max width 1680 na sobie, treść bez wrappera; sekcja „Projects” `Ka5q2LxFK` bez tagu `section` | max width przenieść na nowy „wrapper” w sekcji; tag `section` |
 | Projects | wrapper w Locations `aYLp96gD_` bez nazwy | nazwać „wrapper” |
 | About `/about` | nagłówki: H2 „About” nad H1, potem H4 (przeskok H2 → H4) | „About” → P (etykieta), H4 → H3 |

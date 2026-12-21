@@ -43,31 +43,25 @@ navi-top `kXt1_NbzS`, oba warianty): `navi-row` `n3k_QFjY7` maxWidth **1608 px**
 lewą i prawą krawędź przy każdej szerokości. Powyżej 1680 px okna całość jest wyśrodkowana, np. przy 2000 px zaczyna się na 200 px.
 Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekcja listy prac 1520, intro, stopka) jeszcze bez zmian.
 
-**ED Official - presety i komponenty listy prac (2026-12-12):** nowy preset **Works List Title** `B1A7GIm58` (Instrument Serif 400, 28 px,
-interlinia 110%, Night, h3 - tytuły w widoku List na `/projects`); reszta listy na istniejących presetach Official (Heading 2, Caption, Heading 3).
-Komponenty przeniesione z robocze: work-image-reveal `mgqTauKA6`, bar-line (switch) `njZpInVQw`, work-row curtain `y1tAX1jJE`
-(opis działania jak w robocze; ID w `framer-map.md`).
+**ED Official - 8 stylów tekstu (od 2026-12-21, decyzja Piotra: nigdzie wielkich liter).** Jedyne presety w projekcie:
 
-**ED Official - Body 1 `XPPeAIioJ` i Body 2 `Q3bQosXBo` od 2026-12-12: Instrument Serif 400** (było ABC Arizona Mix Condensed Trial 300). Body 1 od 12.12: **D 36** / T 28 / P 24 px (Desktop zmienił Piotr z 32).
+| Styl | ID | Krój | D / T / P | Interlinia | Tag | Gdzie |
+|---|---|---|---|---|---|---|
+| Serif XL | `M58DMX1xc` | Instrument Serif 400 | 132 / 100 / 56 | 80% | h1 | hero na Home (biały) |
+| Serif L | `SMF_u1Uak` | Instrument Serif 400 | 48 / 40 / 32 | 120% | h1 | tytuł strony (Work, About), nazwa pracy na jej stronie |
+| Serif M | `XPPeAIioJ` | Instrument Serif 400 | 36 / 32 / 24 | 120% (T 140%) | h2 | cytaty, nagłówki sekcji, Media / Themes / Materials, e-mail |
+| Serif S | `Q3bQosXBo` | Instrument Serif 400 | 24 / 24 / 22 | 120% | h3 | lista Practice, tytuły na kafelkach miejsc |
+| Sans | `hlV5_YYPM` | Instrument Sans 400 | 16 / 16 / 15 | 140% | p | opisy, rok i miejsce, przyciski, linki w stopce, PL i „/” |
+| Sans Medium | `LJseoCv22` | Instrument Sans 500 | 16 / 16 / 15 | 140% | p | menu, podpisy zdjęć, numery prac, aktywne Grid / List |
+| Sans Link | `DqNWHRW9F` | Instrument Sans 400 | 16 / 16 / 15 | 140% | p | linki podkreślone, miejsce na mapie i kafelku, aktywny język |
+| Sans S | `NPt4njGbH` | Instrument Sans 400 | 14 / 14 / 13 | 140% | p | etykiety nad nagłówkami, numery, licznik i materiał, „Get in touch”, Site credits, © |
 
-**ED Official - od 2026-12-12 ABC Diatype Trial → Instrument Sans** w presetach Heading 2 `XuT79LtD0`, Heading 3 `DjDtRUwix`, Caption `LGS6bhelZ`,
-Footer CAPI `ru57XDykO`, Footer CAPI Active `fZSr3Wt51` i w 7 tekstach z fontem ustawionym ręcznie (wagi 300 → 400). Official nie używa już fontów Trial.
-
-**ED Official - Heading 4 `tLQzcbNsH` (dawniej Body 3, nazwę zmienił Piotr) od 2026-12-12 ma tag h4** (było p; wariant `t9x28WBXu` też).
-Instrument Serif 18 / P 16. Był używany w podtytule hero Home `eBvZBRowr`; od 12.12 ta warstwa ma tekst „Explore Works” i preset Button (zmiana Piotra), więc Heading 4 jest obecnie nieużywany.
-
-**ED Official - preset Button `hlV5_YYPM` (2026-12-12, prośba Piotra: osobny styl na przyciski):** Instrument Sans 400, 15 px (od 12.12, było 14), interlinia 145 %, odstęp 0, biel, tag p,
-bez wersji na breakpointy. Używany w „View selected works” (`BgKX6rKnI`, komponent Intro Subtext `vTPnZsDE8`, oba warianty) i „Read more” w About na Home (`dFlKp6nsT`, D/T/P; wcześniej Caption). Tekst bez ręcznych nadpisań fontu - wygląd zależy tylko od presetu.
-Podkreślenie „Read more” (`uQzebqCsa`, komponent read-more-underline) ma stałą szerokość 76 px - przy zmianie rozmiaru Button sprawdź, czy nadal pokrywa tekst (przy 15 px tekst ma 74 px). Strzałka przy „View selected works” (`G2iXyB9XD`) jest zaczepiona z prawej i przesuwa się sama.
-Inne przyciski (Back to top, Grid / List, Explore projects) są nadal na Heading 2 (wersaliki, h2). Tablica Fonty nie ma jeszcze wiersza Button.
-
-**ED Official - tablica typografii (2026-12-12):** design page **Fonty** `hGGeRWpBi`, ramka „Typografia - ED Official” `I5wfzkoxQ`:
-2 kroje (Instrument Serif, Instrument Sans; ABC Arizona i ABC Diatype zastąpione 12.12) i 12 presetów z parametrami, miejscem użycia i próbką. **Tablica nie używa stylów tekstowych** (prośba Piotra, 2026-12-12) - wszystkie teksty mają wartości wpisane ręcznie (próbki: wartości presetu w rozmiarze Desktop).
-Stan 12.12: Intro Statement nieużywany; font bez presetu (Instrument Sans, dawniej ABC Diatype) w practice-num-01..04 (Home), Footer Bar „Reach out”, 
-work-image-reveal Title (Intro Subtext label od 12.12 na presecie Button). Przy zmianie presetów popraw na tablicy i opisy, i próbki (nie zmieniają się same).
-
-**Caption big Underline** `fl31KKH4U` (ED Official, 2026-12-15): kopia Caption big (Instrument Sans 15 / 15 / 14 px, 140 %, -0,02 em, Text Black) + podkreślenie offset 3 px, grubość 0,05 em. Użycie: adres (link do mapy) w Locations tile. Na tablicy Fonty jeszcze bez wiersza.
-**Links** `DqNWHRW9F` (ED Official, 2026-12-21, prośba Piotra): Instrument Sans 400, 15 px Desktop / 14 px Tablet i Phone, 140 %, -0,02 em, Text Black, podkreślenie offset 3 px, grubość 0,05 em. Folder Text Styles › Body. Użycie: linki tekstowe, na razie dymki przy pineskach w Locations (map frame).
+- Nowy tekst dostaje jeden z tych 8 stylów. Bez ręcznych rozmiarów, bez wersalików, bez nowych presetów „na jeden raz”.
+- Kolor presetów to Text Black (Serif XL biały). Na ciemnym tle jasny kolor ustawia się na warstwie, **także na Phone / Tablet** (repliki mają własne nadpisania; po zmianie koloru presetu sprawdzić cytat na Home).
+- Podkreślenia rysowane mają stałą szerokość: „Read more” `uQzebqCsa` 79 / 79 / 74 px, „Get in touch” `gGN8_IW__` 80 / 80 / 74 px. Po zmianie rozmiaru Sans / Sans S sprawdzić, czy pokrywają tekst. Strzałka w hero `FkWyMEgp5`: centerAnchorX 50.65% / 50.95%, Phone left 102 px.
+- Stare presety (Heading 2-4, Body 1-3, Caption…, Button…, Footer…, Links, Work Title, Works List Title) usunięte lub przemianowane; mapowanie w `typografia.md`.
+- Tablica **Fonty** (design page `hGGeRWpBi`, ramka `I5wfzkoxQ`) pokazuje te 8 stylów (21.12). Nie używa presetów (prośba Piotra), więc po zmianie stylu poprawić ją ręcznie.
+- Komponenty listy prac: work-image-reveal `mgqTauKA6`, bar-line (switch) `njZpInVQw`, work-row curtain `y1tAX1jJE` (ID w `framer-map.md`).
 
 ## Kolory
 
@@ -111,7 +105,7 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 (Alpha, cover). Maska jest w pełni kryjąca, jasność kreski ustawia **opacity warstwy** (standard: 36% dla `bar-line`,
 45% dla `Navi-line`; od 2026-11-28, wcześniej 45% siedziało w pliku maski).
 
-## Typografia — presety tekstu
+## Typografia - presety tekstu (tylko ED robocze; ED Official wyżej)
 
 | Preset | ID | Font | Rozmiar D / T / P | Interlinia | Rola |
 |---|---|---|---|---|---|
@@ -209,6 +203,3 @@ Ikony: zestaw z ikonami `Copy`, `Arrow Down`, `Facebook`, `Instagram` (+ własne
   logotyp „Ewa Dąbrowska” + przyszły znak artystki. Docelowo 6 pozycji menu (zob. brief.md).
 - **Menu = wariant komponentu, nie overlay** (2026-11-20). Nowe pozycje menu dodawaj w `nav-menu` wariantu
   primary (Desktop White) — trafią do wszystkich wariantów.
-
-- Preset tekstu **Caption big L (lista)** `LJseoCv22` (2026-12-21): Instrument Sans 500, 16/16/15 px; tytuł i numer w widoku List na `/work`.
-- Preset tekstu **Button Medium (aktywny)** `dLjCxsBfF` (2026-12-21): Instrument Sans 500, 15 px; aktywna pozycja przełącznika Grid / List.
