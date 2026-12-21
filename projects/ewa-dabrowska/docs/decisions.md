@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`: ten sam numer pracy w Grid i List + tytuł listy fontem z Grid - ✅
+- Prośby Piotra: „na widoku grid na lewo od nazwy projektu dodaj ten sam numerek co na liście” i „font nazwy projektu w widoku list taki sam jak w widoku grid”.
+- Grid ma 4 osobne listy CMS (kolumny), więc automatyczny numer pozycji byłby w każdej kolumnie inny. Dlatego nowe pole CMS **Works no.** (liczba) wypełnione 1-22 wg obecnej kolejności prac w CMS; z niego biorą numer obie wersje (format 01, 02…).
+- **Uwaga:** po zmianie kolejności prac w CMS albo dodaniu nowej pracy trzeba poprawić Works no. (numery nie przeliczą się same) - poprosić Claude.
+- Grid: komponent work-image-reveal dostał kontrolkę Number i szary numer (Text Grey) na lewo od tytułu; puste pole = brak numeru.
+- Lista: tytuł pracy presetem `LGS6bhelZ` (ten sam co tytuł w Grid), kolor Text Black; wcześniej duży szeryfowy preset.
+
 ### 2026-12-21 · ED Official `/work`, widok List: numer | tytuł z lokalizacją | rok | strzałka - ✅ (Preview do sprawdzenia przez Piotra)
 - Prośba Piotra: „kolumnę z lokalizacją daj w tej samej kolumnie co tytuł pracy, pod tytułem. Zamiast kolumny z lokalizacją daj kolumnę z rokiem. Zamiast pierwszej kolumny z rokiem daj kolumnę z numeracją od 01 do tyle, ile jest prac”.
 - Desktop / Tablet: 01, 02… (numer pozycji na liście, liczony automatycznie - po zmianie kolejności w CMS numery same się przesuną) | tytuł, pod nim lokalizacja ze skrótem państwa | rok | strzałka.
