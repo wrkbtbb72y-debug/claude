@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`, widok List: lokalizacja znów osobną kolumną - ✅
+- Prośba Piotra: „na liście zrób z lokalizacji osobną kolumnę na prawo od nazwy pracy”.
+- Desktop / Tablet: numer | tytuł | lokalizacja (skrót państwa) | rok | strzałka. Technicznie: meta pod tytułem (`xs1PkgvUY`) ukryta, kolumna side (`cq4sXRKa4`, Location `Vrx8uPONV`) widoczna.
+- Phone bez zmian: lokalizacja pod tytułem, rok po prawej.
+
 ### 2026-12-21 · ED Official `/work`: aktywna pozycja przełącznika Grid / List grubsza + numer widoczny w komponencie - ✅
 - Prośba Piotra: „zaznaczona pozycja niech ma font o jeden stopień grubszy”. Nowy preset **Button Medium (aktywny)** `dLjCxsBfF` (kopia „Button”, Instrument Sans 15px, waga 500 zamiast 400). Każda etykieta przełącznika ma dwie wersje: „label (active, medium)” (`v97J11Kcw` Grid, `SPhftXLJD` List) i „label (inactive)” (`KkzAOajDP`, `xwoIjN8ck`); widoczność zależy od zmiennej View.
 - Piotr: „na komponencie kafelka nie ma numerku”. Kontrolka Number w work-image-reveal ma teraz domyślnie „01.” (podgląd na canvasie komponentu); instancje na `/work` i tak biorą numer z CMS.
