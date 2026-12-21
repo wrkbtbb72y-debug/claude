@@ -3901,3 +3901,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-21 (wieczór) - About, sekcja 2: Tablet też 1fr + 1fr
 
 - **Decyzja (Piotr):** na tablecie kolumny tak jak na desktopie, po 1fr. Wykonane na replikach `PF3Ja7o5PORiib6YUZ` i `PF3Ja7o5PpFjenpbkA` (ten sam sposób: relative → 1fr → sticky, top 52). Lead dalej w 4 liniach, więc znaczniki animacji bez zmian.
+- (cd., 2026-12-21, wieczór) Prośba Piotra: większe paddingi wokół linku i ikony. Desktop/Tablet **9 / 14** (było 7 / 10), bottom **-2 px**; Phone **8 / 12** (było 6 / 8), bottom **-4 px** (dymek dalej wyśrodkowany do wysokości pineski). Odstęp pineska - dymek bez zmian: 8 px (Phone 7 px).
