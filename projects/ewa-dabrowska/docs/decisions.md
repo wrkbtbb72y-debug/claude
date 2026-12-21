@@ -8,7 +8,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-21 · Słowo „Work” zamiast „Projects” na całej stronie - ✅ (teksty widoczne: po kolei, za zgodą Piotra)
 - Ustalenie Piotra (rozmowa głosowa): wszędzie używamy słowa **„work”** w różnych odmianach (Work, works, Selected Works), **nigdzie „projects”**. Dotyczy ED Official.
 - **Mały nagłówek w intro `/projects`** (`pgBCekDg0`, Heading 2, D/T/P): „Projects” → **„Selected Works”** (zgoda Piotra 21.12).
-  **Wersja polska:** w tym miejscu musi się pojawić słowo **„praca”** (np. „Wybrane prace”) - prośba Piotra 21.12.
+  **Wersja polska:** w tym miejscu musi się pojawić **„Wybrane prace”** (słowo „praca”) - ustalenie Piotra 21.12.
 - Nazwy warstw zmienione od razu (porządek): Home `dQYZirZP5` „Work”, `NIDGqjSho` „Work text”, `TKyIamanV` „Button Work”; strona `/projects` „Work”, sekcja `Ka5q2LxFK` „work list”; strona CMS `/projects/:slug` „Work detail”; navi-top `R8FL3377K` „nav-link Work”, `vhC2TL65T` „Work”; presety „Work Title” `OKDL7wDij`, „Work Label” `UUGsMB4w5`; folder komponentów „Work” `NXOT5LX6e`.
 - Pozostałe widoczne teksty, adresy URL (`/projects`) i kotwice (`projects-intro`, `projects-bar-hide`) - tylko propozycje, czekają na zgodę (backlog).
 
