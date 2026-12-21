@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`, widok List: skróty państw w kolumnie lokalizacji - ✅
+- Prośba Piotra: „tutaj skrótowo pisz nazwy państw” (kolumna lokalizacji, Desktop / Tablet).
+- Kody ISO: Poland → PL, France → FR, Slovakia → SK, Germany → DE, Hungary → HU, Armenia → AM (np. „Warsaw, PL”). „Private Collection” bez zmian.
+- Zrobione bez zmiany CMS: tekst `Vrx8uPONV` zamienia całe znane wartości pola Location (transform convertFromString, 12 wartości). **Uwaga:** nowa praca z nową lokalizacją pokaże pełną nazwę kraju, dopóki nie dopisze się jej do listy zamian. Lokalizacja na Phone (pod tytułem) i na stronie pracy - pełna nazwa, bez zmian.
+
 ### 2026-12-21 · ED Official `/work`, widok List: kolumna lokalizacji zamiast kategorii - ✅ (Preview do sprawdzenia przez Piotra)
 - Prośba Piotra (zrzut kolumny kategorii): „zamiast tej kolumny daj kolumnę lokalizacji”.
 - Desktop / Tablet: w środkowej kolumnie lokalizacja (`Vrx8uPONV`) zamiast kategorii; pod tytułem już nic (lokalizacja nie powtarza się), więc wiersze są niższe. Układ: tytuł | lokalizacja | rok.
