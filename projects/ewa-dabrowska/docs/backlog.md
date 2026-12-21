@@ -129,6 +129,10 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 
 - [ ] Po publikacji sprawdzić na iPhonie: paski zawsze białe (Home, Projects, stopka).
 
+## ED Official: pasek nawigacji zawsze widoczny (2026-12-21)
+
+- [ ] Sprawdzić w Preview (D / T / P): pasek nie chowa się przy scrollu w dół, kolor zmienia się od sekcji, na stopce ciemny.
+
 ## ED Official: pasek nawigacji przy stopce (2026-12-15)
 
 - [ ] Sprawdzić w Preview (Home i /projects, Desktop / Tablet / Phone): na stopce wysuwa się top-bar (ciemny), Footer Bar się nie pokazuje, przy scrollu w górę pasek zostaje; czy przełączenie wariantu biały/czarny nie odpala ponownie animacji wejścia (load-in) - szczegóły w decisions.md.
