@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`, List: mniejszy odstęp numer-nazwa - ✅
+- Prośba Piotra: „zmniejsz odległość od numerka do nazwy projektu”. Kolumna numeru `eXFwda7xu` 64px → 40px (Desktop i Tablet); nazwa zaczyna się 44px od początku numeru, puste miejsce za „01.” ok. 16-20px (było ok. 40px).
+
 ### 2026-12-21 · ED Official `/work`, Grid: odstęp zdjęcie-podpis 10px - ✅
 - Prośba Piotra: odległość od nazwy do obrazka kafelka z 8 na 10 px. Gap wariantów komponentu work-image-reveal (`KiyCdCMQm`, `QId4wbNB4`, `lGKF24aRz`) = 10px.
 
