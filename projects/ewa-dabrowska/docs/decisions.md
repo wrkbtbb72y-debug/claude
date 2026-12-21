@@ -3721,3 +3721,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Owal twarzy przerysowany bliżej zdjęcia: szerokie, zaokrąglone czoło, proste boki, lekkie poszerzenie przy żuchwie (wcześniej kształt „ogórka”).
 - Oczy po analizie zdjęcia: oczodoły to płaskie, wydłużone „poduszki” powiek otwarte od strony nosa (wcześniej pełne koła jak okulary); szpara prawie prosta z lekkim zagięciem w dół przy nosie; źrenica jako mała kropka w wewnętrznej połowie; brwi usunięte (łuk brwiowy to górna krawędź oczodołu); zmarszczki od kącików oczu zaczynają się pod oczodołami.
 - Zmiany wprowadzone w edytowalnym wektorze na stronie „grafiki” (gmLjFAN6E / eiipRTa9R); usunięte warstwy Brew lewa/prawa. Do CMS (pole Graphic) trafi dopiero po akceptacji.
+
+## 2026-12-21 - Maska (Rzeźby kameralne): wektor z rysunku Piotra
+- Piotr narysował maskę sam (PNG); zwektoryzowana wiernie (linie środkowe, wygładzone krzywe) i podmieniona w miejsce mojej wersji na stronie „grafiki” (gmLjFAN6E / eiipRTa9R, teraz 48×98, 43 edytowalne ścieżki).
+- Grubość jak w innych grafikach: obrys 1.89 px, linie wewnętrzne 1 px (proporcja jak w rysunku), kolor token nsNStuS4a, bez przezroczystości.
+- Pliki: project-files/ewa-dabrowska/strona-projektu/grafika-rzezby-kameralne.svg i -270x356.svg. Do CMS (pole Graphic) po akceptacji.
