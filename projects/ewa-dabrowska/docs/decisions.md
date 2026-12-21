@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official: uporządkowanie typografii - 🟡 propozycja, czeka na wybór Piotra
+- Piotr czuje, że traci kontrolę nad fontami, i zastanawia się, czy gdziekolwiek mają być wielkie litery. Chciał kompleksowej oceny i inspiracji.
+- Propozycja: te same dwa kroje, 8 stylów zamiast 22. Wersaliki: A nigdzie (rekomendacja) albo B tylko w etykiecie nad nagłówkiem. We Framerze nic nie zmienione. Szczegóły: `docs/typografia.md`.
+
 ### 2026-12-21 · ED Official `/work`: nazwy prac wersalikami (Grid i List) - ❌ cofnięte tego samego wieczoru (Piotrowi nie pasowało; wrócił zwykły zapis, preset `U4oNHXQUs` usunięty, Grid znów na Caption big, `LJseoCv22` bez uppercase)
 - Piotr: nazwy projektów na liście w obu widokach pisane wielkimi literami. Tylko wygląd (textTransform uppercase), teksty w CMS bez zmian (dalej „Taniec Deszczu” itd.).
 - List: preset Caption big L (lista) `LJseoCv22` dostał uppercase. Grid: nowy preset **Caption big Upper (tytuł Grid)** `U4oNHXQUs` (kopia Caption big 15/15/14 + uppercase) na tytule `ZozyjWv8S` w 3 wariantach work-image-reveal. Caption big `LGS6bhelZ` bez zmian, bo używają go też Home, stopka i lokalizacje.

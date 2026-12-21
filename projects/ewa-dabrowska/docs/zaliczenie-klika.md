@@ -57,7 +57,7 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 | 6 | Sekcje zawierają Wrappery z Max Width, które ograniczają skalowanie contentu na szerokim viewporcie. | ❓ | Brak informacji w dokumentacji | Sprawdzić sekcje Home na 1920 px; dodać wrappery, jeśli brak |
 | 7 | Strona jest w pełni responsywna, przetestowana na rozdzielczości od 1920px do 390px. | 🟡 | 3 breakpointy; znany błąd: szare paski po bokach About (`backlog.md` P0) | Naprawić paski; przetestować 1920 / 1440 / 1200 / 810 / 390 (screenshoty) |
 | 8 | Strona zawiera conajmniej 3 breakpointy. | ✅ | Desktop 1200 · Tablet 810 · Phone 390 (`framer-map.md`) | Nowe podstrony też z 3 breakpointami |
-| 9 | Utworzone są responsywne style tekstowe, pod które podpięte są warstwy tekstowe. | 🟡 | 13 presetów z rozmiarami D / T / P (`design-system.md`) | Sprawdzić, czy **wszystkie** teksty mają preset (żadnych „luźnych” stylów) |
+| 9 | Utworzone są responsywne style tekstowe, pod które podpięte są warstwy tekstowe. | 🟡 | 13 presetów z rozmiarami D / T / P (`design-system.md`) | Sprawdzić, czy **wszystkie** teksty mają preset (żadnych „luźnych” stylów). Audyt 21.12 (ED Official): 12 tekstów bez presetu, lista w `typografia.md` |
 | 10 | Utworzone są style kolorystyczne, pod które podpięte są warstwy wykorzystujące kolor. | ✅ | Tokeny Ink / Paper / Line / Muted podpięte w 24 miejscach (2026-11-15) | Pilnować tokenów na nowych podstronach |
 | 11 | Projekt musi zawierać komponenty – top-bar i footer, ujęte w Layout template. Więcej komponentów jest mile widziane. | 🟡 | Komponenty Nav Bar i Footer Bar są; Layout Template **Strona ze stopką** (2026-11-30, `/prace`) ma stopkę, Footer Bar i od 2026-12-06 górny pasek navi-top | Stopkę zamienić w komponent (`backlog.md` P1) |
 
