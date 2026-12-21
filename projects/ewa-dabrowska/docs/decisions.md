@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`, List: wyższe wiersze - ✅
+- Piotr: „każdy wiersz na widoku list trochę wyższy”. Padding wiersza `r4inptKm3` góra/dół: Desktop/Tablet 16 → 24px (wiersz ok. 54 → 70px), Phone 16 → 20px (ok. 82 → 90px; rok `Joc0JAvEg` absolute top 20 → 24).
+
 ### 2026-12-21 · ED Official `/work`, List: numer-nazwa stałe 8px jak w Grid - ✅
 - Piotr: „daj tyle samo, ile na widoku grid”. Numer `eXFwda7xu` przeniesiony do info `QwMIvc487` (pierwsze dziecko), szerokość auto; info na Desktop/Tablet poziome z gap 8px, na Phone pionowe (numer tam ukryty). Nazwy nie stoją już w równej kolumnie: każda zaczyna się 8px za swoim numerem (świadomie, decyzja Piotra). Zastępuje wcześniejszą stałą kolumnę numeru (64 → 40 → 32px).
 
