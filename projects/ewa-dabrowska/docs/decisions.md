@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`, List: równiejsze odstępy między kolumnami - ✅
+- Piotr: odstęp między kolumną lat a strzałkami był nieproporcjonalnie duży; wyrównać bez ruszania odstępu numer-nazwa (8px).
+- Szerokości kolumn Desktop/Tablet: numer+nazwa `QwMIvc487` 2fr, lokalizacja `cq4sXRKa4` 2fr, rok `Joc0JAvEg` 1fr (było 1fr / 1fr / 1fr), strzałka 64px. Puste miejsce między kolumnami wyszło podobne (Desktop ok. 210-270px). Phone bez zmian.
+
 ### 2026-12-21 · ED Official `/work`, List: wyższe wiersze - ✅
 - Piotr: „każdy wiersz na widoku list trochę wyższy”. Padding wiersza `r4inptKm3` góra/dół: Desktop/Tablet 16 → 24px (wiersz ok. 54 → 70px), Phone 16 → 20px (ok. 82 → 90px; rok `Joc0JAvEg` absolute top 20 → 24).
 
