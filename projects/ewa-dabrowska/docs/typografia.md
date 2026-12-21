@@ -26,11 +26,12 @@ Dwa kroje: Instrument Serif 400, Instrument Sans 400/500. To zostaje. Presetów:
 | Work Label | sans 500 | 12 | WERSALIKI, +.08em, nieużywany |
 | Caption big | sans 500 | 15/15/14 | |
 | Caption big L (lista) | sans 500 | 16/16/15 | |
-| Caption big Underline and Links | sans | 15/14/14 | podkreślony |
-| Button / Button Medium | sans 400 / 500 | 15 | |
-| Footer CAPI / CAPI Active | sans 500 / 400 | 14 | +.06em |
-
-(Tabela ma 21 wierszy na 22 presety; pełną listę odczytać z Framera przed wdrożeniem.)
+| Caption big Underline `fl31KKH4U` | sans | 15/15/14 | podkreślony |
+| Links `DqNWHRW9F` | sans | 15/14/14 | podkreślony |
+| Button | sans | 15 | |
+| Button Medium | sans 500 | 15 | |
+| Footer CAPI | sans 500 | 14 | +.06em |
+| Footer CAPI Active | sans | 14 | +.06em |
 
 - **Wersaliki widoczne na stronie mają 5 odmian:** Heading 2 (etykiety Selected Works, About, lokalizacja na stronie pracy), Heading 3 (Practice, Get in touch), Caption small (numery na Home, Site credits, ©, Copied to clipboard), Caption XS (licznik i materiał na kafelkach), Footer Serif Link (Instagram, Facebook).
 - **12 tekstów ustawionych ręcznie:** About 6 (tytuły Media/Themes/Materials serif 44px `IeTaBB_Xd`, `CWWr3QrcC`, `jHh76mFF9`; opisy sans 16/24px z tagiem h4 `vYhMsi07b`, `zX7EQ23qt`, `RgMOeCL_0`), Locations tile 4 (stary wariant „No border”: `A6GMMmz_T`, `tUDNh07Vt`, `Soi0HDBho`, `TPVF5GOPB`), etykieta Tile button `SrdltNp3Y`, Footer Bar `sFTQG3eDi`.
