@@ -437,3 +437,4 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] **Porządki w typografii (na koniec projektu)** - słowa Piotra (2026-12-18, rozmowa głosowa): „na końcu będziemy musieli się poważnie zastanowić nad uporządkowaniem typografii… żeby był jakiś ciąg logiczny styli tekstowych… żeby one też nie były za dużo”. M.in. teksty sekcji 2 About są teraz ustawione ręcznie, bez presetów.
   Doprecyzowane 2026-12-19 (Piotr): przejrzeć ręcznie ustawione teksty (głównie na `/about` w ED Official) - które da się podpiąć
   pod istniejące style tekstowe, a dla których naprawdę trzeba dodać nowe style.
+  2026-12-21: audyt i propozycja 8 stylów gotowe (`docs/typografia.md`), czeka na wybór Piotra; wdrożenie we Framerze po zgodzie.
