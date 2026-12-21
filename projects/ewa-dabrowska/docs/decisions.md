@@ -3664,3 +3664,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja (Piotr):** nowe zdjęcie (szerszy kadr, 1413 × 1847 px, asset `uUkpXBPAOk6D31DNYDxXymMrgU.jpg`) w `cBNhnxdUx`; tekst i zdjęcie mają równe kolumny (było 2fr + 1fr). Zastępuje zdjęcie 1067 × 1952 z rana.
 - **Wykonanie:** Framer odrzuca zmianę szerokości fr na kolumnie sticky `ORiib6YUZ`, więc została 2fr, a ramka zdjęcia `pFjenpbkA` dostała 2fr (Desktop, Tablet) - efekt to równe połowy. W panelu widać „2fr / 2fr”, nie „1fr / 1fr”. Phone bez zmian (ramka 280 × 358).
 - Wiersze Media / Themes / Materials dalej 2fr + 1fr (Piotr mówił tylko o tekście i zdjęciu).
+
+## 2026-12-21 - About, sekcja 2: podział tekst 1,5 : zdjęcie 1
+
+- **Decyzja (Piotr):** pół na pół dawało za szerokie zdjęcie; ma być tekst 1.5fr, zdjęcie 1fr.
+- **Wykonanie:** kolumna sticky `ORiib6YUZ` zostaje 2fr (Framer nie pozwala zmienić), ramka zdjęcia `pFjenpbkA` = 1.33fr (Desktop, Tablet), czyli ta sama proporcja 1,5 : 1. Phone bez zmian.
