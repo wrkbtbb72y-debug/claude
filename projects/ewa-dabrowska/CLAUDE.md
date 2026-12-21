@@ -31,7 +31,7 @@ są względem tego folderu** (np. `docs/brief.md` = `projects/ewa-dabrowska/docs
 |---|---|---|
 | `docs/brief.md` | Kim jest artystka, cel strony, odbiorcy, ton | Przed każdą zmianą treści lub nową sekcją |
 | `docs/design-system.md` | Kolory, typografia (ID presetów), komponenty, ruch | Przed każdą zmianą wizualną |
-| `docs/typografia.md` | Audyt fontów, propozycja 8 stylów, wielkie litery, inspiracje | Przed zmianą stylów tekstu |
+| `docs/typografia.md` | System 8 stylów (bez wielkich liter), mapowanie starych, audyt, inspiracje | Przed zmianą stylów tekstu |
 | `docs/framer-map.md` | Strony, sekcje, ID węzłów, kotwice, triggery scrolla | Przed edycją we Framerze |
 | `docs/content-guidelines.md` | Język PL/EN, ton, alt-teksty, nazewnictwo prac | Przy pisaniu copy |
 | `docs/galeria-inspiracje.md` | 8 przykładów galerii ze stron projektów artystów (zrzuty 1200 px, ocena natywności) + propozycja układu | Przy projektowaniu galerii na stronie projektu |

@@ -1,10 +1,28 @@
-# Typografia: audyt i propozycja systemu (2026-12-21)
+# Typografia: audyt i system 8 stylów (2026-12-21)
 
-Status: 🟡 propozycja, czeka na wybór Piotra (A albo B). We Framerze nic nie zmienione.
+Status: ✅ Piotr wybrał A (nigdzie wielkich liter); 21.12 wdrożone w ED Official, bez publikacji. ID stylów: `design-system.md`.
 Strona dla Piotra (porównanie wersji, style, inspiracje): https://claude.ai/artifact/2BAiJN5K8YMpJvAhDxxKEf
 Pliki strony: `/mnt/project-files/ewa-dabrowska/typografia/`.
 
-## Audyt ED Official (tylko odczyt)
+## Wdrożenie (21.12)
+
+| Było | Jest |
+|---|---|
+| Heading 1 | Serif XL |
+| Body 3, Intro Statement, Work Title | Serif L |
+| Body 1, tytuły Media / Themes / Materials (ręczne 44 px) | Serif M |
+| Body 2 | Serif S |
+| Button, Footer Serif Link, opisy na About, miejsce / rok na liście, Go Back, PL i „/” | Sans |
+| Caption big (nazwy, podpisy), Caption big L, Button Medium, menu (Footer CAPI) | Sans Medium |
+| Links, Caption big Underline, Footer CAPI Active | Sans Link |
+| Heading 2, Heading 3, Caption small, Caption XS | Sans S |
+
+- 14 starych presetów usuniętych. Każdy tekst ma styl, żaden nie jest pisany wersalikami (sprawdzone na wszystkich stronach, komponentach i breakpointach).
+- Teksty zmienione przy okazji: „get in touch” na „Get in touch”; materiały na kafelkach miejsc wielką literą (Alder branches, Reed, Willow, Sticks from sawmill).
+- Tagi: `/work` ma teraz H1 `kmO2Y0n7v` (etykieta `pgBCekDg0` to p); opisy na About to p zamiast h4. Dwa H1 na Home zostały na porządki struktury.
+- Sprawdzone na zrzutach canvasu D / T / P (Home, Work Grid i List, About, strona pracy, stopka). W podglądzie (Preview) jeszcze nie.
+
+## Audyt ED Official sprzed zmiany
 
 Dwa kroje: Instrument Serif 400, Instrument Sans 400/500. To zostaje. Presetów: 22 (rozmiary Desktop / Tablet / Phone).
 
