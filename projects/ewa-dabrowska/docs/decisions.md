@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`, widok List: jasne tło hover tylko na szerokość kreski - ✅ (Preview do sprawdzenia przez Piotra)
+- Prośby Piotra: „kolor rozwija się tylko na szerokość taką jak kreska” i „ładny jasny kolor, żeby nie zmieniać koloru fontu”.
+- Kurtyna hover `VQeNYxDrF` (D/T/P): left/right −3000 → **0 px** - tło kończy się tam, gdzie kreska między wierszami (paddingi sekcji 40 / 24 px), a nie na krawędziach ekranu.
+- Kolor kurtyny (wipe `FuZYSfLNQ` w komponencie `work-row curtain`): Night → nowy token **Row Hover** `s0h658AY7` **#F0EFEB** (ciepła, bardzo jasna szarość).
+- Teksty wiersza: wyłączony blend Difference (był potrzebny tylko do jaśnienia napisów na czarnym tle). Tytuł `hpqjD0NJd`: ręczny rgb(228,228,228) → token **Text Black**; miejsce, rok, kategoria: token Text Grey (bez zmian; bez blendu wyglądają o odcień ciemniej niż wcześniej, zgodnie z tokenem).
+- Ruch bez zmian (wjazd od dołu, 0,45 s). Preview nie sprawdzony przez Claude - przeglądarka Claude nie jest zalogowana do Framera. Cofnięcie: historia wersji Framera.
+
 ### 2026-12-21 · Słowo „Work” zamiast „Projects” na całej stronie - ✅ (teksty widoczne: po kolei, za zgodą Piotra)
 - Ustalenie Piotra (rozmowa głosowa): wszędzie używamy słowa **„work”** w różnych odmianach (Work, works, Selected Works), **nigdzie „projects”**. Dotyczy ED Official.
 - **Mały nagłówek w intro `/projects`** (`pgBCekDg0`, Heading 2, D/T/P): „Projects” → **„Selected Works”** (zgoda Piotra 21.12).
