@@ -3642,3 +3642,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja (Piotr):** kreska pod Ewą (`kc3MFFlN1` „Ziemia”) dostała ten sam Scroll Transform co ramka grafiki `FXZCkmLaG` „1 - Ewa i brzoza”: onScroll, viewport start, y 0 → -160 px. Dzięki temu linia i grafika jadą razem. Wszystkie trzy breakpointy.
 - Niesprawdzone w przewijanym Preview (tu się nie da); statyczne zrzuty bez zmian.
 - (cd., 2026-12-21) Prośba Piotra: dymek wyśrodkowany względem **całej wysokości pineski** (nie kółka). Desktop/Tablet bottom **0 px** (było 4), Phone **-2 px** (było 2).
+
+## 2026-12-21 - About, intro: kreska znika ze scrollem jak na Projects (+ Scroll Transform zostaje)
+
+- **Decyzja (Piotr):** kreska pod Ewą ma ten sam efekt co kreska na Projects (zwija się od prawej do lewej przy scrollu w dół, wraca od lewej do prawej przy scrollu w górę) i dodatkowo zachowuje Scroll Transform y 0 → -160 px. To zastępuje wpis wyżej o samym Scroll Transform.
+- **Wykonanie:** w sekcji `fNRC4CKvW` nowa instancja komponentu „bar-line (switch)” `njZpInVQw`: `vW3PYzC3E` „bar-line (ziemia, znika ze scrollem)” - absolute, left/right 40 (Tablet 24, Phone 16), bottom 40.3 (Phone 40.8), wysokość 3, width 100px przy obu pinach (auto dawało 200 px). Ma `scrollVariantEffect` (Visible `bMvGiCha0` / Hidden `Gw1NccVAS`) i `styleTransformEffect` skopiowany z `FXZCkmLaG`.
+- **Znaczniki:** w `Main` `Iew9J7iGT` ramka `VIImChjV9` „scroll-markers (kreska intro)” z `s_y0n2sHS` (`about-line-show`, 0-30 px) i `RVD9GwAb5` (`about-line-hide`, od 30 px do końca). Nie usuwać.
+- **Stara ziemia** `kc3MFFlN1` ukryta (`visible:false`) na D/T/P, nie usunięta; jej Scroll Transform zdjęty. Nowa kreska leży w tym samym miejscu (zmierzone na zrzutach, ten sam kształt ścieżki).
+- Kępki trawy są częścią grafiki Ewy (`R50udZi92`), więc nie znikają razem z kreską.
+- Niesprawdzone w przewijanym Preview.
