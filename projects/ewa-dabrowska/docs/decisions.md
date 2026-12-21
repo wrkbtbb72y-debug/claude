@@ -3765,3 +3765,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Krok ręczny (API nie wpina zmiennej szablonu jako celu efektu):** w szablonie Navi-Footer → top-bar → Effects → Scroll Variant → dodać sekcję „Navi szary od sekcji” → wariant „Navi grey (Locations)” (na każdym breakpoincie, jeśli efekt nie jest wspólny).
 - Stopka: w istniejącym override `withNaviReveal` zmieniona tylko stała wariantu na stopce (`X9aezXAzQ` → `dXwdV8c94`), żeby pasek miał szare tło stopki. Bez nowej logiki.
 - Powrót: usunąć fill z wariantów / historia wersji Framera.
+
+### 2026-12-21 · ED Official: pasek bez hamburgera, linki Work · About · Contact przy prawej krawędzi
+- Prośba Piotra: „usuń ikonę hamburgera z paska i zostaw samo Work, About i Contact przy prawej krawędzi”. Wykonane na wszystkich breakpointach (komponent wspólny).
+- navi-top `kXt1_NbzS`: hamburger `M6zZu2sto` ukryty (`visible: false`, nie usunięty - do powrotu, gdy powstanie ekran menu). Nowy link **nav-link Contact** `F8m4TlFiq` (tekst `Sk8wlHDiq`, preset jak Work/About) w `nav-links` `X8S4AIqjW`.
+- Link Contact: zmienna komponentu „Contact link” `WpOIUvyhj` ← zmienna szablonu Navi-Footer „Contact link” `csj_2bsl2` (jak „Back to top link”). Wartości na stronach: `/#contact`, `/work#contact`, `/about#contact`, strona projektu `/work/:FFbJUpHDa#contact` (z bieżącą pracą). Cel: znacznik 1×1 px **contact-marker (link Contact)** (absolute, dół `main`, elementId `contact`) na każdej stronie: Home `tFoOI9hw4`, Work `PjL7zTIxE`, About `cS0CZh2Kp`, projekt `kPkqzIkCu`. Węzły szablonu nie mają id na opublikowanej stronie, więc znacznik jest na stronach, nie w stopce. Nowa strona = dodać znacznik i wartość zmiennej.
+- Zmienna „Links-hamburger gap” nie ma już wpływu (hamburger ukryty).
