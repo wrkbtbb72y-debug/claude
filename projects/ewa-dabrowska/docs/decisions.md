@@ -3875,3 +3875,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Wykonanie:** `ORiib6YUZ` `positionStickyTop` 12 → 44 (Tablet 4 → 52). Z paddingiem kolumny (40 / 32) góra tekstu staje 84 px od góry ekranu, czyli 24 px pod paskiem.
 - **Animacja słów przesunięta o tyle samo**, żeby zaczynała się w chwili zatrzymania tekstu: `hqKBeMT4B` top -44, bottom 244 (Tablet -52 / 292); `hE8iPE1wl` wysokość 264 (Tablet 312). Zasada: zmiana sticky top o X = top kontenera -X, bottom i wysokość znacznika końca +X.
 - Niesprawdzone w przewijanym Preview.
+
+## 2026-12-21 (wieczór) - About, sekcja 2: Tablet też 1fr + 1fr
+
+- **Decyzja (Piotr):** na tablecie kolumny tak jak na desktopie, po 1fr. Wykonane na replikach `PF3Ja7o5PORiib6YUZ` i `PF3Ja7o5PpFjenpbkA` (ten sam sposób: relative → 1fr → sticky, top 52). Lead dalej w 4 liniach, więc znaczniki animacji bez zmian.
