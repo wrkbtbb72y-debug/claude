@@ -3862,3 +3862,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Strona projektu `/work/:slug` (zgoda Piotra tego samego dnia): linia `dBilkSoWz` (osobna kopia, ścieżki `aM_13M3so` i `uHO1nzg8I`) też **1,2 -> 1 px**, wszystkie breakpointy. Zmiana grubości w przyszłości = poprawić oba miejsca.
 - 2026-12-21: odstęp między linkami Work · About · Contact („Links gap” `VyGydYDfE` na `top-bar`) = **24 px na wszystkich breakpointach** (Piotr; było D 40, T 32, P 18).
 - 2026-12-21: wysokość paska (`top-bar`, wszystkie breakpointy) 68 → **60 px** (Piotr: mniej paddingu góra/dół; treść wyśrodkowana, czyli po 4 px mniej z każdej strony). Zastępuje ustalenie 68 px. Do sprawdzenia: elementy sticky liczone od 68 px pod paskiem mają teraz 8 px więcej luzu.
+
+## 2026-12-21 (wieczór) - About, sekcja 2: Desktop 1fr + 1fr
+
+- **Decyzja (Piotr):** lewa kolumna 1fr i zdjęcie 1fr (było 2fr + 1.33fr), na desktopie.
+- **Wykonanie:** `ORiib6YUZ` width 1fr, `pFjenpbkA` width 1fr (Desktop). Sposób na blokadę Framera: przełączyć kolumnę na `position: relative`, ustawić 1fr, przywrócić `sticky` + `positionStickyTop` 12 - wartość zostaje.
+- Tablet zostawiony na 2fr + 1.33fr (60/40): przy 810 px połowa to ok. 369 px, lead (max 440) łamałby się gęściej. Phone bez zmian. Do decyzji Piotra, czy Tablet też pół na pół.
