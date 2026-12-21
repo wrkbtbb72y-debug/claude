@@ -3583,6 +3583,16 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Nowa ścieżka `v_Ruft5Aa` „Kok - wypełnienie (biały środek)”: zamknięty kształt koka, fill token tła `qchUt9AVM`, bez obrysu, tuż nad wypełnieniem sylwetki (indeks 1) - zasłania drzewa za kokiem tam, gdzie kok wychodzi poza sylwetkę; ucho i kolczyk są rysowane nad kokiem.
 - Nie sprawdzone w Preview (statyczna grafika, brak animacji); zrzuty canvasu D / T / P bez problemów, kształt potwierdzony w SVG komponentu.
 
+## 2026-12-21 - About: kok niżej + porządek kresek głowy Ewy (ED Official)
+
+- Prośba Piotra: kok o ok. 2 px krótszy, żeby nie dotykał barku; kreski nie mogą wchodzić jedna na drugą (szyja w brodę, uszy w głowę), a nakładające się kreski nie mogą dawać wrażenia grubszej linii.
+- `cjO5Z2q8J` (wariant główny): kok (`ltib2v9zT`, `g007fQ6VM`, wypełnienie `v_Ruft5Aa`) kończy się na y 48.2 zamiast 50.2 (odstęp od linii marynarki), zaczyna się pod uchem (66.9 33.6) zamiast przechodzić przez ucho; szerokość bez zmian (do x ok. 60.8).
+- Szyja `cYowYWhB5` / `wJycSV6cV` zaczyna się na linii brody (y 44.55), uszy `eFkSkpW6K` / `IzbsvbVMM` zaczynają się na linii twarzy (y 28.3).
+- Czepek włosów `k921OrQxN` kończy się na linii twarzy (y 26) zamiast biec równolegle wewnątrz niej. Krótkie pasma `MJ1hP58mm` i `aN5fgOshk` (dublowały kontur twarzy) ukryte (`visible: false`, do przywrócenia).
+- Kolczyki `GKb0rZuuR` / `vsA1ndlLA` mają białe wypełnienie (token tła), żeby kreska koka nie prześwitywała.
+- Wariant 10 (używany na stronie) ma własne, wcześniejsze poprawki uszu i szyi (bardzo podobne) - zostawione bez zmian; kok, czepek, pasma i kolczyki dziedziczy z głównego.
+- Porównanie: `ewa-dabrowska/glowa-ewy-wlosy/przed-po-2026-12-21.png` w plikach projektu. Nie sprawdzone w Preview (brak dostępu do przeglądarki); weryfikacja przez SVG komponentu.
+
 ## 2026-12-19 - About, sekcja 2: lead ciemniejący słowo po słowie ze scrollem (metoda Piotra)
 
 - **Decyzja:** efekt zbudowany natywnie, bez kodu, sposobem podanym przez Piotra: każde słowo to instancja komponentu z dwoma wariantami, a wariant przełącza scroll section.
