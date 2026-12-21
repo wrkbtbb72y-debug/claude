@@ -71,6 +71,7 @@
 - [ ] Zmienna szablonu „Back to top link” i metadata title dla strony projektu
 - [ ] Treść: Short text Słonecznego Stwora to tekst Płanetnika; puste Description w Official
 - [ ] Ewentualnie: link do poprzedniej / następnej pracy
+- [ ] **Na później (Piotr, 2026-12-21):** badge kategorii na każdej stronie projektu - jakie kategorie i wygląd do ustalenia (w CMS jest pole Category).
 - [x] Nad tytułem lokalizacja (Location) zamiast materiału (2026-12-20, prośba Piotra)
 - [x] Skróty krajów i lokalizacja w faktach zostają na razie (Piotr, 2026-12-20)
 - [ ] **Cel (Piotr, 2026-12-20):** przy większości projektów grafika (rysunek) danej pracy, np. rysunek Słonecznego Stwora. Miejsce: intro, jak Ewa na About. [x] Słoneczny Stwór (2026-12-20). [x] 22 prace z rysunkiem - pole CMS „Graphic (line drawing)” (2026-12-21). [ ] Brak rysunku: panna-z-kokiem, plaskorzezba, glowa-olmecka, glowy-i-popiersia, micro-voyagers.
