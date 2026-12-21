@@ -210,6 +210,5 @@ Ikony: zestaw z ikonami `Copy`, `Arrow Down`, `Facebook`, `Instagram` (+ własne
 - **Menu = wariant komponentu, nie overlay** (2026-11-20). Nowe pozycje menu dodawaj w `nav-menu` wariantu
   primary (Desktop White) — trafią do wszystkich wariantów.
 
-- Preset tekstu **Caption big L (lista)** `LJseoCv22` (2026-12-21): Instrument Sans 500, 16/16/15 px; tytuł i numer w widoku List na `/work`; od 2026-12-21 wersaliki (uppercase).
+- Preset tekstu **Caption big L (lista)** `LJseoCv22` (2026-12-21): Instrument Sans 500, 16/16/15 px; tytuł i numer w widoku List na `/work`.
 - Preset tekstu **Button Medium (aktywny)** `dLjCxsBfF` (2026-12-21): Instrument Sans 500, 15 px; aktywna pozycja przełącznika Grid / List.
-- Preset tekstu **Caption big Upper (tytuł Grid)** `U4oNHXQUs` (2026-12-21): Caption big 15/15/14, Instrument Sans 500, uppercase; tytuł kafelka work-image-reveal.
