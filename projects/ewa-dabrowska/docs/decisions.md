@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · ED Official `/work`, widok List: bez zdjęć, w ich miejscu rok - ✅ (Preview do sprawdzenia przez Piotra)
+- Prośba Piotra: „na liście w widoku list ukryj zdjęcia i w ich miejsce daj rok”.
+- Zdjęcia (`rARqY8Wli`) ukryte na Desktop / Tablet / Phone. Po prawej nowy tekst z rokiem `Joc0JAvEg` (stała szerokość 64 px, wyrównany do prawej), więc kategorie w środku stoją w jednej kolumnie także wtedy, gdy praca nie ma roku.
+- Pod tytułem zostało samo miejsce (rok i kropka w meta ukryte, żeby rok nie był dwa razy).
+- Phone: rok w prawym górnym rogu wiersza (tam, gdzie było zdjęcie), wiersz niższy (bez minHeight 124).
+- **TODO:** praca **Kłos** nie ma roku w CMS - do uzupełnienia od Ewy.
+- Wiersz CMS i linki bez zmian. Cofnięcie: historia wersji Framera.
+
 ### 2026-12-21 · ED Official: pasek nawigacji nie chowa się przy scrollu w dół - ✅ (Preview do sprawdzenia)
 - Prośba Piotra: „Nie chowaj paska nawigacyjnego podczas scroll w dół.”
 - Override `withNaviReveal` (`Overrides/FooterReveal.tsx`, na `top-bar` `k71iw8WZV` w szablonie Navi-Footer, wszystkie breakpointy): usunięta linia chowająca pasek przy scrollu w dół. Pasek jest zawsze widoczny na każdej stronie z szablonem. Reszta bez zmian: kolor biały/czarny od sekcji, na stopce wariant Navi black.
