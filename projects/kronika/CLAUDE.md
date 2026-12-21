@@ -345,6 +345,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 ## Ustalenia i decyzje
 
+- 2026-12-21 - Usunięte strony robocze wariantów hero /robocze-hero-a … -g (prośba użytkownika). „Home - obecna wersja” (/home-obecna-wersja) zostaje.
 - 2026-12-21 (później) - Cofnięcie wspólnego stylu: nowy preset „Podtytuł hero” (TYbcJx9s3, 20 / 18 / 17 / 16 px, 350, interlinia 150 %) tylko dla podtytułu na Home (FRR2WSVjj). „Body 2 - pod H1” (gHM2ei7YH) przywrócony do 18 / 18 / 16 / 16 px na podstronach. Powód: na podstronach 20 px było za duże (decyzja użytkownika). Warianty robocze A-G zostają na „Body 2 - pod H1”.
 - 2026-12-21 - Hero Home: „H1_text wrapper” i „Search_group” w jednym stacku „Treść hero” (suWQAHq2I, gap 120 / 120 / 96 / 80 px DL / DS / T / M), wyśrodkowanym w pionie w Search_section (od dolnej krawędzi nawigacji do dołu hero). Zastępuje zasadę odstępów 1 : 1 : 1,5 (spacery usunięte). Etykieta nad wyszukiwarką ukryta na wszystkich breakpointach.
 - 2026-12-21 - Styl tekstu „Body 2 - pod H1” (Framer, gHM2ei7YH) zmieniony na 20 / 18 / 17 / 16 px (DL / DS / T / M), interlinia 150 % bez zmian. Decyzja użytkownika: jeden styl we wszystkich ok. 20 miejscach (nagłówki podstron, Home, warianty robocze), bez nowego presetu. Figma bez zmian.
