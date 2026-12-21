@@ -3829,3 +3829,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Zmienna „Links-hamburger gap” nie ma już wpływu (hamburger ukryty).
 - 2026-12-21 (poprawka): Piotr dodał ręcznie sekcję „Navi szary od sekcji” w efekcie top-bar. Zgłoszenie: na /work pod koniec listy pasek robił się ciemny (Navi white). Prawdopodobna przyczyna: zmienna „Navi biały od sekcji” bez wartości na /work. Ustawiona na znacznik `PjL7zTIxE` (sam dół main, praktycznie nieosiągalny; na stopce i tak rządzi override). Do sprawdzenia w Preview. Zasada: na stronie, która ustawia którąkolwiek zmienną „Navi … od sekcji”, ustaw wszystkie trzy.
 - 2026-12-21 (poprawka 2): nad Locations pasek dalej nie szarzał. Wniosek: efekt Scroll Variant źle dobiera warianty, gdy któraś z trzech zmiennych „Navi … od sekcji” jest pusta albo cele nie idą w kolejności strony (wcześniej Locations dostało wariant z 2. pozycji = ciemny). **Zasada:** na stronie z efektem ustaw wszystkie trzy zmienne, w kolejności czarny ≤ biały ≤ szary w dół strony; niepotrzebny cel = ten sam co następny albo znacznik na końcu strony. /work: czarny = Intro, biały = szary = Locations `sB2PiVwIF`. Home: czarny = `work`, biały = `about-scope`, szary = znacznik końca `tFoOI9hw4`. Do sprawdzenia w Preview.
+
+## 2026-12-21 - Work i About, intro: cieńsza linia pod grafikami
+
+- **Decyzja (Piotr):** linia pod grafikami w intro była odrobinę za gruba. Grubość **1,2 -> 1 px** na `/work` i `/about`, wszystkie breakpointy.
+- **Wykonanie:** jedna ścieżka `MW1z7WwjH` w komponencie „bar-line (switch)” `njZpInVQw` (wspólny dla obu stron, także linia w widoku List na `/work`). Grafiki bez zmian (1,41-1,79 px na Desktop), więc linia jest od nich lżejsza.
+- Linia na stronie projektu (`dBilkSoWz`, osobna kopia) nadal ma 1,2 px - do decyzji Piotra.
