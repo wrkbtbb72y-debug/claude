@@ -3902,3 +3902,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - **Decyzja (Piotr):** na tablecie kolumny tak jak na desktopie, po 1fr. Wykonane na replikach `PF3Ja7o5PORiib6YUZ` i `PF3Ja7o5PpFjenpbkA` (ten sam sposób: relative → 1fr → sticky, top 52). Lead dalej w 4 liniach, więc znaczniki animacji bez zmian.
 - (cd., 2026-12-21, wieczór) Prośba Piotra: większe paddingi wokół linku i ikony. Desktop/Tablet **9 / 14** (było 7 / 10), bottom **-2 px**; Phone **8 / 12** (było 6 / 8), bottom **-4 px** (dymek dalej wyśrodkowany do wysokości pineski). Odstęp pineska - dymek bez zmian: 8 px (Phone 7 px).
+
+## 2026-12-21 - Work, Locations: grubość linii w grafikach kafelków jak w intro
+
+- **Decyzja (Piotr):** linie w grafikach na 4 kafelkach Locations mają mieć tę samą grubość co grafiki w intro na Work i About.
+- **Przed (po przeskalowaniu na ekranie):** Desktop ok. 0,6-1,8 px, Tablet 0,6-1,7, Phone 0,5-1,4 - każda grafika inaczej, a grubość rosła z szerokością okna. **Po:** Desktop i Tablet kontury **1,53**, detale **1,41**; Phone **1,26 / 1,15** (jak intro Work na Phone; About na Phone ma 1,53 / 1,41).
+- **Wykonanie:** komponent „tile graphic” `ToV51AwcH`, warstwa `alZ8MvF7n`: nowe maski SVG z `vector-effect="non-scaling-stroke"` - linia ma stałą grubość przy każdej szerokości okna. Wgrywane przez `create_upload_url` + `assetReference` Framer zachowuje ten atrybut (sprawdzone). Nowe warianty na telefon: Herd `MgjzKPJ47`, Słoneczny Stwór `fxgkyioWk`, Kłos `NZMS46Uki`, Pełzacze `mE9oewmsA`, ustawione w kafelkach na Phone (kontrolka Grafika).
+- Detale nie są już półprzezroczyste, a w Słonecznym Stworze usunięte podwójne, blade obrysy twarzy i tułowia (jak w intro). Promienie grzywy 1,53 (w intro 1,79), bo rysunek jest mniejszy. Krycie całej grafiki 80 % (kontrolka „Krycie grafiki”) bez zmian, więc linie są odrobinę jaśniejsze niż w intro.
+- Pliki: `content/grafiki/kafelki-locations/`. Sprawdzone na zrzutach z canvasu D/T/P, nie w Preview.
