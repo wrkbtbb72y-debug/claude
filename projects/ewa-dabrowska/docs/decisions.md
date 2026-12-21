@@ -3669,3 +3669,14 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - **Decyzja (Piotr):** pół na pół dawało za szerokie zdjęcie; ma być tekst 1.5fr, zdjęcie 1fr.
 - **Wykonanie:** kolumna sticky `ORiib6YUZ` zostaje 2fr (Framer nie pozwala zmienić), ramka zdjęcia `pFjenpbkA` = 1.33fr (Desktop, Tablet), czyli ta sama proporcja 1,5 : 1. Phone bez zmian.
+
+## 2026-12-21 - About, sekcja 2: tempo ciemnienia leadu związane z drogą sticky przy zdjęciu
+
+- **Decyzja (Piotr):** słowa leadu mają ciemnieć równo na całej drodze, którą tekst przejeżdża przy zdjęciu; ostatnie słowo ciemnieje chwilę przed dojechaniem tekstu do dolnej krawędzi zdjęcia.
+- **Wykonanie (zastępuje znaczniki co 18 / 10 px):**
+  - W wierszu `Zl7x1yq0C` ramka `hqKBeMT4B` „znaczniki leadu - droga sticky”: absolute, top 0, bottom 200 px (Tablet 240 px = wysokość tekstu), szer. 1 px, stack pionowy bez odstępów. Jej wysokość = droga sticky przy każdej szerokości okna.
+  - 19 dotychczasowych znaczników (`lead-word-0…18`) przeniesionych do niej jako sloty: relative, wysokość 1fr, ostatni 3.18fr - ostatnie słowo startuje na 85 % drogi. Piny top w % Framer odrzuca, stąd sloty fr.
+  - `hE8iPE1wl` „znacznik leadu - koniec” (`lead-word-end`) w wierszu: bottom 0, wysokość 220 (Tablet 260) - trzyma wszystkie słowa czarne do końca zdjęcia.
+  - Każda instancja słowa k ma w `scrollVariantEffect` sekcje: sloty k…18 + `hE8iPE1wl`, wszystkie → wariant „Czarne” `u9xSzeUF_`.
+- Zmiana wysokości tekstu (inna liczba linii, inny padding) = poprawić bottom `hqKBeMT4B` i wysokość `hE8iPE1wl`.
+- Niesprawdzone w przewijanym Preview (możliwe mignięcie na styku slotów - do oceny Piotra).
