@@ -3716,3 +3716,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ## 2026-12-21 - Rzeźby kameralne: zdjęcie głowy z sosny obrócone do pionu
 - Zdjęcie Głowa_drewno_sosnowe_01 (głowa leżała na boku) obrócone o 90° do pionu (czubek u góry), podmienione w galerii na tym samym miejscu (10. z 11), nowy alt. Prośba Piotra.
+
+## 2026-12-21 - Maska (Rzeźby kameralne): owal i oczy
+- Owal twarzy przerysowany bliżej zdjęcia: szerokie, zaokrąglone czoło, proste boki, lekkie poszerzenie przy żuchwie (wcześniej kształt „ogórka”).
+- Oczy po analizie zdjęcia: oczodoły to płaskie, wydłużone „poduszki” powiek otwarte od strony nosa (wcześniej pełne koła jak okulary); szpara prawie prosta z lekkim zagięciem w dół przy nosie; źrenica jako mała kropka w wewnętrznej połowie; brwi usunięte (łuk brwiowy to górna krawędź oczodołu); zmarszczki od kącików oczu zaczynają się pod oczodołami.
+- Zmiany wprowadzone w edytowalnym wektorze na stronie „grafiki” (gmLjFAN6E / eiipRTa9R); usunięte warstwy Brew lewa/prawa. Do CMS (pole Graphic) trafi dopiero po akceptacji.
