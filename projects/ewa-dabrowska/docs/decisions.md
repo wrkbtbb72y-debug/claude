@@ -3681,3 +3681,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   - Każda instancja słowa k ma w `scrollVariantEffect` sekcje: sloty k…18 + `hE8iPE1wl`, wszystkie → wariant „Czarne” `u9xSzeUF_`.
 - Zmiana wysokości tekstu (inna liczba linii, inny padding) = poprawić bottom `hqKBeMT4B` i wysokość `hE8iPE1wl`.
 - Niesprawdzone w przewijanym Preview (możliwe mignięcie na styku slotów - do oceny Piotra).
+
+## 2026-12-21 - Strona projektu: rysunek pracy z pola CMS
+
+- **Decyzja (Piotr):** każda praca, która ma rysunek, pokazuje go w Intro section, w lewej kolumnie, wyśrodkowany jak Słoneczny Stwór na /projects; ta sama grubość linii i kolor co grafiki na About / Projects. Źródło: komponenty „Grafika · X” ze strony „grafiki” w Design.
+- **Wykonanie:** nowe pole obrazka w CMS Works **„Graphic (line drawing)”** `GrAph1cLn` (po Portrait image), wypełnione dla 22 prac (alt „Line drawing of <tytuł EN>”). W szablonie ramka `sP6YgNy9d` 270 × 356 z wypełnieniem z tego pola; kontener `ZhRF37Mu4` widoczny tylko, gdy pole jest ustawione (prace bez rysunku: samo intro z kreską podłogi). Kontener obniżony o 10 px (bottom 28,5), żeby rysunki stały na kresce.
+- **Pliki rysunków:** Framer usuwa z SVG `vector-effect`, więc każdy rysunek jest zapisany w stałym pudełku 270 × 356 (rysunek dosunięty do dołu, wyśrodkowany), z grubością linii już przeliczoną na ok. 1,35-2,2 px i kolorem #1B1B1B wpisanym w plik. Nowy rysunek trzeba przygotować tak samo (inaczej linie wyjdą grubsze / cieńsze).
+- **Uwaga:** zmiana koloru tokenu „Grafiki liniowe” nie zmieni tych obrazków (kolor jest w pliku).
+- Tego samego dnia: sekcja Details - kolumna zdjęcia 1.33fr jak na About; z info content usunięte rok / lokalizacja / materiały / linki / credits (Piotr umieści je gdzie indziej), został duży napis.

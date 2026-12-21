@@ -73,7 +73,7 @@
 - [ ] Ewentualnie: link do poprzedniej / następnej pracy
 - [x] Nad tytułem lokalizacja (Location) zamiast materiału (2026-12-20, prośba Piotra)
 - [x] Skróty krajów i lokalizacja w faktach zostają na razie (Piotr, 2026-12-20)
-- [ ] **Cel (Piotr, 2026-12-20):** przy większości projektów grafika (rysunek) danej pracy, np. rysunek Słonecznego Stwora. Miejsce: intro, jak Ewa na About. [x] Słoneczny Stwór (2026-12-20). [ ] Kolejne prace - potrzebne rysunki.
+- [ ] **Cel (Piotr, 2026-12-20):** przy większości projektów grafika (rysunek) danej pracy, np. rysunek Słonecznego Stwora. Miejsce: intro, jak Ewa na About. [x] Słoneczny Stwór (2026-12-20). [x] 22 prace z rysunkiem - pole CMS „Graphic (line drawing)” (2026-12-21). [ ] Brak rysunku: panna-z-kokiem, plaskorzezba, glowa-olmecka, glowy-i-popiersia, micro-voyagers.
 
 ## ED Official: poprawki struktury warstw wg Klika (2026-12-19)
 - [ ] **NA KONIEC (decyzja Piotra 19.12: teraz nic nie poprawiać):** sprawdzić tagi i strukturę na wszystkich stronach
