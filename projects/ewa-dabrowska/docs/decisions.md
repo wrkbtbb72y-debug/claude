@@ -8,8 +8,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-21 · ED Official: menu zostaje w Sans Medium - ✅ (bez zmian)
 - Piotrowi menu wydało się za grube. Po liście miejsc z tym samym stylem (nazwy prac, numery, Grid / List) zdecydował: „Zostawiamy”.
 
-### 2026-12-21 · Szeryf czy bezszeryf: nazwa pracy pod zdjęciem - 🟡
-- Analiza 11 stron i zasada: `typografia.md`. Rekomendacja: bez zmian (mała nazwa sans, duża szeryf). Czeka na wybór Piotra.
+### 2026-12-21 · ED Official `/work`, List: nazwy prac szeryfem - ✅ (bez publikacji)
+- Piotr po analizie 11 stron (`typografia.md`): „na liście ja też chcę mieć nazwy prac szeryfem pisane”.
+- Tytuł `hpqjD0NJd`: Serif S `Q3bQosXBo` (24 / 24 / 22), tag p. Numer, lokalizacja i rok bez zmian (sans).
+- Wiersz `r4inptKm3` i info `QwMIvc487` na Desktop/Tablet: wyrównanie do środka (było do góry), żeby szeryf i sans stały na jednej linii. Phone: do góry. Wiersz ok. 70 → 77px.
+- Podpisy pod zdjęciami (Grid, Home) zostają w Sans Medium, chyba że Piotr powie inaczej. Sprawdzone na zrzutach D / T / P, w Preview jeszcze nie.
 
 ### 2026-12-21 · ED Official: 8 stylów tekstu, nigdzie wielkich liter - ✅ (wdrożone, bez publikacji)
 - Piotr czuł, że traci kontrolę nad fontami, i pytał, czy gdziekolwiek mają być wielkie litery. Z dwóch wersji (A nigdzie, B tylko w etykiecie nad nagłówkiem) wybrał **A**.
