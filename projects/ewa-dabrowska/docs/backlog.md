@@ -28,6 +28,7 @@
 
 **3a. About**
 - Oś czasu bio w Figmie - do akceptacji; przejrzeć przykłady stron About.
+- Na później (Piotr, 2026-12-21): urozmaicić sekcje Media / Themes / Materials na `/about`. Na razie tylko zapisane - nic nie wdrażać; pomysły do ustalenia.
 - Sprawdzić w podglądzie: ciemniejące słowa przy scrollu (tempo), kok Ewy, tekst „drawing on light materials”.
 - Próby do decyzji: odręczne logo w nawigacji, trawa, ikonki, szklane etykiety.
 - Pod Materials za dużo pustego miejsca; na telefonie wyrównanie dużego tekstu.
