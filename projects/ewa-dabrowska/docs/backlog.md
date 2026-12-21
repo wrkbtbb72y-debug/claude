@@ -81,7 +81,7 @@
 
 ## ED Official, Locations: dymki przy pinezkach (2026-12-19)
 - [x] Dymek z nazwą miejsca + ikona external link przy każdej pinezce (map frame `R9mXNEqJ8`).
-- [ ] Link Google Maps dla „Warsaw, Poland” (Słoneczny Stwór) - wtedy dodać ikonę i link w dymku `p7x6Db1yG` i w kafelku.
+- [x] Link Google Maps dla „Warsaw, Poland” (Łąki Golędzinowskie, 2026-12-21) - w dymku i w kafelku.
 - [ ] Sprawdzić dymki w Preview (scroll, klikanie, Phone).
 
 ## Analiza i plan na 2026-12-19 / 20 (bez zmian we Framerze)
