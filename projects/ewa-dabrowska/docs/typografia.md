@@ -100,5 +100,5 @@ Podstawa: strona główna i jedna podstrona każdego serwisu; w tabeli krój, kt
 | Kinfolk | szeryf | sans | szeryf | sans | sans |
 
 - Strona Ewy zgadza się z większością. Instrument Serif to font nagłówkowy, u nas od ok. 22 px w górę.
-- ✅ Decyzja Piotra (21.12): nazwy prac na liście `/work` szeryfem (Serif S). Pod zdjęciami (Grid, Home) na razie Sans Medium, jak Openhouse i Jupiter.
+- ✅ Decyzja Piotra (21.12): nazwy prac na `/work` szeryfem (Serif S), tak samo w List i Grid. 🟡 Home (4 nazwy pod zdjęciami) nadal Sans Medium, pytanie do Piotra.
 - Menu zostaje w Sans Medium (Piotr, 21.12: „Zostawiamy”).
