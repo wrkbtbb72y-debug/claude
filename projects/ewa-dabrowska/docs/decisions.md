@@ -3836,3 +3836,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja (Piotr):** linia pod grafikami w intro była odrobinę za gruba. Grubość **1,2 -> 1 px** na `/work` i `/about`, wszystkie breakpointy.
 - **Wykonanie:** jedna ścieżka `MW1z7WwjH` w komponencie „bar-line (switch)” `njZpInVQw` (wspólny dla obu stron, także linia w widoku List na `/work`). Grafiki bez zmian (1,41-1,79 px na Desktop), więc linia jest od nich lżejsza.
 - Linia na stronie projektu (`dBilkSoWz`, osobna kopia) nadal ma 1,2 px - do decyzji Piotra.
+- 2026-12-21: odstęp między linkami Work · About · Contact („Links gap” `VyGydYDfE` na `top-bar`) = **24 px na wszystkich breakpointach** (Piotr; było D 40, T 32, P 18).
