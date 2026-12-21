@@ -345,6 +345,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 ## Ustalenia i decyzje
 
+- **2026-12-21 - Zasada szerokości paska wyszukiwarki w hero Home** (wybór użytkownika): na desktopach 8 z 12 kolumn (66,67 % kolumny treści) z max-width 680 px. Wrapper `cr661aJmZ`: DL i DS width 66.67 %, maxWidth 680 px (wynik: DL 680 px, bo 8/12 to 864; DS ok. 603 px). Tablet bez zmian 75 % (ok. 572 px; 8/12 ucinałoby placeholder), Mobile 100 %.
 - **2026-12-21 - Nagłówek hero „Odkryj nasze zbiory” na wszystkich breakpointach Home** (prośba użytkownika). H1 `HSEELVM2q` (DS/T/M, DL już miał) - tekst zmieniony, maxWidth usunięty (mieści się w jednej linii). To samo w roboczych wariantach C i F.
 - **2026-12-21 - Pasek gov.pl na Home na całą szerokość (Framer).** Na Home (`augiA20Il`) ramka `DECzMPjEO` w „navi-wrapper” miała stałe 678 px (Desktop Small, Tablet, Mobile), więc pasek „Pasek gov.pl” (`Ic8CIX6K5`, przycisk „Mój Gov”) nie wypełniał ekranu. Ustawione 1fr. Na Dużym desktopie instancja miała przezroczystość 0,21 i wariant „Desktop big” - zmienione na 1 i wariant „Desktop”, jak na podstronach.
 
