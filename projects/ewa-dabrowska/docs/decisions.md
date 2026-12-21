@@ -3701,4 +3701,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ## 2026-12-21 - „Leżąca bogini” → „Rzeźby kameralne”
 
-- **Decyzja (Piotr):** praca zmienia nazwę. W CMS: Title i Original title „Rzeźby kameralne”, Title (EN) „Chamber Sculptures”, alt-teksty (Cover, Gallery, rysunek) poprawione. Slug i Key zostają `lezaca-bogini` (adres /projects/lezaca-bogini bez zmian) - do decyzji Piotra.
+- **Decyzja (Piotr):** praca zmienia nazwę. W CMS: Title i Original title „Rzeźby kameralne”, Title (EN) „Chamber Sculptures”, alt-teksty (Cover, Gallery, rysunek) poprawione. Slug i Key zmienione na `rzezby-kameralne` (adres /projects/rzezby-kameralne; decyzja Piotra na karcie).
+
+## 2026-12-21 - Rzeźby kameralne: galeria z 10 zdjęciami małych rzeźb
+
+- Piotr przysłał 10 zdjęć (Leżąca bogini 02/03, Głowa olmecka 01/02, Płaskorzeźba 02, Głowa jesion 01/02, Głowa sosna 01, Głowa gips 02, Popiersie I malowane 02). Wszystkie dodane do galerii „Rzeźby kameralne” (11 zdjęć) - praca zbiera kameralne rzeźby. Pliki małe (425-800 px szer.), na dużych ekranach mogą wyglądać miękko - lepiej dostać większe od Ewy.
+- Do decyzji: osobne pozycje CMS Płaskorzeźba, Głowa olmecka, Głowy i popiersia nadal istnieją (możliwe dublowanie).
