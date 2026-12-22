@@ -130,6 +130,7 @@ Analiza ujednolicenia dashboardów (prośba użytkownika). Od góry:
 | `9716:564` | **tabela różnic** (siatka, karta, typografia, kolory, format) z kolumną rekomendacji |
 | `9717:564` | **plansza kolorów**: teraz / wariant A (lekka korekta, rekomendacja) / wariant B (kolory Dashboardu 2.0) |
 | `9720:2592` / `9720:3099` | przed / **propozycja Statystyk po ujednoliceniu** (desktop 1440); lista zmian `9722:567` |
+| sekcja 5 (y 13000) | **kandydaci do ujednolicenia**: kopie Raport instytucji `9725:566`, Panel koordynatora `9725:981`, Lista raportów `9725:1262`, Materiały informacyjne `9725:1557`, Dashboard powiatu `9725:1676`, Dashboard MC `9725:2115`; tabela z priorytetami `9725:2442` |
 
 ## Styl - wg strony dev (zrzut `9356:20363`), obowiązuje od 2026-12-03
 
@@ -318,6 +319,12 @@ Analiza ujednolicenia dashboardów (prośba użytkownika). Od góry:
   liczba Bold 32/40 `#052C65`, opis 16/24 `#212529`) i **lekka korekta kolorów wykresów - wariant A**: `#5D69B6`→`#386DB2`,
   `#9DA9DE`→`#7EA2D6`, `#EBD0DD`→`#D3A6BE`, `#DC97DA`→`#B884C0`; osie `#666666`→`#595959`. Wariant B (kolory 2.0): `#0052A5`, `#84B3E8`,
   `#00786B`, `#5CB8AB`. Propozycja wykonana na kopii „1440w default” (`9720:3099`), tylko desktop.
+
+- 2026-12-22 - przegląd wszystkich stron pliku pod kątem kafelków do ujednolicenia (sekcja 5 na „dashboardy porównanie”).
+  Priorytet wysoki: Raport „Statystyki instytucji” („marzec 2026 Raport o przedsiębiorcy” `8711:19530` + ok. 12 kopii, promień 8, obrys
+  `#D8D8D8`) i Panel koordynatora JST (`7791:3119` i in., promień 20 OK, ale Roboto/Inter i padding 28). Średni: Lista raportów (`8108:23196`),
+  Materiały informacyjne - AKTUALNE (`9127:17656`), kopie Statystyk „1440 new” na innych stronach. Niski: Dashboard powiatu (strona
+  „NIEAKTUALNE 2” - TODO: czy jeszcze potrzebny), Dashboard MC (już w standardzie), landing (promień 24 zostaje). Strony 2025 przejrzane pobieżnie.
 
 ## Do zrobienia
 
