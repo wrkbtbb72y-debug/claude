@@ -43,6 +43,10 @@
 - Przejrzeć strukturę „latających kafelków” w drugiej sekcji (Projects, rozsypane zdjęcia ze scrollem). Pamiętać: Home minimum zmian w warstwach.
 - Przejrzeć korektę strony z kursu. Założenie: chodzi o korektę mentorki, spisaną niżej („Korekta mentorki KLIKA - Misja 8”); nieodhaczone są tam nawigacja widoczna przez cały scroll i pasek „Explore projects” (dziś ukryty) - sprawdzić, czy to już nieaktualne.
 
+**3aab. Strona pojedynczej pracy `/work/:slug` - do dopracowania (Piotr, 2026-12-22, rozmowa głosowa)**
+- Osobny temat, strona ogólnie jeszcze niedopracowana. Galeria: komponenty z wariantami, gdzie każdy wariant to jeden układ wiersza (ustalenie z 21.12).
+- Pomysł do przemyślenia: czasem wyśrodkowany tekst, sam w wierszu, między zdjęciami albo na początku. Wypowiedź urwana, Piotr może dopowiedzieć. Punkt odniesienia: w ED robocze pod pierwszym zdjęciem był duży tekst z pola Short text (`Sdb9H9ANT`, decisions.md 2026-12-09).
+
 **3ab. Stopka, dolny pas (Piotr, 2026-12-22) - do doprecyzowania**
 - Instagram / Facebook: Piotr chce lepszego rozwiązania. Stan sprawdzony 22.12: Desktop i Tablet = napisy (zwykły zapis, bez wielkich liter), Phone = ikony; na Home w hero też ikony. Nigdzie nie ma linków.
 - Propozycja Claude (czeka na decyzję): w stopce napisy na każdym ekranie, na Phone obok siebie w miejscu ikon.
