@@ -25,6 +25,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - 2026-12-22 Piotr: to nie obrót jak wskazówka zegara, tylko obrót połączony z lekką rotacją ramienia; dłoń nie musi iść tak wysoko.
   Poprawione: przedramię najpierw idzie do przodu (skraca się), potem w górę; ramię lekko odchyla się i wraca; dłoń na wysokości brody.
 - 2026-12-22 Piotr: górna linia ramienia (3), od barku do łokcia, za mało opadała. Ramię w pozie machania opuszczone mocniej (bliżej pionu).
+- 2026-12-22 Piotr doprecyzował: rotacja dotyczy przedramienia (2). Dodany skręt przedramienia wokół własnej osi w trakcie unoszenia
+  (zwęża się i kreski przesuwają się w poprzek), skręt ramienia (3) zmniejszony.
 
 ### 2026-12-21 · ED Official `/work`: numery prac ukryte (Grid i List) - ✅
 - Piotr: „numeracja na liście jest już niepotrzebna”, w kafelkach i na liście też. Numery tylko ukryte (visible false), nie usunięte: List `eXFwda7xu` (D/T/P), Grid `ttbJ9smC3` w 3 wariantach work-image-reveal. Pole CMS Works no. i podpięcia zostają, więc łatwo przywrócić.
