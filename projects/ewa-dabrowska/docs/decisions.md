@@ -5,6 +5,19 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-22 · Home, cytat w ciemnej sekcji About: sticky + słowa po kolei - ✅ (czeka na obejrzenie w Preview)
+- Piotr: cytat „Every blade of grass is worth attention. Every love needs courage.” ma zatrzymywać się u góry ekranu, a słowa mają się pojawiać po kolei, jak w drugiej sekcji `/about`. Zrobione na prawdziwej Home w ED Official, natywnie, bez kodu, nic nie opublikowane.
+- **Komputer (od 1200 px):** ramka `about-quote` `Gao9VgtXv` jest sticky, `positionStickyTop` **84 px** (24 px pod paskiem 60 px, jak na /about). Słowa rozjaśniają się z 25 % do pełnej bieli.
+  - Słowa: stack `ag6D4yGhE` „cytat - słowa (rozjaśniają się ze scrollem)” w `about-quote`, 11 instancji komponentu „Słowo cytatu Home (jasne / białe)” `P64NhqemE` (kopia `GaHOswr6g` z białym tekstem; warianty `eS0i3hPM_` / `Y1KOcY6PL`). Gap „0px 6px” = naturalna spacja, maxWidth 500 łamie cytat po „attention.”.
+  - Znaczniki: `jm6NZqkg5` „znaczniki cytatu - droga sticky” w `photo-block` `c6JZzpI9i`, absolute, top **-84**, bottom 0, 11 slotów fr (`quote-word-1…11`), ostatni 18.9fr. Ostatnie słowo rozjaśnia się po ok. 335 px scrolla (okno 1200), gdy zdjęcie wyjeżdża z ekranu; tempo ok. 34 px na słowo.
+  - Zmiana sticky top o X = top `jm6NZqkg5` o -X. Tempo = zmiana fr ostatniego slotu (większe = szybciej).
+- **Gdzie kończy się przypięcie:** cytat odkleja się, gdy jego dół zrówna się z dołem prawej kolumny (dół „Read more”), czyli jedzie obok zdjęcia i całej listy Practice (ok. 800 px drogi przy oknie 1200).
+  **Wariant B rysunków:** duży rysunek pod cytatem w lewej kolumnie nachodziłby na jadący cytat. Trzeba włożyć go do `about-quote` (jedzie razem z cytatem) albo skrócić drogę sticky tak, żeby kończyła się nad rysunkiem.
+- **Tablet i telefon:** bez sticky, bo wszystko jest w jednej kolumnie i cytat wjechałby na zdjęcie. Zwykły tekst `qt9sZsl_v` z natywnym Text Effect (słowa po kolei przy wejściu na ekran), jak na /about na telefonie. Dawne wjeżdżanie całego cytatu od dołu (appear) usunięte, żeby efekty się nie nakładały.
+- Zmiana treści cytatu = zmienić `qt9sZsl_v` (tablet, telefon) i instancje słów (komputer).
+- Układ obejrzany na canvasie na trzech rozmiarach. Zrzut z Framera w pozycji przewiniętej pokazał 3 pierwsze słowa jasne, zgodnie z wyliczeniem. **Pełnego scrolla w Preview nie sprawdzono** (przeglądarka Claude nie jest zalogowana do Framera).
+- Kopie `/home-test-a, -b, -c` bez zmian, nie mają tego efektu.
+
 ### 2026-12-22 · Ewa na About: mruganie zamiast machania ręką - 🟡 propozycja
 - Piotr: „zamiast machania ręką zrób, żeby co jakiś czas mrugała naturalnie oczami”.
 - Szkic: `tools/ewa-machanie/mruganie.html` (podgląd: https://claude.ai/artifact/PQ1rkMLywJe3k5TxfFnbKy). Ręka na biodrze jak na stronie.

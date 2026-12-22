@@ -43,7 +43,7 @@
 
 **3aa. Home, sekcja About (Piotr, 2026-12-22) - jeszcze nic nie wdrożone**
 - Urozmaicić wiersze rozdzielone kreskami pod zdjęciem Ewy (Practice 01-04). Pomysł do opracowania. To osobna rzecz niż Media / Themes / Materials na `/about`.
-- Najprawdopodobniej: tekst sekcji („Every blade of grass is worth attention…”) zatrzymuje się u góry ekranu (sticky), a jego słowa animują się jedno po drugim, tak jak w drugiej sekcji `/about` (komponent „Słowo leadu (jasne / czarne)” `GaHOswr6g`). Pamiętać: Home minimum zmian w układzie i warstwach.
+- [x] **Zrobione 2026-12-22** (decisions.md), zostało obejrzeć scroll w Preview. Tekst sekcji („Every blade of grass is worth attention…”) zatrzymuje się u góry ekranu (sticky), a jego słowa animują się jedno po drugim, tak jak w drugiej sekcji `/about` (komponent „Słowo leadu (jasne / czarne)” `GaHOswr6g`). Pamiętać: Home minimum zmian w układzie i warstwach.
 
 **3aaa. Home, przegląd całości (Piotr, 2026-12-22)**
 - **KLUCZOWE, przed publikacją (Piotr, 2026-12-22, rozmowa głosowa): grafiki liniowe na Home.** Ten motyw definiuje charakter strony i jest na innych podstronach, a na głównej go nie ma, bo pojawił się później. Musi się tam znaleźć, ładnie wkomponowany. Obawa Piotra: Home ma już dużo atrakcji przy scrollu, łatwo przesadzić. Propozycja Claude (bez decyzji Piotra): połączyć to z urozmaiceniem czterech wierszy Practice w sekcji About, zamiast dokładać nowe miejsce. Pamiętać: Home minimum zmian w układzie i warstwach. **22.12: trzy szkice gotowe (https://claude.ai/artifact/VX7TjHtae4G8rhyjQdVqPf), czeka na wybór Piotra** (opis w decisions.md). Każdy wariant jest też na kopii Home w ED Official: `/home-test-a`, `/home-test-b`, `/home-test-c`.
