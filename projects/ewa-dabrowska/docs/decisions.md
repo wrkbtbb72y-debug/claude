@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-22 · Home, grafiki liniowe w ciemnej sekcji About: trzy szkice - 🟡 (czeka na wybór Piotra)
+- Piotr zgodził się na szkice (pierwszy ekran i latające kafelki bez grafik). We Framerze nic nie zmienione.
+- Szkice (komputer, telefon, cała strona Home): https://claude.ai/artifact/VX7TjHtae4G8rhyjQdVqPf; kopia w plikach projektu `ewa-dabrowska/home-grafiki-liniowe/`.
+  - **A:** mały biały rysunek przy każdym wierszu Practice, stoi na kresce wiersza. Wiersze 96 px zamiast 69 (telefon 78 zamiast 58). Rekomendacja Claude: bez nowej animacji i załatwia też urozmaicenie wierszy.
+  - **B:** jeden duży rysunek w pustej lewej kolumnie pod cytatem, zmienia się po najechaniu na wiersz; na telefonie stały. Sticky cytat musi zatrzymać się nad rysunkiem.
+  - **C:** cztery rysunki na wspólnej linii ziemi pod całą treścią, przed stopką. Wiersze bez zmian. Sekcja ok. 110 px dłuższa.
+- Rysunki z `content/ikony/`: herd (Land Art), lezaca-bogini (Sculpture), wirowanie (Drawing & stop-motion), singers-from-cered (Sound). Do Sound brakuje własnego rysunku: Singers from Cered to w bazie Land Art, użyte zastępczo.
+- Przy wdrożeniu: wektory Framera, kreski białe (token Paper), kontur ok. 1,6 px, bez własnej linii ziemi (jest nią kreska wiersza).
+
 ### 2026-12-21 · Machanie: kierunek = wariant C, poza jak na szkicu Piotra - ✅
 - Piotr: „C jest chyba najbliżej”, ale moment machania ma wyglądać jak na jego szkicu: ramię (3) przy ciele, łokieć nisko
   (na wysokości dołu kurtki), przedramię (2) pionowo w górę, otwarta dłoń (1) od wewnątrz z rozstawionymi palcami
