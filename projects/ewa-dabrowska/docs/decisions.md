@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-22 · Ewa na About: mruganie zamiast machania ręką - 🟡 propozycja
+- Piotr: „zamiast machania ręką zrób, żeby co jakiś czas mrugała naturalnie oczami”.
+- Szkic: `tools/ewa-machanie/mruganie.html` (podgląd: https://claude.ai/artifact/PQ1rkMLywJe3k5TxfFnbKy). Ręka na biodrze jak na stronie.
+  Mrugnięcie ok. 0,25 s (powieka opada 0,07 s, przerwa 0,04 s, podnosi się 0,15 s), odstępy losowe 2,5-6 s, co piąte podwójne.
+- Machanie (wariant C2) zostaje w repo jako odłożone. Strona i komponent we Framerze bez zmian.
+
 ### 2026-12-22 · Podkreślenia linków 80%, odstęp do ikony w dymkach 8 px - ✅
 - Piotr: tam, gdzie linki są podkreślone, sama kreska ma krycie 80% (tekst bez zmian); w dymkach przy pineskach odstęp tekst-ikona 8 px zamiast 6.
 - ED Official: styl Sans Link ma `textDecorationColor` rgba(27, 27, 27, 0.8) (miejsca w kafelkach i dymkach, aktywny język w stopce).

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ewa mruga</title>
+<style>
+body{margin:0;background:#f3f1ec;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#1b1b1b}
+header{max-width:1100px;margin:auto;padding:28px 28px 4px}
+h1{font-size:22px;font-weight:600;margin:0 0 8px}
+header p{font-size:14px;line-height:1.5;color:#555;margin:0;max-width:760px}
+.row{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;padding:18px 28px 40px}
+.card{background:#fff;border-radius:14px;padding:10px;box-shadow:0 1px 3px rgba(0,0,0,.07)}
+.card svg{display:block;width:100%;height:auto}
+.card p{font-size:13px;color:#555;margin:8px 6px 4px}
+button{margin:0 6px 6px;font:inherit;font-size:13px;border:1px solid #1b1b1b;background:#fff;border-radius:99px;padding:6px 14px;cursor:pointer}
+button:hover{background:#1b1b1b;color:#fff}
+</style></head><body>
+<header><h1>Ewa mruga</h1>
+<p>Szkic na boku, zamiast machania ręką. Ewa co kilka sekund naturalnie mruga: odstępy są losowe (ok. 2,5–6 s), a czasem mrugnie dwa razy pod rząd. Samo mrugnięcie trwa ok. 0,25 s: powieka szybko opada, a podnosi się trochę wolniej. Grafika i strona we Framerze są nietknięte.</p></header>
+<div class="row" id="row"></div>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script>
+{
+const NS='http://www.w3.org/2000/svg';
+const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e;};
+const stroke=(d,w)=>({d,fill:'none',stroke:K,'stroke-width':w,'stroke-linecap':'round','stroke-linejoin':'round'});
+const REST_V={d:{s:0,e:0,w:0},wave:{e:0,w:0,n:1,T:1},raise:1,pause:1};
+const F=frame(REST_V,0);
+const LIDS=['M 74.4 26.6','M 86 26.6'];
+const BODY_STATIC=BODY.filter(([d])=>!LIDS.some(l=>d.startsWith(l)));
+// powieka: otwarta (łuk w górę) -> zamknięta (łuk lekko w dół); c = 0..1
+const lerp=(a,b,c)=>a+(b-a)*c;
+function lid(x0,cx,c){const y=v=>v.toFixed(2);const e=26.6+.3*c,k=lerp(26.4,27.2,c),m=lerp(25.2,28,c);
+  return `M ${x0} ${y(e)} C ${x0+.4} ${y(k)} ${cx-.8} ${y(m)} ${cx} ${y(m)} C ${cx+.8} ${y(m)} ${x0+4.6} ${y(k)} ${x0+5} ${y(e)}`;}
+const eyes=[];
+function build(viewBox,label){
+  const card=document.createElement('div');card.className='card';const svg=el('svg',{viewBox},card);
+  for(const k in TREE_LINES){const T=TREE_LINES[k];const g=el('g',{transform:`translate(${T.x} ${T.y})`},svg);T.f.forEach(d=>el('path',{d,fill:K},g));T.p.forEach(([d,w])=>el('path',stroke(d,w),g));}
+  const ew=el('g',{transform:`translate(${EWA_POS.x} ${EWA_POS.y})`},svg);
+  el('path',{d:F.body,fill:'#fff'},ew);el('path',{d:FILL2,fill:'#fff'},ew);
+  BODY_STATIC.forEach(([d,w])=>el('path',stroke(d,w),ew));el('path',stroke(F.fold,1.41),ew);
+  el('path',{d:F.upperFill,fill:'#fff'},ew);F.upper.forEach(([d,w])=>el('path',stroke(d,w),ew));
+  el('path',{d:F.foreFill,fill:'#fff'},ew);F.fore.forEach(([d,w])=>el('path',stroke(d,w),ew));
+  el('path',{d:F.handFill,fill:'#fff'},ew);F.hand.forEach(([d,w])=>el('path',stroke(d,w),ew));el('path',stroke(F.cuff,1.53),ew);
+  const e={pl:el('ellipse',{cx:76.9,cy:27.2,rx:1,ry:1,fill:K},ew),pr:el('ellipse',{cx:88.5,cy:27.2,rx:1,ry:1,fill:K},ew),
+    ll:el('path',stroke(lid(74.4,76.9,0),1.41),ew),lr:el('path',stroke(lid(86,88.5,0),1.41),ew)};eyes.push(e);
+  const p=document.createElement('p');p.textContent=label;card.appendChild(p);
+  document.getElementById('row').appendChild(card);return card;}
+build('-70 -8 410 378','Cała grafika, tak jak na stronie');
+const zoom=build('70 64 40 28','Zbliżenie na twarz (tylko do oglądania)');
+const btn=document.createElement('button');btn.textContent='Mrugnij teraz';zoom.appendChild(btn);
+// harmonogram mrugnięć (stały, żeby film i podgląd wyglądały tak samo)
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const blinks=[];let t=1.2;while(t<600){blinks.push(t);if(rnd()<.2)blinks.push(t+.38);t+=2.5+rnd()*3.5;}
+const CLOSE=.07,HOLD=.04,OPEN=.15;
+const ez=x=>x<=0?0:x>=1?1:x*x*(3-2*x);
+function closed(time){let c=0;for(const b of blinks){const d=time-b;if(d<0)break;if(d<CLOSE)c=Math.max(c,ez(d/CLOSE));else if(d<CLOSE+HOLD)c=1;else if(d<CLOSE+HOLD+OPEN)c=Math.max(c,1-ez((d-CLOSE-HOLD)/OPEN));}return c;}
+let extra=-10;
+function drawEyes(time){let c=closed(time);const d=time-extra;if(d>=0&&d<CLOSE+HOLD+OPEN)c=Math.max(c,d<CLOSE?ez(d/CLOSE):d<CLOSE+HOLD?1:1-ez((d-CLOSE-HOLD)/OPEN));
+  for(const e of eyes){e.ll.setAttribute('d',lid(74.4,76.9,c));e.lr.setAttribute('d',lid(86,88.5,c));
+    const ry=Math.max(0,1-c*1.15),cy=(27.2+.5*c).toFixed(2);for(const p of [e.pl,e.pr]){p.setAttribute('ry',ry.toFixed(2));p.setAttribute('cy',cy);}}}
+window.renderAt=drawEyes;window.__manual=false;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;const t0=performance.now()/1000;
+btn.onclick=()=>{extra=performance.now()/1000-t0;};
+function loop(){if(!window.__manual){const now=performance.now()/1000-t0;drawEyes(reduce?-1:now);if(reduce)drawEyes(now);}requestAnimationFrame(loop);}
+loop();
+}
+</script></body></html>
