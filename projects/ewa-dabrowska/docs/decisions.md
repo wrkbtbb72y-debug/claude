@@ -52,7 +52,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   - `/home-test-a` `SwS7N2FTV`: rysunki SVG w wierszach, padding wierszy 34 (telefon 26).
   - `/home-test-b` `tfPoltmG2`: lista Practice jako osobny komponent „Home test B - lista z rysunkiem” `FbCsNSJWn` (6 wariantów: 01-04 zmieniane przez Mouse Enter na wierszu, Tablet, Telefon bez hovera). Ostatni najechany rysunek zostaje. Na tablecie i telefonie stały rysunek nad Practice (`uoPEMGTJy`).
   - `/home-test-c` `NMd2fVzcP`: ramka „rysunki na linii ziemi” `HVIW5PIrA`, większy dolny padding sekcji.
-  - Obejrzane na canvasie (komputer, tablet, telefon). **Hover i scroll niesprawdzone w Preview** (przeglądarka Claude nie jest zalogowana do Framera). Kopie powstały przed włączeniem sticky cytatu na prawdziwej Home (`Gao9VgtXv`, 22.12, komputer), więc go nie mają. Wdrażać na aktualnej Home, nie podmieniać jej kopią. W B rysunek nachodziłby na cytat: włożyć go do about-quote albo skrócić drogę sticky.
+  - Obejrzane na canvasie (komputer, tablet, telefon). **Hover i scroll niesprawdzone w Preview** (przeglądarka Claude nie jest zalogowana do Framera). Kopie powstały przed włączeniem sticky cytatu na prawdziwej Home (`Gao9VgtXv`, 22.12, komputer), więc go nie mają. Wdrażać na aktualnej Home, nie podmieniać jej kopią. Cytat kończy przypięcie na dolnej krawędzi zdjęcia, więc rysunek w B (stoi niżej, przy liście Practice) na niego nie nachodzi.
   - Po wyborze: wdrożyć na prawdziwej Home, potem usunąć trzy kopie i komponent testowy.
 
 ### 2026-12-21 · Machanie: kierunek = wariant C, poza jak na szkicu Piotra - ✅
