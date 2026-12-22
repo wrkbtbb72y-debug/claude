@@ -33,6 +33,10 @@
 - Próby do decyzji: odręczne logo w nawigacji, trawa, ikonki, szklane etykiety.
 - Pod Materials za dużo pustego miejsca; na telefonie wyrównanie dużego tekstu.
 
+**3aa. Home, sekcja About (Piotr, 2026-12-22) - jeszcze nic nie wdrożone**
+- Urozmaicić wiersze rozdzielone kreskami pod zdjęciem Ewy (Practice 01-04). Pomysł do opracowania. To osobna rzecz niż Media / Themes / Materials na `/about`.
+- Najprawdopodobniej: tekst sekcji („Every blade of grass is worth attention…”) zatrzymuje się u góry ekranu (sticky), a jego słowa animują się jedno po drugim, tak jak w drugiej sekcji `/about` (komponent „Słowo leadu (jasne / czarne)” `GaHOswr6g`). Pamiętać: Home minimum zmian w układzie i warstwach.
+
 **3b. Do sprawdzenia w podglądzie**
 - Dymki przy pinezkach w Locations (link do Map dla Warszawy), kopiowanie maila i komunikat „Copied to clipboard”.
 
