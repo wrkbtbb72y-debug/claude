@@ -79,7 +79,7 @@ podział wystaw na nadchodzące/archiwalne, telefon na stronie.
 
 ## Ograniczenia i terminy
 
-- **Termin publikacji:** _TODO_
+- **Termin publikacji:** **do 31.12.2026** strona skończona albo przynajmniej gotowa do publikacji i wysłania na zaliczenie kursu KLIKA (Piotr, 2026-12-19); po 31.12 możliwe dalsze zmiany.
 - **Domena:** _TODO_
 - **Kto akceptuje treści:** _TODO_ (artystka? Piotr?)
 - **Budżet na licencje fontów:** _TODO_ — obecnie używane są wersje Trial (zob. backlog P0)

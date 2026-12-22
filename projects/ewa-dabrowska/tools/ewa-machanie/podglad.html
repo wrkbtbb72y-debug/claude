@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ewa macha – 4 warianty ruchu ręki</title>
+<style>
+body{margin:0;background:#f3f1ec;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#1b1b1b}
+header{max-width:1240px;margin:auto;padding:28px 28px 4px}
+h1{font-size:22px;font-weight:600;margin:0 0 8px}
+header p{font-size:14px;line-height:1.5;color:#555;margin:0 0 6px;max-width:820px}
+.names{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0 0;font-size:13px}
+.names span{background:#fff;border-radius:99px;padding:5px 12px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.grid{max-width:1240px;margin:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;padding:18px 28px 40px}
+.card{background:#fff;border-radius:14px;padding:10px 10px 14px;box-shadow:0 1px 3px rgba(0,0,0,.07)}
+.card svg{display:block;width:100%;height:auto}
+.card h2{font-size:16px;font-weight:600;margin:8px 6px 4px}
+.card p{font-size:13px;line-height:1.45;color:#555;margin:0 6px 10px}
+.card button{margin:0 6px;font:inherit;font-size:13px;border:1px solid #1b1b1b;background:#fff;border-radius:99px;padding:6px 14px;cursor:pointer}
+.card button:hover{background:#1b1b1b;color:#fff}
+</style></head><body>
+<header>
+<h1>Ewa macha – 4 warianty ruchu ręki</h1>
+<p>Szkic na boku: grafika skopiowana z komponentu „About - grafika (Ewa i drzewa)”. Strona i komponent we Framerze są nietknięte. W spoczynku rysunek jest taki sam jak na stronie (dłoń na biodrze). Przerwa między machnięciami jest tu skrócona do ok. 3 s, żeby szybciej oglądać.</p>
+<div class="names"><span><b>1</b> dłoń</span><span><b>2</b> przedramię (dłoń–łokieć)</span><span><b>3</b> ramię (łokieć–bark)</span><span>stawy: nadgarstek, łokieć, bark</span><span><b>4</b> kreska pachy kurtki</span></div>
+</header>
+<div class="grid" id="grid"></div>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script>
+const VARIANTS=[
+ {id:'A',name:'A. Przechył, ręka nisko',desc:'Ręka zostaje zgięta i opuszczona. Ramię (3) lekko odchyla się w bok, przedramię (2) skraca się, jakby szło w stronę patrzącego, dłoń (1) staje pionowo i macha na wysokości pasa.',
+  d:{s:8,e:-39.7,w:-48},fore:.72,wave:{e:5,w:18,s:1.5,n:3,T:.6},raise:1.1,pause:3},
+ {id:'B',name:'B. Sama dłoń',desc:'Najdelikatniejszy. Ręka prawie się nie rusza, dłoń (1) odrywa się od biodra i macha z nadgarstka.',
+  d:{s:3,e:-12.7,w:-45},wave:{e:3,w:22,n:3,T:.45},raise:.8,pause:3.4},
+ {id:'C2',name:'C2. „Cześć” jak na szkicu',desc:'Poprawiony C według szkicu z 21.12: ramię (3) zostaje przy ciele, łokieć nisko, przedramię (2) pionowo w górę, otwarta dłoń (1) od wewnątrz z rozstawionymi palcami. Przy machaniu pojawiają się kreski ruchu.',
+  d:{s:-3,e:204.8,w:40},fore:1.9,dip:.5,palm:true,palmScale:1.08,wave:{e:5,w:16,n:3,T:.55},raise:1.2,pause:2.4},
+ {id:'C',name:'C. „Cześć” przy ramieniu (poprzedni)',desc:'Ramię (3) unosi się trochę w bok, przedramię (2) obraca się w górę, dłoń (1) macha na wysokości twarzy. Kreska pachy (4) wydłuża się i spłaszcza.',
+  d:{s:18.6,e:161.8,w:62},wave:{e:7,w:20,n:3,T:.55},raise:1.2,pause:2.6,dip:.45},
+ {id:'D',name:'D. Ręka wysoko',desc:'Ramię (3) prawie poziomo, przedramię (2) pionowo w górze i macha jak wycieraczka. Kreska pachy (4) mocno się wyciąga i lekko zwisa.',
+  d:{s:58.6,e:131.8,w:58},wave:{e:16,w:10,n:3,T:.7},raise:1.3,pause:2.2,dip:.5},
+];
+const NS='http://www.w3.org/2000/svg';
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function el(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);parent&&parent.appendChild(e);return e;}
+const stroke=(d,w)=>({d,fill:'none',stroke:K,'stroke-width':w,'stroke-linecap':'round','stroke-linejoin':'round'});
+const cards=[];
+for(const v of VARIANTS){
+  const card=document.createElement('div');card.className='card';
+  const svg=el('svg',{viewBox:'-70 -8 410 378'},card);
+  for(const k in TREE_LINES){const T=TREE_LINES[k];const g=el('g',{transform:`translate(${T.x} ${T.y})`},svg);T.f.forEach(d=>el('path',{d,fill:K},g));T.p.forEach(([d,w])=>el('path',stroke(d,w),g));}
+  const ew=el('g',{transform:`translate(${EWA_POS.x} ${EWA_POS.y})`},svg);
+  const body=el('path',{fill:'#fff'},ew);el('path',{d:FILL2,fill:'#fff'},ew);
+  BODY.forEach(([d,w])=>el('path',stroke(d,w),ew));
+  el('path',{d:'M 77.9 27.2 C 77.9 27.7 77.4 28.2 76.9 28.2 C 76.3 28.2 75.9 27.7 75.9 27.2 C 75.9 26.6 76.3 26.2 76.9 26.2 C 77.4 26.2 77.9 26.6 77.9 27.2 Z',fill:K},ew);
+  el('path',{d:'M 89.5 27.2 C 89.5 27.7 89.1 28.2 88.5 28.2 C 88 28.2 87.5 27.7 87.5 27.2 C 87.5 26.6 88 26.2 88.5 26.2 C 89.1 26.2 89.5 26.6 89.5 27.2 Z',fill:K},ew);
+  const fold=el('path',stroke('',1.41),ew);
+  const sf=el('path',{fill:'#fff'},ew);const sl=[0,1,2,3,4,5,6].map(()=>el('path',stroke('',1),ew));
+  const hand=el('g',{},ew);const hf=el('path',{fill:'#fff'},hand);const hl=[0,1,2,3].map(()=>el('path',stroke('',1),hand));
+  const palm=el('path',{fill:'#fff',stroke:K,'stroke-width':1.53,'stroke-linejoin':'round'},ew);const marks=[0,1,2,3].map(()=>el('path',stroke('',1.41),ew));const cuff=el('path',stroke('',1.53),ew);
+  const h2=document.createElement('h2');h2.textContent=v.name;card.appendChild(h2);
+  const p=document.createElement('p');p.textContent=v.desc;card.appendChild(p);
+  const b=document.createElement('button');b.textContent='Pomachaj teraz';card.appendChild(b);
+  document.getElementById('grid').appendChild(card);
+  const c={v,body,fold,sf,sl,hf,hl,hand,palm,marks,cuff,start:performance.now()/1000-(reduce?0:Math.random()*1.5)};
+  b.onclick=()=>{c.start=performance.now()/1000-v.pause;c.play=true;};
+  cards.push(c);
+}
+function draw(c,t){const f=frame(c.v,t);c.body.setAttribute('d',f.body);c.fold.setAttribute('d',f.fold);c.sf.setAttribute('d',f.sleeveFill);c.hf.setAttribute('d',f.handFill);
+  f.sleeve.forEach(([d,w],i)=>{c.sl[i].setAttribute('d',d);c.sl[i].setAttribute('stroke-width',w);});f.hand.forEach(([d,w],i)=>{c.hl[i].setAttribute('d',d);c.hl[i].setAttribute('stroke-width',w);});
+  c.cuff.setAttribute('d',f.cuff);c.hand.style.display=f.palmOn?'none':'';c.palm.setAttribute('d',f.palm);c.marks.forEach((m,i)=>{m.setAttribute('d',f.marks[i]||'');m.setAttribute('opacity',f.marksOpacity.toFixed(2));});return f;}
+window.renderAt=(t)=>cards.forEach(c=>draw(c,t));window.__manual=false;
+function loop(){if(!window.__manual){const now=performance.now()/1000;cards.forEach(c=>{let t=now-c.start;if(reduce&&!c.play)t=0;const f=draw(c,t);if(reduce&&c.play&&t>f.total){c.play=false;}});}requestAnimationFrame(loop);}
+loop();
+</script></body></html>

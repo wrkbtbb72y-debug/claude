@@ -5,6 +5,1101 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-21 · Machanie: kierunek = wariant C, poza jak na szkicu Piotra - ✅
+- Piotr: „C jest chyba najbliżej”, ale moment machania ma wyglądać jak na jego szkicu: ramię (3) przy ciele, łokieć nisko
+  (na wysokości dołu kurtki), przedramię (2) pionowo w górę, otwarta dłoń (1) od wewnątrz z rozstawionymi palcami
+  na wysokości twarzy, po bokach dłoni krótkie kreski ruchu.
+- Zrobione jako wariant C2 w `tools/ewa-machanie/` (dłoń przy podnoszeniu podmienia się z profilu na otwartą).
+  Następny krok: dopracowanie C2, potem komponent kodowy z kontrolkami.
+
+### 2026-12-21 · ED Official `/work`: numery prac ukryte (Grid i List) - ✅
+- Piotr: „numeracja na liście jest już niepotrzebna”, w kafelkach i na liście też. Numery tylko ukryte (visible false), nie usunięte: List `eXFwda7xu` (D/T/P), Grid `ttbJ9smC3` w 3 wariantach work-image-reveal. Pole CMS Works no. i podpięcia zostają, więc łatwo przywrócić.
+
+### 2026-12-21 · ED Official: menu zostaje w Sans Medium - ✅ (bez zmian)
+- Piotrowi menu wydało się za grube. Po liście miejsc z tym samym stylem (nazwy prac, numery, Grid / List) zdecydował: „Zostawiamy”.
+
+### 2026-12-21 · ED Official `/work`, Grid: nazwy prac tym samym szeryfem co na liście - ✅ (bez publikacji)
+- Piotr: nazwy w kafelkach i na liście „muszą być pisane tym samym fontem, bo to byłaby duża niekonsekwencja”.
+- Komponent work-image-reveal: tytuł `ZozyjWv8S` na Serif S, tag p. Numer `ttbJ9smC3` zostaje Sans Medium, wysokość 28px i wyrównanie tekstu do środka, żeby stał w linii z nazwą także przy nazwie w dwóch wierszach (telefon).
+- ✅ Home: 4 nazwy pod zdjęciami (`r8ch3aLFh`, `YHfuqJGDs`, `RucdMe4HQ`, `lJuMJJDg5`) też Serif S (zgoda Piotra). Warunek Piotra: zdjęcia nie mogą się przesunąć. Dlatego podpisy mają **stałą wysokość 22.4px (Phone 21px)**, jak przed zmianą; tekst wystaje kilka px w dół, bez przycinania. Nie zmieniać na auto: część ramek jest przypięta do dołu i zdjęcia przesuną się o ok. 6px. Pozycje przed i po identyczne na D / T / P; Preview jeszcze nie.
+
+### 2026-12-21 · ED Official `/work`, List: nazwy prac szeryfem - ✅ (bez publikacji)
+- Piotr po analizie 11 stron (`typografia.md`): „na liście ja też chcę mieć nazwy prac szeryfem pisane”.
+- Tytuł `hpqjD0NJd`: Serif S `Q3bQosXBo` (24 / 24 / 22), tag p. Numer, lokalizacja i rok bez zmian (sans).
+- Wiersz `r4inptKm3` i info `QwMIvc487` na Desktop/Tablet: wyrównanie do środka (było do góry), żeby szeryf i sans stały na jednej linii. Phone: do góry. Wiersz ok. 70 → 77px.
+- Sprawdzone na zrzutach D / T / P, w Preview jeszcze nie.
+
+### 2026-12-21 · ED Official: 8 stylów tekstu, nigdzie wielkich liter - ✅ (wdrożone, bez publikacji)
+- Piotr czuł, że traci kontrolę nad fontami, i pytał, czy gdziekolwiek mają być wielkie litery. Z dwóch wersji (A nigdzie, B tylko w etykiecie nad nagłówkiem) wybrał **A**.
+- Te same dwa kroje, 8 stylów zamiast 22, wszystkie teksty podpięte. Lista i ID: `design-system.md`; mapowanie, tagi i drobne zmiany tekstów: `typografia.md`.
+- Powód: odręczne logo i szeryf są miękkie, wersaliki konkurowały z pracami; mniej wyjątków do pilnowania.
+
+### 2026-12-21 · ED Official `/work`: nazwy prac wersalikami (Grid i List) - ❌ cofnięte tego samego wieczoru (Piotrowi nie pasowało; wrócił zwykły zapis, preset `U4oNHXQUs` usunięty, Grid znów na Caption big, `LJseoCv22` bez uppercase)
+- Piotr: nazwy projektów na liście w obu widokach pisane wielkimi literami. Tylko wygląd (textTransform uppercase), teksty w CMS bez zmian (dalej „Taniec Deszczu” itd.).
+- List: preset Caption big L (lista) `LJseoCv22` dostał uppercase. Grid: nowy preset **Caption big Upper (tytuł Grid)** `U4oNHXQUs` (kopia Caption big 15/15/14 + uppercase) na tytule `ZozyjWv8S` w 3 wariantach work-image-reveal. Caption big `LGS6bhelZ` bez zmian, bo używają go też Home, stopka i lokalizacje.
+
+### 2026-12-21 · ED Official `/work`, List: równiejsze odstępy między kolumnami - ✅
+- Piotr: odstęp między kolumną lat a strzałkami był nieproporcjonalnie duży; wyrównać bez ruszania odstępu numer-nazwa (8px).
+- Szerokości kolumn Desktop/Tablet: numer+nazwa `QwMIvc487` 2fr, lokalizacja `cq4sXRKa4` 2fr, rok `Joc0JAvEg` 1fr (było 1fr / 1fr / 1fr), strzałka 64px. Puste miejsce między kolumnami wyszło podobne (Desktop ok. 210-270px). Phone bez zmian.
+
+### 2026-12-21 · ED Official `/work`, List: wyższe wiersze - ✅
+- Piotr: „każdy wiersz na widoku list trochę wyższy”. Padding wiersza `r4inptKm3` góra/dół: Desktop/Tablet 16 → 24px (wiersz ok. 54 → 70px), Phone 16 → 20px (ok. 82 → 90px; rok `Joc0JAvEg` absolute top 20 → 24).
+
+### 2026-12-21 · ED Official `/work`, List: numer-nazwa stałe 8px jak w Grid - ✅
+- Piotr: „daj tyle samo, ile na widoku grid”. Numer `eXFwda7xu` przeniesiony do info `QwMIvc487` (pierwsze dziecko), szerokość auto; info na Desktop/Tablet poziome z gap 8px, na Phone pionowe (numer tam ukryty). Nazwy nie stoją już w równej kolumnie: każda zaczyna się 8px za swoim numerem (świadomie, decyzja Piotra). Zastępuje wcześniejszą stałą kolumnę numeru (64 → 40 → 32px).
+
+### 2026-12-21 · ED Official `/work`, List: mniejszy odstęp numer-nazwa - ✅
+- Prośba Piotra: „zmniejsz odległość od numerka do nazwy projektu”. Kolumna numeru `eXFwda7xu` 64px → 40px, potem na prośbę Piotra („daj 12”) → **32px** (Desktop i Tablet): za najszerszym numerem (np. „02.”) ok. 12px wolnego miejsca, przy wąskich („11.”) trochę więcej, bo nazwy stoją w równej kolumnie.
+
+### 2026-12-21 · ED Official `/work`, Grid: odstęp zdjęcie-podpis 10px - ✅
+- Prośba Piotra: odległość od nazwy do obrazka kafelka z 8 na 10 px. Gap wariantów komponentu work-image-reveal (`KiyCdCMQm`, `QId4wbNB4`, `lGKF24aRz`) = 10px.
+
+### 2026-12-21 · Nazwy prac: każde słowo wielką literą - ✅ (zasada stała)
+- Piotr: „nazwy projektów, jeśli składają się z dwóch słów, to każde słowo powinno się zaczynać od wielkiej litery”.
+- Zmienione w CMS Works (pole Title), więc działa na całej stronie: Taniec Deszczu, Rzeźby Kameralne, Rekonstrukcja Drzewa, Homo Empathicus, Do Siebie, Nowy Gatunek oraz ukryte: Panna z Kokiem, Głowa Olmecka, Głowy i Popiersia, Micro Voyagers.
+- Krótkie spójniki i przyimki (z, i, from) zostają małą literą, np. Singers from Cered, Panna z Kokiem (potwierdził Piotr 21.12). Slugi (adresy stron) bez zmian. Pole „Original title” nieruszane.
+- Nowe prace dodawać już w tej formie.
+
+### 2026-12-21 · ED Official `/work`, widok List: nazwa i numer o stopień większe - ✅
+- Prośba Piotra: „powiększ [nazwę pracy na liście] o jedną wartość”.
+- Nowy preset **Caption big L (lista)** `LJseoCv22`: kopia Caption big (Instrument Sans 500), 16 / 16 / 15 px (było 15 / 15 / 14). Dostały go tytuł `hpqjD0NJd` i numer `eXFwda7xu` w liście, żeby numer i nazwa dalej miały ten sam styl. Grid zostaje na Caption big (15 px).
+
+### 2026-12-21 · ED Official `/work`, widok List: lokalizacja znów osobną kolumną - ✅
+- Prośba Piotra: „na liście zrób z lokalizacji osobną kolumnę na prawo od nazwy pracy”.
+- Desktop / Tablet: numer | tytuł | lokalizacja (skrót państwa) | rok | strzałka. Technicznie: meta pod tytułem (`xs1PkgvUY`) ukryta, kolumna side (`cq4sXRKa4`, Location `Vrx8uPONV`) widoczna.
+- Phone bez zmian: lokalizacja pod tytułem, rok po prawej.
+
+### 2026-12-21 · ED Official `/work`: aktywna pozycja przełącznika Grid / List grubsza + numer widoczny w komponencie - ✅
+- Prośba Piotra: „zaznaczona pozycja niech ma font o jeden stopień grubszy”. Nowy preset **Button Medium (aktywny)** `dLjCxsBfF` (kopia „Button”, Instrument Sans 15px, waga 500 zamiast 400). Każda etykieta przełącznika ma dwie wersje: „label (active, medium)” (`v97J11Kcw` Grid, `SPhftXLJD` List) i „label (inactive)” (`KkzAOajDP`, `xwoIjN8ck`); widoczność zależy od zmiennej View.
+- Piotr: „na komponencie kafelka nie ma numerku”. Kontrolka Number w work-image-reveal ma teraz domyślnie „01.” (podgląd na canvasie komponentu); instancje na `/work` i tak biorą numer z CMS.
+- Odstęp numer-tytuł: Grid 8px (gap captionu; Piotr zmienił z 12 na 8); List: kolumna numeru 64px + gap wiersza 4px.
+
+### 2026-12-21 · ED Official `/work`: numery z kropką, w foncie i kolorze tytułu - ✅
+- Prośba Piotra: „dodaj kropkę po każdym numerku i daj numeracji ten sam font co nazwie projektu”.
+- Format „01.”, „02.”… (transform suffix „.”) w List (`eXFwda7xu`) i Grid (kontrolka Number 4 instancji). Numer: preset `LGS6bhelZ` i Text Black - jak tytuł (wcześniej Text Grey).
+
+### 2026-12-21 · ED Official `/work`: ten sam numer pracy w Grid i List + tytuł listy fontem z Grid - ✅
+- Prośby Piotra: „na widoku grid na lewo od nazwy projektu dodaj ten sam numerek co na liście” i „font nazwy projektu w widoku list taki sam jak w widoku grid”.
+- Grid ma 4 osobne listy CMS (kolumny), więc automatyczny numer pozycji byłby w każdej kolumnie inny. Dlatego nowe pole CMS **Works no.** (liczba) wypełnione 1-22 wg obecnej kolejności prac w CMS; z niego biorą numer obie wersje (format 01, 02…).
+- **Uwaga:** po zmianie kolejności prac w CMS albo dodaniu nowej pracy trzeba poprawić Works no. (numery nie przeliczą się same) - poprosić Claude.
+- Grid: komponent work-image-reveal dostał kontrolkę Number i szary numer (Text Grey) na lewo od tytułu; puste pole = brak numeru.
+- Lista: tytuł pracy presetem `LGS6bhelZ` (ten sam co tytuł w Grid), kolor Text Black; wcześniej duży szeryfowy preset.
+
+### 2026-12-21 · ED Official `/work`, widok List: numer | tytuł z lokalizacją | rok | strzałka - ✅ (Preview do sprawdzenia przez Piotra)
+- Prośba Piotra: „kolumnę z lokalizacją daj w tej samej kolumnie co tytuł pracy, pod tytułem. Zamiast kolumny z lokalizacją daj kolumnę z rokiem. Zamiast pierwszej kolumny z rokiem daj kolumnę z numeracją od 01 do tyle, ile jest prac”.
+- Desktop / Tablet: 01, 02… (numer pozycji na liście, liczony automatycznie - po zmianie kolejności w CMS numery same się przesuną) | tytuł, pod nim lokalizacja ze skrótem państwa | rok | strzałka.
+- Phone: tytuł, pod nim lokalizacja (teraz też ze skrótem państwa), rok po prawej; bez numeru i strzałki.
+
+### 2026-12-21 · ED Official `/work`, widok List: rok na początku, strzałka na końcu - ✅ (Preview do sprawdzenia przez Piotra)
+- Prośba Piotra (zrzut cienkich długich strzałek →): „kolumnę z latami daj jako pierwszą od lewej, a ostatnią od prawej daj kolumnę ze strzałkami”.
+- Desktop / Tablet: rok | tytuł | lokalizacja | strzałka. Strzałka to cienka długa „→” (SVG 44 × 12, potem na prośbę Piotra „ogonek trochę krótszy” 32 × 12, kreska 1 px w kolorze Text Black #1B1B1B), dekoracyjna (ariaHidden), cały wiersz dalej jest linkiem.
+- Phone bez zmian (tytuł, pod nim lokalizacja, rok po prawej; strzałka ukryta, bo brak miejsca).
+- Kolor strzałki wpisany w SVG (#1B1B1B), bo SVG nie bierze tokenu - przy zmianie Text Black trzeba zmienić też tu.
+
+### 2026-12-21 · ED Official `/work`, widok List: skróty państw w kolumnie lokalizacji - ✅
+- Prośba Piotra: „tutaj skrótowo pisz nazwy państw” (kolumna lokalizacji, Desktop / Tablet).
+- Kody ISO: Poland → PL, France → FR, Slovakia → SK, Germany → DE, Hungary → HU, Armenia → AM (np. „Warsaw, PL”). „Private Collection” bez zmian.
+- Zrobione bez zmiany CMS: tekst `Vrx8uPONV` zamienia całe znane wartości pola Location (transform convertFromString, 12 wartości). **Uwaga:** nowa praca z nową lokalizacją pokaże pełną nazwę kraju, dopóki nie dopisze się jej do listy zamian. Lokalizacja na Phone (pod tytułem) i na stronie pracy - pełna nazwa, bez zmian.
+
+### 2026-12-21 · ED Official `/work`, widok List: kolumna lokalizacji zamiast kategorii - ✅ (Preview do sprawdzenia przez Piotra)
+- Prośba Piotra (zrzut kolumny kategorii): „zamiast tej kolumny daj kolumnę lokalizacji”.
+- Desktop / Tablet: w środkowej kolumnie lokalizacja (`Vrx8uPONV`) zamiast kategorii; pod tytułem już nic (lokalizacja nie powtarza się), więc wiersze są niższe. Układ: tytuł | lokalizacja | rok.
+- Phone: bez zmian w wyglądzie - lokalizacja pod tytułem, rok po prawej (środkowej kolumny na telefonie nie ma).
+- Kategoria tylko ukryta (można przywrócić). Cofnięcie: historia wersji Framera.
+
+### 2026-12-21 · ED Official `/work`, widok List: bez zdjęć, w ich miejscu rok - ✅ (Preview do sprawdzenia przez Piotra)
+- Prośba Piotra: „na liście w widoku list ukryj zdjęcia i w ich miejsce daj rok”.
+- Zdjęcia (`rARqY8Wli`) ukryte na Desktop / Tablet / Phone. Po prawej nowy tekst z rokiem `Joc0JAvEg` (stała szerokość 64 px, wyrównany do prawej), więc kategorie w środku stoją w jednej kolumnie także wtedy, gdy praca nie ma roku.
+- Pod tytułem zostało samo miejsce (rok i kropka w meta ukryte, żeby rok nie był dwa razy).
+- Phone: rok w prawym górnym rogu wiersza (tam, gdzie było zdjęcie), wiersz niższy (bez minHeight 124).
+- **TODO:** praca **Kłos** nie ma roku w CMS - do uzupełnienia od Ewy.
+- Wiersz CMS i linki bez zmian. Cofnięcie: historia wersji Framera.
+
+### 2026-12-21 · ED Official: pasek nawigacji nie chowa się przy scrollu w dół - ✅ (Preview do sprawdzenia)
+- Prośba Piotra: „Nie chowaj paska nawigacyjnego podczas scroll w dół.”
+- Override `withNaviReveal` (`Overrides/FooterReveal.tsx`, na `top-bar` `k71iw8WZV` w szablonie Navi-Footer, wszystkie breakpointy): usunięta linia chowająca pasek przy scrollu w dół. Pasek jest zawsze widoczny na każdej stronie z szablonem. Reszta bez zmian: kolor biały/czarny od sekcji, na stopce wariant Navi black.
+- Powrót: przywrócić w override linię `else if (y > lastY + 1) setShown(false)` (komentarz w kodzie) albo historia wersji Framera.
+
+### 2026-12-21 · ED Official `/work`, widok List: jasne tło hover tylko na szerokość kreski - ✅ (Preview do sprawdzenia przez Piotra)
+- Prośby Piotra: „kolor rozwija się tylko na szerokość taką jak kreska” i „ładny jasny kolor, żeby nie zmieniać koloru fontu”.
+- Kurtyna hover `VQeNYxDrF` (D/T/P): left/right −3000 → **0 px** - tło kończy się tam, gdzie kreska między wierszami (paddingi sekcji 40 / 24 px), a nie na krawędziach ekranu.
+- Kolor kurtyny (wipe `FuZYSfLNQ` w komponencie `work-row curtain`): Night → nowy token **Row Hover** `s0h658AY7` **#F0EFEB** (ciepła, bardzo jasna szarość).
+- Teksty wiersza: wyłączony blend Difference (był potrzebny tylko do jaśnienia napisów na czarnym tle). Tytuł `hpqjD0NJd`: ręczny rgb(228,228,228) → token **Text Black**; miejsce, rok, kategoria: token Text Grey (bez zmian; bez blendu wyglądają o odcień ciemniej niż wcześniej, zgodnie z tokenem).
+- Ruch bez zmian (wjazd od dołu, 0,45 s). Preview nie sprawdzony przez Claude - przeglądarka Claude nie jest zalogowana do Framera. Cofnięcie: historia wersji Framera.
+
+### 2026-12-21 · Słowo „Work” zamiast „Projects” na całej stronie - ✅ (teksty widoczne: po kolei, za zgodą Piotra)
+- Ustalenie Piotra (rozmowa głosowa): wszędzie używamy słowa **„work”** w różnych odmianach (Work, works, Selected Works), **nigdzie „projects”**. Dotyczy ED Official.
+- **Mały nagłówek w intro `/projects`** (`pgBCekDg0`, Heading 2, D/T/P): „Projects” → **„Selected Works”** (zgoda Piotra 21.12).
+  **Wersja polska:** w tym miejscu musi się pojawić **„Wybrane prace”** (słowo „praca”) - ustalenie Piotra 21.12.
+- Nazwy warstw zmienione od razu (porządek): Home `dQYZirZP5` „Work”, `NIDGqjSho` „Work text”, `TKyIamanV` „Button Work”; strona `/projects` „Work”, sekcja `Ka5q2LxFK` „work list”; strona CMS `/projects/:slug` „Work detail”; navi-top `R8FL3377K` „nav-link Work”, `vhC2TL65T` „Work”; presety „Work Title” `OKDL7wDij`, „Work Label” `UUGsMB4w5`; folder komponentów „Work” `NXOT5LX6e`.
+- Tego samego dnia (zgoda Piotra „Tak”): menu navi-top „Projects” → **„Work”**; pasek na Home „Explore projects” → **„Explore Works”**; ukryty napis `AU0dkQtXN` obok strony → „Selected Works”. „project” w opisach dwóch prac w CMS (Magic Forest, OPWA - nazwy cudzych projektów) zostaje.
+- **Adresy:** `/projects` → **`/work`**, strona pracy `/projects/:slug` → **`/work/:slug`** (Framer sam poprawił wszystkie linki: Hero, menu, Go Back, kafelki i wiersze). Kotwice: `projects-intro` → **`work-intro`**, `projects-bar-hide` → **`work-bar-hide`** (Home; efekty scrolla wskazują węzeł, nie nazwę - bez wpływu). Back to top na `/work` = `/work#work-intro`.
+- Sprawdzone na screenach canvasu; Preview nie sprawdzony (przeglądarka w aplikacji Claude niedostępna w tym wątku). Strona nieopublikowana, więc przekierowanie ze starego adresu niepotrzebne.
+
+### 2026-12-20 · ED Official: powrót do poprzedniego logo w pasku nawigacji - ✅
+- Prośba Piotra: przywrócić poprzednie logo „Ewa Dąbrowska” zamiast odręcznego napisu.
+- `/projects` i `/about`: Navi variant z powrotem = **Navi black** `X9aezXAzQ` (logo uproszczone SVG). Wariant „Navi black - logo odręczne” `WyPiokuKx` został w komponencie jako zapas, nic go nie używa - można go usunąć.
+- Sprawdzone na screenach z canvasu (Desktop `/projects`, Phone `/about`); Preview nie sprawdzony - przeglądarka na komputerze Piotra nie była podłączona.
+
+### 2026-12-20 · Strona projektu (ED Official): intro jak na About - ✅
+- Prośba Piotra (rozmowa głosowa): materiał (np. „REED”) nad tytułem, tym samym stylem co „ABOUT” na About (Heading 2), a mały i duży napis ustawione w tym samym miejscu co w intro About (88vh, te same marginesy, wyśrodkowane). „Go Back” zostaje u góry po lewej.
+- Tego samego dnia (prośba Piotra): nad tytułem **lokalizacja** z CMS zamiast materiału.
+- Przy różnej długości tytułu mały napis przesuwa się o kilkadziesiąt px (wyśrodkowanie). Tytuł ma czcionkę nagłówka About (Body 3, 48 px) - zgoda Piotra 2026-12-20.
+- Skróty krajów w CMS (Warsaw, PL) i lokalizacja w faktach zostają - „na razie nie zmieniaj i nie usuwaj” (Piotr, 2026-12-20).
+- Górny pasek nawigacji na stronie projektu jak na About (zmienne szablonu). Grafiki prac: ta sama grubość linii i kolor (token „Grafiki liniowe”) co na About i Projects - używać wektorów, nie komponentów „Grafika · …” skalowanych w górę.
+- Pierwsza sekcja na Projects, About i stronie projektu nazywa się jednakowo **„Intro section”** (bez myślnika, section małą literą) (prośba Piotra; wcześniej „Intro-section” i „hero”). Wysokość wszędzie ta sama: 88vh / Phone 85vh.
+- Audyt struktury strony projektu wg Klika (2026-12-20): main bez paddingu → 3 sekcje (Intro / Details / Gallery section) z paddingami → w każdej wrapper; jeden H1 (tytuł). Poprawki: nazwy sekcji, Intro section jako `<section>`. Kreska podłogi i rysunek są absolute poza wrapperem, jak na About.
+- Grafika pracy w Intro section wyśrodkowana w lewej kolumnie, nieprzypięta do krawędzi - jak Słoneczny Stwór na Projects (prośba Piotra 2026-12-21). Na telefonie na środku ekranu.
+- Details section: podział kolumn 2/3 (opis) + 1/3 (zdjęcie), gap 24 - jak druga sekcja na About (prośba Piotra). Na telefonie bez zmian (kolumny jedna pod drugą).
+- W Intro section strony projektu kreska podłogi jak na About (prośba Piotra). Mały napis stoi ok. 28 px niżej niż na About/Projects, bo tytuł ma jedną linię (kompozycja wyśrodkowana).
+- Pierwszy tekst w sekcji opisu (Short text) wielkości leadu z About (Body 1, 36 px) - prośba Piotra.
+- Grafika (rysunek) pracy w intro, w tym samym miejscu co Ewa na About; na start Słoneczny Stwór. Na telefonie rysunek lekko przesunięty, by nie był ucięty.
+
+### 2026-12-19 · Strona projektu (ED Official) zbudowana; kafelki i wiersze /projects linkują do niej - ✅
+- Nowe presety: **Project Title** `OKDL7wDij`, **Project Label** `UUGsMB4w5`, link preset **Back Link** `d0WMtOXWj`. Szczegóły i ID: `framer-map.md`.
+- CMS: w Official są wszystkie zdjęcia z robocze (okładki, portret, galerie - sprawdzone 2026-12-19). Short text Słonecznego Stwora to tekst Płanetnika (błąd treści, do poprawy).
+
+### 2026-12-19 · Struktura z kursu Klika obowiązuje na wszystkich stronach i jest sprawdzana przy każdej zmianie - ✅
+- Prośba Piotra (rozmowa głosowa): zapisać zasadę w instrukcjach projektu i pilnować jej na wszystkich stronach.
+- Pierwszy audyt ED Official (bez zmian): `zasady-klika-struktura.md` → „Audyt ED Official”. Poprawki czekają na zgodę.
+
+### 2026-12-19 · Strony w ED Official budujemy wg struktury z kursu Klika (koncept wrappera) - ✅
+- Prośba Piotra: strona projektu (CMS) i kolejne strony mają mieć strukturę warstw z kursu.
+- main bez paddingu (tylko ramka, gap 0) → section (pełna szerokość, paddingi 40/24/16, tła) → wrapper (max width, treść).
+- Szczegóły i schemat: `zasady-klika-struktura.md`, `img/klika-schemat-wrapper.jpg`.
+
+
+### 2026-12-19 · ED Official, strona projektu (CMS): zdjęcie po prawej, opis po lewej - ✅
+- Ustalenie Piotra (rozmowa głosowa) przy planowaniu strony pojedynczego projektu w ED Official (wzór: `/prace/:slug` w ED robocze, gdzie zdjęcie jest po lewej).
+- W sekcji „zdjęcie + informacje” pionowe (przyklejone przy przewijaniu) zdjęcie ma być w **prawej** kolumnie, a opis i fakty (rok, miejsce, materiał) w **lewej**.
+- Wzór z robocze: tytuł i materiał w nagłówku wyśrodkowane (preset „Project Title”, Instrument Serif 56 / 46 / 32 px; materiał „tytuły stron małe”, Instrument Sans 18 px). Budowa jeszcze nie ruszyła (czeka na zgodę Piotra).
+- Pod sekcją z dwiema kolumnami ma być **galeria** - jej rodzaj jeszcze nieustalony (otwarte pytanie w backlog.md).
+- W galerii ma zostać **duży napis (cytat) między zdjęciami**, jak w ED robocze (pole CMS Short text pod pierwszym szerokim zdjęciem) - jako przerwa w rytmie zdjęć.
+
+### 2026-12-19 · Machanie ręką Ewy (About): nazwy części ręki i 4 warianty - 🟡 propozycja
+- Nazwy do rozmowy o ruchu (propozycja dla Piotra): **1 dłoń**, **2 przedramię** (dłoń-łokieć), **3 ramię** (łokieć-bark);
+  stawy: nadgarstek, łokieć, bark; **4 kreska pachy kurtki** (kreska od łokcia do dołu kurtki, „zwisająca pacha”).
+- Ręka machająca: lewa patrząc na Ewę (jej prawa). Szkic na boku, strona i komponent `s6HLGVkdg` bez zmian (polecenie Piotra).
+- Warianty: A przechył z ręką nisko (przedramię idzie do patrzącego, dłoń macha przy pasie), B sama dłoń,
+  C „cześć” przy ramieniu, D ręka wysoko. Kreska pachy reaguje: wydłuża się, spłaszcza, zwisa, lekko się spóźnia.
+- Kod i podgląd: `tools/ewa-machanie/`. Czeka na wybór wariantu przez Piotra.
+- Propozycja kontrolek do komponentu kodowego (do budowy później): wariant ruchu, wysokość uniesienia ramienia,
+  zgięcie łokcia, liczba machnięć, tempo machania, zakres ruchu dłoni, przerwa między machaniami (s),
+  reakcja kreski pachy (zwis, opóźnienie), start: sam co X s / po najechaniu / po wejściu sekcji w ekran.
+
+### 2026-12-19 · Animacja grafik intro (About, Projects): wolno użyć kodu - ✅ wyjątek
+- Decyzja Piotra (rozmowa głosowa): „Tutaj jak najbardziej. Będziemy mogli korzystać z elementów kodowych, które będziesz mógł zrobić.”
+- Wyjątek od zasady „bez kodowych overridów / komponentów” (2026-12-05) tylko dla animacji grafik w sekcjach intro na `/about` i `/projects`
+  w ED Official - na wzór komponentu `ArtworkMorph404` ze strony 404 w ED robocze. Reszta strony nadal natywnie.
+
+### 2026-12-19 · Bez strony Exhibitions; menu z 3 pozycjami - ✅
+- Decyzja Piotra (rozmowa głosowa): podstrony Exhibitions nie robimy.
+- Menu hamburgera w ED Official: 3 pozycje - Projects (lub Work, nazwa do pytania Ewy), About, Contact (przewija do stopki).
+- Z podstron do zrobienia zostaje tylko strona pojedynczego projektu (priorytet nr 1).
+
+### 2026-12-19 · Bez strony Press z formularzem dla prasy - ✅
+- Decyzja Piotra (rozmowa głosowa): osobnego formularza kontaktowego dla prasy (strona Press) nie robimy.
+- Otwarte na później: gdzie umieścić publikacje / artykuły o Ewie (backlog.md).
+
+### 2026-12-19 · Bez strony Film / Performance - filmy na stronach projektów - ✅
+- Decyzja Piotra (rozmowa głosowa): strony Film nie robimy. Filmy z YouTube lub od Ewy osadzamy na wybranych stronach projektów.
+- Animacje poklatkowe: na stronie projektu, którego dotyczą; 1-2 zamiast zdjęć w kafelkach listy projektów (widok Grid). Szczegóły w backlog.md.
+
+### 2026-12-19 · Bez osobnej strony Contact - link przewija do stopki - ✅
+- Decyzja Piotra (rozmowa głosowa, zgoda: „Dobrze, to tak zróbmy”). Osobnej podstrony Contact nie robimy.
+- Link Contact w menu hamburgera (ED Official) przewija do stopki **na tej samej stronie, na której jest użytkownik** (nie przenosi na stronę główną). Kontakt (e-mail z kopiowaniem) jest w stopce każdej strony.
+- Odchodzi formularz kontaktowy z ustaleń v3 - do sprawdzenia, czy strona Privacy Policy jest nadal potrzebna (była wymagana właśnie przez formularz).
+
+### 2026-12-19 · Figma About: sekcja Biography (oś czasu) - 🟡 propozycja
+- Prośba Piotra (rozmowa głosowa): na About brakuje bio - edukacja, dyplom i obrona (promotor), potem najważniejsze dokonania; forma osi czasu: rok po lewej, jedna linijka po prawej. Na razie tylko w Figmie, **Framera nie ruszać**, dopóki nie ustali wyglądu.
+- Dodane w aktualnych makietach About (strona `822:2`) pod wierszem Materials, przed stopką: Desktop `951:2`, Tablet `951:46`, Phone `951:90`. Styl jak wiersze Media / Themes / Materials (czarna kreska, ikona, tytuł „Biography” w Instrument Serif), lista: rok Instrument Serif, opis Instrument Sans 16/24, jasne kreski między pozycjami; na Desktop/Tablet opis od 1/3 szerokości, na Phone 64 px od lewej.
+- Treść prawdziwa, z `content/bio.md` i `content/awards-press.md` (dyplom 2018 u prof. A.J. Pastwy, nagrody 2018, wybrane wystawy i stypendia 2020-2025), po angielsku. Wybór pozycji i pisownia do sprawdzenia z artystką. Zrzuty: pliki projektu `ewa-dabrowska/about-bio/`.
+
+### 2026-12-19 · Figma: aktualne makiety About z ED Official, stare warianty w archiwum - ✅
+- Prośba Piotra: makiety About w Figmie są nieaktualne, bo strona About powstała już we Framerze. Stare warianty zamknąć w jednej ramce „nieaktualny”, nic nie usuwać; nad nią zrobić aktualne makiety wg Framera na breakpointy 1200 / 810 / 390.
+- Figma „E.D. Web”, strona About `822:2`: ramka **Nieaktualne** `946:2` - w niej warianty A `823:4`, B `824:4`, C `825:4`, D `906:138` z opisami i materiałami (nic nie usunięte). Wybór wariantu i wersje Tablet/Phone wariantów - odpadają.
+- Nad nią aktualne makiety (odwzorowanie opublikowanej strony `/about` z ED Official, stan 19.12.2026): **Desktop 1200** `950:194`, **Tablet 810** `950:494`, **Phone 390** `950:814`, nagłówek `950:1140`.
+- Edytowalne warstwy: teksty w Instrument Serif / Instrument Sans (rozmiary jak we Framerze), ikony Media / Themes / Materials i grafika „Ewa i drzewa” (wariant 10 komponentu) jako wektory z Framera, linia ziemi, zdjęcie Ewy, odręczne logo w nawigacji. Stopki to kopie `608:2` (Desktop), `818:4` (Tablet), `826:79` (Phone).
+- Lead na Desktop i Tablet pokazany w stanie wyjściowym (szary); na stronie słowa ciemnieją przy scrollu. Wysokość intro (vh) dobrana do zrzutów z canvasu Framera.
+
+### 2026-12-19 · Strzałka ↗ przy „See the work” - bez zmian - ✅
+- Decyzja Piotra (rozmowa głosowa): „nie trzeba - wystarczy kliknąć na kafelek, na jego nazwę, żeby przejść na stronę projektu”.
+  Punkt z backlogu (zmiana ikony / dodawanie strzałki) zamknięty.
+
+### 2026-12-19 · Termin: strona gotowa do 31.12.2026 - ✅
+- Prośba Piotra: do 31 grudnia 2026 strona skończona albo przynajmniej w formie, która pozwala ją opublikować i wysłać na zaliczenie kursu KLIKA.
+- Po 31.12 możliwe dalsze zmiany. Przy planowaniu prac najpierw to, co blokuje publikację i zaliczenie (backlog P0 i [KLIKA]).
+
+### 2026-12-19 · ED Official: próba odręcznego logo w pasku nawigacji (wariant „Navi black - logo odręczne”) - ❌ cofnięte 2026-12-20
+- Prośba Piotra: zobaczyć na stronie odręczny napis „ewa dąbrowska” (plik `content/logo/ewa-dabrowska-napis-odreczny.svg`, viewBox 1882 × 265) zamiast obecnego logo, z łatwym powrotem.
+- Komponent navi-top `kXt1_NbzS`: nowy wariant **Navi black - logo odręczne** `WyPiokuKx` (kopia Navi black). Różni się tylko logo: maska ramki `logo` = asset `7PR9t3Bj8n6P2A0iHK5Ixwgj9Y.svg`, ramka 168 × 23,66 px (proporcja 7,1, wyśrodkowana w pionie), `Nav-logo` 168 px. Kolor jak w Navi black (token Text Black). Warianty Navi white i Navi black bez zmian.
+- Rozmiar: 168 px szerokości (obecne logo 151) - napis ma podobną wysokość liter; 180 px na telefonie prawie dotykało linku „Projects”.
+- Włączone na `/projects` i `/about`: ustawienie strony (szablon Navi-Footer) **Navi variant** = „Navi black - logo odręczne” (było Navi black). Home bez zmian (po przewinięciu dalej przełącza się na zwykłe Navi black).
+- **Cofnięcie:** na `/projects` i `/about` w ustawieniach szablonu przestawić Navi variant z powrotem na **Navi black**. Wariant można potem usunąć z komponentu (nic innego go nie używa).
+
+### 2026-12-18 · ED Official Home: przycisk „Explore Works” ze strzałką - ✅
+Wybór Piotra po 2 rundach propozycji (`explore-works/runda-2/`, wariant C + kolor z D, strzałka 4 px niżej). Zgodnie z zasadą „minimum zmian w strukturze Home”: bez przebudowy, doszła tylko ramka **hero-explore-arrow** `FkWyMEgp5` (absolute, 34 × 9, `pointerEvents: none`, ten sam efekt pojawiania co tekst) z SVG `yoY9cEqCH` w środku, w istniejącej ramce subtext `WBZmTzWqw`. Ramka jest potrzebna, bo SVG nie przyjmuje przesunięcia ani efektu pojawiania.
+- Odstęp od „& Sculpture”: subtext padding top 8 → **24** (Desktop, Tablet); padding bottom 4 → **8** (wszystkie breakpointy), żeby ogonek strzałki nie był przycinany (ramka ma overflow clip - maska animacji tekstu). Phone: padding top bez zmian (20).
+- Tekst `eBvZBRowr`: kolor Text Grey → token **Line** (196), link **/projects**, nowy preset linku **Hero CTA Link** `yoqWV7iY_` (Line, hover Paper/biały, bez podkreślenia). Strzałka ma ten sam kolor wpisany w SVG (rgb 196).
+- Strzałka = odręczna strzałka z „View selected works” w 34 px, ogonek 14 px pod końcem „Works”. Pozycja: Desktop i Tablet `centerAnchorX 50%` + translateX (Desktop −36, Tablet +34 - tekst stoi w stałej odległości od środka ramki), top 37; Phone left 102, top 33. **Jeśli zmieni się padding-left subtextu lub szerokość tekstu, trzeba przeliczyć translateX.**
+- Przy okazji: Piotr zmienił Desktop na min-width 1200 (Tablet 810-1199).
+- Niesprawdzone w Preview - przeglądarka Claude nie była zalogowana do Framera. Cofnięcie: historia wersji Framera.
+
+### 2026-12-18 · ED Official `/projects`: przełącznik Grid / List (view-switch-bar) w sekcji Intro - ✅
+- Prośba Piotra: view-switch-bar `p9JAqmb4w` ma być w sekcji Intro, a nie w sekcji Projects; wygląd strony bez zmian.
+- Zrobione: w Intro-section `S26bLNKJM` nowa ramka **Intro hero (80vh)** `xgvf_nXYu` (stack pionowy, środek, gap 16, wys. 80vh; Phone padding dolny 140) - do niej przeniesione grafiki `DBzEnhWhR`, napisy `KeeLMyGQQ` i ukryta ramka `OtSxet19v`. Pod nią view-switch-bar. Sekcja ma teraz wys. auto (80vh + pasek), gap 0, Phone padding dolny 0 (przeniesiony do hero).
+- Dlaczego tak, a nie przez zmianę vh sekcji i przesuwanie grafik: część 80vh zostaje dokładnie taka sama, a pasek ma stałą wysokość - zmiana vh dawałaby inny wynik przy każdej wysokości okna.
+- Grafiki (absolute) przypięte do hero: left/right Desktop i Tablet 0 (było 40 / 24 = padding sekcji), Phone 24 (było 40). `OtSxet19v` right 0 na Tablet/Phone.
+- **Poprawka tego samego dnia (prośba Piotra):** wysokość w vh ma być na Intro-section, nie na hero. Teraz Intro-section **85vh** (D/T/P; było 80vh bez paska), Intro hero wys. **1fr** (wypełnia sekcję nad paskiem, ok. 40 px). 85vh zamiast 80vh, żeby zmieścić pasek - przy typowych wysokościach okna grafiki i napisy stoją prawie tam, gdzie wcześniej (różnica kilka px). Zmiana wysokości sekcji = zmiana tylko na Intro-section.
+- Screeny Desktop / Tablet / Phone: wygląd jak przed zmianą. Kotwica `projects-intro` i cele scrolla bez zmian. Projekt bez branchy - zmiana od razu w głównej wersji (cofnięcie w historii wersji Framera). Do sprawdzenia w Preview: kreska pod przełącznikiem i efekty scrolla.
+
+### 2026-12-18 · ED Official /about: krótka linia ziemi na Desktop i Tablet - ✅
+- Prośba Piotra (podgląd `about-ziemia-krotka-v2.png`, zatwierdzony): linia ziemi zaczyna się **180 px przed lewą krawędzią pnia** i kończy **120 px za butem Ewy po prawej stronie ekranu** (anatomicznie jej lewy but).
+- Nowa ramka **Ziemia krótka** `wZDKkDWCW` w `Brzoza i Ewa` `i3pP5QGYM` (pierwsze dziecko): absolute, left **-160 px**, right **-65 px**, bottom -1,3 px, wys. 15,6, overflow clip; w środku kopia kształtu ziemi z trawą `YdYlA8qD4` (do lewej). Linia jest przypięta do grupy brzoza+Ewa, więc idzie razem z nią. Zmiana odstępu pnia albo szerokości Ewy = przeliczyć left/right.
+- Stara linia na szerokość kolumny `kc3MFFlN1` ukryta na Desktop i Tablet, **widoczna tylko na Phone** (tam oba odstępy wychodzą poza ekran, więc linia dalej idzie od krawędzi do krawędzi treści). Krótka ukryta na Phone.
+
+### 2026-12-18 · ED Official: pierwsza sekcja na /about i /projects - wysokość 80vh - ✅
+- Prośba Piotra (próba): Intro-section na `/about` `fNRC4CKvW` i na `/projects` `S26bLNKJM` 85vh → **80vh** na Desktop i Tablet (Phone na `/projects` miał już 80vh; na `/about` Phone też 80vh). Screeny wszystkich breakpointów OK, nic się nie rozjechało. Wcześniejsze wpisy z „85vh” są nieaktualne.
+
+### 2026-12-18 · ED Official /about: brzoza wyrasta z ziemi (wariant 2) - ✅
+- Prośba Piotra: styk pnia z ziemią ma nie wyglądać jak wbity słup. Wybrany wariant 2 z obrazka `brzoza-nasada-warianty.png`: obie linie pnia przy ziemi delikatnie się rozchylają (lewa do ok. 5 px, prawa ok. 5 px na zewnątrz) + kępka trawy po każdej stronie (dwie kreski jak na linii ziemi, 1,41 px, token Grafiki liniowe).
+- Brzoza `xKaK4bjH9`: szerokość 32 → **49 px**, wszystkie ścieżki przesunięte o 17 px w prawo (Framer przycina wektory poza ramką, a lewa nasada i kępka wychodziły w lewo). Kępki: `k4zWLi12w`, `PUfc_E7jd` (lewa), `VAvdjiNTZ`, `Xoo4goVju` (prawa).
+- Żeby nic się nie przesunęło: gap `Tekst i grafika (stack)` `Rx4SJMEK8` 41,4 → **24,4** (Desktop i Tablet), a na Phone `Brzoza i Ewa` padding prawy **17** (grupa zostaje wyśrodkowana jak wcześniej). Symetria tekst-pień-ręka bez zmian.
+
+### 2026-12-18 · ED Official: linki About i Projects w pasku nawigacji - ✅
+- Prośba Piotra: na lewo od hamburgera dwa linki, About → `/about`, Projects → `/projects`.
+- Komponent navi-top `kXt1_NbzS`, w `hamburger-wrapper` `Ir4TLi2E5` przed hamburgerem: **nav-links** `X8S4AIqjW` (stack poziomy, bez paddingu) z ramkami-linkami `PahSkIvHN` (About) i `R8FL3377K` (Projects). Link jest na ramce, nie na tekście, żeby link style nie nadpisywał koloru wariantów.
+- Teksty `NYAiQO8T1` / `vhC2TL65T`: preset **Footer CAPI** `ru57XDykO` (Instrument Sans 14, 0,06 em, jak linki w stopce). Kolor: Navi white = zmienna Bar color (jak hamburger), Navi black = token `qx5IP1e3g` (jak hamburger).
+- Bez hovera i bez stanu „aktywna strona” (na razie).
+- Logo już linkuje do `/` w obu wariantach (sprawdzone, bez zmian).
+- Odstępy przez zmienne komponentu: **Links gap** `VyGydYDfE` (gap między linkami, domyślnie 32) i **Links-hamburger gap** `vb3meuboG` (gap `hamburger-wrapper`, domyślnie 24). Na Phone S (instancja `top-bar` `WqXfnilYrk71iw8WZV`) obie = **18** - decyzja Piotra: na telefonie zostawić, ale ciaśniej (ok. 20 px od logo). Zmienna „Links padding” `XYVWdtE4n` nieużywana (Framer nie podpiął jej pod padding; API nie pozwala jej usunąć - można skasować ręcznie).
+
+### 2026-12-18 · Zasada: szerokość sekcji na Desktopie (ED Official)
+- Zasada Piotra: na breakpoincie Desktop każda sekcja ma **max width 1680 px** i **padding boczny 40 px**, więc treść w sekcji ma maksymalnie **1600 px**. Ustawiać tak przy każdej nowej sekcji.
+- Padding boczny sekcji (Piotr 18.12): **Desktop 40 px, Tablet 24 px, Phone 16 px**.
+- Stan 18.12: na `/projects` spełnione (Intro i Projects, wszystkie breakpointy). Na `/about`: max width obu sekcji zmieniony na 1680 (18.12, zgoda Piotra, zrobione); paddingi poprawione 18.12 (zgoda Piotra): Tablet obie sekcje 24, Phone Section 2 16 (Intro już miało 16). About spełnia zasadę.
+
+### 2026-12-18 · Framer ED Official: /about - sekcja Intro jak na /projects
+- Prośba Piotra: pierwsza sekcja About taka jak Intro na `/projects` (`S26bLNKJM`): mały napis „About”, duży „A Sculptor Working with the Forest Floor”.
+- Strona About `py5pHOe8e` (draft, szablon Navi-Footer, na razie tylko breakpoint Desktop): `Main` `Iew9J7iGT` > `Intro-section` `fNRC4CKvW` (85vh, max 1520, padding 40, elementId `about-intro`) > wrapper `m6OCgPfPT` z `label` `QsYIyes8a` (preset XuT79LtD0, h2) i `statement` `ZGuGpUgzZ` (preset SMF_u1Uak, h1, max 417 px, balance). Bez grafik prac z Projects - miejsce na grafikę Ewy z brzozą.
+- Pod nią pusta sekcja **Section 2** `sO7OTbyM1` (800 px, max 1520, padding 40) - wypełniacz na prośbę Piotra, do zastąpienia treścią.
+- Ustawienia szablonu Navi-Footer na About jak na Projects: naviVariant `X9aezXAzQ` (ciemny pasek na jasnym tle; był `UM2pca82o` - jasny, niewidoczny na białym), tło strony token `qchUt9AVM` (było Night), backToTopLink `/about#about-intro`. Nowa strona z szablonem dostaje domyślnie jasny pasek - trzeba to przestawić.
+- Grafika Ewy z brzozą w Intro (wg Figmy `914:769`): ramka absolute `XZ1tdgag4` 1120 × 371, środek X 50 %, Y 54,6 %, wypełnienie obrazem SVG `content/grafiki/ewa-brzoza-intro.svg` (wycinek wersji szerokiej, brzoza ~ x 710), alt-text, pod tekstem (zIndex 0). Duży napis jak w Figmie: wyrównany do prawej, 378 px, prawa krawędź tuż przed brzozą - wiersz `WZddDpn9t` 1120 px, padding prawy 442. Etykieta „About” dalej na środku.
+- Grafika przebudowana (prośba Piotra: osobno ziemia, drzewo, postać; przesuwanie i zmiana grubości linii we Framerze): w ramce `XZ1tdgag4` (bez wypełnienia obrazem) 3 natywne wektory jak przy grafikach prac - `Ziemia z trawą` `hrLy2zxhl`, `Brzoza` `xKaK4bjH9`, `Ewa` `BjxA2B3Vf`; każda kreska to osobna ścieżka (kolor token Night `qx5IP1e3g`, okrągłe końce; grubości jak w Intro na `/projects` Desktop (prośba Piotra 18.12): kontury 1,53 px, detale i kreskowanie 1,41 px (jak fale na Stadzie); wszystkie linie i plamki w pełni kryjące (opacity 1) i w jednym kolorze - token **Grafiki liniowe** `nsNStuS4a` (#1B1B1B, osobny kolor dla grafik, prośba Piotra 18.12; podpięty też do wszystkich grafik liniowych: wektory Intro na `/projects`, domyślny „Kolor” 22 komponentów „Grafika · …” i ich instancje - zmiana tokena, np. krycia, zmienia wszystkie naraz), jak na Projects (decyzja Piotra 18.12; wcześniej kreskowanie z kryciem). Grubość: zaznacz ścieżki w wektorze i zmień Stroke. Plik SVG `content/grafiki/ewa-brzoza-intro.svg` zostaje jako źródło.
+- Ewa przesunięta o 40 px w prawo od brzozy (left 757,1). Breakpointy About (🟡 propozycja): **Tablet** `PF3Ja7o5P` 810 - grafika przesunięta (środek X 51,5 %), brzoza i Ewa po prawej, napis do prawej z paddingiem 230 przed brzozą; **Phone** `HQkBcs2hP` 390 - napis na środku u góry (wrapper translateY -120), grafika przypięta do dołu (bottom 24, środek X -13,1 %), brzoza i Ewa w środku ekranu, ziemia ucięta po bokach.
+- **Przebudowa Intro (18.12, prośba Piotra, zastępuje ramkę `XZ1tdgag4`, usuniętą):** tekst, brzoza i Ewa w jednym stacku, wyśrodkowanym na Desktop i Tablet, żeby ich relacja była stała na każdej szerokości. `Intro kompozycja` `QA6Kweq5F` (1fr, stack poziomy, środek, wyrównanie do dołu, padding-top 62 px - pozycja w pionie jak wcześniej) > `Tekst i grafika (stack)` `Rx4SJMEK8` (gap 41,4 px, padding-left 281 px na Desktop - eyebrow wypada na środku strony; 0 na Tablet/Phone) > `Tekst` `xh5ieXUgA` (378 px, padding-bottom 143 px; napis `ZGuGpUgzZ` do prawej) + `Brzoza i Ewa` `i3pP5QGYM` (gap 24,7 px). Eyebrow „About” `QsYIyes8a` absolute w kompozycji, środek X 50 % (top 142,5 / Tablet 161,7 / Phone 0).
+  - Symetria (Piotr): odstęp prawa krawędź głównego napisu → pień = prawa krawędź pnia → ręka Ewy (ok. 43,7 px), stąd gap 41,4 px.
+  - Ziemia: dorysowana szeroka linia z trawą co 90 px, 1801 px (więcej niż max kolumny 1600 px na Projects, sekcja 1680 - 2×40), nie rozciąga się i nie ściska, tylko jest przycinana: ramka `Ziemia (na szerokość kolumny)` `kc3MFFlN1` absolute left/right 0 (= kolumna między paddingami), overflowX clip, wektor `DE9hM31K_` wyśrodkowany. Stary wektor `hrLy2zxhl` usunięty. Uwaga: nowy ShapeContainer dostaje domyślnie wypełnienie #FFF - trzeba je zdjąć, bo zasłania dół rysunku.
+  - Max width głównego napisu `ZGuGpUgzZ` (18.12, prośba Piotra): pole tak szerokie jak dolna linijka „with the Forest Floor”, żeby nie było pustej przerwy z lewej. Desktop **334 px** (linijka 332 px przy 48 px), Tablet **279 px** (277 px przy 40 px), Phone bez zmian (340 px). Prawa krawędź bez zmian (kolumna `Tekst` wyrównana do prawej).
+  - Szerokość napisu stała (Desktop 334 px, Tablet 279 px), a kolumna `Tekst` na Fit (zmiana Piotra). Nie ustawiać napisu na Fit wewnątrz kolumny Fit: Framer liczy wtedy najwęższą szerokość (najdłuższe słowo) i napis łamie się po jednym słowie w linijce (tak było na Tablecie, naprawione 18.12).
+  - Eyebrow „About” (18.12, prośba Piotra): już nie absolute - jest w kolumnie `Tekst` nad głównym napisem (gap 12 px), we własnym stacku `Eyebrow (About)` `JLrHYFpNf` z paddingiem prawym 40 px (najpierw 24, Piotr zmienił na 40), wyrównany do prawej krawędzi napisu (Desktop, Tablet). Phone: padding 0, wyśrodkowany nad napisem.
+  - **Zasada:** przy każdej zmianie rozmiaru lub kroju głównego napisu Intro na About dopasować jego max width osobno na Desktop i Tablet do nowej szerokości dolnej linijki (+2 px zapasu, żeby linia się nie łamała).
+  - Stan 18.12 wieczorem: na Desktopie stack `Rx4SJMEK8` ma padding-left 0 (zmiana Piotra na canvasie), więc cały element jest wyśrodkowany w kolumnie.
+  - Phone: tekst nad grafiką (stack pionowy, gap 89 px - napisy mniej więcej w połowie między navbarem a czubkiem brzozy), sekcja wyrównana do dołu z padding-bottom 30 px (ziemia jak wcześniej przy dole sekcji); układ brzozy i Ewy jak wcześniej.
+- Projekt bez branchy: zmiana od razu w głównej wersji, nieopublikowana.
+
+### 2026-12-18 · Grafiki liniowe Ewy (do About) - 🟡 propozycja
+- Prośba Piotra: dwie grafiki liniowe Ewy na podstawie zdjęć z wernisażu „Słonecznego Stwora”, w stylu rysunków 404 i grafik Intro na `/projects`; na obu uśmiechnięta i patrzy na wprost.
+- Pliki: `content/grafiki/ewa-linia-1-bukiet.svg` (bukiet stokrotek, ręka przy uchu, fartuch i torba) i `ewa-linia-2-rece-na-biodrach.svg` (ręce na biodrach, brzoza z lewej). Kopie SVG + PNG (960 × 1760, przezroczyste tło) w plikach projektu `ewa-dabrowska/grafiki-ewa-liniowe/`.
+- Styl jak ikony prac: tusz #1F1F1F, zaokrąglone końce, kontur 1,6-1,7, kreskowanie 0,8-1,0 z kryciem 0,5-0,75, faliste „plisy” bluzki jak fale na Słonecznym Stworze, linia gruntu. Rysowane ręcznie jako ścieżki SVG (viewBox 120 × 220). Nie wstawione jeszcze do Figmy ani Framera.
+- **v2 (18.12, po uwadze Piotra „bardziej wiernie oddaj wygląd i pozę”):** kontury odrysowane wprost ze zdjęć (zdjęcie jako podkład, viewBox w pikselach zdjęcia). Twarz nadal na wprost i uśmiechnięta. Bukiet jako chmura drobnych kwiatków, linie bluzki za bukietem ukryte maską; fig. 2: szerokie rękawy-nietoperze z miękkimi fałdami, szeroki rozkrok, brzoza z ciemnymi plamkami. PNG szer. 1000 px, przezroczyste tło.
+- **Wybór (18.12):** Piotr wybrał grafikę 2 (z brzozą). Wersja `content/grafiki/ewa-linia-2-szeroka.svg`: brzoza trochę wyższa (sięga ponad głowę), linia ziemi bardzo szeroka - SVG 2540 × 1340, wstawiany na ~95 % szerokości ekranu, postać i drzewo na środku. PNG 2540 px w plikach projektu.
+
+### 2026-12-18 · Figma: strona About - wariant D (tekst po lewej, zdjęcie po prawej) - 🟡 propozycja
+- Prośba Piotra: nowy wariant na bazie C - to samo zdjęcie w prawej kolumnie na początku, po lewej sam tekst opisowy; nawigacja i stopka jak aktualnie we Framerze.
+- Figma „E.D. Web”, strona About `822:2`, ramka **D** `906:138` (obok C). Lewa kolumna: zdanie wstępne (Instrument Serif 26 / 125 %) + 4 akapity biogramu (Instrument Serif 19 / 145 %) - zmniejszone 18.12 na prośbę Piotra (było 32 i 24 px, „tekst za duży”). Prawa: zdjęcie Ewy, podpis, tabela faktów, nagrody i stypendia. Cytat, wystawy - jak w C.
+- Nawigacja `906:139`: ciemne logo (wektor z `818:6`) + hamburger, 68 px, paddingi 40 - jak `/projects` w ED Official. Stopka `906:222`: odwzorowanie szablonu Navi-Footer (Desktop 1200, 1000 px, tło Line, wideo 560 × 373 - kadr ze stopki Tablet, przycięty trochę inaczej niż we Framerze). Stan z 18.12.2026.
+- Teksty robocze z portfolio, EN. Framer bez zmian.
+
+### 2026-12-18 · ED Official `/projects`: grafiki Intro na Tablecie z tą samą grubością linii co Desktop - ✅
+- Prośba Piotra. Na Tablecie zostały stare override'y grubości z 2026-12-15 (1,8 / 1,66 px), więc pocienienie z 2026-12-17 (×0,85) nie objęło Tabletu.
+- 60 ścieżek w Słonecznym Stworze `FsIqu9jCc` i Stadzie `kp_KWRP8Q` (repliki `eVsIWaTfQ<id>`) ma teraz grubość jak Desktop: 1,53 / 1,79 / 1,41 px. Rozmiar grafik na Tablecie = Desktop, więc linie wyglądają identycznie. Desktop i Phone bez zmian.
+- Wpis z 2026-12-15 (osobne grubości na Tablecie) jest nieaktualny. Bez publikacji; cofnięcie w historii wersji Framera.
+
+### 2026-12-17 · ED robocze `/prace`: podkreślenie tytułu kafelka na hover - ✅ do sprawdzenia w Preview
+- Prośba Piotra: podkreślenie wjeżdża od lewej do prawej na hover, po zjechaniu wyjeżdża od prawej do lewej. Natywnie.
+- work-image-reveal `JdB4oBX5E`: Title `sRhF6RjZR` (szerokość auto) przeniesiony do nowej ramki **title + underline** `rbLYDWOzl` (stack pionowy, gap 2 px, szerokość auto), pod nim **underline** `kmf_neYhW` (0,8 px jak kreska wektora Read More Underline `KuMTn25HX`, kolor Ink z opacity 0,8 jak strzałka „View selected works” - prośba Piotra; przejście 0,4 s). Rest: szerokość 0 px; wszystkie warianty Tilt i nowy **Hover caption** `VSG0e8v3k`: **33 px** (od 2026-12-18 na prośbę Piotra, wcześniej 100 % = długość tytułu). Linia rośnie od lewej i chowa się w lewo.
+- Podpis `Q2xrulhUm` ma Mouse Enter → Hover caption (podkreślenie bez przechyłu zdjęcia). Mouse Leave przeniesiony z `media` na cały wariant Rest `CrL47b_tc` - kafelek wraca do spoczynku po zjechaniu z całości (zdjęcie + podpis).
+- Uwaga: `scaleX` nie jest dostępne w API, dlatego animowana jest szerokość.
+
+### 2026-12-17 · ED robocze `/prace`: hover kafelków = przechył 3D z 9 strefami (bez kodu) - ✅ do sprawdzenia w Preview
+- Prośba Piotra (nagranie z efektem „kartki” za kursorem, wybór wersji z 9 strefami, projekt ED robocze). Natywnie, bez komponentów kodowych.
+- Komponent **work-image-reveal** `JdB4oBX5E`: w `media` nowa warstwa **hover-zones (9 stref)** `M0QsAfK3t` (absolute, piny 0, siatka 3×3, zIndex 2, przezroczysta). Każda strefa (`zone TL…BR`) ma Mouse Enter → Set Variant na swój wariant **Tilt TL…BR**. `media` ma Mouse Leave → Rest.
+- 9 nowych wariantów (Tilt TL `XkhB3oj97`, TC `DG7U1rW9Q`, TR `dxtvBlpfF`, ML `aDzBXKiZp`, MC `i42dKhZZ6`, MR `WTaWRZdnK`, BL `T07GlApza`, BC `P3ZYiY7sY`, BR `oK9ZaA4bB`): okienko `wZbDNpTba` ma perspektywę 1200 px, w wariancie rotateX ±4° (góra/dół) i rotateY ±4° (lewo/prawo; zmniejszone z 8° przez 5° do 4° na prośbę Piotra) - strona pod kursorem odchodzi w głąb, środek tylko scale 1.02. Przejście: sprężyna na okienku i wariancie Rest - od 2026-12-17 wieczorem łagodniejsza (stiffness 120, damping 24, mass 1,2; ok. 0,7 s; było 260/26), żeby przy szybkim ruchu myszki zdjęcie płynnie dojeżdżało.
+- **Stary hover (gest) `IWTWSFIQt` usunięty**, bo kolidował z przechyłem. Miał: okienko boki i dół −6 px, image scale 1.01, podpis translateX −6 px, 0,3 s. Cofnięcie całości: historia wersji Framera.
+- Uwaga: na dotyku stuknięcie może zostawić przechył do kolejnego stuknięcia obok. ED Official bez zmian (tam hover usunięty, wariant Static).
+- Preview nie sprawdzony przez Claude (przeglądarka Claude nie jest zalogowana do Framera) - sprawdza Piotr.
+
+### 2026-12-17 · ED Official `/projects`: lista w widoku Grid bez efektu hover - ✅ (do sprawdzenia w Preview)
+Prośba Piotra: „usuń obecny efekt na hover na liście w widoku kafelkowym”. 4 instancje **work-image-reveal** w kolumnach Grid (`cgODXPdx0`, `L4o0WtZ42`, `IlN1Oz2E0`, `fc9vCf4cs`) przełączone na Desktop na wariant **Static (bez hover)** `lGKF24aRz` (Tablet dziedziczy, Phone miał go już od 15.12). Komponent bez zmian - wariant Rest z hoverem `QId4wbNB4` zostaje do ewentualnego nowego efektu (inspiracje: `docs/hover-inspiracje.md`). Wygląd w spoczynku identyczny. Widok List (kurtyna hover) bez zmian. Cofnięcie: wariant Rest na tych 4 instancjach albo historia wersji Framera. Preview nie sprawdzony przez Claude - przeglądarka Claude nie jest zalogowana do Framera.
+
+### 2026-12-17 · ED Official `/projects`: cieńsze linie w grafikach Intro (Słoneczny Stwór, Stado) - ✅
+- Prośba Piotra: „odrobinę mniejsza grubość linii” w grafikach liniowych Intro-section `S26bLNKJM`.
+- Wszystkie ścieżki w wektorach `FsIqu9jCc` (Słoneczny Stwór) i `kp_KWRP8Q` (Stado) pocienione ×0,85. Desktop (Tablet dziedziczy): 1,8 → 1,53, 2,1 → 1,79, 1,66 → 1,41 px. Phone ma własne grubości (override), też ×0,85: 1,48 → 1,26, 1,35 → 1,15, 2,3 → 1,95, 2 → 1,7 px. Kolor, kształty i rozmiary bez zmian. Ukryta ramka `OtSxet19v` (instancja Stado) nie ruszana.
+- Sprawdzone w Preview (Desktop 1200, Phone 390) i na screenshotach wszystkich breakpointów. Bez publikacji; cofnięcie w historii wersji Framera.
+
+### 2026-12-17 · ED Official: pasek nawigacji 68 px na wszystkich breakpointach - ✅ do sprawdzenia w Preview
+- Prośba Piotra. Szablon Navi-Footer: instancja `top-bar` (`k71iw8WZV` i jej odpowiedniki na Tablet, Tablet landscape, Phone S) ma wysokość **68 px** wszędzie (Desktop i oba Tablety: było auto = 80 px z komponentu). Komponent navi-top bez zmian (80 px domyślnie).
+- Pasek jest `fixed`, nad treścią, więc nie zmienia układu stron: mapa w Locations (sticky `xvrSBsd1Q`, padding górny 100 px na D/T) stoi tam, gdzie stała. Pod paskiem jest teraz o 12 px więcej wolnego miejsca.
+- Bez publikacji; cofnięcie w historii wersji Framera.
+
+### 2026-12-17 · ED Official `/projects`: Pełzacze v10 na stronie - ✅ (do sprawdzenia w Preview)
+Piotr: „podmień”. Plik `content/mapy/location-pelz-v10-map.webp` wgrany jako `Adl7drgpP5YIn2XrY0avgp66n0.webp`. Warstwa „4 Pełzacze” `J0UKK4bEs` w map frame `R9mXNEqJ8` - fill podmieniony we **wszystkich 10 wariantach** (Variant 1-4, Start i kopie Phone). Wymiary warstwy, alt-text i pinezka `Z3e7CfwP6` bez zmian (v10 ma ten sam kadr co v9, pinezka w tym samym punkcie rysunku - sprawdzone screenshotem Variant 4 i Variant 4 (Phone)). Poprzedni fill: `N5jfgai5MWqt8FXJn1c9Nb8XzI` (v9). Cofnięcie: historia wersji Framera.
+
+### 2026-12-17 · Figma: Pełzacze v10 - dorysowany dół i cieńsze linie (kopia) - 🟡
+Prośba Piotra: kopia ryciny Pełzaczy (Figma „E.D. Web”, strona logo, ramka porównania `855:454`, oryginał `857:17` bez zmian) z dorysowanym dołem, żeby rysunek kończył się na równi z Kłosem, i cieńszymi liniami jak w pozostałych 3 rycinach. Kopia: ramka **`867:2`** (obraz `867:5`), na prawo od oryginału. Jak: dół dorysowany z fragmentów łąki z tej samej ryciny (trawy, kreski, krzewinka, kamienie; większa skala bliżej widza), łączonych po szwach omijających kreski; rysunek kończy się ok. 1853 px (Kłos 1862 px) postrzępionym zanikiem. Potem całość pocieniona (szerokie kreski o ok. 2 px, cienkie o ok. 1 px; mediana grubości ok. 4 → 2,8 px, Kłos / Herd 2-2,8 px). Reszta rysunku nie przesunięta, więc pinezka byłaby w tym samym miejscu. Plik `content/mapy/location-pelz-v10-map.webp`, skrypty `rozszerzenia-skrypty/pelz_v10_extend.py` i `pelz_v10_thin.py`. Framer: podmienione 2026-12-17 (wpis wyżej).
+
+### 2026-12-16 · ED Official: paski Safari zmieniające kolor - wycofane, paski zawsze białe - ✅ (decyzja Piotra)
+- Piotr: „nie działa, usuń to wszystko i zrób tak, by te paski były zawsze białe”.
+- Usunięte wszystkie ramki Safari (szablon i strony) i cele scrolla na `main` (Home `s4sW0h3St`, Projects `xOk9Itpre`). Zostaje stopka bez własnego tła (`footer-bg` `GkfSMSAFU`, wpis o stopce niżej) - inaczej paski byłyby szare.
+- Zmienna szablonu **tło strony** `yXDZGbUSD` (tło `body`) na Home i Projects = **Paper** (było Night). Safari bierze z niej kolor pasków, gdy przy krawędzi nie ma elementu fixed/sticky z tłem. Widać ją tylko przy przeciągnięciu strony za koniec.
+- Uwaga: przyklejone elementy z własnym tłem na Home (np. pasek About `ajV8mxNu0` - Night) mogą nadal chwilowo przyciemnić górny pasek, gdy są przy krawędzi.
+- Wpisy wyżej o ramkach Safari są historią; instrukcja `jak-zrobic-paski-safari.md` usunięta.
+
+### 2026-12-16 · ED Official: dolny pasek Safari cały czas szary - próg 1 → 0 - 🟡 do sprawdzenia na iPhonie
+- Piotr: górny pasek zmienia się dobrze, dolny cały czas szary.
+- Przyczyna: próg (threshold) w Appear „Scroll Section” to część celu, która musi być na ekranie (0 = dowolny kawałek, 1 = cały). `main` nigdy nie mieści się cały na ekranie, więc dolne ramki nigdy się nie pokazywały. Moje założenie „1 = dół ekranu” było błędne.
+- Poprawka: dolne ramki (`LwuVupJEB`, `Cm5GBOQqA`, `cnTuqL8sT`, `i796UaRFY`) mają próg 0, jak górne.
+
+### 2026-12-16 · ED Official: logo w pasku nawigacji = uproszczone SVG z Figmy - ✅
+- Prośba Piotra: podmienić logo we Framerze na wersję z Figmy „E.D. Web” ramka `834:426` (uproszczone ścieżki, litery osobno, z poprawkami Piotra: mniejsze E i D, nowe „o”, ogonek ą).
+- Komponent navi-top `kXt1_NbzS`: maska ramki `logo` w obu wariantach (`CyqmIFAYB`, `X9aezXAzQCyqmIFAYB`) = nowy asset **`EBdQgE6F20IGx6oXJRTSRTfgY.svg`** („Ewa Dabrowska logo navi uproszczone.svg”). Plik w repo: `content/logo/ewa-dabrowska-logo-navi-uproszczone.svg`.
+- SVG ma viewBox 88 × 16 (proporcja 5,5 jak poprzednia maska), bez przycinania - końcówki kresek E i ostatniego „a” nie są ucinane (w eksporcie z Figmy ramka 87 × 14 ucinała je o ok. 0,3 jednostki). Rozmiar, kolor (zmienna wypełnienia), link i Logo scale 0,96 na telefonie bez zmian.
+- Poprzednia maska: `5r9O4FjRm503l5MEon5W96m3tY.svg` (v2.2). Bez publikacji; cofnięcie w historii wersji Framera.
+- Uwaga: ramka w Figmie ma włączone przycinanie (Clip content) i krawędzie kresek lekko wychodzą poza nią.
+
+### 2026-12-16 · ED Official: paski Safari przy stopce + tylko na telefonie - 🟡 do sprawdzenia na iPhonie
+- Piotr: działa wszędzie poza stopką (przy stopce białe paski). Prośba: ukryć paski na innych breakpointach.
+- Przyczyny: (1) Framer nie wypisuje ID celów scrolla z szablonu (`#footer-zone` nie było w HTML), więc szare ramki się nie pokazywały; (2) białe ramki bazowe stron były zawsze widoczne i leżały nad stopką (widać było białe paski 12 px).
+- Poprawka: ramki bazowe (Projects Paper `AwzSoxzIP`/`LwuVupJEB`, Home Night `yBQcvohvy`/`cnTuqL8sT`) mają Appear na całym `main` strony (Projects `#main` `xOk9Itpre`, Home `#home-main` `s4sW0h3St`; góra próg 0, dół 1, chowanie przesunięciem). Gdy `main` zjeżdża z krawędzi (odsłania się stopka), ramka się chowa i spod spodu wychodzi szara ramka szablonu (`rZkZ_n4F_`/`u2_vC49jU`, zawsze widoczna, z-index 8, bez efektu). Znacznik `ntWvrGSLT` usunięty.
+- Wszystkie ramki Safari widoczne tylko na telefonie (szablon: Phone S; strony: Phone), ukryte na Desktop i tabletach.
+- **Zasada:** cele scrolla dla efektów dawać na stronie, nie w szablonie (szablon używa zmiennych typu sekcja).
+
+### 2026-12-16 · ED Official: paski Safari - chowanie przesunięciem zamiast przezroczystości - 🟡 do sprawdzenia na iPhonie
+- Piotr po publikacji: wszędzie białe paski (także Home przy ciemnym Hero i przy stopce).
+- Wniosek: Safari bierze kolor z **najwyższego** elementu fixed przy krawędzi. Jeśli on jest przezroczysty (opacity 0), Safari nie schodzi niżej, tylko rezygnuje (biały). Szare ramki stopki (z 11, schowane opacity 0) były na wierzchu na każdej stronie - stąd biel wszędzie. Wcześniej na Projects biały wynikał z tego samego, a nie z białej ramki.
+- Poprawka: 6 ramek z Appear (Projects Locations `KqnWWlAK0`/`Cm5GBOQqA`, Home Paper `nhnsMZ7Ol`/`i796UaRFY`, szablon Line `rZkZ_n4F_`/`u2_vC49jU`) chowa się teraz **przesunięciem poza ekran** (góra y −60, dół y +60, opacity 1, 0,01 s), a nie przezroczystością.
+- **Zasada:** ramek dla Safari nie chować przez opacity - zawsze przesunięciem poza ekran.
+
+### 2026-12-16 · Figma: logo navi - ścieżki uproszczone (mniej punktów) - 🟡 do akceptacji
+- Prośba Piotra: ścieżki SVG logo „Ewa Dąbrowska” (Figma „E.D. Web”, strona `logo`, ramka `834:426`) z jak najmniejszą liczbą punktów.
+- Wynik: **329 → 89 punktów** (3 wektory: 134 → 35, 123 → 35, 72 → 19). Krzywe dopasowane na nowo (Bézier), końce kresek bez zmian, odchylenie maks. ok. 0,15 jednostki (ok. ¼ grubości kreski 0,65) - na oko nie do odróżnienia. Grubość, zaokrąglone końce i łączenia jak w oryginale.
+- Oryginał zostaje obok jako kopia zapasowa: ramka `839:2` „… - oryginał (kopia zapasowa)”. Porównanie: `/mnt/project-files/logo/logo-navi-uproszczone-porownanie.png`.
+- Pliki SVG logo w Framerze i w `/mnt/project-files/logo/` nie były zmieniane.
+- Potem (prośba Piotra): **każda litera osobnym kształtem** - 12 wektorów w ramce `834:426`, nazwanych literami: E `841:2`, w `841:3`, a `841:4`, D `841:5`, ą `841:6` (z ogonkiem), b `841:7`, r `841:8`, o `841:9`, w `841:10`, s `841:11`, k `841:12`, a `841:13`. Kreski łączące litery zostały przy literze, z której wychodzą (np. wyjście „w” do „s”). Dawne 3 wektory usunięte. Podgląd: `/mnt/project-files/logo/logo-navi-litery-osobno.png`.
+
+### 2026-12-16 · ED Official: paski Safari - szary przy stopce, Home przerobione na ramki - 🟡 do sprawdzenia na iPhonie
+- Piotr po publikacji: na Projects działa, tylko na stopce paski zostają białe.
+- Szablon Navi-Footer (wszystkie breakpointy): znacznik **footer-zone** `ntWvrGSLT` (absolute, dół, 1 px × 100vh = miejsce stopki, Scroll Section `#footer-zone`) + szare ramki fixed 12 px, kolor Line, z-index 11: góra `rZkZ_n4F_` (Appear na footer-zone, próg 0), dół `u2_vC49jU` (próg 1). Działa na każdej stronie z szablonem.
+- Home: ramki Night (zawsze, z 9) góra `yBQcvohvy` / dół `cnTuqL8sT` i Paper (Appear na Scroll runway `KWZ3Trn6Y`, z 10) góra `nhnsMZ7Ol` / dół `i796UaRFY`.
+- Usunięte: instancje komponentu na Home, znaczniki `#content-end` (Home, Projects) i komponent Safari edge `iuDLCYsIJ`.
+- Na canvasie wszystkie paski widać naraz (Appear działa dopiero w podglądzie / na stronie) - to normalne.
+
+### 2026-12-16 · ED Official: paski Safari - komponent nie działał, Projects przerobione na zwykłe ramki - 🟡 do sprawdzenia na iPhonie
+- Piotr po publikacji (iPhone, /projects): paski cały czas szare. Wersja z komponentem Safari edge była opublikowana (sprawdzone w HTML strony).
+- Przyczyna: Framer opakowuje każdą instancję komponentu w ramkę `…-container`. To ona jest `position: fixed`, ale nie ma tła - kolor ma dopiero jej dziecko. Safari czyta tylko tło samego elementu fixed, więc komponent pomijało i brało kolor skądinąd (najpewniej z szarej stopki sticky).
+- Poprawka na Projects (natywnie): instancje `zo2mDOBIs`, `gY1uMwDcE` usunięte. Zamiast nich zwykłe ramki fixed, 100 % × 12 px, z kolorem na samej ramce: góra Paper `AwzSoxzIP` (z 9) + Locations `KqnWWlAK0` (z 10, rgb 243 241 237); dół Paper `LwuVupJEB` + Locations `Cm5GBOQqA`. Beżowe mają Appear „Scroll Section” na Locations `sB2PiVwIF` (góra próg 0, dół próg 1, replay, schowane = opacity 0, 0,15 s). Safari pomija elementy z opacity < 1, więc liczy się zawsze ta widoczna.
+- Przy stopce na Projects paski zostaną białe (bez szarego) - świadome uproszczenie na próbę.
+- Home ma jeszcze stare instancje komponentu (`D0Drp5MFM`, `sE17Zi2x_`) - nie działają w Safari, ale nic nie psują. Po udanej próbie na Projects przerobić Home tak samo i usunąć komponent `iuDLCYsIJ`.
+- **Zasada:** element, od którego Safari ma brać kolor, musi być zwykłą ramką fixed z wypełnieniem na sobie - nie instancją komponentu.
+
+### 2026-12-16 · ED Official: logo w pasku nawigacji na Phone 145 px szerokości - ✅
+- Prośba Piotra: logo na telefonie węższe, 145 px, wysokość proporcjonalnie. Komponent navi-top `kXt1_NbzS`: nowa zmienna **Logo scale** `Sc8xjDeeB` (liczba, domyślnie 1) podpięta pod skalę ramki `Nav-logo` `xeSFL77uw` (oba warianty), punkt zaczepienia skali lewo / środek, żeby logo zostało przy lewej krawędzi. W szablonie Navi-Footer instancja `top-bar` na Phone S `WqXfnilYrk71iw8WZV`: Logo scale **0,96** (151 × 27 → ok. 145 × 26 px). Desktop / Tablet: 1, bez zmian. Pasek dalej 68 px.
+- Dlaczego skala, a nie szerokość: Framer nie pozwala podpiąć zmiennej pod szerokość / wysokość ramki („Expected a CSS size”). Skala nie zmienia miejsca zajmowanego w układzie, ale logo stoi samo przy lewej krawędzi, więc nic się nie przesuwa.
+- Bez publikacji; cofnięcie w historii wersji Framera.
+
+### 2026-12-16 · Figma: strona About - 3 warianty Desktop 1200 - 🟡 propozycja
+- Prośba Piotra: wstępna propozycja podstrony About w Figmie, kilka wariantów; start od wyśrodkowanego tekstu jak na `/projects`, potem zdjęcie Ewy z sekcji About na Home, potem tekst o niej.
+- Figma „E.D. Web”, nowa strona **About** `822:2`: A klasyczny `823:4`, B esej `824:4`, C podział + fakty `825:4`. Opis i przegląd 12 stron About innych artystów: `docs/about-inspiracje.md`.
+- Teksty robocze z portfolio (bio.md, awards-press.md), EN; nagłówki-hasła na próbę. Autor zdjęcia: TODO. Framer bez zmian. Czeka na wybór Piotra.
+
+### 2026-12-16 · ED Official: paski Safari zmieniają kolor razem z tłem sekcji (Home, Projects) - 🟡 do sprawdzenia na iPhonie
+- Piotr się zgodził („to zróbmy tak”). Natywnie, bez kodu. Zastępuje rozwiązanie z szablonu z wpisu niżej (instancja `uBd4H7b__` i znaczniki `LDiiiwTcx`, `VKalGbj_d` usunięte).
+- Komponent **Safari edge** `iuDLCYsIJ` (6 px wysokości): warianty Brak `j48yH7474` (przezroczysty), Line `D6LYxcaiZ`, **Night** `dH04BCMxx`, **Paper** `OGIXGtXy6`, **Locations** `JlXwwisLc` (rgb 243 241 237 = beż sekcji Locations rgba(224,219,210,0,4) na białym, bo Safari pomija półprzezroczyste tła).
+- Na każdej stronie (breakpoint Desktop, Tablet/Phone dziedziczą) dwie instancje fixed, 100 % × 6 px, z-index 9, pointer events none, Scroll Variant (Scroll Target, replay): **góra** (threshold 0 = sekcja dochodzi do góry ekranu) i **dół** (threshold 1 = sekcja wchodzi od dołu ekranu). Znacznik końca treści: absolute 1 px na dole main (`#content-end`) → Line (stopka).
+  - Home: góra `D0Drp5MFM`, dół `sE17Zi2x_`; Hero `m7co9cwAL` → Night, Scroll runway `KWZ3Trn6Y` → Paper, About `cMqXr8Vbj` → Night, koniec `do8NAihLk` → Line.
+  - Projects: góra `zo2mDOBIs`, dół `gY1uMwDcE`; Intro `S26bLNKJM` → Paper, Locations `sB2PiVwIF` → Locations, koniec `f55JhkIZo` → Line.
+- Wysokość 6 px: Safari podobno wymaga min. 3-6 px (12 px uznawane za pewne). Jeśli paski nie łapią koloru - podnieść do 12 px w komponencie. Pasek ma kolor sekcji pod nim, więc widać go tylko na zdjęciu przy samej krawędzi.
+- Nowa strona lub nowa sekcja o innym tle: dodać jej cel do Scroll Variant obu instancji (i ewentualnie wariant koloru).
+- Próg: 0 = góra ekranu, 1 = dół (jak „Align to Viewport” w mapie, framer-map). Sprawdzalne tylko na iPhonie po publikacji.
+
+### 2026-12-16 · Zasada: tylko natywne narzędzia Framera, bez kodu (projekt na zaliczenie kursu) - ✅
+- Piotr: w tym projekcie unikamy komponentów kodowych, code overrides i custom code, bo strona idzie na zaliczenie kursu KLIKA, który ma swoje wymagania. Wszystko robimy natywnie we Framerze.
+- Jeśli coś naprawdę nie da się zrobić bez kodu - **najpierw powiedzieć Piotrowi i zapytać, zanim zaczniemy**. (Istniejące wyjątki z wcześniejszych wpisów, np. `withNaviReveal`, zostają do decyzji Piotra.)
+
+### 2026-12-16 · ED Official: ciemny pasek pod stopką na iPhonie - szary pasek Safari, gdy widać stopkę - 🟡 do sprawdzenia na iPhonie
+- Uwaga Piotra po publikacji: na Home, gdy jest na stopce i przesunie ją w górę, między stopką a dolnym paskiem iPhone'a prześwituje ciemne tło strony.
+- Przyczyna: skutek uboczny wpisu niżej (stopka bez tła). Gdy widać stopkę, Safari bierze kolor dolnego paska i obszaru „odbicia” przy przewinięciu za koniec z tła strony (`body`), a na Home to ciemne Night (zmienna szablonu „tło strony”). Wcześniej robiła to szara stopka - ale wtedy szaro było na całej stronie.
+- Zmiana (natywnie, bez kodu): nowy komponent **Safari edge (kolor paska iPhone)** `iuDLCYsIJ`, warianty **Brak** `j48yH7474` (bez tła - Safari go pomija) i **Line (stopka)** `D6LYxcaiZ` (szare tło Line). W szablonie Navi-Footer (wszystkie breakpointy): instancja **safari-edge-bottom** `uBd4H7b__` (fixed, dół, 100 % × 12 px, z-index 9, pointer events none) z Scroll Variant (Scroll Target, threshold 0, replay): znacznik **safari-edge-off** `LDiiiwTcx` (absolute, góra strony, 1 px) → Brak; znacznik **safari-edge-footer** `VKalGbj_d` (absolute, dół strony, wysokość 200vh, czyli jego góra jest ekran przed końcem treści) → Line. Efekt: pasek 12 px jest szary tylko wtedy, gdy stopka zaczyna wychodzić od dołu; leży na szarym dole stopki, więc go nie widać.
+- Ryzyka: moment przełączenia zależy od tego, jak Framer liczy Scroll Target (próg 0 = góra ekranu, jak przy top-barze); przy stopce niższej niż ekran (min 670 px) może przełączyć trochę za wcześnie lub za późno. Sprawdzić na iPhonie po publikacji. Cofnięcie: usunąć `uBd4H7b__`, `LDiiiwTcx`, `VKalGbj_d` i komponent `iuDLCYsIJ`, albo historia wersji Framera.
+- **Paski zmieniające kolor razem z tłem przy scrollu (ocena, nie zrobione):** da się natywnie tym samym sposobem - dodać do komponentu warianty Night i Paper, dać drugi pasek u góry i przełączać oba od sekcji (zmienne szablonu typu sekcja, jak „Navi czarny/biały od sekcji” przy top-barze). Koszt: u góry i u dołu ekranu jest pasek 12 px w pełnym kolorze sekcji, który zasłania zdjęcia przewijane pod nim; Safari czasem zmienia kolor z opóźnieniem. Czeka na decyzję Piotra.
+
+### 2026-12-16 · Figma: stopka na mobile - odwzorowanie obecnej i 4 warianty - 🟡 propozycja
+- Prośba Piotra: na telefonie i małym tablecie wideo w stopce zajmuje za dużo wysokości i elementy się nie mieszczą. Inspiracja: stopka Carolyn Lee (footer.design, kategoria Photographic).
+- Figma „E.D. Web”, nowa strona **footer** `818:2`: odwzorowanie obecnej stopki z ED Official - Tablet 810 `818:4`, Phone 390 `818:69` (ze screenów, wartości przybliżone) oraz warianty Phone 390:
+  A `818:134` wideo na dole na całą szerokość bez paddingów, paski (linki, meta) nad nim; B `819:4` dwie kolumny linków (Pages / Say hi) + wideo na dole;
+  C `819:80` wideo jako tło całej stopki, biały tekst; D `819:148` jak desktop: mniejsze wideo 4:5 obok linków. Plusy i minusy opisane pod każdą ramką.
+- Framer bez zmian. Czeka na wybór Piotra.
+- Ten sam dzień (prośba Piotra): w ramce Phone 390 `826:79` (pasek `826:130`) zamiast napisów INSTAGRAM / FACEBOOK ikony 20×20 px `827:2` / `827:4` - pełny zaokrąglony kwadrat z wyciętym wzorem (Instagram jak na screenie Piotra, Facebook dobrany w tym samym stylu), kolor #121212. Układ paska: EN / PL po lewej, Back to top na środku, obie ikony obok siebie po prawej (odstęp 16).
+
+### 2026-12-16 · ED Official: token Text Grey ciemniejszy - #8E8E8E → #707070 - ✅
+- Piotr: „Text Grey jest trochę za jasny”, zaakceptował #707070. Zmieniona wartość samego tokenu `ddd15e2b-5a19-4c64-b16d-584d754d4ba3`, więc wszystkie wyszarzone teksty (presety, strony, komponenty) ciemnieją naraz. Bez publikacji; cofnięcie w historii wersji Framera.
+
+### 2026-12-16 · ED Official: pasek nawigacji na Phone 68 px (było 80) - ✅ do sprawdzenia w Preview
+- Prośba Piotra. Szablon Navi-Footer `eXZyJj6ik`, breakpoint Phone S: instancja `top-bar` `WqXfnilYrk71iw8WZV` wysokość auto → **68 px** (komponent navi-top `kXt1_NbzS` ma 80 px; Desktop / Tablet / Tablet landscape bez zmian, 80 px). Działa na każdej stronie z szablonem. Boczny padding 16 px bez zmian.
+- Override `withNaviReveal` (`Overrides/FooterReveal.tsx`) owijał pasek w `motion.div` bez wysokości, więc przy stałej wysokości instancji pasek znikał (wysokość 0). Poprawka: `height: "100%"` w stylu tego `motion.div`. Przy wysokości auto (D/T) bez różnicy.
+- Nie sprawdzone w Preview (przeglądarka w aplikacji Claude nie była zalogowana do Framera). Cofnięcie: historia wersji Framera.
+
+### 2026-12-16 · ED Official: boczny padding na Phone z powrotem 16 px - ✅ do sprawdzenia w Preview
+Decyzja Piotra: „zmieńmy jednak wszędzie na mobile padding boczny strony: 16 px” (cofa próbę z 15.12, niżej). Na Phone 12 → 16 w tych samych miejscach: Home (Hero, v, Scroll runway, About + sticky-scope, piny „bottom elements” i bar-line), `/projects` (Intro-section, Projects, Locations, ukryta ramka `OtSxet19v`), szablon Navi-Footer Phone S (footer-top, footer-bottom, top-bar paddingNavi) i Footer Bar (warianty Phone: text&icon, bar-line). Ramka footer-bg (absolute 100 %) i kafelki Locations nie mają bocznych paddingów strony - bez zmian. Ramka „status” w `/projects` zostaje 12 (to wewnętrzny odstęp, był 12 przed próbą).
+
+### 2026-12-16 · ED Official: stopka na telefonie - ikony social zamiast Back to top - ✅
+- Prośba Piotra: „ikony social mediów na mobile zamiast przycisku back to top, na ich miejsce na dole niech się przesunie site credits”. W szablonie Navi-Footer (tylko Phone S): ikony `XfZKHVaOd` przeniesione do wiersza mobile-links `jeUm22ALF` (EN / PL lewo, ikony prawo), Back to top `luGec0hKl` ukryty (nie usunięty), w mobile-meta `u_V3Ao59G` zostały ©2026 (lewo) i Site credits (prawo). Desktop / tablety bez zmian. Bez publikacji; cofnięcie w historii wersji Framera.
+
+### 2026-12-16 · ED Official: ikony Instagram / Facebook w stopce na telefonie - styl outlined - ✅
+- Prośba Piotra („te ikony bardziej w stylu outlined”). Ikony `Ql98d2pri` / `vLnP2vZwM` (mobile-meta, szablon Navi-Footer, widoczne tylko na Phone S): podmieniona tylko maska SVG - zamiast pełnego zaokrąglonego kwadratu z wyciętym wzorem jest sam obrys (kwadrat r 5,5, kreska 1,6 w siatce 24, czyli ok. 1,3 px przy 20 px). Instagram: kwadrat + kółko + kropka; Facebook: kwadrat + litera f z kresek. Kolor bez zmian (Fill = token Text Black), rozmiar 20×20, aria-label bez zmian. Natywnie, bez kodu. Bez publikacji; cofnięcie w historii wersji Framera.
+
+### 2026-12-16 · ED Official: dolny pas stopki na telefonie wg makiety Figma - ✅
+- Prośba Piotra: na mobile wiersz „↑ Back to top” + EN / PL, linia, wiersz ©2026 · SITE CREDITS · ikony Instagram i Facebook (makieta E.D. Web, node 826:79). Zrobione osobnymi wierszami widocznymi tylko na Phone S, bo repliki breakpointów nie pozwalają przenosić warstw. Ikony na razie bez linków (brak adresów profili). ID: framer-map.md.
+
+### 2026-12-16 · ED Official: przełącznik języków w kolejności EN / PL - ✅
+- Prośba Piotra: najpierw EN (aktywny, strona jest najpierw po angielsku), potem PL. Zmieniona kolejność w language-links `Nf50TIfo2` stopki szablonu Navi-Footer: EN `EDsAPgCO8` → „/” `OzS48b9TA` → PL `DrgnK7imY`, na wszystkich breakpointach. To jedyny przełącznik języków w projekcie (stan na 2026-12-16).
+
+### 2026-12-16 · ED Official: stopka na Desktop - PL / EN równo z dołem zdjęcia, mail na środku zdjęcia - ✅
+- Prośba Piotra: na Desktop przełącznik języków ma stać przy dolnej krawędzi zdjęcia (w lewej kolumnie), a stack „Get in touch” + mail ma być wyśrodkowany pionowo względem zdjęcia po prawej.
+- Zmiana (szablon Navi-Footer, tylko Desktop): wiersz i kolumna wideo mają wysokość zdjęcia (auto), lewa kolumna 100 % tej wysokości, PL / EN na jej dole, mail wyśrodkowany (padding górny 32 px w info-center równoważy przełącznik). Tablet i telefony bez zmian. Tablet landscape (druga prośba Piotra): tylko mail wyśrodkowany względem zdjęcia, PL / EN zostaje na dole stopki. Szczegóły i ID: framer-map.md.
+- Próba z przełącznikiem `absolute` odrzucona: repliki breakpointów renderowały go jako absolute mimo nadpisania na relative.
+
+### 2026-12-16 · ED Official: paski Safari na iPhonie w kolorze tła strony (stopka bez własnego tła) - 🟡 do sprawdzenia na iPhonie
+- Prośba Piotra: na iPhonie (Safari) paski nad i pod stroną były szare, w kolorze stopki, zamiast w kolorze tła strony.
+- Przyczyna: Safari 26 (iOS 26) nie czyta już `theme-color`. Kolor pasków bierze z tła elementu `fixed`/`sticky` dotykającego krawędzi ekranu (liczy się tylko tło samego elementu, nie dzieci), a dopiero potem z tła `body` (= tło breakpointu strony: /projects Paper, Home Ink). Stopka szablonu Navi-Footer `Ov5Codofq` jest sticky, 100vh, przyklejona pod treścią - zajmuje cały ekran, więc Safari brało jej szare tło (Line) na górę i dół, mimo że jej nie widać.
+- Zmiana (natywnie, bez kodu): `Ov5Codofq` bez wypełnienia (wszystkie breakpointy szablonu), a szare tło Line daje nowa ramka **footer-bg** `GkfSMSAFU` w stopce (absolute, 100 % × 100 %, z-index 0, pointer events none). Wygląd stopki bez zmian (screenshoty Desktop / Tablet / Phone L).
+- Spodziewany efekt: paski w kolorze tła strony (/projects biały, Home czarny). Elementy sticky z tłem na Home (np. Pinned stage `xp4Beghb6` biały, About bar `ajV8mxNu0`) nadal mogą zmieniać kolor pasków, gdy są na ekranie - to tło aktualnej sekcji, więc zgodne z celem.
+- Sprawdzenie możliwe tylko na prawdziwym iPhonie po publikacji (podgląd we Framerze i Chrome nie pokazują pasków Safari). Cofnięcie: przywrócić fill Line na `Ov5Codofq` i usunąć `GkfSMSAFU`, albo historia wersji Framera.
+- **Zasada na przyszłość:** duże elementy sticky/fixed (np. stopka z odsłanianiem) nie powinny mieć własnego tła innego niż tło strony - tło dawać ramce w środku.
+
+### 2026-12-16 · ED Official: Phone - pinezki obracają się w 3D zamiast spadać - 🟡 (do sprawdzenia w Preview)
+Prośba Piotra: „na mobile ... niech pinezka obraca się w trójwymiarze wokół własnej osi na każdą zmianę obrazka”. Tylko warianty „(Phone)” map frame `R9mXNEqJ8` (Start `aU7KIMRa7`, 1 `qoYNEe1zT`, 2 `wdLSLHbSx`, 3 `aqMSMwmKQ`, 4 `HY6a_7d30`); Desktop / Tablet bez zmian (dalej spadanie). Każda pinezka (Herd `mKOdqZRCM`, Słoneczny `LaV5DKJaj`, Kłos `rLVHG2MJR`, Pełzacze `Z3e7CfwP6`): ta sama pozycja w stanie ukrytym i widocznym (bez spadania: Y 55,06 %, Pełzacze 53,76 %), perspective 120 px, obrót rotateY **0° gdy ukryta, 360° gdy widoczna**, przejście widocznej pinezki tween 0,9 s, opóźnienie 0,2 s. Przy każdej zmianie ryciny nowa pinezka robi pełny obrót wokół pionowej osi. Natywnie, bez kodu. **Poprawka (Piotr: „pinezka robi kilka obrotów na raz”):** wszystkie pinezki stoją w tym samym punkcie ekranu, więc znikająca pinezka kręciła się w tył (360° → 0° w 0,1 s) na tle nowej. Teraz w wariantach Phone ukryte pinezki mają przejście natychmiastowe (bez animacji), więc znikają od razu bez obrotu; kręci się tylko nowa. Perspective 120 → 400 px (mniej zniekształceń). **Poprawka 2 (Piotr, nagranie: „ciągle robi sporo obrotów”):** z nagrania - każda zmiana to jeden obrót 360°, ale pinezka staje dwa razy bokiem, więc wygląda na kilka obrotów. Teraz **pół obrotu**: ukryta -180°, widoczna 0°, przejście 0,6 s (opóźnienie 0,2 s). Pinezka jest symetryczna, więc po obrocie wygląda jak przed. Nie sprawdzone na żywo (Preview niedostępny z API) - jeśli obrót się nie animuje, plan B: obrót na samej ikonie SVG w pinezce. Cofnięcie: historia wersji Framera.
+
+### 2026-12-16 · ED Official: pinezka Pełzaczy w tym samym miejscu co na innych mapach - ✅ (do sprawdzenia w Preview)
+Zgłoszenie Piotra: na Pełzaczach pinezka spada w innym miejscu niż na pozostałych obrazkach (wszystkie breakpointy). Przyczyna: pinezka Pełzaczy stała 48 px w lewo i 10 px wyżej niż pinezki Herd / Słonecznego / Kłosa (te stoją w tym samym punkcie ekranu, 29,73 % / 55,06 %), a w wariantach ukrytych nie była podniesiona, więc nie „spadała”. Zmiana w map frame `R9mXNEqJ8`, wszystkie 10 wariantów (Start, 1-4 i kopie Phone): warstwa „4 Pełzacze” `J0UKK4bEs` powiększona, żeby ten sam punkt rysunku wypadł w miejscu pozostałych pinezek - **width 186 %, height 171,27 % (było 162,9 % / 150 %), translateY 6 px**, lewa krawędź rysunku dalej przy krawędzi ramki. Pinezka `Z3e7CfwP6`: centerAnchorX 26,04 % bez zmian, centerAnchorY 53,76 % w Variant 4 i 4 (Phone), **50,6 % w pozostałych** (spada ok. 24 px jak inne). Cofnięcie: historia wersji Framera.
+
+### 2026-12-16 · ED Official: Pełzacze przedostatnie w Locations - ✅ (do sprawdzenia w Preview)
+Prośba Piotra: „niech pełzacze będą wszędzie przedostatnie w sekcji location”. Nowa kolejność kafelków: Herd · Słoneczny Stwór · **Pełzacze · Kłos** (D/T/P). Zrobione przez zamianę treści instancji Locations tile (materiał, tytuł, miejsce, link do mapy, grafika) - ramki tile 3 `NBaJwlsrV` / tile 4 `QMnQqNo52` i numery „03 / 04”, „04 / 04” bez zmian. Instancja `dU6cgQFwd` = teraz „tile 03 - Pełzacze”, `WBzJCjg2z` = „tile 04 - Kłos”. Mapa (Scroll Variant, D/T i Phone) przestawiona tak, żeby ryciny szły za kafelkami: tile2 → wariant 4 Pełzacze (Phone `HY6a_7d30`), tile3 i tile4 → wariant 3 Kłos (Phone `aqMSMwmKQ`). Warianty map frame bez zmian (Variant 3 = Kłos, Variant 4 = Pełzacze). Cofnięcie: historia wersji Framera.
+
+### 2026-12-16 · ED Official: poprawka warstwy nagłówka Locations (nagranie Piotra) - ✅
+Na nagraniu z telefonu nagłówek po przyklejeniu mapy jeszcze podjeżdżał w górę. Przyczyna: w kopii ramki sticky miejsce mapy trzymała pusta ramka, która na stronie miała stałe 450 px wysokości zamiast proporcji mapy, więc układ kopii różnił się od oryginału. Zastąpiona niewidoczną kopią samej mapy (ten sam komponent i rozmiar, bez efektów). Dodatkowo mapa ma efekt pojawiania się (wjazd 40 px z dołu, 0,8 s) - nagłówek go nie ma, więc przez chwilę przy pierwszym pokazaniu odstęp się zmienia; do decyzji Piotra, czy zostawić.
+
+### 2026-12-16 · ED Official: Phone - stały odstęp nagłówek–mapa w Locations - ✅
+Piotr: na telefonie przy scrollu zmienia się odstęp między nagłówkiem a mapą. Przyczyna: tytuł był liczony jako środek przestrzeni nad mapą (wysokości 1fr), a na telefonie wysokość ekranu rośnie i maleje, gdy przeglądarka chowa pasek adresu. Teraz: mapa nadal na środku ekranu, nagłówek stale 80 px nad ramką mapy (rycina wystaje ponad ramkę, więc mniejszy odstęp nachodził na tytuł). Zmienione w obu ramkach sticky (oryginał i kopia z nagłówkiem).
+
+### 2026-12-16 · ED Official: kafelki Locations przejeżdżają pod nagłówkiem, nad mapą - ✅
+Prośba Piotra: kafelki mają lecieć pod „Discover the art on site”. Na pytanie, czy też pod mapą, Piotr wybrał „tylko pod nagłówkiem”. Nagłówek i mapa były w jednej ramce sticky, więc warstw nie dało się rozdzielić - nagłówek przeniesiony do osobnej warstwy (kopia układu ramki sticky w absolutnej ramce z z-index 3, bez wpływu na wysokość sekcji i moment zmiany map). Oryginalny nagłówek niewidoczny (krycie 0, aria-hidden). Koszt: odstępy w sticky trzeba zmieniać w dwóch ramkach (szczegóły w framer-map.md). Do sprawdzenia w Preview. Cofnięcie: usunąć ramkę „title layer” i przywrócić krycie 1 ramce `EmsiUsbHd` na D/T/P.
+
+### 2026-12-16 · ED Official: Locations na Phone - mapa na środku ekranu, tytuł nad nią - ✅
+Prośba Piotra: na telefonie mapa wyśrodkowana względem wysokości ekranu, a „Discover the art on site” na środku odcinka od góry ekranu do górnej krawędzi mapy. Ramka sticky na Phone: padding 0, gap 0; ramka tytułu i spacer pod mapą mają wysokość 1fr (dzielą wolne miejsce po równo). Działa przy każdej wysokości ekranu. Desktop i Tablet bez zmian (tytuł 120 px od góry).
+
+### 2026-12-16 · ED Official: szybsza zmiana map na Phone - ✅
+Prośba Piotra („na mobile zmiana obrazków z trochę szybszą tranzycją”). Przejście w komponencie map frame jest ustawione w wariantach i nie da się go zmienić osobno dla breakpointu, więc powstało 5 wariantów „(Phone)” z przejściem 0,8 s / opóźnienie 0,1 s (zamiast 1,2 s / 0,2 s), a instancja mapy na Phone przełącza się między nimi. Desktop i Tablet bez zmian. Koszt: zmiany rycin i pinezek trzeba robić w obu zestawach. Do sprawdzenia w Preview.
+
+### 2026-12-16 · ED Official: nagłówek Locations w stałej odległości od góry ekranu - 🟡 (na próbę)
+Prośba Piotra: „Discover the art on site” zawsze w tej samej odległości od górnej krawędzi ekranu. Ramka sticky `xvrSBsd1Q`: wyrównanie zawartości do góry zamiast do środka, padding górny 120 px (D/T/P; wcześniej 40 i centrowanie, mapa ok. 20 px poniżej środka ekranu). Mapa stoi 40 px pod nagłówkiem. Piotr: „zobaczmy jak to wyjdzie” - do oceny w Preview (także moment wjazdu kafelków względem mapy). Cofnięcie: distribution center + padding górny 40.
+
+### 2026-12-16 · ED Official: mapa Locations na środku, kafelki na przemian lewo / prawo - ✅
+Prośba Piotra: ramka komponentu map frame wyśrodkowana względem rycin (nie przy ich lewej krawędzi), mapa na środku sekcji, kafelki na przemian w lewej i prawej kolumnie. Zrobione: ryciny w komponencie `R9mXNEqJ8` wyśrodkowane w poziomie (centerAnchorX 50 % we wszystkich wariantach Start i 1-4 - najpierw tylko w Variant 1, poprawka po uwadze Piotra; dotyczy wszystkich breakpointów - na Phone widać teraz środek rysunku, pinezka bliżej lewej krawędzi, ok. 17 % szerokości), sticky `xvrSBsd1Q` wyrównanie do środka (Desktop, Tablet), kafelki 1 i 3 po lewej, 2 i 4 po prawej (Desktop 38 %, Tablet 53 % szerokości). Technicznie: zamiast przenosić kafelki do „column 1” ukryta pusta kolumna, a „column 2” ma pełną szerokość - ramki tile 1-4 (cele scrolla) bez zmian. Phone bez zmian - do decyzji Piotra. Cofnięcie: historia wersji Framera.
+**Tego samego dnia (Piotr):** kafelki przywrócone do poprzedniego układu (wszystkie w prawej kolumnie, Desktop 76 %, Tablet 80 %, column 1 znów widoczna na D/T); potem też wyśrodkowanie map cofnięte (ryciny we wszystkich wariantach znów left 0, sticky wyrównanie do lewej) - **zostaje tylko**: nagłówek sekcji „Discover the art on site” przy lewej krawędzi (D/T/P).
+
+### 2026-12-16 · ED Official: Locations tile - warianty Desktop / Tablet / Phone - ✅
+Prośba Piotra: edytować wygląd kafelków w jednym miejscu, osobno na każdym breakpoincie. Komponent **Locations tile** `U5tFslXt5`: wariant Default przemianowany na **Desktop** `DIpVA1LJK`, nowe **Tablet** `ZjpzlqB7o` i **Phone** `fLsQZm3mo`. 4 kafelki w sekcji Locations mają na Desktop / Tablet / Phone odpowiedni wariant, a nadpisania wyglądu (padding, krycie grafiki, odstęp tytuł-adres, wariant przycisku) usunięte z instancji. Instancje trzymają tylko treść (numer, materiał, tytuł, miejsce, linki, wybór grafiki) i rozmiar w kolumnie (szerokość, proporcja).
+Wartości: Desktop i Tablet padding 24, krycie grafiki 0,8, przycisk Outline; odstęp tytuł-adres Desktop 12, Tablet 8. Phone: padding 16, odstęp 8, wysokość 217, przycisk „Bez ramki”. Przed zmianą kafelki różniły się między sobą (Tablet: Herd odstęp 8, reszta 12; Phone: Herd wysokość 217 i odstęp 8, reszta 349 i 12, Pełzacze padding 24) - przyjęte wartości Herd (kafelek 01).
+**Zasada:** wygląd kafelków zmieniaj w komponencie (wariant danego breakpointu), nie w pojedynczym kafelku na stronie. Wariant „No border” `sOO6Gp3fz` został (używa go luźny kafelek poza breakpointami).
+
+### 2026-12-16 · ED Official: „See the work” bez ramki na Phone - ✅
+Prośba Piotra („na mobile chce by ten przycisk był bez ramki”). Tile button (pill) `LYr1HoRY6`: nowy wariant **Bez ramki** `J9oUM7eXP` (kopia Outline bez ramki, padding 10 / 0, żeby napis równał się z tekstem kafelka). Locations tile `U5tFslXt5`: nowa kontrolka **Przycisk** `qUaq2T2Sv` (wybór wariantu przycisku, domyślnie Outline). Na Phone 4 kafelki w sekcji Locations mają ustawione „Bez ramki”; Desktop i Tablet bez zmian (Outline z ramką).
+
+### 2026-12-16 · ED Official: przycisk „See the work” odłączony od ED robocze - ✅
+Piotr zgłosił „problem” z przyciskiem w kafelku Locations. Przyczyna: komponent **Tile button (pill)** był w Official tylko podlinkowany z ED robocze (`ek4jHcxpT`), więc Framer nie pozwalał go edytować. Decyzja Piotra: „Unlink & replace all” (kliknął sam, bo narzędzie AI nie umiało odłączyć - przy okazji powstały 2 nieużywane kopie, skasowane). Teraz lokalny komponent **Tile button (pill)** `LYr1HoRY6` w Assets → Components → Projects; oba użycia (Locations tile `rnow3FHeK` i stara ramka `jgDwHdJ6C`) na nim. Zmiany przycisku w robocze nie trafiają już do Official.
+Po odłączeniu zniknęła strzałka (zestaw ikon robocze „Icon Set” nie istnieje w Official) - nowa ikona `be1h2vw7L`: Lucide **Arrow Right** 16 px, grubość 1,5, bez obrotu (→, jak przed odłączeniem); kolor biały, w wariancie Outline token jak napis (`y6um7al0w`), Outline hover biały. Warianty komponentu rozsunięte na canvasie (nachodziły na siebie).
+
+### 2026-12-15 · ED Official: adres w kafelkach Locations podkreślony - ✅
+Prośba Piotra („adres w kafelkach podkreślony”). Komponent **Locations tile** `U5tFslXt5`, „place text” `g_6SbkYc0` (link do mapy) dostał nowy preset **Caption big Underline** `fl31KKH4U` = kopia „Caption big” `LGS6bhelZ` + podkreślenie (offset 3 px, grubość 0,05 em, kolor tekstu). Caption big bez zmian (używany w 10 miejscach). Preset w tym samym folderze Assets co Caption big. Wariant „No border” dziedziczy. W komponencie leży też luźna stara ramka `top` `jgDwHdJ6C` (poza wariantami) - do skasowania ręcznie, jeśli niepotrzebna.
+
+### 2026-12-15 · ED Official `/projects`: nowa mapa Pełzaczy od Piotra (v9) - ✅ do sprawdzenia w Preview
+Piotr przysłał „4 pelzacze.png” (3230 × 1930, przezroczyste pasy u góry i dołu) do podmiany. Webp q85 (3,3 MB) w repo: `content/mapy/location-pelz-v9-map.webp`, we Framerze `N5jfgai5MWqt8FXJn1c9Nb8XzI.webp`. Warstwa „4 Pełzacze” `J0UKK4bEs`, wszystkie 5 wariantów: fill podmieniony, wymiary jak pozostałe mapy 3230 px - **width 162,9 %, centerAnchorX 81,45 %** (było 186 % / 93 %), height 150 % bez zmian (translateY 20 px potem cofnięty do 0). Pinezka `Z3e7CfwP6` (wszystkie warianty): ten sam punkt rysunku, przeliczony dopasowaniem obrazów (SIFT): nowy = stary × 0,868 + 161 px w pionie → **centerAnchorX 26,04 % (bez zmian), centerAnchorY 51,9 → 53,76 %**. Poprzedni fill: `b9IQrDsFZuOcjLcmSMdsp3DzXY` (v7c).
+
+### 2026-12-15 · ED Official `/projects`: płynniejsze przejście między mapami - ✅ do sprawdzenia w Preview
+Prośba Piotra: przejście między obrazkami mapy odrobinę dłuższe, bardziej „seamless”. Map frame `R9mXNEqJ8`, transition wszystkich 5 wariantów (warstwy map go dziedziczą): spring 0,8 s / bounce 0,1 → **tween 1,2 s, ease-in-out (0.45, 0, 0.55, 1)**, opóźnienie 0,2 s bez zmian. Pinezki bez zmian (pojawiają się 0,5 s po 0,2 s - jeśli wyskakują za wcześnie na półprzezroczystej mapie, wydłużyć ich opóźnienie).
+
+### 2026-12-15 · ED Official `/projects`: mapa Pełzaczy 20 px niżej - ❌ cofnięte (Piotr, po wgraniu v9: translateY z powrotem 0 px we wszystkich 5 wariantach)
+Prośba Piotra: grafika Pełzaczy ma się wyświetlać 20 px niżej, pinezka ma zostać w tym samym miejscu rysunku. Warstwa „4 Pełzacze” `J0UKK4bEs` w map frame `R9mXNEqJ8`: **translateY 20 px** we wszystkich 5 wariantach (Variant 1-4 i Start; ta sama wartość wszędzie, więc nic nie animuje się przy zmianie wariantu). Pinezka `Z3e7CfwP6` jest dzieckiem warstwy, więc przesuwa się razem z nią. Warstwa jest wyśrodkowana przez stack rodzica (bez pinów), dlatego przesunięcie przez translateY.
+
+### 2026-12-15 · ED Official `/projects`, Phone: mapa przycięta tylko z prawej - ✅ do sprawdzenia w Preview
+Prośba Piotra: na telefonie map frame ma mieć przycinanie od prawej, ale nie od dołu. Instancja komponentu nie przyjmuje osobnego przycinania w poziomie i pionie, a zmienna Overflow komponentu ma jedną wartość dla obu osi. Dlatego ustawione na rodzicu mapy, tylko na Phone: „sticky (title + image)” `oDR5W1m24xvrSBsd1Q` - **overflowX clip, overflowY visible** (rodzic nie ma bocznych paddingów, więc jego prawa krawędź = prawa krawędź mapy; clip nie psuje sticky). Desktop i Tablet bez zmian.
+
+### 2026-12-15 · ED Official `/projects`: pinezki znikają szybciej - ✅ do sprawdzenia w Preview
+Prośba Piotra („niech pinezki znikają szybciej”). Map frame `R9mXNEqJ8`: w każdym wariancie pinezki ukryte (opacity 0) mają transition tween **0,25 → 0,1 s** (ease bez zmian). Pojawianie się bez zmian (0,5 s, w wariantach 2-4 opóźnienie 0,2 s). Zasada: czas znikania pinezki = transition pinezki w wariancie, do którego mapa przechodzi.
+
+### 2026-12-15 · ED Official `/projects`: kreska pod przełącznikiem nie znika w widoku List + Phone: jedno kwadratowe zdjęcie po prawej w liście - ✅ do sprawdzenia w Preview
+Prośby Piotra: „bar-line nie ma znikać podczas scrolla, gdy lista projektów jest w widoku list” i „na mobile w widoku list tylko jeden obrazek dla każdego projektu, każdy kwadratowy”.
+- Kreska: oryginał `bar-line` `WFixoUnFc` (efekt Scroll Variant, znika po 30 px) widoczny tylko gdy View ≠ list. Obok nowa instancja **`bar-line (list, static)`** `om5ycbTjT` (ten sam komponent, wariant Visible, bez efektu scrolla) widoczna tylko gdy View = list. Na Phone oryginał miał nadpisane `visible: true` - ustawione to samo wiązanie z View. Powód: Framer nie pozwala uzależnić samego efektu scrolla od zmiennej, więc dwie instancje przełączane widocznością (bez kodu).
+- Phone, wiersz listy `r4inptKm3`: ukryte kafelki galerii `lcKPX0T4x` i `WJRS6rDUQ` - zostaje sama okładka (thumb `OU2Gwmczb`, 76 × 76 px, kwadrat). Desktop/Tablet bez zmian.
+- Phone, układ wiersza (kolejna prośba Piotra: „tekst po lewej w jednej kolumnie, pod sobą, obrazki po prawej”): wiersz pionowy z paddingiem `20 88 20 0`, gap 8 - tytuł, miejsce · rok i kategoria pod sobą po lewej; ramka zdjęć `rARqY8Wli` absolutna 76 × 76 px, top 20, right 0 (przy prawej krawędzi, na wysokości tytułu). Przy więcej niż jednym zdjęciu trzeba poszerzyć tę ramkę i prawy padding wiersza.
+- Phone, bez kategorii (prośba Piotra „na mobile bez kategorii w widoku list”): ukryta ramka `side` `cq4sXRKa4` (kategoria + ukryte status/strzałka). Wiersz dostał minHeight 116 px (20 + zdjęcie 76 + 20), żeby zdjęcie nie dotykało linii następnego wiersza.
+- Phone, bez kropki i roku (prośba Piotra): ukryte separator `fLwEHBEw7` i Year `hUJD5oSux` - pod tytułem zostaje samo miejsce.
+- **Wszystkie breakpointy: jedno zdjęcie 3:2** (prośba Piotra: „na każdym breakpoincie w widoku list jedno zdjęcie o tej samej wysokości, proporcja 3:2”). Kafelki galerii `lcKPX0T4x` / `WJRS6rDUQ` ukryte na D/T/P, zostaje okładka `OU2Gwmczb`: Desktop 180 × 120, Tablet i Phone 114 × 76 (wysokości bez zmian względem poprzednich miniatur). Ramka `rARqY8Wli` szer. auto (D/T), na Phone 114 px; prawy padding wiersza na Phone 126 px. Jeśli „ta sama wysokość” ma znaczyć jedną wysokość na wszystkich breakpointach - do zmiany.
+  - Korekta Piotra: wysokość zdjęcia **Desktop 132 px (198 × 132), Tablet i Phone 80 px (120 × 80)**. Padding górny i dolny wiersza listy **16 px** na D/T/P (było 20). Phone: wiersz `16 132 16 0`, minHeight 112, zdjęcie top 16.
+  - Korekta Piotra 2: **Tablet też 132 px (198 × 132)**; Phone zostaje 120 × 80.
+  - Korekta Piotra 3: **Phone 92 px (138 × 92)**; wiersz `16 150 16 0`, minHeight 124.
+- Tablet, kolumna kategorii (prośba Piotra „ładnie umieść kolumnę z kategorią, na wzór desktopa”): ramka `side` `cq4sXRKa4` na Tablecie szer. 150 px → **1fr** jak na Desktopie - kategoria zaczyna się w połowie wiersza zamiast tuż przy zdjęciu.
+- CMS Works, pole Location (prośba Piotra, zrzut z listy: „tutaj samo Warsaw i rok”): Rekonstrukcja drzewa „Wola Culture Centre, Warsaw” → „Warsaw”, Homo empathicus „Galeria Promocyjna, Warsaw” → „Warsaw”. Nazwy miejsc zapisane tu na wypadek, gdyby były potrzebne np. na stronie pracy. Do siebie „ASP, Warsaw” → „Warsaw” (Piotr: „tu też”). Nowy gatunek „Chłopków, Podlasie” → „Chłopków, Poland” (Piotr). Billboard „Orońsko Sculpture Centre” → „Orońsko, Poland” (Piotr).
+- **Zasada zapisu lokalizacji (Piotr, 2026-12-15): „miejscowość, KOD”** - po każdej lokalizacji przecinek i dwuliterowy kod kraju wielkimi literami (PL, DE, FR, SK, HU, AM), oprócz „Private Collection”. Kod wzięty z pola CMS Country (Slovakia → SK, ARM → AM wg ISO). Zmienione 19 prac, np. Warsaw, PL · Rouen, FR · Oravská Polhora, SK · Gyux Tandzaver, AM · Zawoja, PL.
+Preview niesprawdzony (przeglądarka w aplikacji Claude nie jest zalogowana do Framera). Cofnięcie: historia wersji Framera.
+
+### 2026-12-15 · ED Official: boczny padding na Phone 16 → 12 px - ✅ do sprawdzenia w Preview
+Prośba Piotra: „padding boczny na mobile 12 px, sprawdź frame'y wewnątrz sekcji”. Zmienione na Phone (wszystkie miejsca, gdzie było 16):
+- Home: Hero `m7co9cwAL` (60 12 0 12), `v` `ZdUJ_Njfj`, Scroll runway `KWZ3Trn6Y`, About + sticky-scope `cMqXr8Vbj`; piny L/R 12 w „bottom elements” `jmG4wNrd5` i bar-line `D23WtL5gY`.
+- `/projects`: Intro-section `S26bLNKJM` (0 12 60 12), Projects `Ka5q2LxFK`, Locations `sB2PiVwIF`; ukryta ramka absolute `OtSxet19v` w intro: right 12.
+- Szablon Navi-Footer (Phone L i Phone S): footer-top `ekyIQWupZ`, footer-bottom `sjVIpcWj4`, top-bar kontrolka paddingNavi `0 12 0 12`.
+- Komponent Footer Bar `nF0tJCDj3`, warianty Phone Hidden / Phone Visible: text&icon padding 12, bar-line piny 12.
+Bez zmian: wewnętrzne paddingi elementów (np. heading-01/02 i subtext w Hero - prawy padding to łamanie tekstu, status 12, kafelki Locations padding 28), Desktop i Tablet. Wewnątrz navi-top `navi-row` ma własne 4 px, więc logo i hamburger stoją 16 px od krawędzi (tak samo jak na D/T: 40+4, 24+4). Cofnięcie: historia wersji Framera.
+
+### 2026-12-15 · ED Official: grubsze kreski hamburgera - ✅ do sprawdzenia w Preview
+Prośba Piotra („odrobinę grubsze”). Komponent **hamburger** `nK1yvWkfg`: obie kreski `Navi-line` (`y72Km2TyD`, `YBIMvmGYo`) 3 → **4 px** wysokości. Kreska to ramka z maską SVG (odręczna linia, dopasowanie „cover”), więc wyższa ramka = grubsza kreska (ok. ×1,33). Zmiana w komponencie, czyli wszędzie, gdzie jest hamburger. Cofnięcie: z powrotem 3 px.
+
+### 2026-12-15 · ED Official: przy stopce wysuwa się pasek nawigacji (top-bar) zamiast Footer Bara - 🟡 do sprawdzenia w Preview
+- Prośba Piotra: na stopce nie wysuwa się pasek „FORM FOLLOWS WORDS” (Footer Bar), tylko pasek nawigacji; po wysunięciu, przy scrollu w górę pasek zostaje na miejscu (bez ponownego wysuwania).
+- Szablon Navi-Footer `eXZyJj6ik`: `footer-bar` `DzU_jFctR` bez override'u `withFooterReveal` (zostaje w wariancie Hidden, czyli niewidoczny; jego 68 px na górze stopki zostaje jako miejsce pod nawigację).
+- `top-bar` `k71iw8WZV` (wszystkie breakpointy szablonu): usunięty Appear „Scroll Direction”, zamiast niego **code override `withNaviReveal`** w tym samym pliku `Overrides/FooterReveal.tsx`: chowa się przy scrollu w dół (Y −40 px + opacity 0, 0,4 s, ease 0.44/0/0.56/1 - jak wcześniej), wraca przy scrollu w górę i na samej górze, a gdy do końca strony zostają ≤ 4 px (stopka odsłonięta) wysuwa się i zostaje. Na stopce wymusza wariant **Navi black** `X9aezXAzQ` (ciemny napis na jasnej stopce); poza stopką wariant jak dotąd z efektu scrolla (czarny/biały od sekcji).
+- Dlaczego kod: wbudowany Appear „Scroll Direction” nie da się połączyć z warunkiem „koniec strony”. Ten sam plik override'u już obsługiwał pasek stopki (wpis o `withFooterReveal`), więc to rozszerzenie istniejącego wyjątku od zasady „bez kodu”.
+- **Poprawka (tego samego dnia, Piotr: „nie chowa się podczas scrolla w dół”):** styl (opacity/transform) przekazany wprost do instancji był ignorowany. Teraz override owija instancję w `motion.div` i animuje ją (`animate` opacity + y). Zasada: w override na instancji komponentu animować ramkę-opakowanie, nie `style` instancji.
+- Funkcja `withFooterReveal` zostaje w pliku (nieużywana) - powrót: przypiąć ją znów do `footer-bar`, a z `top-bar` zdjąć `withNaviReveal` i przywrócić Appear „Scroll Direction”. Albo historia wersji Framera.
+
+### 2026-12-15 · ED Official `/projects`: Słoneczny Stwór w intro zmniejszony do 230 px - 🟢
+Wektor `FsIqu9jCc` (w ramce `WheF2hMkF`, Desktop) 247 × 383 → 230 × 356,64 px; ramka `WheF2hMkF` ta sama wielkość (dół zostaje przypięty). Ścieżki przeskalowane współrzędnymi (×230/247), grubość linii bez zmian (2,3 / 2,1 px). Zmiana w głównej wersji (bez brancha) - Tablet i Phone dziedziczą (Phone dalej skala 0,42). Cofnięcie: historia wersji Framera.
+
+### 2026-12-15 · Pełzacze v8 - ciemne plamy zamienione na ukośny szraf - 🟡
+Tylko podgląd, Framer bez zmian (dalej v7c). Szerokie ciemne plamy (otwarcie 9 px) zastąpione równoległymi kreskami pod -45°, gęstość wg ciemności: co 16 / 8 / 4 px; cienkie kreski rysunku zostają. Całość nieco jaśniejsza od v7c (średnia 222 vs 215). Plik `content/mapy/testy/location-pelz-v8-map-hatch.webp`, skrypt `rozszerzenia-skrypty/pelz_hatchfill.py`.
+
+### 2026-12-15 · ED Official `/projects`: Phone - kolumny 3 i 4 jako ciąg dalszy kolumn 1 i 2 - ✅
+Prośba Piotra: na telefonie kolumna 3 ma być naturalną kontynuacją kolumny 1, a 4 kolumny 2 (wcześniej siatka 2 × 2 robiła dużą dziurę, bo kolumny 3-4 zaczynały się dopiero pod dłuższą z kolumn 1-2). Tylko na Phone: kolumny 3 `QWE0OrqFt` i 4 `M_65dwicC` ukryte; kolumna 1 `F3hhrDhwL` filtruje Works column = 1 **lub** 3 (filtr „convertFromOption” → true dla obu opcji), kolumna 2 `Akx3aOsV0` = 2 lub 4. Sortowanie po polu Works column: kolumna 1 **malejąco**, kolumna 2 **rosnąco** - Framer sortuje po wewnętrznym ID opcji (`EoCvA5_90` < `eg_5MpcMi`), więc kierunki są różne, żeby najpierw szły prace z 1/2, potem z 3/4. W obrębie kolumny zostaje kolejność z CMS. Desktop i Tablet bez zmian. Po dodaniu nowej opcji kolumny w CMS sprawdzić kolejność na Phone.
+
+### 2026-12-15 · ED Official `/projects`: na telefonie lista projektów bez efektu hover - ✅ do sprawdzenia w Preview
+Prośba Piotra: „na mobile wyłącz efekt hover na liście projektów”. W komponencie **work-image-reveal** `mgqTauKA6` dodany wariant **Static (bez hover)** `lGKF24aRz` - kopia Rest bez gestu Hover (wygląd identyczny jak Rest). Na Phone 4 instancje w kolumnach Grid (`oDR5W1m24cgODXPdx0`, `…L4o0WtZ42`, `…IlN1Oz2E0`, `…fc9vCf4cs`) przełączone na ten wariant; Desktop i Tablet dalej Rest z hoverem. Widok List: kurtyna hover `VQeNYxDrF` była już ukryta na Phone. Komponent poza tym bez zmian. Przy nowych instancjach na Phone ustawiać wariant Static.
+
+### 2026-12-15 · Pełzacze v7c we Framerze (ED robocze i ED Official) - 🟢
+Piotr: „jest dobrze, podmień we Framerze”. Plik `location-pelz-v7-map-hatch.webp` (3720 × 1944) wgrany jako `b9IQrDsFZuOcjLcmSMdsp3DzXY.webp`. **ED robocze:** warstwa `MEAXbgXa5` we wszystkich 8 wariantach (poprzednio `DMKJhpPHdaeHE1VTV4JJ4Luo41c` - rysunek piórkiem v4); wymiary 186 % / 93 % bez zmian. **ED Official:** warstwa `J0UKK4bEs` w map frame `R9mXNEqJ8`, 4 warianty (poprzednio `2NppDRUUpYUp9fcIvXkC38bQbB4` - „4 pelza” 3230 × 1930); wymiary wróciły z 162,9 % / 81,45 % na **186 % / 93 %**, bo nowy plik jest szerszy (prostokąt warstwy x = 0, 1484 × 775,5 przy ramce 798 px). Alt: „Hand-drawn ink illustration of the Pełzacze site in Zawoja: mountain ridge, wooded hill, meadow with a road and shrubs”. Bez publikacji; cofnięcie w historii wersji Framera.
+
+### 2026-12-15 · Pełzacze v7c - jaśniejsze drzewa za wzgórzem - 🟡
+Prośba Piotra: „ciemne drzewa za tym wzgórzem trochę jaśniej”. `pelz_lighten.py` (siła 0,32) rozjaśnia gęste ciemne kępy na zboczu nad zalesionym wzgórzem i na lewo od niego; cienkie kreski i obrysy zostają ciemne, wzgórze bez zmian. Nadpisuje `content/mapy/testy/location-pelz-v7-map-hatch.webp`. Framer bez zmian.
+
+### 2026-12-15 · Pełzacze v7b - las w kresce reszty rysunku - 🟡
+Uwaga Piotra do v7 (korony z kratką): „za bardzo odróżnia się stylem od reszty obrazka”. Próby z osobnymi koronami (kratka, szare korony z obrysem) wyglądały jak bruk/łuski. Nowa wersja `pelz_forest.py`: układ jasnych i ciemnych miejsc z oryginału, wygładzony (bez kwadratów z JPG), brzegi plam falują wokół drobnych koron, plamy obrysowane ciemną falistą kreską i wypełnione szarością/tuszem - jak liście na zboczu po lewej. Nadpisuje plik `content/mapy/testy/location-pelz-v7-map-hatch.webp`. Framer bez zmian.
+
+### 2026-12-15 · Pełzacze v7 - wzgórze z koron drzew zamiast plam - 🟡
+Uwaga Piotra do v6: zalesione wzgórze „za bardzo w postaci plam, powinno być bardziej szczegółowo rozrysowane”. `pelz_forest.py` (na wyniku v6) zastępuje plamy wewnątrz obrysu wzgórza rysunkiem ~900 pojedynczych koron: górna krawędź korony obrysowana, cień z prawej-dołu szrafowany (w ciemnych partiach krzyżowo), przerwy między koronami ciemne, polanki jasne. Układ jasnych i ciemnych miejsc wzięty z oryginału; średnia jasność wzgórza jak w v6 (154 vs 150), czyli nie jaśniej. Plik: `content/mapy/testy/location-pelz-v7-map-hatch.webp`. Framer bez zmian (tylko podgląd).
+
+### 2026-12-15 · Pełzacze v6 - szczegółowiej i ciemniej - 🟡
+Uwaga Piotra do v5: „bardziej szczegółowo i dokładnie, nie jaśniej - obrazki we Framerze też są ciemne”. W `pelz_restyle.py` (v5 zostaje jako `pelz_restyle_v5.py` w scratchpadzie) cały rysunek zostaje bez wycinania faktury, kreska ciemna (czerń ~40, jak tusz), do wyniku AI domieszane delikatne kreski z oryginału (min z 70 % oryginału), prawie bez rozmycia (0,35); szraf '\' co ~6 px i płaska szarość cieni dokładane tylko w jasnych przerwach zacienionych kształtów. Plik: `content/mapy/testy/location-pelz-v6-map-hatch.webp`. Framer bez zmian.
+
+### 2026-12-15 · /prace Locations: Pełzacze - nowy rysunek przerobiony na kreskowanie pozostałych map - 🟡
+Piotr przysłał drugi rysunek Pełzaczy (`content/mapy/zrodla/pelz-rysunek-2-oryginal.jpg`, 2000 × 1195) z prośbą o dopasowanie stylu kreskowania; wybrał: jak Herd / Słoneczny / Kłos, na razie tylko podgląd. Kadr przycięty do 1,914 (wiersze 128-1173, bez bladej sygnatury i znaku z lewej), powiększony Real-ESRGAN x4plus do 3720 × 1944, potem `pelz_restyle.py`: szare linie (obrysy ~130, faktura ~170), w zakreskowanych kształtach zamiast gęstej faktury ukośny szraf '\' co ~6,5 px, najciemniejsze cienie płaska jasna szarość, blady szraf terenu, papier i zanik krawędzi jak w v3 (prawa krawędź tylko ostatnie 380 px). Plik: `content/mapy/testy/location-pelz-v5-map-hatch.webp`. **Framer bez zmian** - czeka na decyzję (obecnie we Framerze rysunek piórkiem v4).
+
+### 2026-12-15 · ED Official `/projects`: pinezki od nowa - pinezka 1 (Herd) - ✅ do sprawdzenia w Preview
+Ustalenia Piotra: pinezka ma delikatnie spadać z góry, od opacity 0 do 100, bez odbicia; na wszystkich breakpointach; znaczniki pomocnicze OK. **Pinezka 1 niezależnie od reszty:** ma się pojawić, gdy mapa przy scrollu zatrzyma się na sticky. Sticky `xvrSBsd1Q` (top 0) staje, gdy górna krawędź sekcji Locations `sB2PiVwIF` dojdzie do góry ekranu.
+Zrobione: wariant **Start** `lUwdp6Vsq` (kopia Variant 1, pinezka Herd opacity 0, translateY -40 px) jest domyślnym wariantem instancji `sfWs_OIYt` (D/T/P); w Scroll variant na początku listy dodane **sekcja Locations (`#locations-start`) → Variant 1**. Pinezka Herd `mKOdqZRCM`: transition tween 0,6 s, ease-out (0, 0, 0,2, 1), bez opóźnienia. Reszta listy Piotra bez zmian (zawiera zdublowany wpis #tile4 - do decyzji). **Poprawka (Piotr: pinezka już stoi, gdy dojeżdża się do mapy):** Framer pokazuje wariant pierwszej pozycji listy także zanim jej cel dojdzie do góry ekranu, więc Start nigdy się nie pokazywał. Na początek listy dodane **Intro-section `S26bLNKJM` (`#projects-intro`) → Start** - od góry strony do sekcji Locations mapa jest w Start, a Locations → Variant 1 zrzuca pinezkę. Zasada: wariant „przed” musi mieć własną, wcześniejszą pozycję na liście. **Poprawka 2 (Piotr: pinezka pojawia się w złym miejscu i bez ruchu w dół):** w Variant 1 pinezka miała translateY puste (brak wartości), a w Start -40 px - Framer nie animował przesunięcia do „pustej” wartości i pinezka zostawała 40 px wyżej. Ustawione jawnie **translateY 0 px** w Variant 1. Zasada: przy animacji między wariantami obie strony muszą mieć wpisaną wartość. **Poprawka 3 (Piotr: dalej bez ruchu):** przesunięcie (translateY) najwyraźniej nie jest animowane przy zmianie wariantu. Teraz w Start pinezka jest podniesiona **pozycją**: centerAnchorY **49,9 %** zamiast 55,06 % (~40 px wyżej), translateY 0 w obu wariantach - zmianę pozycji Framer animuje przejściem wariantu. Nie sprawdzone na żywo (strona nieopublikowana, Preview niedostępny z API).
+Jak działa Scroll variant („Section in view”, Viewport: góra): przełącza wariant, gdy wskazana ramka zaczyna zakrywać górną krawędź ekranu = poprzednia ramka zjeżdża za górę (ramki kafelków stykają się). Kafelek jest wtedy ~600 px pod górą ekranu (padding ramek tile2-4).
+Próba bez wariantu (appear pinezki z celem „scroll target” przez zmienną komponentu typu scroll section) odrzucona - instancja nie przyjęła wartości zmiennej przez API.
+Pinezki 2-4: czekają na odpowiedzi (linia 20% od dołu = 80% od góry? przenieść zmianę obrazka na tę linię? znikanie przy scrollu w górę?).
+
+### 2026-12-15 · ED Official `/projects`: animacja opadania pinezek USUNIĘTA - do zrobienia od nowa
+Piotr: „Efekt animacji pinezek trzeba zrobić od początku - usuń go na początku”. Cofnięte wszystko z wpisu niżej: wariant Start usunięty, instancje map frame (D/T/P) znów startują od Variant 1, Scroll Variant znów tylko tile1-4 → Variant 1-4, sekcja `sB2PiVwIF` bez elementId / scroll target, pinezki we wszystkich wariantach opacity 1 bez przesunięcia, transition jak wcześniej (tween 0,3 s). **Zostaje:** appear „layer in view” na map frame i procentowe przypięcie pinezek. Nowej animacji nie robić, dopóki Piotr nie opisze, jak ma wyglądać. Wpis niżej zostaje jako historia (wnioski: pierwszy cel Scroll Variant nie przełącza wariantu).
+
+### 2026-12-15 · ED Official `/projects`: animacja opadania pinezek - ❌ cofnięta (wpis wyżej)
+Prośba Piotra: każda pinezka ma opadać osobno, bez dokładania wielu elementów; pierwsza w momencie, gdy pierwszy kafelek jest już trochę widoczny, pozostałe z lekkim opóźnieniem po pokazaniu się mapy. Rozwiązanie wyłącznie stanami wariantów (zero nowych warstw):
+- w każdym wariancie pinezka aktywnej mapy ma opacity 1 / translateY 0, pozostałe opacity 0 / **translateY -40 px** (podniesione);
+- wszystkie 4 pinezki mają własny transition: **spring 0,6 s, bounce 0,35, delay 0,6 s** (mapa przenika się springiem 0,8 s z delay 0,2 s, więc pinezka spada chwilę po pokazaniu się obrazka);
+- nowy wariant **Start** `Y_vX7uHDl` (kopia Variant 1 = mapa Herd, ale pinezka Herd podniesiona/ukryta) jest domyślnym wariantem instancji `sfWs_OIYt` na Desktop, Tablet i Phone. Scroll Variant bez zmian: gdy cel tile1 (padding górny 600) minie górę ekranu, mapa przechodzi Start → Variant 1 i pinezka Herd opada - wtedy kafelek Herd jest już częściowo widoczny.
+Strojenie: wysokość opadania = translateY pinezek (-40 px), tempo/opóźnienie = transition pinezek.
+**Poprawka po nagraniu Piotra (2026-12-15):** pierwsza pinezka spadała dopiero przy wjeździe kafelka 2, a zaraz po niej druga. Z klatek nagrania: przejście Start → Variant 1 w ogóle się nie odpaliło - Framer nie przełącza wariantu dla pierwszej sekcji listy Scroll Variant (traktuje ją jako stan startowy). Poprawka: na początku listy dodana sekcja `sB2PiVwIF` (sekcja Locations, nadane elementId `locations-start` + scroll target) → wariant Start; dopiero potem tile1 → Variant 1 itd. (Desktop, Tablet, Phone). Pinezka Herd ma krótsze opóźnienie (delay **0,2 s**), bo jej mapa jest już widoczna; pozostałe zostają na 0,6 s. Do sprawdzenia w Preview.
+**Appear mapy (prośba Piotra, 2026-12-15):** instancja map frame `sfWs_OIYt` ma Appear „layer in view” (próg 0,3, bez replay): wjeżdża z opacity 0 i y +40 px, tween 0,8 s. Appear i spadanie pinezki to osobne mechanizmy Framera (appear nie może przełączyć wariantu), więc pinezka Herd dalej spada od celu tile1 - kolejność: mapa się pojawia → po chwili scrolla, gdy kafelek Herd wjeżdża, spada pinezka.
+
+### 2026-12-15 · ED Official `/projects`: pinezki przypięte procentowo (nie w px) - ✅
+Piotr zauważył, że na realnym podglądzie pinezka Herd nie stoi tam, gdzie powinna (górna polana w kształcie łzy pod drogą). Przyczyna: pinezka miała stałą pozycję w px (left 386), a warstwa mapy skaluje się procentowo z szerokością ekranu, więc na innych szerokościach pinezka „odjeżdżała” od rysunku. Poprawka we wszystkich 4 pinezkach (`mKOdqZRCM`, `LaV5DKJaj`, `rLVHG2MJR`, `Z3e7CfwP6`) i ich replikach: ramka pinezki ma **height 0, width 25, centerAnchorX 29,73 %, centerAnchorY 55,06 %** warstwy (= czubek pinezki w punkcie rysunku 386,5 × 427 px przy warstwie 1300 × 775,5), a SVG w środku jest przypięte **bottom 0, centerAnchorX 50 %** - czubek zawsze trafia w ten sam punkt rysunku, niezależnie od rozmiaru mapy. Sprawdzone na Desktop i Tablet. Przesunięcie pinezki = zmień tylko centerAnchorX / centerAnchorY (w %).
+
+### 2026-12-14 · ED Official `/projects`: pinezka na każdej mapie - ✅
+Na prośbę Piotra każda warstwa mapy w **map frame** `R9mXNEqJ8` ma pinezkę w tym samym miejscu co Herd (left 386 px, ten sam rozmiar 25 × 34 i animacja; warstwy mają identyczne wymiary, więc pozycja jest ta sama): Herd `mKOdqZRCM` (przemianowana z „pin: Pełzacze” na „pin: Herd”), Słoneczny Stwór `LaV5DKJaj`, Kłos `rLVHG2MJR`, Pełzacze `Z3e7CfwP6`. Pinezki są dziećmi warstw, więc pojawiają się i znikają razem z mapą.
+
+### 2026-12-14 · ED Official `/projects`: nowa rycina Pełzacze - ✅
+Na prośbę Piotra warstwa „4 Pełzacze” `J0UKK4bEs` w **map frame** `R9mXNEqJ8` dostała nowy rysunek (3230 × 1930, webp q85, 1,3 MB; asset `oJV7svMlidYeDUyBa8nYtrQXvhM`) zamiast rysunku piórkiem 3720 px (`DMKJhpPHdaeHE1VTV4JJ4Luo41c`) - we wszystkich 4 wariantach. Nowy plik ma te same proporcje co pozostałe mapy, więc warstwa dostała ich wymiary: width **162,9 %**, centerAnchorX **81,45 %** (wcześniej 186 % / 93 %), w primary i we wszystkich replikach (wariant 4 miał własne nadpisanie pozycji). Teraz wszystkie 4 warstwy mają identyczny rozmiar i położenie. **Zmiana tego samego wieczoru:** Piotr wybrał jednak inny rysunek („4 pelza”, 3230 × 1930, webp q85, 1,5 MB; asset `2NppDRUUpYUp9fcIvXkC38bQbB4`) - podmieniony we wszystkich 4 wariantach, `oJV7svMlidYeDUyBa8nYtrQXvhM` usunięty z warstw.
+
+### 2026-12-14 · ED Official `/projects`: nowa rycina Herd („1 stado”) - ✅
+Na prośbę Piotra warstwa „1 Herd” `S2VlwTTIX` w **map frame** `R9mXNEqJ8` dostała kolejny rysunek „1 stado” (3230 × 1930, webp q85, 2,7 MB; asset `9OLBS7tTMFde7Cf7Xw1kmq3o5QU`) zamiast herd3 (`H3OrOaJTd7ReebEzUriCnqeiZOg`) - we wszystkich 4 wariantach; stary asset nie występuje już w projekcie. Wymiary warstwy, alt-text i pinezka (left 386, wypada na polanie) bez zmian.
+
+### 2026-12-14 · ED Official `/projects`: nowa rycina Kłos - ✅
+Na prośbę Piotra warstwa „3 Kłos” `mjOuugfHX` w komponencie **map frame** `R9mXNEqJ8` dostała nowy rysunek (3230 × 1930, webp q85, 2,2 MB; asset `Oagm9sWrV0zyh2fBIPNyz7quBww`) - we wszystkich 4 wariantach; stary asset `hLH4LjVqI8o2A0arZSOIxwa5bs` nie występuje już w projekcie. Wymiary warstwy i alt-text bez zmian.
+
+### 2026-12-14 · ED Official `/projects`: nowa rycina Słoneczny Stwór - ✅
+Na prośbę Piotra warstwa „2 Słoneczny Stwór” `pKef2m0UT` w komponencie **map frame** `R9mXNEqJ8` dostała nowy rysunek (3230 × 1930, webp q85, 2,5 MB; asset `ManWzAxLyxAqfCnLY9AFjfR4Psw`) - we wszystkich 4 wariantach (primary + repliki `de3w75rSp…`, `cl6EQHV9i…`, `OGy6dXwMU…`), stary asset `15EcHZiN2gtWFHzbkGM4vX2x9nc` nie występuje już w projekcie. Wymiary warstwy i alt-text bez zmian.
+
+### 2026-12-14 · ED Official `/projects`: nowa rycina Herd (herd3) - ✅
+Na prośbę Piotra w komponencie **map frame** `R9mXNEqJ8`, Variant 1, warstwa „1 Herd” `S2VlwTTIX` dostała nowy fill: rysunek z ciemnymi liniami **herd3** (2745 × 1623, webp q85, 1,56 MB; asset `H3OrOaJTd7ReebEzUriCnqeiZOg`, oryginał PNG 4,9 MB od Piotra). Wymiary warstwy (162,9 % × 150 %), alt-text i pinezka `mKOdqZRCM` (left 386) bez zmian - pinezka wypada na polanie przy drodze. Pozostałe warianty i Scroll Variant (tile1-4 → Variant 1-4) bez zmian, sprawdzone screenshotami. Poprzedni fill Herd: `iAGLP2Ww03RTQRTe1gaot4xfZA`. **Poprawka (tego samego dnia):** warianty 2-4 miały własny (nadpisany) fill warstwy Herd, więc przy przejściu na mapę 2 przez chwilę migała stara rycina - fill podmieniony też w `de3w75rSpS2VlwTTIX`, `cl6EQHV9iS2VlwTTIX`, `OGy6dXwMUS2VlwTTIX`. **Zasada:** przy podmianie ryciny w map frame zmieniaj fill tej warstwy we wszystkich 4 wariantach (repliki mają nadpisania). Wgranie wymagało dostępu do `mcp.framer.com` w sieci środowiska (wcześniej zablokowane).
+
+### 2026-12-14 · ED Official `/projects`: nowe mapy Locations przeniesione z ED robocze - ✅
+Piotr zauważył, że w Framerze (ED Official) nie ma nowych map - wszystkie poszerzenia szły tylko do ED robocze. W ED Official komponent **map frame** `R9mXNEqJ8` (4 warianty: `pojk_CzV9`, `de3w75rSp`, `cl6EQHV9i`, `OGy6dXwMU`; w każdym 4 warstwy przełączane opacity, pinezka `mKOdqZRCM` w warstwie Herd, left 386 px) dostał te same pliki co ED robocze: Herd `S2VlwTTIX`, Słoneczny `pKef2m0UT`, Kłos `mjOuugfHX` - 3258 px, width **162,9 %**, centerAnchorX **81,45 %**; Pełzacze `J0UKK4bEs` - rysunek piórkiem 3720 px, width **186 %**, centerAnchorX **93 %**; height 150 % bez zmian. Lewa krawędź zostaje na 0, więc pinezka nie przesunęła się. ID assetów w Official są inne niż w robocze (kopie): Herd `iAGLP2Ww03RTQRTe1gaot4xfZA`, Słoneczny `15EcHZiN2gtWFHzbkGM4vX2x9nc`, Kłos `hLH4LjVqI8o2A0arZSOIxwa5bs`, Pełzacze `DMKJhpPHdaeHE1VTV4JJ4Luo41c`. Poprzednie (2600 px, width 130 %): Herd `HiosuW3qcfkPGJKfTASpbgEDvM`, Słoneczny `xE418wsb7UJoOJ8FlOnwyU0gQJA`, Kłos `sterTmvyFcWX9fH25J49z5vJrk`, Pełzacze `BZsuPF51ZLgMKyAtzpdXlROekE`.
+
+### 2026-12-13 · /prace Locations: Pełzacze - nowa mapa z rysunku piórkiem - ✅
+Prośba Piotra: dać jego rysunek piórkiem (1408 × 735, ten sam kadr co mapa) jako nową mapę Pełzaczy, w wyższej rozdzielczości, wyglądającą tak samo; poprzedniej nie kasować. Powiększenie: Real-ESRGAN x4plus (`pelz_upscale.py`), zmieszane z oryginałem (minimum z 70 % oryginału), żeby zostały drobne szrafy; poziomy, biel → przezroczystość. Wynik 3720 × 1944 = rozmiar v3, więc warstwa `MEAXbgXa5` (186 % / 93 %) i pinezka 26,88 % bez zmian. Fill we wszystkich 8 wariantach: `DMKJhpPHdaeHE1VTV4JJ4Luo41c.webp`. Poprzednia mapa zostaje: `content/mapy/location-pelz-v3-map-extended.webp`, we Framerze `YjqAlW2O6dxUIbwQZr52w0ijhk.webp`. Wcześniejszy test liniowy (`testy/pelz-liniowy-test.png`) nieużyty.
+
+### 2026-12-13 · ED Official `/projects`: nagłówek intro „Forms Shaped by Landscape and Nature” - ✅
+Decyzja Piotra: z nagłówka strony Projects (`kmO2Y0n7v`) usunięte słowo „Timeless” - było „Timeless Forms Shaped by Landscape and Nature”. Rozważane też „Objects Shaped…”, ostatecznie samo „Forms”. Tekst występował tylko w tym jednym miejscu (Tablet/Phone dziedziczą; w CMS i SEO go nie było).
+
+### 2026-12-13 · /prace Locations v3: Słoneczny Stwór - linia horyzontu z wymyślonymi budynkami - ✅
+Prośba Piotra: dopracować linię horyzontu na prawo od miasta („możesz wymyślać”). W `slon_photo_compose.py` (po łączeniu, przed upraszczaniem): cienka linia horyzontu od narysowanej (y ~442) do budynków ze zdjęcia (x 1690-2290, wygasa dalej), a na niej grupy po 2-6 niskich budynków w stylu miasta z rysunku - zaokrąglone górne rogi, ciemna prawa i górna krawędź, jasna lewa, delikatny pionowy szraf po stronie cienia, lekko „ręcznie” falujący kontur; co któryś wyższa wieża, w prawo niżej i rzadziej, między grupami płaski horyzont. Budynki są wymyślone (nie z danych).
+
+### 2026-12-13 · /prace Locations v3: Pełzacze - linia grzbietu jak na zdjęciu - ✅
+Piotr pokazał na zestawieniu (`content/mapy/zrodla/pelz-google-maps-grzbiet.webp`; dopasowanie: płótno = (1349; 387,6) + 1,64 × px, korelacja 0,95), że górna linia szczytów ma od rysunku płynnie opadać w grzbiet ze zdjęcia, a potem przejść w drugie wzgórze. Wcześniej grzbiet zdjęcia był podniesiony do płaskiego grzbietu starego przedłużenia (y ~708). Teraz (`pelz_photo_compose.py`) zdjęcie zostaje bez zmian (grzbiet zgodny z zestawieniem co do ~1 px), a stare płótno na prawo od x 2050 jest zgięte w dół krzywą Hermite’a od narysowanego grzbietu (x 2050) do grzbietu zdjęcia (x 2333); zgięcie słabnie do zera 350 px pod grzbietem, więc łąki i drzewa zostają na miejscu.
+
+### 2026-12-13 · /prace Locations v3: Pełzacze - poszerzone do prawej krawędzi zdjęcia (3720 px) - ✅
+Uwaga Piotra: dodane było dużo mniej w prawo, niż było na zdjęciu. Zdjęcie sięga na płótnie do x ~3720, a obraz był ucięty na 3258 i zanikał już od 2500. Teraz obraz ma 3720 × 1944, zanik w prawo od 3060 do 3700, widać też drugie wzgórze po prawej. Framer: warstwa `MEAXbgXa5` width 186 %, centerAnchorX 93 %, pinezka `hfpEGIZpC` X 26,88 %, wszystkie 8 wariantów; kadr i pinezka bez zmian (sprawdzone screenem). Pozostałe trzy mapy zostają 3258 px.
+
+### 2026-12-13 · /prace Locations v3: Słoneczny Stwór - wypełnione „dziury”; Kłos - prawa część z charakterem lewej - ✅
+Prośba Piotra (screeny): w Słonecznym dwie puste plamy, w Kłosie prawa część wyglądała jak inny rodzaj krajobrazu.
+- **Słoneczny** (`slon_photo_compose.py`, przed łączeniem): (1) dalszy las na prawo od miasta (x 1690-2400, y 448-640) dostał fakturę pasa tuż obok miasta (x 1310-1690), dwie przesunięte kopie bez lustrzanej osi, nałożone „ciemniejsze wygrywa”, lekko rozjaśnione; (2) pusta łąka (x ~1500-2300, y ~1180-1650): szraf „\\” co 4,4 px jak na łące po lewej (zmierzony) + 9 drzew skopiowanych z lewej łąki (odbicia, skala wg głębi, min. 150 px odstępu).
+- **Kłos** (`klos_photo.py`, `klos_photo_compose.py`): pola po prawej mają szraf „\\” co 3,4 px jak lewe pola (zmierzony; wcześniej białe z pionowymi kreskami), kępy mają teksturę żywopłotów z rysunku (dalsze rzędy z y 525-565, przedni pas z y 730-820, kafelkowanie z innym przesunięciem dla każdej kępy) zamiast płaskiego szarego wypełnienia; upraszczanie w prawo częściowo przez rozmycie zamiast „closing”, żeby szraf pól nie znikał, tylko łagodnie bladł.
+
+### 2026-12-13 · /prace Locations v3: Pełzacze poszerzone w prawo na podstawie zdjęcia z Google Maps - ✅
+Prośba Piotra: rozszerzyć obraz gór o zdjęcie dołożone obok rysunku (zestawienie w `content/mapy/zrodla/pelz-google-maps-zestawienie.webp`; dopasowanie: płótno = (807; 417) + 1,54 × px, korelacja 0,92). Styl Pełzaczy (`pelz_photo.py`): las = drobne białe komórki z szarym obrysem na szarym tle (ok. 6,5 px przy grzbiecie, większe z przodu), najciemniejszy las = ciemne plamy; łąki białe z pojedynczymi koronami (obrys + szary cień); grzbiet = cienka podwójna linia; podpis „Image © Airbus” usunięty (inpaint). Łączenie (`pelz_photo_compose.py`): grzbiet ze zdjęcia był ok. 30 px niżej niż narysowany, więc nowa część jest przy cięciu podniesiona (korekta zanika do x 2750); cięcie w x 2290-2450 z nieregularnym przenikaniem tekstur; ton lasu przy cięciu dopasowany do starego (zanika na 600 px); wewnętrzna linia grzbietu z rysunku przedłużona i wygaszona; niżej łąka z rysunku wchodzi w nowy las nieregularnymi językami z obrysem (zamiast pionowej krawędzi). Szerokość 3258 jak pozostałe (warstwa `MEAXbgXa5` width 162,9 %, centerAnchorX 81,45 %, pinezka `hfpEGIZpC` X 30,69 %, wszystkie 8 wariantów). Białe plamy w lewym górnym rogu grzbietu są w obrazie od wcześniej (bez zmian).
+
+### 2026-12-13 · /prace Locations v3: Herd - prawa część lżejsza, „niedorysowana” - ✅
+Prośba Piotra: w prawej (dalszej) części mniej detalu, mniej kresek, jaśniej - jak zasada, że dalszych planów nie opracowuje się tak dokładnie. `herd_sketchout.py` (po `herd_photo_compose.py`): od x 2000 do 2700 rosnąco (mocniej wyżej, czyli dalej) losowo wypadają całe kreski, cienkie linie są upraszczane, szare wypełnienia i całość rozjaśnione. Pierwsza próba (nieregularne „wymazane” plamy) wyglądała jak rozmyte chmury - odrzucona. Potem (prośba Piotra, screen środkowej górnej części x 1280-2490) druga, łagodna strefa: x 1250-2000, tylko górna (dalsza) część do y ~1250 - przerzedzone cienkie szrafy i drobne kreski, część kresek wypada; drogi i główne kształty zostają.
+
+### 2026-12-13 · /prace Locations v3: Kłos - łagodniejsze łączenie w dolnej części - ✅
+Prośba Piotra: widać jeszcze linię łączenia starego z nowym (dolny pas lasu). W `klos_photo_compose.py` poniżej y ~840 zamiast ostrego cięcia faktura starego rysunku zanika w nowy teren nieregularnymi plamami na ok. 200 px (kończy się przed x 2580, bo tam kończy się stare płótno). Górne pasy bez zmian.
+
+### 2026-12-13 · /prace Locations v3: Słoneczny Stwór poszerzony w prawo i w dół na podstawie zdjęcia z Google Maps - ✅
+Prośba Piotra: rozszerzyć mapę Słonecznego o kolorową część dołożoną obok i pod rysunkiem (zestawienie w `content/mapy/zrodla/slon-google-maps-zestawienie.webp`; dopasowanie: płótno = (812; 267,2) + 1,464 × px, czyste zdjęcie na prawo od x ~2200 i pod oryginałem). Ta sama metoda co w Herdzie i Kłosie, styl Słonecznego (`slon_photo.py`): rzeka = delikatne faliste poziome linie co 10 px (jak w oryginale), łąki = drobny szraf „\\” (3,5 px), drzewa = białe korony z cienkim obrysem (w dalszym planie jaśniejszym), ciemne plamy = szraf „/”, miasto na horyzoncie = same kontury. Łączenie (`slon_photo_compose.py`): z prawej cięcie w x 2215-2380, od dołu w y 1650-1760 (po lewej od x ~1420 dół bez zmian), oba falujące; niebo z oryginalnego pasa. Szerokość 3258 jak Herd i Kłos (warstwa `ODIugjGRo` width 162,9 %, centerAnchorX 81,45 %, pinezka `hDImHvpuL` X 30,69 %, wszystkie 8 wariantów). Upraszczanie w prawo od x 2100, zanik w prawo od 2500 do 3220. Dolny pas ze zdjęcia leży głównie w strefie zaniku, więc na stronie widać go słabo. Uwaga o licencji zdjęcia Google Maps jak przy Herdzie.
+
+### 2026-12-13 · /prace Locations v3: Kłos poszerzony w prawo na podstawie zdjęcia z Google Maps - ✅
+Prośba Piotra: kontynuacja mapy Kłos po prawej, na podstawie zdjęcia wklejonego obok rysunku (zestawienie w `content/mapy/zrodla/klos-google-maps-zestawienie.webp`; dopasowanie: płótno = (1007; 249,8) + 1,34 × px, czyste zdjęcie od x ~2213). Ta sama metoda co w Herdzie, styl Kłosa (`klos_photo.py`): kępy krzewów i drzew = obrysowane grupy małych koron z pionowym szrafem w cieniu (5,5 px), łąki jasne z delikatnymi pionowymi kreskami (4,75 px) i kropkami, pola przy horyzoncie w poziome linie (11 px); przyciski Google Maps usunięte (inpaint). Łączenie (`klos_photo_compose.py`): cięcie w x 2265-2420 (tam zdjęcie jest już czyste), falujące jak skraj lasu; kępy z rysunku dochodzące do cięcia dostają obrys jako zakończenie. Szerokość 3258 jak Herd (te same ustawienia warstwy i pinezki). Stopniowe upraszczanie w prawo od x 2050 do 3258, zanik w prawo od 2500 do 3220.
+
+### 2026-12-13 · /prace Locations v3: Herd poszerzony w prawo na podstawie zdjęcia z Google Maps - ✅
+Prośba Piotra: dodać więcej z prawej strony na podstawie zdjęcia (widok z Google Maps, zapisany w `content/mapy/zrodla/herd-google-maps-widok.webp`), tak żeby łączenie nie było widoczne. Rysunek Herd jest kalką tego samego widoku (zdjęcie dopasowane do płótna: (636,6; 257) + 1,3133 × px). Prawa część zdjęcia przerobiona filtrem na kreskę w stylu oryginału (`herd_photo2.py`: plamy z mean-shift, kontury, szrafy zmierzone z oryginału - pionowe co 5,3 px przy horyzoncie, „/” co 3,75 px w środku, „\\” co 5,6 px w pierwszym planie; zieleń biała, cienie szrafowane; rozmyte fragmenty lasu jako zachodzące korony). Łączenie (`herd_photo_compose.py`): ścieżka najmniejszej różnicy w x 1960-2230, w górnej części szerokie, nieregularne przejście; białe korony z rysunku zostają w całości, więc granica idzie po ich obrysach; odcinek drogi spod korony bez zmian. Obraz szerszy: 3258 × 1944 (wcześniej 2600), bo w starym wymiarze nowa część znikała w zanikaniu. Framer: warstwa width 162,9 %, centerAnchorX 81,45 %, pinezka X 30,69 %, wszystkie 8 wariantów; tablet i telefon (stara sekcja) bez zmian. Stopniowe rozjaśnianie w prawo i jaśniejszy górny róg przeniesione na nową szerokość. Uwaga: to praca na zdjęciu z Google Maps - przy publicznej stronie warto mieć pewność co do licencji.
+
+### 2026-12-12 · ED Official: tablica Fonty bez stylów tekstowych - ✅
+- Prośba Piotra: na design page Fonty nie używać żadnych stylów tekstowych. 70 tekstów tablicy `I5wfzkoxQ` odłączonych od presetów,
+  z tymi samymi wartościami wpisanymi ręcznie (próbki w rozmiarze Desktop; Footer CAPI Active z podkreśleniem jak w presecie).
+- Koszt: próbki nie aktualizują się już same po zmianie presetu - trzeba je poprawiać ręcznie.
+- Etykiety Heading 1 / 2 / 3 na tablicy (15 px, 500, czerwone) były już ustawione ręcznie przez Piotra - nie ruszane.
+
+### 2026-12-12 · ED Official: ABC Diatype Trial → Instrument Sans - ✅
+- Prośba Piotra. 5 presetów (Heading 2, Heading 3, Caption, Footer CAPI, Footer CAPI Active, z breakpointami) i 7 tekstów z fontem ustawionym
+  ręcznie (numery 01-04 w Practice na Home, „Reach out” w Footer Bar, etykieta w Intro Subtext, tytuł w work-image-reveal) mają Instrument Sans.
+- Wagi 300 → 400 (Instrument Sans zaczyna się od 400): Caption, Footer CAPI, etykieta Intro Subtext; 400 bez zmian. Rozmiary, interlinie, odstępy bez zmian.
+- Tak samo jak w ED robocze 2026-12-09. **ED Official nie używa już żadnego fontu Trial.** Tablica Fonty `I5wfzkoxQ` zaktualizowana.
+
+### 2026-12-12 · ED Official: ABC Arizona Mix Condensed → Instrument Serif - ✅
+- Prośba Piotra. Presety Body 1 `XPPeAIioJ` i Body 2 `Q3bQosXBo` (z breakpointami) mają Instrument Serif 400 zamiast ABC Arizona 300
+  (Instrument Serif ma tylko 400 i italic); rozmiary, interlinie i odstępy bez zmian. Innych tekstów z Arizoną nie było.
+- Tak samo jak w ED robocze 2026-12-09. Znika licencja Trial dla Arizony; zostaje ABC Diatype Trial.
+- Tablica Fonty `I5wfzkoxQ`: usunięta karta Arizony, opisy Body 1 / Body 2 i karta Instrument Serif zaktualizowane.
+
+### 2026-12-12 · ED Official: tablica typografii na design page „Fonty” - ✅
+- Prośba Piotra: mały design system fontów stosowanych w projekcie. Ramka `I5wfzkoxQ` na design page Fonty `hGGeRWpBi` (szczegóły w design-system.md).
+- Próbki używają samych presetów, więc tablica nie rozjedzie się z presetami; opisy (rozmiary, miejsca użycia) są tekstem - do odświeżenia po zmianach.
+
+### 2026-12-12 · ED Official: 2 presety bez nazwy zdjęte z listy Assets - ✅
+- Prośba Piotra: usunąć presety bez nazwy `DRIPPfta_` (92 px) i `Cw3wzWJqd` (56 px), nieużywane.
+- To osierocone breakpointy presetu `IEICTtYkw`, którego już nie ma. Framer nie pozwala usunąć breakpointu osobno (tylko przez preset główny),
+  więc usunięte zostały ich wpisy z panelu Assets; same węzły zostają w danych projektu, niewidoczne i nieużywane.
+
+### 2026-12-12 · ED Official: przeniesione fonty do folderu „fonty robocze” - ✅
+- Prośba Piotra: presety tekstu przeniesione z robocze idą tymczasowo do folderu **fonty robocze** (Assets → Text Styles, `cMbWcaX_C`, folder założył Piotr).
+- Przeniesiony tam **Works List Title** `B1A7GIm58`. Przy okazji 3 komponenty z robocze trafiły do nowego folderu Components → **Projects** `NXOT5LX6e`.
+
+### 2026-12-12 · ED Official: lista prac z robocze na stronie Projects - ✅
+- Prośba Piotra: sekcja „projects list” z ED robocze (Works, wersja Desktop Large) w miejsce stacka „next section” `JKqjfxS79` na `/projects`.
+- Wybór Piotra: **pełne przeniesienie** - kolekcja Works (27 prac, 53 zdjęcia z alt-tekstami, referencje Previous / Next), 3 komponenty
+  (work-image-reveal, bar-line (switch), work-row curtain), przełącznik Grid / List z kreską sterowaną scrollem, 4 kolumny z paralaksą, widok listy.
+- Fonty i kolory na systemie Official: Instrument Sans → ABC Diatype Trial; przełącznik Heading 2 `XuT79LtD0` (zamiast Heading 3 i
+  „tytuły stron małe” z robocze - na każdym breakpoincie ten sam), podpisy Caption `LGS6bhelZ`, tag kategorii Heading 3 `DjDtRUwix`
+  (prawie to samo co „Works List Tag”, więc bez duplikatu), nowy preset **Works List Title** `B1A7GIm58` (Instrument Serif 28 / 110%, Night, h3).
+- Bez linków do stron prac - w Official nie ma `/prace/:slug` (do zrobienia, backlog).
+- Phone: kolumny w siatce mają szerokość 100% zamiast 1fr (z 1fr zwężały się do kilku px) i nie mają paralaksy (jak w robocze).
+- Zmiany poszły od razu do głównej wersji (plan bez branchy); cofnięcie w historii wersji Framera. Strona nieopublikowana.
+
+### 2026-12-12 · ED Official: kreski równo z treścią (40 / 24 / 16) - ✅
+- Prośba Piotra („wyrównaj”): kreski nie wystają już poza treść.
+- navi-top `kXt1_NbzS`: `navi-line-wrap` `ErEdWOD9N` padding 24 → 0, rozpórki 1 px `bwOVhbEb2` / `YsaC8QhzR` po bokach kreski, gap podpięty
+  pod nową zmienną liczbową **Line inset** `dw49snJXC` (domyślnie 23 = 24 px). Instancje w szablonie: Desktop 39, Tablet / Tablet landscape 23,
+  Phone L / S 15. Zmienna paddingu się nie podpinała („Expected a variable resolving to number”), a rozpórki 0 px dają ostrzeżenie lintera - stąd 1 px.
+- Home: bar-line w pasku „Explore projects” `D23WtL5gY` L/R 24 → **40 / 24 / 16**, w pasku „My Journey” `oOnsCDydb` Desktop 16 → **40** (T/P w stacku z paddingiem).
+- Footer Bar `nF0tJCDj3`: bar-line `F52GXtHl6` 16 → **40** (Desktop), **24** (Tablet), 16 (Phone).
+
+### 2026-12-12 · ED Official: boczne paddingi 40 / 24 / 16 na wszystkich stronach, w nawigacji i stopce - ✅
+- Prośba Piotra, ma obowiązywać na każdej podstronie (zasada w `CLAUDE.md` projektu i `design-system.md`).
+- Ustalenie: oficjalny projekt to **ED Official** `1pgu05VffCG4txkvvbcD` (dawne „Heavy Professionals”), robocze rzeczy w **ED robocze** `gMKkn1ektXgFZXROgJCy`.
+- Szablon Navi-Footer `eXZyJj6ik`: navi-top `k71iw8WZV` Navi-main-padding Desktop 56 → **36** (treść 60 → 40), Tablet / Tablet landscape 24 → **20**
+  (28 → 24), Phone L / S 16 → **12** (20 → 16); footer-top `ekyIQWupZ` i footer-bottom [B] `sjVIpcWj4` Desktop 60 → **40** (T/P już 24 / 16).
+- Komponent Footer Bar `nF0tJCDj3`: text&icon `Xoz1LOJlD` warianty Desktop 60 → **40** (T/P już 24 / 16).
+- Home `augiA20Il`: Hero `m7co9cwAL` Tablet 40 → **24**; bottom elements `jmG4wNrd5` (absolute) L/R 60 → **40 / 24 / 16**; Content-wrappery
+  `C9Lm4Kt5r`, `L3ltpStgn` i About-wrapper `rcotfbjpO` Desktop 60 → **40**; Scroll runway `KWZ3Trn6Y` Desktop 32 → **40**, Tablet 32 → **24**.
+- Projects `Fpug2BJ7t`: Intro-section `S26bLNKJM` Desktop 60 → **40**, Tablet / Phone 60 → **0** (ramka main daje 24 / 16; wcześniej sumowało się do 84 / 76).
+- Bez zmian: wewnętrzne odstępy elementów (kreski wyrównane osobno, wpis wyżej). Plan bez branchy - zmiana od razu w głównej wersji, cofnięcie w historii wersji Framera.
+
+### 2026-12-12 · /prace Locations v3: mapy także jako PNG bez strat - ✅
+Prośba Piotra: mapy w najlepszej jakości, bez strat. W repo `content/mapy/png/` (4 pliki PNG z przezroczystością, opis w README tam). Skrypty puszczone jeszcze raz z zapisem PNG na każdym kroku; w Herdzie i Kłosie w dorysowanych prawych fragmentach wstawione piksele z zatwierdzonej wersji WebP, żeby wygląd był 1:1. Framer dalej używa WebP.
+
+### 2026-12-12 · /prace Locations v3: Herd - jaśniejszy prawy górny róg - ✅
+Prośba Piotra: w prawym górnym rogu za dużo detali i za ciemno. Dodatkowy krok `herd_corner.py` po `herd_road.py`: od x 1700 do 2300 (płynnie) i powyżej y ~820-1010 (wieś i pola nad linią białych koron) cienkie kreski znikają (domknięcie okrągłym elementem r 2 → 4, rozmycie), a ciemne plamy jaśnieją do 72 %. Korony i droga na dole bez zmian. Plik we Framerze `HiosuW3qcfkPGJKfTASpbgEDvM.webp`, wszystkie 8 wariantów.
+
+### 2026-12-12 · /prace Locations v3: Pełzacze - górny pas zbocza opada dalej - ✅
+- Piotr: górny pas zbocza za mało idzie w dół w stosunku do krawędzi zbocza pod nim (grzbiet za oryginałem prawie się wypłaszczał).
+- Zrobione: od x 1994 pas ściągnięty w dół tak, że grzbiet trzyma nachylenie oryginału (0,125); przesunięcie pełne na grzbiecie, do 0 przy
+  krawędzi zbocza pod spodem (ta bez zmian). Przy x 2350 grzbiet ok. 24 px niżej.
+
+### 2026-12-12 · /prace Locations v3: Kłos - pasy tła po prawej mniej powtarzalne - ✅
+- Piotr: fragment z rzędami drzew i pól po prawej (góra mapy) za bardzo powtarzalny - był złożony z jednego wycinka oryginału 300 px
+  (kępy wracały co ok. 130 px). Teraz paski o różnej szerokości z różnych miejsc oryginału, szwy zszyte; rzędy kęp przerzedzone w prawo.
+- Poprawka (Piotr: im dalej w prawo, tym trochę mniej drzew i detali): kępy w polach rzedną mocniej w prawo, a pasy tła i las od x ok. 1850
+  coraz prostsze i jaśniejsze (jak rozjaśnienie w Herdzie).
+
+### 2026-12-12 · /prace Locations v3: dorysowane pasy map zanikają wcześniej - ✅
+- Piotr: na stronie za dużo widać dorobionych fragmentów - niech zanikają w ustalonych kierunkach trochę wcześniej (albo propozycja).
+- Zrobione na 4 mapach (Herd, Słoneczny, Kłos, Pełzacze): zanik kosinusowy kończy się na 60 % szerokości dorysowanego pasa zamiast na krawędzi
+  (góra i dół ok. 194 px z 324, prawo 360 px z 600); oryginalny kadr bez zmian. Porównanie przed / po pokazane Piotrowi.
+- Alternatywa, gdyby to było za mało: zmniejszyć warstwy map we Framerze (dziś 130 % × 150 %) albo włączyć clip na ramce map frame `ygIO4y0ID`.
+
+### 2026-12-12 · /prace Locations v3: Herd - droga pojawia się znowu za drzewami - ✅
+- Piotr: droga po lewej, która chowa się za drzewami, ma po jakimś odcinku znów wyjść zza drzewa bardziej z prawej i biec dalej w prawo.
+- Zrobione: dorysowany odcinek tej samej drogi (szerokość, obrys, szraf pod spodem jak w oryginale), ok. 150 px na prawo od miejsca, gdzie znika;
+  wychodzi zza korony i chowa się za kolejną, przed koroną dalej od kamery. Próby z dorysowanymi małymi koronami na końcach odrzucone (wyglądały na doklejone).
+- Poprawka (Piotr: pojawia się za szybko i wygląda, jakby była w koronach drzew, a nie na ziemi): droga wraca dopiero ok. 700 px dalej (x ok. 2110-2290,
+  w dorysowanej części) i jest rysowana tylko w prześwitach między koronami - korony ją zasłaniają, nie leży na nich. Przesieki wycinane w koronach odrzucone
+  (nie łączyły się z obrysami koron).
+- Poprawka (Piotr: dalej wygląda, jakby szła na wysokości koron, i ma pojawiać się trochę wcześniej): poprzedni odcinek leżał w ukośnym pasie szrafu
+  (promień światła na koronach). Teraz droga wraca w prawdziwym prześwicie do ziemi, otoczonym obrysami koron z góry i z dołu, niżej w kadrze
+  (x ok. 1730-1880 zamiast 2110-2290), z cieniem pod koronami nad nią.
+- Poprawka (Piotr: to nie wygląda jak naturalna kontynuacja, droga jest za bardzo w dół): odcinek przeniesiony dokładnie na przedłużenie linii drogi
+  sprzed drzew (nachylenie 0,16), w prześwit na tej linii (x ok. 1690-1825); lewy koniec zamknięty łukiem krawędzi korony.
+- Poprawka (Piotr: odcinek ma zaczynać się tam, gdzie się kończył, a na początku drzewo przy krawędzi drogi - droga wychodzi spod korony,
+  widać dół pnia, żeby było jasne, że to poziom gruntu): droga od x ok. 1825 do 2060, wychodzi spod korony drzewa, którego pień stoi na bliższej
+  krawędzi drogi; dalej biegnie w przesiece przez korony i chowa się pod kolejną. Pas drogi przeniesiony z oryginału wzdłuż jej linii (ten sam styl).
+- Poprawka (Piotr: odcinek ok. 20 % dłuższy): widoczna droga ok. 1840-2090 zamiast 1840-2045 (za x 1900 powtórzone 48 px zwykłej drogi).
+- Prawa strona (Piotr: mniej białych drzew, więcej zabudowy z góry, bez powielania układu drogi): pas z prawej był kopią sąsiedniego
+  (powtarzał skrzyżowanie dróg). Teraz zabudowa z fragmentów oryginału bez dróg, sięga niżej (linia koron opada w prawo), korony dopiero pod nią.
+- Piotr: delikatnie i stopniowo rozjaśnić ciemniejsze elementy im bardziej w prawo, przez zmniejszenie detali rysunku (fragment zabudowy
+  po prawej). Zrobione: od x ok. 1850 coraz mniej cienkich kresek i jaśniejsze ciemne plamy, najmocniej przy prawej krawędzi.
+- Piotr narysował granicę białych drzew (czerwona linia) i prosił, żeby drzewa naturalnie się na niej kończyły. Zrobione: zabudowa do tej linii,
+  korony pod nią z nierównym obrysem (płaty wystają lekko nad linię), korony oryginału wystające ponad linię zastąpione zabudową;
+  okrągła dorysowana korona na styku usunięta (linia przez nią przechodziła).
+- Piotr: dopracować styk pod linią (rozmazany szraf, ciemna plama, urwane obrysy). Malowane proceduralnie korony wyglądały sztucznie
+  (odrzucone), więc wstawione prawdziwe korony z oryginału z sąsiedniego pasa, z miękkim przejściem.
+
+### 2026-12-12 · /prace Locations v3: Słoneczny Stwór - prawa strona bez lustra - ✅
+- Piotr: w drugim zdjęciu nie robić lustrzanego odbicia prawej części, tylko naturalną kontynuację (lustro dawało „motyla” z dalszego brzegu i lasu).
+- Zrobione: dalszy brzeg z lasem łagodnie opada dalej w prawo, bliski las idzie dalej po skosie w dół, rzeka między nimi się poszerza (perspektywa),
+  łąka z drzewami pod lasem; fragmenty z prawej części oryginału przesuwane wzdłuż nachylenia brzegów (`slon_ext.py`). Dół bez zmian.
+- Poprawka (Piotr: dół - powtórzone słupy i przesunięta droga z kopii dolnego pasa): dół jako przedłużenie w perspektywie - oryginał powiększony
+  względem punktu zbiegu drogi, więc droga i nasyp z drzewami idą dalej w tym samym kierunku, a bliżej kamery stoi kolejna para słupów (większa);
+  szraf i kontrast dopasowane do dołu oryginału (miękkie przejście).
+- Poprawka (Piotr: kształty niepotrzebnie powielone w prawie tej samej formie - para słupów z kępami drzew): z powiększenia zostały tylko droga
+  i nasyp z drzewami; las na lewo od nasypu i łąka na prawo od drogi poniżej łączenia dorysowane z fragmentów lasu / łąki bez słupów i bez drzew
+  (linia słupów kończy się na krawędzi oryginału).
+
+### 2026-12-11 · /prace Locations v3: Kłos - prawa strona bez powtórzonej rzeki - ✅
+- Piotr: w trzecim zdjęciu (Kłos) nie robić lustrzanego odbicia rzeki po prawej (była tam kopia sąsiedniego pasa: druga rzeka z mierzeją).
+- Zrobione: rzeka nie jest powtórzona; prawy brzeg ciągnie się dalej jako zalesiony ląd, linia brzegu od czubka przy krawędzi łagodnie w dół z zatokami,
+  poniżej woda z liniami przedłużonymi z oryginału; pasy tła i las na horyzoncie przedłużone kawałkami tego samego pasa (bez rzeki), styki zszyte LaMa.
+  Lewa i dolna część rozszerzenia bez zmian.
+- Poprawka (Piotr: rzeka nie powinna nagle rozlewać się w prawo, prawy brzeg ma iść dalej w stronę kamery): linia prawego brzegu od czubka
+  przy krawędzi biegnie w dół do dolnej krawędzi, lekko w prawo (perspektywa jak lewy brzeg); usunięta kopia czubka brzegu pływająca na wodzie.
+- Poprawka (Piotr: „niepotrzebnie tu się rozszerza” - przy czubku brzeg skręcał w prawo i robił zatokę): brzeg prowadzony prosto dalej linią
+  oryginalnego brzegu (od x ~1955, y ~1020), czubek przy krawędzi oryginału (ok. 40 × 270 px) zastąpiony dorysowanym lądem.
+- Poprawka (Piotr: „tu jest przesunięcie i niedopracowanie” - dół był kopią dolnego pasa z rozmytym szwem, przesunięte drogi i brzeg):
+  dół od nowa jako naturalne przedłużenie - łąka i las z fragmentów oryginału (quilting, bez powtórzonych zacienionych plam), lewy brzeg rzeki
+  dalej w stronę kamery ze skarpą i linią brzegu, linie wody przedłużone; droga na łące (w oryginale urwana na krawędzi) dorysowana dalej, skręca łagodnie w dół.
+- Poprawka (Piotr: „urwanie brzegu” na dole): pas lewego brzegu (skarpa, cienie drzew, krzewy, linia brzegu) przedłużony wzdłuż linii brzegu
+  fragmentami tego samego pasa z oryginału (w układzie względem brzegu, ok. 15 % większy w stronę kamery, styki min-cut), bez urwania na krawędzi oryginału.
+- Poprawka (Piotr: zachować przebieg brzegów, ale dodać lekkie nieregularności, część w stylu cypelka z prawego brzegu): oba brzegi w dorysowanej części
+  mają łagodne zatoczki i wybrzuszenia (kilka-kilkanaście px, rosnące w stronę kamery), do tego 3 małe cypelki (2 na prawym, 1 na lewym brzegu):
+  wąski język lądu z szrafem, ciemny krzak na czubku, szyja otwarta do lądu jak w oryginalnym cypelku.
+- Poprawka (Piotr: wypustki nie wyglądają dobrze, sama linia brzegu ma być bardziej nieregularna): cypelki usunięte; nieregularność linii brzegu
+  zwiększona (prawy brzeg do ok. 17 px z drobniejszymi falami, lewy do ok. 14 px, łagodniej, bo pas skarpy jest wzdłuż niej wyginany).
+
+### 2026-12-11 · /prace Locations v3: Pełzacze - rozszerzenie bez lustra, naturalne przedłużenie wzgórz i drzew - ✅
+- Piotr: z prawej nie lustro, tylko naturalne przedłużenie wzgórza; linie wzgórza 1. i 2. planu dalej w dół, na końcu odrobinę w górę.
+  Od dołu nie kopia dolnego pasa, tylko naturalne przedłużenie drzew i krzewów.
+- Zrobione: prawo = pasy tekstury wzgórz z prawego brzegu ryciny, wygięte pionowo pod nowe linie grzbietów (spadek, wypłaszczenie, lekkie wzniesienie),
+  łączone szwem najmniejszej różnicy (bez widocznych powtórek lustra); las 1. planu przechodzi w łąkę (LaMa). Dół = kępy drzew przecięte krawędzią
+  domknięte dorysowanymi koronami w stylu ryciny (obrys, przerywane granice koron, cień), reszta łąka z kilkoma krzakami. Pozostałe 3 ryciny bez zmian (czekają).
+- Poprawka (Piotr: „wygładź ciągłość tych dwóch krawędzi w prawym górnym rogu”): horyzont i linia wzgórza 1. planu na styku z oryginałem płynne -
+  linie śledzone wg rzeczywistego przebiegu, pasy źródłowe z gęstej części lasu (kol. 1830-1989), horyzont bez podgięcia z ostatnich ~35 px oryginału.
+- Poprawka (Piotr: dolna kępa „za symetryczna, niech drzewa mają nierówne skupisko”): kępa przebudowana asymetrycznie - długi płat w lewo-dół,
+  płytkie wcięcie w środku, krótszy prawy bok, korony różnej wielkości, kilka odłączonych drzewek; korony przenikają się z oryginałem nad krawędzią.
+
+### 2026-12-11 · /prace Locations v3: ryciny mapy rozszerzone w górę, w dół i w prawo, z zanikaniem - ✅
+- Piotr: ryciny w ramce o dawnym rozmiarze bez clip content; obrazki absolute, w tym samym miejscu, dorysowane w górę / dół / prawo i zanikające do tła.
+  Clip content na ramce = dawny wygląd. Wybory Piotra: dorysowanie AI, 25 % w górę i w dół, 30 % w prawo, zanikanie przezroczystością, lewa krawędź prosta, wszystkie 4 ryciny.
+- AI: generator obrazów w Figmie robi tylko obrazy z tekstu (nie rozszerza istniejących), więc użyty lokalnie model **LaMa** (inpainting). Sam LaMa na szerokich
+  pasach dawał szarą smugę - dlatego kopie / lustra pasów ryciny + LaMa tylko do zszycia styków. Brzegi oryginałów: ostatnie 1 px (Słoneczny) / 7 px (Pełzacze)
+  zastąpione lustrem (ok. 1-3 px na ekranie), bo dawały jasną / ciemną kreskę na styku. Widoczne kompromisy: powtórzone motywy (droga w Herdzie, mierzeja w Kłosie),
+  lustrzane „V” przy styku w Słonecznym i Pełzaczach - przy zanikaniu słabo widoczne.
+- Warianty komponentu: wyłączony clip i białe tło (inaczej prostokąt za zanikającymi brzegami). Pinezki przeliczone na nowy rozmiar warstw.
+
+### 2026-12-11 · /prace Locations v3: kafelki bez cienia, ramka jak kreska listy prac - ✅
+- Piotr: kafelki bez cienia, stroke jak linia na liście projektów (widok List). Ramka 1 px tokenem **Line** `Lgw6mIbcg` (ten sam co top-line wiersza listy), cień usunięty. Desktop i DL.
+
+### 2026-12-11 · /prace Locations v3: przycisk „See the work” w stacku top, top = space-between, overline 41 px - ✅
+- Piotr: w każdym kafelku przycisk do stacka top, top na Space Between, overline 41 px wysokości. Top dostał wysokość 1fr (wypełnia kafelek),
+  żeby space-between rozkładał overline / heading / przycisk; gap 66 przestaje działać (Framer nie stosuje gapu przy space-between).
+- Skutek na Desktopie (280 px): tytuł i miejsce o ~16 px wyżej; głowa Słonecznego Stwora nachodzi na „ó” w „Stwór”.
+
+### 2026-12-11 · /prace Locations v3: kafelki na Desktopie 280 px wysokości (DL bez zmian 349) - ✅
+- Piotr: wysokość kafelków na Desktopie 280 px, na Desktop Large bez zmian. DL dostał jawne nadpisanie 349 (żeby nie dziedziczył zmiany), slot kafelka 04: 140 / 174,5.
+- Znaczniki Desktopu przeliczone (P = 280 + 517 = 797): spadanie 359 + 797·i, znikanie / rycina 680 + 797·i. DL bez zmian.
+- Na 280 px grafiki dochodzą do tekstu: głowa Słonecznego Stwora do „Stwór”, ryjek Herda blisko „France”, wzgórza Pełzaczy do przycisku.
+
+### 2026-12-11 · /prace Locations v3: kafelki = 76 % szerokości kolumny - ✅
+- Piotr: 76 % (po próbie 70 %). 410 px na 1200, 502 na 1440, 562 od 1600. Herd i Słoneczny Stwór mieszczą się bez kolizji;
+  w Pełzaczach na 1200 px dolna linia wzgórz dochodzi do prawej krawędzi przycisku „See the work”.
+
+### 2026-12-11 · /prace Locations v3: kafelki = 70 % szerokości kolumny - ✅ (zastąpione: 76 %)
+- Piotr: kafelki na 70 % kolumny (wcześniej 80 %). 378 px na 1200, 462 na 1440, 518 od 1600. Grafiki bez zmian.
+- Na Desktopie (378 px) grafiki Herd i Pełzacze dochodzą do tekstu / przycisku - do decyzji, czy je zmniejszyć.
+
+### 2026-12-11 · /prace Locations v3: pinezka przy znikaniu unosi się o połowę mniej - ✅
+- Piotr: przy znikaniu pinezka ma się przesuwać trochę mniej w górę. Cel znikania = 48,5 % (3 pkt % nad miejscem 51,5 %, wcześniej 45,5 % = 6 pkt).
+- Spadanie bez zmian: start z 45,5 % w wariancie „no pin” danej pracy. Przy scrollu w górę (powrót) pinezka spada z 48,5 % - krótszy ruch.
+
+### 2026-12-11 · /prace Locations v3: pinezka spada na 40 % wysokości mapy - ✅
+- Piotr: pinezka spada, gdy góra kafelka dojdzie do 40 % wysokości obrazka (od dołu; wcześniej 25 %). Znikanie i zmiana ryciny bez zmian (dół kafelka na połowie mapy).
+- Pinezka widoczna 390 px scrolla (DL 398); rycina bez pinezki przed nią 476 px (DL 546).
+
+### 2026-12-11 · /prace Locations v3: rycina zmienia się razem ze zniknięciem pinezki - ✅
+- Piotr: obrazek ma zmieniać się w momencie zniknięcia pinezki (dół kafelka na połowie wysokości mapy). Stany „pin off” usunięte, znaczniki 11 → 8.
+- Rycina kolejnej pracy stoi bez pinezki ~416 px scrolla (DL 472), potem spada jej pinezka (góra kafelka na 25 % od dołu).
+
+### 2026-12-11 · /prace Locations v3: pinezka znika, gdy dół kafelka dojdzie do połowy wysokości mapy - ✅
+- Piotr: znikanie na połowie mapy zamiast 75 %. Spadanie bez zmian (góra kafelka na 25 % od dołu), rycina bez zmian (dół kafelka przy górze mapy).
+- Pinezka widoczna 450 px scrolla (DL 472), potem ~200 px (DL ~250) rycina bez pinezki przed zmianą.
+
+### 2026-12-11 · /prace Locations v3: pinezka spada na 25 %, znika na 75 % wysokości mapy - ✅ (znikanie zastąpione: połowa mapy)
+- Piotr: pinezka spada, gdy góra kafelka dojdzie do 25 % wysokości obrazka, znika, gdy dół kafelka dojdzie do 75 %. Przyjęte: procenty od dołu mapy
+  (kafelek jedzie z dołu do góry; przy liczeniu od góry pinezka byłaby widoczna tylko ~150 px scrolla).
+- Rycina zmienia się jak dotąd: dół kafelka przy górze mapy. Między zniknięciem pinezki a zmianą ryciny ~100 px (stan „pin off”, 3 nowe znaczniki).
+
+### 2026-12-11 · /prace Locations v3: pinezka spada, gdy góra kafelka dojdzie do połowy wysokości mapy - ✅ (zastąpione: 25 / 75 %)
+- Piotr: „może niech pinezka spadnie, gdy kafelek górną krawędzią dojedzie do środka wysokości obrazka”. Znikanie i zmiana ryciny bez zmian (dół kafelka przy górze mapy).
+- Znaczniki: spadanie Desktop 400 + 866·i, DL 400 + 944·i; rycina kolejnej pracy ~300 px scrolla przed jej pinezką.
+
+### 2026-12-11 · /prace Locations v3: pinezka spada, gdy góra kafelka dojdzie do dołu mapy - ✅ (zastąpione: połowa mapy)
+- Piotr: pinezka spada, gdy kafelek górną krawędzią dojedzie do dolnej krawędzi mapy (wcześniej: gdy był na środku), znika, gdy dolną krawędzią dojedzie do górnej (bez zmian).
+- Rycina kolejnej pracy pojawia się ~100 px scrolla przed spadnięciem jej pinezki. Znaczniki przeliczone (Desktop: spadanie 197 + 866·i, DL 154 + 944·i).
+
+### 2026-12-11 · /prace Locations v3: rycina zmienia się, gdy dół kafelka dojdzie do góry mapy - ✅
+- Piotr: obrazek mapy ma zmieniać się na następny, gdy kafelek dolną krawędzią dojedzie do górnej krawędzi mapy (wcześniej: gdy kolejny kafelek wjechał 60 px na mapę).
+- W tym samym momencie znika pinezka poprzedniej pracy (stan „pin off” z tą samą ryciną usunięty). Znaczniki: 11 → 8. Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · /prace Locations v3: pinezka spada, gdy kafelek jest na środku mapy, znika, gdy kafelek opuszcza mapę - ✅
+- Piotr: pinezka ma spadać, gdy kafelek jest wyśrodkowany z mapą; dla kafelków 1-3 ma znikać, gdy dolna krawędź kafelka dojdzie do górnej krawędzi mapy.
+- Rozwiązanie: 4 nowe warianty komponentu „bez pinezki” + 11 znaczników scrolla (rycina bez pinezki → pinezka → bez pinezki → następna rycina).
+  Rycina zmienia się jak dotąd (kafelek ok. 60 px na mapie). Opóźnienie spadania 0,35 s usunięte - stany „bez pinezki” same rozdzielają starą i nową pinezkę.
+  Znaczniki liczone dla ekranu ~800 px (jak wcześniej). Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · /prace Locations v3: ostatni kafelek (Pełzacze) zatrzymuje się środkiem na środku mapy - ✅
+- Piotr: na koniec scrolla Pełzacze mają się wyrównać środkiem ze środkiem mapy. Wcześniej padding 220 pod kolumną dawał to tylko przy oknie ~790 px wysokości.
+- Teraz: kafelek 04 w slocie o połowie jego wysokości (174,5 px, overflow visible), padding kolumny 0, pod tiles row spacer 50vh →
+  w chwili puszczenia sticky środek kafelka = 50vh = środek mapy, przy każdej wysokości okna. Ujemny gap nie działa (API go odrzuca).
+  Znaczniki mapy bez zmian. Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · /prace Locations v3: mapa = 56 % szerokości stage content (po próbach 60 % i 50 %) - ✅
+- Piotr: „może 56 %”. Mapa 627 × 406 (1200), 762 × 493 (1440), 851 × 551 (1520); wchodzi trochę w kolumnę kafelków (jak przy 60 %).
+  Znaczniki: Desktop 1123 / 1989 / 2855, DL 1157 / 2101 / 3045. Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · /prace Locations v3: mapa = 50 % szerokości stage content (próba po 60 %) - ✅ (zastąpione przez 56 %)
+- Piotr: „spróbujmy 50 %”. Instancja `lO2Mg03qu` width 60 % → **50 %**. Mapa 560 × 363 (1200), 680 × 441 (1440), 760 × 492 (1520);
+  prawa krawędź 20 px za połową stacka, 20 px przed kolumną kafelków. Znaczniki: Desktop 1145 / 2011 / 2877, DL 1184 / 2128 / 3072.
+  Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · /prace Locations v3: mapa = stałe 60 % szerokości stage content - ✅ (zastąpione przez 50 %)
+- Prośba Piotra. Wcześniej szerokość mapy = połowa stacka − 20 + 139 px (61 % przy 1200, 59 % przy 1440, 58 % przy 1520).
+- Instancja `lO2Mg03qu` przeniesiona z map cell do `RWqZaJV62` (absolute, left 0, width 60 %, środek w pionie, Scroll Variant zachowany);
+  map cell `STXQrL5vU` został pustą rozpórką kolumny. Mapa: 672 × 436 (1200), 816 × 530 (1440), 912 × 591 (1520 - wystaje ok. 37 px ponad
+  i pod komórkę 517, bez znaczenia w 100vh scenie). Znaczniki przeliczone: Desktop 1108 / 1974 / 2840, DL 1139 / 2083 / 3027.
+  Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · /prace Locations v3: kafelki = 80 % szerokości kolumny - ✅
+- Prośba Piotra („spróbujmy”). Kafelki width 100 % + maxWidth 560 → **width 80 %, bez maxWidth** (Desktop ok. 432 px, DL ok. 528, przy 1520 ok. 592).
+  Naprzemienność (01/03 lewo, 02/04 prawo) widoczna teraz na wszystkich szerokościach. Grafiki (−20 %) nie nachodzą na tekst, ale przy 432 px
+  dzik i lew stoją blisko tekstu (ok. 20-30 px). Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · /prace Locations v3: maks. szerokość treści 1520 px jak sekcja powyżej - ✅
+- Prośba Piotra. Sekcja wyżej (works-main) = padding 40 + Content maxWidth 1520. W Locations: heading row i tiles row maxWidth **1600**
+  (padding 40 → treść 1520), w sticky scenie nowa ramka `RWqZaJV62` „stage content (max 1520)” z map cell i right cell (scena: rozkład center),
+  żeby topografia w tle dalej szła na całą szerokość. Poniżej 1600 px bez zmian; limit działa dopiero na szerszych ekranach (nie da się tego
+  obejrzeć na canvasie - DL ma 1440). Znaczniki mapy bez zmian (przy > 1600 px mapa już nie rośnie). Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · /prace Locations v3: padding boczny 40 / 24 / 16 - ✅
+- Prośba Piotra. Ramki heading row `quYyWD1cl`, stage `ndtLQtVpn`, tiles row `B0xDV6tH5`: Desktop i DL 60 → **40**, Tablet **24**, Phone **16**
+  (sekcja na T/P jest ukryta, wartości gotowe na później; stara sekcja Locations v2 dla T/P już nie istnieje na /prace).
+- Kolumny szersze o 20 px → mapa trochę większa (Desktop 440, DL 518 px wys.), więc znaczniki zmiany mapy przeliczone (dalej ok. 60 px od dołu mapy):
+  Desktop 1106 / 1972 / 2838, DL 1145 / 2089 / 3033. Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · Mapa Słonecznego Stwora: usunięta biała kreska na horyzoncie - ✅
+- Zgłoszenie Piotra (screenshot). Pod linią zabudowy Warszawy biegł jasny pas ok. 2-5 px (wiersze ok. 117-127 pliku, x ok. 200-1650).
+- Poprawka w pliku: pas wypełniony teksturą ziemi z wierszy tuż pod nim (tylko tam, gdzie był wyraźnie jaśniejszy od ziemi), reszta bez zmian.
+  Nowy plik `content/mapy/location-sloneczny-v3-map-mono.jpg` podmieniony we wszystkich 9 warstwach (stara mapa `z992V9brE` + warianty,
+  nowa `ODIugjGRo` + warianty); kadr i alt-teksty bez zmian. Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · Pasek nawigacji w szablonie: logo i hamburger równo z krawędziami kreski - ✅
+- Prośba Piotra. Szablon Navi-Footer, instancja `ivAe2vpXt`: Navi-main-padding Desktop 56 → **20** (treść 60 → 24 px od krawędzi),
+  Phone 16 → **12** (20 → 16 px). Tablet już był równo (24). Kreska bez zmian (Line inset 24 / 16).
+- Tego samego dnia także **Home** `OIeRrf3DF` (Desktop 56 → 20, Phone 16 → 12). Zastępuje zasadę z 2026-11-30 (pasek równo z paskami sekcji, 60 px):
+  pasek nawigacji wszędzie równo z własną kreską (24 / 16 px). Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · /prace Locations v3: mapa zmienia się, gdy kafelek wjedzie ok. 60 px na mapę - ✅
+- Prośba Piotra. Znaczniki scrolla przeliczone wzorem vh/2 − H/2 + 60 + (349 + gap)·k (vh ~800, H = nowa wysokość mapy 428 / 505 po zmniejszeniu mapy).
+  Desktop: slon 1112, klos 1978, pelz 2844 (herd −800 … 1112); DL: 1152, 2096, 3040. Wcześniej znaczniki liczone dla starej mapy 517 / 595,
+  więc po zmniejszeniu mapy zmiana szła ok. 45 px przed jej dolną krawędzią. Dokładne przy ekranie ~800 px wysokości, tylko do oceny w Preview.
+
+### 2026-12-11 · /prace Locations v3: zanikanie topografii w samym SVG, warstwa fade usunięta - ✅
+- Prośba Piotra: usunąć `background: fade towards bottom` `UWbE5SxDM`, efekt dać samej topografii `kmq2B3Yes`.
+- Framer nie ma maski gradientowej dla warstwy, więc zanikanie wpisane w plik: kreska warstwic = linearGradient biel 1 → 0 na górnych 60 % pliku
+  (`topography-fade-v2.svg`). Pierwsza wersja z `<mask>` działała tak samo, ale prostszy gradient kreski wystarcza.
+- Desktop 1200: jasność linii 1:1 ze starym efektem (pomiar na screenshotach). DL 1440: linie gasną trochę szybciej, bo stary gradient liczył się od
+  wysokości ekranu (100vh), nowy od wysokości obrazka. Uwaga: stary fade był nieprzezroczysty od 60 % w dół i zakrywał wszystko pod nim w scenie.
+  Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · /prace Locations v3: nagłówek „Discover the art on site” zamiast paska IN SITU - ✅
+- Prośba Piotra. Pasek `Fx0smUF13` (w sticky scenie) najpierw ukryty, potem usunięty z canvasu (stan sprawdzony 2026-12-11). Nowy nagłówek `N6WCSDMZQ` (h2, Intro Quote 34 px) w ramce `quYyWD1cl`
+  nad scroll body: przy lewej krawędzi kolumny strony (padding 60), przewija się razem ze stroną (nie sticky).
+  Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · /prace Locations v3: wolniejsze spadanie pinezek, stara znika przed nową - ✅
+- Zgłoszenie Piotra: animacja za szybka, stara pinezka nie zdąży zniknąć, zanim pojawi się nowa. Pinezki miały wspólne przejście wariantu (0,6 s).
+- Decyzja: przejścia per warstwa w każdym wariancie komponentu `nOWlx9rUb`. Odchodząca pinezka: 0,3 s, ease-in, bez opóźnienia.
+  Przychodząca: start po 0,35 s (stara już zniknęła), spadanie 0,8 s z wyhamowaniem (ease-out). Mapa dalej przenika się 0,6 s.
+  Ocena tylko w Preview (canvas nie animuje). Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · /prace Locations v3: pinezki lądują w tym samym miejscu - ✅
+- Prośba Piotra. Wszystkie 4 pinezki komponentu `nOWlx9rUb` mają pozycję docelową **50 / 51,5 %** (jak Herd), nieaktywne 50 / 45,5 %, opacity 0.
+  Zastępuje rozrzut ±1 % z 2026-12-09. Animacja bez zmian: stara pinezka unosi się i gaśnie, nowa spada w to samo miejsce. Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · /prace Locations v3: grafiki w kafelkach mniejsze o 20 % (najpierw 30 %) - ✅
+- Prośba Piotra. Wszystkie 4 grafiki prac przeskalowane × 0,7 (proporcje zachowane, zaczepione w prawym dolnym rogu jak wcześniej):
+  Herd 289 × 210 → 202 × 147, Słoneczny Stwór 130 × 210 → 91 × 147, Kłos 97 × 242 → 68 × 169, Pełzacze 278 × 182 → 195 × 127.
+  Kafelki zostają maks. 560 px. Zmiana od razu w głównej wersji Framera.
+- Po obejrzeniu Piotr wybrał **20 %** (× 0,8): Herd 231 × 168, Słoneczny Stwór 104 × 168, Kłos 78 × 194, Pełzacze 222 × 146.
+
+### 2026-12-11 · /prace Locations v3: kafelki maks. 440 px - ❌ cofnięte
+- Prośba Piotra, żeby naprzemienność kafelków była widać też na 1200 px. maxWidth 560 → **440** (Desktop przesunięcie ok. 80 px, DL ok. 200 px).
+- Grafiki prac zachodziły na tekst przy 440 px → proporcjonalnie pomniejszone: Herd 289 × 210 → 217 × 158, Słoneczny Stwór 130 × 210 → 110 × 178
+  (odsunięty w prawo), Pełzacze 278 × 182 → 236 × 155; Kłos bez zmian. Zmiana od razu w głównej wersji Framera.
+- **Cofnięte tego samego dnia** na prośbę Piotra: maxWidth znów 560, grafiki w pierwotnych wymiarach. Naprzemienność kafelków zostaje.
+
+### 2026-12-11 · /prace Locations v3: kafelki naprzemiennie lewo / prawo - ✅
+- Prośba Piotra. Kolumna `hWdJcIKQC` zamieniona ze stacka na grid 1-kolumnowy (wiersze fit, gap 517 / DL 595 bez zmian), bo stack
+  nie pozwala wyrównać pojedynczego dziecka. Kafelki width 100 % + maxWidth 560; 01 i 03 do lewej, 02 i 04 do prawej (`gridItemHorizontalAlignment`).
+- Na Desktop 1200 kolumna ma 520 px = szerokość kafelka, więc przesunięcia nie widać; na DL 1440 przesunięcie ok. 80 px.
+  Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · /prace Locations v3: mapa przy lewej krawędzi kolumny, trochę mniejsza - ✅
+- Prośba Piotra. Instancja mapy `lO2Mg03qu`: left −139 → **0** (right −139 bez zmian, proporcje 1.54 zachowane).
+  Mapa zaczyna się na x 60 (jak „IN SITU”), Desktop 798 × 517 → ok. 659 × 428 (−17 %), DL ok. 779 × 505.
+  Gap kolumny kafelków (517 / 595 = dawna wysokość mapy) bez zmian. Zmiana od razu w głównej wersji Framera.
+
+### 2026-12-11 · /prace Locations v3: kafelki i mapa bez zaokrągleń - ✅
+- Prośba Piotra. Radius 16 → 0 na kafelkach `OFWM_G5PP`, `Ok0CGBP_X`, `k6o6N8HPx`, `ULOW6nQPs` i na wariantach mapy
+  `nOWlx9rUb` (`Fm7Vb_6Df`, `Aw0L7tnbE`, `TAjUnv7z2`, `HiDpOiqJt`). Zgodne z zasadą marki „brak zaokrągleń”. Cień kafelków bez zmian.
+  Zmiana od razu w głównej wersji Framera (plan bez branchy).
+
+### 2026-12-11 · /prace Locations v3: kafelki maks. 560 px, przy lewej krawędzi kolumny - ✅
+- Prośba Piotra: kafelek nie powinien rosnąć bez końca z szerokością ekranu. Kafelki `OFWM_G5PP`, `Ok0CGBP_X`, `k6o6N8HPx`, `ULOW6nQPs`:
+  width 1fr + **maxWidth 560 px**; kolumna `hWdJcIKQC` już miała wyrównanie do lewej. Desktop 1200: 520 px (bez zmian), DL 1440: 560 zamiast ok. 640.
+- Odstęp między mapą a kafelkami na razie zostaje (Piotr). Zmiana od razu w głównej wersji Framera (plan bez branchy).
+
+### 2026-12-11 · Figma: widoki Locations 01-04 z bocznym marginesem 40 px - ✅
+- Prośba Piotra. Ramka `773:1048` (strona „Locations - works”), widoki `773:599`, `773:712`, `773:824`, `773:930`: margines boczny 60 → 40 px
+  (zgodnie z marginesem sekcji na Desktop od 2026-12-10). Pasek IN SITU 40-1160 (szer. 1120), lewa kolumna z mapą od x 40, kafelek
+  dosunięty do prawej krawędzi (640-1160). Szerokości mapy i kafelka bez zmian (520), więc odstęp między nimi urósł z 40 do 80 px.
+
+### 2026-12-11 · Hero strony głównej przeniesiony do Figmy (Desktop 1200) - ✅
+- Prośba Piotra. Figma „E.D. Web”, strona „Aktualna strona” (`405:2`), ramka **Hero - Desktop 1200 (z Framera, 2026-12-11)** `777:2`
+  (1200 × 800, x 7450 / y −4912, na prawo od ramki „stare”). Stan jak we Framerze 2026-12-11, pozycje z `getRect` (canvas 800 px wysokości).
+- Edytowalne warstwy: tło Night `#1B1B1B`; „Land-Art” (Instrument Serif 132 / 80%) i „& Sculpture” (132 / 110%); przycisk „See the works”
+  (auto layout, padding 0 22, gap 12, radius 14, Instrument Sans 14 / 145%, odręczna ramka = ten sam SVG co we Framerze, strzałka →);
+  zdjęcie Słonecznego Stwora (oryginalny wycięty PNG z Framera, 356 × 740); dół: strzałka w kółku + Facebook / Instagram (biel 50%,
+  ikony skopiowane ze starego przechwycenia `407:16`); nawigacja: logo (oryginalny SVG, ×1,73), hamburger z dwóch kresek, odręczna linia
+  (oryginalny SVG, 15%).
+- Strzałka „→” w przycisku narysowana jako prosty wektor (ikona Framera `arrow-right-condensed` nie daje się wyeksportować).
+
+### 2026-12-11 · Hero CTA „See the works”: odręczna ramka zamiast pigułki - ✅
+- Prośba Piotra (szkic: zaokrąglony kwadrat rysowany ręką). Border 1 px biel 50% i radius 999 usunięte; w przycisku `QTyYgpL81`
+  absolutna warstwa SVG `UgJGszPY1` „hero-cta-sketch-frame” (inset 0): falista ścieżka zaokrąglonego prostokąta, biel 55%, kreska 1,4 px,
+  `preserveAspectRatio="none"` + `non-scaling-stroke`, więc rozciąga się do szerokości przycisku na każdym breakpoincie (161 / 162 / 155 × 44).
+- Radius przycisku 14 px - tło hovera (biel 8%) pokrywa się z kształtem ramki. Wyjątek od zasady „brak zaokrągleń” na prośbę Piotra.
+- Zmiana poszła od razu do głównej wersji (plan bez branchy); cofnięcie w historii wersji Framera.
+
+### 2026-12-10 · /prace: alternatywna sekcja Locations z kafelkami (tylko desktop) - 🟡
+- Prośba Piotra: zbudować we Framerze wersję z makiet Figma `758:594` pod obecną sekcją, starą tymczasowo ukryć; na razie tylko desktop;
+  kafelki wjeżdżają od dołu i znikają za górną krawędzią, mapa po lewej zmienia się na tę od widocznego kafelka; tylko natywne funkcje Framera.
+- Zrobione: sticky scena 100vh (tło-topografia, pasek IN SITU, mapa) + kolumna kafelków w normalnym przepływie nad sceną; mapa = nowy komponent
+  z 4 wariantami przełączany Scroll Variantem po znacznikach. Stara sekcja ukryta na Desktop/DL, widoczna na Tablet/Phone.
+- Przyjęte bez makiety (do oceny w Preview): odstęp między kafelkami 240 px; scena puszcza, gdy ostatni kafelek jest na środku (potem całość
+  odjeżdża w górę); mapa zmienia się w połowie drogi między kafelkami (liczone dla ekranu ~800 px).
+- Odstępstwo od reguł marki (bez zaokrągleń i cieni): kafelki, mapa i przycisk mają zaokrąglenia i cień, bo tak jest w makiecie Piotra.
+- Brak w nowej wersji (bo brak w makiecie): nagłówek „Discover the art on site”, pasek postępu, opisy prac.
+- Dodane pinezki na mapach (prośba Piotra): te same pozycje i animacja co w starej sekcji (spadają z góry z przenikaniem),
+  wielkość 25 × 34 bez zmian, choć mapa jest większa (798 zamiast 600 px).
+- Odstęp między kafelkami = wysokość mapy (Desktop 517, DL 595; było 240) - prośba Piotra: kolejny kafelek dotyka dołu mapy w chwili,
+  gdy poprzedni dotyka jej góry. Mapa zmienia się dokładnie w tej chwili (znaczniki przeliczone, ekran ~800 px). Dokładne przy 1200 / 1440 px.
+
+### 2026-12-10 · Pełzacze: rycina mapy przerysowana wektorowo (ostra, SVG) - ✅
+- Prośba Piotra: „obraz mapy - Pełzacze (Zawoja)” był nieostry (miękki w 1:1, plik 408 KB przy ~1 MB innych map). Przerysować tak,
+  by wyglądał tak samo, był ostry i dało się go wyeksportować do SVG; wstawić we Framerze i Figmie tak jak pozostałe mapy.
+- Zrobione wektoryzacją wersji Piotra (`location-pelzacze-v2-map-mono-no-fade.jpg`, nienadpisana): `tools/map-vectorize.py`
+  (2× + wyostrzenie, 10 poziomów szarości, vtracer). Wynik: `content/mapy/location-pelzacze-v3-map-vector.svg` (13,7 MB, ~50 tys.
+  ścieżek, viewBox 4000 × 2592, wyświetlany 2000 × 1296) i raster z SVG `location-pelzacze-v3-map-vector@2x.jpg` (4000 × 2592, 1,3 MB).
+- Framer: wypełnienie warstwy `rmK4CRaPb` (komponent locations-map, wszystkie warianty) = raster @2x; pinezka `W2rgbbXDI` bez zmian.
+  Figma: wypełnienie (FILL) prostokątów `760:149` i `762:585`. Wszędzie raster, jak przy pozostałych mapach; SVG to plik źródłowy do eksportu.
+- Kompromis: tony ryciny są teraz schodkowe (10 poziomów zamiast płynnych przejść) - w skali strony niewidoczne.
+
+### 2026-12-10 · Figma: kafelki Locations 01-04 w stylu kafelka-wzoru - ✅
+- Prośba Piotra: kafelki w widokach 01-04 (strona „Locations - works” `695:2`, ramki `762:135`, `762:260`, `762:384`, `762:502`)
+  jak kafelek-wzór `758:546` (ramka `758:461`), z poprawnym auto layoutem, bez zmiany odległości.
+- Układ kafelka: pionowy auto layout, padding 28, Space between → **top** (gap 66: overline + **heading** gap 16: tytuł Instrument Serif 46
+  i miejsce Instrument Sans 18 z podkreśleniem) i przycisk na dole; grafika pracy absolute, wys. 210 px, 28 px od prawej, góra 121, krycie 0,2.
+  Pozycje zgodne ze wzorem co do piksela (tytuł 111, miejsce 180, przycisk 282).
+- Nadlinia po prawej = materiał z CMS Works: alder branches (jak we wzorze), reed, willow (tymczasowy w CMS), sticks from sawmill.
+- Opisy prac usunięte z kafelków (wzór nie ma opisu; prośba Piotra). Kafelek-wzór zostawiony bez zmian.
+
+### 2026-12-10 · Phone: boczny padding 16 px na całej stronie - ✅
+- Prośba Piotra: na mobile wszędzie boczny padding 16 px (wcześniej 20 / 60, a Home już 16).
+- Zmienione na Phone: /prace works-main `W2sobAmNN` (20 → 16) i locations `uUDtekXyR` (60 → 16; góra/dół 100/120 bez zmian);
+  strona pracy main `JnW2jOBtL` (20 → 16); szablon Navi-Footer footer-top `M_fSPXRNs` i footer-bottom B `ekLgvhKcb` (20 → 16),
+  ukryty footer-bottom A (60 → 16); Footer Bar warianty Phone (60 → 16); navi-top na Phone (Home i szablon) naviMainPadding 12 → **12 16**,
+  żeby logo stało w linii z treścią.
+- Bez zmian: wewnętrzne paddingi elementów (panele Locations, przyciski, back link), szkice `/home-white`, `/home-alt-hero`.
+- Znany problem (sprzed zmiany): Locations na Phone to nadal grid 2 kolumny - panele wychodzą poza prawą krawędź ekranu.
+
+### 2026-12-10 · Boczne marginesy: Desktop 40 px (było 60), Tablet 24 px (było 32) - ✅
+- Prośba Piotra: wszędzie, gdzie padding boczny na Desktop był 60, ma być 40; na Tablet 32 → 24.
+- Desktop (i Desktop Large /prace) → 40: Home content-wrappery `B6HXQBGBX`, `euq1Rn0pR`, `qSgkvVUBV`, footer-top `MHdT4Wq2n`,
+  footer-bottom A/B `mmWFoUaUR`/`GNJ6uSyjs`; /prace works-main `W2sobAmNN` i locations `uUDtekXyR`; strona pracy main `JnW2jOBtL`;
+  szablon Navi-Footer footer-top `M_fSPXRNs`, footer-bottom A/B `VVDISh2W7`/`ekLgvhKcb`; komponent Footer Bar `CZImlwXQG` (warianty Desktop).
+- Tablet → 24: Home Scroll runway, /prace works-main, strona pracy main, szablon footer-top i footer-bottom B.
+- Bez zmian: Phone; Scroll runway na Desktop (32); szkice `/home-white`, `/home-alt-hero` (draft); ramki „Menu” na Home.
+  Locations `uUDtekXyR`: Tablet 24 (prośba Piotra, 2026-12-10), Phone zostaje 60. Footer-bottom A na T/P i Footer Bar Phone dziedziczyły 60 - przypięte na 60.
+
+### 2026-12-10 · Figma: rysunki ze strony 404 w stanie przed ruchem - ✅
+- Prośba Piotra: w Figmie „E.D. Web” (plik `vsT7YlvsonKK7PozxBOnsw`), strona „grafiki” (`549:220`) mają być wszystkie grafiki
+  prac w wersji ze strony 404, sprzed animacji (bez tańca, mrugania, uniesionej ręki, kropli deszczu itd.).
+- Nowa ramka **„Grafiki 404 - stan przed ruchem”** `728:2` (x 0, y 720, pod „Ikony prac (SVG)” `551:2`): 22 rysunki z tablicy
+  `DRAWINGS` w `ArtworkMorph404.tsx` 1:1 (te same ścieżki, grubości i krycia), tusz #1F1F1F, zaokrąglone końce, układ
+  i nazwy warstw jak w ramce ikon. Zgodność sprawdzona sumą kontrolną każdego rysunku (kod Framera vs import w Figmie).
+- Różnice względem ikon `551:2`: m.in. Herd (trzy stworzenia), Wszechkarmicielka (wymiona i prosięta z ogonkami), Kłos (totem
+  w lesie), Do siebie (dłuższe nogi). Przy kolejnych zmianach rysunków 404 ramkę trzeba zaktualizować ręcznie.
+
 ### 2026-12-09 · Locations: mniejsza pinezka na Tablet i Phone - ✅
 - Prośba Piotra. Pinezka miała stałe 36 × 49 px, a mapa na Tablet ma ok. 326 px, na Phone ok. 112 px szerokości, więc zasłaniała dużą część ryciny.
 - Decyzja: zmienna komponentu locations-map **Pin scale** (scale ramek pinezek, punkt odniesienia dół-środek, więc grot się nie przesuwa).
@@ -2074,3 +3169,754 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **2026-12-10 - CTA w hero: sam „See the works”** (wybór Piotra spośród wariantów na design page `SoriN1W93`): przycisk z wariantu „Inquiries 4”, ale tylko lewy - napis (preset links) + strzałka, zaokrąglona ramka 1 px biel 50% (jak strzałka scrolla), wysokość 44, link `/prace`, hover tło biel 8%, pojawia się jak podtytuł z opóźnieniem 1,8 s. Bez drugiego przycisku (kontakt jest w stopce). Podtytuł i przycisk są w nowej ramce `pyZh13nG4` (zIndex 3, nad rzeźbą); na Tablecie ramka ma 56% szerokości (jak wcześniej podtytuł), na Phone padding subtextu 20/203/0/0, a podtytuł stałe 116 px (to samo łamanie). Na Desktopie blok nagłówka przesunął się ok. 36 px w górę (jest wyśrodkowany pionowo).
 - **2026-12-10 - Usunięty podtytuł „on Humans, Animals and the Earth”** (prośba Piotra), nagłówek hero w tym samym miejscu co przed dodaniem przycisku: ramka subtext `QFf3pVhP7` ma stałą wysokość równą dawnej (D/T 33 px, Phone 65 px), przycisk wystaje pod nią (overflow visible na subtext i typo `OtWRtM33I`; nagłówki mają własne przycinanie). Przycisk zaczyna się tam, gdzie zaczynał się podtytuł (D: ramka 214 px, T: 56%, Phone: lewa krawędź), 16 px pod nagłówkiem (Phone 21 px).
 - **2026-12-10 - Lista prac: maks. 3 zdjęcia w wierszu** (prośba Piotra, przy „Słonecznym Stworze” były 4): Repeat Gallery `xr54_1UhG` limit 3 → 2 (okładka + 2 z galerii) na wszystkich breakpointach. Żeby zniknęło akurat 3. zdjęcie (sloneczny-stwor-2, widok od tyłu), a 4. zostało, w CMS zamieniona kolejność Gallery „Słonecznego Stwora”: pozycje 2 i 3 (zdjęcie od tyłu jest teraz 3. w galerii, nadal na stronie projektu). Zasada dopisana w content-guidelines.md, framer-map.md i skillu `ewa-brand`.
+- **2026-12-11 - Lista prac: pierwszy wiersz z jednym szerokim zdjęciem** (prośba Piotra, przy „Słonecznym Stworze”): w pierwszym wierszu listy na /prace zamiast 2 kwadratów z Gallery jest jedno zdjęcie (1. z Gallery) o szerokości 2 kafelków + gap (D/DL 248 × 120, T/P 160 × 76), więc wiersz zajmuje tę samą szerokość co wcześniej. Nowa warstwa `UEpKondT1` widoczna, gdy Item Index = 1; reszta wierszy bez zmian. Warunek po pozycji (tak sformułowana prośba: „pierwszy projekt na liście”) - po zmianie kolejności w CMS efekt przejdzie na nową pierwszą pracę.
+- **2026-12-11 - Szerokie zdjęcie w 1. wierszu listy nie przycinane od dołu** (prośba Piotra): warstwa `UEpKondT1` ma pozycję obrazu „bottom” (wcześniej środek), więc przy kadrze 248 × 120 obcinana jest tylko góra zdjęcia (niebo), a dół (trawa, podstawa rzeźby) zostaje w całości. Wszystkie breakpointy.
+- **2026-12-11 - Szerokie zdjęcie w 1. wierszu listy powiększone** (prośba Piotra: stwór trochę większy, dół można lekko przyciąć): Framer nie skaluje wypełnienia, więc kafelek `UEpKondT1` jest teraz ramką z przycinaniem, a zdjęcie siedzi w ramce `y80W90Tuu` o rozmiarze 130 % (wyśrodkowanej, wysuniętej 8 px pod dolną krawędź, na T/P 5 px). Stwór ok. 1,3× większy, widoczny w całości.
+- **2026-12-12 - Tile button: warianty Outline i Filled** (prośba Piotra, wzór: ramka `jrXC9achw` na canvasie Works): w komponencie `ek4jHcxpT` dwa nowe warianty bez zaokrągleń (zgodnie z zasadą marki „no rounded corners”) - Outline (ramka Night, bez tła) i Filled (tło Night). Pigułka Default zostaje, bo używa jej /prace. Na Works do porównania 01/03 Outline, 02/04 Filled - do wyboru jednej wersji. Strzałka: zamiast `arrow-right small` ze wzoru użyta `arrow-right-condensed` (obrót 45°), bo `arrow-right small` ma kolor wpisany na stałe i w Filled zostawała czarna.
+- **2026-12-12 - Kafelki Works: przycisk Outline na wszystkich** (wybór Piotra po porównaniu z Filled): 4 instancje „See the work” na Works mają wariant Outline. Wariant Filled zostaje w komponencie (nieużywany).
+- **2026-12-12 - Pinezki w kafelkach Works w kolorze pinezki z mapy** (prośba Piotra): 4 pinezki przy miejscu (ramki `pin` z obrazkiem SVG) dostały nowy plik SVG: ten sam kształt co pinezka na mapie `locations-map (tiles)`, kolor #4F190C (było czarne). Rozmiar 10,8 × 14,4 bez zmian.
+- **2026-12-12 - ED Official: preset Heading 4 z tagiem h4** (prośba Piotra): preset `tLQzcbNsH` (dawniej Body 3) i jego wariant mają tag h4 zamiast p; podtytuł hero Home „on Humans, Animals and the Earth” jest teraz h4 na wszystkich breakpointach. Wygląd bez zmian. Na tablicy Fonty etykieta „Body 3” → „Heading 4”, „<p>” → „<h4>”. Uwaga: podtytuł jako nagłówek jest semantycznie dyskusyjny (wraca przy porządkowaniu heading/body).
+- **2026-12-12 - ED Official: osobny preset tekstu na przyciski „Button”** (prośba Piotra): nowy preset `hlV5_YYPM` (Instrument Sans 400, 14 px, 145 %, biel, p) z wartościami, które „View selected works” miał wpisane ręcznie - wygląd bez zmian. Podpięty w obu wariantach komponentu Intro Subtext. Przy podpinaniu trzeba było usunąć ręczny font z samego tekstu (inaczej zmiana kroju w presecie nie działała).
+- **2026-12-12 - ED Official: „Read more” na presecie Button** (prośba Piotra: w tym samym stylu co przyciski): link „Read more” w About na Home (`dFlKp6nsT` + repliki T/P) przeszedł z Caption na Button - różnica tylko w interlinii (140 → 145 %) i odstępie liter (-0.02em → 0).
+- **2026-12-12 - ED Official: preset Button 14 → 15 px** (prośba Piotra): sprawdzone na D/T/P w „View selected works” i „Read more” - nic się nie rozjechało (ramka label-wrap 24 px mieści tekst 21,75 px, ramka Read more 126 × 29 px mieści tekst 74 × 22 px). Podkreślenie „Read more” (stałe 76 px) nadal pokrywa tekst, ale wystaje już tylko 2 px zamiast 7.
+- **2026-12-12 - ED Official: kolory tekstu tylko z tokenów Text Black / Text Grey** (prośba Piotra, stała zasada): czarne teksty (rgb 0/27/31, Night, czarny 80 %) → Text Black; wyszarzone (rgb 133, czarny 35-60 %, Night 60 %, biel 50 % w presecie Heading 4) → Text Grey. 10 presetów + 84 teksty, 0 ręcznych kolorów po skanie. Widoczne zmiany niewielkie: PL w stopce trochę jaśniejszy, „/” trochę ciemniejszy, meta prac na Projects o odcień jaśniejsze, Caption ciemniejszy (z 80 % czerni do Text Black). Pominięte: biel, czerwone etykiety Piotra na tablicy Fonty, pusty tekst Title rgb(228) w work-image-reveal (jasnoszary na zdjęciu, to nie jest „wyszarzony czarny”). Preset Caption ma teraz nazwę „Caption big”, jest też nowy „Caption small” `NPt4njGbH` (zmiany Piotra).
+- **2026-12-12 - ED Official: podkreślenia i ikony przy czarnym tekście w kolorze Text Black** (prośba Piotra, rozszerzenie zasady kolorów): 3 linie-ramki dostały token Text Black. 6 ikon i linii z obrazków SVG dostało nowy plik z kolorem rgb(27,27,27) zamiast białego z filtrem Invert (albo #000 / #1f1f1f). Tokenu nie da się podpiąć do SVG we Framerze (test z var() w kodzie SVG nie zadziałał). Wygląd prawie bez zmian (czerń 0 → 27). Przy okazji zauważone: Body 1 ma teraz 36 px na Desktopie (zmiana Piotra, potwierdzona - zostaje; tablica Fonty poprawiona).
+- **2026-12-12 - ED Official: podtytuł hero Home → „Explore Works”** (prośba Piotra: ten sam punkt startu od lewej). Warstwa `eBvZBRowr` (preset Button, Text Grey). Żeby lewa krawędź nie uciekła przy krótszym tekście: Desktop szerokość auto → stała 236 px (ramka wyśrodkowana w `subtext` `WBZmTzWqw`), Phone auto → 116 px (ramka wyrównana do prawej); Tablet bez zmian (56 %). Lewa krawędź: D 408 / T 335 / P 0 px w ramce subtext, jak wcześniej. Ramka subtext przycina zawartość (animacja wjazdu od dołu o 60 px), a nowy tekst ma ogonek „p” - dostała padding dolny 4 px na D/T/P, ogonek widoczny w całości. Stan zastany: na Tablecie początek tekstu jest pod zdjęciem rzeźby (tak było też ze starym podtytułem).
+- **2026-12-12 - ED Official: „Explore Works” wyrównane do lewej krawędzi „& Sculpture”** (prośba Piotra; zastępuje stałe szerokości 236/116 px z wpisu wyżej). Ramka `subtext` `WBZmTzWqw` powtarza regułę ramki `heading-02` `iRHoJAOY3`: Desktop poziomy stos, środek, padding lewy 220 px, pole tekstu 498 px; Tablet to samo z paddingiem 239,04 px i polem 377 px; Phone wyrównanie do prawej, padding prawy 135 px, pole 215 px (bez max-width). Pole tekstu = szerokość tekstu „& Sculpture”, więc krawędzie zgadzają się przy każdej szerokości okna. **Po zmianie rozmiaru Heading 1 lub tekstu „& Sculpture” trzeba poprawić te szerokości.** Krawędź od strony: D 461 / T 336 / P 24 px. Na Tablecie „Explore” chowa się pod rzeźbą (tak samo jak „&”).
+- **2026-12-12 - ED Official: lista na `/projects` (Grid i List) trzyma boczne paddingi przy skalowaniu - sprawdzone, bez zmian** (prośba Piotra). Test: chwilowa zmiana szerokości ramek breakpointów (Desktop 1700 / 1200, Tablet 1199 / 810, Phone 320) i screenshoty obu widoków, potem przywrócenie (1200 / 810 / 390, widok Grid). Wynik: szerokości płynne (1fr / 100 %), padding Desktop 40 px w sekcji `Ka5q2LxFK`, Tablet 24 i Phone 16 px w ramce `main`. Powyżej 1520 px sekcja ma limit szerokości 1520 px i jest wyśrodkowana - tak samo jak nawigacja (`navi-row`), intro i stopka, więc lista trzyma tę samą siatkę co reszta strony. Do sprawdzenia na podglądzie opublikowanej strony: zasłona hover w wierszu listy (`VQeNYxDrF`) wystaje 3000 px w obie strony i żaden rodzic jej nie przycina - jeśli na telefonie pojawi się przewijanie w bok, przyciąć `main` w poziomie.
+
+- **2026-12-12 - ED Official: siatka na `/projects` na Tablecie ma 3 kolumny** (prośba Piotra). Prace są przypisane do kolumn polem CMS „Works column” (1-4), więc samo ukrycie 4. kolumny zgubiłoby jej prace. Nowe pole CMS **Works column (tablet)** `qpj73toNT` (1/2/3): prace z kolumn 1-3 zostały w swoich kolumnach, 6 prac z kolumny 4 rozdzielone po kolei (wg Order): Leżąca bogini → 1, Zwierzę → 2, Homo empathicus → 3, Ślad → 1, Owl Spirit → 2, Nowy gatunek → 3. Wynik 8 / 7 / 7 prac. Na Tablecie kolumna 4 ukryta, kolumny 1-3 filtrują po nowym polu; Desktop i Phone bez zmian. Kolejność na Tablecie można zmieniać w CMS w polu „Works column (tablet)”. Uwaga: nowa praca musi mieć ustawione oba pola kolumn (domyślnie tablet = 1). Screenshoty 810 i 1199 px OK.
+- **2026-12-12 - ED Official: tymczasowa zasada maksymalnej szerokości treści 1600 px, na razie tylko w pasku nawigacji** (prośba Piotra). Wcześniej rząd z logo i hamburgerem miał max 1520 px, a kreska pod paskiem szła przez całą szerokość okna. Przez to na szerokich ekranach logo i hamburger były cofnięte względem kreski. Teraz w komponencie navi-top (oba warianty): `navi-row` max 1608 px (1600 + 2 × 4 px paddingu), kreska max 1600 px, wyśrodkowana w `navi-line-wrap`. Logo, hamburger i kreska mają wspólne krawędzie. Sprawdzone na Desktop 1200 (bez zmian, 40 px), 1700 (50 px) i 2000 px (200 px). Tablet i Phone bez zmian. Pozostałe sekcje (lista prac 1520 px itd.) jeszcze nie dostały tej zasady.
+- **2026-12-12 - ED robocze: menu w navi-top - „Exhibitions” → „About”, „About” → „Press”** (prośba Piotra). Zmieniona kontrolka Button-label w instancjach nav-primary-button w komponencie navi-top `TResx8GqO`: `irKeFJFBu` (było Exhibitions) i `HjwH49EAE` (było About); wariant navi-closed przejął zmianę. Menu: Work · About · Press · Contact. Linki (kontrolka Link) nadal puste - podstrony About i Press jeszcze nie istnieją. Press zgodne z ustaleniami v3 („Publications / Press - publikacje i materiały prasowe”).
+- **2026-12-12 - ED Official: strona projektowa „grafiki” `qrXREeJez` - 22 rysunki prac ze strony 404** (prośba Piotra). Źródło: tablica `DRAWINGS` w komponencie kodowym `ArtworkMorph404.tsx` w ED robocze (stan bazowy, bez animacji: tańca, mrugania, kropli itd.), te same ścieżki, grubości i krycia kresek. Każdy rysunek = ramka w wymiarach rysunku (np. Słoneczny Stwór 62 × 100, Stado 110 × 100), wypełnienie token **Night**, Styles → **Mask** z plikiem SVG (tryb alpha, contain). Kolor zmienia się więc samym wypełnieniem ramki. Nazwy ramek = tytuły z CMS Works (pole Title). Układ 6 w rzędzie, co 160 px. Przy zmianie rysunków w kodzie 404 ramki trzeba podmienić ręcznie.
+  - **Poprawka (2026-12-12):** w pierwszej wersji kreski na krawędziach były przycięte (np. Słoneczny Stwór u góry i dołu), bo ramka = viewBox z kodu, a kreska wychodzi poza ścieżkę o pół grubości. Nowe SVG mają ciasny viewBox liczony z punktów ścieżek + pół grubości kreski + 0,6 px zapasu; ramki dostały nowe wymiary (np. Słoneczny Stwór 63 × 105, Stado 107 × 79, Kłos 110 × 101). Przy dodawaniu kolejnych rysunków liczyć margines tak samo.
+- **2026-12-12 - ED Official: top-bar chowa się przy scrollu w dół i wraca przy scrollu w górę** (prośba Piotra). Instancja navi-top „top-bar” w szablonie Navi-Footer (`k71iw8WZV` + repliki na 4 pozostałych breakpointach szablonu): **absolute → fixed** (piny T/L/R = 0, 100 %, z-index 10), Appear **In View → Scroll Direction** (`onScrollDirection`, replay). Wygląd chowania bez zmian: Y −40 px + opacity 0, 0,4 s, ease 0.44/0/0.56/1. Wcześniej pasek przewijał się ze stroną i wracał dopiero na samej górze. Canvas sprawdzony; test przewijania na żywej stronie czeka na publikację. Do obserwacji: pasek nie ma tła, więc w połowie strony pojawi się nad treścią (zdjęciami) - może być potrzebne tło.
+- **2026-12-12 - ED Official: kolor top-bara zależny od sekcji (w toku, do dokończenia w UI).** Prośba Piotra: na ciemnych sekcjach (Hero, About) logo i hamburger białe (wariant **Navi white** `UM2pca82o`), na jasnych czarne (**Navi black** `X9aezXAzQ`). Top-bar siedzi w szablonie **Navi-Footer** (`eXZyJj6ik`), więc cele scrolla muszą być zmiennymi szablonu. Dodane: zmienne szablonu typu Scroll Section **„Navi czarny od sekcji”** `XduP5DTch` i **„Navi biały od sekcji”** `rLcI9sQ1s`; na Home `About + sticky-scope` (`cMqXr8Vbj`) dostał ID `about-scope` i scroll target. API Framera nie pozwala wpiąć zmiennej szablonu jako celu efektu „scroll variant” ani ustawić wartości Scroll Section na stronie, więc sam efekt Piotr ustawia ręcznie (top-bar → Effects → Variant, trigger Scroll Section; na Home: czarny od `work` / Scroll runway, biały od `about-scope`). Stopka (szary token Line) - do decyzji, czy też czarny wariant.
+  - **Aktualizacja (2026-12-12):** Piotr ustawił efekt ręcznie w UI - działa. Przejście między wariantami navi-top (Navi white ↔ Navi black) zmienione z tween 1,2 s (ease 0.8,0,0.2,1, wyglądało jak opóźnienie) na **natychmiastowe** (`transition: { type: false }` na obu wariantach).
+- **2026-12-12 - ED Official: grafiki 404 jako komponenty z przełącznikiem grubości linii** (prośba Piotra). 22 ramki na stronie „grafiki” `qrXREeJez` zamienione na instancje 22 komponentów **„Grafika · <tytuł>”** (np. Słoneczny Stwór `ObQX77MSU`). Każdy komponent ma warianty **50% / 75% / 100% / 150% / 200% / 300%** = jeden przełącznik (Variant) zmienia grubość wszystkich kresek proporcjonalnie (każda kreska × ten sam mnożnik), oraz zmienną **Kolor** (domyślnie token Night) pod wypełnieniem. Technika: ramka z wypełnieniem + Styles → Mask z SVG; każdy wariant ma własny SVG z przemnożonymi `stroke-width`. Wspólny viewBox dla wszystkich wariantów z marginesem pod 300% (żeby nic się nie przycinało i grafika nie skakała przy zmianie), więc przy 100% wokół rysunku jest kilka px więcej powietrza niż wcześniej. Dlaczego nie suwak: Framer pozwala podpiąć grubość kreski tylko 1:1 do zmiennej (bez mnożenia), a kreski w rysunkach mają różne grubości - suwak by je wyrównał.
+- **2026-12-12 - ED Official: „Grafika · Singers from Cered” bez linii ziemi** (prośba Piotra). Usunięta kreska pod postaciami we wszystkich 6 wariantach grubości; viewBox przycięty do samych postaci (rozmiar 114 × 73 → 98 × 70, instancja na stronie „grafiki” też). Rysunek w kodzie 404 w ED robocze bez zmian (nadal z linią).
+- **2026-12-13 - ED Official: „Grafika · Stado” w nowym układzie** (prośba Piotra, wg screena). Duży dzik po lewej, dwa małe po prawej w rzędzie, stopy na jednej linii, bez kreski ziemi. Wszystkie 6 wariantów grubości podmienione; rozmiar 113 × 85 → 179 × 56. Na stronie „grafiki” Leżąca bogini, Wszechkarmicielka i Płanetnik przesunięte o 80 px w prawo, żeby nie nachodziły na szersze Stado. Rysunek w kodzie 404 w ED robocze bez zmian.
+  - **Poprawka (2026-12-13):** każdy dzik odbity lustrzanie, więc stado idzie w lewo (ryjkiem w lewo); układ, rozmiar i odstępy bez zmian.
+- **2026-12-13 - ED Official `/projects`: nowa sekcja „Locations”** `sB2PiVwIF` pod listą projektów (prośba Piotra): `<section>`, szerokość fill, wysokość 100vh, tło `rgba(224, 219, 210, 0.4)` (#E0DBD2 40 %, kolor wpisany ręcznie - w projekcie nie ma takiego tokenu). Na Tablet/Phone tło jest wcięte o 24 / 16 px, bo boczny padding daje tam kontener `main`, nie sekcje.
+- **2026-12-13 - zasada: `main` bez paddingów** (Piotr). Na `/projects` w ED Official `main` (`xOk9Itpre`) miał na Tablet/Phone padding 24 / 16 - usunięty; paddingi przeniesione do sekcji: Intro-section `80px 24px 0 24px` / `80px 16px 0 16px`, Projects i Locations `0 24px` / `0 16px` (Desktop bez zmian, 40). Tło Locations idzie teraz od krawędzi do krawędzi na wszystkich breakpointach. Grafiki w intro (Słoneczny Stwór, Stado) są pozycjonowane absolutnie, więc po zmianie dostały piny lewy / prawy 24 (Tablet) i 16 (Phone), żeby zostały tam, gdzie były. Home `main` (`s4sW0h3St`) już miał 0.
+- **2026-12-13 - ED Official: „Grafika · Słoneczny Stwór” z mniejszym marginesem góra/dół** (prośba Piotra: ok. 12 px). viewBox we wszystkich 6 wariantach `-4 -5 69 111` → `-4 -3.2 69 107` (szerokość bez zmian); rozmiar komponentu 69 × 111 → 69 × 107. Instancja w intro `/projects` (`yOAI03oU_`, wariant 50 %) 247 × 402 → 247 × 383: margines ok. 12,5 px u góry i 13 px u dołu. Przy 300 % obrys grzywy dochodzi prawie do krawędzi, ale się nie przycina.
+- **2026-12-13 - ED Official `/projects`: znaczniki scrolla w grupie** (prośba Piotra). Ramki `switch-line-show` i `switch-line-hide` (cele efektu kreski `bar-line` pod przełącznikiem widoku) przeniesione do nowej ramki `scroll-markers` `OiIJwYL_Y` w `main` (absolutna, góra/dół 0, szer. 1 px, ukryta, bez kliknięć). ID znaczników bez zmian, efekt nadal na nie wskazuje, pozycje identyczne na D/T/P.
+- **2026-12-13 - ED robocze `/prace` (Locations v3): animacje pinezek TYMCZASOWO wyłączone** (prośba Piotra; poprzednia sesja zaczęła i nie skończyła - w projekcie nic nie było jeszcze zmienione). W komponencie **locations-map (tiles)** `nOWlx9rUb` wszystkie 32 ramki `pin: …` (4 pinezki × 8 wariantów) mają transition **Instant**: pinezka pojawia się i znika od razu, bez spadania i unoszenia. Pozycje (Y 47 / 49 / 51 %) i opacity zostały, więc po przywróceniu ruch wróci taki jak był. Reszta wariantu (przenikanie rycin, tween 0,6 s) bez zmian.
+  - **Jak przywrócić:** w 4 wariantach „z pinezką” pinezka własnej pracy (opacity 1) - tween **0,8 s**, ease **[0.22, 1, 0.36, 1]**, delay 0: Herd `Sov9wX1QJ`, Słoneczny Stwór `Aw0L7tnbEhDImHvpuL`, Kłos `TAjUnv7z2n65MaSiYR`, Pełzacze `HiDpOiqJthfpEGIZpC`. **Wszystkie pozostałe 28** ramek `pin: …` - tween **0,3 s**, ease-in **[0.4, 0, 1, 1]**, delay 0. Najpierw 4 pinezki w wariancie Herd (primary: `Sov9wX1QJ`, `hDImHvpuL`, `n65MaSiYR`, `hfpEGIZpC`), potem nadpisania w replikach.
+  - **Przywrócone (2026-12-13, prośba Piotra „ok przywróć”):** wszystkie 32 ramki `pin: …` mają znów dawne przejścia - 4 pinezki własnej pracy tween 0,8 s [0.22, 1, 0.36, 1], pozostałe 28 tween 0,3 s [0.4, 0, 1, 1]. Stan jak przed wyłączeniem.
+- **2026-12-13 - ED Official `/projects`: komponent kafelka „Locations tile” `U5tFslXt5`** (prośba Piotra). 4 kafelki ułożone przez Piotra luzem na canvasie strony Projects (poza breakpointami: Herd, Słoneczny Stwór, Kłos, Pełzacze) zamienione na instancje jednego komponentu, wygląd bez zmian (sprawdzone na screenie). Zmienne: Number `wTFB7IRSf`, Material `g9OUfquZf`, Title `zY9AxGHVS`, Location `QpjR4sT0o`, Location link `SyrjXMX0W` (link, nowa karta; puste = bez linku, np. Słoneczny Stwór), See the work link `zQJ_q4MXD` (przekazany do kontrolki Link przycisku Tile button), Graphic `y4ZzCEdfM` (obraz). aria-label linku lokalizacji liczony z tytułu: „Open <Title> location in Google Maps (opens in a new tab)”. Warianty: **Default** `DIpVA1LJK` (ramka 1 px token Line, padding 28) i **No border** `sOO6Gp3fz` (bez ramki, padding dolny 36) - tak był zrobiony kafelek Herd. Grafika: rysunki miały różne rozmiary i miejsca, więc każdy dostał nowy plik SVG 502 × 349 (cały kafelek) z rysunkiem w dawnym miejscu; warstwa grafiki jest przypięta do prawego górnego rogu. **Nowa grafika do kafelka = SVG 502 × 349 z rysunkiem po prawej**, inaczej się rozciągnie lub przytnie. Komponent w Assets → Components → Projects.
+- **2026-12-13 - ED Official `/projects`, Locations: diagnoza „mapa nie zmienia się przy wjeździe tile 2”** (pytanie Piotra; tylko diagnoza, nic nie zmienione).
+  Ustawienia są poprawne (tile2 → Variant 2, warianty mapy się różnią, ramki mają elementId i scroll target). Przyczyna to **moment** przełączenia:
+  przy Scroll Variant „on scroll target” z **progiem 0** cel staje się aktywny dopiero, gdy jego **górna krawędź dojdzie do górnej krawędzi ekranu**,
+  i jest aktywny tylko, dopóki zasłania tę linię (tak samo liczyliśmy znaczniki w ED robocze, zob. framer-map.md). Kafelek wjeżdża od dołu ekranu,
+  więc mapa zmienia się dopiero ok. jeden ekran później, gdy kafelek prawie wyjeżdża górą - i tylko na 349 px scrolla. Potem jest 600 px przerwy (gap),
+  której żaden cel nie pokrywa, więc mapa wraca do wariantu domyślnego (Variant 1, Herd). Efekt: wygląda, jakby przy wjeździe tile 2 nic się nie działo.
+  **Propozycja poprawki (czeka na zgodę Piotra):** cele bez przerw i zaczynające się wcześniej - gap ramki tiles 600 → 0, a ramki tile 2-4 dostają
+  padding górny 600 (wys. auto), więc każda ramka zaczyna się 600 px nad swoim kafelkiem i styka z poprzednią; dopisać tile1 → Variant 1. Mapa zmieni się,
+  gdy kafelek jest ok. 600 px pod górą ekranu (przy typowym ekranie ok. 900 px: w dolnej części ekranu, zaraz po wjeździe), i zostanie do następnego kafelka.
+  Wygląd kafelków bez zmian. Alternatywa: osobne niewidoczne znaczniki (jak w ED robocze), jeśli moment ma być dokładnie dostrojony.
+- **2026-12-13 - ED Official `/projects`, Locations: tytuł sticky nad mapą + poprawka momentu zmiany mapy** (zgoda Piotra „tak”). Tytuł i image w jednej ramce
+  sticky `xvrSBsd1Q` (100vh): image 80 %, tytuł wypełnia resztę; mapa wyśrodkowana w pionie (piny top 142 / bottom 141 przycinałyby ją przy 80 %).
+  Scroll: gap tiles 600 → 0, tile 2-4 padding górny 600, dopisane tile1 → Variant 1. Piotr w międzyczasie ustawił próg efektu na 1 - przywrócony **0**,
+  bo na nim opiera się wyliczenie paddingu (zachowanie przy 0 sprawdzone wcześniej w ED robocze). Do sprawdzenia w Preview przez Piotra.
+- **2026-12-13 - ED Official `/projects`, Locations: mapa na środku ekranu, tytuł 60 px nad nią** (prośba Piotra: mapa wyśrodkowana względem całego ekranu,
+  tytuł podąża za jej górną krawędzią przy skalowaniu). Tytuł przeniesiony do ramki image (stos pionowy, środek, gap 60) nad mapę, pod mapą pusty spacer 48 px
+  (= wysokość tytułu) - dzięki niemu środek mapy = środek ekranu. image na 100 % ramki sticky; pusta ramka „section heading” usunięta. Zastępuje układ 80 / 20.
+- **2026-12-13 - ED Official `/projects`, Locations: usunięta ramka „title + image”** (zgoda Piotra). Była zbędna po rezygnacji z układu 80 / 20. Jej ustawienia
+  (stos pionowy, środek, do lewej, gap 40) przeszły na ramkę sticky `xvrSBsd1Q`; tytuł, map frame i spacer są bezpośrednio w niej. Działanie bez zmian.
+  Uwaga: ryciny w komponencie map frame mają 130 % × 150 % i komponent nie przycina zawartości, więc miękkie brzegi rycin wychodzą poza ramkę mapy
+  (to nie wynik usunięcia ramki - przycinanie rodzica tego nie zmienia, sprawdzone).
+- **2026-12-13 - Locations tile bez ramek** (prośba Piotra: „kafelki w sekcji locations bez ciemnych ramek”; kafelki są już w sekcji Locations `sB2PiVwIF` na D/T/P). Usunięta ramka 1 px (token Line) z wariantu Default `DIpVA1LJK`, więc żaden kafelek nie ma ramki. Warianty Default i No border różnią się teraz tylko dolnym paddingiem (28 / 36 px). Przy okazji: warstwa grafiki `Jp1TJqwEc` była odpięta od zmiennej Graphic (wszystkie kafelki pokazywały Kłos) - podpięta z powrotem, każdy kafelek ma znowu swój rysunek.
+- **2026-12-13 - ED Official `/projects`, Locations: mapa 20 px poniżej środka ekranu** (prośba Piotra). Ramka sticky `xvrSBsd1Q` dostała padding górny 40 px
+  (stos wyśrodkowany, więc 40 px u góry = przesunięcie o 20 px w dół). Tytuł dalej 40 px (gap) nad mapą. Inne przesunięcie = padding górny 2 × tyle px.
+- **2026-12-13 - ED Official: logo w pasku navi-top linkuje do strony głównej** (prośba Piotra). Ramka `Nav-logo` (`xeSFL77uw`) w komponencie navi-top (`kXt1_NbzS`) miała tylko aria-label „Ewa Dąbrowska, home”, bez linku. Dostała link `/` i kursor „pointer” w wariancie Navi white; Navi black (`X9aezXAzQxeSFL77uw`) dziedziczy. Jedyna instancja paska to `top-bar` w szablonie Navi-Footer, więc działa na każdej stronie i breakpoincie. Wygląd bez zmian (screenshoty 5 breakpointów szablonu).
+- **2026-12-13 - ED Official, Home: tło po bokach hero = kolor hero** (zgłoszenie Piotra, poprawił sam we Framerze). Na szerokich ekranach hero `m7co9cwAL` (maxWidth 1680, bez własnego wypełnienia) nie wypełnia całej szerokości, więc po bokach widać tło pod spodem. Ma być ten sam szary co hero: token **Night** (#1B1B1B) na kontenerze Main `s4sW0h3St` (stan odczytany 13.12), nie czarny Ink. Zasada: tła za sekcjami o ograniczonej szerokości z tokenu sekcji, nie wpisane ręcznie.
+- **2026-12-14 - ED Official: „Grafika · Słoneczny Stwór” - cieńszy zewnętrzny obrys grzywy** (prośba Piotra: „najgrubsza kreska” ma być jak okoliczne). Falisty obrys grzywy miał 2,7 (przy 100 %), teraz **1,62** = jak wewnętrzny okrąg grzywy obok. Podmienione maski SVG we wszystkich 6 wariantach (proporcjonalnie: 50 % 0,81 · 75 % 1,215 · 100 % 1,62 · 150 % 2,43 · 200 % 3,24 · 300 % 4,86), reszta kresek i viewBox bez zmian. Zmiana widoczna we wszystkich instancjach (m.in. intro `/projects` `yOAI03oU_`). Rysunek w kodzie 404 w ED robocze bez zmian.
+- **2026-12-14 - ED Official `/projects`, intro: Słoneczny Stwór i Stado jako edytowalne wektory** (prośba Piotra: „w edytowalnym SVG”). Instancje komponentów „Grafika · Słoneczny Stwór” (`yOAI03oU_`) i „Grafika · Stado” (`N99T2itDc`) - obrazki z maską SVG - usunięte ze strony, w ich miejscu natywne wektory Framera (każda kreska to osobna ścieżka z obrysem, kolor token **Night**, końcówki zaokrąglone): ramka **Słoneczny Stwór** `WheF2hMkF` z wektorem `FsIqu9jCc` (247 × 383, 37 ścieżek z nazwami: obrys grzywy, promienie, okrąg, twarz, oczy, nos, usta, tułów, fale) i ramka **Stado** `tXRDEnB9y` z wektorem `kp_KWRP8Q` (345 × 112, grupy „Dzik duży”, „Dzik mały 1”, „Dzik mały 2”, po 24 ścieżki). Ramki mają te same piny co dawne instancje (absolutne, bottom / center), więc grafiki są w tym samym miejscu; wygląd i grubości kresek = dawny wariant 50 % (z cieńszym obrysem grzywy z tego samego dnia). Wektor Framera nie skaluje się z ramką i nie przyjmuje `scale`, więc na **Phone** ramka Słonecznego Stwora ma skalę 0,42 (punkt odniesienia: dół, środek) zamiast mniejszego rozmiaru; Tablet: ramka 244 px, wektor 247 px. Komponenty „Grafika · …” zostają w Assets (używane na stronie „grafiki”). Uwaga: na Phone duży dzik nachodzi na Słonecznego Stwora - tak było też przed zmianą.
+
+## 2026-12-15 - Pinezki 2–4 spadają chwilę po zmianie obrazka
+
+- Decyzja Piotra: obrazki zmieniają się jak dotąd (Scroll variant), pinezka spada chwilę po zmianie.
+- Realizacja (bez nowych elementów): pinezki Słoneczny `LaV5DKJaj`, Kłos `rLVHG2MJR`, Pełzacze `Z3e7CfwP6` w wariantach przed swoim obrazkiem mają opacity 0 i centerAnchorY 49.9% (uniesione), od swojego wariantu w górę 1 i 55.06%. Przejście: tween ease [0,0,0.2,1], 0.6 s, opóźnienie 0.3 s.
+- Przy scrollu w górę pinezka znika razem ze swoim obrazkiem. Do sprawdzenia w podglądzie (wymaga zalogowania Piotra w przeglądarce Claude).
+
+## 2026-12-15 - Łagodniejsza zmiana obrazków mapy
+
+- Piotr: zmiana obrazków była za szybka i gwałtowna. Przejście wariantów map frame zmienione ze spring 0.8 s (bounce 0.1, opóźnienie 0.2 s) na tween ease-in-out [0.45,0,0.55,1], 1.4 s, bez opóźnienia (we wszystkich 5 wariantach).
+- Pinezki 2–4 dopasowane: 0.7 s, opóźnienie 0.9 s, żeby spadały, gdy nowy obrazek jest już prawie widoczny.
+
+## 2026-12-15 - Pinezki znikają szybciej niż obrazek
+
+- Piotr: pinezki mają zanikać trochę szybciej niż obrazek mapy. Każda pinezka jest widoczna tylko w swoim wariancie; w pozostałych ma opacity 0 i przejście 0.5 s bez opóźnienia (obrazek przenika się 1.4 s).
+- Przed swoim wariantem pinezka jest uniesiona (centerAnchorY 49.9%), po nim zostaje na miejscu (55.06%) i tylko gaśnie. Pojawienie: pinezka 1 - 0.6 s bez opóźnienia, pinezki 2–4 - 0.7 s z opóźnieniem 0.9 s.
+
+## 2026-12-15 - Ostatni kafelek kończy się na środku ekranu
+
+- Piotr wybrał wersję dokładną (50vh). Mapa jest sticky do końca sekcji, więc o miejscu ostatniego kafelka decyduje odstęp pod nim.
+- tile 4 `QMnQqNo52`: padding 600/0/0/0, wysokość stała 774.5 px (600 + pół kafelka 174.5), wyrównanie do góry, overflow visible - środek kafelka wypada na dolnej krawędzi ramki. Pod nią spacer `Of71Gj26a` o wysokości 50vh (Framer nie przyjmuje calc). Efekt: środek kafelka na środku ekranu przy każdej wysokości ekranu, na wszystkich breakpointach. Wcześniej dolny padding 340 px.
+- (2026-12-15, cd.) Piotr: pinezki mają znikać wcześniej. Zanikanie skrócone do 0.25 s z ease-out [0,0,0.2,1] (wcześniej 0.5 s ease-in), więc pinezka gaśnie od razu na początku zmiany obrazka. Jeszcze wcześniej (przed zmianą obrazka) wymagałoby osobnego wyzwalacza scrolla.
+
+## 2026-12-15 - Zatrzymanie sekcji po ostatnim kafelku
+
+- Piotr: po dojechaniu ostatniego kafelka sekcja ma jeszcze chwilę stać w miejscu podczas scrolla.
+- Kafelek Pełzacze przeniesiony do ramki `fxEDoUXzu` (100vh, sticky top 0, kafelek wyśrodkowany) w tile 4; pod nią `c9ZHhaq5e` 300 px = długość zatrzymania (zmień wysokość, by wydłużyć/skrócić). Spacer 50vh `Of71Gj26a` usunięty - sekcja kończy się razem z zatrzymaniem. tile 4: stos pionowy, padding góra 175 (odstęp od Kłosa ok. 600 px przy typowym ekranie, na wyższych ekranach trochę większy).
+- Framer przyjmuje sticky top tylko w px, dlatego środek ekranu daje ramka 100vh.
+- Żeby sticky działał, ramki `tiles` `sAbBP7wMc` i `text` `TaKRtC7tX` mają overflow visible (wcześniej clip).
+- (2026-12-15, cd.) Piotr: mniejsze opóźnienie pojawiania się pinezek 2–4 - z 0.9 s na 0.4 s (spadanie 0.7 s bez zmian).
+- (2026-12-15, cd.) Piotr: odstęp między kafelkami 1000 px (wcześniej 600). tile 2 i tile 3 padding góra 1000, tile 4 575 (+ wyśrodkowanie w ramce 100vh ≈ 1000 przy typowym ekranie). Skutek: zmiana mapy i pinezki następuje, gdy kolejny kafelek jest ok. 1000 px pod górą ekranu, czyli zwykle zanim wjedzie na ekran.
+- (2026-12-15, cd.) Piotr: każda ramka tile ma 100vh, a pusta przestrzeń jest pod kafelkiem, nie nad nim (wzór: projekt „M02 G 63 Effects copy”, ramka text - tylko podgląd, bez zmian). tile 1–3: height 100vh, padding 0, stackAlignment start. tile 4: padding 0, zostaje ramka sticky 100vh z kafelkiem na środku + 300 px zatrzymania. Ramka `tiles` `sAbBP7wMc` miała na Desktopie stałą wysokość 5022 px (kafelki się przesuwały) - ustawiona na auto.
+- (2026-12-15, cd.) Piotr: obrazek mapy (i pinezka) zmienia się, gdy kafelek wjeżdża od dołu. Lista Scroll variant przesunięta: tile1→V2, tile2→V3, tile3→V4 na wszystkich breakpointach.
+- (2026-12-15, cd.) Piotr: prędkość przejścia między obrazkami jak we wzorze „M02 G 63 Effects copy” (komponent image): spring 0.8 s, bounce 0.1, opóźnienie 0.2 s we wszystkich 5 wariantach map frame (zastępuje tween 1.4 s). Różnica wobec wzoru: we wzorze nowy obrazek nakłada się na poprzedni (stare warstwy zostają widoczne), u nas poprzedni jednocześnie gaśnie.
+- (2026-12-15, cd.) Piotr: grafiki w kafelkach Locations za jasne. W SVG (kreska #1F1F1F) przezroczystość grupy podniesiona z 0.2 na 0.35 - nowe pliki wgrane i ustawione w kontrolce Graphic 4 kafelków na wszystkich breakpointach (komponent bez zmian). Stare pliki do ewentualnego cofnięcia: Herd 969u2WoN6wpYoTF7OzVcLBln6UE, Słoneczny TpTQlp6pTDRsjcXQSmMKByif3I0, Kłos rbwF87PNoEkasfYsf0H5bzU2IE, Pełzacze xWHbeqydjft0lzO1SP6RX0Kyr7k. Nowe: DbhmF8gL6qg7fGUDlxVaMA2M0, DmXJMoYicEtxMcHMMQAsncQ5M, 3v37xi9CZge322272TapWsiZY, 4k0kk6fV0G4S6sT28zBFGzy8aM.
+
+## 2026-12-15 - Grafiki kafelków jako komponent SVG z wariantami
+
+- Piotr: grafika w każdym kafelku ma być komponentem SVG z wariantami (każdy wariant inna grafika), ułożonym absolutnie na kafelku.
+- Nowy komponent **tile graphic** `ToV51AwcH` (502 × 349): warianty Herd `vKL7bIgqM`, Słoneczny Stwór `ANohPeMnl`, Kłos `GJBbadbYk`, Pełzacze `RL4Y7lpMY`. W środku 4 warstwy SVG (krycie kreski 35%), w każdym wariancie widoczna jedna.
+- W komponencie Locations tile `U5tFslXt5` dodana instancja `sopXkqx8f` (absolute, prawy górny róg, 502 × 349, pod treścią) i kontrolka **Grafika** `EiGaaPBIj` (wybór wariantu). Kafelki 01–04 mają ustawione swoje warianty na wszystkich breakpointach.
+- Stara ramka „work graphic” `Jp1TJqwEc` (obrazek z kontrolki Graphic) ukryta, nie usunięta; kontrolka Graphic została, ale nie jest używana.
+
+## 2026-12-15 - Kafelki skalują się proporcjonalnie
+
+- Zasada (zgoda Piotra): o rozmiarze kafelka decyduje tylko szerokość, reszta skaluje się w proporcji.
+- Instancje kafelków 01–04 (Desktop i Tablet): aspectRatio 1.438 (502:349) zamiast stałej wysokości. Na Phone proporcja wyłączona (stałe 349 px), bo kolumna kafelków ma tam tylko ok. 155 px - do rozwiązania osobno.
+- Komponent tile graphic: warianty 274 × 349 px (Piotr przyciął do prawej części; 274 zamiast 268, żeby nie uciąć pyska dzika). SVG przycięte viewBox="228 0 274 349", warstwy SVG 100% × 100%.
+- Instancja grafiki w kafelku `sopXkqx8f`: absolute, prawy dolny róg, szerokość 54.6% kafelka, aspectRatio 0.785 - zmniejsza się razem z kafelkiem bez zniekształceń.
+- (2026-12-15, cd.) Piotr: górny rząd kafelka („01 / 04” i materiał) nie dopasowywał się do szerokości. Ramka „top” `MOBOElp5g` w komponencie Locations tile miała stałe 446 px - teraz 100% (w obu wariantach), rząd space-between rozciąga się na całą szerokość kafelka.
+- (2026-12-15, cd.) Piotr: pinezki - opóźnienie 2–4 z 0.4 na 0.2 s, spadanie wszystkich z 0.6/0.7 na 0.5 s, wysokość spadania mniejsza: pozycja uniesiona centerAnchorY 51.9% (ok. 25 px nad miejscem, wcześniej 49.9% ≈ 40 px).
+- (2026-12-15, cd.) Pinezka na mapie Pełzacze lądowała w innym miejscu, bo warstwa „4 Pełzacze" ma teraz szerokość 186% (Piotr), a nie 162.9%. Pinezka `Z3e7CfwP6` dostała centerAnchorX 26.04% (= 29.73% × 162.9/186) we wszystkich wariantach - na ekranie ląduje w tym samym miejscu co pozostałe. Przy zmianie szerokości warstwy trzeba przeliczyć ten procent.
+
+## 2026-12-15 - Sekcja rusza, gdy ostatni kafelek zniknie
+
+- Piotr: zamiast zatrzymania ostatniego kafelka na środku sekcja Locations ma ruszyć dopiero, gdy ostatni kafelek zniknie za górną krawędzią ekranu.
+- Usunięte ramki `fxEDoUXzu` (sticky 100vh) i `c9ZHhaq5e` (300 px zatrzymania). Kafelek Pełzacze wrócił do tile 4 (szerokość 76% / Tablet 100%), pod nim spacer `Z9WQGTWHJ` 100vh. Mapa jest sticky do końca kolumny, więc puszcza dokładnie wtedy, gdy dolna krawędź kafelka minie górę ekranu.
+- `tiles` i `text` z powrotem overflow clip (sticky kafelka już niepotrzebny).
+
+- 2026-12-15 - Kafelki Locations: proporcja 3 : 2 (aspectRatio 1.5, było 1.44) na Desktop i Tablet; Phone bez zmian (stała wysokość 349px, układ telefonu do ustalenia). Grafika w komponencie Locations tile: szerokość 52.3% (= 0.785 / 1.5), żeby przy wysokości 100% trzymała proporcje. Powód: prośba Piotra o ładniejsze proporcje.
+
+- 2026-12-15 - Grafiki w kafelkach Locations w kolorze stylu „Colors/Night” (qx5IP1e3g) z regulowanym kryciem. Framer nie pozwala przekolorować warstwy SVG stylem koloru, więc w komponencie „tile graphic” jest teraz jedna ramka „graphic” (alZ8MvF7n): wypełnienie Night + maska z pliku SVG grafiki (osobny plik w każdym wariancie, maska alpha). Stare warstwy SVG (BCkcXoRt6, o5LDd_LpY, plOCWe2Hv, b0SKOhQxy) są ukryte. Krycie: zmienna „Opacity” w „tile graphic” (gbLLnPIPp, domyślnie 0.35) i zmienna „Krycie grafiki” w „Locations tile” (QxWpwYc7n, domyślnie 0.35) - można je zmieniać w każdym kafelku osobno albo zmienić wartość domyślną dla wszystkich. Powód: prośba Piotra.
+
+## 2026-12-15 - ED Official `/projects`, intro (Tablet): cieńsze linie wektorów
+- Decyzja (prośba Piotra): na breakpoincie Tablet grubość linii w Słonecznym Stworze i Stadzie: 2.3 px → 1.8 px (37 ścieżek Stwora), 2 px → 1.66 px (23 ścieżki Stada). Ścieżki 2.1 px bez zmian. Desktop (2.3 / 2.1 / 2) i Phone bez zmian.
+- Zmiana tylko jako override replik Tablet (`eVsIWaTfQ<id ścieżki>`).
+
+## 2026-12-15 - ED Official, Home hero (Phone): napisy wyrównane do lewej
+- Decyzja (prośba Piotra): na Phone „Land-Art”, „& Sculpture” i „Explore Works” nie przesuwają się przy zmianie szerokości ekranu. Ich stacki (`heading-01` `VmutxADdi`, `heading-02` `iRHoJAOY3`, `subtext` `WBZmTzWqw` w `typo` `tDQIwBjha`) miały rozkład „end” z prawym paddingiem (181 / 135 / 135) i min/max szerokości 358-400 px, więc tekst jechał razem z prawą krawędzią. Teraz: rozkład „start”, lewy padding 13 / 16 / 16 px, bez prawego paddingu i bez min/max szerokości.
+- Przy 390 px wygląd bez zmian (te same pozycje). Sprawdzone przy 340 / 390 / 500 px - pozycje stałe. Desktop i Tablet bez zmian (tylko override replik Phone).
+
+## 2026-12-15 - ED Official: „Back to top” na `/projects` przewija na górę strony zamiast przenosić na Home
+- Problem (zgłoszenie Piotra): przycisk w stopce szablonu Navi-Footer miał na sztywno link `/`, więc na `/projects` przenosił na Home.
+- Decyzja: nowa zmienna szablonu **Back to top link** (`FBzsbSnLS`, typ link), przycisk `axbVNZODY` (wszystkie breakpointy szablonu) bierze z niej link, z płynnym przewijaniem. Wartości na stronach: Home `/`, Projects `/projects#projects-intro` (górna sekcja Intro).
+- Każda nowa strona na tym szablonie musi mieć ustawioną tę zmienną (Strona → ustawienia szablonu → Back to top link).
+- Bez kodu. Do sprawdzenia w Preview przez Piotra (przeglądarka Claude nie była zalogowana do Framera).
+
+## 2026-12-15 - ED Official `/projects`, intro (Desktop): grubości linii jak na Tablet
+- Decyzja (prośba Piotra): Desktop ma te same grubości co Tablet - Słoneczny Stwór 1.8 px, Stado 1.66 px i 2.1 px. Zmienione wartości główne (Desktop), Tablet dziedziczy te same. Phone bez zmian (jego dotychczasowe grubości przypięte jako override).
+
+## 2026-12-16 - ED Official `/projects`, Locations: limit rozmiaru mapy na szerokich ekranach
+- Decyzja (prośba Piotra): mapa (instancja `sfWs_OIYt`) nie rośnie powyżej **740 px szerokości** (ok. 480 px wysokości przy proporcji 1,54). Ustawione jako maxWidth na Desktop; szerokość dalej 56 %, więc do ok. 1400 px ekranu nic się nie zmienia, a powyżej mapa zostaje w tym rozmiarze.
+- Powód: na 1600 px mapa (z wystającymi rycinami) sięgała prawie do dolnej krawędzi ekranu; 1400 px wyglądało dobrze, więc limit = rozmiar mapy przy 1400 px.
+- Phone: limit zdjęty (override), żeby nie zwężał mapy na szerokich telefonach. Tablet i tak nie dochodzi do 740 px. Pinezki są w komponencie przypięte procentowo, więc zostają w tych samych miejscach rysunków.
+- Zmiana limitu: Framer → Projects → Locations → map frame → Max Width.
+
+## 2026-12-16 - ED Official, Locations: pinezka obraca się na wszystkich breakpointach
+- Decyzja (Piotr: „pinezka wszedzie obrot”): w komponencie map frame `R9mXNEqJ8` pinezki w wariantach Desktop/Tablet (Start, V1–V4) dostały tę samą animację co na Phone: obrót wokół osi pionowej (perspektywa 400 px, ukryta -180°, opacity 0, bez przejścia przy chowaniu; pokazana 0°, 0,6 s, opóźnienie 0,2 s). Zniknął stary „spadek” pinezki z góry.
+- Położenie mapy i nagłówka zostaje jak jest (Piotr): nagłówek i mapa przy lewej krawędzi; na Phone układ pionowy jak dotąd.
+- Tempo zmiany map (Phone 0,8 s, reszta 1,2 s) - jeszcze nieustalone.
+
+## 2026-12-16 - Figma: ryciny map Locations do porównania
+- Na prośbę Piotra w Figmie „E.D. Web”, strona `logo`, ramka `855:454` („Ryciny map Locations - porównanie (PNG, 1:1)”) leżą 4 ryciny map jako PNG w oryginalnych wymiarach (wszystkie 3230 × 1930, te same co na stronie), z podpisami: Herd, Słoneczny Stwór, Kłos, Pełzacze (`mapa-4-pelzacze-v9`).
+- `herd3` (2745 × 1623, stara wersja Herd) i Pełzacze 3720 × 1944 (`mapa-4-pelzacze.webp`) usunięte z ramki i z plików projektu (Piotr, 2026-12-16) - strona używa `mapa-1-herd` 3230 × 1930.
+- Sprawdzone: we Framerze (ED Official, komponent map frame) Herd, Słoneczny Stwór i Kłos to piksel w piksel te same pliki co w `/mnt/project-files/locations-mapa/`. Pełzacze we Framerze to inny plik: `mapa-4-pelzacze-v9.webp`, 3230 × 1930 - ten sam rozmiar co pozostałe. `mapa-4-pelzacze.webp` i `pelzacze-mapa-framer.webp` (3720 × 1944) mają identyczne piksele.
+
+## 2026-12-16 - ED Official, Locations: ramka map frame = wymiar rycin
+- Decyzja (Piotr, dla łatwiejszej pracy we Framerze): ramka komponentu map frame `R9mXNEqJ8` ma teraz wymiar rycin (wszystkie 3230 × 1930). Warianty 1300 × 775,5 px, ryciny 100 %, Pełzacze 114,18 % (zostaje powiększona dla pinezki). Instancja na stronie i niewidoczna kopia: 91,224 % / maxWidth 1205,5 px na D/T, 162,9 % na Phone, proporcje 1,67 - ryciny w tym samym miejscu i rozmiarze, skalują się jak wcześniej.
+- Phone (wybór Piotra na karcie „Ramka = ryciny, telefon wyżej”): ramka jest wyższa, więc wyśrodkowany w pionie blok nagłówek + mapa podjechał ok. 58 px w górę (przy 390 px). Teraz środkowana jest prawdziwa rycina, nie mniejsza ramka.
+
+## 2026-12-16 - ED Official, Locations: niższy limit mapy na dużych ekranach
+- Zgłoszenie Piotra: na dużych ekranach ryciny wystają poza dolną krawędź ekranu. Limit szerokości mapy (instancja `sfWs_OIYt` i kopia `Xz6xhrCud`, D/T) zmniejszony z 1205,5 px (= dawne 740 px ramki) do **1040 px** szerokości ryciny (ok. 620 px wysokości, Pełzacze ok. 710). Przy nagłówku 120 px od góry najniższa rycina kończy się ok. 920 px od góry, czyli mieści się w oknie przeglądarki na ekranie 1920 × 1080.
+- Do ok. 1240 px szerokości ekranu nic się nie zmienia; powyżej mapa zostaje w tym rozmiarze. Framer nie pozwala ustawić limitu zależnego od wysokości ekranu (maxWidth przyjmuje tylko px i %), więc na niskich ekranach (np. laptop 1440 × 900) ryciny mogą dalej sięgać dołu.
+
+## 2026-12-17 - ED Official, Locations (Phone): nagłówek przestał „latać”
+- Zgłoszenie Piotra (nagranie): na telefonie nagłówek „Discover the art on site” przesuwał się względem mapy przy scrollu. Przyczyna: Wrapper `pLJXWn4ta` ma na Phone padding górny 120 px, a ramka z nagłówkiem nad kafelkami (title layer `yJ0fsTUQF`) była przypięta 200 px od góry (wartość z Desktop). Kopia sticky z nagłówkiem zaczynała się więc 80 px niżej niż sticky z mapą i odklejała się w innym momencie. Poprawka: `yJ0fsTUQF` na Phone top **120 px** (D/T dalej 200).
+- Zasada: top ramki `yJ0fsTUQF` = padding górny Wrappera na danym breakpoincie.
+- Ramka map frame na Phone jest szersza od ekranu (162,9 %), bo ryciny na telefonie zawsze wystawały w prawo (widać ok. 61 % ryciny). Na D/T ramka mieści się w szerokości strony - stąd inny wygląd ramki w edytorze.
+
+## 2026-12-17 - ED Official, Locations: ryciny bez pustego pasa u góry, mapa na środku ekranu
+- Decyzja (Piotr): z rycin usunięty pusty pas nad rysunkiem, jedną wspólną linią cięcia (378 px z 1930, tam zaczyna się najwyższa - Słoneczny Stwór), żeby ryciny były równej wysokości i nakładały się przy przejściach. Nowe pliki 3230 × 1552: `stado-herd-ciete.webp`, `sloneczny-stwor-ciete.webp`, `klos-ciete.webp`; Pełzacze `mapa-4-pelzacze-v10-ciete.webp` 3230 × 1612 (cięte 318 px, bo wyświetlana o 14 % większa). Kopie: project-files `ewa-dabrowska/mapa-przyciecie/`.
+- Map frame `R9mXNEqJ8`: warianty 1300 × 623,6 px (górna krawędź = góra rysunku), Pełzacze wys. 118,57 %, pinezki Y 44,12 % (Pełzacze 44,64 %) - te same miejsca na rysunkach. Instancje i kopia `Xz6xhrCud`: proporcje 2,08.
+- Mapa wyśrodkowana względem wysokości ekranu na D/T/P (Piotr: „obrazek wyśrodkowany względem wysokości ekranu”): ramki sticky `xvrSBsd1Q` i kopia `xqzW9nrhj` na D/T distribution center, padding 0 (wcześniej start + 120 px od góry); spacer = wysokość tytułu równoważy nagłówek, więc na środku jest sama rycina. Nagłówek 40 px nad mapą (Phone 80 px), jak dotąd.
+
+## 2026-12-17 - ED Official, Locations: Pełzacze bez powiększenia o 14 %
+- Decyzja (Piotr: „tak, ale niech pinezka się nie ruszy”): rycina Pełzaczy ma ten sam rozmiar co pozostałe (warstwa 100 % × 100 %, bez przesunięcia 6 px). Pinezka stoi w tym samym miejscu rysunku (przeliczona).
+- Przy okazji wszystkie 4 ryciny przycięte jeszcze raz wspólną linią **360 px** (zamiast 378), bo bez powiększenia rysunek Pełzaczy zaczyna się najwyżej (grzbiet gór). Pliki `*-ciete2.webp`, 3230 × 1570 (kopie w project-files `ewa-dabrowska/mapa-przyciecie/`). Warianty map frame 1300 × 631,9 px, pinezki Y 44,76 % (Pełzacze 43,16 %), instancje proporcje 2,06.
+
+## 2026-12-17 - ED Official, Locations: szersza mapa na dużych ekranach, środek pod menu
+- Decyzja (Piotr, karta „Środek pod menu, 1280 px”): limit szerokości mapy (instancja `sfWs_OIYt` i kopia `Xz6xhrCud`, D/T) **1280 px** (wcześniej 1040). Żeby nagłówek nie wjeżdżał pod menu z logo, ramki sticky `xvrSBsd1Q` i `xqzW9nrhj` na D/T mają padding górny **100 px** (miejsce na menu) - mapa jest wyśrodkowana w przestrzeni pod menu, nie na całej wysokości ekranu. Phone bez zmian.
+
+## 2026-12-17 - Figma: ryciny z Framera do dorysowania z prawej
+- Prośba Piotra: ryciny mają być dorysowane z prawej, żeby mogły iść na całą szerokość ekranu przy tej samej wysokości. W Figmie „E.D. Web”, strona `logo`, ramka `880:6` (nad `855:454`): 4 ryciny PNG dokładnie z ED Official (`*-ciete2` / `mapa-4-pelzacze-v10-ciete2`, 3230 × 1570), a obok każdej czerwony prostokąt **311 × 1570 px** = brakujące 8,8 % (mapa ma 91,224 % szerokości, 3230 × 8,776 / 91,224 ≈ 311).
+- Uwaga: powyżej ok. 1403 px szerokości okna mapa ma limit 1280 px, więc pas po prawej jest tam szerszy niż 8,8 %.
+- (cd., 2026-12-17) Prośba Piotra: wersje poszerzone o **450 px** (3680 × 1570) na prawo od obecnych w tej samej ramce `880:6` (obrazy `883:2`-`883:5`). Jak: zamiast doklejać kopie (dawały widoczne klony domów, ludzi, budynków), w prawej części ryciny (x 1400-3230) wstawione 450 pionowych „szwów” przechodzących przez puste miejsca między kreskami - rysunek rozsuwa się w poziomie, kreski zostają nietknięte, linie i brzegi idą ciągle. Lewa część (do x 1400) bez zmian; rzeczy po prawej przesunięte w prawo (do 450 px przy krawędzi), więc **pinezka po prawej stronie ryciny po podmianie wymagałaby przeliczenia**. Skrypt `content/mapy/rozszerzenia-skrypty/szersze_450_seams.py`, pliki w project-files `ewa-dabrowska/ryciny-png-poszerzone-450/`. Framer bez zmian.
+- (cd., 2026-12-17) Piotr: w poszerzonym Kłosie rzeka zrobiła się za szeroka (szwy szły przez pustą wodę). Kłos zrobiony jeszcze raz z szwami tylko na prawo od prawego brzegu (x 2050-3230) - rzeka ma oryginalną szerokość. Obraz `883:4` w Figmie podmieniony. Zasada: przy rozsuwaniu szwami wykluczać duże puste płaszczyzny (woda, niebo), bo to one rosną.
+
+## 2026-12-17 - ED Official, Locations: szerokie ryciny od Piotra (3540 × 1570)
+- Piotr przygotował szersze ryciny „na całą szerokość” (proporcje ok. 2,25 : 1): `1_herd-szerokie.webp`, `2_sloneczny-szerokie.webp`, `3_klos-szerokie.webp`, `4_pelzacze-szerokie.webp` (kopie w project-files `ewa-dabrowska/mapa-przyciecie/`). Herd, Słoneczny i Kłos mają względem poprzednich obcięte 124 px z lewej i dorysowaną prawą część; Pełzacze bez przesunięcia.
+- Map frame `R9mXNEqJ8`: warianty 1424,8 × 631,9 px (wysokość bez zmian). Pinezki X: Herd/Słoneczny/Kłos **23,62 %**, Pełzacze **23,76 %** (Y bez zmian 44,76 / 43,16 %) - te same miejsca rysunku. Instancja i kopia `Xz6xhrCud`: D/T szer. **100 %**, maxWidth **1403 px**, proporcje 2,25; Phone **178,5 %**. Wysokość mapy taka jak wcześniej, szerokość wypełnia sekcję (do limitu).
+
+## 2026-12-17 - ED Official, Locations: nowa rycina Herd („1 herd 2”)
+- Piotr podmienił pierwszą rycinę: `1_herd-2.webp` (3540 × 1570, kopia w project-files `ewa-dabrowska/mapa-przyciecie/`). Rysunek przesunięty o 44 px w lewo względem poprzedniego szerokiego pliku, więc pinezka Herd `mKOdqZRCM` X **22,38 %** (Y bez zmian 44,76 %) - to samo miejsce rysunku, wszystkie 10 wariantów.
+- Przy okazji rozstawione warianty map frame na canvasie komponentu (co 1524 px, Phone w drugim rzędzie, top 800), bo po poszerzeniu nachodziły na siebie.
+
+## 2026-12-17 - ED Official, Locations: zanik dolnej krawędzi ryciny Pełzaczy
+- Prośba Piotra: dół czwartej ryciny ma łagodnie zanikać na całej szerokości, jak w Słonecznym Stworze. Zrobione w pliku: przezroczystość maleje płynnie od wys. 1000 px do 1500 px (z 1570), krzywa dobrana do zaniku Słonecznego. Plik `4_pelzacze-zanik.webp` (kopia i podgląd w project-files `ewa-dabrowska/mapa-przyciecie/`), podmieniony we wszystkich 10 wariantach map frame. Pinezka bez zmian.
+
+## 2026-12-17 - ED Official, Locations: odstęp na końcu sekcji
+- Zgłoszenie Piotra (nagranie): na końcu sekcji stopka podjeżdżała pod ostatnią rycinę i ją przycinała. Wrapper `pLJXWn4ta` dostał padding dolny **160 px** (D/T) / **120 px** (Phone), więc mapa odkleja się wcześniej i pod nią zostaje wolne miejsce przed stopką.
+- Ramka z nagłówkiem nad kafelkami `yJ0fsTUQF`: bottom = ten sam padding (160 / 120), żeby nagłówek odklejał się razem z mapą. Zasada: top i bottom `yJ0fsTUQF` = padding górny i dolny Wrappera na danym breakpoincie.
+
+## 2026-12-17 - ED Official, Locations: pinezki 30 px w lewo
+- Prośba Piotra: wszystkie 4 pinezki przesunięte o 30 px w lewo (liczone w komponencie map frame, szer. 1424,8 px = 2,11 %; na stronie przesunięcie skaluje się z mapą). Nowe X: Herd **20,27 %**, Słoneczny i Kłos **21,51 %**, Pełzacze **21,65 %**, we wszystkich 10 wariantach.
+
+## 2026-12-17 - ED Official, Locations: pinezki w jednym miejscu na wszystkich mapach
+- Zgłoszenie Piotra: „na każdym obrazku pinezki są w innym miejscu”. Po podmianie na szerokie ryciny pinezki były przeliczane osobno pod każdy rysunek, więc na ekranie stały w różnych miejscach. Teraz wszystkie 4 mają tę samą pozycję: X **21,51 %**, Y **44,76 %** (pozycja Słonecznego i Kłosa), we wszystkich 10 wariantach. Herd przesunął się o ok. 18 px w prawo, Pełzacze o ok. 10 px w dół (w skali komponentu).
+
+## 2026-12-17 - ED Official, Locations: zanik dołu Kłosa, słabszy zanik Pełzaczy
+- Korekta Piotra: zanik dołu miał dostać Kłos (czwarta mapa w obecnej kolejności). Kłos: `3_klos-zanik.webp`, przezroczystość maleje od 1000 do 1500 px (z 1570), jak w Słonecznym Stworze.
+- Pełzacze: zanik zostaje, ale słabszy - `4_pelzacze-zanik2.webp`, zaczyna się dopiero od 1200 px i łagodniej schodzi do dolnej krawędzi. Oba pliki we wszystkich 10 wariantach; kopie i podgląd w project-files `ewa-dabrowska/mapa-przyciecie/`.
+
+## 2026-12-17 - ED Official, Locations: mniejsza pinezka na telefonie
+- Wybór Piotra (karta): na Phone pinezka **20 × 27 px** (wcześniej 25 × 34, Desktop/Tablet bez zmian). Zmienione w 5 wariantach „(Phone)” map frame: ramka pinezki szer. 20 px, SVG 20 × 27 px (przypięte do dołu, więc czubek zostaje w tym samym miejscu).
+
+## 2026-12-17 - ED Official, Locations (Phone): koniec sekcji w połowie odstępu pod mapą
+- Prośba Piotra: na telefonie na koniec scrolla sekcji tło poniżej ma podjechać do połowy odległości między dolną krawędzią ryciny a dolną krawędzią ekranu (mapa jeszcze stoi). Rozwiązanie bez kodu: ramki sticky `oDR5W1m24xvrSBsd1Q` i kopia `oDR5W1m24xqzW9nrhj` mają na Phone wysokość **85vh** i padding górny **104 px** (mapa dalej mniej więcej na środku ekranu), Wrapper bez dolnego paddingu, `yJ0fsTUQF` bottom 0. Sekcja kończy się więc na 85 % wysokości ekranu, a mapa zaczyna odjeżdżać dopiero wtedy.
+- Przybliżenie: dokładne „pół odstępu” zależy od proporcji ekranu (Framer nie liczy wzorów); dobrane pod typowy telefon ok. 390 × 750, na bardzo wysokich ekranach różnica do ok. 25 px.
+
+## 2026-12-18 - ED Official, Locations (D/T): większy odstęp na końcu sekcji
+- Zgłoszenie Piotra (nagranie, Desktop, niskie okno): przy końcu strony i scrollu w górę dolny pasek stopki zasłaniał dół ryciny. Pasek wysuwa się na końcu strony i chowa z opóźnieniem 0,8 s (override `withFooterReveal`), więc przez chwilę leży na mapie. Wrapper `pLJXWn4ta` na D/T: padding dolny **320 px** (wcześniej 160), `yJ0fsTUQF` bottom 320 - mapa odjeżdża w górę wcześniej i zostaje wolne tło nad stopką. Phone bez zmian (85vh, wpis z 2026-12-17).
+
+## 2026-12-18 - ED Official, Home (Phone): tekst „A multidisciplinary art…” skakał przy scrollu - zastąpione wpisem niżej
+- Zgłoszenie Piotra (nagranie, Phone): tekst intro w sekcji Projects przy przyklejaniu sceny podskakiwał w górę (wychodził za pasek „Explore projects”) i wracał.
+- Przyczyna: na Phone Scroll Transform tekstu (`lMfzssFrBuhIbD45Iz`, viewport start) zaczynał się od znacznika `intro-drift-start` `nrVv4bzW4`, który siedzi wewnątrz sticky „Pinned stage”. Cel w ramce sticky zmienia położenie w trakcie przyklejania (ta sama lekcja co przy Hero 2026-11-29).
+- Poprawka: nowy znacznik **`intro-drift-start-phone`** `EPV5gjzSB` (1 px, absolute, top 0) bezpośrednio w Scroll runway (nie sticky). Na Phone pierwszy krok efektu celuje w niego (y −340 px), drugi bez zmian (`depth-entry-range`, y 0). Desktop / Tablet bez zmian (dalej `nrVv4bzW4` → `intro-drift-range`). Cofnięcie: historia wersji Framera.
+
+## 2026-12-18 - ED Official, Locations: naprawa początku sekcji (ucięty nagłówek)
+- Zgłoszenie Piotra (nagranie): po zwiększeniu dolnego odstępu do 320 px popsuł się scroll górnej części sekcji - nagłówek wchodził schowany pod poprzednią sekcję. Przyczyna: ramka `aYLp96gD_` (w „Locations section background”) miała stałą wysokość **4600 px**, wyśrodkowanie i przycinanie; Wrapper urósł ponad 4600 px, więc wystawał równo górą i dołem, a górna część była obcinana.
+- Poprawka: `aYLp96gD_` wysokość **auto** na D/T/P (sekcja dopasowuje się do treści, teraz ok. 5050 px na Desktop). Zasada: nie dawać tej ramce stałej wysokości.
+
+## 2026-12-18 - ED Official, Home (Phone): tekst „A multidisciplinary art…” stoi w miejscu - 🟡 do sprawdzenia w Preview
+- Drugie nagranie Piotra (po poprawce wyżej): skok zniknął, ale tekst dalej jechał z góry sceny na środek. To był zaprojektowany „dryf”: Scroll Transform zaczyna od y −340 px (tekst tuż pod paskiem „Explore projects”) i dojeżdża do y 0, kiedy wchodzą zdjęcia. Piotr chce, żeby tekst stał.
+- Decyzja: na Phone oba kroki efektu mają **y 0** (`lMfzssFrBuhIbD45Iz`), więc tekst wjeżdża razem ze sceną i stoi na środku. Efekt i znacznik `EPV5gjzSB` zostają (łatwo przywrócić dryf, wpisując −340 w pierwszy krok). Desktop / Tablet bez zmian (tam dryf kończy się w ~80 px scrolla, zanim scena się przyklei).
+
+## 2026-12-18 - ED Official, About: druga sekcja (tekst sticky + pionowe zdjęcie Ewy) - 🟡 scroll do sprawdzenia w Preview
+- Opis Piotra (głosowo): dwie kolumny. Lewa: tekst na kilka linijek, maks. 2-3 style, sticky. Prawa: wyższe zdjęcie Ewy na całą kolumnę. Przy scrollu tekst stoi, zdjęcie jedzie, aż jego dolna krawędź zrówna się z dołem tekstu; potem obie kolumny jadą razem.
+- Budowa (natywnie, bez kodu), `Section 2` `sO7OTbyM1`: stack poziomy, wyrównanie do góry, gap 40, padding 120/40, overflow visible (konieczne dla sticky). Tablet: gap 24, padding 96/24. Phone: stack pionowy (tekst nad zdjęciem, bez sticky), gap 40, padding 64/16.
+- `Kolumna tekstu` `w3n1ApjW1` (1fr × 1fr, relative) > `Tekst (sticky)` `lbBjgSq6I` (sticky, top 120 / Tablet 96, szer. 100%, gap 24, padding-right 80 / Tablet 24 / Phone 0). Zasada: ramka sticky nie może mieć szerokości 1fr, dlatego siedzi w zwykłej kolumnie.
+- Teksty (3 style): etykieta „Biography” `hfDp1fDum` (Heading 2), lead `N6gdawDie` (Body 2, kolor ustawiony ręcznie na Text Black, bo preset jest domyślnie biały), dwa akapity `W8cKobBEW`, `SjW000TfW` (Heading 4). **Tekst roboczy** po angielsku, fakty tylko z `content/bio.md`. TODO: ostateczna treść od Piotra / Ewy.
+- `Zdjęcie Ewy` `cBNhnxdUx`: 1fr, wysokość „fit image”, plik `ewa-portret-pionowy-stado-las.jpg`, alt „Ewa Dąbrowska standing in a forest among the sculptures of her work Herd”. TODO: autor zdjęcia.
+- Sprawdzone na screenshotach D/T/P (układ, ogonki). Samego przyklejania nie widać na screenshotach - Piotr sprawdza w Preview. Zmiany w głównej wersji (brak branchy), nieopublikowane.
+
+## 2026-12-18 - ED Official, About: pierwsza sekcja ułożona jak intro na Projects
+- Prośba Piotra (głosowo): „About” i tekst „A Sculptor Working with the Forest Floor” mają być sformatowane tak samo jak analogiczne teksty na Projects; grafika ma nie być częścią stacka z tekstem, tylko osobno, absolute, niżej - linia podłogi na tej samej wysokości co kreska pod grafikami na Projects.
+- Tekst: wyśrodkowany jak na Projects (te same presety co wcześniej: Heading 2 + statement `SMF_u1Uak`; statement szer. 1fr, max 417 px, gap 12 / Phone 8). `Intro kompozycja` `QA6Kweq5F`: wysokość 1fr, stack pionowy, środek, padding-top 40 (Phone: padding-bottom 140) - kopia ustawień „Intro hero” z Projects. Sekcja `fNRC4CKvW`: padding-bottom 69 px (tyle zajmuje na Projects pasek Grid / List), gap 0; Phone 85vh jak Projects (D/T 88vh).
+- Grafika `Brzoza i Ewa` `i3pP5QGYM` przeniesiona bezpośrednio do sekcji: absolute, bottom 26,5 px (Phone 27), wyśrodkowana (centerAnchorX 50 %), szerokość 1120 px (Tablet 746 px, Phone 100 %) - tak jak kontener grafik na Projects - a brzoza i Ewa odsunięte paddingiem z lewej: 180,9 px (Tablet 112,9, Phone 66,9). Dzięki temu **pień brzozy wypada w przerwie między nogami Słonecznego Stwora** z Projects (prośba Piotra: przy przejściu Projects -> About drzewo pojawia się na środku stwora). Zmierzone na screenshotach: pień x = 246,5 / 170,5 / 92,5 px (D 1200 / T 810 / P 390), przerwa między nogami 246,3 / 170,3 / 92,3. Krótka ziemia `wZDKkDWCW`: left 20,9 px, szer. 454,8 (Tablet: left -8, szer. 415,7, żeby zaczynała się na marginesie strony). Długa ziemia `kc3MFFlN1` (tylko Phone) też w sekcji: bottom o 1,3 px mniej, left/right = margines strony. Dawny stack `Rx4SJMEK8` to teraz „Tekst (wrapper)”.
+- Linia podłogi zmierzona na screenshotach względem kreski `bar-line` na Projects (D/T/P) - ta sama wysokość, o ile obie sekcje mają tę samą wysokość vh. Zasada: zmiana wysokości intro na jednej stronie = ta sama zmiana na drugiej.
+- Zasada: przesunięcie stwora na Projects = to samo przesunięcie paddingu grafiki na About. Wcześniejsze ustalenia o układzie „tekst do prawej + grafika w jednym stacku” i padding 62 px są nieaktualne.
+
+## 2026-12-18 - ED Official, About: linia podłogi od lewego marginesu strony
+- Prośba Piotra: kreska podłogi ma sięgać do lewej krawędzi ekranu minus padding boczny (zamiast 180 px przed pniem). Prawy koniec bez zmian (65 px za butem Ewy).
+- Budowa: ramka `kc3MFFlN1` „Ziemia (od lewego marginesu)” w sekcji - absolute, left 40 px (Tablet 24), szerokość 50 %, bottom 25,2 px, stack poziomy z padding-right 124,3 px (Tablet 0). W środku krótka ziemia `wZDKkDWCW` (relative, 1fr, przycinana). Dzięki temu lewy koniec trzyma margines strony, a prawy trzyma się grafiki przy każdej szerokości okna. Na Tablecie prawy koniec wypada ok. 54 px za butem (Framer nie przyjmuje tu ujemnego paddingu ani pozycji w %).
+- Phone bez zmian: ta sama ramka, left/right 16 px, widoczna długa ziemia `DE9hM31K_`, krótka ukryta. Wpis wyżej o `wZDKkDWCW` (left 20,9 / szer. 454,8) jest nieaktualny.
+
+## 2026-12-18 - ED Official, About: linia podłogi nie przesuwa się przy zmianie szerokości okna
+- Prośba Piotra: linia z kreskami trawy ma stać w miejscu (względem drzewa i Ewy), a przy poszerzaniu okna ma się tylko odsłaniać jej ucięta część z lewej.
+- Zmiana: w ramce przycinającej `wZDKkDWCW` kształt ziemi (1801 px) jest dosunięty do prawej (distribution end) na Desktop i Tablet. Prawy koniec linii jest związany ze środkiem strony tak jak grafika, lewy jest ucinany na marginesie strony. Phone: kształt dosunięty do lewej (grafika też trzyma się lewej krawędzi).
+- Stan canvasu po ręcznych zmianach Piotra w tej samej chwili (nie ruszać bez pytania): w `i3pP5QGYM` kolejność to teraz **Ewa, potem Brzoza**, a padding-left na Desktopie = 60 px. Pień nie wypada już w przerwie między nogami stwora z Projects (Desktop ok. 306 px zamiast 246). Prawy koniec linii kończy się ok. 186 px za pniem (Desktop). Do ustalenia z Piotrem.
+
+## 2026-12-18 - ED Official, Projects: kreska pod grafikami w kolorze linii ziemi z About
+- Prośba Piotra: kreska w intro na Projects ma mieć ten sam kolor co linia ziemi na About.
+- Zmiana: w komponencie „bar-line (switch)” `njZpInVQw` wypełnienie kreski (`zY2DMM6gd`, oba warianty) = token „Grafiki liniowe” `nsNStuS4a` (było Text Black). Obie instancje na Projects (`WFixoUnFc`, `om5ycbTjT`) mają krycie 100 % zamiast 36 % na D/T/P - to krycie robiło szary kolor. Komponent jest używany tylko na Projects. Grubość kreski (3 px, maska) bez zmian.
+
+## 2026-12-18 - ED Official, About: trawa na ziemi tymczasowo ukryta
+- Prośba Piotra: ukryć tymczasowo trawę na ziemi na About.
+- Ukryte (visible = false, nic nie usunięte): wszystkie ścieżki kępek w kształtach ziemi `YdYlA8qD4` i `DE9hM31K_` (wszystkie dzieci poza pierwszą ścieżką, czyli samą linią) oraz 4 kępki u nasady brzozy (`k4zWLi12w`, `PUfc_E7jd`, `VAvdjiNTZ`, `Xoo4goVju`). Przywrócenie: włączyć widoczność tych ścieżek.
+
+## 2026-12-18 - ED Official, About: Ewa + brzoza jako jedna grupa absolute, w miejscu Słonecznego Stwora
+- Prośby Piotra: (1) grupa Ewa + drzewo ma stać mniej więcej tam, gdzie Słoneczny Stwór w intro na Projects; (2) ma to być jedna grupa kształtów wypozycjonowana absolutnie. Kolejność w grupie ustawił sam Piotr: **Ewa, potem brzoza**. To zastępuje wcześniejsze ustalenie „pień w przerwie między nogami stwora”.
+- Budowa: nowa ramka `tlQJg0rqY` „Pozycja grafiki (jak kontener grafik na Projects)” w sekcji `fNRC4CKvW`: absolute, wyśrodkowana, 1120 × 1 px (Tablet 746 px, Phone 100 %), bottom 26,5 px (Phone 27). W niej grupa `i3pP5QGYM` „Ewa i brzoza (grupa)”: absolute, szerokość auto, bez paddingu, bottom 0, left 72 px (Tablet 6,7, Phone 14). Lewa krawędź grupy = lewa krawędź stwora na Projects (grupa ma 229,8 px, stwór 230 px), przy każdej szerokości okna. Na Phone left 14, żeby but Ewy nie wychodził przed początek linii ziemi.
+- Linia ziemi `kc3MFFlN1`: padding-right 233,2 px (Tablet 95,5), czyli kończy się 65 px za brzozą.
+- Uzupełnienie (prośba Piotra, ta sama rozmowa): grupa `i3pP5QGYM` ma odpięte przypięcia do lewej, prawej i góry - trzyma tylko dół (bottom 0) i środek w poziomie: centerAnchorX 16,69 % kontenera 1120 px (Tablet 16,3 % z 746 px). To te same ustawienia co Słoneczny Stwór na Projects, więc przy zmianie szerokości okna przesuwa się identycznie. Phone: zostaje left 14 px, bo stwór na Phone też trzyma się lewej krawędzi.
+
+## 2026-12-18 - ED Official: kreska na Projects = ta sama linia co ziemia na About
+- Prośba Piotra: kreska na Projects ma być rysowana identycznie jak linia ziemi na About (ten sam kształt; na About jest tylko ucięta z prawej). Długość na Projects bez zmian. Efekty kreski mają zostać.
+- Zmiana w komponencie „bar-line (switch)” `njZpInVQw`: ramka `zY2DMM6gd` „stroke” nie ma już wypełnienia ani maski SVG. Jest ramką przycinającą (wys. 24 px, padding-bottom 8,4 px, stack od lewej), a w niej kształt `WFCISJvn6` ze ścieżką `MW1z7WwjH` - kopia ścieżki linii ziemi z About (`mIey9nvc8`: ten sam rysunek, grubość 1,53 px, token `nsNStuS4a`). Wysokość i padding dobrane tak, żeby linia leżała na tej samej wysokości co linia na About (zmierzone na screenshotach D/T/P).
+- Efekty nietknięte: warianty Visible / Hidden (skala 0, przejście 0,9 s), efekt scrolla na instancji `WFixoUnFc` (widok Grid) i statyczna instancja `om5ycbTjT` (widok List) oraz ich warunki widoczności.
+- About: kształt ziemi w `wZDKkDWCW` znów dosunięty do lewej (distribution start), żeby linia zaczynała się tym samym fragmentem rysunku co na Projects - przy przejściu między stronami linia się nie zmienia. Uwaga: gdyby trawa wróciła, kępki będą się przesuwać względem Ewy przy zmianie szerokości okna (to zastępuje wpis „linia nie przesuwa się…”).
+- Uwaga: ścieżka jest skopiowana, nie współdzielona. Zmiana rysunku linii na jednej stronie = ta sama zmiana na drugiej.
+
+## 2026-12-18 - About: linia podłogi sięga 20 px za lewą krawędź zdjęcia w sekcji 2
+- Decyzja (Piotr): kreska podłogi w intro About ma kończyć się odrobinę dalej niż lewa krawędź zdjęcia w sekcji 2.
+- Wykonanie: ramka „Ziemia (od lewego marginesu)” `kc3MFFlN1` - padding-right 233.2 (Desktop) / 95.5 (Tablet) zmieniony na 0. Ramka ma left = margines strony i szerokość 50%, więc koniec linii = środek strony + margines; zdjęcie zaczyna się w środku + pół odstępu kolumn. Wynik: Desktop 20 px za krawędź zdjęcia, Tablet 12 px, przy każdej szerokości okna. Phone bez zmian (linia na całą szerokość, układ pionowy).
+- Uwaga: jeśli zmieni się margines lub odstęp kolumn sekcji 2, zapas zmieni się razem z nimi (margines - pół odstępu).
+
+## 2026-12-18 - Linia podłogi (Projects i About): wypłaszczone najwyższe falki
+- Decyzja (Piotr): linia jest ok, ale najwyższe falki w górę i w dół mają być odrobinę wypłaszczone (płynnie, bez płaskich odcięć); najbardziej raziła falka w okolicy przełącznika Grid/List.
+- Wykonanie: ta sama nowa ścieżka `d` w trzech miejscach: Projects `MW1z7WwjH` (komponent bar-line), About `mIey9nvc8` oraz About Phone `FwDVdveYP`. Szczyt przy x≈712 obniżony z 9.6 do 10.6 i dołek za nim złagodzony (12.4 → 11.9, przesunięty na x≈783); pozostałe skrajne falki ściśnięte (dołki 12.4 → 12.22, szczyty 10.2 → 10.38). Rozpiętość falowania: ok. 3 px → ok. 1.8 px. Początek linii (y 11.3) bez zmian, więc wysokość linii na obu stronach została ta sama.
+- Zasada: linia na Projects i About ma mieć zawsze identyczną ścieżkę - zmiana kształtu = patch wszystkich trzech węzłów.
+- Dopisek (Piotr, ten sam dzień): „wypłaszcz jeszcze z 10%”. Wszystkie odchylenia ścieżki od poziomu 11.3 pomnożone przez 0.9 (dołki 12.22 → 12.13, szczyty 10.38 → 10.47; rozpiętość ok. 1.65 px). Te same trzy węzły.
+
+## 2026-12-18 - Projects: grafiki w intro 10 px niżej
+- Decyzja (Piotr): Słoneczny Stwór przypięty do dołu -42 (było -32.5), Stado -37 (było -27.5).
+- Wykonanie: `WheF2hMkF` bottom -42 (Desktop), `tXRDEnB9y` bottom -37 (Desktop; Tablet dziedziczy). Tablet miał własną wartość stwora (-33), więc dla spójności ze Stadem też przesunięty o 10: -43. Phone bez zmian (stwór -34, stado 12.5 - inny układ, grafiki nad przełącznikiem Grid/List).
+
+## 2026-12-18 - About intro: grafiki w trzech kolumnach jak na Projects
+- Decyzja (Piotr): grafiki w intro About mają się przesuwać przy skalowaniu tak samo jak na Projects, więc ten sam podział na 3 kolumny. Ewa z brzozą w kolumnie 1, kolumna 3 na coś później.
+- Wykonanie: ramka `tlQJg0rqY` przemianowana na „Images Absolute”: absolute, stack poziomy, left/right 40 (Tablet 24, Phone 40 = margines 16 + 24 jak na Projects), bottom 26.5 (Phone 27), wysokość 1 px. Kolumny 1fr: `FXZCkmLaG` „1 - Ewa i brzoza”, `AOOexWtKP` „2 - Space Middle”, `cpFshhLvo` „3 - (puste, na później)”.
+- Grupa `i3pP5QGYM` w kolumnie 1, przypięcia jak Słoneczny Stwór: Desktop środek kolumny (centerAnchorX 50%), Tablet right 9.5 (stwór ma right 12), Phone left -26 (stwór left -52.5). Pozycje przy 1200/810/390 praktycznie bez zmian (do 3 px).
+
+## 2026-12-18 - About: sekcja 2 - sticky, padding tekstu, pusta sekcja 3
+- Zgłoszenie (Piotr): sticky tekstu w sekcji 2 nie działa w Preview. Sprawdzone: struktura poprawna (kolumna tekstu ma pełną wysokość zdjęcia, „Tekst (sticky)” position sticky). Poprawki: Main `Iew9J7iGT` overflow ustawiony jawnie na visible; pod sekcją 2 dodana pusta „Section 3” `Nhg7RsXEU` (600 px, Tablet 480, Phone 320), żeby strona miała dokąd się przewijać. Działania sticky nie da się potwierdzić na zrzutach - do sprawdzenia w Preview.
+- Decyzja (Piotr): +40 px górnego paddingu dla grupy tekstu w lewej kolumnie. `lbBjgSq6I` padding-top 40 (Desktop, Tablet); sticky top zmniejszony o 40 (120 → 80, Tablet 96 → 56), żeby przyklejony tekst stał w tym samym miejscu ekranu co wcześniej. Phone bez paddingu (układ pionowy).
+
+## 2026-12-18 - Lenis na każdej stronie; dodany na About
+- Decyzja (Piotr): komponent Lenis (smooth scroll) ma być na wszystkich stronach projektu, ustawiony jak na Projects.
+- Wykonanie: na About dodana instancja `M7tS7BLk4` jako pierwsze dziecko breakpointu, nad „Main”: absolute, top 0 (+ left 0, bo API wymaga pinu poziomego), zIndex 1, smooth on, intensity 10, infinite off. Zasada dopisana do CLAUDE.md projektu.
+- Do zrobienia: sprawdzić pozostałe strony (Home, strony prac itd.), czy mają Lenis - zob. backlog.
+
+## 2026-12-18 - Projects: padding pod kreską 28 → 40; About dopasowane
+- Decyzja (Piotr): dolny padding pod kreską na Projects 40 px (było 28); grafika na About ma pójść za tym, bo kreski muszą być w tym samym miejscu.
+- Wykonanie Projects: `p9JAqmb4w` „view-switch-bar” padding-bottom 40 (wszystkie breakpointy dziedziczą).
+- Wykonanie About (wszystko +12 px): ziemia `kc3MFFlN1` bottom 37.2 (Phone 37.7), „Images Absolute” `tlQJg0rqY` bottom 38.5 (Phone 39), padding-bottom sekcji intro `fNRC4CKvW` 69 → 81 (żeby tekst intro też został na wysokości tekstu z Projects).
+- Zasada: zmiana wysokości/paddingu paska z kreską na Projects = ta sama poprawka trzech wartości na About.
+
+## 2026-12-18 - About sekcja 2: prawdziwa przyczyna niedziałającego sticky
+- Przyczyna: „Tekst (sticky)” `lbBjgSq6I` miał `position: sticky`, ale odstęp był wpisany jako zwykły pin `top`, który Framer przy sticky ignoruje. Sticky potrzebuje osobnej właściwości `positionStickyTop` (w panelu: Position → Sticky → Top). Bez niej element się nie przykleja. Stopka w szablonie działa, bo ma `positionStickyBottom: 0`.
+- Naprawa: `positionStickyTop` 80 px (Desktop), 56 px (Tablet), pin `top` usunięty. Phone bez sticky (układ pionowy). Po zmianie zrzut samej sekcji pokazuje tekst odsunięty o 80 px od góry widoku, czyli sticky jest aktywne; pełne przewijanie do potwierdzenia w Preview.
+- Zasada dla API Framera: sticky = `position: "sticky"` + `positionStickyTop/Bottom/Left/Right`, nigdy `top/bottom`.
+- Wcześniejsze próby (overflow visible na Main, pusta sekcja 3) nie były przyczyną; zostają, bo nie szkodzą, a sekcja 3 jest potrzebna jako wypełniacz.
+
+## 2026-12-18 - About: kurtka Ewy z wypełnieniem, Ewa nad brzozą
+- Stan po ręcznych zmianach Piotra: grupa `i3pP5QGYM` nie jest już stackiem (230 × 365.5 px), Ewa `BjxA2B3Vf` left 9 / bottom -0.5, Brzoza `xKaK4bjH9` right 58 - pień wchodzi za prawe ramię Ewy. „Images Absolute” ma wysokość 200 px i wyrównanie end, kolumna 1 wysokość 1 px.
+- Decyzja (Piotr): kurtka (tułów + ramiona) ma mieć wypełnienie i zasłaniać drzewo; cała Ewa nad drzewem.
+- Wykonanie: w wektorze Ewy nowa ścieżka `lQCeVuaZz` „Kurtka - wypełnienie (zasłania drzewo)” jako najniższa warstwa: zamknięty obrys złożony z istniejących linii kurtki (zewnętrzne krawędzie rękawów, mankiety, wewnętrzne krawędzie przedramion, boki tułowia, dół, kołnierz), fill = token tła strony `qchUt9AVM`, bez obrysu. Szczeliny między przedramieniem a tułowiem i dekolt bez wypełnienia. Linie bez zmian. Kolejność w grupie: Brzoza, potem Ewa (Ewa na wierzchu).
+- Poprawka przy okazji: repliki grupy na Tablecie i Phone miały szerokość auto (pozostałość po stacku) i grafika się rozjechała - ustawione 230 px jak na Desktopie.
+- Uwaga: dłonie, spodnie i głowa nie mają wypełnienia; jeśli drzewo trafi za nie, będzie prześwitywać.
+
+## 2026-12-18 - About: dwie dodatkowe brzozy i krzew
+- Decyzja (Piotr): po prawej od brzozy dodać dwa drzewa (jedno prawie takie samo, jedno mniejsze) i krzew do kolan. Dłoni Ewy nie wypełniać.
+- Wykonanie (w grupie `i3pP5QGYM`, wszystko przypięte left + bottom, bez wypełnienia kontenera):
+  - `sYvpSR9N3` „Brzoza 2”: kopia ścieżek brzozy w skali 0.94, odbita w poziomie; left 205, bottom 0.2.
+  - `hZ7q_pkRk` „Brzoza 3 (mniejsza)”: kopia w skali 0.6; left 262, bottom 1.2.
+  - `gHae9avB5` „Krzew (do kolan)”: nowy rysunek 56 × 90 px (5 łodyg + 7 gałązek, stroke 1.53 / 1.41, token `nsNStuS4a`); left 298, bottom 0.9.
+- Uwagi z API: nowy ShapeContainerNode dostaje domyślnie biały fill (zasłania linię ziemi) - trzeba ustawić `fill: null`; pin `bottom` działa dopiero po `top: null`. Nowa PathNode z fill dostaje domyślny obrys #AAA - ustawić `strokeColor: null`.
+- Elementy wystają w prawo poza ramkę grupy (230 px) - celowo, żeby nie zmieniać przypięcia grupy. Phone: krzew kończy się ok. 22 px przed prawą krawędzią.
+
+## 2026-12-18 - About: sylwetka Ewy, pełna kreska, sticky wyżej, propozycje drzew (ED Official)
+- Ewa `BjxA2B3Vf`: nowa ścieżka `Y0JdXZSIK` „Sylwetka - wypełnienie (zasłania drzewa)” jako najniższe dziecko - zamknięty obrys całej postaci (głowa, kurtka, dłonie, spodnie, buty) z wypełnieniem kolorem tła, bez obrysu. Dzięki temu Ewa zasłania drzewa w każdym położeniu. Przerwa między nogami zostaje pusta. Stare wypełnienie kurtki `lQCeVuaZz` zostało (nie przeszkadza).
+- Kreska ziemi `kc3MFFlN1`: pełna długość jak na Projects - left/right 40 (Tablet 24), szerokość 100 px przy obu pinach (tak jak Phone). Uwaga: `width: auto` chowa kreskę, `width: null` jest odrzucane.
+- Sticky tekstu w sekcji 2 `lbBjgSq6I`: `positionStickyTop` 80 -> 56 (Tablet 56 -> 40), żeby tekst zatrzymywał się wyżej.
+- Propozycje kompozycji drzew wokół Ewy: 8 wariantów jako obrazki (bez zmian we Framerze), w dwóch seriach: A z kreską ziemi, B bez kreski z samą trawą. Głębia tylko w wariantach 3, 5 i 7. Pliki: `/mnt/project-files/ewa-dabrowska/about-propozycje-A-kreska.png` i `about-propozycje-B-trawa.png`. Czekamy na wybór Piotra.
+
+## 2026-12-18 - About sekcja 2: zdjęcie Ewy w ramce, przycięte tylko z lewej (ED Official)
+- Zdjęcie `cBNhnxdUx` włożone w nowy stack `pFjenpbkA` „Zdjęcie Ewy - ramka (przycina tylko z lewej)”: szerokość 1fr, wysokość auto (fit), stack poziomy z rozkładem „end”, overflow hidden.
+- Zdjęcie: szerokość 107,5 %, wysokość fit-image. Dzięki wyrównaniu do prawej nadmiar ucinany jest tylko z lewej (ok. 7 % szerokości), dół, góra i prawa strona zostają całe. Dłoń Ewy nieprzycięta (zapas ok. 15-20 px na Desktop). Nie zwiększać powyżej ok. 108,5 %, bo utnie dłoń.
+- Zdjęcie jest przez to wyższe (Desktop ok. 875 zamiast 810 px) - Piotr to akceptuje, dłuższy efekt sticky tekstu.
+- `aspectRatio` na ramce z wysokością auto jest odrzucane przez Framera.
+
+## 2026-12-18 - About: druga runda propozycji drzew
+- Piotr odrzucił głębię (drzewa w tle) i świerki. Zostają tylko istniejące brzozy i istniejący krzew, w jednym planie, różnie ułożone po bokach Ewy.
+- Nowe 8 propozycji (obrazki, bez zmian we Framerze): `/mnt/project-files/ewa-dabrowska/about-propozycje-2-A-kreska.png` (z kreską) i `about-propozycje-2-B-trawa.png` (bez kreski, z trawą). Czekamy na wybór.
+- Trzecia runda (2026-12-18): Piotrowi najbliższy jest obecny układ (Ewa przed trzema brzozami + krzew), ale „czegoś brakuje”. 8 iteracji tego układu: `/mnt/project-files/ewa-dabrowska/about-propozycje-3-A-kreska.png` i `about-propozycje-3-B-trawa.png`. Świerki (dawny wariant A6) odrzucone na stałe.
+- Czwarta runda (2026-12-18), feedback Piotra do rundy trzeciej: odpadają 3, 4 i 8. Zostają 1, 2, 6, 7, każdy z poprawką: środkowa brzoza (druga od prawej) niższa (ok. 0,8) i lekko odsunięta; w 6 Ewa bardziej w prawo, mała brzoza wygląda zza niej; w 7 drzewa bliżej siebie. Pary oryginał/poprawiony: `/mnt/project-files/ewa-dabrowska/about-propozycje-4-A-kreska.png` i `about-propozycje-4-B-trawa.png`. Czekamy na wybór.
+- 2026-12-18: sticky tekstu w sekcji 2 About `lbBjgSq6I` jeszcze wyżej: `positionStickyTop` 56 -> 32 (Tablet 40 -> 24). Ramka ma też 40 px górnego paddingu, więc etykieta staje 72 px (Tablet 64 px) od góry okna.
+- 2026-12-18: ramka tekstu sticky `lbBjgSq6I` - górny padding 40 -> 12 px (Desktop i Tablet). Etykieta „Biography” staje teraz 44 px od góry okna (Tablet 36 px). Skutek uboczny: w spoczynku tekst zaczyna się 28 px wyżej, bliżej górnej krawędzi zdjęcia.
+- 2026-12-18: usunięta etykieta „Biography” (`hfDp1fDum`) z tekstu w lewej kolumnie sekcji 2 About (prośba Piotra). Tekst zaczyna się od akapitu wstępnego.
+
+## 2026-12-18 - ED Official: cieńsza kreska ziemi, kolejność i odstęp linków w nawigacji
+- Kreska ziemi 1,53 -> 1,2 px na About (`mIey9nvc8`, `FwDVdveYP`) i Projects (`MW1z7WwjH`), wszystkie breakpointy (prośba Piotra: kreska wyglądała nierówno).
+- navi-top (`kXt1_NbzS`), ramka `nav-links` `X8S4AIqjW`: kolejność linków zamieniona na Projects, About (oba warianty Navi white / Navi black).
+- Odstęp linków od hamburgera (zmienna komponentu „Links-hamburger gap” `vb3meuboG`) na instancji top-bar w szablonie Navi-Footer: 24 -> 144 px na Desktop `k71iw8WZV`, Tablet landscape `JtKXhT5kRk71iw8WZV` i Tablet `HP104kvZBk71iw8WZV`. Phone `WqXfnilYrk71iw8WZV` bez zmian (18 px).
+- Do obserwacji: pasek nawigacji jest fixed (68 px) i wraca przy scrollu w górę, a tekst sticky w sekcji 2 About staje 44 px od góry - może wtedy wchodzić pod logo.
+- 2026-12-18, układ drzew na About, piąta runda: Piotr odrzucił 7a, 7b, 6b i 2b. W grze zostają 1a (obecny układ), 1b, 2a i 6a: `/mnt/project-files/ewa-dabrowska/about-propozycje-5-A-kreska.png` i `about-propozycje-5-B-trawa.png`. Czekamy na wybór.
+- 2026-12-18: z akapitu wstępnego bio na About (`N6gdawDie`) usunięte „(b. 1989, Warsaw)” (prośba Piotra). Piotr chce skrócić tekst do dwóch akapitów i sam wskaże, co wyciąć - czekamy na jego wskazanie (teraz są trzy: lead, body 1 `W8cKobBEW`, body 2 `SjW000TfW`).
+- 2026-12-18: bio na About, body 1 `W8cKobBEW`: lista państw zastąpiona przez „have been made in places across Europe.” (prośba Piotra). Uwaga: na dawnej liście była Armenia, którą nie zawsze zalicza się do Europy. Dalej trzy akapity, Piotr dyktuje kolejne skróty.
+- 2026-12-18: poprawka brzmienia w body 1 `W8cKobBEW`: „have been made in various places around Europe.” (wersja wybrana przez Piotra).
+- 2026-12-18: bio na About skrócone do dwóch akapitów (dyktował Piotr). Usunięte zdanie o studiach („She graduated with honours in 2018… Prof. A.J. Pastwa.”), zdanie „Her installations… in various places around Europe.” dopisane do leadu `N6gdawDie`, węzeł body 1 `W8cKobBEW` usunięty. Zostają: lead `N6gdawDie` i body 2 `SjW000TfW`. Piotr rozważa jeden font dla całego tekstu, fontu jeszcze nie wybrał.
+- 2026-12-18: oba akapity bio na About (`N6gdawDie`, `SjW000TfW`) mają maksymalną szerokość 560 px (szerokość 1fr bez zmian). Na oknie 1200 px kolumna ma 460 px, więc limit działa dopiero na szerszych ekranach.
+- 2026-12-18: nawigacja, Desktop `k71iw8WZV`: „Links-hamburger gap” 144 -> 204 px (kolejne +60 px). Tablety 144, Phone 18 bez zmian. Odstęp między linkami („Links gap”) to nadal 32 px - Piotr prosił o „zwiększenie do 24”, co się wyklucza, czekamy na doprecyzowanie.
+- 2026-12-18: nawigacja, Desktop `k71iw8WZV`: odstęp między linkami Projects i About („Links gap” `VyGydYDfE`) 32 -> 40 px (decyzja Piotra). Tablety 32, Phone 18 bez zmian.
+
+## 2026-12-18 - About: grafika z Ewą i drzewami jako komponent z wariantami (ED Official)
+
+- Grupa „Ewa i brzoza” na stronie About to teraz natywny komponent Framera „About - grafika (Ewa i drzewa)” (`s6HLGVkdg`), instancja na stronie: `yW_kYintS` (repliki Tablet/Phone zachowały swoje pozycje). Bez kodu.
+- Warianty: „Obecny” (`jhdhrSHOT`, układ sprzed zamiany), A1a `H5Sj3ajto`, A1b `bY1NKFlvj`, A2a `eGNuM8XNP`, A2b `E9VjFsy0_`, A6a `JiPjpHZMm`, A6b `sgoLr9A9N`, A7a `esBNysRE5`, A7b `D4HFv2RXE` (z ostatniej serii propozycji A).
+- Na stronie wybrany na razie wariant **A6b** (wszystkie breakpointy). Ostateczny wybór nadal otwarty.
+- Kreska ziemi nie jest częścią komponentu (jest wspólna dla wszystkich wariantów, zostaje osobnym elementem strony).
+- Technicznie: w wariancie głównym są dwa ukryte elementy zapasowe (Brzoza 4, Krzew 2), pokazywane w wariantach A2 i A7. Rysunek drzewa nie skaluje się sam ze zmianą rozmiaru ramki - inny rozmiar drzewa w wariancie = nadpisane ścieżki `d` (przeliczone współrzędne) + rozmiar ramki. Ewa jest najwyżej w kolejności warstw (zasłania drzewa).
+- Pozycje w wariantach A: x lokalny = x z makiety - 133 (na Desktopie układ pokrywa się z propozycjami). W A2 i A7 elementy z lewej wychodzą poza lewą krawędź na Phone - do poprawy, jeśli któryś z nich zostanie wybrany.
+
+## 2026-12-18 (późno) - About: prześwity pod pachami Ewy, wariant 10 (ED Official)
+
+- Wypełnienie sylwetki Ewy (`WFQukdqi0` w komponencie `s6HLGVkdg`) nie zakrywa już prześwitów między rękami a tułowiem (prośba Piotra) - widać przez nie drzewa. Framer przyjmuje tylko jedną zamkniętą ścieżkę na warstwę, więc wycięcia są zrobione „szczeliną”: obrys wchodzi do prześwitu od łokcia i wraca tą samą drogą (punkty `10.5 96.75` i `152 93.5`).
+- Piotr sam dodał wariant „Variant 10” (`VxbW3NPY5`). Na jego prośbę, bez zmiany pozycji pni: najmniejsza brzoza (Brzoza 2) skrócona z 212 do 175 px, żeby czubek nie chował się za łokciem; ostatnia brzoza z prawej (Brzoza 3) skrócona o 40 px (351 → 311 px).
+- Przypomnienie: zmiana wysokości drzewa w wariancie = przeliczone ścieżki `d` + rozmiar ramki (sama zmiana rozmiaru ramki przycina rysunek).
+
+## 2026-12-19 - About: wariant 10 na stronie, znikająca mała brzoza (ED Official)
+
+- Piotr ustawił na stronie About wariant „Variant 10” (`VxbW3NPY5`) na wszystkich breakpointach.
+- Mała brzoza nie była widoczna na stronie, bo wariant 10 ma szerokość 275 px, instancja na stronie 230 px, a brzozy i krzew były w nim przypięte do prawej krawędzi - na stronie przesuwały się o 45 px w lewo i mała brzoza chowała się za nogą Ewy. Naprawa: w wariancie 10 elementy przypięte do lewej (te same pozycje co na canvasie komponentu).
+- Zasada dla tego komponentu: elementy w wariantach przypinać do lewej i do dołu, nie do prawej - wtedy strona wygląda tak samo jak canvas komponentu, niezależnie od szerokości ramki wariantu.
+
+## 2026-12-19 - About: sekcja 2 przebudowana wg makiety C z rundy 2 (ED Official)
+
+- Decyzja Piotra: wariant C, bez numerków przy kategoriach; duży tekst z etykietą „The Artist” trochę wyżej niż w makiecie (padding górny kolumny tekstu 80 px zamiast 150; zdjęcie nadal zaczyna się wyżej).
+- Sekcja 2 `sO7OTbyM1`: stack pionowy, wyśrodkowany, padding 120 / 40 / 140 / 40 (Tablet 96 / 24, Phone 64 / 16 - bez zmian). W środku „Treść (wąska, maks. 920)” `PptwEq4DA` (gap 120 / 96 / 64):
+  - wiersz „The Artist” `Zl7x1yq0C`: kolumna tekstu `ORiib6YUZ` (maks. 540, Tablet 440) z etykietą `Y9DGd1fO7` (preset Heading 2) i leadem `N6gdawDie` (preset Body 1, 36 px); zdjęcie w ramce `pFjenpbkA` 270 × 345 (Tablet i Phone 240 × 306), kadr od góry, dół przycięty. Na Phone tekst nad zdjęciem.
+  - „Kategorie (wiersze)” `qQJeHEu18`: Media `BTFDkXL16`, Themes `Ixa5Auf6g`, Materials `MZr2ix3zl` - kreska 1 px, tytuł (Body 1, h3, szer. 360 / 240, na Phone nad opisem) i opis (Heading 4, kolor Night).
+- Usunięte: efekt sticky i stara kolumna tekstu; z leada zdanie „Her installations, happenings, sculptures, drawings and land art have been made in various places around Europe.”; akapit „Her work invites reflection on the condition of the planet and on how we treat the environment and other living beings. She looks for ways to bring her two main fields, music and sculpture, into one creative process.” (treść jest teraz w wierszach Media i Themes; zdania zachowane tutaj, gdyby miały wrócić).
+- Sekcja 3 „pusta, na później” `Nhg7RsXEU` ukryta (nie usunięta).
+- W makiecie lead miał 46 px, a opisy bezszeryfowe 16 px; na stronie użyte istniejące presety (36 px szeryf, 18 px szeryf). Do decyzji Piotra, czy robić nowe presety.
+
+## 2026-12-19 - About: sekcja 2 szersza (podział 2/3 + 1/3), teksty ręczne, noga i uśmiech Ewy (ED Official)
+
+- **Szerokość i podział:** wrapper `PptwEq4DA` maks. 1120 px (cała szerokość treści przy 1200, było 920). Jedna oś pionowa na 2/3 szerokości:
+  zdjęcie zajmuje prawą 1/3 (360 × 460, Tablet 254 × 325, Phone 280 × 358), a opisy kategorii zaczynają się dokładnie na lewej krawędzi zdjęcia
+  (tytuły kategorii mają szerokość 736 px Desktop / 484 px Tablet, opis = reszta). Kolumna leadu maks. 620 px. Powód: Piotr - kolumna za wąska, zdjęcie za małe,
+  ma być proporcjonalnie i z wyraźnym podziałem.
+- **Teksty jak na makiecie C bez nowych stylów (prośba Piotra):** lead, tytuły i opisy kategorii NIE mają presetu (`textStylePreset: null`), wartości ręczne:
+  lead Instrument Serif 46 / 36 / 28 px, interlinia 1.08; tytuły Instrument Serif 44 / 34 / 28 px, interlinia 1.1; opisy Instrument Sans 400 16 px / 24 px.
+  Label „The Artist” zostaje na Heading 2. Do uporządkowania przy porządkach typografii (backlog).
+- **Lewa noga Ewy** (komponent `s6HLGVkdg`): ścieżki lewej nogi i buta przesunięte w dół (do 3,2 px, płynnie od biodra), obie podeszwy na y 312,8 - but dotyka ziemi.
+- **Uśmiech** `R1_z4FsQe`: jedna łagodniejsza krzywa, kreska 1,41 px; dwie kreski kącików usunięte.
+- **Lekcja:** kontener kształtu z nadpisanym rozmiarem w wariancie potrafi pokazywać stary render po zmianie ścieżek w wariancie głównym; pomaga minimalna zmiana
+  rozmiaru (np. szerokość 157 -> 156,5).
+
+## 2026-12-19 - About: sekcja 2 na pełną szerokość jak Intro, podział 2/3 + 1/3 płynny (ED Official)
+
+- Piotr: sekcje pod Intro nie mogą być węższe niż Intro (w podglądzie na ok. 1678 px było widać węższą kolumnę 1120). **Zasada: sekcje About mają tę samą
+  szerokość co Intro** (padding boczny 40 / 24 / 16, maks. 1680), bez własnego węższego `maxWidth`.
+- Wrapper `PptwEq4DA` bez `maxWidth`. Podział zrobiony proporcjami zamiast pikseli: kolumna tekstu i tytuły kategorii `2fr`, zdjęcie i opisy `1fr`, odstęp 24 px
+  (Desktop i Tablet; Phone bez zmian, w pionie). Limit szerokości leadu przeniesiony na sam tekst (`N6gdawDie` maks. 620 px, Tablet 440).
+- Zdjęcie `pFjenpbkA`: szerokość `1fr`, wysokość auto - pokazuje cały kadr 2:3 (wcześniej przycięte do 360 × 460). Na bardzo szerokim ekranie rośnie razem z kolumną
+  (ok. 525 px szerokości przy 1680).
+- Nie sprawdzone w Preview powyżej 1200 (zrzuty tylko 1200 i 810).
+
+## 2026-12-19 - About: label „Ewa Dąbrowska” i nowy początek leadu (ED Official)
+
+- Label `Y9DGd1fO7`: „The Artist” -> „Ewa Dąbrowska”. Lead `N6gdawDie`: „Sculptor and land artist working with light, found materials: paper, old upholstery foam
+  and sticks gathered from the forest floor.” (bez „Ewa Dąbrowska is a”). Decyzja Piotra.
+- **Uwaga techniczna:** lead ma osobne kopie tekstu na Tablet i Phone (skutek ręcznych rozmiarów na breakpointach) - przy zmianie treści poprawiać wszystkie trzy
+  (`N6gdawDie`, `PF3Ja7o5PN6gdawDie`, `HQkBcs2hPN6gdawDie`) i sprawdzać.
+
+## 2026-12-19 - About sekcja 2: tekst sticky przy zdjęciu (ED Official)
+
+- Prośba Piotra: tekst (label + lead) stoi, zdjęcie się przewija, „tak jak wcześniej”; tekst ma się zatrzymać, gdy jego górna krawędź dojedzie do górnej krawędzi
+  (zdjęcia). Moja interpretacja (do potwierdzenia przez Piotra w Preview): górna krawędź tekstu zatrzymuje się 44 px od góry okna, czyli tam, gdzie wcześniej ustalony postój.
+- Kolumna `ORiib6YUZ` „Tekst (sticky)”: `position: sticky`, `positionStickyTop` **-36 px** (Tablet **-24 px**), bo kolumna ma górny padding 80 / 60 px
+  (80 − 36 = 44; 60 − 24 = 36). Phone: relative, bez sticky. Droga postoju = wysokość zdjęcia minus wysokość kolumny tekstu.
+- Zdjęcia nie poszerzano - Piotr jeszcze nie wybrał sposobu (szerszy oryginał / Generative Expand / inne przycięcie).
+- Nie sprawdzone w Preview ze scrollem (brak takiego narzędzia w wątku).
+
+## 2026-12-19 - About sekcja 2: wiersze Media / Themes / Materials pojawiają się przy scrollu (ED Official)
+
+- Prośba Piotra: natywnie, bez kodu, wiersze mają się pojawiać jeden po drugim podczas przewijania.
+- Na wierszach `BTFDkXL16`, `Ixa5Auf6g`, `MZr2ix3zl` natywny **Appear** (`appearEffect`): trigger `onInView`, próg 0,4, bez powtórki; start opacity 0 i y +32 px;
+  tween 1,1 s, ease [0.16, 1, 0.3, 1]; opóźnienie 0 / 0,15 / 0,3 s (żeby wchodziły po kolei także wtedy, gdy wszystkie trzy są w oknie naraz).
+  Dziedziczone na Tablet i Phone. Kreska nad wierszem wjeżdża razem z wierszem.
+- Nie sprawdzone w Preview ze scrollem.
+
+## 2026-12-21 - ED Official: etykiety Explore Projects i My Journey ukryte (na razie)
+
+- Prośba Piotra (głosowo): wyłączyć na razie widoczność tych kafelków na Home.
+- `C9Lm4Kt5r` i `L3ltpStgn` (wszystkie breakpointy): visible false. Nic nie usunięte. Same paski `ZdUJ_Njfj` / `ajV8mxNu0` (sticky, 68 px) zostają, więc w ich miejscu jest puste miejsce.
+- Przywrócenie: włączyć widoczność tych dwóch warstw.
+- Tego samego wieczoru, na prośbę Piotra („na razie tak”): ukryte też całe paski `ZdUJ_Njfj` (Explore bar) i `ajV8mxNu0` (About bar), wszystkie breakpointy, visible false. Puste miejsce zniknęło. Przywrócenie: włączyć widoczność pasków i etykiet.
+
+## 2026-12-21 - ED Official: etykiety Explore Projects i My Journey kwadratowe, delikatniejszy cień
+
+- Prośba Piotra: „nie z zaokrągleniem, tylko kwadratowe” i „cień pod nimi trochę delikatniejszy”.
+- `C9Lm4Kt5r` (Explore) i `L3ltpStgn` (My Journey), wszystkie breakpointy: radius 999px → 0px.
+- Cień Explore: było `0 1px 2px rgba(0,0,0,.1)`, `0 4px 14px rgba(0,0,0,.08)`; jest `0 1px 2px rgba(0,0,0,.05)`, `0 2px 8px rgba(0,0,0,.04)`. My Journey nadal bez cienia.
+- Reszta wariantu D2 (rozmycie, półprzezroczystość, ramki) bez zmian.
+
+## 2026-12-19 - ED Official: paski sekcji na Home jako szklane pigułki (wariant D2, na próbę)
+- **Prośba Piotra:** paski „Explore bar” `ZdUJ_Njfj` i „About bar” `ajV8mxNu0` za bardzo przypominały nawigację, a przy scrollu w górę logo zasłaniało napisy. Wybrany wariant D2 (obrazek `paski-sekcji/D2-szklana-pigulka-ramka.png`), wprowadzony na próbę.
+- **Zasada:** zmiany tylko wewnątrz stacków. Sticky (top 0), wysokość 68 px, z-index i efekty stacków bez zmian.
+- **Co zmienione (D / T / P):** ramki „Content-wrapper” (`C9Lm4Kt5r`, `L3ltpStgn`, nazwy bez zmian) są teraz pigułkami: szer. auto, wys. 42, padding 8/12/8/20, gap 12, środek, radius 999, overflow visible, Background Blur 14 px. Explore: fill biel 55 %, ramka 1 px rgba(27,27,27,0,1) (Text Black 10 %), cień 0 1 2 / 0 4 14 (jak wariant B), zIndex 1. About: fill rgba(40,40,40,0,55), ramka 1 px biel 14 %. Ikony: Explore 16×26, My Journey 22×22. Kreski `bar-line` (`D23WtL5gY`, `oOnsCDydb`) ukryte (nie usunięte). Stacki bez tła (fill usunięty); About bar rozkład center.
+- **Nowa warstwa `bar-bg` `LiPR87xT4`** (pierwsze dziecko Explore bar, absolute, piny 0, Paper, bez kliknięć): Main ma ciemne tło (Night), więc bez niej między hero a Projects był ciemny pas 68 px. Scroll Transform: krycie 1 na start, 0 od znacznika `dVDQYPoId` („Trigger · subtext start”, 160 px po przyklejeniu paska), tween 0,4 s - po przyklejeniu tło znika i pod pigułką widać rozmyte zdjęcia.
+- Cofnięcie: historia wersji Framera (stan sprzed 2026-12-19 00:00 UTC).
+
+## 2026-12-19 - About sekcja 2: label nad leadem ukryty (ED Official)
+
+- Piotr: usunąć nagłówek „Ewa Dąbrowska” nad dużym tekstem. Label `Y9DGd1fO7` ukryty (`visible: false`, nie skasowany) na wszystkich breakpointach.
+  Lead zaczyna się teraz w miejscu labela, więc sticky bez zmian (górna krawędź tekstu staje 44 px od góry okna, Tablet 36).
+- Zdjęcie bez zmian - Piotr: „Nic na razie ze zdjęciem na About. Jest okej.”
+- 2026-12-19: większy odstęp między kreskami w wierszach Media / Themes / Materials (prośba Piotra; animacja Appear potwierdzona w Preview jako działająca).
+  Padding treści wierszy (`feZ2D3Cqi`, `NRBtBL7rt`, `R6NboXjEB`): 26/34 -> **40/56 px** (Desktop, Tablet), Phone 20/28 -> **28/40 px**.
+
+## 2026-12-19 - About intro: grafika wyśrodkowana na Phone (ED Official)
+
+- Prośba Piotra: na mobile grafika (Ewa i drzewa, wariant 10) w intro ma być na środku. Instancja `HQkBcs2hPyW_kYintS`: `left` -26 -> **24 px** (szer. 230 bez zmian).
+  Rysunek zajmuje teraz ok. 72-326 px z 390, drzewa mieszczą się w ekranie. Desktop (left 113) i Tablet (right 9,5) bez zmian.
+- Ograniczenie: to pin w pikselach, więc idealny środek jest przy 390 px; na węższych / szerszych telefonach przesunięcie o połowę różnicy szerokości.
+  Próba z `centerAnchorX` 50% nie zadziałała przez API (instancja zostaje bez pinu poziomego) - prawdziwe centrowanie do ustawienia ręcznie w panelu (pin środkowy).
+- 2026-12-19, Phone: lead sekcji 2 wyśrodkowany (`HQkBcs2hPN6gdawDie` `textAlignment: center`) i zdjęcie pod nim na środku (`HQkBcs2hPZl7x1yq0C` `stackAlignment: center`). Prośba Piotra, tylko mobile; Desktop i Tablet bez zmian.
+- 2026-12-19, Phone, About sekcja 2 - rytm pionowy (prośba Piotra o dopracowanie odstępów na mobile), siatka co 8 px: lead -> zdjęcie 32 -> **40**;
+  zdjęcie -> pierwsza kreska 64 -> **72**; wiersze kategorii padding 28/40 -> **32/40**, tytuł -> opis 10 -> **12**; dół sekcji 64 -> **72**; góra sekcji 64 bez zmian.
+  Intro na Phone bez zmian. Desktop i Tablet bez zmian.
+
+## 2026-12-19 - About intro: trawa na ziemi znów widoczna (ED Official)
+
+- Prośba Piotra: pokazać trawę na ziemi w intro. Włączona widoczność 40 ścieżek kępek w obu kształtach ziemi (`YdYlA8qD4` i `DE9hM31K_`; sam kształt `DE9hM31K_` nadal ukryty jak wcześniej).
+  Dawne 4 kępki u nasady brzozy już nie istnieją (grafika jest teraz komponentem `s6HLGVkdg`).
+- Uwaga: kępki są przypięte do linii, nie do grafiki - pojedyncza kępka wypada tuż przy butach Ewy i przesuwa się względem niej przy zmianie szerokości okna.
+
+## 2026-12-19 - About intro: trawa jako część grafiki, gęsta przy Ewie, rzednie na boki (ED Official)
+
+- Uwagi Piotra: (1) trawa nie może się przesuwać względem grafiki przy zmianie szerokości okna; (2) ma być jej najwięcej przy Ewie i drzewach, potem szybko coraz mniej,
+  tylko trochę poza grupę, na pewno nie na całą szerokość ekranu.
+- Kępki na linii ziemi (`YdYlA8qD4`, `DE9hM31K_`) znów ukryte - zostaje sama linia. To zastępuje wpis z tego samego dnia o przywróceniu trawy na linii.
+- Nowy kształt **„Trawa”** `R50udZi92` w komponencie `s6HLGVkdg` (wariant główny, dziedziczony przez wszystkie warianty; pod Ewą w kolejności warstw): 16 kępek
+  (36 kresek, kreska 1,41 px, kolor linii), left −70, bottom 1,5, 410 × 12 px, **fill musi być null** (domyślnie API daje biały i zasłania linię), `top` musi być null.
+  Kępki od −62 do 330 px względem lewej krawędzi komponentu; odstępy rosną na boki (14 -> 22 px), wysokość maleje. Pozycje dobrane pod wariant 10;
+  w innych wariantach nie sprawdzane.
+- Tablet: instancja grafiki przypięta teraz do lewej (`left` 14,5 px zamiast `right` 9,5) - wcześniej przesuwała się o 1/3 zmiany szerokości okna względem linii.
+  Na Desktop i Phone grafika i linia były już przypięte do lewej.
+- Znane: na Tablet i Phone skrajne lewe kępki wychodzą poza początek linii ziemi (linia zaczyna się na marginesie strony).
+- 2026-12-19: trawa `R50udZi92` przerzedzona (Piotr: kępki za gęsto) z 16 do **8 kępek** (19 kresek): pozycje −8, 70, 122, 166, 229, 258, 288, 330 px względem lewej
+  krawędzi komponentu. Lewy skraj skrócony do −8 px, więc na Tablet i Phone żadna kępka nie wychodzi przed początek linii ziemi.
+
+## 2026-12-19 - About sekcja 2: mniejszy górny padding, zdjęcie wygląda zza dolnej krawędzi ekranu (ED Official)
+
+- Prośba Piotra: po załadowaniu strony góra zdjęcia ma lekko wystawać nad dolną krawędź okna. Intro ma 88vh (Phone 85vh), więc pod nim zostaje 12 % wysokości okna.
+- Górny padding `sO7OTbyM1`: Desktop 120 -> **40 px**, Tablet 96 -> **48 px**, Phone 64 -> **40 px**. Wyliczenie (nie sprawdzone w Preview): okno 800 px - widać ok. 56 px zdjęcia,
+  900 px - ok. 68 px, tablet 1080 px - ok. 82 px. Okno niższe niż ok. 340 px (Desktop) nie pokaże zdjęcia. Na Phone pod intro jest najpierw duży tekst, więc
+  wystaje tekst (ok. 85 px przy 844 px), nie zdjęcie.
+
+## 2026-12-19 - About sekcja 2: jeszcze większe odstępy wierszy i ikonki przy nagłówkach (ED Official)
+
+- Odstępy między kreskami (druga prośba Piotra o zwiększenie): padding treści wierszy 40/56 -> **56/80 px** (Desktop, Tablet), Phone 32/40 -> **40/56 px**.
+- **Ikonki kreskowe przy Media / Themes / Materials** (prośba Piotra: mała grafika przy każdym nagłówku): natywne kształty wektorowe 36 × 36 px, kreska 1,41 px,
+  kolor linii, fill null. Media = ołówek z kreską `kNvzmpz5z`, Themes = kiełek `QqTjFPFvQ`, Materials = wiązka patyków `xT8KPYrDp`.
+  Tytuł i ikona siedzą w nowej ramce „nagłówek (ikona + tytuł)” (`ujY6WPLco`, `NUgqovurV`, `tt3pY8taF`): stack poziomy, gap 16 (Phone 12), szerokość 2fr (Phone 1fr);
+  tytuły mają teraz szerokość 1fr wewnątrz tej ramki. Oś 2/3 + 1/3 bez zmian.
+- Motywy ikon to moja propozycja - do akceptacji Piotra.
+- 2026-12-19: Piotr - zdjęcie jeszcze trochę wyżej i tekst wyżej, żeby po załadowaniu strony wystawał też kawałek tekstu. Górny padding sekcji `sO7OTbyM1`
+  40 -> **24 px** (Tablet 48 -> **32**; Phone 40 bez zmian). Kolumna tekstu `ORiib6YUZ`: górny padding 80 -> **32 px** (Tablet 60 -> 32), a `positionStickyTop`
+  −36 -> **12 px** (Tablet −24 -> **4 px**), żeby postój sticky został 44 / 36 px od góry okna. Wyliczenie dla okna 800 px: widać ok. 72 px zdjęcia i ok. 40 px tekstu
+  (pierwsza linijka prawie cała); 900 px: 84 / 52 px. Nie sprawdzone w Preview.
+- 2026-12-19: lead sekcji 2 About - wybór Piotra (żeby nie powtarzać „working with” z nagłówka intro; „making work” odrzucone): **„Sculptor and land artist drawing on
+  light and found materials: paper, old upholstery foam and sticks gathered from the forest floor.”** Zmienione na wszystkich trzech kopiach tekstu (D / T / P).
+  Uwaga: „light and found materials” (z „and”) czyta się jako „światło i materiały znalezione”, wcześniej „light, found” znaczyło „lekkie, znalezione” - zgłoszone Piotrowi.
+- 2026-12-19: Piotr potwierdził, że „light” w leadzie About znaczy **lekkie materiały** („Zmieńmy na light materials, czyli lekkie materiały”). Lead wraca do przecinka:
+  **„Sculptor and land artist drawing on light, found materials: paper, old upholstery foam and sticks gathered from the forest floor.”** (D / T / P).
+  Słowo „found” zostawione (moja decyzja - Piotr powiedział tylko „light materials”; zgłoszone mu do potwierdzenia).
+
+## 2026-12-19 - About sekcja 2: lead bez „found”, próba efektu „słowo po słowie” (ED Official)
+
+- Lead `N6gdawDie` (D / T / P), decyzja Piotra: **„Sculptor and land artist drawing on light materials: paper, old upholstery foam and sticks gathered from the forest floor.”**
+- **Efekt tekstu (próba, natywny Text Effect):** `textEffect` na leadzie - słowo po słowie (`tokenization: word`), start opacity 0,25, każde słowo dochodzi do pełnej czerni
+  (tween 0,5 s, kolejne słowa co 0,09 s, całość ok. 2 s), trigger `onInView` z progiem 1 (cały tekst w oknie), bez powtórki. Dziedziczone na Tablet i Phone.
+- **Ograniczenie natywne:** Text Effect przyjmuje tylko triggery `onInView`, `onMount`, `onScrollTarget` - animacja biegnie w czasie, NIE da się jej powiązać z postępem scrolla
+  (słowo ciemnieje dokładnie wraz z przewijaniem). Wersja „przyklejona do scrolla” wymagałaby osobnej warstwy na każde słowo ze Scroll Transform albo kodu - nie robione.
+- Stan zastany: Piotr sam przywrócił leadowi preset Body 1 `XPPeAIioJ` (maks. szer. 540, Tablet 440) i zmienił górny padding kolumny tekstu na 40 px - zostawione bez zmian.
+  Poprzedni wpis o ręcznych rozmiarach leadu (46 / 36 / 28) jest więc nieaktualny dla leadu.
+
+## 2026-12-19 - About: grubszy kok Ewy z białym środkiem (ED Official)
+
+- Prośba Piotra: warianty fryzury A-E odrzucone; zamiast tego mała poprawka obecnej głowy - kok wystający z lewej grubszy, z bielą w środku (wcześniej obie kreski prawie się pokrywały). Wybrany wariant 1 z `ewa-dabrowska/glowa-ewy-wlosy/kok-grubszy-propozycje.png` (ok. +2 px szerokości).
+- Komponent `s6HLGVkdg`, Ewa `cjO5Z2q8J` (wariant główny, dziedziczą wszystkie warianty): ścieżki `ltib2v9zT` „Kok - zewnętrzna kreska” i `g007fQ6VM` „Kok - wewnętrzna kreska” mają nowe `d` (obie kończą się w 67.7 30.8 i 66.4 50.2, więc kok jest zamknięty).
+- Nowa ścieżka `v_Ruft5Aa` „Kok - wypełnienie (biały środek)”: zamknięty kształt koka, fill token tła `qchUt9AVM`, bez obrysu, tuż nad wypełnieniem sylwetki (indeks 1) - zasłania drzewa za kokiem tam, gdzie kok wychodzi poza sylwetkę; ucho i kolczyk są rysowane nad kokiem.
+- Nie sprawdzone w Preview (statyczna grafika, brak animacji); zrzuty canvasu D / T / P bez problemów, kształt potwierdzony w SVG komponentu.
+
+## 2026-12-21 - About: kok niżej + porządek kresek głowy Ewy (ED Official)
+
+- Prośba Piotra: kok o ok. 2 px krótszy, żeby nie dotykał barku; kreski nie mogą wchodzić jedna na drugą (szyja w brodę, uszy w głowę), a nakładające się kreski nie mogą dawać wrażenia grubszej linii.
+- `cjO5Z2q8J` (wariant główny): kok (`ltib2v9zT`, `g007fQ6VM`, wypełnienie `v_Ruft5Aa`) kończy się na y 48.2 zamiast 50.2 (odstęp od linii marynarki), zaczyna się pod uchem (66.9 33.6) zamiast przechodzić przez ucho; szerokość bez zmian (do x ok. 60.8).
+- Szyja `cYowYWhB5` / `wJycSV6cV` zaczyna się na linii brody (y 44.55), uszy `eFkSkpW6K` / `IzbsvbVMM` zaczynają się na linii twarzy (y 28.3).
+- Czepek włosów `k921OrQxN` kończy się na linii twarzy (y 26) zamiast biec równolegle wewnątrz niej. Krótkie pasma `MJ1hP58mm` i `aN5fgOshk` (dublowały kontur twarzy) ukryte (`visible: false`, do przywrócenia).
+- Kolczyki `GKb0rZuuR` / `vsA1ndlLA` mają białe wypełnienie (token tła), żeby kreska koka nie prześwitywała.
+- Wariant 10 (używany na stronie) ma własne, wcześniejsze poprawki uszu i szyi (bardzo podobne) - zostawione bez zmian; kok, czepek, pasma i kolczyki dziedziczy z głównego.
+- Porównanie: `ewa-dabrowska/glowa-ewy-wlosy/przed-po-2026-12-21.png` w plikach projektu. Nie sprawdzone w Preview (brak dostępu do przeglądarki); weryfikacja przez SVG komponentu.
+
+## 2026-12-19 - About, sekcja 2: lead ciemniejący słowo po słowie ze scrollem (metoda Piotra)
+
+- **Decyzja:** efekt zbudowany natywnie, bez kodu, sposobem podanym przez Piotra: każde słowo to instancja komponentu z dwoma wariantami, a wariant przełącza scroll section.
+- **Komponent:** „Słowo leadu (jasne / czarne)” `GaHOswr6g`, zmienna tekstowa „Słowo” `VuneOzuL0`, warianty „Jasne” `SXlCI_LA_` (opacity 0.25) i „Czarne” `u9xSzeUF_` (opacity 1), przejście tween 0.35 s, tekst na presecie Body 1 `XPPeAIioJ`.
+- **Na stronie:** stack `t9yR2kN9M` „lead - słowa (ciemnieją ze scrollem)” w kolumnie sticky `ORiib6YUZ` (wrap, gap 8, Tablet 6, maxWidth 540 / 440), 19 instancji. Każda ma `scrollVariantEffect` (onScrollTarget, threshold 0, replay) wskazujący własny znacznik i wariant „Czarne”.
+- **Znaczniki:** 19 ramek 1 px w sekcji `sO7OTbyM1`, absolutne, `elementId` `lead-word-0…18`, top `k*18` px (Tablet `k*10` px), bottom 0. Krok to szacunek drogi sticky - do dostrojenia po obejrzeniu w Preview.
+- **Phone:** stack słów ukryty, zostaje zwykły lead `N6gdawDie` (wyśrodkowany, z natywnym Text Effect). Na Desktop i Tablet zwykły lead jest ukryty (`visible:false`), nie usunięty.
+- **Uwaga przy zmianie treści leadu:** tekst trzeba zmienić w trzech kopiach `N6gdawDie` (Phone) i w instancjach słów (Desktop, Tablet).
+- **Ograniczenia:** odstępy między słowami to gap stacka, nie naturalna spacja; efekt niesprawdzony w przewijanym Preview (tu się nie da) - do potwierdzenia przez Piotra.
+- 2026-12-19 (poprawka): Piotr - wariant 1 jeszcze o 2 px grubszy. Zewnętrzna kreska `ltib2v9zT` i wypełnienie `v_Ruft5Aa` przesunięte na zewnątrz (najdalszy punkt x 60.8 zamiast 62.8); wewnętrzna kreska bez zmian. Podgląd: `ewa-dabrowska/glowa-ewy-wlosy/kok-wdrozony.png`.
+
+## 2026-12-19 - ED Official, Locations: dymki z lokalizacją przy pinezkach
+- Prośba Piotra (rozmowa głosowa): po prawej stronie każdej pinezki na mapie dymek z nazwą lokalizacji, a za nią ikona „external link” (ta sama co w przyciskach zewnętrznych w Kronice: Lucide **External Link**, kwadrat ze strzałką w prawy górny róg).
+- Pinezki są osobnymi warstwami w komponencie map frame `R9mXNEqJ8`, więc dymki to zwykłe warstwy natywne (bez kodu). Każdy dymek siedzi **w ramce swojej pinezki**, więc pojawia się i znika razem z nią (ten sam obrót i przejście).
+- Dymki (w wariancie głównym Variant 1, reszta dziedziczy): Herd `PxXmE8sci` „Rouen, France”, Słoneczny Stwór `p7x6Db1yG` „Warsaw, Poland”, Pełzacze `wWlU4Cs6H` „Zawoja, Poland”, Kłos `gIzFXZDXH` „Bug Meadow, Poland”. Teksty i linki Google Maps wzięte z kafelków Locations tile.
+- Wygląd: absolute, left 33 px (pinezka 25 + 8), bottom 8 px, stos poziomy gap 6, padding 5/10, tło Paper, delikatny cień, bez zaokrągleń (jak kafelki). Tekst preset **Caption big Underline** `fl31KKH4U` (od 2026-12-21; wcześniej Caption big `LGS6bhelZ`), ikona Lucide 14 px, kolor Text Black, grubość 1,5. Cały dymek jest linkiem do Google Maps (nowa karta, aria-label „… - open in Google Maps”).
+- Phone (5 wariantów „(Phone)”, pinezka 20 px): left 27, bottom 6, padding 4/8, gap 5.
+- **Warsaw bez linku i bez ikony** - kafelek Słonecznego Stwora nie ma linku do Map (TODO: link od Piotra).
+- Zmiana nazwy miejsca = zmień tekst w dymku (komponent map frame) i w kafelku.
+
+## 2026-12-19 - Kopiowanie maila w stopce (ED Official)
+- Piotr chciał, żeby przycisk z ikoną obok maila w stopce kopiował adres do schowka, z wyglądem dokładnie jak teraz.
+- Framer nie ma natywnej akcji „kopiuj do schowka”. Piotr zgodził się na **gotowy komponent Framera Copy Clipboard** (menu Insert) jako wyjątek od zasady „bez kodu” - nie piszemy kodu.
+- Wdrożenie: niewidoczna instancja `cHDd3U0I3` nałożona na Email-button `F94DteMKJ` w szablonie Navi-Footer (szczegóły w framer-map.md). Nie zmieniono wyglądu ani struktury przycisku.
+- Projekt Karoliny Hess (wzór od Piotra) nie był dostępny na koncie Framera - do ewentualnego porównania później.
+- Pole success komponentu puste (jego wbudowany napis zmieniałby wygląd przycisku). Zamiast tego, na prośbę Piotra, **natywny dymek „Copied to clipboard”** (Relative Overlay nad przyciskiem, znika po 1,5 s) - Piotr chce sam dopracować jego wygląd i zachowanie, więc to zwykłe warstwy Framera (szczegóły w framer-map.md).
+
+
+## 2026-12-21 - ED Official, Locations: dymki niżej + link dla Warszawy
+- Prośba Piotra: dymki wyśrodkowane względem białego kółka w pinesce. Środek kółka jest 22 px nad czubkiem pineski (Phone 17,5 px), więc dymki: bottom **6 px** (było 8), w wariantach „(Phone)” **4 px** (było 6).
+- Prośba Piotra: „Warsaw, Poland” prowadzi do Łąk Golędzinowskich - link Google Maps (wyszukiwanie „Łąki Golędzinowskie, Warszawa”) w dymku `p7x6Db1yG` (dodana ikona External Link `rmHVlb1J1`) i w kafelku Słonecznego Stwora `Ytv86yZmw` (pole locationLink). Teraz wszystkie 4 dymki mają link i ikonę.
+- (cd., 2026-12-21) Prośba Piotra: nazwa miejsca w dymku podkreślona. Tekst dymków ma teraz preset **Caption big Underline** `fl31KKH4U` (ten sam co nazwa miejsca w kafelkach), zamiast Caption big. Dzięki temu wielkość tekstu zmienia się z breakpointami presetu (15 / 14 / 14 px).
+- (cd., 2026-12-21) Prośba Piotra: osobny styl tekstowy na linki. Nowy preset **Links** `DqNWHRW9F` (folder Text Styles › Body): Instrument Sans 400, 15 px Desktop / 14 px Tablet i Phone, interlinia 140 %, -0,02 em, podkreślenie (offset 3 px, 0,05 em), kolor Text Black. Przypisany do tekstów 4 dymków (zamiast Caption big Underline). Do użycia przy kolejnych linkach tekstowych.
+- (cd., 2026-12-21) Prośba Piotra: dymek nie może się obracać razem z pineską. Dymki wyjęte z ramek pinesek do własnych ramek **„dymek (bez obrotu)”** w warstwie ryciny (Herd `HcwNfU0ve`, Słoneczny `M08C_DpMq`, Pełzacze `rczi8oXtu`, Kłos `dbUxNb46R`): absolute, ten sam punkt co pineska (21,51 % / 44,76 %), 25 × 1 px (Phone 20 px), bez obrotu. Widoczność jak pineska w danym wariancie: pokazany = opacity 1, samo rozjaśnienie tween **0,4 s z opóźnieniem 0,6 s** (po obrocie pineski); schowany = opacity 0 bez przejścia. Położenie dymka w ramce bez zmian (left 33 / bottom 6, Phone 27 / 4). **Zmiana widoczności pineski w wariancie = zmień też jej ramkę dymka.**
+
+## 2026-12-21 - About, sekcja 2: nowe, wyższe zdjęcie Ewy
+
+- **Decyzja:** Piotr przysłał wyższą wersję zdjęcia Ewy („ewa about photo .jpg”, 1067 × 1952 px, więcej lasu u góry i buty u dołu) i kazał podmienić. Podmienione w ED Official w `cBNhnxdUx` (asset `LZ88cYkhq91IhYtjVsGJoukdCuc.jpg`), alt-text bez zmian.
+- Poprzednie zdjęcie (1067 × 1600, asset `lwptAGCCDi3JWlQsyGf9c79wrA.jpg`) zostaje w plikach projektu: `about-zdjecie/ewa-dabrowska-about-oryginal.jpg`.
+- Desktop i Tablet pokazują całe zdjęcie (ramka `pFjenpbkA` ma wysokość auto, więc jest teraz wyższa). Phone bez zmian: ramka 280 × 358 przycina kadr.
+- (cd., 2026-12-21) Prośba Piotra: dymek bez opóźnienia względem pineski. Ramki „dymek (bez obrotu)” mają teraz to samo przejście co pineska (tween 0,6 s, opóźnienie 0,2 s) - dymek rozjaśnia się równo z obrotem pineski (wcześniej 0,4 s po 0,6 s).
+- (cd., 2026-12-21) Prośba Piotra: większy padding góra/dół w dymkach. Desktop/Tablet padding **7 / 10** (było 5 / 10), bottom **4 px** (było 6, żeby środek dymka został na wysokości kółka pineski); Phone padding **6 / 8** (było 4 / 8), bottom **2 px** (było 4). Ikona External Link: grubość kreski 1,5 (w skali ikony Lucide 24 px; przy 14 px wygląda na ok. 0,9 px).
+- (cd., 2026-12-21) Prośba Piotra: ikona External Link w dymkach grubsza - kreska **1,7** (było 1,5), we wszystkich 4 dymkach.
+
+## 2026-12-21 - About, intro: linia ziemi ze Scroll Transform jak grafika Ewy
+
+- **Decyzja (Piotr):** kreska pod Ewą (`kc3MFFlN1` „Ziemia”) dostała ten sam Scroll Transform co ramka grafiki `FXZCkmLaG` „1 - Ewa i brzoza”: onScroll, viewport start, y 0 → -160 px. Dzięki temu linia i grafika jadą razem. Wszystkie trzy breakpointy.
+- Niesprawdzone w przewijanym Preview (tu się nie da); statyczne zrzuty bez zmian.
+- (cd., 2026-12-21) Prośba Piotra: dymek wyśrodkowany względem **całej wysokości pineski** (nie kółka). Desktop/Tablet bottom **0 px** (było 4), Phone **-2 px** (było 2).
+
+## 2026-12-21 - About, intro: kreska znika ze scrollem jak na Projects (+ Scroll Transform zostaje)
+
+- **Decyzja (Piotr):** kreska pod Ewą ma ten sam efekt co kreska na Projects (zwija się od prawej do lewej przy scrollu w dół, wraca od lewej do prawej przy scrollu w górę) i dodatkowo zachowuje Scroll Transform y 0 → -160 px. To zastępuje wpis wyżej o samym Scroll Transform.
+- **Wykonanie:** w sekcji `fNRC4CKvW` nowa instancja komponentu „bar-line (switch)” `njZpInVQw`: `vW3PYzC3E` „bar-line (ziemia, znika ze scrollem)” - absolute, left/right 40 (Tablet 24, Phone 16), bottom 40.3 (Phone 40.8), wysokość 3, width 100px przy obu pinach (auto dawało 200 px). Ma `scrollVariantEffect` (Visible `bMvGiCha0` / Hidden `Gw1NccVAS`) i `styleTransformEffect` skopiowany z `FXZCkmLaG`.
+- **Znaczniki:** w `Main` `Iew9J7iGT` ramka `VIImChjV9` „scroll-markers (kreska intro)” z `s_y0n2sHS` (`about-line-show`, 0-30 px) i `RVD9GwAb5` (`about-line-hide`, od 30 px do końca). Nie usuwać.
+- **Stara ziemia** `kc3MFFlN1` ukryta (`visible:false`) na D/T/P, nie usunięta; jej Scroll Transform zdjęty. Nowa kreska leży w tym samym miejscu (zmierzone na zrzutach, ten sam kształt ścieżki).
+- Kępki trawy są częścią grafiki Ewy (`R50udZi92`), więc nie znikają razem z kreską.
+- Niesprawdzone w przewijanym Preview.
+
+## 2026-12-21 - About, sekcja 2: kolejne zdjęcie Ewy i podział pół na pół
+
+- **Decyzja (Piotr):** nowe zdjęcie (szerszy kadr, 1413 × 1847 px, asset `uUkpXBPAOk6D31DNYDxXymMrgU.jpg`) w `cBNhnxdUx`; tekst i zdjęcie mają równe kolumny (było 2fr + 1fr). Zastępuje zdjęcie 1067 × 1952 z rana.
+- **Wykonanie:** Framer odrzuca zmianę szerokości fr na kolumnie sticky `ORiib6YUZ`, więc została 2fr, a ramka zdjęcia `pFjenpbkA` dostała 2fr (Desktop, Tablet) - efekt to równe połowy. W panelu widać „2fr / 2fr”, nie „1fr / 1fr”. Phone bez zmian (ramka 280 × 358).
+- Wiersze Media / Themes / Materials dalej 2fr + 1fr (Piotr mówił tylko o tekście i zdjęciu).
+
+## 2026-12-21 - About, sekcja 2: podział tekst 1,5 : zdjęcie 1
+
+- **Decyzja (Piotr):** pół na pół dawało za szerokie zdjęcie; ma być tekst 1.5fr, zdjęcie 1fr.
+- **Wykonanie:** kolumna sticky `ORiib6YUZ` zostaje 2fr (Framer nie pozwala zmienić), ramka zdjęcia `pFjenpbkA` = 1.33fr (Desktop, Tablet), czyli ta sama proporcja 1,5 : 1. Phone bez zmian.
+
+## 2026-12-21 - About, sekcja 2: tempo ciemnienia leadu związane z drogą sticky przy zdjęciu
+
+- **Decyzja (Piotr):** słowa leadu mają ciemnieć równo na całej drodze, którą tekst przejeżdża przy zdjęciu; ostatnie słowo ciemnieje chwilę przed dojechaniem tekstu do dolnej krawędzi zdjęcia.
+- **Wykonanie (zastępuje znaczniki co 18 / 10 px):**
+  - W wierszu `Zl7x1yq0C` ramka `hqKBeMT4B` „znaczniki leadu - droga sticky”: absolute, top 0, bottom 200 px (Tablet 240 px = wysokość tekstu), szer. 1 px, stack pionowy bez odstępów. Jej wysokość = droga sticky przy każdej szerokości okna.
+  - 19 dotychczasowych znaczników (`lead-word-0…18`) przeniesionych do niej jako sloty: relative, wysokość 1fr, ostatni 3.18fr - ostatnie słowo startuje na 85 % drogi. Piny top w % Framer odrzuca, stąd sloty fr.
+  - `hE8iPE1wl` „znacznik leadu - koniec” (`lead-word-end`) w wierszu: bottom 0, wysokość 220 (Tablet 260) - trzyma wszystkie słowa czarne do końca zdjęcia.
+  - Każda instancja słowa k ma w `scrollVariantEffect` sekcje: sloty k…18 + `hE8iPE1wl`, wszystkie → wariant „Czarne” `u9xSzeUF_`.
+- Zmiana wysokości tekstu (inna liczba linii, inny padding) = poprawić bottom `hqKBeMT4B` i wysokość `hE8iPE1wl`.
+- Niesprawdzone w przewijanym Preview (możliwe mignięcie na styku slotów - do oceny Piotra).
+
+## 2026-12-21 - Strona projektu: rysunek pracy z pola CMS
+
+- **Decyzja (Piotr):** każda praca, która ma rysunek, pokazuje go w Intro section, w lewej kolumnie, wyśrodkowany jak Słoneczny Stwór na /projects; ta sama grubość linii i kolor co grafiki na About / Projects. Źródło: komponenty „Grafika · X” ze strony „grafiki” w Design.
+- **Wykonanie:** nowe pole obrazka w CMS Works **„Graphic (line drawing)”** `GrAph1cLn` (po Portrait image), wypełnione dla 22 prac (alt „Line drawing of <tytuł EN>”). W szablonie ramka `sP6YgNy9d` 270 × 356 z wypełnieniem z tego pola; kontener `ZhRF37Mu4` widoczny tylko, gdy pole jest ustawione (prace bez rysunku: samo intro z kreską podłogi). Kontener obniżony o 10 px (bottom 28,5), żeby rysunki stały na kresce.
+- **Pliki rysunków:** Framer usuwa z SVG `vector-effect`, więc każdy rysunek jest zapisany w stałym pudełku 270 × 356 (rysunek dosunięty do dołu, wyśrodkowany), z grubością linii już przeliczoną na ok. 1,35-2,2 px i kolorem #1B1B1B wpisanym w plik. Nowy rysunek trzeba przygotować tak samo (inaczej linie wyjdą grubsze / cieńsze).
+- **Uwaga:** zmiana koloru tokenu „Grafiki liniowe” nie zmieni tych obrazków (kolor jest w pliku).
+- Tego samego dnia: sekcja Details - kolumna zdjęcia 1.33fr jak na About; z info content usunięte rok / lokalizacja / materiały / linki / credits (Piotr umieści je gdzie indziej), został duży napis.
+
+## 2026-12-21 - Taniec deszczu: 2 nowe zdjęcia w galerii CMS
+
+- Piotr dodał 2 zdjęcia (DSC01167, DSC01149; zimą, wśród drzew). Wgrane w 2400 × 1600 px do pola Gallery pracy Taniec deszczu (ma teraz 3 zdjęcia), z alt-tekstami EN. W układzie galerii trafiają do pary pod cytatem, więc poziome kadry są przycięte do pionu.
+
+## 2026-12-21 - Strona projektu: pełne nazwy krajów i rysunki bez linii ziemi
+
+- **Lokalizacja (Piotr):** w polu CMS Location kraj pełną nazwą po angielsku zamiast skrótu („Warsaw, PL” → „Warsaw, Poland”), 20 prac. Pole pokazuje się też w widoku listy na /projects. Osobne pole Country (kody) bez zmian.
+- **Rysunki w polu „Graphic (line drawing)” (Piotr):** bez narysowanej linii ziemi, bo stoją na kresce podłogi intro. Wyjątki z linią/terenem: Płomyki, Pełzacze, Ślad, Billboard. Linię usunięto w 14 rysunkach (Animal, Do siebie, Duch sowy, Karmiąca, Kłos, Kroppemann, Leżąca bogini, Liście, Nowy gatunek, Płanetnik, Rekonstrukcja drzewa, Taniec deszczu, Wirowanie, Wszechkarmicielka); kępki trawy przy Kłosie i korzenie Rekonstrukcji zostały. Dół rysunków wyrównany do 344 px w pudełku 270 × 356. Herd, Państwo Gąbczakowie, Singers from Cered i Słoneczny Stwór nie miały linii.
+
+## 2026-12-21 - „Leżąca bogini” → „Rzeźby kameralne”
+
+- **Decyzja (Piotr):** praca zmienia nazwę. W CMS: Title i Original title „Rzeźby kameralne”, Title (EN) „Chamber Sculptures”, alt-teksty (Cover, Gallery, rysunek) poprawione. Slug i Key zmienione na `rzezby-kameralne` (adres /projects/rzezby-kameralne; decyzja Piotra na karcie).
+
+## 2026-12-21 - Rzeźby kameralne: galeria z 10 zdjęciami małych rzeźb
+
+- Piotr przysłał 10 zdjęć (Leżąca bogini 02/03, Głowa olmecka 01/02, Płaskorzeźba 02, Głowa jesion 01/02, Głowa sosna 01, Głowa gips 02, Popiersie I malowane 02). Wszystkie dodane do galerii „Rzeźby kameralne” (11 zdjęć) - praca zbiera kameralne rzeźby. Pliki małe (425-800 px szer.), na dużych ekranach mogą wyglądać miękko - lepiej dostać większe od Ewy.
+- Pozycje CMS Płaskorzeźba, Głowa olmecka, Głowy i popiersia ukryte jako Draft (decyzja Piotra, nie usunięte; i tak miały „Show on Works” wyłączone). Ich strony nie wejdą do publikacji.
+- 2026-12-21 (Piotr): Portrait image Rzeźb kameralnych = Leżąca bogini 03 (to samo zdjęcie jest też w galerii). Short text pusty, więc lewa kolumna sekcji Details jest pusta.
+- 2026-12-21: nowy rysunek liniowy „Rzeźby kameralne” (maska z drewna, wg zdjęcia od Piotra), narysowany przez Claude w stylu pozostałych (linie 1,89 / 1,35 px, #1B1B1B, bez linii ziemi). Na stronie Design „grafiki” jako ramka `LR4kGIGtH` (60 × 100, left 640 / top 480) - zwykła ramka z SVG, nie komponent jak pozostałe. Wersja 270 × 356 do CMS gotowa w plikach projektu (`ewa-dabrowska/strona-projektu/grafika-rzezby-kameralne-270x356.svg`), do CMS jeszcze nie wstawiona - czeka na akceptację Piotra.
+- 2026-12-21 (Piotr): do galerii Rzeźb kameralnych dodane 2 zdjęcia Panny z kokiem (01, 02) - galeria ma 13 zdjęć. Pozycja CMS „Panna z kokiem” bez zmian.
+- 2026-12-21 (Piotr): rysunek maski na stronie „grafiki” ma być edytowalny - zamiast obrazka SVG jest natywny wektor Framera: ramka `gmLjFAN6E` „Rzeźby kameralne” (51 × 97, left 640 / top 480) → kontener wektora `eiipRTa9R` z 24 ścieżkami (nazwy po polsku: Obrys maski, Oko lewe - powieka górna… Broda), kolor token „Grafiki liniowe”, linie 1,89 px (główne) i 1,35 px z krycie 70 % (cienkie). Stara ramka-obrazek `LR4kGIGtH` usunięta. Uwaga: zmiany w wektorze nie przechodzą same do pliku 270 × 356 dla CMS - przed wstawieniem do CMS trzeba go wyeksportować / przygotować na nowo.
+- 2026-12-21 (Piotr): z galerii Rzeźb kameralnych usunięte Głowa gips 02 i Popiersie I malowane 02 - galeria ma 11 zdjęć. Uwaga techniczna: patch tablicy Gallery w CMS potrafi scalać zamiast nadpisywać (powstały duplikaty) - przy usuwaniu najpierw ustawić pole na null, potem nową tablicę, i sprawdzić liczbę.
+- 2026-12-21 (Piotr): maska - podbródek poprawiony (bruzda pod wargą + łuk podbródka odwrócony, wypukły ku górze); Piotr sam usunął linie policzków w wektorze. Galeria Rzeźb kameralnych: pierwsze (szerokie) zdjęcie to Panna z kokiem 01 (z przodu).
+
+## 2026-12-21 - Rzeźby kameralne: zdjęcie głowy z sosny obrócone do pionu
+- Zdjęcie Głowa_drewno_sosnowe_01 (głowa leżała na boku) obrócone o 90° do pionu (czubek u góry), podmienione w galerii na tym samym miejscu (10. z 11), nowy alt. Prośba Piotra.
+
+## 2026-12-21 - Maska (Rzeźby kameralne): owal i oczy
+- Owal twarzy przerysowany bliżej zdjęcia: szerokie, zaokrąglone czoło, proste boki, lekkie poszerzenie przy żuchwie (wcześniej kształt „ogórka”).
+- Oczy po analizie zdjęcia: oczodoły to płaskie, wydłużone „poduszki” powiek otwarte od strony nosa (wcześniej pełne koła jak okulary); szpara prawie prosta z lekkim zagięciem w dół przy nosie; źrenica jako mała kropka w wewnętrznej połowie; brwi usunięte (łuk brwiowy to górna krawędź oczodołu); zmarszczki od kącików oczu zaczynają się pod oczodołami.
+- Zmiany wprowadzone w edytowalnym wektorze na stronie „grafiki” (gmLjFAN6E / eiipRTa9R); usunięte warstwy Brew lewa/prawa. Do CMS (pole Graphic) trafi dopiero po akceptacji.
+
+## 2026-12-21 - Maska (Rzeźby kameralne): wektor z rysunku Piotra
+- Piotr narysował maskę sam (PNG); zwektoryzowana wiernie (linie środkowe, wygładzone krzywe) i podmieniona w miejsce mojej wersji na stronie „grafiki” (gmLjFAN6E / eiipRTa9R, teraz 48×98, 43 edytowalne ścieżki).
+- Grubość jak w innych grafikach: obrys 1.89 px, linie wewnętrzne 1 px (proporcja jak w rysunku), kolor token nsNStuS4a, bez przezroczystości.
+- Pliki: project-files/ewa-dabrowska/strona-projektu/grafika-rzezby-kameralne.svg i -270x356.svg. Do CMS (pole Graphic) po akceptacji.
+- Uzupełnienie (prośba Piotra „po prostu przerób na svg i wstaw obok”): dodatkowo wersja 1:1 bez poprawek, w oryginalnym rozmiarze PNG (896×1139) i z oryginalnymi grubościami (obrys 5.6 px, linie 3.3 px), źrenice jak na rysunku (dwie kreski). Na stronie „grafiki” obok siatki: ramka jSyowutFh / wektor YEQMZrqXS (left 1040, top 0), 46 edytowalnych ścieżek. Wersja przeskalowana (gmLjFAN6E) zostaje. Plik: grafika-rzezby-kameralne-rysunek-1do1.svg.
+- 2026-12-21 wieczorem: Piotr zaakceptował maskę - grafika z węzła gmLjFAN6E (z jego ręcznymi poprawkami, 32 ścieżki) wstawiona do CMS Rzeźb kameralnych (pole Graphic, ramka 270×356, skala 3.2, linie 0.59/0.31 jak w innych grafikach). Widoczna w sekcji intro strony projektu.
+
+### 2026-12-21 · ED Official: pasek nawigacji przybiera kolor tła sekcji (natywnie) - 🟡 (Preview + jeden krok ręczny)
+- Prośba Piotra: pasek zostaje na swojej wysokości i ma kolor tła sekcji, nad którą jest. Wybrana wersja natywna (efekt przewijania, bez nowego kodu).
+- Komponent navi-top `kXt1_NbzS`: warianty dostały pełne tło - **Navi white** `UM2pca82o` = token Night (ciemne sekcje), **Navi black** `X9aezXAzQ` i `WyPiokuKx` = Paper. Nowe warianty: **Navi grey (Locations)** `D3PxXGqkj` (rgb 240, jak sekcja Locations na /work) i **Navi footer** `dXwdV8c94` (token Line, jak stopka). Przejście między wariantami natychmiastowe (jak dotąd). Kreska pod paskiem bez zmian.
+- Przełączanie: istniejący efekt Scroll Variant na `top-bar` w szablonie Navi-Footer (zmienne „Navi czarny od sekcji” / „Navi biały od sekcji”). Nowa zmienna szablonu **„Navi szary od sekcji”** `G6SwUyytn`. Na /work ustawione: czarny od Intro `S26bLNKJM`, szary od Locations `sB2PiVwIF`.
+- **Krok ręczny (API nie wpina zmiennej szablonu jako celu efektu):** w szablonie Navi-Footer → top-bar → Effects → Scroll Variant → dodać sekcję „Navi szary od sekcji” → wariant „Navi grey (Locations)” (na każdym breakpoincie, jeśli efekt nie jest wspólny).
+- Stopka: w istniejącym override `withNaviReveal` zmieniona tylko stała wariantu na stopce (`X9aezXAzQ` → `dXwdV8c94`), żeby pasek miał szare tło stopki. Bez nowej logiki.
+- Powrót: usunąć fill z wariantów / historia wersji Framera.
+
+### 2026-12-21 · ED Official: pasek bez hamburgera, linki Work · About · Contact przy prawej krawędzi
+- Prośba Piotra: „usuń ikonę hamburgera z paska i zostaw samo Work, About i Contact przy prawej krawędzi”. Wykonane na wszystkich breakpointach (komponent wspólny).
+- navi-top `kXt1_NbzS`: hamburger `M6zZu2sto` ukryty (`visible: false`, nie usunięty - do powrotu, gdy powstanie ekran menu). Nowy link **nav-link Contact** `F8m4TlFiq` (tekst `Sk8wlHDiq`, preset jak Work/About) w `nav-links` `X8S4AIqjW`.
+- Link Contact: zmienna komponentu „Contact link” `WpOIUvyhj` ← zmienna szablonu Navi-Footer „Contact link” `csj_2bsl2` (jak „Back to top link”). Wartości na stronach: `/#contact`, `/work#contact`, `/about#contact`, strona projektu `/work/:FFbJUpHDa#contact` (z bieżącą pracą). Cel: znacznik 1×1 px **contact-marker (link Contact)** (absolute, dół `main`, elementId `contact`) na każdej stronie: Home `tFoOI9hw4`, Work `PjL7zTIxE`, About `cS0CZh2Kp`, projekt `kPkqzIkCu`. Węzły szablonu nie mają id na opublikowanej stronie, więc znacznik jest na stronach, nie w stopce. Nowa strona = dodać znacznik i wartość zmiennej.
+- Zmienna „Links-hamburger gap” nie ma już wpływu (hamburger ukryty).
+- 2026-12-21 (poprawka): Piotr dodał ręcznie sekcję „Navi szary od sekcji” w efekcie top-bar. Zgłoszenie: na /work pod koniec listy pasek robił się ciemny (Navi white). Prawdopodobna przyczyna: zmienna „Navi biały od sekcji” bez wartości na /work. Ustawiona na znacznik `PjL7zTIxE` (sam dół main, praktycznie nieosiągalny; na stopce i tak rządzi override). Do sprawdzenia w Preview. Zasada: na stronie, która ustawia którąkolwiek zmienną „Navi … od sekcji”, ustaw wszystkie trzy.
+- 2026-12-21 (poprawka 2): nad Locations pasek dalej nie szarzał. Wniosek: efekt Scroll Variant źle dobiera warianty, gdy któraś z trzech zmiennych „Navi … od sekcji” jest pusta albo cele nie idą w kolejności strony (wcześniej Locations dostało wariant z 2. pozycji = ciemny). **Zasada:** na stronie z efektem ustaw wszystkie trzy zmienne, w kolejności czarny ≤ biały ≤ szary w dół strony; niepotrzebny cel = ten sam co następny albo znacznik na końcu strony. /work: czarny = Intro, biały = szary = Locations `sB2PiVwIF`. Home: czarny = `work`, biały = `about-scope`, szary = znacznik końca `tFoOI9hw4`. Do sprawdzenia w Preview.
+- 2026-12-21: logo w pasku mniejsze o ok. 10 % (Piotr): Logo scale na `top-bar` 1 → 0,9 (D, T, TL), Phone 0,96 → 0,86. Lewa krawędź logo bez zmian (skalowanie od lewej).
+
+## 2026-12-21 - Work i About, intro: cieńsza linia pod grafikami
+
+- **Decyzja (Piotr):** linia pod grafikami w intro była odrobinę za gruba. Grubość **1,2 -> 1 px** na `/work` i `/about`, wszystkie breakpointy.
+- **Wykonanie:** jedna ścieżka `MW1z7WwjH` w komponencie „bar-line (switch)” `njZpInVQw` (wspólny dla obu stron, także linia w widoku List na `/work`). Grafiki bez zmian (1,41-1,79 px na Desktop), więc linia jest od nich lżejsza.
+- Strona projektu `/work/:slug` (zgoda Piotra tego samego dnia): linia `dBilkSoWz` (osobna kopia, ścieżki `aM_13M3so` i `uHO1nzg8I`) też **1,2 -> 1 px**, wszystkie breakpointy. Zmiana grubości w przyszłości = poprawić oba miejsca.
+- 2026-12-21: odstęp między linkami Work · About · Contact („Links gap” `VyGydYDfE` na `top-bar`) = **24 px na wszystkich breakpointach** (Piotr; było D 40, T 32, P 18).
+- 2026-12-21: wysokość paska (`top-bar`, wszystkie breakpointy) 68 → **60 px** (Piotr: mniej paddingu góra/dół; treść wyśrodkowana, czyli po 4 px mniej z każdej strony). Zastępuje ustalenie 68 px. Do sprawdzenia: elementy sticky liczone od 68 px pod paskiem mają teraz 8 px więcej luzu.
+
+## 2026-12-21 (wieczór) - About, sekcja 2: Desktop 1fr + 1fr
+
+- **Decyzja (Piotr):** lewa kolumna 1fr i zdjęcie 1fr (było 2fr + 1.33fr), na desktopie.
+- **Wykonanie:** `ORiib6YUZ` width 1fr, `pFjenpbkA` width 1fr (Desktop). Sposób na blokadę Framera: przełączyć kolumnę na `position: relative`, ustawić 1fr, przywrócić `sticky` + `positionStickyTop` 12 - wartość zostaje.
+- Tablet zostawiony na 2fr + 1.33fr (60/40): przy 810 px połowa to ok. 369 px, lead (max 440) łamałby się gęściej. Phone bez zmian. Do decyzji Piotra, czy Tablet też pół na pół.
+
+## 2026-12-21 (wieczór) - About, sekcja 2: sticky tekst zatrzymuje się pod paskiem nawigacji
+
+- **Powód (Piotr):** pasek nawigacji ma teraz 60 px, ma tło i nie chowa się przy scrollu - góra leadu wchodziła pod niego.
+- **Wykonanie:** `ORiib6YUZ` `positionStickyTop` 12 → 44 (Tablet 4 → 52). Z paddingiem kolumny (40 / 32) góra tekstu staje 84 px od góry ekranu, czyli 24 px pod paskiem.
+- **Animacja słów przesunięta o tyle samo**, żeby zaczynała się w chwili zatrzymania tekstu: `hqKBeMT4B` top -44, bottom 244 (Tablet -52 / 292); `hE8iPE1wl` wysokość 264 (Tablet 312). Zasada: zmiana sticky top o X = top kontenera -X, bottom i wysokość znacznika końca +X.
+- Niesprawdzone w przewijanym Preview.
+
+## 2026-12-21 (wieczór) - About, sekcja 2: Tablet też 1fr + 1fr
+
+- **Decyzja (Piotr):** na tablecie kolumny tak jak na desktopie, po 1fr. Wykonane na replikach `PF3Ja7o5PORiib6YUZ` i `PF3Ja7o5PpFjenpbkA` (ten sam sposób: relative → 1fr → sticky, top 52). Lead dalej w 4 liniach, więc znaczniki animacji bez zmian.
+- (cd., 2026-12-21, wieczór) Prośba Piotra: większe paddingi wokół linku i ikony. Desktop/Tablet **9 / 14** (było 7 / 10), bottom **-2 px**; Phone **8 / 12** (było 6 / 8), bottom **-4 px** (dymek dalej wyśrodkowany do wysokości pineski). Odstęp pineska - dymek bez zmian: 8 px (Phone 7 px).
+- (cd., 2026-12-21, wieczór) Piotr: paddingi dymka **takie same jak przycisk „See the work”** (komponent Tile button (pill), wariant Outline: 10 / 16 px, odstęp do ikony 6 px). Ustawione na wszystkich rozmiarach (też Phone). Bottom -4 px (Phone -6 px), żeby dymek został wyśrodkowany do wysokości pineski. Odstęp pineska - dymek bez zmian: 8 px (Phone 7 px).
+
+## 2026-12-21 - Work, Locations: grubość linii w grafikach kafelków jak w intro
+
+- **Decyzja (Piotr):** linie w grafikach na 4 kafelkach Locations mają mieć tę samą grubość co grafiki w intro na Work i About.
+- **Przed (po przeskalowaniu na ekranie):** Desktop ok. 0,6-1,8 px, Tablet 0,6-1,7, Phone 0,5-1,4 - każda grafika inaczej, a grubość rosła z szerokością okna. **Po:** Desktop i Tablet kontury **1,53**, detale **1,41**; Phone **1,26 / 1,15** (jak intro Work na Phone; About na Phone ma 1,53 / 1,41).
+- **Wykonanie:** komponent „tile graphic” `ToV51AwcH`, warstwa `alZ8MvF7n`: nowe maski SVG z `vector-effect="non-scaling-stroke"` - linia ma stałą grubość przy każdej szerokości okna. Wgrywane przez `create_upload_url` + `assetReference` Framer zachowuje ten atrybut (sprawdzone). Nowe warianty na telefon: Herd `MgjzKPJ47`, Słoneczny Stwór `fxgkyioWk`, Kłos `NZMS46Uki`, Pełzacze `mE9oewmsA`, ustawione w kafelkach na Phone (kontrolka Grafika).
+- Detale nie są już półprzezroczyste, a w Słonecznym Stworze usunięte podwójne, blade obrysy twarzy i tułowia (jak w intro). Promienie grzywy 1,53 (w intro 1,79), bo rysunek jest mniejszy. Krycie całej grafiki 80 % (kontrolka „Krycie grafiki”) bez zmian, więc linie są odrobinę jaśniejsze niż w intro.
+- Pliki: `content/grafiki/kafelki-locations/`. Sprawdzone na zrzutach z canvasu D/T/P, nie w Preview.
+- (cd., 2026-12-21) **Herd i Słoneczny Stwór w kafelkach = ten sam rysunek co w intro na Work, tylko w innej skali** (Piotr). Kafelki miały starszą wersję: linie ucha świnki wystawały poza grzbiet, pierwsza szczecina dotykała ucha, a u Stwora fale przecinały szczeliny między nogami. Maski `alZ8MvF7n` w wariantach Herd, Słoneczny Stwór i ich wersjach Phone zrobione od nowa ze ścieżek intro (`I3BnvmrSE`, `FsIqu9jCc`); rozmiar, położenie i grubości linii w kafelku bez zmian. Zmiana rysunku w intro nie przenosi się sama do kafelków. Sprawdzone na canvasie D/T/P, nie w Preview.
+- (cd., 2026-12-21, wieczór) **Wspólny wymiar dla dymków i przycisku „See the work”** (Piotr): padding góra/dół **10**, lewy **16**, prawy **12** px, odstęp tekst - ikona **6** px, ikona w ramce **16×16**. Dymki: wszystkie rozmiary (też Phone), bottom -4 px (Phone -6 px) dla wyśrodkowania do pineski. Komponent Tile button (pill) `LYr1HoRY6`: zmienione warianty Default i Outline/Filled z ich hoverami (było Default 10/18, odstęp 10; Outline/Filled 10/16), ikony 16×16 we wszystkich wariantach; „Bez ramki” bez paddingów bocznych (bez zmian).

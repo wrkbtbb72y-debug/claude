@@ -30,7 +30,7 @@ Drugi dashboard (obok dashboardu operatora, „Desktop Large” `9433:1034`) dla
 
 - **Weryfikacje** (potwierdzone screenem): Nowe, W weryfikacji, Zamknięte.
   Zmiana statusu wysyła e-mail do autora zgłoszenia.
-- **Korekty** (wg użytkownika): Nowa, Odebrana, W toku, Zamknięta. Kolejność przejść - TODO.
+- **Korekty** (wg użytkownika): Nowe, Odebrane, W toku, Zamknięte (od 2026-12-17 liczba mnoga; wcześniej Nowa, Odebrana, Zamknięta).
 
 ### Możliwe dodatkowe statystyki z weryfikacji (propozycja Ani, „może?”)
 
@@ -173,10 +173,15 @@ Pozostałe ramki MC (`9472:202`, `9509:599`, `9464:166`) - bez tych poprawek.
 - Tablet: margines 56, karty po 2 w rzędzie (337), karta „Statystyki” pod nimi na całą szerokość - poprawność i powody
   obok siebie; korekty 2 karty w rzędzie; raporty po 2 w rzędzie. Sekcje co 48, stopka 80 pod treścią.
 - Mobile: margines 16, wszystkie karty w jednej kolumnie (odstęp 16), sekcje co 16 jak u operatora, powitanie 28/36,
-  raporty w jednej kolumnie. Legendy wykresów 5 dni zawijane (korekty: „Zamknięta” w drugiej linii).
+  raporty w jednej kolumnie. Legendy wykresów 5 dni zawijane (korekty: „Zamknięte” w drugiej linii).
 - Paski proporcji przeskalowane do nowej szerokości (stałe szerokości segmentów).
 
 Powód „Błędne dane o dostępie do Internetu” skrócony do „Błędne dane o dostępie” (2026-12-08, wszystkie ramki).
+
+Statusy korekt w liczbie mnogiej, jak weryfikacje: **Nowe, Odebrane, W toku, Zamknięte** (było Nowa / Odebrana / Zamknięta).
+2026-12-17, uwaga p.bender w Figmie, zaakceptowana przez użytkownika. Zmienione w ramce „mc” `9634:310` (DL `9634:311`,
+Tablet `9634:638`, Mobile `9634:939`): teksty legend i nazwy warstw w kartach „Wszystkie korekty” i „Ostatnie 5 dni (korekty)”.
+Tak samo w starszej ramce „mc” `9511:1735` (DL `9509:238`, Tablet `9521:310`, Mobile `9521:767`).
 
 ## Otwarte pytania (TODO)
 

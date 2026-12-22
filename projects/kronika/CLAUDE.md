@@ -16,7 +16,8 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
     Kopia leży poza prywatnymi Draftami (decyzja użytkownika 2026-12-01: „na razie niech będzie tutaj”) - nie
     przypominaj o przenoszeniu, chyba że użytkownik zapyta.
     **Zawartość kopii (użytkownik przyciął ją 2026-12-01):** tylko strony „📝 NOTATKI”, „Buttons”, „- Typography”,
-    „- ICONS LUCIDE” i **„1. Główna 2.0” (strona robocza)** + separatory „---”. Pozostałe strony (m.in.
+    „- ICONS LUCIDE” i **„1. Główna 2.0” (strona robocza)** + separatory „---”. Później doszły (2026-12-07…11): „formularz rejestracyjny” `12034:7878`, „alerty, pole formularza”
+    `12098:1408` (zsynchronizowana z oryginałem 2026-12-11), „sidusis” `12104:1407` i „zarz userami” `12133:18008` (makieta „Użytkownicy - 1440” `12135:820`, 2026-12-11); „Aktualności” `12173:2` (4 warianty strony Aktualności, Desktop Large, 2026-12-15; `docs/przeniesienia.md`); „Kontakt” `12173:3` z makietami strony Kontakt (DL `12179:4`, DS `12179:2492`, T `12179:4967`, M `12179:7403`, 2026-12-14; szczegóły w `docs/przeniesienia.md`). Pozostałe strony (m.in.
     „- KOMPONENTY - nowe (robocze)”, „NAWIGACJA II”, „3. Zasoby/…”) są tylko w oryginale. Na inną stronę
     przejdziemy, gdy użytkownik ją skopiuje. Oryginał (link niżej) tylko czytamy (np. do sprawdzenia przeniesień).
   - Wyjątek tylko na wyraźną prośbę użytkownika w danej sesji (np. krótka zmiana komponentu na „Buttons”
@@ -34,6 +35,9 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   - ID węzłów w notatkach niżej dotyczą oryginału (i kopii w chwili duplikacji).
 - **Figma (projekt graficzny, ORYGINAŁ - tylko odczyt):** https://www.figma.com/design/XvZvAuEpnnShbbxSqZoseo/KRONIKA
   — komponenty robocze na stronie „- KOMPONENTY - nowe (robocze)”, przyciski na stronie „BUTTONS”.
+  2026-12-14: strony publiczne w oryginale przenumerowane na 1–8 (na prośbę użytkownika, zmiana w oryginale):
+  „1. Główna 2.0”, „2. O Nas/O Portalu”, „3. O Nas/Aktualności”, „4. O Nas/Kontakt”, „5. Zasoby/Obiekty”,
+  „6. Zasoby/Kolekcje”, „7. Instytucje”, „8. Pomoc”. Starsze nazwy stron w notatkach niżej mogą mieć dawne numery.
 - **Figma (makiety):** https://www.figma.com/design/XvZvAuEpnnShbbxSqZoseo/KRONIKA — strona
   „1. Główna 2.0”, ramka `8867:13877` z 4 makietami Home: 1440 `7373:100781`, Desktop Primary
   1024 `7399:252`, Tablet 810 `7373:101588`, Mobile 390 `7373:102357`.
@@ -139,6 +143,18 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   **Wymiary z treści (użytkownik, 2026-12-09):** komponenty przycisków mają szerokość i wysokość **Hug** - instancja
   ustawiona w auto layoucie na Hug dostaje poprawne wymiary z paddingów ze „Specyfikacji przycisków” (46 px: padding 32
   po bokach; 44 px z ikoną: 16 / 4 / 12). W makietach nie nadawać instancjom stałej szerokości; wyjątek: Mobile - Fill.
+  **Paddingi przycisków z tekstem i ikoną (użytkownik, 2026-12-11; zasada opisana na „Buttons” w tekście `8454:193`):**
+  od strony tekstu 16, odstęp tekst-ikona 4, od strony ikony 12 (ikona po prawej: 16 / 4 / 12; po lewej: 12 / 4 / 16).
+  **Nie dotyczy** przycisków o wyraźnie innych proporcjach - szerokich z treścią na środku (np. „Przycisk konta (menu
+  boczne)”: Moje konto / Wyloguj się); nie zmieniać ich bez prośby. Poza zasadą zostają też (do decyzji): „Pobierz
+  instrukcję PDF” (16 / 0 / 14, decyzja użytkownika 2026-12-11: nie zmieniać), przełącznik Kafelki / Lista, pola wyboru
+  (Sortowanie, Wybierz jednostkę, SFR), menu główne (O nas, Zasoby) i linki tekstowe bez ramki (padding 0).
+  2026-12-11 - **audyt i poprawki w ORYGINALE** (zgoda użytkownika w sesji), strona „Buttons” (bez ramki „nieaktualne”):
+  ikona po lewej 14 / 4 / 18 → 12 / 4 / 16 - Edytuj, Publikuj, Cofnij publikację, Usuń, Dodaj obiekt w sekcjach
+  Primary, Secondary, Disabled, „Wysokość 44 px” i w „Przyciski – przegląd” (22 ramki; ramki o stałej szerokości węższe
+  o 4 px); „Przyciski dodawania” `8578:129878` (6 ramek) 16 / 8 / 18 → 12 / 4 / 16; „Zalogowany” (Anna Sobczak)
+  w przeglądzie `8347:118417` 18 / 4 / 14 → 16 / 4 / 12 i szerokość Hug (146). To zwykłe ramki, nie komponenty -
+  makiet nie zmieniało.
 - **Breadcrumbs (okruszki) w Figmie - zasada (użytkownik, 2026-12-07):** zestaw komponentów **„Breadcrumbs”**
   `10954:1660` (oryginał, strona „Buttons”, „Specyfikacja przycisków” → „Sekcja – Breadcrumbs” → „Grupa - Komponent
   Breadcrumbs” `10954:1650`), właściwość **Tło = Jasne** `10941:44992` / **Ciemne** `10954:1652`. **Na wszystkich
@@ -153,6 +169,7 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Zestaw na stronie Buttons ma tło dzielone (góra biała, dół #222222, gradient z twardym przejściem) tylko po to, żeby
   oba warianty były widoczne - tło nie jest częścią komponentu.
   Makiety w kopii roboczej (np. rejestracja) mają jeszcze okruszki jako ramki - po przeniesieniu do oryginału podmienić.
+- **Modale (2026-12-21, propozycja do akceptacji):** strona „Modale” `11969:53922` w oryginale; system opisany w `docs/modale.md`.
 - **Ikony w Figmie:** wszystkie ikony w przyciskach bierz **wyłącznie** z kolekcji na stronie
   „- ICONS LUCIDE” (`31:782`, ramka „Lucide Icons” `39:784`, nazwy `lucide/<nazwa>`) —
   polecenie użytkownika, 2026-11-16.
@@ -195,6 +212,20 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   (kolekcja `ieFZEvO29`; 4 / 3 / 2 / 1 kolumny, odstęp 16); „Pagination section”. Zmienna strony „Stan
   Wyszukiwania” (`RzifO176z`): 0 = przed wyszukaniem (start), 1 = po wyszukaniu (blok „Wynik wyszukiwania”
   `gX5UFBu0f` i tytuł „Pozostałe”).
+- **Obiekty** (`KvesRcQtm`, `/obiekty`, 2026-12-21) - zbudowana z makiet Figmy „Lista obiektów” Cards (ramka `11969:52877`: DL `8670:4812`,
+  DS `9044:8436`, T `9044:10606`, M `9044:12750`; widok przed wyszukaniem) jako kopia /kolekcje, z ustaleniami Framera (paddingi 72/60/32/16,
+  hero 380, H1 „Nagłówek stron”). Breakpointy: **Desktop Large** `EmLPHDfxc` (primary), **Desktop Small** `mMNvTCCbn`, **Tablet** `QSKqbZEXI`,
+  **Mobile** `P9MPa2HeN`. Hero: okruszki „KRONIK@ / Zasoby / Obiekty”, „Przeglądaj obiekty”, wyszukiwarka „Wyszukaj z ponad 19 milionów zbiorów”
+  (bez pola sortowania z /kolekcje). Przełącznik `EMZG5f92N`: aktywne „Obiekty” `vYBne7EZI`, „Kolekcje” `Y1iY0emox` → `/kolekcje` (na /kolekcje
+  zakładka „Obiekty” `ocd7iSu0F` → `/obiekty`). Baner „Zarejestruj konto” ukryty (brak w makiecie). „tytuł sekcji” `MqysXmxml` „Lista obiektów”,
+  pod nim „Filtry” `K97EJqU79` (siatka 5 / 5 / 3 / 2 kolumny, odstęp 8; pola Kategoria, Instytucja, Autor, Data publikacji, Więcej - tylko wizualne:
+  etykieta Uppercase S #1A1A1A, wartość Button Thin, ikona Chevron Down, białe tło, ramka 1 px #E5E5E5). Pasek wyników „16 683 572 obiektów”.
+  Siatka CMS „Objects grid” `IahXDPJof` (4 / 3 / 2 / 1 kolumny, odstęp 16), karta „Object tile” `eYk2fIxEx` jak w Figmie: zdjęcie 3:2, etykieta
+  kategorii (preset Badge, kolor tła z CMS), „Przycisk Dodaj do kolekcji” `l7zOX8ZyX`, tytuł „Nagłówki” (h3), autor Body 4 Thin, kreska, instytucja
+  z ikoną Landmark (Table Thin). Karty bez linku (brak strony obiektu). Paginacja = komponent „Pagination section” (jak /kolekcje).
+- **Kolekcja CMS „Obiekty”** (`zk221QK6b`): Tytuł, Slug, Autor, Kategoria (wielkimi literami w treści), Kolor kategorii (Sztuki wizualne
+  rgb(242,239,225), Film rgb(195,217,230), Tekst rgb(214,218,223)), Instytucja, Zdjęcie (z alt). 12 obiektów z makiety, w kolejności makiety;
+  zdjęcia = te same pliki co okładki kolekcji; instytucja wszędzie „Muzeum Wojska Polskiego” (jak w makiecie - placeholder).
 - **Formularz rejestracyjny - krok 1** (`kkxZgyyC9`, `/form-rejestracyjny`, szkic/draft) - przeniesiony z Figmy
   2026-12-07 (makiety oryginału: DL `10925:72022`, DS `10925:72442`, Tablet `10925:72532`, Mobile `10925:72622`).
   Breakpointy: **Desktop Large** `guf2H9ij8` (primary, ≥1440), **Desktop Small** `aaGOxvvO_` (1024-1439), **Tablet**
@@ -212,6 +243,21 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   Etykiety Table Bold, pole 48 px (ramka #E5E5E5, placeholder Button Thin #656766), ikony Lucide („Info”, „Eye Off”).
   Linki „Zaloguj się”, „Regulaminem”, „zasady RODO” → `/moje-konto` (tymczasowo, jak inne linki logowania; brak stron
   logowania / regulaminu / RODO), preset „In-body Link”.
+- **Aktualności** (`SeyISiW2H`, `/aktualnosci`) - przeniesione z Figmy 2026-12-16 (makiety „AKTUALNE”: DL `12264:7383`,
+  DS `12265:7968`, Tablet `12265:8657`, Mobile `12265:9319`). Kopia układu „O portalu”. Breakpointy: **Desktop Large**
+  `WnrAdN_6l` (primary, ≥1440), **Desktop Small** `fvGRKZA8W`, **Tablet** `uueEygk6C` (768-1023), **Mobile** `prTjTNGAc`.
+  Hero (tło z Figmy, okruszki „KRONIK@ / Aktualności”) → „Section / Aktualności” `hXedRHcf2` („tytuł sekcji” „Najnowsze
+  aktualności”, odstęp do treści 40/40/36/32, padding 60/36/16/16) → „Aktualności / treść” `aes0izvJS`: lista CMS
+  „Wyróżniona aktualność” `yKdV2aNhe` (1 wpis, najnowszy; DL/DS zdjęcie obok tekstu, T/M nad tekstem; kreska 1 px
+  #1A1A1A 20 %), siatka CMS „Siatka aktualności” `ouOiy9vHX` (od 2. wpisu; 3/3/2/1 kolumny, odstępy 60×20 / T 48×16 /
+  M 40), „Zobacz więcej” `dxFfjpLJs` (kreska + 40 + Przycisk CTA Secondary, na Mobile Fill). „Zobacz więcej” na razie
+  bez akcji (po wyróżnionym jest tylko 6 wpisów, wszystkie widoczne).
+- **Kolekcja CMS „Aktualności”** (`K89nhV_N5`): Tytuł, Slug, Kategoria (tekst, wielkie litery robi preset), Data
+  (data, wyświetlana jako dd.mm.rrrr), Zajawka, Zdjęcie (z alt). 7 wpisów z makiety. Sortowanie po dacie malejąco.
+- **Aktualność - strona wpisu** (`c6TLSg9xy`, `/aktualnosci/:K89nhV_N5`): hero z tytułem wpisu, okruszek „Aktualności”
+  → `/aktualnosci` (preset Link White), „Artykuł” `B1cJXRGhe` (maks. 870: kategoria · data, zdjęcie, zajawka) i przycisk
+  „Wróć do aktualności” (ramka z linkiem `OkEYhiJQ0`). Makiety strony wpisu w Figmie nie ma - układ roboczy Claude.
+- Nowy preset linku **„In-body Link + hover”** `nff77b6iB` (jak In-body Link + hover #193680) - linki „Czytaj więcej”.
 - **Komponent „Przycisk CTA 46 px”** (`bT8q02SAV`, Framer, 2026-12-07; odpowiednik Figmy `10090:448`): warianty
   **Primary** `FSVM0NTh_` (#1A1A1A, tekst biały) i **Secondary** `X7KKMspUI` (białe, ramka 1 px #1A1A1A) + hover
   (Primary #333333, Secondary #F6F6F6 - kolory hover dobrane przez Claude, do akceptacji); 46 px, padding 0/32
@@ -235,10 +281,12 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   „Section heading” Property 1), stylami tekstu z grupy breakpointu („Desktop 1024–1439” / „Tablet 768–1023” /
   „Mobile ≤767”).
 - **Paddingi boczne - zawsze (stała zasada użytkownika, 2026-11-26):** Desktop Large **60 px**, Desktop Small
-  **36 px**, Tablet **16 px**, Mobile **16 px** (lewy i prawy, w każdej sekcji z treścią na każdej makiecie).
+  **36 px**, Tablet **24 px** (zmiana 2026-12-18, zasada użytkownika: „tablet niech ma na wszystkich stronach 24px padding
+  boczny”; wcześniej 16), Mobile **16 px** (lewy i prawy, w każdej sekcji z treścią na każdej makiecie i stronie Framera). **Framer od 2026-12-21: 72 / 60 / 32 / 16** (DL / DS / T / M, decyzja użytkownika); Figma jeszcze nie dostosowana.
+  Starsze makiety i strony z Tabletem 16 px trzeba będzie przestawić (jeszcze nie zrobione).
 - **Siatka kolumn - zawsze (stała zasada użytkownika, 2026-12-07):** szerokości elementów układamy na siatce:
   Desktop Large **12 kolumn**, odstęp **20**, margines 60 (kolumna 91,67 px w treści 1320); Desktop Small **12 kolumn**,
-  odstęp **20**, margines 36 (kolumna 61 px w treści 952); Tablet **8 kolumn**, odstęp **16**, margines 16; Mobile
+  odstęp **20**, margines 36 (kolumna 61 px w treści 952); Tablet **8 kolumn**, odstęp **16**, margines **24** (od 2026-12-18; kolumna 81,25 px w treści 762); Mobile
   **4 kolumny**, odstęp **16**, margines 16. Style siatek w Figmie (oryginał): „Siatka/Desktop Large - 12 kolumn”,
   „Siatka/Desktop Small - 12 kolumn”, „Siatka/Tablet - 8 kolumn”, „Siatka/Mobile - 4 kolumny” - przypisywać do ramki
   makiety (kolor kolumn czerwony, krycie 2 % - zmiany użytkownika: 8 → 4 % 2026-12-07, 4 → 2 % 2026-12-08). Szerokość elementu = n kolumn + (n − 1) odstępów (np. DL 3 kolumny = 315, DS 3 kolumny = 223, DS 4 = 304).
@@ -246,6 +294,10 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   nimi zwykły odstęp siatki **20** (DL 315 / 20 / 985; DS 223 / 20 / 709); ramka nawigacji bez prawego paddingu,
   elementy w środku Fill; na Tablecie i Mobile nawigacja nad treścią, treść na całą szerokość. (2026-12-07 sprawdzone
   po kolei 3 + 1 pusta + 8, 3 + 9, 4 + 8 z zawartością na 3 kolumny - ostatecznie użytkownik: **3 + 9**.)
+  **Starsze makiety z odstępem 16 na desktopach (2026-12-17, do decyzji):** siatki kafelków na „5. Zasoby/Obiekty” i
+  „6. Zasoby/Kolekcje” mają odstęp 16 (kafelki DL 318, DS 307). Warianty z odstępem 20 (kafelki DL 315, DS 304) są w oryginale
+  w sekcjach „WARIANT - odstęp siatki 20 px (desktop)” na prawo od makiet: Obiekty `11813:22183`, Kolekcje `11813:28091`
+  (kopie DL/DS widoku przed wyszukaniem i wyników; oryginalne makiety bez zmian).
 - **Odstęp ostatniej sekcji od stopki - zawsze (stała zasada użytkownika, 2026-11-26):** od dolnej krawędzi treści
   ostatniej sekcji strony do stopki: Desktop Large **140 px**, Desktop Small **140 px**, Tablet **120 px**,
   Mobile **100 px** (w makietach = dolny padding ostatniej sekcji, stopka bez odstępu nad sobą).
@@ -307,6 +359,76 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   wersalików). Wada: wyszukiwarka stron nie znajdzie ich po zwykłym tekście.
 
 ## Ustalenia i decyzje
+
+- 2026-12-21 - Nowa strona /obiekty we Framerze z makiet Figmy (prośba użytkownika: według makiet, ale z ustaleniami Framera - paddingi, wysokość ciemnego headera itd.). Odstępy pionowe jak na /kolekcje (np. nagłówek sekcji → wyniki 80), nie z Figmy. Strona nieopublikowana, zmiany od razu w `main`.
+- 2026-12-21 - Usunięte strony robocze wariantów hero /robocze-hero-a … -g (prośba użytkownika). „Home - obecna wersja” (/home-obecna-wersja) zostaje.
+- 2026-12-21 (później) - Cofnięcie wspólnego stylu: nowy preset „Podtytuł hero” (TYbcJx9s3, 20 / 18 / 17 / 16 px, 350, interlinia 150 %) tylko dla podtytułu na Home (FRR2WSVjj). „Body 2 - pod H1” (gHM2ei7YH) przywrócony do 18 / 18 / 16 / 16 px na podstronach. Powód: na podstronach 20 px było za duże (decyzja użytkownika). Warianty robocze A-G zostają na „Body 2 - pod H1”.
+- 2026-12-21 - Hero Home: „H1_text wrapper” i „Search_group” w jednym stacku „Treść hero” (suWQAHq2I, gap 120 / 120 / 96 / 80 px DL / DS / T / M), wyśrodkowanym w pionie w Search_section (od dolnej krawędzi nawigacji do dołu hero). Zastępuje zasadę odstępów 1 : 1 : 1,5 (spacery usunięte). Etykieta nad wyszukiwarką ukryta na wszystkich breakpointach.
+- 2026-12-21 - Styl tekstu „Body 2 - pod H1” (Framer, gHM2ei7YH) zmieniony na 20 / 18 / 17 / 16 px (DL / DS / T / M), interlinia 150 % bez zmian. Decyzja użytkownika: jeden styl we wszystkich ok. 20 miejscach (nagłówki podstron, Home, warianty robocze), bez nowego presetu. Figma bez zmian.
+- **2026-12-21 - Framer: paddingi boczne 72 / 60 / 32 / 16 (DL / DS / T / M) na wszystkich stronach** (decyzja użytkownika po próbie na Home i /kolekcje; Figma bez zmian, dopóki użytkownik nie poprosi). Zmienione sekcje (lewy/prawy padding we wszystkich breakpointach): /o-portalu `MLvQTY5XU`, `HxnHSX2vO`, `IoaTRC3uh`, `Mm3xRNzW0` + okruszki `xh7BKapsl` (left); /instytucje `iNhNTcDyx`, `gyk6ukAKi`; /moje-konto `yNyxbg9sI`, `wKPBcDlZi`; /zarządzanie-obiektami `gHychkJq3`, `cX0wwa0nZ`, `HCvJ23zu1`, `XHL_WnzXA`; usuwanie konta `SxxbKSLnd`, `SVfa6T4IN`; /pomoc `U81EgqIMR`, `OURbMmZc5`; filmy `XQmRRu2_7`, `TSsiqpJa_`; instrukcje `pyaWtHqau`, `mUf1Gyav8`; /form-rejestracyjny `uv_YmIBsz`; /aktualnosci `EVNXD15V0`, `hXedRHcf2` + okruszki `VI323oh4P`; wpis `aHjJ9eOC9`, `eyw5x_p3J` + okruszki `xY4TNZ641`. Nawigacja „Navi” i stopka na Tablecie 32 (DL/DS nawigacji zostają 60/36 - jak było na Home). /instytucje: rzędy przycisków w kartach („Actions”, 19 szt.) width 1fr + zawijanie, odstęp 12/28, bez przycinania - „Strona instytucji” przechodzi pod „Zobacz zbiory”, gdy brak miejsca. Stopka Tablet: rząd logotypów `gvDBM3OS3pt3eiuOtW` rozkład space-between (logo „MC” było ucięte przy 768). Robocze kopie stron usunięte. Znane, niezmienione: na /instytucje Desktop Small nawigacja ma wariant „Desktop Large White BG” (przycisk „Zaloguj się” dochodzi do krawędzi przy 1024).
+- **2026-12-21 - „Wyszukiwanie zaawansowane” wyrównane do lewej** (prośba użytkownika): wrapper paska i linku `cr661aJmZ` ma stackAlignment start na wszystkich breakpointach (na Desktop Small/Tablet/Mobile był center, link wychodził wyśrodkowany).
+- **2026-12-21 - Miganie paska przy zmianie breakpointu (Framer).** Wszystkie warianty Navi mają przejście spring 0,4 s, więc przy zmianie breakpointu (np. Desktop Large -> Desktop Small) pasek animował się między wariantami i napisy przez chwilę „przelewały się” w stronę logo. Poprawka w `NaviScrollReveal.tsx`: `withScrollVariant` (Home) ma `props.variant` w kluczu, a nowy override `withInstantBreakpoint` (klucz = wariant) jest ustawiony na wszystkich instancjach Navi bez override'u (podstrony). Zmiana breakpointu podmienia pasek od razu; wewnętrzne animacje (otwieranie menu) bez zmian. Nowe instancje Navi: ustawić `withInstantBreakpoint` (albo `withScrollVariant` na Home).
+
+- **2026-12-21 - PRÓBA (Framer): nawigacja i stopka na Tablecie 32 px** (zgoda użytkownika). Komponent „Navi” `SWJhT9Gb9` warianty Tablet (`dbGnM2M7a`, `fdtc6rXLK`, `yHoVeIVZ5`, `AAZsnJMBM`) i „Footer desktop” `C2z0HEoS0` wariant Tablet `gvDBM3OS3`: 24 → 32. Kreska pod nawigacją na Home (Tablet) wróciła do 0/4. Zmiana jest globalna: na Tablecie logo/stopka zgadzają się z treścią tylko na Home i /kolekcje (32); pozostałe strony mają treść 24 (/o-portalu, /instytucje, /moje-konto, /zarządzanie-obiektami, /pomoc/filmy-instruktazowe, /pomoc/instrukcje, usuwanie konta) albo 16/24 (/pomoc, /aktualnosci i wpis, /form-rejestracyjny).
+- **2026-12-21 - Większe odstępy między linkami w nawigacji (tylko Framer, decyzja użytkownika).** Widoczna przerwa między napisami O NAS / ZASOBY / INSTYTUCJE / POMOC: Desktop Large 32 px, Desktop Small 28 px (było ok. 23-26 px). Figma celowo bez zmian - tu Framer odbiega od makiety. Realizacja w Navi: linki siedzą w dwóch stosach (`q2GapG2v8` = O NAS, ZASOBY, INSTYTUCJE; `EWfMoUp8s` = ta grupa + POMOC), a strzałki dropdownów dokładają własne światło, więc gapy są różne, żeby przerwy wyszły równe: DL `q2GapG2v8` 6 px / `EWfMoUp8s` 9 px, DS 2 px / 5 px; Tablet i Mobile 0 (linki tam ukryte). Sprawdzone pikselowo: 32/32/32 i 28/28/28.
+
+- **2026-12-21 - PRÓBA (Framer): paddingi boczne 72 / 60 / 32 / 16 (DL / DS / T / M) na Home i /kolekcje** (prośba użytkownika; Tablet 32 to test, stała zasada w CLAUDE.md nadal 24). Home Tablet: sekcje `RH_NmA3yK`, `K4Yhx9QyY`, `HeiDxdDYL`, `iIiDAKgru`, `OWTaE_RTm`, `jMzOO2AMF`, `dcEZNYV1I`, `XQ6Ofe1Rp`, `U1Fxkv3fn` → 32 (wcześniej mieszane 16/24/36), lewy padding `ZAUTjaZd2` i `y9pabiZMI` → 32, link `WLBy6NnXY` left 32, kreska pod nawigacją `zjhZAk_iv` Tablet left/right 0/4 → -8/-4 (żeby dalej trzymała się paska). DL/DS na Home już były 72/60. /kolekcje: `TO6NnIH3K`, `lNQ_e1F87`, `C3RRpKDkJ`, `zOmqRBR29` → 72/60/32/16 (Mobile „inside” było 12); na DS min. szerokość kolumn siatki `AIctD0gIv` i `HbosYAMh6` 300 → 0 (inaczej siatka wychodziła za margines). Nawigacja i stopka (komponenty) bez zmian, więc na Tablecie treść jest 8 px dalej od krawędzi niż logo (24). Bez publikacji.
+- **2026-12-21 - Limit środkowego odstępu w hero Home** (zgoda użytkownika): „Odstęp środkowy” `x2eUUlxIg` (1fr) ma maxHeight 120 px na Desktop Large i Small, 96 px na Tablecie, 80 px na Mobile. Nadwyżka przechodzi na odstęp górny i dolny (1 : 1,5). Na wysokich oknach nagłówek przysuwa się do wyszukiwarki; na niskich bez zmian.
+- **2026-12-21 - Analiza: paddingi boczne z Home (72 / 60 / 24 / 16) na podstronach (bez zmian na stronach).** Szerokość kafelków DS 1024 spada o ok. 16 px (np. 307 → 291), DL o 6-8 px, Tablet o 8 px; liczba kolumn bez zmian. Problemy przy DS 60 px: /kolekcje „Collections grid” `AIctD0gIv` ma 3 kolumny z min. szerokością 300 px, więc przy 1024-1051 px siatka wychodzi za prawy margines (trzeba zdjąć min. 300 albo dać min. ok. 280); /instytucje drugi przycisk w karcie („Strona instytucji”) już teraz ucięty, po zmianie bardziej. Tablet na Home jest niespójny (sekcje 16 / 24 / 36 px), a /kolekcje i /aktualnosci (sekcja treści) mają na Tablecie 16 zamiast 24. Robocze kopie (draft) do podglądu: `/robocze-paddingi-kolekcje` `bXYxtAeDa`, `/robocze-paddingi-aktualnosci` `HTBXDM2WB`, `/robocze-paddingi-instytucje` `g9n0Xi23Q` - do usunięcia po decyzji.
+- **2026-12-21 - Preset „Nagłówek stron” (`xWRm1h_av`, H1 szarych nagłówków podstron) uproszczony: 38 / 38 / 34 / 30 px** (≥1440 / ≥1024 / ≥768 / mniej; wcześniej 38 / 36 / 34 / 30; decyzja użytkownika). Zmienił się tylko slot `medium` (Desktop Small 36 → 38). Łamanie sprawdzone screenshotami (kolekcje, aktualności, instytucje, najdłuższy tytuł wpisu aktualności na DS i Mobile): bez dzielenia słów, więc Mobile zostaje 30 px (opcja 28 px niepotrzebna). Zmiana od razu w `main`, nieopublikowana. Figma: styl „H1 - Nagłówek stron” w grupie Desktop 1024 nadal 36 px i tabela fontów - do aktualizacji po zgodzie użytkownika.
+- **2026-12-21 - Kreska pod nawigacją na Home wyrównana do treści paska (Framer).** „Kreska pod nawigacją” (`zjhZAk_iv`, w hero Home) brała szerokość z kontenera hero, który ma inne marginesy niż pasek. Ustawione przypięcia lewo/prawo, tak żeby zaczynała się przy lewej krawędzi logo i kończyła przy prawej krawędzi „Zaloguj się”/hamburgera: Duży desktop -8/-8 px, Desktop Small -24/-20 px, Tablet 0/4 px, Mobile 0/4 px. Sprawdzone pikselowo: 64-1376, 36-984, 24-782, 16-370. Hero i pasek mają tę samą maksymalną szerokość na każdym breakpoincie (1720 / 1872), więc wyrównanie trzyma się też na szerszych ekranach. Uwaga: przy zmianie marginesów paska albo hero trzeba poprawić te przypięcia.
+
+- **2026-12-21 - Nazwy breakpointów: „Desktop Large” i „Desktop Small”** (prośba użytkownika). Na Home (`XjMbofAH4` „Duzy desktop” → Desktop Large, `d0VxK3QJN` „Desktop Primary” → Desktop Small) i na `/home-obecna-wersja` (`Xn1_e9yTN`, `RFw8jdd7v`). Reszta stron już miała te nazwy; Tablet/Mobile bez zmian. Strony robocze mają jeden breakpoint „Desktop” (bez zmian). W dokumentach „DL/DS” nadal oznaczają Desktop Large/Small.
+- **2026-12-21 - Zasada pionowego układu hero Home: odstępy 1 : 1 : 1,5** (prośba użytkownika: nagłówek niżej, wyszukiwarka mniej więcej w tym samym miejscu, wszystko według zasady). Wolne miejsce w ciemnym tle pod nawigacją dzieli się na odstęp nad nagłówkiem (1fr), odstęp między tekstem a wyszukiwarką (1fr) i odstęp pod wyszukiwarką (1,5fr). `Search_section` `KM9YQPE6j`: padding-top = dół Navi (DL 158, DS/T 152, M 140), gap 0, dzieci: „Odstęp górny (1fr)” `wh93N7W9N`, `GBODUX4te`, „Odstęp środkowy (1fr)” `x2eUUlxIg`, `Search_group` (height auto), „Odstęp dolny (1,5fr)” `ZiF1_KOyf`. Zastępuje wcześniejsze „nagłówek 48 px pod nawigacją + wyszukiwarka wyśrodkowana pod podtytułem”.
+- **2026-12-21 - Zasada szerokości paska wyszukiwarki w hero Home** (wybór użytkownika): na desktopach 8 z 12 kolumn (66,67 % kolumny treści) z max-width 680 px. Wrapper `cr661aJmZ`: DL i DS width 66.67 %, maxWidth 680 px (wynik: DL 680 px, bo 8/12 to 864; DS ok. 603 px). Tablet bez zmian 75 % (ok. 572 px; 8/12 ucinałoby placeholder), Mobile 100 %.
+- **2026-12-21 - Nagłówek hero „Odkryj nasze zbiory” na wszystkich breakpointach Home** (prośba użytkownika). H1 `HSEELVM2q` (DS/T/M, DL już miał) - tekst zmieniony, maxWidth usunięty (mieści się w jednej linii). To samo w roboczych wariantach C i F.
+- **2026-12-21 - Pasek gov.pl na Home na całą szerokość (Framer).** Na Home (`augiA20Il`) ramka `DECzMPjEO` w „navi-wrapper” miała stałe 678 px (Desktop Small, Tablet, Mobile), więc pasek „Pasek gov.pl” (`Ic8CIX6K5`, przycisk „Mój Gov”) nie wypełniał ekranu. Ustawione 1fr. Na Dużym desktopie instancja miała przezroczystość 0,21 i wariant „Desktop big” - zmienione na 1 i wariant „Desktop”, jak na podstronach.
+
+- **2026-12-21 - Warianty hero rozdzielone na osobne strony robocze** (prośba użytkownika: każdy wariant osobno w podglądzie, na pełną wysokość ekranu). Strona „Robocze - Hero warianty” `STs7YsEew` usunięta. Teraz 7 stron draft (jeden breakpoint 1440, tło #111): `/robocze-hero-a` `XodFygfeW` (obecny), `-b` `ZycvdJGyw` (wyśrodkowany), `-c` `BV4eCjvv0` (treść przy dolnej krawędzi), `-d` `AW23t_QhG` (z kategoriami), `-e` `liXK4KAE1` (ciemny panel), `-f` `DhTqPK6cE` (jeden rząd), `-g` `Gy0NXo7Gv` (karta). Ramka wariantu: width 100 %, height 100vh, min 720 px; hero, kontener i Search_section height 100 %. Bez podpisów (nazwa strony mówi, który to wariant).
+- **2026-12-19 - Strona robocza „Robocze - Hero warianty”** `STs7YsEew` (`/robocze-hero`, draft, jeden breakpoint 1440, prośba użytkownika: 6-8 wariantów hero na ciemnym tle z oboma górnymi paskami). Każdy wariant to ramka 1440×800 z kopią hero (bez code override `withVisibleViewportHeight`, bez elementId), kopią `navi-wrapper` (pasek gov.pl na całą szerokość, wariant jak na DL, pełna widoczność) i kopią „Navi Kronika” (wariant DL `ZSUKrGPol`, bez code override). Podpisy nad wariantami. Warianty: A obecny `a6ZRC9Hu1`, B wyśrodkowany `CZxrk9vsn`, C treść przy dolnej krawędzi (tekst lewo, wyszukiwarka prawo) `s_rUGCK9l`, D wyszukiwarka z kategoriami (Teksty, Muzealia, Dzieła sztuki, Filmy, Muzyka) `CCW2gEL5Y`, E ciemny panel z lewej + zdjęcie z prawej `Gw9m8lGK6`, F tekst i wyszukiwarka w jednym rzędzie `hwTW4izt4`, G karta z wyszukiwarką `DIndFMxOd`. Home bez zmian. Czeka na wybór użytkownika. Uwaga techniczna: `api.tree.duplicate` kopiuje węzeł obok oryginału (na Home), potem trzeba go przenieść `api.tree.move(id, parentId)`.
+- **2026-12-18 - Home hero: układ Search_section i szerokość wyszukiwarki** (prośby użytkownika). `Search_section` `KM9YQPE6j`: height 100 %, rozkład start, gap 0, padding-top = dół Navi Kronika + 48 px (DL 206, DS/T 200, M 188; `RH_NmA3yK` padding-top 0). `H1_text wrapper` `GBODUX4te` w przepływie na górze. `Search_group` `CxITyK0hd`: width 100 %, height 1fr, rozkład center - wyszukiwarka jest wyśrodkowana w miejscu między podtytułem a dołem hero (tak chciał użytkownik; środek całego tła lub tła pod nawigacją był za wysoko). Nigdy nie nachodzi na nagłówek. Wrapper paska i linku `cr661aJmZ`: DL 60 %, DS 70 %, T 75 % szerokości kolumny (75 % wszędzie było za szeroko, 60 % na DS/T ucinało placeholder), Searchbar 100 % wrappera; Mobile: wrapper 100 %. Kreska pod H1 `A3_H1Nw82` ukryta na wszystkich breakpointach (użytkownik: niepotrzebna). Nowa kreska pod Navi Kronika `zjhZAk_iv` („Kreska pod nawigacją”): absolutna w `Search_section`, top = dół nawigacji (DL 158, DS/T 152, M 140), width 100 % kolumny (z paddingami), 1 px, biel 40 %. Komponent nawigacji bez zmian.
+- **2026-12-18 - Home hero: kreska między H1 a podtytułem + kreska pod paskiem gov.pl (DL)** (prośby użytkownika). Kreska `A3_H1Nw82` (1 px, biel 40 %) w `GBODUX4te` między H1 a podtytułem, na pełną szerokość treści (między paddingami); `KM9YQPE6j` i `GBODUX4te` mają teraz width 100 % (Mobile 1fr), gap w `GBODUX4te` 16. Na Dużym desktopie ramka paska gov.pl `DECzMPjEO` ma paddingBottom 1 px (kreska pod paskiem nie chowa się), druga nawigacja `HvuB1ukJ_` top 61, sticky `AfmwaXWuF` top -61. Na Dużym desktopie użytkownik ręcznie zmienił H1 na „Odkryj nasze zbiory”.
+
+- **2026-12-18 - Home hero: etykieta nad paskiem wyszukiwarki** (prośba użytkownika, wzór Wellcome). Nowa ramka `CxITyK0hd` „Search_group” (pionowy stack, gap 12) w `KM9YQPE6j`, w niej etykieta `Fk2Oo3A6q` i przeniesiony pasek `m7QfL64bS` (szerokości 638/620/600/1fr zachowane; Mobile grupa 1fr). Pod paskiem w tej grupie link „Wyszukiwanie zaawansowane” `DEm9teB1b` (przeniesiony z absolutnej ramki „bottom buttons” `WLBy6NnXY`, która została z drugim, ukrytym linkiem). Tekst: „Szukaj tekstów, muzealiów, dzieł sztuki, filmów, muzyki i nie tylko” (kategorie z sekcji Kategorie). Nowy preset „Etykieta wyszukiwarki” `Q5uSSIKJF`: Aspekta 500, 130 %, biały, 16/16/15/15 px (≥1440/≥1024/≥768/mniej).
+
+- **2026-12-18 - Home hero: podtytuł pod H1 i większy odstęp do wyszukiwarki** (prośba użytkownika). Nowy RichText `FRR2WSVjj` „Podtytuł hero” w `GBODUX4te` (pod H1, gap 12), preset „Body 2 - pod H1” `gHM2ei7YH` (istniejący), maxWidth 560, twarda spacja „w\u00A0jednym”. Tekst: „Ponad 19 milionów obiektów nauki i kultury w jednym miejscu.” (liczba z placeholdera wyszukiwarki). Gap `KM9YQPE6j` (blok tekstu -> pasek) 40/40/32/28 -> 56/56/44/36. Pasek na Dużym desktopie 638 px (= szerokość zdjęcia w Aktualnościach, prośba użytkownika).
+
+- **2026-12-18 - Home: nagłówek hero „Odkrywaj zbiory polskich instytucji”** (wybór użytkownika; po teście „Zajrzyj do zbiorów polskich instytucji” - „zajrzyj” nie pasowało) (użytkownik: „Odkryj polskie zasoby nauki i kultury” w jednej linii za długie, a łamanie 5 słów słabe; tekst ma się łamać na 2 linie). Łamanie po „zbiory”: maxWidth `HSEELVM2q` 380/330/297/248 (DL/DS/T/M).
+
+- **2026-12-18 - Home: nagłówek hero zmieniony na „Odkryj polskie zasoby nauki i kultury”** (decyzja użytkownika, wzór: Wellcome Collection; wcześniej „Otwarte Zasoby Polskiej Nauki i Kultury”). Tekst podmieniony na wszystkich 4 breakpointach (repliki mają własny tekst). Łamanie (prośba użytkownika: 5 słów źle się łamało): desktopy i Tablet w jednej linii (bez maxWidth, szerokość ≈ wyszukiwarka), Mobile maxWidth 274 px -> „Odkryj polskie / zasoby nauki i kultury” (okno działa tylko ok. 271–279 px). Pełną starą nazwę warto zostawić w tytule strony/SEO. Propozycja podtytułu (niewdrożona): „Ponad 19 milionów obiektów z muzeów, bibliotek i archiwów w jednym miejscu.”
+
+- **2026-12-18 - Home: padding boczny 72 px (Duży desktop ≥1440) i 60 px (Desktop Small 1024–1439)** (prośba użytkownika, dotyczy tej strony). Zmienione we Framerze: treść hero `RH_NmA3yK`, link „Wyszukiwanie zaawansowane” `WLBy6NnXY` (left) i wszystkie sekcje w `Main` (Aktualności, Polecane, Nasze Zasoby, Dołącz do Nas - lewy padding, Kategorie, O Portalu ×5). Tablet 24 / Mobile 16 bez zmian. Nawigacja i stopka to komponenty wspólne z innymi stronami - nie ruszane.
+
+- **2026-12-18 - Szare nagłówki podstron 380 px (Framer).** Prośba użytkownika: wszystkie szare hero na podstronach mają 380 px na Desktop Large, Desktop Small i Tablet; Mobile bez zmian (420/340/280). Ustawione na: /o-portalu `RdZOxDIg1` (wewnętrzny `MLvQTY5XU` 1fr), /instytucje `T2t2s4Qn1`, /pomoc `LworG7Q_N`, /pomoc/filmy-instruktazowe `Rd92RntVb` (też dodatkowy breakpoint `keR43jyQ5`), /pomoc/instrukcje `j4frnnfVu`, /aktualnosci `qMf2BSoXh`, /aktualnosci/:slug `MK5wEiZ2O`; /kolekcje `nhd7zbaRB` już miało 380. Absolutne tła 340 w środku -> 100 %. Uwaga: zmiana na ID głównym przechodzi na Mobile, jeśli nie ma własnej wartości - Mobile /instytucje cofnięte ręcznie do 340. Zasada: Tablet ma 24 px paddingu bocznego na wszystkich stronach.
+
+- 2026-12-18 - **Framer, Home: hero - większy nagłówek i mniejszy odstęp do wyszukiwarki** (prośba użytkownika; z 4 propozycji
+  zaakceptowane punkty 1 i 2, makiety przed/po w plikach projektu `hero-strona-glowna/`). Nowy preset tekstu **„Nagłówek hero”**
+  `r1CshVsYF` (Aspekta 400, interlinia 120 % (wcześniej 115 %; użytkownik 18.12: duży tekst = 120 %), -0.02em, biały, h1): **46 / 40 / 36 / 30 px** (najpierw 52 / 44 / 38 / 32 - użytkownik: „tekst za duży”) (≥1440 / ≥1024 / ≥768 / mniej);
+  „Nagłówek stron” (`xWRm1h_av`) bez zmian, bo używają go inne podstrony. Tytuł hero `HSEELVM2q` podpięty na 4 breakpointach,
+  maxWidth (łamanie po „Zasoby”) 453 / 394 / 355 / 309 px. Odstęp tytuł - wyszukiwarka (`KM9YQPE6j`) 60 / 60 / 60 / 48 →
+  **40 / 40 / 32 / 28**. Tablet hero zostaje z paddingiem 24 (nowa zasada). Niezaakceptowane na razie: szerokość/wysokość
+  wyszukiwarki (762 / 709 / 679, 64 px na desktopach) i przeniesienie „Wyszukiwanie zaawansowane” pod pole. Zmiana od razu w `main`,
+  nieopublikowana. Do zrobienia w Figmie: makiety Home (styl + odstęp).
+
+- 2026-12-18 - **Framer: komponent „Navi” (`SWJhT9Gb9`) dopasowany co do piksela do Figmy** (prośba użytkownika; wzór: zestaw
+  „Navi Kronika ” `6075:40683` w oryginale, 9 wariantów). Zmiany na wszystkich 13 wariantach (pary Translucent / White BG mają
+  identyczny układ, żeby przełączanie przy przewijaniu nie skakało):
+  - Linki: piguły hover mają padding 10 po bokach (rozwijane „Przycisk nav rozwijany” `Wh6ZYci5u`: 13,5/10, odstęp tekst-ikona 2;
+    „Instytucje”/„Pomoc”: 14,5/10), odstępy między nimi 0 - teksty stoją jak w Figmie (odstęp 20). Wszystkie piguły 43 px.
+  - DL (Translucent, White BG, zalogowany): wys. 97, „Logo+Navi” padding 3/4/3/4, linki → kreska 42 (od krawędzi piguły),
+    kreska 21 px, A+ 18 px / 600, przełącznik koloru 20 px (padding 1, SVG 18), odstępy w „accessibility” 23.
+  - DS (1024): wys. 92, wyrównanie do góry jak w Figmie: wariant padding góra 16,5, ramka „Logo” padding góra 7,5,
+    odstęp linki → hamburger 110. Uwaga: DS Translucent to wariant główny - zmiany tylko dla DS trzeba zerować w pozostałych.
+  - Tablet: padding boczny 16 → **24** (jak w Figmie), Mobile 12 → **16** (też w wariantach Open).
+  - White BG: tło #F6F6F6 → **#FFFFFF**, teksty #1A1A1A → **#000000** (jak w Figmie).
+  - „Przycisk konta” (`Ciul4n55V`): Zaloguj 111×43 (padding 19), ramka biała 80 % / #222 60 %, tekst White BG #222;
+    Zalogowany 154×43 (padding 21/18, odstęp 2). Zmiana widoczna też w „Menu boczne (Tablet)” i „Przyciski – przegląd”.
+  Sprawdzone pikselowo na zrzutach wariantów i strony Home (DL/DS/T/M): położenia zgodne z Figmą ±1 px. Zmiana od razu w `main`,
+  nieopublikowana.
+
+- 2026-12-16 - Strona /aktualnosci przeniesiona z Figmy do Framera (prośba użytkownika): wpisy w nowej kolekcji CMS,
+  „Czytaj więcej” prowadzi do prostej strony wpisu. Hover linków przez nowy preset „In-body Link + hover”, bez zmiany
+  istniejącego „In-body Link”. Strony nie są szkicami, ale nic nie opublikowano (zmiany w `main`, Framer bez branchy).
 
 - 2026-11-15 — Sekcja „O Portalu‑section 4” na Tablecie ma wyglądać jak na Desktop Primary:
   zresetowano wszystkie nadpisania tabletu w tej sekcji (szerokość bloku licznika 527→468 px,
@@ -2451,6 +2573,156 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
 
 - **2026-12-10 - wypis „przyciski fonty” (`10519:20187`, Buttons) ostylowany jak „Tabela fontów” (`10479:95423`, Typography)**: wiersze to kopie wierszy wzoru (Nagłówek kolumn, Legenda, Grupa - Przyciski, Button…Breadcrumbs, Uppercase L ze zmienionym „Zastosowaniem”), ramka 2060 px z obrysem #D9D9DE 2 px. Stare wiersze w ukrytej ramce „Poprzednia wersja (ukryta)” `11483:2001`. Zmiana danych stylu = popraw w obu tabelach.
 
+- **2026-12-11 - kopia robocza: strona „alerty, pole formularza” (`12098:1408`) zsynchronizowana z oryginałem**
+  (`11257:68971`) na prośbę użytkownika („przekopiuj tę stronę do Kronika (copy)”). Wtyczka Figmy (use_figma) **nie umie
+  kopiować węzłów między plikami** - sposób: porównanie stron odciskami (hash właściwości węzłów) w obu plikach i
+  odtworzenie tylko różnic w kopii. Zmiany w kopii: w zestawach „Baner systemowy” i „Alert” wyłączone przycinanie ramek
+  „Treść” (jak w oryginale); w „Toast” usunięte teksty „Akcja” z 3 wariantów (właściwość „Akcja” w zestawie została, jak
+  w oryginale); tytuł sekcji „Główne komponenty (do celu tworzenia makiet)”; nowa szara ramka „Frame 427320027” `12117:1826`
+  między sekcjami Toast i Alert; usunięty „Opis makiety” rejestracji (w oryginale go nie ma); dodane „Question block”
+  `12117:1827`, „checkbox” `12117:1834`, „Nagłówek” `12117:1837` („Przykład zastosowania (komunikaty zmyślone)”) i grupa
+  „Group 427320029” `12117:1842` („Robocze” + ciemny pasek); wszystkie ramki na współrzędnych z oryginału. Wynik:
+  1930 warstw jak w oryginale, wszystkie ramki zgodne poza 2 szarymi paskami (kolor różni się o ułamek - API zaokrągla
+  do pełnego RGB, różnica niewidoczna). Nic do przeniesienia (to kopia stanu oryginału).
+
+- **2026-12-11 - pola formularza: ikona błędu (wykrzyknik) zawsze przy prawej krawędzi, za istniejącą ikoną** (np. za
+  okiem w polu hasła; decyzja użytkownika po przejrzeniu MUI i shadcn - żaden system nie ma gotowego wzoru, Material na
+  Androidzie chowa oko w czasie błędu). Kopia: wariant „Typ=Hasło, Stan=Błąd” (ramka „Pole” `12100:3823`) - wpis
+  w `docs/przeniesienia.md`. To samo dla ikony stanu „Poprawne” (zielony check za okiem, ramka `12100:3837`) - zasada: ikona stanu zawsze przy
+  prawej krawędzi.
+
+- **2026-12-11 - gwiazdka „wymagane” w przykładach „Pole formularza” tylko przy stanie Błąd** (decyzja użytkownika,
+  wariant A: dotyczy strony z przykładami, nie makiet - w makietach wymagane pola mają gwiazdkę jak dotąd). Skutek
+  w komponencie: „Wymagane” domyślnie false; w wariantach Błąd gwiazdka zawsze widoczna (odpięta od właściwości - pola
+  opcjonalnego w stanie Błąd nie da się pokazać bez gwiazdki; przy potrzebie wrócić do tematu). Szczegóły
+  w `docs/przeniesienia.md`.
+
+- **2026-12-11 - przegląd ORYGINAŁU: gdzie są / mogą być pola tekstowe** (odczyt, komponent „Pole formularza” `10365:1726`):
+  - **Używają komponentu:** „1. formularz rejestracyjny” (32 instancje: rejestracja i logowanie, 4 breakpointy),
+    „1. formularz rejestracyjny 2” (44), „alerty, pole formularza” (38: przykłady + 2 makiety kontekstu).
+  - **Pola rysowane ręcznie (ramki „Input”) - kandydaci do podmiany na komponent:** „7. Moje konto” - 88 ramek:
+    „Zmiana hasła” (pola hasła), „Zmiana e-mail”, „Moje konto” (imię, nazwisko, nazwa użytkownika, e-mail), 4 breakpointy,
+    plus 49 w ramce „robocze”.
+  - **Wyszukiwarki (inny typ pola):** „4. Zasoby/Obiekty” (komponent „Pasek wyszukiwarki” ×13 + „Podpowiedź wyszukiwania”),
+    „6. Instytucje” („Search bar” ×5), „5. Zasoby/Kolekcje” („Tytuł i wyszukiwarka” ×3), „9. Zarządzanie obiektami”
+    („Input wrapper” ×8: „Wpisz szukane słowo lub frazę” + lista „Wszystko”), „NAWIGACJA I” (Search bar, Tablet ×4).
+  - **Bez pól:** Główna 2.0, O Portalu, Aktualności, Kontakt, Pomoc, Zarządzanie użytkownikami, NAWIGACJA II, ERROR PAGES,
+    KOMPONENTY robocze. Nie przeglądane: strony archiwalne/robocze (16.07 Mockups, Main Landing, Pinezki, testy 2,
+    Lista Instytucji, buttony akcji, linki i tertiary, E-MAIL TEMPLATES, NOTATKI).
+
+- **2026-12-11 - „Pole formularza” (kopia robocza): „Przypadki użycia” jako siatka kart w 3 rzędach** (3 kolumny po 568 px,
+  „Szerokość pola” na 2 kolumny, bez nagłówka kolumn), a **„Komponent główny” niższy** (zestaw 588 → 532: mniejsze odstępy
+  między rzędami wariantów). Więcej niż 4 warianty po 384 px w rzędzie się nie zmieści - dalsze obniżenie wymagałoby węższych
+  wariantów (zmiana komponentu, wpływa na instancje). Szczegóły i ID w `docs/przeniesienia.md`.
+
+- **2026-12-11 - ORYGINAŁ: wzornik „Pole formularza” `11243:47824` zsynchronizowany z kopią** (prośba użytkownika, zakres
+  „wszystko, też komponent”). Przeniesione: gwiazdka tylko przy Błędzie (zestaw `10365:1726`: „Wymagane” domyślnie false,
+  tekst „Wymagane” w wariantach Błąd `10365:1566` / `10365:1673` odpięty i zawsze widoczny; przed zmianą zapisane wartości
+  wszystkich 70 instancji i przywrócone - 43 instancje w makietach bez zmian, 31 gwiazdek jak było), ikony za okiem
+  (Hasło Błąd / Poprawne), zestaw bez auto layoutu 1800 × 532 z 5 ukrytymi wariantami Hasło, ramka „Etykiety stanów”
+  `11606:2073`, tytuł „Komponent główny”, podtytuł przypadków, „Siatka przypadków” `11606:2086` + 2 nowe przypadki
+  (`11606:2088`, `11606:2126`). Weryfikacja: odciski wszystkich warstw wzornika zgodne z kopią. Strona „1. formularz
+  rejestracyjny 2” nie ma już instancji tego zestawu (wg przeglądu z rana miała 44).
+
+- **2026-12-11 - ORYGINAŁ (link użytkownika): tła „Alert” i „Baner systemowy” = ciemny kolor typu z kryciem 6 %** (prośba
+  użytkownika). Dotąd tła były „spłaszczone” na białym (#F1F3F9, #F1F6F2, #F9F5F0, #F9F1F3 - to dokładnie 6 % ciemnego
+  koloru na bieli, więc na białym wygląd bez zmian); teraz #173EA3 / #15682D / #9A5200 / #9A1C31 przy 6 %, Sukces i Błąd
+  przypięte do tych samych zmiennych co pasek. 7 wariantów (Alert `11227:14668` ×4, Baner `11228:14652` ×3); Toast
+  (#1A1A1A) bez zmian. 4 instancje z nadpisanym tłem (tabela „Typy” i makiety kontekstu) dostały to samo tło. Legenda
+  w tabeli „Typy alertów”: „Tło #… , krycie 6 %” + próbki kolorów. Uwaga na przyszłość: `setBoundVariableForPaint`
+  zeruje krycie farby do 100 % - ustawić krycie po przypięciu zmiennej. Nic do przeniesienia (praca w oryginale).
+
+- **2026-12-14 - ORYGINAŁ (prośba użytkownika): zalążki brakujących typów pól pod wzornikiem „Pole formularza”.**
+  Przegląd wzornika `11243:47824`: są typy Tekst i Hasło i wszystkie stany (Domyślny, Hover, Focus, Wypełnione, Błąd,
+  Tylko do odczytu, Nieaktywne + Poprawne); brak select, textarea, checkbox, radio. Pod wzornikiem (120 px niżej, ta sama
+  szerokość 1960) nowa ramka **„Zalążki pól - select, checkbox, radio (kopie)”** `11654:2` z **instancjami** istniejących
+  komponentów (wzorce bez zmian): „Sortowanie” `9078:20251` (Domyślny / Hover / Focus) i „Select - 1 Domyślny”
+  `9767:41209` z „Buttons”; „Select” `1:1931`, „Checkboxes” `1:1619`, „Radio_group” `1:1646` (default / open) z „- COMPONENTS
+  LUCIDE”. Textarea nie ma w pliku żadnego zalążka. Nic do przeniesienia (praca w oryginale).
+
+- **2026-12-14 - ORYGINAŁ (decyzja użytkownika): zasada podkreśleń linków i przycisków tekstowych.** **Link** (przenosi
+  na inną stronę, w Kronice lub zewnętrzną; w kodzie `<a>`) ma podkreślenie **zawsze**, we wszystkich stanach; hover = zmiana
+  koloru (#173EA3 → #193680, w stopce #1A1A1A → **#656766** - odcień dobrany przez Claude). **Przycisk** (akcja na tej stronie,
+  np. „Wyczyść filtry”; `<button>`) **nigdy** nie ma podkreślenia; hover = zmiana koloru. Zastępuje decyzję z 2026-12-09
+  (stopka bez stałego podkreślenia) i stan „Link” z 2026-12-04 (podkreślenie tylko na hover). Strona „Buttons”:
+  „Przycisk Wyczyść filtry” `10559:20342` - Hover bez podkreślenia; „Tabela…” `10182:15268` - Hover tekst #193680, Focus
+  podkreślony; „Link w stopce” `11337:1430` - wszystkie stany podkreślone, Hover #656766; „Link” `10830:1415` - Domyślny
+  i Focus podkreślone. Właściwości tekstowe („Tekst” / „Label”) podpięte teraz pod wszystkie warianty (podkreślenie wszędzie
+  takie samo). Opisy grup zaktualizowane; krótka notatka „Zasada podkreśleń” w opisach sekcji „Tertiary” (`11681:1434`) i „Linki
+  zewnętrzne” (`11681:1435`): „Linki są zawsze podkreślone, przyciski nigdy. Link zewnętrzny ma ikonę po prawej.”
+  **Opisy w Figmie (stała zasada użytkownika, 2026-12-14): nie dodawaj opisów / podpisów objaśniających bez prośby; jeśli już, to krótkie, zwięzłe i ludzkie** - bez kodów hex, nawiasów i dat. Usunięty na tej podstawie podpis pod komponentem „Breadcrumbs” (`11651:25699`, „Góra: Tło=Jasne…”). **88 instancji „Link”** miało nadpisane „bez podkreślenia” - ustawione na podkreślenie
+  („Strona instytucji” na „6. Instytucje”, „NAWIGACJA I”, „16.07 - Mockups”; linki akcji w alertach); pominięte „Przejdź do
+  pierwszego błędu” (przewija do pola na tej samej stronie = akcja). „Wyszukiwanie zaawansowane” `10824:1449` (Hero) to link wewnętrzny
+  (decyzja użytkownika): wszystkie stany podkreślone, Hover tekst i ikona #CCCCCC (odcień dobrany przez Claude); opis grupy
+  „kolor #FFFFFF, hover #CCCCCC”. Zestaw nie ma instancji (Home ma własne ramki - do przepięcia). Nie ruszane: stopka `3380:47610` (teksty, nie
+  instancje). Nic do przeniesienia (praca w oryginale).
+
+- **2026-12-14 - ORYGINAŁ (stała zasada użytkownika): link zewnętrzny = ikona lucide/external-link po prawej stronie
+  tekstu** (wzór: „Zobacz na mapie” `10830:1405`), w kolorze tekstu, 16 px, obrys 1,25, odstęp 6. Linki wewnętrzne bez
+  ikony. Ujęte w notatkach „Zasada podkreśleń”. Komponent **„Link”** `10830:1415`: nowa
+  właściwość logiczna **„Ikona zewnętrzna”** (domyślnie wył.; ikona `11680:1442` / `1444` / `1446` w wariantach, pierścień
+  focus rozciąga się z ramką); grupa na „Buttons” przemianowana na „Komponent „Link””. Włączona w **79 instancjach
+  „Strona instytucji”** (6. Instytucje, NAWIGACJA I, 16.07 - Mockups); linki w alertach (wewnętrzne) bez ikony.
+
+- **2026-12-14 - ORYGINAŁ (prośba użytkownika): nowa sekcja „Linki wewnętrzne”** `11683:1434` na „Buttons” (w ramce „Karty”
+  `11461:1424`, na lewo od „Linki zewnętrzne”; kopia jej budowy, sam tytuł bez opisu). Przeniesione do niej z „Tertiary”
+  grupy „W tabelach / na listach” `10824:1484` i „W stopce - komponent „Link w stopce”” `11337:1407`. W „Tertiary” zostały
+  „Wyszukiwanie zaawansowane” i „Wyczyść filtry” (ramka `11651:25693`). Opisy grup skrócone do „kolor …, hover …”.
+
+- **2026-12-14 - ORYGINAŁ (prośba użytkownika): wiersz „Linki, nawigacja i stany”** `11461:1420` na „Buttons” uporządkowany
+  w auto layoutach: 3 kolumny (Linki wewnętrzne `11683:1434`, Linki zewnętrzne `8578:129398`, Breadcrumbs `10925:31045`) po
+  **560 px**, odstęp 80; grupa „Linki i nawigacja” Hug (1840), odstęp 120 do „Stany” (Fill, 398). Wszystkie „Opis” na pełną
+  szerokość kolumny, odstęp 16, bez przycinania; w „Linki zewnętrzne” teksty ułożone pionowo jak w „Linki wewnętrzne”
+  (pusta ramka `11651:25696` usunięta). Wcześniej Breadcrumbs (800 px) wychodził poza grupę na kolumnę „Stany”.
+
+- **2026-12-14 - ORYGINAŁ (prośba użytkownika): tabele „Przyciski – przegląd” i „Nowe przyciski” sprawdzone pod zasadę
+  linków.** Poprawione w „Przyciski – przegląd”: „Wyszukiwanie zaawansowane” (komponent `8889:15613`, 2 instancje na Home)
+  podkreślony; „Czytaj więcej” (`8911:29361`, 5 instancji) i „Zobacz wszystkie” (`8867:14967`, m.in. w „Section heading”)
+  podkreślone, kolor jak inne linki: #173EA3, Hover (`8921:326`, `8921:331`) #193680 (poprawka użytkownika - najpierw było
+  #1A1A1A / #656766) (2 instancje z nadpisanym „bez
+  podkreślenia” poprawione); „Regulamin” / „Zasady RODO” (`8359:121168`, `8359:121169`) podkreślone; „Strona instytucji”
+  w „Zobacz zbiory” (był tekstem #193680) → instancja „Link” `11688:1448` z ikoną zewnętrzną. „Nowe przyciski” - bez
+  linków tekstowych, nic do zmiany. Do decyzji: „Strona obiektu” (szare tło + strzałka), „Powrót” (outline), przełącznik
+  „Obiekty / Kolekcje” (zakładki).
+
+- **2026-12-15 - ORYGINAŁ (link użytkownika do strony „- E-MAIL TEMPLATES” `766:7344`, której nie ma w kopii): dwa
+  nowe szablony e-mail** jako propozycja, na prawo od „9. Wygaśnięcie migracji”: **„10. Wniosek zaakceptowany”**
+  `11733:2` (x 13546) i **„11. Wniosek odrzucony”** `11733:128` (x 14966). Kopie szablonu „7. Instytucja zablokowana”
+  (ten sam układ, logo, stopka z logotypami, przycisk „PRZEJDŹ DO SERWISU”); ilustracja budynku z szarym kółkiem
+  z ptaszkiem / krzyżykiem (geometria lucide circle-check / circle-x) zamiast kłódki. Treść od użytkownika, zmienne
+  `{{ NAZWA_INSTYTUCJI }}` i `{{ POWÓD_ODRZUCENIA }}` pogrubione (Inter Medium, jak dane w innych szablonach); powód
+  odrzucenia jako osobny akapit (odstęp 12, jak w szablonie 9). Uwaga: numer w nagłówku szablonu 7 był listą numerowaną
+  Figmy - w kopiach wyłączona, numer wpisany ręcznie.
+  Tego samego dnia (prośba użytkownika): tablica **„Propozycje ilustracji - wniosek zaakceptowany / odrzucony”** `11734:2`
+  pod szablonami (x 13546, y −11836), w stylu ilustracji z szablonu 9 (szara linia #A3A4A3 1,5, wypełnienia #D2D2D2 /
+  białe, znaczek w kółku w prawym dolnym rogu): **A** - dokument wniosku z budynkiem i znaczkiem ✓ / ✕ (`11734:8`,
+  `11734:20`), **B** - budynek instytucji ze znaczkiem w rogu (`11734:35`, `11734:50`). Podgląd 2×, w e-mailu 125 × 120.
+  **Użytkownik wybrał wariant A** - wstawiony do szablonów 10 i 11 (ramki `11733:31`, `11733:157`, 125 × 120), tablica
+  propozycji usunięta.
+  Kolory (prośba użytkownika): znaczek ✓ zielony jak ikona w „8. Instytucja odblokowana” (`1275:5918`: wypełnienie
+  #75B16E przy kryciu 42 %, linia #9CC698) - w znaczku pełne #C5DEC2 (żeby nie prześwitywał dokument), obwódki #9CC698,
+  ptaszek #75B16E. Czerwień dobrana do tej zieleni: **#C9696F** (wypełnienie 42 %, w znaczku pełne #E8C0C3) i linia
+  **#E09A9E** - znaczek ✕ w szablonie 11 oraz kłódka w „7. Instytucja zablokowana” (`1275:5930` i druga wersja
+  `2247:15612`), wcześniej szara.
+
+- **2026-12-15 - ORYGINAŁ (prośba użytkownika): stany checkboxa.** W ramce „Zalążki pól…” `11654:2` (użytkownik ją
+  przerobił: zostały grupy Sortowanie i Select - 1 Domyślny + 2 jego ramki „checkbox section”) pod jego checkboxem
+  `11651:20726` nowa ramka **„Checkbox - stany”** `11744:1481` (zawijany rząd, klony jego ramki, pole 20 px jako ramka
+  „Pole”): Domyślny, Hover (nakładka #1A1A1A 6 %), Focus (pierścień 2 px #1A1A1A, 2 px od pola), Zaznaczony (tło
+  #1A1A1A + biały lucide/check 14 px), Błąd (ramka Kronika Red, gwiazdka, komunikat Table Thin „Zaznacz to pole, aby
+  przejść dalej.” - treść wymyślona, do akceptacji), Tylko do odczytu (tło #F6F6F6, zaznaczony, check i etykieta #656766),
+  Nieaktywne (krycie 50 %). Konwencje jak w „Pole formularza”. Zwykłe ramki, nie komponent.
+  Potem (prośba użytkownika): jego 2 ramki „checkbox section” (`11651:20720` duży nagłówek H3, `11651:20726` mały - Table
+  Bold) w jednym rzędzie **„Checkbox - warianty nagłówka”** `11745:2` z podpisami „Duży nagłówek” / „Mały nagłówek”, nad
+  „Checkbox - stany”.
+  Potem (prośba użytkownika): wszystko przeniesione do **„Przypadki użycia”** `11261:14662` we wzorniku i pogrupowane po
+  typie - pod nagłówkiem sekcji instancje „Section subheading” (Desktop Large) **„Pole tekstowe”** (nad dotychczasową
+  „Siatką przypadków” `11606:2087`), **„Select”** (siatka „Siatka przypadków / Select”: przypadki „Sortowanie”, „Lista
+  rozwijana (Wybierz jednostkę)”) i **„Checkbox”** („Siatka przypadków / Checkbox”: „Warianty nagłówka” `11745:2`, „Stany”
+  `11744:1481`). Nowe przypadki z kreską u góry jak dotychczasowe; siatki z dolnym paddingiem 80, nagłówek sekcji padding
+  dolny 8 → 40. Pusta ramka „Zalążki pól…” `11654:2` usunięta.
+
+- **2026-12-17 - ORYGINAŁ (prośba użytkownika, wybór „Przypisz wszystkie style”): style tekstowe na makietach „2. O Nas/O Portalu”** (`514:9098`; makiety DL `3971:53575`, DS `3971:54346`, T `3971:52341`, M `3971:53091`). Żaden tekst nie miał stylu; przypisane 92 teksty wg presetów strony O portalu we Framerze (`MREPYZ1D5`), style z grupy breakpointu: okruszki → Breadcrumbs, tytuł → H1, lead → Body 2, „Portal KRONIK@” / „Cyfrowa archiwizacja” / „Dowiedz się więcej” → H2, nagłówki kart i „Zintegrowana wyszukiwarka…” → H4, opisy kart i 3 akapity → Body 3, „Skorzystaj z bazy wiedzy…” → Body 1, przycisk „Pomoc” → Button. Wygląd części tekstów się zmienił (H1 42 → 38, H2 DL 32 → 28, interlinie 140/172 → 120/150 %) - świadoma decyzja użytkownika. Menu, stopka i pasek gov.pl bez zmian (bez styli, jak we Framerze).
 ## Do zrobienia
 
 - [ ] „Specyfikacja przycisków” (2026-12-10, nowy układ w grupach): kolejne kroki do uzgodnienia z użytkownikiem -
@@ -2575,3 +2847,5 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
       „Wybierz sposób logowania” ma tekst „Wymagane podanie nazwy użytkownika i hasła.” + przycisk „Zaloguj się loginem
       i hasłem”, a „Logowanie formularzem” pole „Nazwa użytkownika” (4 breakpointy) - zmienić na e-mail? (pytanie z 2026-12-09)
 - [ ] Figma: stan „po ponownym wysłaniu” (krok 2 rejestracji) jest tylko na Desktop Large - dorobić pozostałe breakpointy?
+
+- **Grafiki (`assets/`):** `panorama-warszawy.svg` - wektor (potrace) z rysunku panoramy Warszawy z Affinity, 2026-12-16. Zrobiony ze screena 2000 px; z oryginalnego PNG 2880 px wyjdzie dokładniej. Same czarne wypełnione kontury, bez obrysów (stroke).

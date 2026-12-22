@@ -282,6 +282,33 @@ Analiza ujednolicenia dashboardów (prośba użytkownika). Od góry:
   jest przezroczysty (na desktopie zasłania to biały nagłówek) → nakładka od y 0 do stopki (`9572:636`, `9572:804`). Uwaga przy nowych
   klonach z „Tablet” `9453:167` / „Mobile” `9453:321` - mają ten sam błąd.
 
+- 2026-12-11 - kafelek „Oświadczenie aktualne - B” `9565:2088`: z grafiki usunięta okrągła ikona koperty (lewy górny róg kuli).
+  Cała grafika (poświaty + kula z rastra po retuszu) złożona jako SVG i wyrenderowana do PNG 3× (2124 × 1779):
+  `grafiki/kafelek-kula-bez-koperty.svg` i `grafiki/kafelek-kula-bez-koperty@3x.png`. W Figmie prostokąt
+  „Grafika PNG (absolutnie, do prawej)” `9592:310` - 708 × 593, x 570, y -118, przypięty do prawej (jak oryginał).
+  Oryginalna grafika `9565:2089` usunięta (2026-12-11, po akceptacji użytkownika).
+
+- 2026-12-11 - **plik tymczasowy** „KRONIKA (Copy)” (https://www.figma.com/design/Ny00AAfscH6AZAkTyKeqMM, strona „sidusis”):
+  użytkownik przeniósł tam dashboard operatora - na razie pracujemy w nim (prośba użytkownika). Desktop „Desktop Large - „Złóż oświadczenie”
+  1 morska zieleń #00786B” `12104:1730`, breakpointy w ramce `12104:2102`: Tablet `12104:1422`, Mobile `12104:1576`.
+  Kafelek „Na skróty” w sekcji „Zasięgi sieci” na tablecie (`12104:1449`) i mobile (`12104:1603`) dostał nowy wygląd z desktopu
+  (kopia ramki `12104:1803`, nazwa „Pytanie i skróty”, szerokość Fill): pytanie, „Złóż oświadczenie” `#00786B`, separator „lub”,
+  „Przekaż dane”. Karta wysokość Hug (tablet 326 - karta „Obowiązek sprawozdawczy” obok rośnie razem z nią, mobile 300);
+  stopki i tła przesunięte/wydłużone (tablet +132, mobile +106). Drugi „Na skróty” (Planowane inwestycje) bez zmian, jak na desktopie.
+
+- 2026-12-11 - „KRONIKA (Copy)”: karty „Obowiązek sprawozdawczy” na tablecie (`12104:1434`, `12104:1493`) i mobile (`12104:1588`, `12104:1647`)
+  ujednolicone z desktopem (`12104:1784`, `12104:1868`): tło `#FDF0F0` + pasek 6 px `#C4161C` („Nie”) / `#EEF7EE` + `#027D06` („Tak”),
+  „Do końca okresu” jako plakietka (kopia z desktopu, także treść: „Upływa dzisiaj” czerwona, „10 dni” `#DCECFB`), wiersz wyrównany do środka.
+  Daty okresu pod etykietą zostają (inaczej się nie mieszczą).
+
+- 2026-12-11 - „KRONIKA (Copy)”, karty „Obowiązek sprawozdawczy” - naprawiony auto layout: „Szczegóły okresu” było Fill w karcie Hug (mobile)
+  albo w rzędzie, gdzie obie karty były Fill (tablet „Planowane inwestycje”), więc ramka miała stałe 118 px, a treść (137-145) wychodziła
+  na paddingi (ok. 10 px zamiast 24). Teraz na mobile (`12104:1588`, `12104:1647`) i tablecie (`12104:1493`): „Szczegóły okresu” Hug,
+  wyrównanie do góry, padding górny 16 (tytuł → treść jak w „Na skróty”), odstęp 12; karta Hug, padding 24/24 (213 px).
+  Tablet, rząd „Planowane inwestycje”: „Na skróty” `12104:1508` zmienione na Fill (dziedziczy wysokość karty statusu).
+  Tablet „Zasięgi sieci” `12104:1434` bez zmian (Fill obok wyższego „Na skróty”, treść wyśrodkowana, mieści się).
+  Zasada: w rzędzie zawsze jedna karta Hug (ta z wyższą treścią), druga Fill; nigdy Fill w rodzicu Hug. Stopki przesunięte (tablet +19, mobile +38).
+
 - 2026-12-22 - porównanie dashboardów (strona „dashboardy porównanie” `9715:418`). Zmierzone na internet.gov.pl/stats (Playwright):
   karta biała, obrys 2 px `#D8D8D8`, promień 16, padding 16 (+2 obrysu), odstęp 20, tło strony `#E7EEF9`, kontener 1296 (margines 72);
   tablet 2 × 338, margines 57; mobile margines 12, odstęp między kartami 40. Tytuł karty Lato Medium 20/24 (mobile 16/19), liczba Bold 32/46,

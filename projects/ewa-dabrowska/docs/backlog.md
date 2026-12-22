@@ -5,6 +5,114 @@
 >
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
+## PRZEGLĄD TEMATÓW - ED Official (2026-12-19, lista Piotra)
+
+> Skrót wszystkich otwartych wątków, pogrupowany tematycznie. Szczegóły w sekcjach niżej. Termin: do 31.12.2026 strona gotowa do publikacji i zaliczenia.
+
+**1. Strony**
+- **Strona pojedynczego projektu - PRIORYTET NR 1** (klik w kafelek / nazwę na `/projects`). Jedyna brakująca podstrona.
+- Wygląd listy projektów w widoku List na `/projects` - w tym przemyśleć animację po najechaniu na wiersz (teraz wysuwa się czarne tło; Piotr nie jest pewien, czy to najlepsze rozwiązanie, 2026-12-19).
+- Nie robimy: Contact (link przewija do stopki), Press, Film / Performance, Exhibitions.
+
+**2. Nawigacja (menu)**
+- Ekran menu po kliknięciu w hamburgera - 3 pozycje: Projects (lub Work) · About · Contact (→ stopka bieżącej strony).
+- Przy menu: blokada przewijania strony, gdy menu jest otwarte.
+- Uwagi mentorki KLIKA: nawigacja dostępna przez cały scroll; pasek „Explore projects” nie może wyglądać jak nieklikalny przycisk.
+- 21.12 Piotr: wszędzie „Work”, nigdzie „Projects” (decisions.md 2026-12-21). Zrobione: „Selected Works”, menu „Work”, „Explore Works”, nazwy warstw, adres /work i kotwice. Do zrobienia: sprawdzić w Preview.
+
+**3. Treści i multimedia**
+- Filmy (YouTube / od Ewy) na wybranych stronach projektów.
+- Animacja poklatkowa na stronie projektu, którego dotyczy; 1-2 animacje zamiast zdjęć w kafelkach (widok Grid).
+- Publikacje / artykuły o Ewie - gdzie je umieścić (kiedyś może podstrona Publications, nie teraz).
+- CMS: opisy prac do akceptacji Ewy, brak zdjęć pionowych i galerii w części prac.
+
+**3a. About**
+- Oś czasu bio w Figmie - do akceptacji; przejrzeć przykłady stron About.
+- Na później (Piotr, 2026-12-21): urozmaicić sekcje Media / Themes / Materials na `/about`. Na razie tylko zapisane - nic nie wdrażać; pomysły do ustalenia.
+- Sprawdzić w podglądzie: ciemniejące słowa przy scrollu (tempo), kok Ewy, tekst „drawing on light materials”.
+- Próby do decyzji: odręczne logo w nawigacji, trawa, ikonki, szklane etykiety.
+- Pod Materials za dużo pustego miejsca; na telefonie wyrównanie dużego tekstu.
+
+**3b. Do sprawdzenia w podglądzie**
+- Dymki przy pinezkach w Locations (link do Map dla Warszawy), kopiowanie maila i komunikat „Copied to clipboard”.
+
+**3c. Na później**
+- Animacja grafik w sekcjach intro na `/about` i `/projects` (Piotr, 2026-12-19) - do zaprojektowania, na wzór animacji grafik na stronie 404
+  w ED robocze. Tamta animacja to komponent kodowy (`ArtworkMorph404.tsx`) - **tu wolno użyć komponentów kodowych**
+  (wyjątek od „bez kodu”, decyzja Piotra 2026-12-19, decisions.md).
+  Pomysł na własny ruch (niezależny od kursora): postać Ewy w pierwszej sekcji `/about` co jakiś czas delikatnie macha ręką.
+  Szkic wariantów w `tools/ewa-machanie/`; wybrany kierunek C, poprawiony jako C2 według szkicu Piotra (2026-12-21) - do akceptacji; potem komponent kodowy z kontrolkami.
+  Oprócz własnego ruchu: interaktywność na kursor - postać podąża za kursorem wzrokiem albo ręką (do ustalenia później).
+- Animacja ładowania stron / podstron (Piotr, 2026-12-21): przy przejściu między stronami (np. z Projects na About) najpierw rysuje się kreska od lewej do prawej, a dopiero po niej pojawia się grafika. Na razie tylko zapisane - nic nie wdrażać; sposób (natywnie czy komponent) do ustalenia.
+- Własny kursor (custom cursor) na stronie (Piotr, 2026-12-19) - wygląd do ustalenia.
+- Pomysł do rozważenia (Piotr, 2026-12-19): po najechaniu na kafelek projektu (widok Grid na `/projects`) dymek rozwijający się na prawo od kursora; łączy się z custom cursorem.
+
+**4. Porządki**
+- ✅ (21.12) Style tekstowe: 8 stylów, wszystkie teksty podpięte (`typografia.md`).
+
+**5. Publikacja i zaliczenie KLIKA**
+- Favicon i obraz do udostępniania (OG).
+- Linki w menu i stopce (+ aria-label przy ikonach), SEO tytuł / opis podstron.
+- Prawdziwy e-mail zamiast przykładowego.
+- Privacy Policy - otwarte pytanie, czy prawo UE / RODO jej wymaga (YouTube, cookies, analityka).
+- Domena i pierwsza publikacja.
+
+**6. Czeka na Ewę**
+- Przypomnieć: jeszcze jedna animacja poklatkowa.
+- Nazwa strony z pracami: Projects czy Work? Projekty czy Prace?
+- Prawdziwy e-mail, linki Instagram / Facebook.
+- Dane Słonecznego Stwora, Kłosa, Wszechkarmicielki; akceptacja tytułów EN i opisów prac.
+
+## ED Official: strona projektu `/projects/:slug` (2026-12-19/20)
+- [x] Budowa wg struktury Klika: nagłówek, zdjęcie + opis, galeria z dużym napisem
+- [x] Kafelki i wiersze na /projects linkują do strony projektu
+- [x] Intro jak na About: materiał nad tytułem (styl „ABOUT”), to samo ustawienie (2026-12-20)
+- [x] Tytuł czcionką nagłówka About (Body 3, 48 px) (2026-12-20)
+- [ ] Rodzaj galerii - nieustalony (na razie: szerokie zdjęcie → napis → pary)
+- [ ] Zmienna szablonu „Back to top link” i metadata title dla strony projektu
+- [ ] Treść: Short text Słonecznego Stwora to tekst Płanetnika; puste Description w Official
+- [ ] Ewentualnie: link do poprzedniej / następnej pracy
+- [ ] **Na później (Piotr, 2026-12-21):** badge kategorii na każdej stronie projektu - jakie kategorie i wygląd do ustalenia (w CMS jest pole Category).
+- [x] Nad tytułem lokalizacja (Location) zamiast materiału (2026-12-20, prośba Piotra)
+- [x] Skróty krajów i lokalizacja w faktach zostają na razie (Piotr, 2026-12-20)
+- [ ] **Cel (Piotr, 2026-12-20):** przy większości projektów grafika (rysunek) danej pracy, np. rysunek Słonecznego Stwora. Miejsce: intro, jak Ewa na About. [x] Słoneczny Stwór (2026-12-20). [x] 22 prace z rysunkiem - pole CMS „Graphic (line drawing)” (2026-12-21). [ ] Brak rysunku: panna-z-kokiem, plaskorzezba, glowa-olmecka, glowy-i-popiersia, micro-voyagers.
+
+## ED Official: poprawki struktury warstw wg Klika (2026-12-19)
+- [ ] **NA KONIEC (decyzja Piotra 19.12: teraz nic nie poprawiać):** sprawdzić tagi i strukturę na wszystkich stronach
+  (też na nowej stronie projektu) i poprawić wg listy w `zasady-klika-struktura.md` → „Audyt ED Official”:
+  tagi main/section/footer, jeden H1 na Home i Projects, kolejność nagłówków na About, max width na wrapperach, nazwy warstw.
+
+## ED Official, Locations: dymki przy pinezkach (2026-12-19)
+- [x] Dymek z nazwą miejsca + ikona external link przy każdej pinezce (map frame `R9mXNEqJ8`).
+- [x] Link Google Maps dla „Warsaw, Poland” (Łąki Golędzinowskie, 2026-12-21) - w dymku i w kafelku.
+- [ ] Sprawdzić dymki w Preview (scroll, klikanie, Phone).
+
+## Analiza i plan na 2026-12-19 / 20 (bez zmian we Framerze)
+Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `ewa-dabrowska/`).
+- [x] ✅ 2026-12-19 wdrożony wariant 1 (decisions.md). **About - głowa Ewy - kok (2026-12-19, Piotr):** warianty A-E odrzucone. Zamiast tego mała poprawka obecnej głowy: kok wystający z lewej (ścieżki `ltib2v9zT`, `g007fQ6VM`) grubszy i puszystszy, z białym środkiem (dziś obie kreski się pokrywają). Propozycje 1-3: `ewa-dabrowska/glowa-ewy-wlosy/kok-grubszy-propozycje.png`, skrypt `tools/glowa-ewy-kok.py`. Czeka na wybór; Framera nie zmieniać przed akceptacją. Przy wdrożeniu: kok za uchem i kolczykiem, poszerzyć wypełnienie sylwetki `WFQukdqi0` po lewej.
+- [x] ~~**About - głowa Ewy:** włosy wyglądają jak czapka (pozioma linia nad czołem `b_r4RAq8Y`, „szwy”, dwa kosmyki). Propozycje A-E (kok, bob z grzywką, długie, warkocz, wyraźna czapka) w `ewa-dabrowska/glowa-ewy-wlosy/propozycje-fryzury.png`, skrypt `tools/glowa-ewy-fryzury.py`. Rekomendacja: A lub E. Odrzucone przez Piotra 2026-12-19.~~
+- [ ] About Phone: lead sekcji 2 wyśrodkowany, reszta do lewej - ujednolicić.
+- [ ] 🟡 About: sekcja **Biography** (oś czasu: rok + jedna linijka) - propozycja w Figmie `951:2` / `951:46` / `951:90` (2026-12-19). Czeka na akceptację Piotra; potem wdrożenie we Framerze i potwierdzenie listy z artystką.
+- [ ] About: pusta przestrzeń pod „Materials” (Section 3 ukryta) - zaprojektować domknięcie przed stopką.
+- [ ] Home: `Main` `s4sW0h3St` bez znacznika `main` (Projects i About mają) - KLIKA #19.
+- [ ] Home Tablet: nagłówek hero na rzeźbie, „Explore Works” prawie niewidoczne - sprawdzić w Preview 1024 / 1200.
+- [ ] `zaliczenie-klika.md` nieaktualne: szablon „Navi-Footer” (top-bar + stopka) jest na Home, Projects i About (#11), About to zalinkowana podstrona (#4) - zaktualizować po sprawdzeniu.
+- [ ] Sesja w Preview: lista 7 punktów w dokumencie analizy (pigułki D2, Explore Works, pasek przy stopce, sticky About, koniec About, Locations T/P, Back to top).
+
+## ED Official: paski sekcji „Explore bar” i „About bar” na Home (2026-12-18)
+- [x] ✅ 2026-12-18 wdrożone (decisions.md). Propozycje A-D (obrazki w plikach projektu: `ewa-dabrowska/paski-sekcji/`) - czekają na wybór Piotra. Problem: paski na całą szerokość wyglądają jak druga nawigacja, a przy scrollu w górę (nawigacja wraca) logo „Ewa Dąbrowska” zasłania „Explore projects” / „My Journey”.
+  - **Wytyczne Piotra:** zamiast paska - etykieta (napis + ikona blisko siebie, w ramce), na środku ekranu; bez tła i kreski na całą szerokość. **Zmiany tylko wewnątrz** stacków Explore bar `ZdUJ_Njfj` i About bar `ajV8mxNu0` - same stacki i ich sticky (top 0, wys. 68, z-index) bez zmian. Struktura Home jak najmniej ruszana.
+  - A: pigułka z obrysem na środku pasa; B: pigułka z cieniem zsunięta 84 px w dół, pod nawigację; C: prostokątna etykieta „galeryjna” z pionową kreską między napisem a ikoną; D: półprzezroczysta pigułka z Background Blur. Obrazki to rekonstrukcja (nie zrzut z Framera).
+  - **Uwagi Piotra (2026-12-18), kierunek D:** podoba mu się rozmycie zdjęcia pod ciemną pigułką My Journey i jej jasna ramka. Jasne pigułki mają mieć odpowiednik: delikatną ciemną ramkę w kolorze z wariantu B (1 px, Text Black ok. 10 %, z cieniem jak w B) i też być półprzezroczyste z rozmyciem (biel ok. 55 %, blur ok. 14 px). Obrazek: `paski-sekcji/D2-szklana-pigulka-ramka.png`. **Wprowadzone na próbę 2026-12-19** (opis w decisions.md). Do sprawdzenia w Preview (wymaga zalogowania Piotra do Framera w przeglądarce Claude): rozmycie pod pigułkami przy scrollu w górę, zanikanie białego tła Explore bar, Tablet / Phone. Do decyzji Piotra: zostawić czy cofnąć. **2026-12-21:** etykiety kwadratowe (bez zaokrąglenia) i z delikatniejszym cieniem, na prośbę Piotra. **2026-12-21 wieczorem:** etykiety ukryte na razie (visible false), potem ukryte też całe paski (visible false). Do sprawdzenia w Preview, czy animacje scrolla na Home dalej działają dobrze.
+
+## ED Official: linki About / Projects w pasku na telefonie - tymczasowe (2026-12-18)
+- [ ] Linki About i Projects w pasku na Phone S są **rozwiązaniem tymczasowym** (zmienne Links gap / Links-hamburger gap = 18 na instancji `top-bar` `WqXfnilYrk71iw8WZV`). Piotr sam je potem usunie z telefonu - nie traktować jako docelowego układu. Szczegóły: decisions.md, 2026-12-18.
+
+## ED Official: przycisk „Explore Works” w hero na Home (2026-12-18)
+- [ ] 🟡 Propozycje A-D (obrazki w plikach projektu: `ewa-dabrowska/explore-works/`) - czekają na wybór Piotra. Stan teraz: zwykły szary tekst `eBvZBRowr` (preset `hlV5_YYPM`, Text Grey) w ramce `WBZmTzWqw`, 8 px pod „& Sculpture”, **bez linku**; na Desktopie słowo „Explore” chowa się za rzeźbą. Wszystkie warianty: większy odstęp (24-36 px), wyrównanie do litery „S” w „Sculpture”, odręczna strzałka z „View selected works” (komponent Intro Subtext `vTPnZsDE8`, SVG `G2iXyB9XD`, 46 px) zmniejszona do 20-40 px. A: szary + strzałka 24 px; B: jaśniejszy + 34 px; C: biały z podkreśleniem + 40 px; D: odręczna ramka + 26 px. Po wyborze: podpiąć link (np. /projects) i sprawdzić Tablet / Phone.
+- [x] ✅ wybrany C + kolor z D. **Runda 2 (2026-12-18, `explore-works/runda-2/`)** - wytyczne Piotra: widok Desktop 1200 px (w Framerze to breakpoint Tablet 810-1439), przycisk **zostaje dokładnie w obecnym miejscu** (bez przesuwania w bok), strzałka **34 px** (jak B z rundy 1), jej ogonek lekko wchodzi pod słowo „Works”. Warianty: A odstęp bez zmian (8 px), B 16 px, C 24 px, D 16 px + jaśniejszy tekst i strzałka. Obrazki to rekonstrukcja (nie zrzut z Framera).
+- [ ] Sprawdzić „Explore Works” w Preview (animacja pojawiania strzałki razem z tekstem, hover).
+
 ## Strona projektu `/prace/:slug` (2026-12-09)
 
 - [ ] Uzupełnić w CMS: **Portrait image** (pionowe zdjęcie; ma tylko Słoneczny Stwór - stwór 3, reszta pokazuje Cover przycięty do 4:5), **Gallery** (12 prac bez zdjęć - galeria się nie pokazuje; pełny układ potrzebuje 6-7 zdjęć), wybrać **Gallery row 4** (Pair / Wide).
@@ -13,9 +121,70 @@
 - [ ] SEO strony: tytuł / opis z pól CMS (Settings strony) - KLIKA #16 dla podstron.
 - [x] ~~Podpiąć „See the work” w panelach Locations~~ (2026-12-09).
 - [ ] Strona 404 → strony projektów; ewentualnie nawigacja Previous / Next.
-- [ ] „See the work” ma strzałkę ↗ (sugeruje link zewnętrzny), choć otwiera stronę w tej samej karcie - do decyzji, czy zmienić ikonę.
+- [x] ~~„See the work” ma strzałkę ↗ - do decyzji, czy zmienić ikonę~~ - zamknięte 2026-12-19: nie trzeba, do strony projektu prowadzi klik w kafelek / jego nazwę (decisions.md).
 - [ ] Rozważyć pasek stopki (footer-bar-fixed) jak na `/prace`.
 - [ ] Opis (Description, rich text): brak stylu dla H1/H2 w tekście - dodać, gdy opisy będą miały nagłówki.
+
+## ED Official: paski Safari na iPhonie (2026-12-16)
+
+- [ ] Po publikacji sprawdzić na iPhonie: paski zawsze białe (Home, Projects, stopka).
+
+## ED Official: pasek nawigacji zawsze widoczny (2026-12-21)
+
+- [ ] Sprawdzić w Preview (D / T / P): pasek nie chowa się przy scrollu w dół, kolor zmienia się od sekcji, na stopce ciemny.
+- [ ] (2026-12-21) Preview: link Contact w pasku przewija do stopki na Home, /work, /about i stronie projektu.
+- [ ] (2026-12-21) Pasek z tłem sekcji: Piotr dodaje ręcznie w top-bar → Effects sekcję „Navi szary od sekcji” → „Navi grey (Locations)”; potem Preview na Home (Night → Paper → Night → stopka), /work (Paper → szary), /about i stronie projektu.
+
+## ED Official: pasek nawigacji przy stopce (2026-12-15)
+
+- [ ] Sprawdzić w Preview (Home i /projects, Desktop / Tablet / Phone): na stopce wysuwa się top-bar (ciemny), Footer Bar się nie pokazuje, przy scrollu w górę pasek zostaje; czy przełączenie wariantu biały/czarny nie odpala ponownie animacji wejścia (load-in) - szczegóły w decisions.md.
+- [ ] Po akceptacji: skasować nieużywaną funkcję `withFooterReveal` i ewentualnie sam komponent Footer Bar ze stopki.
+
+## ED Official: strona Projects (2026-12-12)
+
+- [x] Lista prac z robocze (Grid / List, CMS Works) w miejsce „next section” (2026-12-12).
+- [x] Phone: lista projektów bez efektu hover (wariant Static work-image-reveal, 2026-12-15) - sprawdzić w Preview.
+- [ ] Obecny hover kafelków Grid usunięty 2026-12-17 (wariant Static na D/T/P). Nowy efekt hover kafelków w widoku Grid - inspiracje i ocena „natywnie / kod” w `docs/hover-inspiracje.md` (2026-12-17). Decyzja Piotra - TODO.
+- [ ] ED robocze `/prace`: przechył 3D z 9 strefami zrobiony 2026-12-17 (decisions.md) - Piotr sprawdza w Preview; jeśli OK, przenieść do ED Official.
+- [ ] **PRIORYTET NR 1 (Piotr, 2026-12-19):** strona pojedynczego projektu `/prace/:slug` (lub `/projects/:slug`) w Official i linki z kafelków / wierszy listy.
+  - Układ (2026-12-19): zdjęcie pionowe po prawej, opis i fakty po lewej (decisions.md). ❓ **Otwarte:** jaka galeria pod sekcją z dwiema kolumnami - Piotr jeszcze nie wie. Przykłady i propozycja (2026-12-20): `docs/galeria-inspiracje.md`.
+    Pewne: w galerii duży cytat (Short text) między zdjęciami, jak w ED robocze.
+  Start po zamknięciu bieżących wątków. Do strony prowadzi klik w kafelek / nazwę projektu.
+- [ ] **Filmy i animacje poklatkowe (Piotr, 2026-12-19):**
+  - Filmy (YouTube lub pliki od Ewy) osadzić na wybranych stronach projektów (zamiast strony Film). YouTube = cookies → wiąże się z pytaniem o Privacy Policy.
+  - Animacja poklatkowa (ma przyjść od Ewy) na stronie projektu, którego dotyczy.
+  - 1-2 animacje poklatkowe zamiast zdjęć w kafelkach listy projektów (widok Grid na `/projects`).
+  - **Przypomnieć Ewie**, żeby wysłała jeszcze jedną animację poklatkową (czeka na artystkę).
+- [ ] **Publikacje o Ewie - gdzie je umieścić? (Piotr, 2026-12-19, na później):** są artykuły o Ewie, część ciekawa i jest ich sporo.
+  Do zastanowienia, gdzie je dać na stronie (osobnej strony Press z formularzem dla prasy nie robimy).
+  Możliwe w przyszłości: nowa podstrona **Publications** - ale nie teraz (Piotr, 2026-12-19).
+- [ ] **Pytanie do Ewy (na później, 2026-12-19):** jak woli nazwać stronę z pracami - „Projects” czy „Work”? A po polsku: „Projekty” czy „Prace”? (dziś w Official: Projects `/projects`)
+  Potem **ujednolicić na całej stronie** (Piotr, 2026-12-19: teraz raz jest „work”, raz „project”) - teksty, przyciski
+  (np. „Explore Works”, „See the work”), menu, adresy stron (`/projects`, `/prace`).
+- [ ] **Wygląd listy projektów w widoku List** na `/projects` (prośba Piotra, 2026-12-19) - opracować projekt wyglądu.
+  Przemyśleć też animację po najechaniu na wiersz (teraz wysuwa się czarne tło).
+- [ ] Intro-section i lista: sprawdzić odstępy na Tablet / Phone w Preview (intro ma własny padding 40 + main 24 / 16).
+- [ ] Kłos nie ma roku - w liście zostaje samotna kropka „·” po miejscu (też w robocze); uzupełnić rok albo ukrywać kropkę.
+- [ ] **Brakujące podstrony w ED Official (przegląd ustaleń v3, 2026-12-19):** są Home, `/projects`, `/about`. Brakuje: strona projektu
+  (`/projects/:slug`, linki z listy i z Home). ~~Exhibitions~~ (nie robimy, 2026-12-19),
+  ~~Publications / Press~~ (bez formularza dla prasy; gdzie dać artykuły o Ewie - otwarte, 2026-12-19),
+  ~~Film / Performance~~ (nie robimy - filmy na stronach projektów, 2026-12-19),
+  Privacy Policy (na razie nie robimy - otwarte pytanie, czy wymagana prawnie; punkt w P0).
+  ~~Contact~~ - nie robimy osobnej strony (2026-12-19, decisions.md): link Contact w menu przewija do stopki na bieżącej stronie. Menu w ED robocze: Work · About · Press · Contact. Kolejność - do decyzji Piotra.
+- [ ] **Ekran menu po kliknięciu w ikonę hamburgera** (prośba Piotra, 2026-12-19) - w ED Official menu jeszcze nie ma. Przy budowie
+  wrócić do: blokady scrolla przy otwartym menu i pozycji menu (np. czy „Awards”).
+  Menu ma 3 pozycje (2026-12-19): **Projects / Work · About · Contact** (Contact → stopka).
+  Pamiętać (decyzja 2026-12-19): link **Contact** w menu przewija do stopki na bieżącej stronie (bez osobnej strony Contact).
+  Na razie nie budujemy - najpierw musi powstać samo menu.
+
+- [x] ~~Komponent kafelka Locations~~ (2026-12-13) - **Locations tile** `U5tFslXt5`, 4 instancje na canvasie Projects. Do zrobienia:
+  - [x] ~~Wstawić kafelki do sekcji Locations `sB2PiVwIF`~~ (Piotr, 2026-12-13). Tablet / Phone - do sprawdzenia.
+  - [x] ~~**Mapa przełącza się za późno**~~ (poprawione 2026-12-13; sprawdzić w Preview) (tile 2 wjeżdża, mapa dalej Herd) - przyczyna i propozycja poprawki w decisions.md (2026-12-13); czeka na zgodę Piotra.
+  - [x] ~~**Tytuł sticky nad mapą**~~ (zrobione 2026-12-13) (prośba Piotra, 2026-12-13): Piotr dodał „section heading” `OI6w7GG5B` (tytuł `tBi7njlhK`) nad image. Propozycja: owinąć section heading + image w nową ramkę (pion, wys. 100vh, sticky top 0, z 1); tytuł wypełnia resztę (1fr), image 80 % i bez własnego sticky; mapę w image wyśrodkować w pionie (teraz piny top 142 / bottom 141). 
+  - [x] ~~Ramki~~ - wszystkie kafelki bez ramki (2026-12-13). Herd nadal ma dolny padding 36 zamiast 28 (wariant No border).
+  - [ ] Tablet / Phone: grafika (502 px, przypięta z prawej) nachodzi na tekst w węższych kafelkach - dobrać rozmiar grafiki na mniejsze ekrany.
+  - [ ] Podpiąć „See the work link”, gdy będą strony prac; dodać link lokalizacji Słonecznego Stwora.
+  - [ ] Kolory tekstu w kafelku: numer i materiał rgba(27,27,27,0.6), tytuł i miejsce token Night - wg zasady powinny być Text Grey / Text Black (nie zmienione, bo to zmienia wygląd).
 
 ## P0 — przed publikacją
 
@@ -38,8 +207,10 @@
       czekają na utworzenie podstron** (wstrzymane na prośbę Piotra).
 - [ ] **E-mail kontaktowy:** `e.dabrowska@mail.com` to **adres przykładowy** (potwierdzone 2026-11-14) —
       podmienić na prawdziwy, gdy artystka go poda (stopka, Contact, `mailto:`, odbiorca formularza).
-- [ ] **Privacy Policy:** link w stopce, strony brak. Ustalono formularz kontaktowy, więc
-      podstrona `/privacy` jest **wymagana** (nie usuwamy linku).
+      **Uwaga:** adres jest też w polu „content” komponentu Copy Clipboard `cHDd3U0I3` (przycisk kopiowania w stopce) - zmień w obu miejscach.
+- [ ] **Privacy Policy - otwarte pytanie na później (Piotr, 2026-12-19):** na razie strony nie robimy (formularz kontaktowy odpadł razem
+      ze stroną Contact). Do sprawdzenia: czy prawo UE / RODO wymaga jej na tej stronie (np. przy analityce, cookies, osadzonych
+      filmach YouTube - planowane na stronach projektów, mapach). Wcześniej: podstrona `/privacy` uznana za wymaganą przez formularz.
 - [x] **Usunięto draft `/home`** (`PkrJvvJdu`, 2026-11-15) — w razie potrzeby do odzyskania z historii wersji Framera.
 - [ ] Domena i pierwsza publikacja.
 - [x] **Footer Bar nie pojawiał się przy stopce** — warianty *Desktop Visible* / *Phone Visible*
@@ -55,7 +226,9 @@
   (wykryte 2026-11-29).
 - [x] Hero: lekkie przyciemnienie + zjazd 80 px przy scrollu przywrócone (2026-11-29, decisions.md).
 
-- [ ] **ODŁOŻONE przez Piotra (2026-11-29) - przypomnieć na starcie kolejnej sesji:** blokada scrolla strony, gdy otwarte
+- [ ] **NIEAKTUALNE (Piotr, 2026-12-19) - nie przypominać:** dotyczy tylko menu w ED robocze; w ED Official menu jeszcze nie ma,
+  więc blokada scrolla nie jest teraz potrzebna. Wrócić do tematu, gdy powstanie menu w Official.
+  ~~ODŁOŻONE przez Piotra (2026-11-29)~~ - blokada scrolla strony, gdy otwarte
   jest menu navi-top (roleta). Framer nie ma natywnej blokady scrolla dla komponentu z wariantami (menu = wariant
   navi-open komponentu `TResx8GqO`); natywnie scroll blokuje tylko **Overlay** (Fixed Overlay → Backdrop → Scroll: Block).
   Opcje: (a) mały **code override** (nie komponent kodowy) na warstwie widocznej tylko w navi-open - po otwarciu blokuje
@@ -80,7 +253,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] **Pasek „Explore projects” wygląda jak przycisk, a nie jest klikalny** (4:35-5:41). Albo zmienić wygląd (nie jak
       przycisk), albo zrobić z niego wskaźnik sekcji, np. z boku: lista sekcji (Explore projects · My Journey …) z mikro
       scrollbarem, podświetla bieżącą sekcję, klik przewija do sekcji.
-- [x] **CTA w hero** (3:08-3:49). ✅ 2026-12-10: wdrożony jeden przycisk „See the works →” w zaokrąglonej ramce (biel 50%) pod podtytułem, link /prace (`QTyYgpL81`). Wcześniej: 🟡 2026-12-09: 4 propozycje (A-D) na design page „CTA w hero - propozycje” (`SoriN1W93`, usunięta 2026-12-10); 2026-12-09 dodane 5 wariantów z dwoma przyciskami „See the works” + „Inquiries” (Inquiries 1-5, ta sama strona) - czeka na wybór Piotra. Dodać przycisk pod nagłówkiem / tekstem hero (np. „See works” lub „Contact”), najlepiej
+- [x] **CTA w hero** (3:08-3:49). ✅ 2026-12-10: wdrożony jeden przycisk „See the works →” w zaokrąglonej ramce (biel 50%; od 2026-12-11 odręczna ramka SVG) pod podtytułem, link /prace (`QTyYgpL81`). Wcześniej: 🟡 2026-12-09: 4 propozycje (A-D) na design page „CTA w hero - propozycje” (`SoriN1W93`, usunięta 2026-12-10); 2026-12-09 dodane 5 wariantów z dwoma przyciskami „See the works” + „Inquiries” (Inquiries 1-5, ta sama strona) - czeka na wybór Piotra. Dodać przycisk pod nagłówkiem / tekstem hero (np. „See works” lub „Contact”), najlepiej
       dwa: jeden w nawigacji (zostaje przez cały scroll), drugi w hero. Zgodne z ustaleniami (CTA „Zobacz realizacje” + „Kontakt”).
 - [x] **Strzałka scrolla w hero** (2:27-2:58) ✅ 2026-12-09: biel 50% + pętla ruchu w dół (framer-map.md): animowana (np. delikatne pulsowanie / ruch w dół) i mniej biała (szara),
       bo teraz ma tę samą biel co nagłówek - mniej „in your face”, ale ruchem nadal zachęca do scrollowania.
@@ -95,6 +268,46 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] **Locations (/prace):** grafiki lokalizacji dla ~~Słonecznego Stwora~~, ~~Kłosa~~ (✅ 2026-12-05) i Pełzaczy (teraz placeholder: drugie ujęcie Herd bez znacznika, 2026-12-08) - podmienić fill
   warstw „map image (zoomed)” w komponencie locations-map.
 - [x] ~~**Locations:** link „Open all locations in Google Maps”~~ - zastąpiony paskiem postępu (2026-12-05). Mapa My Maps (`content/mapa-prac.kml`) może wrócić gdzie indziej, np. w Exhibitions.
+- [x] ~~**Locations v3 - kafelki we Framerze (Desktop + DL)**~~ (2026-12-10) - sekcja `w0o7TOk6H`, opis w framer-map.md. Do zrobienia:
+  - [ ] Sprawdzić w Preview: tempo kafelków, moment zmiany mapy, koniec sekcji (różne wysokości okna).
+  - [ ] Decyzja: zostaje v3 czy wraca v2 → usunąć nieużywaną sekcję (i jej komponenty).
+  - [ ] Wersja Tablet / Phone dla v3 (teraz tam widoczna stara v2).
+  - [ ] Link Maps dla „Warsaw, Poland” (Słoneczny Stwór) - brak też w v2.
+  - [ ] Kotwica `#locations` jest na ukrytej starej sekcji - jeśli coś do niej linkuje na desktopie, przenieść `elementId` na v3.
+- [ ] **Locations - kafelki zamiast paneli (pomysł Piotra, 2026-12-10):** w Figmie „E.D. Web”, strona „Locations - works”, sekcja
+  „Locations - kafelki nachodzące na siebie - 10 wariantów” (`736:41`) - 10 kopii makiety „stan 2 (Pełzacze)” z różną treścią kafelka
+  (zdjęcie na górze, etykieta muzealna, grafika w tle, grafika z boku, cytat artystki, pasek kadrów, pełne zdjęcie, praktycznie, pocztówka, trasa).
+  Do wyboru przez Piotra. Wymyślone na potrzeby makiety (do potwierdzenia, jeśli wejdą na stronę): dane praktyczne w wariancie 08
+  (dostęp, status, sezon, czas dojścia), współrzędne w wariancie 10, kadry w wariancie 06 (jedno zdjęcie w różnych przycięciach).
+  Wariant 03 ma od 2026-12-10 tło całej sekcji: białe warstwice terenu (SVG 1200 × 762, najniższa warstwa, zablokowana) -
+  plik `content/mapy/topografia-tlo.svg` (wygenerowany skryptem, linie grubsze co 5. poziom, część przerywana).
+  **Mapa dopasowana do kafelka (2026-12-10, wszystkie 10 wariantów):** góra mapy = góra aktywnego kafelka (y 237, stos kafelków przesunięty
+  o 35 px w dół), wysokość mapy = wysokość kafelka (315-483 px, szer. 520 - zdjęcie mapy 810 × 505 w trybie Fill przycina boki),
+  narożniki 16 jak kafelki, pinezka przeliczona na ten sam punkt mapy. Pasek postępu 28 px pod mapą. Wariant 01 ma ramkę 799 px (kafelek 483).
+  Do przeniesienia na stronę: mapa w Framerze musi wtedy zmieniać wysokość razem z kafelkiem (albo kafelki o stałej wysokości).
+  **Seria „wariant 03 - układ mapy i kafelków” (2026-12-10):** sekcja `743:79` (pod sekcją 10 wariantów treści), 10 wariantów
+  na bazie poprzedniego wyglądu wariantu 03 (`742:77`): 01 oryginał, 02 mapa = kafelek 349, 03 kafelek 324 = mapa, 04-05 i 09 pełna
+  szerokość z mapą w kafelku, 06 zakładki z nazwami poprzednich prac, 07 kolumny zamienione, 08 mapa = kafelek 440, 10 lista prac
+  + mapa w kafelku. W 02-10 nagłówek 44 px (było 60) i kolorowe kafelki pod spodem - propozycje kolorów spoza tokenów
+  (od 2026-12-10 jaśniejsze: Herd #DDD4C8, Słoneczny Stwór #EFE6CC, Kłos #DCE1D4; wcześniej #C8BBA8 / #E6D3A3 / #C9D0BC;
+  tokeny Card Stone/Straw/Lichen były prawie niewidoczne). Do wyboru przez Piotra.
+  Poprawki tego samego dnia (wszystkie 10): nagłówek „Discover the art on site” 36 px pod paskiem (padding intro 101 → 36),
+  warstwice zanikają gradientem (maska alfa: pełne do 25 % wysokości ramki, znikają przy 55 %); 04, 05, 09: kafelek 480 px (był 360/324/380),
+  stos od y 200.
+  **Seria „wariant 02 (mapa i kafelek 349)” (2026-12-10):** sekcja `751:99` (pod serią 743:79), 8 wariantów na bazie 743:201.
+  Warstwice: maska alfa pełna do 30 % wysokości ramki, znikają przy 50 %. Grafiki prac mniejsze i cieńsze (linie ×0,45-0,6).
+  1 dopracowany układ (pasek z segmentami 01-04), 2 wszystkie kafelki białe (ciemny przycisk, kropki), 3 kolory z prac
+  (link z podkreśleniem, cienki pasek z nazwą), 4 kafelki lecą do góry i znikają pod górnym paskiem (bez stosu, kroki z nazwami;
+  opis Kłosa = TODO), 5 mniejsza grafika (para przycisków + „Directions”), 6 grafika jako znak w rogu (duży licznik „04”),
+  7 przycisk jako stopka kafelka (podziałka), 8 białe kafelki z kolorowym paskiem (kolorowe segmenty). Do wyboru przez Piotra.
+  Kopia Piotra `755:133` (02 białe, bez nagłówka i stosu): mapa 520 × 600 od y 81, bez paska postępu, kafelek wyśrodkowany
+  w pionie względem mapy (y 207). Zdjęcie mapy 810 × 505 jest tu powiększone ×1,19 - na stronę potrzebny większy plik mapy.
+  Pod nią ramka `760:137`: 4 obrazy map z Framera (komponent „Europe”, 2000 × 1296, bez pinezek) - Herd `eGJ5ubBK1`,
+  Słoneczny Stwór `z992V9brE`, Kłos `Njz9HZH4f`, Pełzacze `rmK4CRaPb` (ID ramek we Framerze). Ta rozdzielczość wystarcza na mapę 600 px.
+  Widoki dla każdej pracy w układzie Piotra z 755:133 (mapa wychodzi za lewą krawędź, kafelek na mapie), y 17334: 01 Herd `762:135`,
+  02 Słoneczny Stwór `762:260`, 03 Kłos `762:384`, 04 Pełzacze `762:502`. Teksty jak na stronie we Framerze; rok i kategoria
+  Słonecznego Stwora i Kłosa = TODO (brak w works.csv). Bez pinezek (jak w makiecie Piotra).
+- [x] ~~**Locations v3 (ED robocze): przywrócić animacje pinezek**~~ - wyłączone i przywrócone 2026-12-13.
 - [ ] **Locations:** sprawdzić w Preview wjeżdżanie paneli, zakładki 48 px i moment zmiany mapy (kroki scrolla).
 - [ ] **Locations:** zaakceptować copy panelu „Across Europe” (propozycja).
 - [ ] **Locations:** Słoneczny Stwór - opis, Context, Material, link See more; Kłos - opis, rok, Context, Material (od artystki).
@@ -127,6 +340,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] **Ustalić widoczne pozycje menu** — na canvasie: Work · About · Awards (Exhibitions, Film / Performance,
       Publications / Press ukryte); ustalone menu: Work · Exhibitions · Film / Performance · Publications / Press ·
       About · Contact. Czy „Awards” wraca do menu? (pytanie do Piotra, 2026-11-20)
+      ⚠ 2026-12-19: to dotyczy menu w ED robocze; w ED Official menu jeszcze nie ma - wrócić przy budowie menu w Official.
 - [ ] **Podstrona Exhibitions** — dane gotowe w CMS „Exhibitions” (18 wystaw); zostaje zbudować stronę z listą
       **+ mapa prac i lista miejsc** (dawne „Where to see”, 2026-11-20).
 - [x] **Menu (hamburger)** — działa na desktopie, tablecie i telefonie jako wariant Open komponentu Nav Bar
@@ -164,7 +378,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
       Do potwierdzenia z Ewą: dokładne punkty, które prace nadal stoją (`can_visit`), Galeria Promocyjna (adres).
 - [ ] **Home:** dodać sekcję logotypów instytucji + przyciski „Zobacz realizacje” / „Kontakt” /
       „Gdzie zobaczyć moje prace” (ten trzeci — do ustalenia, czy zostaje; prowadziłby do Exhibitions).
-- [ ] **Contact:** podstrona z widocznym e-mailem + formularzem (formularz ⇒ Privacy Policy).
+- [x] ~~**Contact:** podstrona z widocznym e-mailem + formularzem~~ - 2026-12-19: bez osobnej strony; Contact w menu przewija do stopki na bieżącej stronie (decisions.md).
 - [ ] `/prace` IN SITU: dane od artystki - „Słoneczny Stwór” (opis, kontekst, materiał, link) i „Kłos” (wszystko poza linkiem);
       mapy dla Słonecznego Stwora, Kłosa i Pełzaczy (zrzut widoku 3D Google Maps → `tools/map-engrave.py`).
 - [ ] **Materiały tymczasowe w CMS „Works” (Piotr, 2026-12-02):** „Kłos” i „Państwo Gąbczakowie” - wpisane materiały
@@ -191,6 +405,8 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
       i w komponentach (24 miejsca) oraz w presecie Caption (2026-11-15).
 - [ ] **Strona Publications / Press** (ustalona nazwa; dawniej „Awards”).
 - [ ] **[KLIKA]** **About** — osobna podstrona (ustalone 2026-11-14); „Read more” na Home ma do niej prowadzić.
+      2026-12-18: druga sekcja zbudowana w ED Official (tekst sticky + pionowe zdjęcie, `sO7OTbyM1`) - czeka na sprawdzenie scrolla w Preview przez Piotra, ostateczny tekst bio i autora zdjęcia (decisions.md, 2026-12-18).
+      2026-12-16: 3 warianty makiety w Figmie (strona About `822:2`, `docs/about-inspiracje.md`); 2026-12-18: wariant D `906:138`. **2026-12-19: warianty nieaktualne** (strona About zrobiona we Framerze; w Figmie w ramce „Nieaktualne” `946:2`, nad nią aktualne makiety 1200/810/390 `950:194` / `950:494` / `950:814`) - wybór wariantu odpada; na About prawdopodobnie pionowe zdjęcie Ewy (`content/README.md`, folder plików `ewa-dabrowska/zdjecia-ewy/`); potem tekst About z artystką i autor zdjęcia (TODO).
 - [x] Decyzja PL/EN — najpierw EN, PL na końcu z przełącznikiem (2026-11-14).
 - [ ] Ujednolicić `Copyright`: w stopce są dwa warianty („© 2026 Ewa Dąbrowska” i „… All rights reserved.”).
 
@@ -201,7 +417,25 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] Dane strukturalne JSON-LD (`Person`, `VisualArtwork`) dla SEO.
 - [ ] Wydajność: rozmiary zdjęć i wideo (Bandwidth), `prefers-reduced-motion` dla efektów scrolla.
 - [ ] Porządek w design page „Robocze”.
+- [ ] Temat na później (prośba Piotra, 2026-12-18): zmiana grubości linii wszystkich grafik liniowych naraz (About, Intro na Projects, komponenty „Grafika · …”), natywnie, bez kodu. Kolor już jest wspólny (token „Grafiki liniowe” `nsNStuS4a`), grubość nie - każda ścieżka ma własny Stroke. Wymaga wcześniej ustalenia kilku innych tematów (Piotr). Nic nie zmieniać we Framerze, dopóki nie wrócimy do tematu.
 - [x] Framer project skill **`ewa-brand`** z zasadami marki i listą kotwic scrolla (2026-11-15).
 - [x] Pole **Gallery** w CMS Works uzupełnione zdjęciami z Google Drive (2026-12-08, 26 zdjęć w 14 pracach, alt po angielsku, bez duplikatów okładki).
 - [ ] Gallery - brak dodatkowych zdjęć: Płanetnik, Płomyki, Zwierzę, Liście, Rekonstrukcja drzewa, Wirowanie, Singers from Cered, Nowy gatunek, Ślad, Billboard (na Drive tylko zdjęcie okładki). Kłos uzupełniony 2026-12-08 (3 zdjęcia z czatu). Słoneczny Stwór uzupełniony 2026-12-08 (6 zdjęć z czatu).
 - [ ] /prace Phone: sekcja Locations (mapa + panele sticky) - osobny układ mobilny (np. mapa nad listą 4 kart, bez animacji). Na Tablet sprawdzić w Preview. (2026-12-09)
+  - Research wzorców (2026-12-15): 3 sposoby spotykane na stronach - (A) mapa przyklejona u góry ekranu (ok. 40-50 % wysokości), kafelki przewijają się pod nią; (B) mapa na cały ekran w tle, kafelki jako półprzezroczyste karty przewijane po niej (wyśrodkowane - tak robi szablon Mapbox Storytelling poniżej 750 px); (C) bez sticky - każdy kafelek z własną mapą nad sobą. Odradzane: przełączanie kart klikaniem/swipe. Źródło: pudding.cool/process/responsive-scrollytelling. Decyzja Piotra - TODO.
+  - Przykłady do podejrzenia (2026-12-15): darmowe komponenty Framera z układem Tablet/Phone - scrollytellingsplit.framer.website, scroll-synced-showcase.framer.website, webx-bodilum.framer.website/components/demo/sticky-editorial; mapa sticky z boku: nbcnews.com/specials/ukraine-attacked-sites-targeted-russia-invasion.
+
+## ED Official, About: trawa na ziemi ukryta tymczasowo (2026-12-18)
+- [ ] Trawa na linii ziemi i kępki przy brzozie są ukryte na prośbę Piotra - „tymczasowo”. Do decyzji: przywrócić czy usunąć (decisions.md, 2026-12-18).
+
+- [ ] About: Section 3 jest pusta (wypełniacz) - do zaprojektowania; kolumna 3 w „Images Absolute” intro czeka na grafikę.
+- [ ] About sekcja 2: potwierdzić w Preview, że sticky tekstu działa (naprawione 2026-12-18 przez positionStickyTop).
+- [ ] Lenis: sprawdzić, czy jest na wszystkich pozostałych stronach (poza Projects i About), i dodać tam, gdzie brakuje.
+- [ ] About: Piotr wybiera wariant układu drzew (serie A/B, 8 propozycji z 2026-12-18), potem wdrożyć we Framerze.
+- [x] About: układ treści sekcji 2 - wybrany wariant C z rundy 2, wdrożony 2026-12-19 (ED Official).
+
+- [x] **Porządki w typografii (na koniec projektu)** - słowa Piotra (2026-12-18, rozmowa głosowa): „na końcu będziemy musieli się poważnie zastanowić nad uporządkowaniem typografii… żeby był jakiś ciąg logiczny styli tekstowych… żeby one też nie były za dużo”. M.in. teksty sekcji 2 About są teraz ustawione ręcznie, bez presetów.
+  Doprecyzowane 2026-12-19 (Piotr): przejrzeć ręcznie ustawione teksty (głównie na `/about` w ED Official) - które da się podpiąć
+  pod istniejące style tekstowe, a dla których naprawdę trzeba dodać nowe style.
+  2026-12-21: ✅ Piotr wybrał wersję bez wielkich liter, 8 stylów wdrożone w ED Official (`docs/typografia.md`). Zostało: obejrzeć w podglądzie.
+  2026-12-21: ✅ nazwy prac na `/work` (List i Grid) i na Home szeryfem (Serif S). Zostało: obejrzeć w podglądzie.

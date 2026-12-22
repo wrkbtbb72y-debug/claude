@@ -6,7 +6,7 @@
 >
 > - **Wytyczne (źródło):** https://woolen-bit-4cb.notion.site/Projekt-ko-cowy-1d9dbf94db1080b68090ec7b99369b7a
 >   — przepisane dosłownie ze screena strony (2026-11-15). Jeśli wytyczne się zmienią, zaktualizuj ten plik.
-> - **Termin i sposób oddania:** _TODO_ — nie ma ich na stronie z wytycznymi; uzupełnić z kursu.
+> - **Termin:** cel Piotra - strona gotowa do publikacji i wysłania na zaliczenie **do 31.12.2026** (2026-12-19). Oficjalny termin i sposób oddania z kursu: _TODO_.
 
 ## Jak sprawdzić, co zostało
 
@@ -57,7 +57,7 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 | 6 | Sekcje zawierają Wrappery z Max Width, które ograniczają skalowanie contentu na szerokim viewporcie. | ❓ | Brak informacji w dokumentacji | Sprawdzić sekcje Home na 1920 px; dodać wrappery, jeśli brak |
 | 7 | Strona jest w pełni responsywna, przetestowana na rozdzielczości od 1920px do 390px. | 🟡 | 3 breakpointy; znany błąd: szare paski po bokach About (`backlog.md` P0) | Naprawić paski; przetestować 1920 / 1440 / 1200 / 810 / 390 (screenshoty) |
 | 8 | Strona zawiera conajmniej 3 breakpointy. | ✅ | Desktop 1200 · Tablet 810 · Phone 390 (`framer-map.md`) | Nowe podstrony też z 3 breakpointami |
-| 9 | Utworzone są responsywne style tekstowe, pod które podpięte są warstwy tekstowe. | 🟡 | 13 presetów z rozmiarami D / T / P (`design-system.md`) | Sprawdzić, czy **wszystkie** teksty mają preset (żadnych „luźnych” stylów) |
+| 9 | Utworzone są responsywne style tekstowe, pod które podpięte są warstwy tekstowe. | ✅ | ED Official: 8 stylów z rozmiarami D / T / P, wszystkie teksty podpięte (21.12, `design-system.md`) | Nowe teksty tylko z tych 8 stylów |
 | 10 | Utworzone są style kolorystyczne, pod które podpięte są warstwy wykorzystujące kolor. | ✅ | Tokeny Ink / Paper / Line / Muted podpięte w 24 miejscach (2026-11-15) | Pilnować tokenów na nowych podstronach |
 | 11 | Projekt musi zawierać komponenty – top-bar i footer, ujęte w Layout template. Więcej komponentów jest mile widziane. | 🟡 | Komponenty Nav Bar i Footer Bar są; Layout Template **Strona ze stopką** (2026-11-30, `/prace`) ma stopkę, Footer Bar i od 2026-12-06 górny pasek navi-top | Stopkę zamienić w komponent (`backlog.md` P1) |
 
@@ -79,7 +79,7 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 | 18 | Warstwy są ponazywane. | 🟡 | Główne warstwy Home mają nazwy (`framer-map.md`) | Przejrzeć wszystkie warstwy (też w komponentach) — bez „Frame”, „Text”, „Image” |
 | 19 | Ustawione są znaczniki elementów header, nav, main, section, footer. | 🟡 | `header` na wrapperze paska i `nav` w komponencie Nav Bar (2026-11-20); `main` + `section` na `/prace` (2026-12-07: main `Oy88vd5im`, sekcje works-main i locations v2); footer i Home niesprawdzone | Sprawdzić pole HTML Tag w Framerze dla nav-baru, Main, sekcji i stopki |
 | 20 | Wszystkie obrazy mają swój alt-text. | ✅ | 13 zdjęć prac + portret na Home (2026-11-15); 6 grafik dekoracyjnych celowo bez opisu | Każde nowe zdjęcie z alt-textem (`content-guidelines.md`) |
-| 21 | Wszystkie elementy linkujące bez etykiety tekstowej mają swój aria-label. | ⬜ | Linki w nav i stopce w większości niepodpięte (`backlog.md` P0) | Podpiąć linki; aria-label dla logo, ikon Instagram / Facebook, „Back to top” |
+| 21 | Wszystkie elementy linkujące bez etykiety tekstowej mają swój aria-label. | ⬜ | Linki w nav i stopce w większości niepodpięte (`backlog.md` P0) | Podpiąć linki; aria-label dla ikon Instagram / Facebook, „Back to top” (logo w ED Official: link `/` + aria-label od 2026-12-13) |
 
 ## Zasady aktualizacji
 

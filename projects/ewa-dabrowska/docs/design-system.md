@@ -24,8 +24,61 @@
 
 Kontener nawigacji: 1168px (16px marginesu na 1200). Hero: padding `60px 40px 0 40px`.
 Pasek „Explore projects”: wysokość 59px, padding poziomy 100px.
+**Pasek nawigacji (navi-top, ED Official): 60 px na wszystkich breakpointach** (od 2026-12-21, Piotr: niższe tło po zmniejszeniu logo; wcześniej 68 px) (Phone od 2026-12-16, Desktop / Tablet od 2026-12-17; prośby Piotra; wysokość ustawiona na instancji `top-bar` w szablonie Navi-Footer, wszystkie breakpointy). Logo w pasku: 151 × 27 px przy skali 1; od 2026-12-21 zmienna Logo scale na `top-bar` = 0,9 (Desktop, oba Tablety) i 0,86 (Phone), czyli ok. 136 / 130 px (Piotr: mniejsze o ok. 10 %).
+**Boczny margines sekcji:** Desktop 40 px, Tablet 24 px, **Phone 16 px** (od 2026-12-10 wszędzie, było 60 / 32 / 20; 15-16.12 próba z 12 px na Phone, cofnięta).
+**Kontener `main` nigdy nie ma paddingów** (zasada Piotra, 2026-12-13) - boczne paddingi dostają sekcje w `main`, nie `main`.
+
+**Stała zasada (Piotr, 2026-12-12), oba projekty Framer:** treść każdej podstrony, pasek nawigacji i stopka zaczynają się
+**40 px** od krawędzi na Desktop, **24 px** na Tablet, **16 px** na Phone. Liczy się suma paddingów zagnieżdżonych ramek
+(np. sekcja 24 + ramka w środku 0 = 24, a nie 24 + 60). W ED Official:
+- navi-top: kontrolka *Navi-main-padding* na instancji w szablonie = 36 / 20 / 12, bo `navi-row` w komponencie ma własne 4 px;
+- szablon Navi-Footer ma 5 breakpointów: Desktop → 40, Tablet i Tablet landscape → 24, Phone S → 16 (footer-top, footer-bottom, kontrolka paddingNavi na top-bar = 16);
+- kreski też są równo z treścią (od 2026-12-12): pod paskiem nawigacji kontrolka *Line inset* = 39 / 23 / 15 (gap wokół kreski
+  + rozpórki 1 px po bokach, bo Framer nie podpina zmiennej pod padding ani piny); kreski w paskach sekcji Home i w Footer Bar
+  mają piny L/R 40 / 24 / 16 (Footer Bar: warianty Phone - text&icon padding 16, bar-line piny 16).
+
+**Maksymalna szerokość treści: 1600 px (zasada tymczasowa, Piotr, 2026-12-12).** Na razie ustawiona **tylko w pasku nawigacji** (ED Official, komponent
+navi-top `kXt1_NbzS`, oba warianty): `navi-row` `n3k_QFjY7` maxWidth **1608 px** (1600 + własne 4 px paddingu z każdej strony), kreska
+`Navi-line` `nfJXqgJk7` maxWidth **1600 px**, a `navi-line-wrap` `ErEdWOD9N` ma rozkład „center”. Logo, hamburger i kreska trzymają tę samą
+lewą i prawą krawędź przy każdej szerokości. Powyżej 1680 px okna całość jest wyśrodkowana, np. przy 2000 px zaczyna się na 200 px.
+Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekcja listy prac 1520, intro, stopka) jeszcze bez zmian.
+
+**ED Official - 8 stylów tekstu (od 2026-12-21, decyzja Piotra: nigdzie wielkich liter).** Jedyne presety w projekcie:
+
+| Styl | ID | Krój | D / T / P | Interlinia | Tag | Gdzie |
+|---|---|---|---|---|---|---|
+| Serif XL | `M58DMX1xc` | Instrument Serif 400 | 132 / 100 / 56 | 80% | h1 | hero na Home (biały) |
+| Serif L | `SMF_u1Uak` | Instrument Serif 400 | 48 / 40 / 32 | 120% | h1 | tytuł strony (Work, About), nazwa pracy na jej stronie |
+| Serif M | `XPPeAIioJ` | Instrument Serif 400 | 36 / 32 / 24 | 120% (T 140%) | h2 | cytaty, nagłówki sekcji, Media / Themes / Materials, e-mail |
+| Serif S | `Q3bQosXBo` | Instrument Serif 400 | 24 / 24 / 22 | 120% | h3 | lista Practice, nazwy prac na `/work` (List i Grid) i Home, tytuły na kafelkach miejsc |
+| Sans | `hlV5_YYPM` | Instrument Sans 400 | 16 / 16 / 15 | 140% | p | opisy, rok i miejsce, przyciski, linki w stopce, PL i „/” |
+| Sans Medium | `LJseoCv22` | Instrument Sans 500 | 16 / 16 / 15 | 140% | p | menu, numery prac, aktywne Grid / List |
+| Sans Link | `DqNWHRW9F` | Instrument Sans 400 | 16 / 16 / 15 | 140% | p | linki podkreślone, miejsce na mapie i kafelku, aktywny język |
+| Sans S | `NPt4njGbH` | Instrument Sans 400 | 14 / 14 / 13 | 140% | p | etykiety nad nagłówkami, numery, licznik i materiał, „Get in touch”, Site credits, © |
+
+- Nowy tekst dostaje jeden z tych 8 stylów. Bez ręcznych rozmiarów, bez wersalików, bez nowych presetów „na jeden raz”.
+- Kolor presetów to Text Black (Serif XL biały). Na ciemnym tle jasny kolor ustawia się na warstwie, **także na Phone / Tablet** (repliki mają własne nadpisania; po zmianie koloru presetu sprawdzić cytat na Home).
+- Podkreślenia rysowane mają stałą szerokość: „Read more” `uQzebqCsa` 79 / 79 / 74 px, „Get in touch” `gGN8_IW__` 80 / 80 / 74 px. Po zmianie rozmiaru Sans / Sans S sprawdzić, czy pokrywają tekst. Strzałka w hero `FkWyMEgp5`: centerAnchorX 50.65% / 50.95%, Phone left 102 px.
+- Stare presety (Heading 2-4, Body 1-3, Caption…, Button…, Footer…, Links, Work Title, Works List Title) usunięte lub przemianowane; mapowanie w `typografia.md`.
+- Tablica **Fonty** (design page `hGGeRWpBi`, ramka `I5wfzkoxQ`) pokazuje te 8 stylów (21.12). Nie używa presetów (prośba Piotra), więc po zmianie stylu poprawić ją ręcznie.
+- Komponenty listy prac: work-image-reveal `mgqTauKA6`, bar-line (switch) `njZpInVQw`, work-row curtain `y1tAX1jJE` (ID w `framer-map.md`).
 
 ## Kolory
+
+**ED Official - kolory tekstu (stała zasada Piotra, 2026-12-12):** każdy czarny tekst ma token **Text Black** (`2f9d9b90-2398-41eb-84b8-65541b7b1da3`, rgb(27,27,27)),
+każdy wyszarzony - token **Text Grey** (`ddd15e2b-5a19-4c64-b16d-584d754d4ba3`, **rgb(112,112,112) = #707070** od 2026-12-16, wcześniej rgb(142,142,142)). Dotyczy presetów, tekstów na stronach i w komponentach, wszystkich breakpointów.
+Nie wpisuj koloru tekstu ręcznie (rgb/rgba) ani nie używaj do tekstu tokenów Ink / Night / Muted. Biel (tekst na ciemnym) bez zmian.
+Wprowadzone 12.12: 10 presetów (Heading 2, 3, 4, Caption big, Caption small, Footer CAPI, Footer CAPI Active, Footer Serif Link, Intro Statement, Works List Title) i 84 teksty.
+**Elementy przy czarnym tekście też Text Black** (zasada Piotra, 2026-12-12): podkreślenia, strzałki, ikony, linie pod paskami.
+- Ramki (linie z wypełnieniem) - token Text Black: bar-line na Home `D23WtL5gY`, bar-line w Footer Bar `F52GXtHl6`, kreska przełącznika `zY2DMM6gd` (komponent bar-line (switch)).
+- SVG i ikony obrazkowe - **Framer nie pozwala podpiąć tokenu** (warstwa SVG nie ma wypełnienia, a `var(--token…)` wpisany w kod SVG nie działa - sprawdzone 12.12). Dlatego mają kolor
+  rgb(27,27,27) (wartość Text Black) wpisany w plik i **bez filtra Invert**. Przy zmianie wartości Text Black trzeba je podmienić ręcznie. Lista: podkreślenia Grid/List
+  `KLzatwPsr` / `m7JJyr3cM` i strzałka ↗ `pdmLnSwik` (Projects, już były 27), w Navi-Footer: hand-underline „Get in touch” `gGN8_IW__`, Arrow-up „Back to top” `gzOj4AB0d`,
+  ramka przycisku kopiowania `F94DteMKJ`, linie hand-rule `QY07Geo44` / `vqN5CMJLP`; ikona przy „Explore projects” `v7rRwP7Xs` (Home), koperta w Footer Bar `CiARBw6J_`.
+  Wcześniej część z nich była białym SVG odwróconym filtrem Invert 100 %.
+- Bez zmian (białe, przy białym tekście): strzałka works-arrow w Intro Subtext, podkreślenie „Read more”, ikona w pasku About (`hOnyJt4X0`).
+
+Tabela niżej opisuje głównie ED robocze.
 
 | Token / wartość | Gdzie | Uwagi |
 |---|---|---|
@@ -40,6 +93,8 @@ Pasek „Explore projects”: wysokość 59px, padding poziomy 100px.
 | **Card Straw** `KfYmvQBEz` - `#E0DBD2` | tło karty 2 IN SITU na `/prace` | token (2026-12-01); słoma / piasek |
 | **Card Lichen** `rTRAQlZzz` - `#D8DBD3` | tło karty 3 IN SITU | token (2026-12-01); porost / szałwia |
 | **Card Clay** `TACQiqhiP` - `#DFD8D3` | tło karty 4 IN SITU | token (2026-12-01); glina / kamień |
+| **Grafiki liniowe** `nsNStuS4a` (ED Official) - `#1B1B1B` | kreski wszystkich grafik liniowych: Ewa z brzozą (About), wektory Intro (Projects), komponenty „Grafika · …” (domyślny Kolor) i ich instancje | token (2026-12-18), osobny kolor tylko dla grafik; ta sama wartość co Night |
+| **Row Hover** `s0h658AY7` (ED Official) - `#F0EFEB` | jasne tło wiersza listy prac (widok List na `/work`) po najechaniu - kurtyna `work-row curtain`, ramka wipe | token (2026-12-21), teksty wiersza zostają w kolorach Text Black / Text Grey |
 
 Karty IN SITU: karta 1 = **Card Stone** (jaśniejsza szarość stopki; Line zostaje dla stopki), karty 2-4 = tokeny Card *. To przygaszone powierzchnie z materiałów prac,
 nie kolory akcentowe - nie używać do tekstu ani przycisków. Kreski między faktami na kartach: Night 20% (`rgba(27,27,27,0.2)`).
@@ -50,7 +105,7 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 (Alpha, cover). Maska jest w pełni kryjąca, jasność kreski ustawia **opacity warstwy** (standard: 36% dla `bar-line`,
 45% dla `Navi-line`; od 2026-11-28, wcześniej 45% siedziało w pliku maski).
 
-## Typografia — presety tekstu
+## Typografia - presety tekstu (tylko ED robocze; ED Official wyżej)
 
 | Preset | ID | Font | Rozmiar D / T / P | Interlinia | Rola |
 |---|---|---|---|---|---|
@@ -121,6 +176,8 @@ ABC Arizona Mix Condensed usunięty 2026-12-09 (zastąpiony Instrument Serif; zo
 | See on Map button | `M68gw_bsx` | Rest `doaRjGe1r`, Hover `hd3UgTN7H` | Przycisk w wierszu tytułu paneli Locations: od 2026-12-05 (późno) **bez ramki i bez paddingu, tło przezroczyste**, gap 8, napis preset links (`sAkSZeyYk`, jak „See more”) w Night + strzałka `pXDEcAPEF` (ikona `arrow-right` z „Icon Set” `Myjo9Q9bj`, wys. 10 px, kolor przez kontrolkę color); hover: opacity 0,6 (bez tła), 0,3 s. Uwaga: przycisk nie może być wyższy niż ok. 29 px, inaczej title row DL urośnie ponad 53 px i rozjedzie dokowanie kreska na kresce. Zmienne: Label `xrc2Id0qp` (domyślnie „See on Map”), Link `HDSdN7Gq_` (nowa karta). Link ustawia się w instancji - Framer nie przyjmuje `link` na samej instancji (2026-12-05). **Od 2026-12-05 (najpóźniej) nieużywany w panelach** - zastąpiony przez Panel button |
 | bar-line (switch) | `Yn0CURDxK` | Visible `An3_Oc9g0`, Hidden `qoRKgkUG7` | Falista kreska pod przełącznikiem Gallery / List na `/prace` (2026-12-06). Warstwa stroke 3 px, Night, maska SVG (opacity 36% na instancji). Hidden: stroke scale 0 od lewej krawędzi; przejście tween 0,9 s. Przełączana efektem Scroll Variant na instancji (znaczniki w works-main). |
 | Panel button | `B9bIeqbcp` | Primary `g72XsCd8_`, Secondary `jSgQVP0Op`, hover: `nb78UJQ54` / `WSB9wcTpC` | Przyciski w panelach Locations (2026-12-05). Wys. 40, padding 0 20, gap 12, ramka 1 px, bez zaokrągleń; napis preset links. Primary: tło Night, napis biały, strzałka → (hover: tło Ink, strzałka +3 px w prawo). Secondary: tło przezroczyste (od 2026-12-07, było Paper), ramka i napis Night, strzałka ↗, link w nowej karcie (hover: tło Night, napis biały, strzałka ↗ o 2 px). Strzałka = ikona `arrow-right-condensed` z „Icon Set” (to jest ↗; w Primary obrót 45° = →), wys. 18 px - tylko ta ikona ma kolor z kontrolki (`arrow-right` ma kolor wpisany na stałe). Zmienne: Label `SQ1veWOYm`, Link `XVsyHZynd`, **New tab** `OWu0AjEfO` (boolean, domyślnie On; działa tylko w Secondary - Primary zawsze ta sama karta; Off dla linków wewnętrznych, np. „See the work”, 2026-12-09); wariant w instancji przez `$control__variant` |
+| Tile button (pill) | robocze `ek4jHcxpT`; **Official: lokalna kopia `LYr1HoRY6`** (od 2026-12-16, strzałka Lucide Arrow Right) | Default `xXBcw0vsv`, Outline `H02rBKbms`, Filled `kDCMUruHr` (+ gesty hover) | Przycisk „See the work” w kafelkach Works i na /prace. Default = pigułka Night. Outline/Filled (2026-12-12, wzór od Piotra): bez zaokrągleń, ramka 1 px Night, padding 10/16, gap 6, napis preset Meta; Outline bez tła (hover: tło Night, napis biały), Filled tło Night i napis biały (hover: Ink). Strzałka `arrow-right-condensed` obrócona 45° (jedyna strzałka z kolorem z kontrolki). Zmienne: Label `CPTh2UPSM`, Link `MGL6S0tUA`; wariant w instancji przez `$control__variant` (ID wariantu) |
+| Locations tile (Official) | `U5tFslXt5` | **Desktop** `DIpVA1LJK`, **Tablet** `ZjpzlqB7o`, **Phone** `fLsQZm3mo` (od 2026-12-16: wygląd per breakpoint edytuj w wariancie, nie w kafelku na stronie); No border `sOO6Gp3fz` (stary, luźny kafelek) | Kafelek pracy z lokalizacją na `/projects` (2026-12-13), tło Paper, bez ramki: numer i materiał (12 px, wersaliki), tytuł h3 (Instrument Serif 40), pinezka + miejsce z linkiem do Google Maps, przycisk Tile button (Outline), grafika liniowa po prawej. Zmienne: Number, Material, Title, Location, Location link, See the work link, Graphic (SVG 502 × 349). Szczegóły i ID w decisions.md |
 | work-row curtain | `iZKbp9bW8` | Rest `qEG2XU_CU` (Mouse Enter → Active), Active `yhSqFJbeu` (Mouse Leave → Rest) | Hover wierszy listy prac na `/prace` (widok List, 2026-12-09): tło Night wjeżdża od dołu jak w menu, na całą szerokość ekranu; teksty wiersza w blendzie Difference zmieniają kolor na krawędzi. Zob. framer-map.md |
 
 Zewnętrzne: **Lenis** (smooth scroll), **Video** (np. „wszechkarmicielka-video”),

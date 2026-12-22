@@ -9,8 +9,17 @@ Zasady wspólne dla wszystkich projektów (praca z Framerem, definition of done,
 wiedzy) są w głównym `CLAUDE.md` repozytorium. **Ścieżki w tym pliku i w `docs/` / `content/`
 są względem tego folderu** (np. `docs/brief.md` = `projects/ewa-dabrowska/docs/brief.md`).
 
-- **Framer:** https://framer.com/projects/Ewa-D-browska-Official--gMKkn1ektXgFZXROgJCy-a6APP
-  (project ID `gMKkn1ektXgFZXROgJCy`)
+- **Framer - dwa projekty** (ustalenie Piotra, 2026-12-12):
+  - **ED Official** (oficjalny, „na porządnie”): https://framer.com/projects/ED-Official--1pgu05VffCG4txkvvbcD
+    (project ID `1pgu05VffCG4txkvvbcD`; dawniej „Heavy Professionals”, ID węzłów w `docs/decisions.md` pod tą nazwą).
+  - **ED robocze** (szkice i nowe strony przed przeniesieniem do Official): https://framer.com/projects/ED-robocze--gMKkn1ektXgFZXROgJCy
+    (project ID `gMKkn1ektXgFZXROgJCy`; dawniej „Ewa Dąbrowska Official” - większość ID w `docs/framer-map.md` dotyczy tego projektu).
+  - Jeśli Piotr nie powie, w którym projekcie pracujemy - zapytaj.
+  - **Przenoszenie z robocze do Official (zasada Piotra, 2026-12-12):** każdy przeniesiony preset tekstu („font”) trafia tymczasowo do folderu
+    **fonty robocze** w Assets → Text Styles (`cMbWcaX_C`), a przeniesione komponenty do folderu w Assets → Components (np. „Projects”).
+- **Figma „E.D. Web”** (makiety, logo, grafiki): https://www.figma.com/design/vsT7YlvsonKK7PozxBOnsw/E.D.-Web (file key `vsT7YlvsonKK7PozxBOnsw`).
+  Strony m.in.: `stopka` (605:2), **`footer`** (818:2, 2026-12-16: odwzorowanie obecnej stopki + warianty mobile), **`About`** (822:2: od 2026-12-19 aktualne makiety strony About z ED Official - Desktop `950:194`, Tablet `950:494`, Phone `950:814`; stare warianty A-D w ramce „Nieaktualne” `946:2`, opis w `docs/about-inspiracje.md`), `logo`, `grafiki`, `Aktualna strona`.
+- **Termin (priorytet przy planowaniu prac):** **do 31.12.2026** strona skończona albo przynajmniej gotowa do publikacji i wysłania na zaliczenie kursu KLIKA (Piotr, 2026-12-19); po 31.12 możliwe dalsze zmiany.
 - **Produkcja:** jeszcze nieopublikowana — domena: _TODO_
 - **Materiały od artystki (Google Drive):** portfolio PDF, zdjęcia Ewy, zdjęcia prac —
   https://drive.google.com/drive/folders/1ODdjKarffSbNv4YrUwelKkm0PLBD317T
@@ -22,8 +31,11 @@ są względem tego folderu** (np. `docs/brief.md` = `projects/ewa-dabrowska/docs
 |---|---|---|
 | `docs/brief.md` | Kim jest artystka, cel strony, odbiorcy, ton | Przed każdą zmianą treści lub nową sekcją |
 | `docs/design-system.md` | Kolory, typografia (ID presetów), komponenty, ruch | Przed każdą zmianą wizualną |
+| `docs/typografia.md` | System 8 stylów (bez wielkich liter), mapowanie starych, audyt, inspiracje | Przed zmianą stylów tekstu |
 | `docs/framer-map.md` | Strony, sekcje, ID węzłów, kotwice, triggery scrolla | Przed edycją we Framerze |
 | `docs/content-guidelines.md` | Język PL/EN, ton, alt-teksty, nazewnictwo prac | Przy pisaniu copy |
+| `docs/galeria-inspiracje.md` | 8 przykładów galerii ze stron projektów artystów (zrzuty 1200 px, ocena natywności) + propozycja układu | Przy projektowaniu galerii na stronie projektu |
+| `docs/hover-inspiracje.md` | Przykłady hover dla kafelków listy projektów (z oceną, czy natywnie we Framerze) | Przy zmianie hovera na `/projects` |
 | `docs/decisions.md` | Log decyzji (co, dlaczego, kiedy) | Gdy coś wydaje się „dziwne” — może było celowe |
 | `docs/ustalenia/` | Dokument ustaleń z klientką (HTML → PDF, najnowsza wersja = najwyższy numer) | Gdy trzeba wysłać artystce aktualny stan ustaleń |
 | `docs/backlog.md` | Znane problemy i plan prac z priorytetami | Na start sesji roboczej |
@@ -37,6 +49,13 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
 
 ## Specyfika Framera w tym projekcie
 
+- **Boczne paddingi stron (stała zasada Piotra, 2026-12-12; potwierdzone 2026-12-16 po próbie z 12 px): Desktop 40 px, Tablet 24 px, Phone 16 px** - na każdej podstronie,
+  także w pasku nawigacji i stopce. Nowa strona / sekcja / zmiana w szablonie ma od razu te wartości. Szczegóły: `docs/design-system.md`.
+- **Kontener `main` nigdy nie ma paddingów (stała zasada Piotra, 2026-12-13)** - na żadnym breakpoincie. Boczne paddingi (40 / 24 / 16) ustawiamy na sekcjach wewnątrz `main`, dzięki temu tła sekcji mogą iść od krawędzi do krawędzi.
+- **Kolory tekstu (stała zasada Piotra, 2026-12-12, ED Official):** czarny tekst = token **Text Black**, wyszarzony = token **Text Grey** - w presetach,
+  tekstach i komponentach, na każdym breakpoincie. Nigdy kolor tekstu wpisany ręcznie. Szczegóły: `docs/design-system.md` → Kolory.
+  To samo dotyczy elementów przy czarnym tekście (podkreślenia, strzałki, ikony, linie pod paskami) - kolor Text Black (2026-12-12).
+- **Home: minimum zmian w układzie i strukturze warstw (stała zasada Piotra, 2026-12-18).** Nie przebudowuj układu ani drzewa warstw strony Home (nie przenoś, nie owijaj w nowe ramki, nie zmieniaj nazw) - Piotr musi się w niej dalej łatwo odnaleźć. Zmiany rób na istniejących warstwach; jeśli trzeba coś dodać, to jak najmniej nowych warstw, w miejscu, gdzie logicznie pasują. Większą zmianę struktury najpierw opisz Piotrowi i poczekaj na zgodę.
 - Strona Home ma rozbudowane triggery scrolla — po każdej zmianie sprawdź, czy kotwice
   z `docs/framer-map.md` nadal istnieją.
 - **Plan Framera nie obejmuje branchy** — każda zmiana trafia od razu do głównej wersji projektu.
@@ -44,7 +63,10 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
   „po”, i powiedz Piotrowi, że cofnięcie jest w historii wersji Framera.
 - CMS: kolekcje **Works** (28 prac) i **Exhibitions** (18 wystaw) — ID pól w `docs/framer-map.md`.
   Prace na Home są nadal wpięte ręcznie na canvasie (nie z CMS).
-- **Bez kodowych overridów** (prośba Piotra, 2026-12-05) - efekty robić wbudowanymi narzędziami Framera.
+- **Animacje i efekty scrolla sprawdzaj zawsze w podglądzie (Preview), nie tylko na canvasie** (stała zasada Piotra, 2026-12-15). Screenshoty z canvasu nie pokazują animacji ani efektów scrolla. Sposób: przeglądarka w aplikacji Claude na komputerze Piotra (narzędzia `Claude_Browser`) - otwórz projekt we Framerze, uruchom Preview, przewiń i nagraj/obejrzyj klatki. Wymaga zalogowania Piotra do Framera w tej przeglądarce. Strony nie publikować bez wyraźnego polecenia.
+- **Bez kodu: tylko natywne narzędzia Framera** (prośba Piotra, 2026-12-05; potwierdzone 2026-12-16 - projekt na zaliczenie kursu KLIKA) - bez komponentów kodowych, code overrides i custom code. Jeśli czegoś naprawdę nie da się zrobić natywnie, **najpierw powiedz Piotrowi, zanim zaczniesz**.
+  Wyjątki (2026-12-19, decisions.md): gotowy komponent Copy Clipboard przy mailu w stopce oraz komponenty kodowe do animacji grafik intro na `/about` i `/projects`.
+  **Wyjątek (zgoda Piotra, 2026-12-19):** gotowy komponent Framera **Copy Clipboard** (z menu Insert, bez pisania kodu) - przycisk kopiowania maila w stopce.
 - Skill Framera **`ewa-brand`** trzyma zasady marki dla AI we Framerze — aktualizuj go razem z design-system.md.
 
 ## Kluczowe fakty (skrót — szczegóły w docs/)
@@ -61,6 +83,7 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
 - **Practice (4 obszary = kategorie prac):** Land Art & Happenings · Sculpture ·
   Drawing & stop-motion · Sound.
 - **Zewnętrzne moduły:** Lenis (smooth scroll), Video, override `withLinksAfterSection`.
+- **Lenis na każdej stronie** (zasada Piotra, 2026-12-18): każda strona projektu ma instancję komponentu „Lenis” jako pierwsze dziecko breakpointu Desktop, nad stackiem „Main” - position absolute, top 0, zIndex 1, smooth włączony, intensity 10, infinite wyłączony (wzór: Projects `h8TRcVQHk`, About `M7tS7BLk4`). To istniejący moduł Piotra, wyjątek od zasady „bez kodu”. Nowa strona = od razu dodaj Lenis.
 - **Ustalenia z artystką (v3, 2026-11-14)** — `docs/ustalenia/ustalenia-strony-v3.pdf`, streszczone
   w `docs/brief.md` i `docs/decisions.md`: najpierw EN (PL później), CTA „Zobacz realizacje” +
   „Kontakt” (+ „Gdzie zobaczyć moje prace”), docelowe menu Work · Exhibitions ·
@@ -77,3 +100,9 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
 - Tytuły prac: oryginalny polski tytuł jest nadrzędny; angielski jako tłumaczenie.
 - Nie wymyślaj faktów o artystce (dat, nagród, wystaw, materiałów). Brak danych → `TODO`
   i pytanie do użytkownika.
+
+**Struktura stron (kurs Klika):** każdą stronę buduj wg `docs/zasady-klika-struktura.md`
+(main bez paddingu → section z paddingami i tłem → wrapper z max width i treścią).
+**Stała zasada Piotra (2026-12-19): przestrzegaj tej struktury na wszystkich stronach i sprawdzaj ją przy każdej zmianie** (main: bez paddingu, gap 0, Fit;
+section: pełna szerokość, paddingi 40 / 24 / 16, tło i ozdoby; wrapper: max width, treść; jeden H1; opisowe nazwy warstw).
+Na Home tylko poprawki bez przebudowy układu (zasada niżej). Wynik ostatniego audytu: `docs/zasady-klika-struktura.md` → „Audyt ED Official”.
