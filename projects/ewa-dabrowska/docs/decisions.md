@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-22 · Home, cytat: przypięcie kończy się na dole zdjęcia - ✅ (czeka na obejrzenie w Preview)
+- Piotr: cytat jechał na sam dół całej sekcji, ma zatrzymać się przy zdjęciu. Na końcu dolna krawędź liter bez ogonków ma się zrównać z dolną krawędzią zdjęcia (prośba dotyczyła `/about`, na Home zrobione tak samo). **Zastępuje opis drogi sticky, znaczników i tempa we wpisie niżej.**
+- `about-quote` `Gao9VgtXv` (komputer): już nie sticky, proporcje 1,5 (jak zdjęcie), więc ma zawsze wysokość zdjęcia. **Sticky (top 84) jest teraz stack słów `ag6D4yGhE`**, wysokość **76 px** = od góry tekstu do linii bazowej drugiego wiersza; ogonki wystają poza ramkę (overflow visible, nie przycinać).
+- Znaczniki przeniesione do `about-quote`: `jm6NZqkg5` top -84, bottom 160 (= 76 + 84), ostatni slot 1.76fr, czyli ostatnie słowo startuje na 85 % drogi, jak na /about. Nowy `eaTdblo8K` (`quote-word-end`, bottom -20, wys. 180) trzyma słowa białe do końca.
+- Inna wysokość tekstu lub kadr zdjęcia = poprawić 76 / 160 / 180 albo proporcje `about-quote`. Tablet i telefon bez zmian (proporcje wyłączone, wysokość auto).
+- Odstępy: Piotr miał wrażenie, że urosły. Porównanie z kopiami `/home-test-a` i `-b`: odstępy i paddingi takie same na trzech szerokościach, wysokość sekcji jak przed zmianą (1404 / 1726 / 1106), więc nie było czego przywracać.
+- **Wariant B rysunków:** cytat nie schodzi już poniżej zdjęcia, więc rysunek obok listy Practice (poniżej dołu zdjęcia) nie nachodzi na niego.
+
 ### 2026-12-22 · Home, cytat w ciemnej sekcji About: sticky + słowa po kolei - ✅ (czeka na obejrzenie w Preview)
 - Piotr: cytat „Every blade of grass is worth attention. Every love needs courage.” ma zatrzymywać się u góry ekranu, a słowa mają się pojawiać po kolei, jak w drugiej sekcji `/about`. Zrobione na prawdziwej Home w ED Official, natywnie, bez kodu, nic nie opublikowane.
 - **Komputer (od 1200 px):** ramka `about-quote` `Gao9VgtXv` jest sticky, `positionStickyTop` **84 px** (24 px pod paskiem 60 px, jak na /about). Słowa rozjaśniają się z 25 % do pełnej bieli.
