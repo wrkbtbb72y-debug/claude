@@ -22,6 +22,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Następny krok: dopracowanie C2, potem komponent kodowy z kontrolkami.
 - 2026-12-22 Piotr: przedramię (2) zgina się w drugą stronę, czyli do środka, i idzie w górę przed ciałem, a ramię (3) przy machaniu
   przybliża się do linii torsu. Poprawione w C2 (łokieć przechodzi przez pełne zgięcie, przedramię rysowane przed ramieniem).
+- 2026-12-22 Piotr: to nie obrót jak wskazówka zegara, tylko obrót połączony z lekką rotacją ramienia; dłoń nie musi iść tak wysoko.
+  Poprawione: przedramię najpierw idzie do przodu (skraca się), potem w górę; ramię lekko odchyla się i wraca; dłoń na wysokości brody.
 
 ### 2026-12-21 · ED Official `/work`: numery prac ukryte (Grid i List) - ✅
 - Piotr: „numeracja na liście jest już niepotrzebna”, w kafelkach i na liście też. Numery tylko ukryte (visible false), nie usunięte: List `eXFwda7xu` (D/T/P), Grid `ttbJ9smC3` w 3 wariantach work-image-reveal. Pole CMS Works no. i podpięcia zostają, więc łatwo przywrócić.
