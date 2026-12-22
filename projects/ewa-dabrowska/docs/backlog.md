@@ -37,6 +37,10 @@
 - Urozmaicić wiersze rozdzielone kreskami pod zdjęciem Ewy (Practice 01-04). Pomysł do opracowania. To osobna rzecz niż Media / Themes / Materials na `/about`.
 - Najprawdopodobniej: tekst sekcji („Every blade of grass is worth attention…”) zatrzymuje się u góry ekranu (sticky), a jego słowa animują się jedno po drugim, tak jak w drugiej sekcji `/about` (komponent „Słowo leadu (jasne / czarne)” `GaHOswr6g`). Pamiętać: Home minimum zmian w układzie i warstwach.
 
+**3ab. Stopka, dolny pas (Piotr, 2026-12-22) - do doprecyzowania**
+- Instagram / Facebook: Piotr chce lepszego rozwiązania. Stan sprawdzony 22.12: Desktop i Tablet = napisy (zwykły zapis, bez wielkich liter), Phone = ikony; na Home w hero też ikony. Nigdzie nie ma linków.
+- Propozycja Claude (czeka na decyzję): w stopce napisy na każdym ekranie, na Phone obok siebie w miejscu ikon.
+
 **3b. Do sprawdzenia w podglądzie**
 - Dymki przy pinezkach w Locations (link do Map dla Warszawy), kopiowanie maila i komunikat „Copied to clipboard”.
 
