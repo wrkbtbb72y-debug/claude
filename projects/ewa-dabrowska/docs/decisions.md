@@ -3987,3 +3987,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   - Pozycja zdjęcia: zmienna „Image shift (px)” od środka wiersza (Desktop 20151, Tablet 20103); na ekranach szerszych niż 1200 zdjęcie stoi do ok. 65 px bardziej w lewo niż na `/work`.
   - Sprawdzone na skompilowanym komponencie z Framera w lokalnej stronie testowej (1200 i 810 px: pod nav, środek, dół, szybki przejazd, scroll bez ruchu myszy, klik). Preview we Framerze NIE sprawdzony. Strona wybrana po najechaniu nie zmienia się w trakcie samego scrolla.
 - Stan szkicu przed wdrożeniem: `/work` i strony `/test-hover-1` … `8` bez zmian. Sprawdzone na canvasie D/T/P; Preview niesprawdzony (przeglądarka Claude nie jest zalogowana do Framera).
+
+## 2026-12-22 - Home, „Discover the art on site”: ostatnia pineska znika, gdy sekcja wyjeżdża
+- Prośba Piotra: kiedy cała sekcja zaczyna wyjeżdżać do góry, ostatnia pineska (Kłos, „Bug Meadow, Poland”) razem z dymkiem zanika do 0 %. Przy przewijaniu w górę wracają.
+- **Wykonanie (natywnie):** w map frame `R9mXNEqJ8` nowe warianty **„Variant 3 - koniec (bez pinezki)”** `Fbc9OsgnS` (Desktop/Tablet) i **„… (Phone)”** `GCSA5_KtC` = kopie Variant 3 / Variant 3 (Phone), w których pineska Kłos i jej ramka dymka mają opacity 0, przejście tween 0,4 s bez opóźnienia, a dymek ma wyłączone kliknięcia (pointer events: none), żeby niewidoczny link nie działał.
+- Cel scrolla: spacer `Z9WQGTWHJ` w tile 4 (100vh, elementId `locations-koniec`). Jego góra mija górę ekranu dokładnie wtedy, gdy kończy się przypięcie sekcji. W Scroll Variant instancji mapy (Desktop `sfWs_OIYt`, Tablet `eVsIWaTfQsfWs_OIYt`, Phone `oDR5W1m24sfWs_OIYt`) ostatnia pozycja (wcześniej zdublowany tile4 → V3) to teraz spacer → nowy wariant.
+- Do sprawdzenia w Preview: czy moment zanikania zgadza się z początkiem wyjeżdżania sekcji.
