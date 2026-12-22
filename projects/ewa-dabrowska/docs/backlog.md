@@ -23,7 +23,7 @@
 **3. Treści i multimedia**
 - Filmy (YouTube / od Ewy) na wybranych stronach projektów.
 - Animacja poklatkowa na stronie projektu, którego dotyczy; 1-2 animacje zamiast zdjęć w kafelkach (widok Grid).
-- Publikacje / artykuły o Ewie - gdzie je umieścić (kiedyś może podstrona Publications, nie teraz).
+- Publikacje / artykuły o Ewie - jako sekcja Publications na `/about` (Piotr, 2026-12-22, zob. 3a); osobna podstrona nie teraz.
 - CMS: opisy prac do akceptacji Ewy, brak zdjęć pionowych i galerii w części prac.
 
 **3a. About**
@@ -33,6 +33,7 @@
 - Sprawdzić w podglądzie: ciemniejące słowa przy scrollu (tempo), kok Ewy, tekst „drawing on light materials”.
 - Próby do decyzji: odręczne logo w nawigacji, trawa, ikonki, szklane etykiety.
 - Pod Materials za dużo pustego miejsca; na telefonie wyrównanie dużego tekstu.
+- **Sekcja Publications na `/about`** (Piotr, 2026-12-22, rozmowa głosowa): dodać sekcję z publikacjami / artykułami o Ewie. Termin otwarty (przed publikacją czy po 31.12 - czeka na odpowiedź Piotra). Potrzebna lista artykułów (`content/awards-press.md`), nic nie wymyślać. We Framerze nic nie zmienione.
 
 **3aa. Home, sekcja About (Piotr, 2026-12-22) - jeszcze nic nie wdrożone**
 - Urozmaicić wiersze rozdzielone kreskami pod zdjęciem Ewy (Practice 01-04). Pomysł do opracowania. To osobna rzecz niż Media / Themes / Materials na `/about`.
