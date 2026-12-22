@@ -34,6 +34,7 @@
 - Próby do decyzji: odręczne logo w nawigacji, trawa, ikonki, szklane etykiety.
 - Pod Materials za dużo pustego miejsca; na telefonie wyrównanie dużego tekstu.
 - **Sekcja Publications na `/about`** (Piotr, 2026-12-22, rozmowa głosowa): dodać sekcję z linkami do artykułów, wywiadów i filmów z Ewą. Układ otwarty, Piotr się zastanawia. Propozycja Claude (bez zgody Piotra): lista wierszy jak widok listy na `/work` (rok, tytuł, źródło, typ, strzałka z linkiem) z jednej kolekcji CMS; przed budową sprawdzić limit kolekcji w planie Framera. Termin otwarty (przed publikacją czy po 31.12 - czeka na odpowiedź Piotra). Potrzebna lista materiałów z linkami (w `content/awards-press.md` jej nie ma), nic nie wymyślać. We Framerze nic nie zmienione.
+  - 2026-12-22: Piotr wstępnie zgodził się na kierunek listy, ale chciał zobaczyć układ. Szkice do wyboru: „jeden pod drugim” (wiersze: rok, tytuł, źródło, typ, strzałka) i „trzy w rzędzie” (kafelki ze zdjęciem), komputer i telefon, w `/mnt/project-files/ewa-dabrowska/publications/`. Teksty przykładowe. Rekomendacja Claude: jeden pod drugim (nie wymaga zdjęć, krótszy na telefonie). **Czeka na wybór Piotra.**
 
 **3aa. Home, sekcja About (Piotr, 2026-12-22) - jeszcze nic nie wdrożone**
 - Urozmaicić wiersze rozdzielone kreskami pod zdjęciem Ewy (Practice 01-04). Pomysł do opracowania. To osobna rzecz niż Media / Themes / Materials na `/about`.
