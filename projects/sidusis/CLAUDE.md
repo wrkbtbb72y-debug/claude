@@ -115,6 +115,22 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
 | `9509:238` | „DL” - dashboard MC (pastel A, ujednolicony z operatorem); tablet „Tablet - MC” `9521:310`, mobile „Mobile - MC” `9521:767` (2026-12-08) |
 | `9359:338` | „Komponenty - dashboard operatora” (pod ekranem, y ≈ 3500): „Dashboard / Skrót” `9359:339`, „Dashboard / Wiersz raportu” `9359:343` |
 
+### Strona „dashboardy porównanie” (`9715:418`, 2026-12-22)
+
+Analiza ujednolicenia dashboardów (prośba użytkownika). Od góry:
+
+| Węzeł | Co to |
+|---|---|
+| `9722:583` | podsumowanie i wnioski |
+| `9715:419` | zrzut internet.gov.pl/stats 1440 (produkcja); 810 `9715:420`, 390 `9715:421` |
+| `9715:423` / `9715:930` | kopie makiet Statystyk: „1440w default” (oryginał `7579:5016`) i „1440 new” (`7511:4474`), strona `7216:61187` |
+| `9715:1364` | kopia dashboardu JST (oryginał `7963:1370`, strona panelu koordynatora `7690:463`) |
+| `9715:1686` / `9715:1959` / `9715:2135` | kopie Dashboardu 2.0: desktop, tablet, mobile |
+| `9715:422` | zrzut strony głównej internet.gov.pl 1440 + notatki o kafelkach |
+| `9716:564` | **tabela różnic** (siatka, karta, typografia, kolory, format) z kolumną rekomendacji |
+| `9717:564` | **plansza kolorów**: teraz / wariant A (lekka korekta, rekomendacja) / wariant B (kolory Dashboardu 2.0) |
+| `9720:2592` / `9720:3099` | przed / **propozycja Statystyk po ujednoliceniu** (desktop 1440); lista zmian `9722:567` |
+
 ## Styl - wg strony dev (zrzut `9356:20363`), obowiązuje od 2026-12-03
 
 - Font **Lato** wszędzie (nie Roboto). Kolor główny tekstu `#052C65`, podtytuł `#212529`, linki stopki `#0562AF`.
@@ -266,8 +282,19 @@ Ważne węzły (ID) dopisywać tutaj, gdy zaczniemy pracę na konkretnej stronie
   jest przezroczysty (na desktopie zasłania to biały nagłówek) → nakładka od y 0 do stopki (`9572:636`, `9572:804`). Uwaga przy nowych
   klonach z „Tablet” `9453:167` / „Mobile” `9453:321` - mają ten sam błąd.
 
+- 2026-12-22 - porównanie dashboardów (strona „dashboardy porównanie” `9715:418`). Zmierzone na internet.gov.pl/stats (Playwright):
+  karta biała, obrys 2 px `#D8D8D8`, promień 16, padding 16 (+2 obrysu), odstęp 20, tło strony `#E7EEF9`, kontener 1296 (margines 72);
+  tablet 2 × 338, margines 57; mobile margines 12, odstęp między kartami 40. Tytuł karty Lato Medium 20/24 (mobile 16/19), liczba Bold 32/46,
+  opis 16/24 `#052C65`; wykresy Highcharts w Lucida Grande 11-12; ułamki z kropką („85.2%”). Paleta wykresów `#5D69B6` / `#9DA9DE` / `#EBD0DD`
+  (JST dodatkowo `#DC97DA`), jasne serie 1,4-2,3:1 z bielą. Strona główna: kafelki promień 24, padding 36/24/24.
+  Rekomendacja: standard kart Dashboardu 2.0 (promień 20, padding 24, odstęp 24 / mobile 16, kontener 1272, tylko Lato, tytuł Bold 20/28,
+  liczba Bold 32/40 `#052C65`, opis 16/24 `#212529`) i **lekka korekta kolorów wykresów - wariant A**: `#5D69B6`→`#386DB2`,
+  `#9DA9DE`→`#7EA2D6`, `#EBD0DD`→`#D3A6BE`, `#DC97DA`→`#B884C0`; osie `#666666`→`#595959`. Wariant B (kolory 2.0): `#0052A5`, `#84B3E8`,
+  `#00786B`, `#5CB8AB`. Propozycja wykonana na kopii „1440w default” (`9720:3099`), tylko desktop.
+
 ## Do zrobienia
 
+- Statystyki: decyzja o kierunku (wariant A/B kolorów, tło jednolite czy z mapą), potem propozycja na tablet 810 i mobile 390 (strona `9715:418`).
 - Dashboard Ministerstwa Cyfryzacji - desktop, tablet i mobile gotowe („DL” `9509:238`), otwarte pytania w `dashboard-mc.md`.
 - Wybrać kierunek kolorystyczny („kolor” A + C albo „B+D”), potem przenieść na tablet 810 i mobile 390.
 
