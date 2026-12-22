@@ -20,6 +20,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   na wysokości twarzy, po bokach dłoni krótkie kreski ruchu.
 - Zrobione jako wariant C2 w `tools/ewa-machanie/` (dłoń przy podnoszeniu podmienia się z profilu na otwartą).
   Następny krok: dopracowanie C2, potem komponent kodowy z kontrolkami.
+- 2026-12-22 Piotr: przedramię (2) zgina się w drugą stronę, czyli do środka, i idzie w górę przed ciałem, a ramię (3) przy machaniu
+  przybliża się do linii torsu. Poprawione w C2 (łokieć przechodzi przez pełne zgięcie, przedramię rysowane przed ramieniem).
 
 ### 2026-12-21 · ED Official `/work`: numery prac ukryte (Grid i List) - ✅
 - Piotr: „numeracja na liście jest już niepotrzebna”, w kafelkach i na liście też. Numery tylko ukryte (visible false), nie usunięte: List `eXFwda7xu` (D/T/P), Grid `ttbJ9smC3` w 3 wariantach work-image-reveal. Pole CMS Works no. i podpięcia zostają, więc łatwo przywrócić.
