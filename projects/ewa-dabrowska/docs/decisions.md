@@ -3765,6 +3765,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Wdrożenie: niewidoczna instancja `cHDd3U0I3` nałożona na Email-button `F94DteMKJ` w szablonie Navi-Footer (szczegóły w framer-map.md). Nie zmieniono wyglądu ani struktury przycisku.
 - Projekt Karoliny Hess (wzór od Piotra) nie był dostępny na koncie Framera - do ewentualnego porównania później.
 - Pole success komponentu puste (jego wbudowany napis zmieniałby wygląd przycisku). Zamiast tego, na prośbę Piotra, **natywny dymek „Copied to clipboard”** (Relative Overlay nad przyciskiem, znika po 1,5 s) - Piotr chce sam dopracować jego wygląd i zachowanie, więc to zwykłe warstwy Framera (szczegóły w framer-map.md).
+- 2026-12-22: Piotr sprawdził w Preview - kopiowanie i dymek działają.
 
 
 ## 2026-12-21 - ED Official, Locations: dymki niżej + link dla Warszawy
