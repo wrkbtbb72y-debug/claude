@@ -19,6 +19,7 @@
 - Przy menu: blokada przewijania strony, gdy menu jest otwarte.
 - Uwagi mentorki KLIKA: nawigacja dostępna przez cały scroll; pasek „Explore projects” nie może wyglądać jak nieklikalny przycisk.
 - 21.12 Piotr: wszędzie „Work”, nigdzie „Projects” (decisions.md 2026-12-21). Zrobione: „Selected Works”, menu „Work”, „Explore Works”, nazwy warstw, adres /work i kotwice. Do zrobienia: sprawdzić w Preview.
+- **Układ linków w nawigacji - ważne, nie na teraz** (Piotr, 2026-12-22, rozmowa głosowa): zostawić trzy linki po prawej, zrobić wsuwany panel, czy „talerzyk” z trzema linkami na środku dolnej krawędzi ekranu jak na carolinahess.com. Jeśli ta ostatnia wersja, najpierw poszukać inspiracji bliższych tej stronie. Na telefonie linki słabo się mieszczą - sprawdzić.
 
 **3. Treści i multimedia**
 - Filmy (YouTube / od Ewy) na wybranych stronach projektów.
@@ -44,6 +45,7 @@
 - Przejrzeć całą stronę pod kątem poprawności wykonania.
 - Przejrzeć strukturę „latających kafelków” w drugiej sekcji (Projects, rozsypane zdjęcia ze scrollem). Pamiętać: Home minimum zmian w warstwach.
 - Przejrzeć korektę strony z kursu. Założenie: chodzi o korektę mentorki, spisaną niżej („Korekta mentorki KLIKA - Misja 8”); nieodhaczone są tam nawigacja widoczna przez cały scroll i pasek „Explore projects” (dziś ukryty) - sprawdzić, czy to już nieaktualne.
+- **Oznaczenia sekcji na Home - ważne, nie na teraz** (Piotr, 2026-12-22): czy użytkownik widzi, na jaką sekcję wjeżdża. Stan (sprawdzony tylko do odczytu 22.12): „Explore bar” i „About bar” („My Journey”) ukryte na wszystkich breakpointach, sekcja About bez widocznej etykiety (tylko małe „Practice” nad listą). Do decyzji: przywrócić oznaczenia (u góry albo z boku) czy usunąć ukryte paski. Do tej decyzji pasków nie usuwać.
 
 **3aab. Strona pojedynczej pracy `/work/:slug` - do dopracowania (Piotr, 2026-12-22, rozmowa głosowa)**
 - Osobny temat, strona ogólnie jeszcze niedopracowana. Galeria: komponenty z wariantami, gdzie każdy wariant to jeden układ wiersza (ustalenie z 21.12).
