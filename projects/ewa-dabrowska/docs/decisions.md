@@ -29,6 +29,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   (zwęża się i kreski przesuwają się w poprzek), skręt ramienia (3) zmniejszony.
 - 2026-12-22 Piotr: obrót dłoni (1) przy samym pasie był niepoprawny (dłoń zaginała się w dół). Teraz nadgarstek obraca się razem
   z przedramieniem: dłoń odrywa się od biodra palcami do przodu i dopiero potem obraca się wnętrzem do patrzącego.
+- 2026-12-22 Piotr: bez obrotu dłoni na końcu przy linii pasa. Przy opuszczaniu dłoń obraca się jeszcze na wysokości klatki,
+  a od brzucha do biodra tylko dojeżdża, z palcami cały czas skierowanymi w bok.
 
 ### 2026-12-21 · ED Official `/work`: numery prac ukryte (Grid i List) - ✅
 - Piotr: „numeracja na liście jest już niepotrzebna”, w kafelkach i na liście też. Numery tylko ukryte (visible false), nie usunięte: List `eXFwda7xu` (D/T/P), Grid `ttbJ9smC3` w 3 wariantach work-image-reveal. Pole CMS Works no. i podpięcia zostają, więc łatwo przywrócić.
