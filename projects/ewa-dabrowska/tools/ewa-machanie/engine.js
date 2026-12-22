@@ -70,7 +70,9 @@ function pose(v,t){
   if(t<P){}else if(t<P+R){const u=(t-P)/R;kS=ease(u*1.25);kE=ease((u-.1)*1.25);kW=ease((u-.2)*1.25);}
   else if(t<P+R+W){kS=kE=kW=1;const u=t-P-R,T=v.wave.T,ph=u/T*2*Math.PI;env=clamp01(Math.min(u/(T*.5),(W-u)/(T*.5)));o=Math.sin(ph)*env;ow=Math.sin(ph-.9)*env;os=Math.sin(ph+.6)*env;}
   else{const u=(t-P-R-W)/L;kS=1-ease(u*1.25);kE=1-ease((u-.05)*1.25);kW=1-ease((u-.2)*1.25);}
-  return {t:{s:REST.s+kS*v.d.s+os*(v.wave.s||0),e:REST.e+kE*v.d.e+o*v.wave.e,w:REST.w+kW*v.d.w+ow*v.wave.w},fore:1+(Math.min(kE,kS)*((v.fore||1)-1)),dip:1-(v.dip||0)*Math.sin(Math.PI*kE),kW,env,total};
+  // przedramię najpierw idzie do przodu (skrót), dopiero potem obraca się w górę; ramię lekko się odchyla i wraca (skręt)
+  const kA=v.arc3d?Math.pow(kE,1.6):kE, dipK=v.arc3d?Math.sin(Math.PI*Math.pow(kE,.6)):Math.sin(Math.PI*kE);
+  return {t:{s:REST.s+kS*v.d.s+(v.bump||0)*Math.sin(Math.PI*kS)+os*(v.wave.s||0),e:REST.e+kA*v.d.e+o*v.wave.e,w:REST.w+kW*v.d.w+ow*v.wave.w},fore:1+(Math.min(kE,kS)*((v.fore||1)-1)),dip:1-(v.dip||0)*dipK,kW,env,total};
 }
 function frame(v,t){
   const ps=pose(v,t),sp=buildSpine(ps.t,ps.fore,ps.dip);const pl=pose(v,t-.12),spl=buildSpine(pl.t,pl.fore,pl.dip);
@@ -81,7 +83,7 @@ function frame(v,t){
   const upperFill=[...oU,...under];
   const foreFill=[...oF,...cuff,[...inner].pop(),...[...inner].reverse(),under[0]];
   const handFill=[...handL,...[...handU].reverse(),...[...cuff].reverse()];
-  const palmOn=!!v.palm&&ps.kW>=.55,PF=palmOn?palmFrame(sp,v.palmScale||1):null;
+  const palmOn=!!v.palm&&ps.kW>=(v.palmAt||.55),PF=palmOn?palmFrame(sp,v.palmScale||1):null;
   const bodyMid=[...[...under].reverse(),...fold];
   return {
     body:FILL1_A+toD(bodyMid).replace('M','L')+FILL1_B,
