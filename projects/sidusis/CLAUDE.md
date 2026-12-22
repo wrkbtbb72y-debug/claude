@@ -346,6 +346,7 @@ Analiza ujednolicenia dashboardów (prośba użytkownika). Od góry:
   usunięte kreski między wierszami legend (dolne obrysy ramek „Legenda - …”), prośba użytkownika. Odstępy wierszy bez zmian.
   To samo w oryginałach na stronie „Dashboard 2.1 MC” (`9356:2`), ramka „mc” `9511:1735` (DL `9509:238`, Tablet - MC `9521:310`, Mobile - MC `9521:767`), 15 wierszy.
   Wiersze pionowych legend („Legenda - …” w ramce „Legenda”, karty „Wszystkie weryfikacje/korekty”): padding góra i dół 4 px (wcześniej mieszane 8/8, 4/4, 4/0, 8/0), w oryginałach i kopiach.
+  Lista „Powody weryfikacji” (ramka „Kategorie”, DL `9509:407`, Tablet `9521:592`, Mobile `9521:1049` + kopie): odstęp między wierszami 10 → 6 px.
 
 ## Do zrobienia
 
