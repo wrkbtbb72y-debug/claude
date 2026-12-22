@@ -67,13 +67,17 @@ const clamp01=x=>Math.max(0,Math.min(1,x));
 // Poza w chwili t (sekundy od początku cyklu)
 function pose(v,t){
   const R=v.raise,W=v.wave.n*v.wave.T,P=v.pause,L=v.lower||R,total=P+R+W+L;t=((t%total)+total)%total;
-  let kS=0,kE=0,kW=0,o=0,ow=0,os=0,env=0;
+  let kS=0,kE=0,kW=0,o=0,ow=0,os=0,env=0,lowering=false;
   if(t<P){}else if(t<P+R){const u=(t-P)/R;kS=ease(u*1.25);kE=ease((u-.1)*1.25);kW=ease((u-.2)*1.25);}
   else if(t<P+R+W){kS=kE=kW=1;const u=t-P-R,T=v.wave.T,ph=u/T*2*Math.PI;env=clamp01(Math.min(u/(T*.5),(W-u)/(T*.5)));o=Math.sin(ph)*env;ow=Math.sin(ph-.9)*env;os=Math.sin(ph+.6)*env;}
-  else{const u=(t-P-R-W)/L;kS=1-ease(u*1.25);kE=1-ease((u-.05)*1.25);kW=1-ease((u-.2)*1.25);}
+  else{lowering=true;const u=(t-P-R-W)/L;if(v.arc3d){const r=1-u;kS=ease(r*1.25);kE=ease((r-.1)*1.25);kW=ease((r-.2)*1.25);}else{kS=1-ease(u*1.25);kE=1-ease((u-.05)*1.25);kW=1-ease((u-.2)*1.25);}}
+  // arc3d: opuszczanie to lustrzane odbicie podnoszenia, więc dłoń wraca na biodro bez obrotu na końcu
   // przedramię najpierw idzie do przodu (skrót), dopiero potem obraca się w górę; ramię lekko się odchyla i wraca (skręt)
   const kA=v.arc3d?Math.pow(kE,1.6):kE, dipK=v.arc3d?Math.sin(Math.PI*Math.pow(kE,.6)):Math.sin(Math.PI*kE);
-  return {t:{s:REST.s+kS*v.d.s+(v.bump||0)*Math.sin(Math.PI*kS)+os*(v.wave.s||0),e:REST.e+kA*v.d.e+o*v.wave.e,w:REST.w+(v.arc3d?kA:kW)*v.d.w+ow*v.wave.w},fore:1+(Math.min(kE,kS)*((v.fore||1)-1)),dip:1-(v.dip||0)*dipK,twist:(v.twist||0)*Math.sin(Math.PI*kE),kW:v.arc3d?kA:kW,env,total};
+  const tS=REST.s+kS*v.d.s+(v.bump||0)*Math.sin(Math.PI*kS)+os*(v.wave.s||0),tE=REST.e+kA*v.d.e+o*v.wave.e;let tW=REST.w+(v.arc3d?kA:kW)*v.d.w+ow*v.wave.w;
+  // opuszczanie (arc3d): przy pasie dłoń zachowuje kierunek z biodra i tylko dojeżdża, bez obrotu na końcu
+  if(v.arc3d&&lowering){const fix=1-ease(clamp01(kA/.7)),keep=REST.s+REST.e+REST.w-tS-tE;tW=tW+(keep-tW)*fix;}
+  return {t:{s:tS,e:tE,w:tW},fore:1+(Math.min(kE,kS)*((v.fore||1)-1)),dip:1-(v.dip||0)*dipK,twist:(v.twist||0)*Math.sin(Math.PI*kE),kW:v.arc3d?kA:kW,env,total};
 }
 function frame(v,t){
   const ps=pose(v,t),sp=buildSpine(ps.t,ps.fore,ps.dip);TWIST=ps.twist?{from:S_MID-10,narrow:.4*ps.twist,shift:-4*ps.twist}:null;const pl=pose(v,t-.12),spl=buildSpine(pl.t,pl.fore,pl.dip);
