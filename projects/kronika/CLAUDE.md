@@ -2704,6 +2704,11 @@ Zasady wspólne (praca z Framerem, definition of done) są w głównym `CLAUDE.m
   ptaszek #75B16E. Czerwień dobrana do tej zieleni: **#C9696F** (wypełnienie 42 %, w znaczku pełne #E8C0C3) i linia
   **#E09A9E** - znaczek ✕ w szablonie 11 oraz kłódka w „7. Instytucja zablokowana” (`1275:5930` i druga wersja
   `2247:15612`), wcześniej szara.
+- **2026-12-22 - ORYGINAŁ, „- E-MAIL TEMPLATES”: szablony „12. Dostęp do konta zablokowany”** `12017:2` (x 16386) i
+  **„13. Dostęp do konta odblokowany”** `12017:137` (x 17806) - kopie szablonu 10, treść od użytkownika. Ilustracja
+  (wariant A, wstawiony): karta konta z awatarem i znaczkiem z kłódką (czerwony zamknięta / zielony otwarta, kolory jak
+  w szablonach 10-11). Pod spodem tablica **„Propozycje ilustracji - dostęp do konta”** `12017:272` z wariantami A i B
+  (B: sylwetka użytkownika ze znaczkiem) - czeka na wybór; po wyborze usunąć tablicę.
 
 - **2026-12-15 - ORYGINAŁ (prośba użytkownika): stany checkboxa.** W ramce „Zalążki pól…” `11654:2` (użytkownik ją
   przerobił: zostały grupy Sortowanie i Select - 1 Domyślny + 2 jego ramki „checkbox section”) pod jego checkboxem
