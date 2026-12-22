@@ -3932,4 +3932,5 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Wykonanie:** komponent „hover ostateczny” `C4xY4LEcY` (Rest `Wxm10h_AG`, Active `vEl0BTgpx`), kopia „test hover 1”. Strona-szkic `/hover-ostateczny` `B1tBG5fBL` (kopia `/test-hover-1`), instancja w wierszu `YmfJXt_lJ`, na Phone ukryta (zostaje stary wiersz).
 - Okienko `dq2SlDlMZ`: **240×161** (było 200×134), środek 63,5 % (było 65 %, inaczej przy 1200 px zachodziłoby na rok). Na Tablet okienko przykrywa rok tak samo jak w „test hover 1”.
 - **Scroll:** natywnie nie da się wykryć, że strona się przewija. Zamiast tego okienko i zdjęcie w Active mają opóźnienie **0,2 s** (tytuł rusza od razu, znikanie bez opóźnienia). Przy wolnym przewijaniu, gdy kursor jest na wierszu dłużej niż 0,2 s, zdjęcie nadal się pojawi.
+- (cd., Piotr) **Strzałka** w ostatniej kolumnie przesuwa się 8 px w prawo, tak jak w „test hover 3” (`h9NJvw6ak`, w Active translateX 8 px).
 - `/work` i strony `/test-hover-1` … `8` bez zmian. Sprawdzone na canvasie D/T/P; Preview niesprawdzony (przeglądarka Claude nie jest zalogowana do Framera).
