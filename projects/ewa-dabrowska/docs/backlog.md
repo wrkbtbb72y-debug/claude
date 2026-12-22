@@ -59,6 +59,12 @@
 - Propozycja Claude: w ramce tylko „Go Back” `S4FEtybGJ` (ze strzałką, strona pracy) i „View selected works” `TKyIamanV` (Home). Reszta zostaje tekstem.
 - „Read more” na Home (`dFlKp6nsT`) nie ma linku - podpiąć do `/about`.
 
+**3ad. Tematy ogólne, cała strona (Piotr, 2026-12-22, rozmowa głosowa) - nic nie wdrożone**
+- **Jednolita animacja tekstów przy scrollu:** teksty na wszystkich stronach mają się zachowywać podobnie. Najpierw spisać, jakie efekty mają teraz, potem wybrać jedno rozwiązanie.
+- **Język polski - na sam koniec**, gdy cała reszta (układ i teksty angielskie) jest gotowa. Wbudowana lokalizacja Framera obejmuje też CMS: polski tekst wpisuje się jako tłumaczenie istniejących pól, **bez dodatkowych kolumn** w Works.
+  - Koszt wg cennika Framera (sprawdzone 22.12.2026): dodatek 20 USD miesięcznie za język w planach Basic i Pro; w darmowym jeden język na próbę. Plan ED Official nie sprawdzony.
+  - Do sprawdzenia przy wdrażaniu: czy dłuższe polskie teksty mieszczą się w układzie (nagłówki, przyciski, menu, kafelki, telefon), ogonki i polskie znaki, podpięcie przełącznika EN / PL w stopce, adresy podstron.
+
 **3b. Do sprawdzenia w podglądzie**
 - Dymki przy pinezkach w Locations (link do Map dla Warszawy), kopiowanie maila i komunikat „Copied to clipboard”.
 
