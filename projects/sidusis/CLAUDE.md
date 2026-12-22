@@ -342,6 +342,9 @@ Analiza ujednolicenia dashboardów (prośba użytkownika). Od góry:
   (makieta DL, dwa rzędy: logo + menu + powiadomienia + „Urszula”, niżej menu zalogowanego), tablet/mobile klony nagłówków
   Dashboard 2.0 (`9715:2124`, `9715:2300`). Oryginalna „Navigation” z importu ukryta, nie usunięta.
 
+- 2026-12-22 - makiety MC na stronie „dashboardy porównanie” (DL `9726:659`, Tablet - MC `9726:986`, Mobile - MC `9726:1287`):
+  usunięte kreski między wierszami legend (dolne obrysy ramek „Legenda - …”), prośba użytkownika. Odstępy wierszy bez zmian.
+
 ## Do zrobienia
 
 - Statystyki: decyzja o kierunku (wariant A/B kolorów, tło jednolite czy z mapą), potem propozycja na tablet 810 i mobile 390 (strona `9715:418`).
