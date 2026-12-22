@@ -20,13 +20,19 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Bez zmian: strzałki rysowane pod „Explore Works” i „View selected works” oraz strzałka w przycisku „See the work” (6 px, to przycisk).
 
 ### 2026-12-22 · Home, grafiki liniowe w ciemnej sekcji About: trzy szkice - 🟡 (czeka na wybór Piotra)
-- Piotr zgodził się na szkice (pierwszy ekran i latające kafelki bez grafik). We Framerze nic nie zmienione.
+- Piotr zgodził się na szkice (pierwszy ekran i latające kafelki bez grafik).
 - Szkice (komputer, telefon, cała strona Home): https://claude.ai/artifact/VX7TjHtae4G8rhyjQdVqPf; kopia w plikach projektu `ewa-dabrowska/home-grafiki-liniowe/`.
   - **A:** mały biały rysunek przy każdym wierszu Practice, stoi na kresce wiersza. Wiersze 96 px zamiast 69 (telefon 78 zamiast 58). Rekomendacja Claude: bez nowej animacji i załatwia też urozmaicenie wierszy.
   - **B:** jeden duży rysunek w pustej lewej kolumnie pod cytatem, zmienia się po najechaniu na wiersz; na telefonie stały. Sticky cytat musi zatrzymać się nad rysunkiem.
   - **C:** cztery rysunki na wspólnej linii ziemi pod całą treścią, przed stopką. Wiersze bez zmian. Sekcja ok. 110 px dłuższa.
 - Rysunki z `content/ikony/`: herd (Land Art), lezaca-bogini (Sculpture), wirowanie (Drawing & stop-motion), singers-from-cered (Sound). Do Sound brakuje własnego rysunku: Singers from Cered to w bazie Land Art, użyte zastępczo.
 - Przy wdrożeniu: wektory Framera, kreski białe (token Paper), kontur ok. 1,6 px, bez własnej linii ziemi (jest nią kreska wiersza).
+- **Kopie w ED Official (22.12, prośba Piotra „pokaz kazdy na kopii strony home”).** Prawdziwa Home bez zmian, nic nie opublikowane. Trzy strony robocze (draft):
+  - `/home-test-a` `SwS7N2FTV`: rysunki SVG w wierszach, padding wierszy 34 (telefon 26).
+  - `/home-test-b` `tfPoltmG2`: lista Practice jako osobny komponent „Home test B - lista z rysunkiem” `FbCsNSJWn` (6 wariantów: 01-04 zmieniane przez Mouse Enter na wierszu, Tablet, Telefon bez hovera). Ostatni najechany rysunek zostaje. Na tablecie i telefonie stały rysunek nad Practice (`uoPEMGTJy`).
+  - `/home-test-c` `NMd2fVzcP`: ramka „rysunki na linii ziemi” `HVIW5PIrA`, większy dolny padding sekcji.
+  - Obejrzane na canvasie (komputer, tablet, telefon). **Hover i scroll niesprawdzone w Preview** (przeglądarka Claude nie jest zalogowana do Framera). Cytat na Home nie jest teraz sticky, więc w B nic się nie nakłada.
+  - Po wyborze: wdrożyć na prawdziwej Home, potem usunąć trzy kopie i komponent testowy.
 
 ### 2026-12-21 · Machanie: kierunek = wariant C, poza jak na szkicu Piotra - ✅
 - Piotr: „C jest chyba najbliżej”, ale moment machania ma wyglądać jak na jego szkicu: ramię (3) przy ciele, łokieć nisko

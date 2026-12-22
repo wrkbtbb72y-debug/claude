@@ -9,7 +9,7 @@
 | Co | Kiedy |
 |---|---|
 | Sekcja About: tekst sticky ze słowami po kolei + urozmaicone wiersze Practice | 31.12 |
-| **Kluczowe:** grafiki liniowe na Home, bez przeładowania - [trzy szkice](https://claude.ai/artifact/VX7TjHtae4G8rhyjQdVqPf) gotowe 22.12, czeka na wybór Piotra | 31.12 |
+| **Kluczowe:** grafiki liniowe na Home, bez przeładowania - [trzy szkice](https://claude.ai/artifact/VX7TjHtae4G8rhyjQdVqPf) gotowe 22.12, także na kopiach Home we Framerze (`/home-test-a`, `-b`, `-c`, usunąć przed publikacją), czeka na wybór Piotra | 31.12 |
 | Przegląd całej strony i „latających kafelków”, korekta mentorki | 31.12 |
 | „Read more” bez linku → `/about` | 31.12 |
 | Oznaczenia sekcji: przywrócić czy usunąć ukryte paski | decyzja, nie na teraz |
