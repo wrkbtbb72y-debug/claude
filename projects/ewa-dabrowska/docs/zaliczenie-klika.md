@@ -16,27 +16,23 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 
 **Legenda:** ✅ spełnione · 🟡 częściowo / do dokończenia · ⬜ nie zaczęte · ❓ niesprawdzone — trzeba zajrzeć do Framera
 
-## Podsumowanie (stan: 2026-11-15)
+## Podsumowanie (stan: 2026-12-22, ED Official, sprawdzone we Framerze tylko do odczytu)
 
 | ✅ Spełnione | 🟡 Częściowo | ⬜ Nie zaczęte | ❓ Do sprawdzenia | Razem |
 |---|---|---|---|---|
-| 8 | 6 | 4 | 3 | 21 |
+| 10 | 9 | 1 | 1 | 21 |
 
-> ⚠ Statusy z 2026-11-15 są ocenione **na podstawie dokumentacji w repo** (`framer-map.md`,
-> `design-system.md`, `backlog.md`), a nie świeżego przeglądu Framera. Przed oddaniem zrób
-> pełne sprawdzenie we Framerze.
+> Sprawdzony układ warstw i ustawienia, nie wygląd w podglądzie. Lista warunków pochodzi ze screena z 2026-11-15;
+> 22.12 nie dało się otworzyć strony Notion, żeby sprawdzić, czy coś się zmieniło.
 
-### Do zrobienia — najważniejsze blokery
+### Do zrobienia
 
-1. **Podstrona zalinkowana ze strony głównej** (#4) — dziś jest tylko Home. Podstrony są wstrzymane
-   (decyzja z 2026-11-15) — do zaliczenia trzeba zbudować co najmniej jedną, np. **About**
-   (link „Read more” z Home już na nią czeka).
-2. **Layout Template z top-barem i stopką** (#11) — komponent Nav Bar istnieje, szablonu brak.
-3. **Favicon i Social Image** (#17).
-4. **aria-label dla linków bez tekstu** (#21) — ikony social, logo, „Back to top”; linki w ogóle
-   trzeba najpierw podpiąć.
-5. Sprawdzić we Framerze punkty ❓: wrappery z Max Width (#6), hover na przyciskach (#12),
-   znaczniki HTML (#19).
+1. Favicon i Social Image (#17).
+2. Tytuły i opisy podstron (#16).
+3. Hover w menu, na „View selected works” i „Back to top” (#12).
+4. Teksty: opisy prac, bio (#3).
+5. Na koniec porządki w warstwach: znaczniki (#5, #19), wrappery (#6), kolory (#10), stopka jako komponent (#11), nazwy (#18).
+6. Test szerokości 1920 → 390 (#7).
 
 ## Wymagania
 
@@ -45,27 +41,27 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 | # | Wymaganie (dosłownie) | Stan | Dowód / gdzie to jest | Co jeszcze zrobić |
 |---|---|---|---|---|
 | 1 | Wybierz dowolny temat projektu, który ma sens. Może to być działający biznes twój lub twoich znajomych, własne portfolio, lub wymyślony przez ciebie projekt nieistniejącej inicjatywy (jak wszystkie nasze pliki robocze). | ✅ | Prawdziwa klientka — oficjalna strona artystki (`brief.md`) | — |
-| 2 | Zgromadź content wizualny. Jeśli takowego nie posiadasz, polecamy korzystać z narzędzi AI – Midjourney bądź ChatGPT 4o. | 🟡 | Zdjęcia prac na Home (13 + portret); Google Drive artystki; CMS Works: 28 z 28 okładek (2026-11-28) | Zmniejszyć zdjęcia z Dysku i dodać do podstron/CMS (`backlog.md` P1) |
-| 3 | Zredaguj teksty do strony. | 🟡 | Teksty Home (hero, About, Practice); fakty w CMS | Teksty podstron (np. About); opisy prac w CMS są puste |
-| 4 | Zaprojektuj minimum stronę główną i jedną dodatkową podstronę, którą zalinkuj. (Podstron może być więcej). | 🟡 | Są `/prace` i strona projektu `/prace/:slug` (CMS, 2026-12-09, linkowana z `/prace`) (`framer-map.md`) | Zbudować min. 1 podstronę (np. About) i podlinkować z Home i menu |
+| 2 | Zgromadź content wizualny. Jeśli takowego nie posiadasz, polecamy korzystać z narzędzi AI – Midjourney bądź ChatGPT 4o. | ✅ | 2026-12-22: zdjęcia i okładki w CMS, rysunki prac, zdjęcia Ewy | Uzupełniać galerie (10 widocznych prac bez galerii) - nie blokuje |
+| 3 | Zredaguj teksty do strony. | 🟡 | 2026-12-22: Home i About mają teksty | Opisy prac puste w Official, brak Short text w 4 pracach, bio do akceptacji Ewy |
+| 4 | Zaprojektuj minimum stronę główną i jedną dodatkową podstronę, którą zalinkuj. (Podstron może być więcej). | ✅ | 2026-12-22: `/work`, `/about`, `/work/:slug`, linki w menu | - |
 
 ### Design zgodny z dobrymi praktykami
 
 | # | Wymaganie (dosłownie) | Stan | Dowód / gdzie to jest | Co jeszcze zrobić |
 |---|---|---|---|---|
-| 5 | Strona oparta jest na strukturze: Header, Main, Section, Footer. | 🟡 | Drzewo Home: nav-bar → Main `GI46d7Pmp` → sekcje Hero / Projects / About → footer-reveal (`framer-map.md`) | Potwierdzić we Framerze; podstrony też muszą mieć tę strukturę |
-| 6 | Sekcje zawierają Wrappery z Max Width, które ograniczają skalowanie contentu na szerokim viewporcie. | ❓ | Brak informacji w dokumentacji | Sprawdzić sekcje Home na 1920 px; dodać wrappery, jeśli brak |
-| 7 | Strona jest w pełni responsywna, przetestowana na rozdzielczości od 1920px do 390px. | 🟡 | 3 breakpointy; znany błąd: szare paski po bokach About (`backlog.md` P0) | Naprawić paski; przetestować 1920 / 1440 / 1200 / 810 / 390 (screenshoty) |
+| 5 | Strona oparta jest na strukturze: Header, Main, Section, Footer. | 🟡 | 2026-12-22: `main` i `section` na Work, About i stronie pracy | Home bez `main`; górny pasek w szablonie bez `header`, stopka bez `footer` |
+| 6 | Sekcje zawierają Wrappery z Max Width, które ograniczają skalowanie contentu na szerokim viewporcie. | 🟡 | 2026-12-22: wrappery 1600 px na stronie pracy; Home, Work i About mają max width na sekcjach | Przenieść max width na wrappery (Home: minimum zmian) |
+| 7 | Strona jest w pełni responsywna, przetestowana na rozdzielczości od 1920px do 390px. | ❓ | 3 breakpointy; test szerokości nie był robiony | Test 1920 / 1440 / 1200 / 810 / 390 w podglądzie |
 | 8 | Strona zawiera conajmniej 3 breakpointy. | ✅ | Desktop 1200 · Tablet 810 · Phone 390 (`framer-map.md`) | Nowe podstrony też z 3 breakpointami |
 | 9 | Utworzone są responsywne style tekstowe, pod które podpięte są warstwy tekstowe. | ✅ | ED Official: 8 stylów z rozmiarami D / T / P, wszystkie teksty podpięte (21.12, `design-system.md`) | Nowe teksty tylko z tych 8 stylów |
-| 10 | Utworzone są style kolorystyczne, pod które podpięte są warstwy wykorzystujące kolor. | ✅ | Tokeny Ink / Paper / Line / Muted podpięte w 24 miejscach (2026-11-15) | Pilnować tokenów na nowych podstronach |
-| 11 | Projekt musi zawierać komponenty – top-bar i footer, ujęte w Layout template. Więcej komponentów jest mile widziane. | 🟡 | Komponenty Nav Bar i Footer Bar są; Layout Template **Strona ze stopką** (2026-11-30, `/prace`) ma stopkę, Footer Bar i od 2026-12-06 górny pasek navi-top | Stopkę zamienić w komponent (`backlog.md` P1) |
+| 10 | Utworzone są style kolorystyczne, pod które podpięte są warstwy wykorzystujące kolor. | 🟡 | 2026-12-22: są style kolorów, większość podpięta | Kolory wpisane ręcznie, m.in. białe teksty na Home i tło Locations |
+| 11 | Projekt musi zawierać komponenty – top-bar i footer, ujęte w Layout template. Więcej komponentów jest mile widziane. | 🟡 | 2026-12-22: szablon Navi-Footer na wszystkich stronach; górny pasek jest komponentem | Stopka jest ramką w szablonie, nie komponentem - zamienić |
 
 ### Efekty i animacje
 
 | # | Wymaganie (dosłownie) | Stan | Dowód / gdzie to jest | Co jeszcze zrobić |
 |---|---|---|---|---|
-| 12 | Wszystkie przyciski mają mikrointerakcję na hover. | 🟡 | Linki w menu Nav Bar mają hover (opacity 0,5, 2026-11-20); reszty nie sprawdzono | Sprawdzić Nav Bar button, Contact, CTA w stopce; dodać stan Hover, jeśli brak |
+| 12 | Wszystkie przyciski mają mikrointerakcję na hover. | 🟡 | 2026-12-22: hover mają Explore Works, Go Back, kopiowanie maila | Brak hover: menu Work / About / Contact, View selected works, Back to top |
 | 13 | Zastosuj przynajmniej jedną animację typu Appear. | ✅ | 14 × Appear na Home Desktop (`framer-map.md`) | — |
 | 14 | Zastosuj przynajmniej jedną animację typu Scroll Animate lub Scroll Transform. | ✅ | 14 × Scroll Transform + triggery scrolla na Home | — |
 | 15 | Więcej animacji mile widziane. Tylko nie przedawkuj. | ✅ | Efekty scrolla w Projects, nav zmieniający wariant, footer reveal | Opcjonalne — nie dokładać na siłę |
@@ -74,12 +70,12 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 
 | # | Wymaganie (dosłownie) | Stan | Dowód / gdzie to jest | Co jeszcze zrobić |
 |---|---|---|---|---|
-| 16 | Strona ma wypełnione pole Title i Description w Settings. | ✅ | „Ewa Dąbrowska · Land Art & Sculpture” + opis (2026-11-15) | Podstrony: własne title / description |
-| 17 | Dodana jest favikona i Social Image. | ⬜ | Brak (`backlog.md` P0) | Wybrać zdjęcie na Social Image i znak na favicon |
-| 18 | Warstwy są ponazywane. | 🟡 | Główne warstwy Home mają nazwy (`framer-map.md`) | Przejrzeć wszystkie warstwy (też w komponentach) — bez „Frame”, „Text”, „Image” |
-| 19 | Ustawione są znaczniki elementów header, nav, main, section, footer. | 🟡 | `header` na wrapperze paska i `nav` w komponencie Nav Bar (2026-11-20); `main` + `section` na `/prace` (2026-12-07: main `Oy88vd5im`, sekcje works-main i locations v2); footer i Home niesprawdzone | Sprawdzić pole HTML Tag w Framerze dla nav-baru, Main, sekcji i stopki |
-| 20 | Wszystkie obrazy mają swój alt-text. | ✅ | 13 zdjęć prac + portret na Home (2026-11-15); 6 grafik dekoracyjnych celowo bez opisu | Każde nowe zdjęcie z alt-textem (`content-guidelines.md`) |
-| 21 | Wszystkie elementy linkujące bez etykiety tekstowej mają swój aria-label. | ⬜ | Linki w nav i stopce w większości niepodpięte (`backlog.md` P0) | Podpiąć linki; aria-label dla ikon Instagram / Facebook, „Back to top” (logo w ED Official: link `/` + aria-label od 2026-12-13) |
+| 16 | Strona ma wypełnione pole Title i Description w Settings. | 🟡 | 2026-12-22: tytuł i opis całej strony są | Work, About i strona pracy bez własnego tytułu i opisu |
+| 17 | Dodana jest favikona i Social Image. | ⬜ | 2026-12-22: brak obu | Przygotować favicon i Social Image |
+| 18 | Warstwy są ponazywane. | 🟡 | 2026-12-22: większość nazwana | Kilkanaście ramek bez nazwy albo „Image”, „Section 2” (Home, Work, About) |
+| 19 | Ustawione są znaczniki elementów header, nav, main, section, footer. | 🟡 | 2026-12-22: zob. #5 | Home: `main` i `section`; szablon: `header` / `nav`, `footer` |
+| 20 | Wszystkie obrazy mają swój alt-text. | ✅ | 2026-12-22: wszystkie zdjęcia w CMS Works i zdjęcie Ewy | Nowe zdjęcia z opisem; ikony i kreski dekoracyjne bez opisu |
+| 21 | Wszystkie elementy linkujące bez etykiety tekstowej mają swój aria-label. | ✅ | 2026-12-22: logo, mapy i kopiowanie maila mają etykiety; brak linków bez etykiety | Ikony Instagram / Facebook mają etykiety, ale nie mają jeszcze linków |
 
 ## Zasady aktualizacji
 
