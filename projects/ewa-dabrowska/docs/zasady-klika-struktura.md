@@ -56,3 +56,11 @@ Strona projektu `/projects/:slug` pominięta (buduje ją osobny wątek).
 | About `/about` | nagłówki: H2 „About” nad H1, potem H4 (przeskok H2 → H4) | „About” → P (etykieta), H4 → H3 |
 | About | Intro-section i Section 2 mają max width 1680 na sobie; „Intro kompozycja” i „Treść…” pełnią rolę wrappera bez max width | max width przenieść na te ramki i nazwać je „wrapper” |
 | About | nazwy „Section 2”, „Section 3 (pusta, na później)” (ukryta, pusta) | nazwać opisowo (np. „bio”); pustą sekcję usunąć albo zostawić ukrytą |
+
+### About `/about` - ponowne sprawdzenie (2026-12-22, tylko odczyt, nic nie zmienione)
+
+Piotr chce przejrzeć tę stronę pod kątem zasad kursu, po dopracowaniu wyglądu (końcówka Media / Themes / Materials).
+
+- **Zgodne:** tag `main` (bez paddingu, gap 0, Fit), tagi `section`, paddingi 40 / 24 / 16, jeden H1, wszystkie teksty na Desktop w stylach, alt-text zdjęcia Ewy, 3 breakpointy. Przeskoku H2 → H4 już nie ma.
+- **Do poprawy, bez zmiany wyglądu:** max width 1680 siedzi na sekcjach `fNRC4CKvW` i `sO7OTbyM1` zamiast na wrapperach (`QA6Kweq5F`, `PptwEq4DA`); etykieta „About” `QsYIyes8a` jest H2 nad H1 (→ P); nazwa „Section 2” (→ „bio”); ukryta pusta sekcja `Nhg7RsXEU` do usunięcia; grafika `yW_kYintS` bez nazwy; brak własnego title i description; „Footer” w szablonie bez tagu `footer`.
+- **Niesprawdzone:** szerokości od 1920 do 390 px, animacje w Preview, alt-text / ukrycie grafik liniowych.
