@@ -73,7 +73,7 @@ function pose(v,t){
   else{const u=(t-P-R-W)/L;kS=1-ease(u*1.25);kE=1-ease((u-.05)*1.25);kW=1-ease((u-.2)*1.25);}
   // przedramię najpierw idzie do przodu (skrót), dopiero potem obraca się w górę; ramię lekko się odchyla i wraca (skręt)
   const kA=v.arc3d?Math.pow(kE,1.6):kE, dipK=v.arc3d?Math.sin(Math.PI*Math.pow(kE,.6)):Math.sin(Math.PI*kE);
-  return {t:{s:REST.s+kS*v.d.s+(v.bump||0)*Math.sin(Math.PI*kS)+os*(v.wave.s||0),e:REST.e+kA*v.d.e+o*v.wave.e,w:REST.w+kW*v.d.w+ow*v.wave.w},fore:1+(Math.min(kE,kS)*((v.fore||1)-1)),dip:1-(v.dip||0)*dipK,twist:(v.twist||0)*Math.sin(Math.PI*kE),kW,env,total};
+  return {t:{s:REST.s+kS*v.d.s+(v.bump||0)*Math.sin(Math.PI*kS)+os*(v.wave.s||0),e:REST.e+kA*v.d.e+o*v.wave.e,w:REST.w+(v.arc3d?kA:kW)*v.d.w+ow*v.wave.w},fore:1+(Math.min(kE,kS)*((v.fore||1)-1)),dip:1-(v.dip||0)*dipK,twist:(v.twist||0)*Math.sin(Math.PI*kE),kW:v.arc3d?kA:kW,env,total};
 }
 function frame(v,t){
   const ps=pose(v,t),sp=buildSpine(ps.t,ps.fore,ps.dip);TWIST=ps.twist?{from:S_MID-10,narrow:.4*ps.twist,shift:-4*ps.twist}:null;const pl=pose(v,t-.12),spl=buildSpine(pl.t,pl.fore,pl.dip);
