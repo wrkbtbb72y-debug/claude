@@ -4040,3 +4040,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Bez transformacji, bez stałych wysokości, bez zmian w tekście i w znacznikach animacji (ich piny liczą się od dołu wiersza). Pozycja startowa tekstu bez zmian. Nic nie przycina ogonków (wiersz i kolumna mają overflow visible). Skutek uboczny: odstęp pod zdjęciem do wierszy Media większy o 11 / 12 px.
 - Zmiana wielkości lub interlinii stylu „Serif M” = przeliczyć ten padding.
 - Niesprawdzone w przewijanym Preview.
+
+## 2026-12-22 - Work, widok List: linia ziemi pod grafikami chowa się jak w Grid
+
+- **Decyzja (Piotr):** linia w intro ma się chować przy scrollu tak samo w obu widokach. Zastępuje decyzję z 2026-12-15 („bar-line nie ma znikać w widoku List”).
+- **Wykonanie:** jedna linia dla obu widoków: `WFixoUnFc` widoczna zawsze (D/T/P, wcześniej tylko gdy View ≠ list), jej efekt scrolla bez zmian (znika po 30 px, wraca na górze). Osobna, stała linia listy `om5ycbTjT` ukryta, nieusunięta. Krótkie podkreślenie pod Grid / List bez zmian.
+- Sprawdzone: ustawienia warstw i zrzuty intro w widoku Grid na D/T/P. Ruch w widoku List do sprawdzenia w Preview.
