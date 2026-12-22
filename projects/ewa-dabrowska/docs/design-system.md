@@ -95,7 +95,7 @@ Tabela niżej opisuje głównie ED robocze.
 | **Card Clay** `TACQiqhiP` - `#DFD8D3` | tło karty 4 IN SITU | token (2026-12-01); glina / kamień |
 | **Grafiki liniowe** `nsNStuS4a` (ED Official) - `#1B1B1B` | kreski wszystkich grafik liniowych: Ewa z brzozą (About), wektory Intro (Projects), komponenty „Grafika · …” (domyślny Kolor) i ich instancje | token (2026-12-18), osobny kolor tylko dla grafik; ta sama wartość co Night |
 | **Row Hover** `s0h658AY7` (ED Official) - `#F0EFEB` | jasne tło wiersza listy prac (widok List na `/work`) po najechaniu - kurtyna `work-row curtain`, ramka wipe | token (2026-12-21), teksty wiersza zostają w kolorach Text Black / Text Grey |
-| **Row Hover Grey** `UQKPpH2Zd` (ED Official) - `#F5F5F5` | jasnoszare tło wiersza po najechaniu w wariancie „hover ostateczny” (`/hover-ostateczny`) | token (2026-12-22), neutralna szarość, jaśniejsza niż Row Hover |
+| **Row Hover Grey** `UQKPpH2Zd` (ED Official) - `#F5F5F5` | jasnoszare tło wiersza po najechaniu w komponencie „hover ostateczny” (`/work`, widok List, i szkic `/hover-ostateczny`) | token (2026-12-22), neutralna szarość, jaśniejsza niż Row Hover |
 
 Karty IN SITU: karta 1 = **Card Stone** (jaśniejsza szarość stopki; Line zostaje dla stopki), karty 2-4 = tokeny Card *. To przygaszone powierzchnie z materiałów prac,
 nie kolory akcentowe - nie używać do tekstu ani przycisków. Kreski między faktami na kartach: Night 20% (`rgba(27,27,27,0.2)`).
