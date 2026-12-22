@@ -26,7 +26,8 @@ function project(p){const sp=REST_SPINE;let best=1e9,bi=0;for(let i=0;i<sp.X.len
   const a=sp.A[bi],dx=p[0]-sp.X[bi],dy=p[1]-sp.Y[bi];return [bi+(dx*Math.cos(a)+dy*Math.sin(a))/DS,-dx*Math.sin(a)+dy*Math.cos(a)];}
 // indeks w spoczynku -> indeks w nowym szkielecie (odcinki mogą mieć inną długość)
 function remap(i,sp){const R=REST_SPINE.B,Nb=sp.B;for(let k=1;k<R.length;k++){if(i<=R[k]||k===R.length-1){const f=(i-R[k-1])/(R[k]-R[k-1]);return Nb[k-1]+f*(Nb[k]-Nb[k-1]);}}return i;}
-function mapPt(sn,sp){let s=remap(sn[0],sp);const N=sp.X.length-1;let i=Math.floor(s);if(i<0)i=0;if(i>N-1)i=N-1;const f=s-i;
+let TWIST=null;// skręt przedramienia (2) wokół własnej osi: zwężenie i przesunięcie kresek w poprzek
+function mapPt(sn,sp){if(TWIST&&sn[0]>TWIST.from){const w=Math.min(1,(sn[0]-TWIST.from)/20);sn=[sn[0],sn[1]*(1-TWIST.narrow*w)+TWIST.shift*w];}let s=remap(sn[0],sp);const N=sp.X.length-1;let i=Math.floor(s);if(i<0)i=0;if(i>N-1)i=N-1;const f=s-i;
   const x=sp.X[i]+(sp.X[i+1]-sp.X[i])*f,y=sp.Y[i]+(sp.Y[i+1]-sp.Y[i])*f,a=sp.A[i]+(sp.A[i+1]-sp.A[i])*f;return [x-sn[1]*Math.sin(a),y+sn[1]*Math.cos(a)];}
 const prep=d=>sample(d).map(p=>({p,sn:project(p)}));
 const ARMP={outer:prep(ARM.outer),cuff:prep(ARM.cuff),inner:prep(ARM.inner),stripes:ARM.stripes.map(prep),handU:prep(ARM.handU),handL:prep(ARM.handL),fingers:ARM.fingers.map(prep),under:prep(ARM.under)};
@@ -72,10 +73,10 @@ function pose(v,t){
   else{const u=(t-P-R-W)/L;kS=1-ease(u*1.25);kE=1-ease((u-.05)*1.25);kW=1-ease((u-.2)*1.25);}
   // przedramię najpierw idzie do przodu (skrót), dopiero potem obraca się w górę; ramię lekko się odchyla i wraca (skręt)
   const kA=v.arc3d?Math.pow(kE,1.6):kE, dipK=v.arc3d?Math.sin(Math.PI*Math.pow(kE,.6)):Math.sin(Math.PI*kE);
-  return {t:{s:REST.s+kS*v.d.s+(v.bump||0)*Math.sin(Math.PI*kS)+os*(v.wave.s||0),e:REST.e+kA*v.d.e+o*v.wave.e,w:REST.w+kW*v.d.w+ow*v.wave.w},fore:1+(Math.min(kE,kS)*((v.fore||1)-1)),dip:1-(v.dip||0)*dipK,kW,env,total};
+  return {t:{s:REST.s+kS*v.d.s+(v.bump||0)*Math.sin(Math.PI*kS)+os*(v.wave.s||0),e:REST.e+kA*v.d.e+o*v.wave.e,w:REST.w+kW*v.d.w+ow*v.wave.w},fore:1+(Math.min(kE,kS)*((v.fore||1)-1)),dip:1-(v.dip||0)*dipK,twist:(v.twist||0)*Math.sin(Math.PI*kE),kW,env,total};
 }
 function frame(v,t){
-  const ps=pose(v,t),sp=buildSpine(ps.t,ps.fore,ps.dip);const pl=pose(v,t-.12),spl=buildSpine(pl.t,pl.fore,pl.dip);
+  const ps=pose(v,t),sp=buildSpine(ps.t,ps.fore,ps.dip);TWIST=ps.twist?{from:S_MID-10,narrow:.4*ps.twist,shift:-4*ps.twist}:null;const pl=pose(v,t-.12),spl=buildSpine(pl.t,pl.fore,pl.dip);
   const A1=mapPt(FOLD_ASN,sp),Al=mapPt(FOLD_ASN,spl);
   const fold=foldPts(A1,Al,v.fold||{taut:1.2,sag:9,sagMax:6,lag:.55});
   const outer=pts(ARMP.outer,sp),under=pts(ARMP.under,sp),inner=pts(ARMP.inner,sp),handU=pts(ARMP.handU,sp),handL=pts(ARMP.handL,sp),cuff=pts(ARMP.cuff,sp);
@@ -85,6 +86,7 @@ function frame(v,t){
   const handFill=[...handL,...[...handU].reverse(),...[...cuff].reverse()];
   const palmOn=!!v.palm&&ps.kW>=(v.palmAt||.55),PF=palmOn?palmFrame(sp,v.palmScale||1):null;
   const bodyMid=[...[...under].reverse(),...fold];
+  TWIST=null;
   return {
     body:FILL1_A+toD(bodyMid).replace('M','L')+FILL1_B,
     upperFill:toD(upperFill,true),foreFill:toD(foreFill,true),handFill:toD(handFill,true),
