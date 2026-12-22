@@ -1,0 +1,82 @@
+# Mapa: co zostało do zrobienia (ED Official)
+
+> Stan 2026-12-22. Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
+> Rzeczy zrobione pominięte. Szczegóły punktów są w `backlog.md`. To materiał do wykresu / tabeli, o którą prosił Piotr.
+> Podział na „31.12” i „później” to propozycja Claude tam, gdzie Piotr nie podał terminu.
+> **[K nr]** = warunek zaliczenia KLIKA (`zaliczenie-klika.md`). **(st.)** = temat ze starszej listy, przypomniany 22.12.
+
+## Home
+| Co | Kiedy |
+|---|---|
+| Sekcja About: tekst sticky ze słowami po kolei + urozmaicone wiersze Practice | 31.12 |
+| Przegląd całej strony i „latających kafelków”, korekta mentorki | 31.12 |
+| „Read more” bez linku → `/about` | 31.12 |
+| Oznaczenia sekcji: przywrócić czy usunąć ukryte paski | decyzja, nie na teraz |
+| (st.) Tablet: „& Sculpture” wchodzi na rzeźbę, „Explore Works” słabo widać | 31.12, sprawdzić w podglądzie |
+| (st.) Sekcja z logotypami instytucji (wybór logotypów od Ewy) | później |
+
+## Work (lista prac)
+| Co | Kiedy |
+|---|---|
+| (st.) Locations na telefonie: grafika nachodzi na tekst, brak układu mobilnego | 31.12 |
+| (st.) Kłos bez roku: samotna kropka na liście | 31.12, dane od Ewy |
+| Hover w widoku List: obejrzeć w podglądzie, usunąć 9 stron testowych i komponenty „test hover” | 31.12 |
+| (st.) Hover kafelków w widoku Grid | później |
+| (st.) Dymek obok kursora na kafelku, 1-2 animacje poklatkowe zamiast zdjęć | później |
+
+## Strona pojedynczej pracy
+| Co | Kiedy |
+|---|---|
+| Galeria z wariantami wierszy, wyśrodkowany tekst między zdjęciami | 31.12 |
+| Tabelka w 3 kolumnach na końcu | 31.12 |
+| Sekcja o lokalizacji na 4 stronach (Herd, Słoneczny Stwór, Pełzacze, Kłos) | 31.12 |
+| Opisy prac: w Official puste (teksty są w ED robocze, czekają na akceptację Ewy) **[K 3]** | 31.12 |
+| Krótkie teksty: brak w 4 pracach, Słoneczny Stwór ma tekst Płanetnika **[K 3]** | 31.12 |
+| (st.) 10 widocznych prac bez galerii, większość bez pionowego zdjęcia | 31.12: ukryć puste miejsca; zdjęcia później |
+| (st.) Autorzy zdjęć: podpisani tylko przy Stadzie i Homo Empathicus | zebrać od Ewy |
+| (st.) Filmy na stronach prac, animacja poklatkowa, znaczek kategorii, poprzednia / następna praca | później |
+
+## About
+| Co | Kiedy |
+|---|---|
+| Media / Themes / Materials i zakończenie strony (pusto pod Materials) | 31.12 |
+| Przegląd wg zasad kursu | 31.12 |
+| (st.) Ostateczny tekst bio i autor zdjęcia Ewy **[K 3]** | 31.12, od Ewy |
+| (st.) Telefon: duży tekst wyśrodkowany, reszta do lewej | 31.12 |
+| (st.) Zamknąć próby: trawa, ikonki, układ drzew, odręczne logo w pasku | decyzja |
+| Sekcja Publications (układ do wyboru, potrzebne linki) | termin otwarty |
+| (st.) Oś czasu bio (propozycja w Figmie) | decyzja |
+| Machanie Ewy (C2 do oceny) i animacja grafik w intro | później |
+
+## Stopka
+| Co | Kiedy |
+|---|---|
+| Instagram / Facebook: napisy czy ikony, prawdziwe linki | 31.12, linki od Ewy |
+| Prawdziwy e-mail (dwa miejsca: tekst i przycisk kopiowania) | 31.12, od Ewy |
+| (st.) „Site credits” bez linku; Privacy Policy: czy potrzebna | 31.12 |
+
+## Nawigacja
+| Co | Kiedy |
+|---|---|
+| Hover na linkach Work / About / Contact **[K 12]** | 31.12 |
+| Układ linków: po prawej, panel czy „talerzyk” na dole; telefon | ważne, nie na teraz |
+| (st.) Ekran menu z hamburgera i blokada przewijania | po decyzji o układzie |
+
+## Tematy ogólne
+| Co | Kiedy |
+|---|---|
+| Favicon i obraz do udostępniania **[K 17]** | 31.12 |
+| Tytuły i opisy podstron **[K 16]** | 31.12 |
+| Struktura i nazwy warstw: znaczniki, wrappery, kolory ze stylów, stopka jako komponent **[K 5, 6, 10, 11, 18, 19]** | 31.12, na koniec |
+| Test 1920 → 390 i pełny przegląd w podglądzie **[K 7]** | 31.12, na koniec |
+| Przyciski w ramce (Go Back, View selected works) + hover **[K 12]** | decyzja |
+| Jednolita animacja tekstów przy scrollu | ustalić razem z sekcją About na Home |
+| Domena, publikacja, (st.) sprawdzenie pasków Safari na iPhonie | 31.12, na koniec |
+| (st.) Strona 404: jest w ED robocze, w Official jej nie ma | później |
+| Język polski | na sam koniec |
+| (st.) Własny kursor, przejścia między stronami, wspólna grubość linii grafik | później |
+| (st.) Analityka, dane dla wyszukiwarek, szybkość ładowania, press kit | później |
+
+## Czeka na Ewę
+E-mail, linki Instagram / Facebook, akceptacja opisów prac i bio, rok Kłosa, dane Słonecznego Stwora i Wszechkarmicielki,
+autorzy zdjęć, lista publikacji, animacja poklatkowa, logotypy, (st.) akceptacja podpisu-logo i angielskich tytułów.

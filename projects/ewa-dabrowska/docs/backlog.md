@@ -7,6 +7,8 @@
 
 ## PRZEGLĄD TEMATÓW - ED Official (2026-12-19, lista Piotra)
 
+> **Skrót według stron i terminów (2026-12-22): `mapa-do-zrobienia.md`.** Nowe punkty dopisuj w obu miejscach.
+
 > Skrót wszystkich otwartych wątków, pogrupowany tematycznie. Szczegóły w sekcjach niżej. Termin: do 31.12.2026 strona gotowa do publikacji i zaliczenia.
 
 **1. Strony**
@@ -132,7 +134,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 - [ ] About: pusta przestrzeń pod „Materials” (Section 3 ukryta) - zaprojektować domknięcie przed stopką.
 - [ ] Home: `Main` `s4sW0h3St` bez znacznika `main` (Projects i About mają) - KLIKA #19.
 - [ ] Home Tablet: nagłówek hero na rzeźbie, „Explore Works” prawie niewidoczne - sprawdzić w Preview 1024 / 1200.
-- [ ] `zaliczenie-klika.md` nieaktualne: szablon „Navi-Footer” (top-bar + stopka) jest na Home, Projects i About (#11), About to zalinkowana podstrona (#4) - zaktualizować po sprawdzeniu.
+- [x] ✅ 2026-12-22 zaktualizowane. `zaliczenie-klika.md` nieaktualne: szablon „Navi-Footer” (top-bar + stopka) jest na Home, Projects i About (#11), About to zalinkowana podstrona (#4) - zaktualizować po sprawdzeniu.
 - [ ] Sesja w Preview: lista 7 punktów w dokumencie analizy (pigułki D2, Explore Works, pasek przy stopce, sticky About, koniec About, Locations T/P, Back to top).
 
 ## ED Official: paski sekcji „Explore bar” i „About bar” na Home (2026-12-18)
