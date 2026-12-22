@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-22 · Kopie Home A, B, C: ten sam sticky cytat - ✅ (czeka na obejrzenie w Preview)
+- Piotr: „dodaj ten efekt sticky też na tych kopiach”. Ustawienia takie same jak na Home (dwa wpisy niżej), komponent słów `P64NhqemE` wspólny.
+- Ramka cytatu / słowa (sticky) / znaczniki / koniec: A `b2LnoVrrs` / `x8ailkUv6` / `EOLFUdght` / `rONzhDpJm`; B `mA5aZfrTE` / `aagOv89u2` / `hidiGBOik` / `GZsZ9j26f`; C `vwxiJSX88` / `DoDXCrr78` / `bR4pVeuOx` / `H54u0LelM`.
+- **B: cytat nie nachodzi na duży rysunek.** Przy szerokości 1200 kończy się na dole zdjęcia, do rysunku zostaje ok. 150 px (wyliczone z układu).
+- Rysunki i wiersze bez zmian (zrzuty na trzech szerokościach). Pełnego scrolla w Preview nie sprawdzono, nic nie opublikowane.
+
 ### 2026-12-22 · Home, cytat: przypięcie kończy się na dole zdjęcia - ✅ (czeka na obejrzenie w Preview)
 - Piotr: cytat jechał na sam dół całej sekcji, ma zatrzymać się przy zdjęciu. Na końcu dolna krawędź liter bez ogonków ma się zrównać z dolną krawędzią zdjęcia (prośba dotyczyła `/about`, na Home zrobione tak samo). **Zastępuje opis drogi sticky, znaczników i tempa we wpisie niżej.**
 - `about-quote` `Gao9VgtXv` (komputer): już nie sticky, proporcje 1,5 (jak zdjęcie), więc ma zawsze wysokość zdjęcia. **Sticky (top 84) jest teraz stack słów `ag6D4yGhE`**, wysokość **76 px** = od góry tekstu do linii bazowej drugiego wiersza; ogonki wystają poza ramkę (overflow visible, nie przycinać).
@@ -24,7 +30,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Tablet i telefon:** bez sticky, bo wszystko jest w jednej kolumnie i cytat wjechałby na zdjęcie. Zwykły tekst `qt9sZsl_v` z natywnym Text Effect (słowa po kolei przy wejściu na ekran), jak na /about na telefonie. Dawne wjeżdżanie całego cytatu od dołu (appear) usunięte, żeby efekty się nie nakładały.
 - Zmiana treści cytatu = zmienić `qt9sZsl_v` (tablet, telefon) i instancje słów (komputer).
 - Układ obejrzany na canvasie na trzech rozmiarach. Zrzut z Framera w pozycji przewiniętej pokazał 3 pierwsze słowa jasne, zgodnie z wyliczeniem. **Pełnego scrolla w Preview nie sprawdzono** (przeglądarka Claude nie jest zalogowana do Framera).
-- Kopie `/home-test-a, -b, -c` bez zmian, nie mają tego efektu.
+- Kopie `/home-test-a, -b, -c`: efekt dodany później tego samego dnia (wpis wyżej).
 
 ### 2026-12-22 · Ewa na About: mruganie zamiast machania ręką - 🟡 propozycja
 - Piotr: „zamiast machania ręką zrób, żeby co jakiś czas mrugała naturalnie oczami”.
