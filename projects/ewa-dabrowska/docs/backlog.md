@@ -41,6 +41,12 @@
 - Instagram / Facebook: Piotr chce lepszego rozwiązania. Stan sprawdzony 22.12: Desktop i Tablet = napisy (zwykły zapis, bez wielkich liter), Phone = ikony; na Home w hero też ikony. Nigdzie nie ma linków.
 - Propozycja Claude (czeka na decyzję): w stopce napisy na każdym ekranie, na Phone obok siebie w miejscu ikon.
 
+**3ac. Przyciski w ramce (Piotr, 2026-12-22) - propozycja, czeka na decyzję**
+- Hover przycisku kopiowania w stopce już jest (komponent „Copy email button” `pbBiJejav`), nie robić od nowa. Podgląd stanów i szkic Go Back: `/mnt/project-files/stopka/przycisk/przycisk-w-ramce-2026-12-22.png` (rysunek, nie zrzut z Framera).
+- Kurs Klika: moduł 2, rozdział 4 „Components cz. 1”: 4.06 Variants, 4.07 Interakcje między wariantami (hover / pressed, jasny przycisk na hover ciemnieje), 4.09 Interaktywny komponent cz. 2 (warstwa tła w każdym wariancie). Element Copy do maila: moduł 2, lekcja 1.07. Kontrola przed publikacją: moduł 4, lekcja 1.03 „Zadbanie o przyciski”. Nasz przycisk jest zbudowany tak samo; różnica: ciemne tło pojawia się płynnie w miejscu, zamiast wjeżdżać od dołu, a dochodzi czwarty wariant Copied.
+- Propozycja Claude: w ramce tylko „Go Back” `S4FEtybGJ` (ze strzałką, strona pracy) i „View selected works” `TKyIamanV` (Home). Reszta zostaje tekstem.
+- „Read more” na Home (`dFlKp6nsT`) nie ma linku - podpiąć do `/about`.
+
 **3b. Do sprawdzenia w podglądzie**
 - Dymki przy pinezkach w Locations (link do Map dla Warszawy), kopiowanie maila i komunikat „Copied to clipboard”.
 
