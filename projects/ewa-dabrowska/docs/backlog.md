@@ -46,6 +46,7 @@
 **3aab. Strona pojedynczej pracy `/work/:slug` - do dopracowania (Piotr, 2026-12-22, rozmowa głosowa)**
 - Osobny temat, strona ogólnie jeszcze niedopracowana. Galeria: komponenty z wariantami, gdzie każdy wariant to jeden układ wiersza (ustalenie z 21.12).
 - Pomysł do przemyślenia: czasem wyśrodkowany tekst, sam w wierszu, między zdjęciami albo na początku. Wypowiedź urwana, Piotr może dopowiedzieć. Punkt odniesienia: w ED robocze pod pierwszym zdjęciem był duży tekst z pola Short text (`Sdb9H9ANT`, decisions.md 2026-12-09).
+- Na końcu strony: tabelka w 3 kolumnach. Część kolumn to suche fakty o pracy (rok, lokalizacja, materiał), pozostałe to dodatkowe teksty opisowe. Piotr powiedział „na końcu strony About”; założenie: chodzi o koniec strony pojedynczej pracy (do poprawienia, jeśli źle). Fakty brać z CMS Works, braków nie wymyślać (np. Kłos bez roku).
 
 **3ab. Stopka, dolny pas (Piotr, 2026-12-22) - do doprecyzowania**
 - Instagram / Facebook: Piotr chce lepszego rozwiązania. Stan sprawdzony 22.12: Desktop i Tablet = napisy (zwykły zapis, bez wielkich liter), Phone = ikony; na Home w hero też ikony. Nigdzie nie ma linków.
