@@ -4012,3 +4012,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Wykonanie (natywnie):** w map frame `R9mXNEqJ8` nowe warianty **„Variant 3 - koniec (bez pinezki)”** `Fbc9OsgnS` (Desktop/Tablet) i **„… (Phone)”** `GCSA5_KtC` = kopie Variant 3 / Variant 3 (Phone), w których pineska Kłos i jej ramka dymka mają opacity 0, przejście tween 0,4 s bez opóźnienia, a dymek ma wyłączone kliknięcia (pointer events: none), żeby niewidoczny link nie działał.
 - Cel scrolla: spacer `Z9WQGTWHJ` w tile 4 (100vh, elementId `locations-koniec`). Jego góra mija górę ekranu dokładnie wtedy, gdy kończy się przypięcie sekcji. W Scroll Variant instancji mapy (Desktop `sfWs_OIYt`, Tablet `eVsIWaTfQsfWs_OIYt`, Phone `oDR5W1m24sfWs_OIYt`) ostatnia pozycja (wcześniej zdublowany tile4 → V3) to teraz spacer → nowy wariant.
 - Do sprawdzenia w Preview: czy moment zanikania zgadza się z początkiem wyjeżdżania sekcji.
+
+## 2026-12-22 - About, sekcja 2: sticky lead kończy na linii bazowej = dół zdjęcia
+
+- **Decyzja (Piotr):** na koniec przypięcia dolna krawędź liter bez ogonków w ostatnim wierszu leadu ma leżeć równo z dolną krawędzią zdjęcia; ogonki (g, p) schodzą niżej. Sposób: „najprościej, najlogiczniej, zgodnie z dobrymi praktykami”.
+- **Wykonanie:** wiersz `Zl7x1yq0C` „The Artist - tekst + zdjęcie” dostał padding-bottom 11 px (Tablet 12 px, Phone 0). Sticky kończy się na dolnej krawędzi wiersza, więc tekst zjeżdża o tyle niżej niż zdjęcie - dokładnie o odstęp między linią bazową a dołem ramki tekstu (zmierzone na zrzutach: Desktop 10,6 px przy 36 px / 120 %, Tablet 12,2 px przy 32 px / 140 %).
+- Bez transformacji, bez stałych wysokości, bez zmian w tekście i w znacznikach animacji (ich piny liczą się od dołu wiersza). Pozycja startowa tekstu bez zmian. Nic nie przycina ogonków (wiersz i kolumna mają overflow visible). Skutek uboczny: odstęp pod zdjęciem do wierszy Media większy o 11 / 12 px.
+- Zmiana wielkości lub interlinii stylu „Serif M” = przeliczyć ten padding.
+- Niesprawdzone w przewijanym Preview.
