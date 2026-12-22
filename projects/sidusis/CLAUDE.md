@@ -130,6 +130,7 @@ Analiza ujednolicenia dashboardów (prośba użytkownika). Od góry:
 | `9716:564` | **tabela różnic** (siatka, karta, typografia, kolory, format) z kolumną rekomendacji |
 | `9717:564` | **plansza kolorów**: teraz / wariant A (lekka korekta, rekomendacja) / wariant B (kolory Dashboardu 2.0) |
 | `9720:2592` / `9720:3099` | przed / **propozycja Statystyk po ujednoliceniu** (desktop 1440); lista zmian `9722:567` |
+| sekcja 7 (y 25166) | **edytowalne makiety** produkcja / propozycja Statystyk: 1440 `9728:241` / `9728:933`, 810 `9728:1610` / `9728:2266`, 390 `9728:2917` / `9728:3570` |
 | sekcja 6 (y 20645) | **produkcja vs propozycja**: internet.gov.pl/stats obok tej samej strony z nowymi stylami, 1440 `9727:655`, 810 `9727:656`, 390 `9727:657` |
 | sekcja 5 (y 13000) | **kandydaci do ujednolicenia**: kopie Raport instytucji `9725:566`, Panel koordynatora `9725:981`, Lista raportów `9725:1262`, Materiały informacyjne `9725:1557`, Dashboard powiatu `9725:1676`, Dashboard MC `9725:2115`; tabela z priorytetami `9725:2442` |
 
@@ -331,6 +332,11 @@ Analiza ujednolicenia dashboardów (prośba użytkownika). Od góry:
   (karty, siatka, typografia, filtr daty) na internet.gov.pl/stats i podmienia kolory SVG wykresów (paleta A) i kropki w ułamkach na przecinki.
   Highcharts nie jest globalny, więc kolory zmieniane w DOM po przeliczeniu wykresów (zmiana szerokości okna). Mobile: nie zmieniać `ul.list`
   na grid (karty mają `grid-area` i nachodzą na siebie) - tylko margines li 16. Zrzuty w Figmie, sekcja 6 strony „dashboardy porównanie”.
+
+- 2026-12-22 - edytowalne makiety Statystyk (produkcja i propozycja, 3 breakpointy): skrypt `statystyki-propozycja/snapshot-to-figma.js`
+  zapisuje stronę jako samodzielny HTML (style z pasujących media queries, obrazy jako data URI), import przez `html_to_figma`.
+  Po imporcie: ramki tablet/mobile wchodzą jako 1280 szerokości (przyciąć `resizeWithoutConstraints` do 810/390), a etykiety
+  wykresów Highcharts wchodzą jako biały tekst z białym obrysem (usunąć duplikaty z `\u200b`, nadać kolor, zdjąć obrys).
 
 ## Do zrobienia
 
