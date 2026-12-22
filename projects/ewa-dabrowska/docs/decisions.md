@@ -62,6 +62,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **D, czwarty wariant (22.12, prośba Piotra na bazie C):** `/home-test-d` `Z7aw4yPZB`. Practice jako cztery kolumny na całą szerokość: duży numer z kropką (Serif XL), tytuł (Serif S), pod nim rysunek na kresce. Rekomendacja Claude: teraz D zamiast A.
   - About-wrapper `YfJmDqPhK` jest pionowy: ramka „cytat i zdjęcie” `qUws5Q6lm`, pod nią `practice` `OznDEwoxD` (siatka `rmNy3RFUS`: komputer i tablet 4 kolumny, telefon 2 x 2) i „Read more”.
   - Kolumny pojawiają się po kolei: Appear Effect na Scroll Target, znaczniki „znacznik kolumny 01…04” w `practice` (co 100 px na komputerze, 90 na tablecie). Większy odstęp znaczników = kolejna kolumna później.
+    Na prośbę Piotra (22.12) kolumny wjeżdżają od dołu ekranu: start y 400 px, bez zanikania, 1,4 s, opóźnienie 0 / 0,15 / 0,3 / 0,45 s. About-wrapper musi mieć przycinanie (clip), bo chowa kolumny przed wjazdem.
   - Singers from Cered: boczne postacie obniżone w SVG, żeby wszystkie trzy stały na kresce (w C dwie wiszą).
   - Obejrzane na canvasie, **scroll niesprawdzony w Preview**.
 - Po wyborze: wdrożyć na prawdziwej Home, potem usunąć cztery kopie i komponent testowy.
