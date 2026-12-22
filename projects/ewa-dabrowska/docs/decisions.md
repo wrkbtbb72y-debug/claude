@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-22 · Podkreślenia linków 80%, odstęp do ikony w dymkach 8 px - ✅
+- Piotr: tam, gdzie linki są podkreślone, sama kreska ma krycie 80% (tekst bez zmian); w dymkach przy pineskach odstęp tekst-ikona 8 px zamiast 6.
+- ED Official: styl Sans Link ma `textDecorationColor` rgba(27, 27, 27, 0.8) (miejsca w kafelkach i dymkach, aktywny język w stopce).
+  Kolor kreski jest wpisany na stałe: link w innym kolorze (np. biały na ciemnym tle) musi dostać własny kolor kreski.
+- Kreski rysowane, opacity 0.8: Grid / List na /work, „Get in touch” w stopce, „Read more” na Home.
+- Dymki: wszystkie 4 miejsca we wszystkich 10 wariantach `map frame`. Część wariantów miała własny odstęp, więc przy zmianach poprawiać też warianty.
+- Bez zmian: strzałki rysowane pod „Explore Works” i „View selected works” oraz strzałka w przycisku „See the work” (6 px, to przycisk).
+
 ### 2026-12-22 · Home, grafiki liniowe w ciemnej sekcji About: trzy szkice - 🟡 (czeka na wybór Piotra)
 - Piotr zgodził się na szkice (pierwszy ekran i latające kafelki bez grafik). We Framerze nic nie zmienione.
 - Szkice (komputer, telefon, cała strona Home): https://claude.ai/artifact/VX7TjHtae4G8rhyjQdVqPf; kopia w plikach projektu `ewa-dabrowska/home-grafiki-liniowe/`.
