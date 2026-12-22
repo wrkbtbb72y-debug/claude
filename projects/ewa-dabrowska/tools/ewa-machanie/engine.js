@@ -17,7 +17,7 @@ const REST={s:-24,e:-59.8,w:-52};
 const SP={p0:[92.2,44.7],dir0:155.4,segs:[['l',34.4],['a',24,'s'],['l',22.7],['a',24,'e'],['l',13.2,'fore'],['a',10,'w','dip'],['l',59.8,'dip']]};
 function buildSpine(t,foreScale=1,dipScale=1){
   let x=SP.p0[0],y=SP.p0[1],a=SP.dir0*DEG;const X=[x],Y=[y],A=[a],B=[0];
-  for(const sg of SP.segs){let len=sg[1];if(sg[2]==='fore')len*=foreScale*dipScale;if(sg[3]==='dip'||sg[2]==='dip')len*=dipScale;const n=Math.max(1,Math.round(len/DS));const turn=sg[0]==='a'?t[sg[2]]*DEG:0;const da=turn/n;
+  for(const sg of SP.segs){let len=sg[1];if(sg[2]==='fore')len*=foreScale*dipScale;if(sg[3]==='dip'||sg[2]==='dip')len*=dipScale;let tv=sg[0]==='a'?t[sg[2]]:0;if(sg[2]==='e'){if(tv<-180)tv+=360;if(tv>180)tv-=360;len*=.15+.85*Math.max(0,Math.min(1,(180-Math.abs(tv))/60));}const n=Math.max(1,Math.round(len/DS));const turn=tv*DEG;const da=turn/n;
     for(let k=0;k<n;k++){const am=a+da/2;x+=Math.cos(am)*DS;y+=Math.sin(am)*DS;a+=da;X.push(x);Y.push(y);A.push(a);}B.push(X.length-1);}
   return {X,Y,A,B};
 }
@@ -32,6 +32,9 @@ const prep=d=>sample(d).map(p=>({p,sn:project(p)}));
 const ARMP={outer:prep(ARM.outer),cuff:prep(ARM.cuff),inner:prep(ARM.inner),stripes:ARM.stripes.map(prep),handU:prep(ARM.handU),handL:prep(ARM.handL),fingers:ARM.fingers.map(prep),under:prep(ARM.under)};
 const FOLD_REST=sample(ARM.fold,1);const FOLD_A=FOLD_REST[0],FOLD_B=FOLD_REST[FOLD_REST.length-1];const FOLD_ASN=project(FOLD_A);
 const FOLD_T=(()=>{let L=[0];for(let i=1;i<FOLD_REST.length;i++)L.push(L[i-1]+dist(FOLD_REST[i],FOLD_REST[i-1]));return L.map(v=>v/L[L.length-1]);})();
+const S_MID=(REST_SPINE.B[3]+REST_SPINE.B[4])/2;
+const OUTER_SPLIT=ARMP.outer.findIndex(o=>o.sn[0]>=S_MID);
+const STRIPE_UP=ARMP.stripes.map(st=>st.reduce((a,o)=>a+o.sn[0],0)/st.length<S_MID);
 const pts=(arr,sp)=>arr.map(o=>mapPt(o.sn,sp));
 const toD=(P,close)=>'M'+P.map(p=>p[0].toFixed(2)+' '+p[1].toFixed(2)).join('L')+(close?'Z':'');
 // kreska pachy: kształt z spoczynku dopasowany do nowego punktu przy łokciu, im bardziej napięta tym płaska, plus zwis i opóźnienie
@@ -74,14 +77,17 @@ function frame(v,t){
   const A1=mapPt(FOLD_ASN,sp),Al=mapPt(FOLD_ASN,spl);
   const fold=foldPts(A1,Al,v.fold||{taut:1.2,sag:9,sagMax:6,lag:.55});
   const outer=pts(ARMP.outer,sp),under=pts(ARMP.under,sp),inner=pts(ARMP.inner,sp),handU=pts(ARMP.handU,sp),handL=pts(ARMP.handL,sp),cuff=pts(ARMP.cuff,sp);
-  const sleeveFill=[...outer,...cuff,[...inner].pop(),...[...inner].reverse(),...under];
+  const oU=outer.slice(0,OUTER_SPLIT+1),oF=outer.slice(OUTER_SPLIT);const stripes=ARMP.stripes.map(st=>toD(pts(st,sp)));
+  const upperFill=[...oU,...under];
+  const foreFill=[...oF,...cuff,[...inner].pop(),...[...inner].reverse(),under[0]];
   const handFill=[...handL,...[...handU].reverse(),...[...cuff].reverse()];
   const palmOn=!!v.palm&&ps.kW>=.55,PF=palmOn?palmFrame(sp,v.palmScale||1):null;
   const bodyMid=[...[...under].reverse(),...fold];
   return {
     body:FILL1_A+toD(bodyMid).replace('M','L')+FILL1_B,
-    sleeveFill:toD(sleeveFill,true),handFill:toD(handFill,true),
-    sleeve:[[toD(outer),1.53],[toD(inner),1.41],...ARMP.stripes.map(s=>[toD(pts(s,sp)),1.41])],
+    upperFill:toD(upperFill,true),foreFill:toD(foreFill,true),handFill:toD(handFill,true),
+    upper:[[toD(oU),1.53],...stripes.filter((d,i)=>STRIPE_UP[i]).map(d=>[d,1.41])],
+    fore:[[toD(oF),1.53],[toD(inner),1.41],...stripes.filter((d,i)=>!STRIPE_UP[i]).map(d=>[d,1.41])],
     hand:[[toD(handU),1.53],[toD(handL),1.53],...ARMP.fingers.map(s=>[toD(pts(s,sp)),1.41])],cuff:toD(cuff),
     palm:palmOn?toD(PALM_LOCAL.map(PF),true):'',marks:palmOn?PALM_MARKS.map(m=>toD(quad(...m.map(PF)))):[],marksOpacity:ps.env,palmOn,
     fold:toD(fold),total:ps.total};
