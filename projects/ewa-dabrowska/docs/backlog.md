@@ -46,7 +46,7 @@
 - [x] **Zrobione 2026-12-22** (decisions.md), zostało obejrzeć scroll w Preview. Tekst sekcji („Every blade of grass is worth attention…”) zatrzymuje się u góry ekranu (sticky), a jego słowa animują się jedno po drugim, tak jak w drugiej sekcji `/about` (komponent „Słowo leadu (jasne / czarne)” `GaHOswr6g`). Pamiętać: Home minimum zmian w układzie i warstwach.
 
 **3aaa. Home, przegląd całości (Piotr, 2026-12-22)**
-- **KLUCZOWE, przed publikacją (Piotr, 2026-12-22, rozmowa głosowa): grafiki liniowe na Home.** Ten motyw definiuje charakter strony i jest na innych podstronach, a na głównej go nie ma, bo pojawił się później. Musi się tam znaleźć, ładnie wkomponowany. Obawa Piotra: Home ma już dużo atrakcji przy scrollu, łatwo przesadzić. Propozycja Claude (bez decyzji Piotra): połączyć to z urozmaiceniem czterech wierszy Practice w sekcji About, zamiast dokładać nowe miejsce. Pamiętać: Home minimum zmian w układzie i warstwach. **22.12: trzy szkice gotowe (https://claude.ai/artifact/VX7TjHtae4G8rhyjQdVqPf), czeka na wybór Piotra** (opis w decisions.md). Każdy wariant jest też na kopii Home w ED Official: `/home-test-a`, `/home-test-b`, `/home-test-c`.
+- **KLUCZOWE, przed publikacją (Piotr, 2026-12-22, rozmowa głosowa): grafiki liniowe na Home.** Ten motyw definiuje charakter strony i jest na innych podstronach, a na głównej go nie ma, bo pojawił się później. Musi się tam znaleźć, ładnie wkomponowany. Obawa Piotra: Home ma już dużo atrakcji przy scrollu, łatwo przesadzić. Propozycja Claude (bez decyzji Piotra): połączyć to z urozmaiceniem czterech wierszy Practice w sekcji About, zamiast dokładać nowe miejsce. Pamiętać: Home minimum zmian w układzie i warstwach. **22.12: trzy szkice gotowe (https://claude.ai/artifact/VX7TjHtae4G8rhyjQdVqPf), czeka na wybór Piotra** (opis w decisions.md). Każdy wariant jest też na kopii Home w ED Official: `/home-test-a`, `/home-test-b`, `/home-test-c`, `/home-test-d`.
 - Przejrzeć całą stronę pod kątem poprawności wykonania.
 - Przejrzeć strukturę „latających kafelków” w drugiej sekcji (Projects, rozsypane zdjęcia ze scrollem). Pamiętać: Home minimum zmian w warstwach.
 - Przejrzeć korektę strony z kursu. Założenie: chodzi o korektę mentorki, spisaną niżej („Korekta mentorki KLIKA - Misja 8”); nieodhaczone są tam nawigacja widoczna przez cały scroll i pasek „Explore projects” (dziś ukryty) - sprawdzić, czy to już nieaktualne.
@@ -232,7 +232,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 
 ## P0 — przed publikacją
 
-- [ ] **Usunąć kopie Home** `/home-test-a`, `/home-test-b`, `/home-test-c` i komponent „Home test B - lista z rysunkiem” (po wyborze wariantu przez Piotra).
+- [ ] **Usunąć kopie Home** `/home-test-a`, `/home-test-b`, `/home-test-c`, `/home-test-d` i komponent „Home test B - lista z rysunkiem” (po wyborze wariantu przez Piotra).
 - [ ] **Link do mapy Słonecznego Stwora** - przycisk „See on Map” (`SrR4aksza`) i „See more” w panelu Locations nie mają linku.
       Kandydat z works.csv: https://maps.app.goo.gl/QPedJZPHeYAULs4K9 - do potwierdzenia przez Piotra / artystkę.
 - [x] **Licencje fontów.** Zamknięte 2026-12-09: ABC Diatype → Instrument Sans, ABC Arizona Mix Condensed → Instrument Serif (oba Google Fonts). Fonty Trial zostają tylko na tablicy „Fonty - propozycje zamienników”.

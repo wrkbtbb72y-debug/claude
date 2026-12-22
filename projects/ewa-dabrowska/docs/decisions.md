@@ -59,7 +59,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   - `/home-test-b` `tfPoltmG2`: lista Practice jako osobny komponent „Home test B - lista z rysunkiem” `FbCsNSJWn` (6 wariantów: 01-04 zmieniane przez Mouse Enter na wierszu, Tablet, Telefon bez hovera). Ostatni najechany rysunek zostaje. Na tablecie i telefonie stały rysunek nad Practice (`uoPEMGTJy`).
   - `/home-test-c` `NMd2fVzcP`: ramka „rysunki na linii ziemi” `HVIW5PIrA`, większy dolny padding sekcji.
   - Obejrzane na canvasie (komputer, tablet, telefon). **Hover i scroll niesprawdzone w Preview** (przeglądarka Claude nie jest zalogowana do Framera). Kopie mają ten sam sticky cytat co prawdziwa Home (dodany później, 22.12). Wdrażać na aktualnej Home, nie podmieniać jej kopią. Cytat kończy przypięcie na dolnej krawędzi zdjęcia, więc rysunek w B (stoi niżej, przy liście Practice) na niego nie nachodzi.
-  - Po wyborze: wdrożyć na prawdziwej Home, potem usunąć trzy kopie i komponent testowy.
+- **D, czwarty wariant (22.12, prośba Piotra na bazie C):** `/home-test-d` `Z7aw4yPZB`. Practice jako cztery kolumny na całą szerokość: duży numer z kropką (Serif XL), tytuł (Serif S), pod nim rysunek na kresce. Rekomendacja Claude: teraz D zamiast A.
+  - About-wrapper `YfJmDqPhK` jest pionowy: ramka „cytat i zdjęcie” `qUws5Q6lm`, pod nią `practice` `OznDEwoxD` (siatka `rmNy3RFUS`: komputer i tablet 4 kolumny, telefon 2 x 2) i „Read more”.
+  - Kolumny pojawiają się po kolei: Appear Effect na Scroll Target, znaczniki „znacznik kolumny 01…04” w `practice` (co 100 px na komputerze, 90 na tablecie). Większy odstęp znaczników = kolejna kolumna później.
+  - Singers from Cered: boczne postacie obniżone w SVG, żeby wszystkie trzy stały na kresce (w C dwie wiszą).
+  - Obejrzane na canvasie, **scroll niesprawdzony w Preview**.
+- Po wyborze: wdrożyć na prawdziwej Home, potem usunąć cztery kopie i komponent testowy.
 
 ### 2026-12-21 · Machanie: kierunek = wariant C, poza jak na szkicu Piotra - ✅
 - Piotr: „C jest chyba najbliżej”, ale moment machania ma wyglądać jak na jego szkicu: ramię (3) przy ciele, łokieć nisko
