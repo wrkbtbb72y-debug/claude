@@ -338,6 +338,10 @@ Analiza ujednolicenia dashboardów (prośba użytkownika). Od góry:
   Po imporcie: ramki tablet/mobile wchodzą jako 1280 szerokości (przyciąć `resizeWithoutConstraints` do 810/390), a etykiety
   wykresów Highcharts wchodzą jako biały tekst z białym obrysem (usunąć duplikaty z `\u200b`, nadać kolor, zdjąć obrys).
 
+- 2026-12-22 - w propozycjach Statystyk (sekcja 7) pasek nawigacji podmieniony na nagłówek z makiet: desktop klon `9726:1700`
+  (makieta DL, dwa rzędy: logo + menu + powiadomienia + „Urszula”, niżej menu zalogowanego), tablet/mobile klony nagłówków
+  Dashboard 2.0 (`9715:2124`, `9715:2300`). Oryginalna „Navigation” z importu ukryta, nie usunięta.
+
 ## Do zrobienia
 
 - Statystyki: decyzja o kierunku (wariant A/B kolorów, tło jednolite czy z mapą), potem propozycja na tablet 810 i mobile 390 (strona `9715:418`).
