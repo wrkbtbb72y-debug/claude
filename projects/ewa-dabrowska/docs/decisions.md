@@ -3767,6 +3767,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Pole success komponentu puste (jego wbudowany napis zmieniałby wygląd przycisku). Zamiast tego, na prośbę Piotra, **natywny dymek „Copied to clipboard”** (Relative Overlay nad przyciskiem, znika po 1,5 s) - Piotr chce sam dopracować jego wygląd i zachowanie, więc to zwykłe warstwy Framera (szczegóły w framer-map.md).
 - 2026-12-22: Piotr sprawdził w Preview - kopiowanie i dymek działają.
 - 2026-12-22: Prośba Piotra: hover przycisku - tło ciemne (Night, jak pod About na Home), ikona jasna (Paper). Zrobione natywnie: komponent „Copy email button” z wariantami Hover i Pressed (Pressed, żeby na telefonie przy dotyku też było widać stan). Ciemne tło przycięte maską do odręcznej ramki, żeby nie wychodziło poza nią. Odstęp maila od przycisku zmieniony z 24 na 16 px (prośba Piotra).
+- 2026-12-22: Według nagrania Piotra: po kliknięciu ikona kopiowania zamienia się w wysuwający się ptaszek na ciemnym tle, po 1,5 s powrót. Dymek „Copied to clipboard” usunięty, bo ptaszek go zastępuje (decyzja Piotra). Przycisk zmniejszony do rozmiaru narysowanej ramki, wygląd bez zmian.
 
 
 ## 2026-12-21 - ED Official, Locations: dymki niżej + link dla Warszawy
