@@ -162,6 +162,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
   Potem **ujednolicić na całej stronie** (Piotr, 2026-12-19: teraz raz jest „work”, raz „project”) - teksty, przyciski
   (np. „Explore Works”, „See the work”), menu, adresy stron (`/projects`, `/prace`).
 - [ ] **Wygląd listy projektów w widoku List** na `/projects` (prośba Piotra, 2026-12-19) - opracować projekt wyglądu.
+  - 2026-12-22: zrobione 8 stron testowych z efektami najechania (draft, ścieżki `/test-hover-1` … `/test-hover-8`, widok List od wejścia). Czeka na wybór Piotra. **Przed publikacją usunąć strony testowe i komponenty „test hover …”.** Do decyzji: okienko z filmem Wszechkarmicielki (wspomniane głosowo, niepotwierdzone).
   Przemyśleć też animację po najechaniu na wiersz (teraz wysuwa się czarne tło).
 - [ ] Intro-section i lista: sprawdzić odstępy na Tablet / Phone w Preview (intro ma własny padding 40 + main 24 / 16).
 - [ ] Kłos nie ma roku - w liście zostaje samotna kropka „·” po miejscu (też w robocze); uzupełnić rok albo ukrywać kropkę.
