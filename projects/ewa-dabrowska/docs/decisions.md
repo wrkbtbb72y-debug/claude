@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Figma: wariant D strony projektu - 🟡 propozycja (czeka na ocenę Piotra)
+- Prośba Piotra: zakładki oraz previous / next z A, zdjęcia w galerii z B, inne miejsce rysunku stwora niż pod wyśrodkowanym tekstem, mniejszy opis, inny odstęp po drugim szerokim zdjęciu, prostsze strzałki.
+- Ramka **D - Rysunek przy opisie** `974:2` (strona „projekty”), kopia A; A, B, C bez zmian. Rysunek w lewej kolumnie pod opisem, stopy równo z dołem pionowego zdjęcia (skala 1,2). Opis: Sans 16 zamiast Serif S 24. Odstęp szerokie zdjęcie → tytuł: 200 zamiast 140. Galeria bez licznika i paska postępu (wymagałyby kodu). Strzałki z prostym ogonkiem.
+
 ### 2026-12-24 · Figma: 3 warianty strony projektu (Sun Creature 1200) - 🟡 propozycja (Piotr wybiera)
 - Prośba Piotra: po drugim szerokim zdjęciu tytuł, autorzy, miejsce, rok i opis, po prawej pionowe zdjęcie; niżej otwierane zakładki Client, Specifications, Press, Location; galeria pozioma ze scrollem w prawo; na końcu poprzedni / następny projekt.
 - Strona „projekty” (`961:3`), kopie ramki `961:366` (oryginał bez zmian), bez auto layoutu: **A - Spokojna lista** `972:2` (akordeon na całą szerokość, równe zdjęcia, duże linki), **B - Zakładki pod zdjęciem** `972:197` (akordeon w prawej kolumnie, tekst sticky, okładki), **C - Zakładki poziome** `972:382` (rząd zakładek, rytm pion-poziom, rysunki prac). Góra strony i stopka wspólne.
