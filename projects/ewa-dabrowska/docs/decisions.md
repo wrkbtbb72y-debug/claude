@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-23 · Favicona z głową Słonecznego Stwora: 10 propozycji - 🟡 propozycja (Piotr wybiera)
+- Piotr: ciekawie umieszczona głowa stwora, cała albo wycinek, mocno uproszczona, bo favicona jest malutka.
+- Plansza: https://claude.ai/artifact/LFE5eSKwQsLQNX7uEGoxXs. Pliki SVG: `content/favicona/`, skrypty: `tools/favicona/`, PNG 64 px: folder projektu `ewa-dabrowska/favicona/pliki/`.
+- Rekomendacja Claude: nr 6 „Sama twarz” (najczytelniejsza w 16 px), druga nr 5 „Wschód” (z grzywą).
+- Rozmiary: karta przeglądarki 16 px (ostre ekrany 32 px); Framer zaleca PNG 64 × 64, można dodać osobną wersję na jasny i ciemny motyw (Site Settings → General).
+- Nic nie wgrane do Framera. Po wyborze: dopracować jedną wersję i wgrać do ED Official.
+
 ### 2026-12-22 · Kopie Home A, B, C: ten sam sticky cytat - ✅ (czeka na obejrzenie w Preview)
 - Piotr: „dodaj ten efekt sticky też na tych kopiach”. Ustawienia takie same jak na Home (dwa wpisy niżej), komponent słów `P64NhqemE` wspólny.
 - Ramka cytatu / słowa (sticky) / znaczniki / koniec: A `b2LnoVrrs` / `x8ailkUv6` / `EOLFUdght` / `rONzhDpJm`; B `mA5aZfrTE` / `aagOv89u2` / `hidiGBOik` / `GZsZ9j26f`; C `vwxiJSX88` / `DoDXCrr78` / `bR4pVeuOx` / `H54u0LelM`.
