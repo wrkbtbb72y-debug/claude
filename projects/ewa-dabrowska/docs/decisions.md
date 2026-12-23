@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Figma: 5 pomysłów na rysunek stwora na stronie projektu - 🟡 propozycja (Piotr wybiera)
+- Fragmenty pod wariantami na stronie „projekty”, warianty A-D bez zmian: 1 Wschód zza zdjęcia `980:2`, 2 Grzywa w tle `980:19`, 3 Zza pionowego zdjęcia `980:53`, 4 Na linii zakładek `980:87`, 5 Na końcu galerii `980:144`. Zbiorczy zrzut: pliki projektu `ewa-dabrowska/makieta-sun-creature/stwor-5-pomyslow.png`.
+- Rekomendacja Claude: 1. Wszystkie do zrobienia bez kodu; przy innej skali potrzebny osobny plik SVG z dopasowaną grubością kreski (Framer skaluje kreskę razem z grafiką), dla każdej pracy osobno.
+
 ### 2026-12-24 · Figma: wariant D strony projektu - 🟡 propozycja (czeka na ocenę Piotra)
 - Prośba Piotra: zakładki oraz previous / next z A, zdjęcia w galerii z B, inne miejsce rysunku stwora niż pod wyśrodkowanym tekstem, mniejszy opis, inny odstęp po drugim szerokim zdjęciu, prostsze strzałki.
 - Ramka **D - Rysunek przy opisie** `974:2` (strona „projekty”), kopia A; A, B, C bez zmian. Rysunek w lewej kolumnie pod opisem, stopy równo z dołem pionowego zdjęcia (skala 1,2). Opis: Sans 16 zamiast Serif S 24. Odstęp szerokie zdjęcie → tytuł: 200 zamiast 140. Galeria bez licznika i paska postępu (wymagałyby kodu). Strzałki z prostym ogonkiem.
