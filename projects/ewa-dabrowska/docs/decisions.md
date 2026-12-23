@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-23 · Figma: statyczna makieta Sun Creature 1200 - ✅ (czeka na obejrzenie przez Piotra)
+- Prośba Piotra: strona „Sun Creature (robocza 2, bez CMS)” z ED Official (`c1PyIzF6U`) przeniesiona do Figmy, strona „projekty” (`961:3`), ramka „Sun Creature - Desktop 1200” (`965:2`, 1200 x 7775). Teksty edytowalne, zdjęcia i rysunki jako osobne warstwy.
+- Założenia: ekran 1200 x 800 (intro 640 = 80vh, Statement i stopka 800), zdjęcia z paralaksą w położeniu neutralnym, film w stopce jako pierwsza klatka.
+- To zdjęcie stanu z 23.12: nie synchronizuje się z Framerem. We Framerze nic nie zmieniono.
+
 ### 2026-12-23 · Sun Creature (robocza 2): typografia sekcji Statement - ✅
 - Piotr: nazwa projektu, informacje pod nią i opis mają mieć własne style. Użyte istniejące style, bez nowych: tytuł **Serif L** (48/40/32, tag h2, bo H1 jest w intro), metryczka (autorzy; miejsce · rok) **Sans** (16/16/15, p), opis **Serif M** (36/32/24, bez zmian).
 - Układ w `JQIn93b8t`: nowa ramka „nagłówek (tytuł + metryczka)” `XYQvPjGdL` (odstęp 12, Phone 8) z ramką „metryczka” `bJKxyeW7h` (odstęp 2); odstęp nagłówek → opis 40 (Phone 32). Ręczne rozmiary 20/15 px w metryczce zastąpione stylem. Usunięta pusta ramka `nl8VuCJc3`. Treści i oryginał w Gallery bez zmian.
