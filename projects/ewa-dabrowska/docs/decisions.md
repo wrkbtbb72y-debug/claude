@@ -4047,3 +4047,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja (Piotr):** linia w intro ma się chować przy scrollu tak samo w obu widokach. Zastępuje decyzję z 2026-12-15 („bar-line nie ma znikać w widoku List”).
 - **Wykonanie:** jedna linia dla obu widoków: `WFixoUnFc` widoczna zawsze (D/T/P, wcześniej tylko gdy View ≠ list), jej efekt scrolla bez zmian (znika po 30 px, wraca na górze). Osobna, stała linia listy `om5ycbTjT` ukryta, nieusunięta. Krótkie podkreślenie pod Grid / List bez zmian.
 - Sprawdzone: ustawienia warstw i zrzuty intro w widoku Grid na D/T/P. Ruch w widoku List do sprawdzenia w Preview.
+
+## 2026-12-23 - Robocza strona Sun Creature bez CMS (ED Official)
+- Nowa strona /sun-creature-robocza („Sun Creature (robocza, bez CMS)”, id LW0SfS6lT, layout Navi-Footer): kopia strony Work detail z treścią Słonecznego Stwora wpisaną na sztywno (teksty, grafika, zdjęcia, 4 zdjęcia galerii bez powtórzeń z listy CMS). Breakpointy Desktop/Tablet/Phone z tymi samymi nadpisaniami co szablon. Strona CMS bez zmian. Prośba Piotra - miejsce do eksperymentów z układem strony pracy.
+- Tło sekcji intro: zdjęcie Słonecznego Stwora na tle drzew (9RUMSngN8e8B3glL99Flo5tZ5M.jpg, to samo co na Home), na całą szerokość, także pod paskiem nawigacji (pasek jest fixed). Do decyzji: czytelność tytułu i rysunku na zdjęciu.
