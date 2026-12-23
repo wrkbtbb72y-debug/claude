@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Figma: 3 warianty strony projektu (Sun Creature 1200) - 🟡 propozycja (Piotr wybiera)
+- Prośba Piotra: po drugim szerokim zdjęciu tytuł, autorzy, miejsce, rok i opis, po prawej pionowe zdjęcie; niżej otwierane zakładki Client, Specifications, Press, Location; galeria pozioma ze scrollem w prawo; na końcu poprzedni / następny projekt.
+- Strona „projekty” (`961:3`), kopie ramki `961:366` (oryginał bez zmian), bez auto layoutu: **A - Spokojna lista** `972:2` (akordeon na całą szerokość, równe zdjęcia, duże linki), **B - Zakładki pod zdjęciem** `972:197` (akordeon w prawej kolumnie, tekst sticky, okładki), **C - Zakładki poziome** `972:382` (rząd zakładek, rytm pion-poziom, rysunki prac). Góra strony i stopka wspólne.
+- Rekomendacja Claude: A (najprostszy do zbudowania bez kodu przed 31.12 i na telefonie).
+- Dane z CMS: reed, 2026, Warsaw; poprzednia „To Myself”, następna „Rain Dance”. Brakuje (TODO od Ewy): klient, wymiary, prasa, link do mapy. W makiecie oznaczone szarym „[to be added]”.
+- Screena ze stylem zakładek nie było w wiadomości ani w pliku; użyty akordeon z rysowanymi liniami ze stopki.
+
 ### 2026-12-23 · Sun Creature (robocza 2): pasek dopasowany do intro 80vh na Desktopie - ✅
 - Piotr ręcznie zmienił intro `MKz6PLqVY` na Desktopie na 80vh. Strefa paska `d8XO0yf5e` (szablon, Desktop) i kotwica paralaksy `OU1xFvW0F` (Desktop) też 80vh, żeby pasek ruszał w górę dokładnie przy zetknięciu ze zdjęciem. Tablet, Tablet landscape i Phone dalej 70vh wszędzie.
 
