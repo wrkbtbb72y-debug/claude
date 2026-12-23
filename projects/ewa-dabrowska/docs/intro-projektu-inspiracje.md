@@ -11,6 +11,8 @@ Kontekst: „Sun Creature (robocza 2, bez CMS)” w ED Official (intro 40vh, pod
 | Formafantasma https://formafantasma.com/work/superwire | Jedno zdanie, dwa zdjęcia obok siebie |
 | Formafantasma https://formafantasma.com/work/forest-collection | Akapit, para zdjęć szerokie + wąskie |
 | Tomás Saraceno https://studiotomassaraceno.org/anima-le/ | Odwrotnie: slajdy, pod nimi duży tytuł |
+| Locomotive https://locomotive.ca/en/work/truck-n-roll i https://locomotive.ca/en/work/k72 | Pustawe intro z małym tytułem i danymi, mniejsze zdjęcie po prawej, jedno duże zdanie, potem obraz na całą szerokość |
+| Pentagram https://www.pentagram.com/work/pienso | Tytuł i krótki opis, szerokie zdjęcie, duży cytat, kolejne zdjęcia (zdjęcia się nie wczytały, widać tylko układ) |
 | Martin Hill https://martinhill.squarespace.com/synergy | Tytuł na szerokim zdjęciu, tekst w 2 kolumnach, zdjęcia z procesu |
 
 ## Znana tylko treść strony (wygląd i animacje niesprawdzone)
@@ -21,7 +23,6 @@ Kontekst: „Sun Creature (robocza 2, bez CMS)” w ED Official (intro 40vh, pod
 - https://marshmallowlaserfeast.com/project/works-of-nature/ - zapętlony film przy tytule, opis, zdjęcia
 - https://daveholloway.uk/work/everard/ - galeria (parallax wg Awwwards)
 - https://www.youssrirahman.com/projects/paris-game - zdjęcie, tytuł, film (płynny scroll wg Awwwards)
-- https://locomotive.ca/en/work/k72 - opis, filmy
 
 ## Propozycja (do decyzji Piotra)
 
