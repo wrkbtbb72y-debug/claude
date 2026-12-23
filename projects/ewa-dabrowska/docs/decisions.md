@@ -4105,3 +4105,5 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - 2026-12-23 - Robocza 2: odstęp od podpisu (2026 / Warsaw, Poland) do zdjęcia 24 → 12 px (górny padding sekcji zdjęcia 12 px na wszystkich breakpointach). Prośba Piotra.
 - 2026-12-23 - Pasek nawigacji: linki Work / About / Contact cieńsze, styl Sans Medium (500) zamieniony na istniejący styl Sans (400, te same rozmiary 16/16/15). Nowy styl niepotrzebny: 400 to najcieńsza grubość Instrument Sans. Zmienione we wszystkich wariantach komponentu navi-top, kolory bez zmian. Prośba Piotra.
 - 2026-12-23 - Robocza 2: rysunek stwora wrócił nad podpis (bottom 66 px na wszystkich breakpointach), po tym jak był przesunięty w dół (bottom ok. -29 px). Prośba Piotra.
+- 2026-12-23 - Robocza 2: rysunek stwora obniżony tak, że dół stóp jest na linii dołu liter „Warsaw, Poland” (bottom: Desktop -5 px, Tablet -8 px, Phone 0 px; zmierzone na zrzutach). Prośba Piotra.
+- 2026-12-23 - Robocza 2: okruszki 40 px pod dolną krawędzią paska navi (60 px), czyli top 100 px na wszystkich breakpointach. Prośba Piotra.
