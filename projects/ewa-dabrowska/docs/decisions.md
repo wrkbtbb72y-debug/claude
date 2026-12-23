@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-23 · Sun Creature (robocza 2): typografia sekcji Statement - ✅
+- Piotr: nazwa projektu, informacje pod nią i opis mają mieć własne style. Użyte istniejące style, bez nowych: tytuł **Serif L** (48/40/32, tag h2, bo H1 jest w intro), metryczka (autorzy; miejsce · rok) **Sans** (16/16/15, p), opis **Serif M** (36/32/24, bez zmian).
+- Układ w `JQIn93b8t`: nowa ramka „nagłówek (tytuł + metryczka)” `XYQvPjGdL` (odstęp 12, Phone 8) z ramką „metryczka” `bJKxyeW7h` (odstęp 2); odstęp nagłówek → opis 40 (Phone 32). Ręczne rozmiary 20/15 px w metryczce zastąpione stylem. Usunięta pusta ramka `nl8VuCJc3`. Treści i oryginał w Gallery bez zmian.
+
 ### 2026-12-23 · Sun Creature (robocza 2): miejsce i rok w Statement - ✅
 - Piotr: w warstwie `hqKpikYJu` (sekcja Statement) po „Warsaw, Poland” kropka, a za nią 2026. Tekst: „Warsaw, Poland · 2026” (kropka w połowie wysokości, na stronie nie było innego separatora). Warstwa nie jest podpięta pod CMS. Tablet i Phone dziedziczą. Rok 2026 z CMS (pole Year).
 - Wyszukane na prośbę Piotra: opis Słonecznego Stwora ze zrzutów to tylko zdanie z Locations „A work on the Łąki Golędzinowskie meadows by the Vistula in Warsaw.” (EN). Description w CMS pusty w Official i robocze. Statement na robocza 2 opiera się na tekście Płanetnika.
