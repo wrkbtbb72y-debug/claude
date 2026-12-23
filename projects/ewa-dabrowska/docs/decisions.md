@@ -4055,3 +4055,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Zmiana tła intro (prośba Piotra): zamiast zbliżenia zdjęcie całej postaci na łące przed drzewami (32AjszwdfG1kJ9Lik4qM8sN8Vc.jpg, 2. zdjęcie galerii). Lokalizacja „Warsaw, Poland” i tytuł „Sun Creature” na biało (token qchUt9AVM) - tylko na tej stronie.
 
 - 2026-12-23 - Robocza strona Sun Creature: sekcja intro ma wysokość 200vh (2x ekran, wszystkie breakpointy), zdjęcie tła wypełnia całą sekcję. Tytuł i lokalizacja zostają na tej samej wysokości (wrapper ma stałą wysokość 88vh / 85vh na telefonie, sekcja układa od góry). Rysunek stwora z ziemią zostaje przy dolnej krawędzi sekcji. Powód: prośba Piotra.
+- 2026-12-23 - Robocza strona Sun Creature: tło intro podmienione na zdjęcie od Piotra „stwór 6” w pełnej rozdzielczości (4445×2964, poprzednie miało 1500×1000 i było nieostre przy 200vh). Kadr: położenie obrazu 38% / 50%, żeby stwór był na środku także na telefonie. Alt-text dodany.
