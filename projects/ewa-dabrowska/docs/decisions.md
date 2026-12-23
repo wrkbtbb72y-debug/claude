@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-23 · Sun Creature (robocza 2): pasek dopasowany do intro 80vh na Desktopie - ✅
+- Piotr ręcznie zmienił intro `MKz6PLqVY` na Desktopie na 80vh. Strefa paska `d8XO0yf5e` (szablon, Desktop) i kotwica paralaksy `OU1xFvW0F` (Desktop) też 80vh, żeby pasek ruszał w górę dokładnie przy zetknięciu ze zdjęciem. Tablet, Tablet landscape i Phone dalej 70vh wszędzie.
+
 ### 2026-12-23 · Figma: statyczna makieta Sun Creature 1200 - ✅ (czeka na obejrzenie przez Piotra)
 - Prośba Piotra: strona „Sun Creature (robocza 2, bez CMS)” z ED Official (`c1PyIzF6U`) przeniesiona do Figmy, strona „projekty” (`961:3`), ramka „Sun Creature - Desktop 1200” (`965:2`, 1200 x 7775). Teksty edytowalne, zdjęcia i rysunki jako osobne warstwy.
 - Założenia: ekran 1200 x 800 (intro 640 = 80vh, Statement i stopka 800), zdjęcia z paralaksą w położeniu neutralnym, film w stopce jako pierwsza klatka.
