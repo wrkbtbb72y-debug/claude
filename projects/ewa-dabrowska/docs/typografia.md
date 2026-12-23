@@ -101,4 +101,4 @@ Podstawa: strona główna i jedna podstrona każdego serwisu; w tabeli krój, kt
 
 - Strona Ewy zgadza się z większością. Instrument Serif to font nagłówkowy, u nas od ok. 22 px w górę.
 - ✅ Decyzja Piotra (21.12): nazwy prac na `/work` szeryfem (Serif S), tak samo w List i Grid oraz pod zdjęciami na Home.
-- Menu zostaje w Sans Medium (Piotr, 21.12: „Zostawiamy”).
+- Menu zostaje w Sans Medium (Piotr, 21.12: „Zostawiamy”). Wyjątek od 23.12: linki Work / About / Contact w górnym pasku są w stylu Sans (400, cieńsze), prośba Piotra.
