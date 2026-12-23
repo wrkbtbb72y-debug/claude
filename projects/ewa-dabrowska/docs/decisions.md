@@ -4094,3 +4094,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - 2026-12-23 - Robocza 2 Sun Creature: zamiast „Go Back” okruszki „All Works / Sun Creature” (ramka KffbNZeVZ, gap 8). „All Works” to link do /work (styl linku jak Go Back), separator i „Sun Creature” (bieżąca strona, bez linku) w stylu Sans, ciemny token. Prośba Piotra.
 - 2026-12-23 - Robocza 2 Sun Creature: w okruszkach ukośnik zastąpiony ikoną chevron w prawo (SVG 12×12, kreska 1,2, ciemna; S9vnVdEeb), wyśrodkowana w pionie. Prośba Piotra.
 - 2026-12-23 - Nowy preset linku „Breadcrumb Link” (JTNd8ETKs): jak Back Link (szary, na hover ciemny) + podkreślenie na hover. Użyty w „All Works” w okruszkach na robocza 2. Back Link bez zmian (używany na innych stronach). Prośba Piotra.
+- 2026-12-23 - Okruszki robocza 2: kolory odwrócone. „All Works” (preset Breadcrumb Link) ciemne zawsze, na hover tylko podkreślenie; „Sun Creature” szare (token ddd15e2b). Prośba Piotra.
