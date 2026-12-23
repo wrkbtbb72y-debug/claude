@@ -4109,3 +4109,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - 2026-12-23 - Robocza 2: okruszki 40 px pod dolną krawędzią paska navi (60 px), czyli top 100 px na wszystkich breakpointach. Prośba Piotra.
 - 2026-12-23 - Robocza 2: rysunek stwora na Desktop przesunięty 24 px w prawo (ramka left 64, right 16), żeby nie stał tuż przy „Poland”. Tablet i Phone bez zmian (tam odstęp był wystarczający, a na tablecie przesunięcie zbliżało głowę do tytułu).
 - 2026-12-23 - Linia pod paskiem navi na robocza 2: krycie z powrotem 0,2 (przy 1 była za ciemna i za gruba, uwaga Piotra).
+- 2026-12-23 - Robocza 2: rysunek stwora na Tablet w tym samym rozmiarze co Desktop (212×280), bottom -5 px, żeby stopy dalej były na linii dołu „Warsaw, Poland”. Prośba Piotra.
