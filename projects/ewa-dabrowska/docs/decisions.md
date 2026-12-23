@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-23 · Sun Creature (robocza 2): miejsce i rok w Statement - ✅
+- Piotr: w warstwie `hqKpikYJu` (sekcja Statement) po „Warsaw, Poland” kropka, a za nią 2026. Tekst: „Warsaw, Poland · 2026” (kropka w połowie wysokości, na stronie nie było innego separatora). Warstwa nie jest podpięta pod CMS. Tablet i Phone dziedziczą. Rok 2026 z CMS (pole Year).
+- Wyszukane na prośbę Piotra: opis Słonecznego Stwora ze zrzutów to tylko zdanie z Locations „A work on the Łąki Golędzinowskie meadows by the Vistula in Warsaw.” (EN). Description w CMS pusty w Official i robocze. Statement na robocza 2 opiera się na tekście Płanetnika.
+
 ### 2026-12-23 · ED Official: pasek nawigacji znów chowa się przy scrollu w dół - ✅ (Preview do sprawdzenia)
 - Piotr (rozmowa głosowa): górny pasek ma się chować w górę przy scrollu w dół i wracać przy scrollu w górę. Cofa decyzję z 2026-12-21.
 - W `Overrides/FooterReveal.tsx` (`withNaviReveal`) przywrócona linia `else if (y > lastY + 1) setShown(false)`. Reszta bez zmian (na stopce pasek widoczny, wariant Navi footer).
