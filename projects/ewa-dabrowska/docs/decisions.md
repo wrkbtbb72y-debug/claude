@@ -4087,3 +4087,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - 2026-12-23 - Robocza 2 Sun Creature: intro 60vh (zamiast 50vh) na wszystkich breakpointach. Prośba Piotra.
 - 2026-12-23 - Robocza 2 Sun Creature: usunięte etykiety Year / Location / Material nad kreską (wiersz kB6RAtjHW). Wartości pod kreską w 3 równych kolumnach zostają. Prośba Piotra.
 - 2026-12-23 - Robocza 2 Sun Creature: nad tytułem zamiast „Warsaw, Poland” polska nazwa „Słoneczny Stwór” (ten sam styl). Pod kreską usunięty materiał „reed”; zostają 2026 i Warsaw, Poland na dotychczasowych miejscach (trzecia kolumna to pusta ramka, żeby szerokość kolumn się nie zmieniła). Prośby Piotra.
+- 2026-12-23 - Robocza 2 Sun Creature: podpis pod kreską bez kolumn. „2026” i „Warsaw, Poland” obok siebie od lewego marginesu, stały odstęp 40 px (wiersz NZ2GocEj2: width auto, gap 40), na wszystkich breakpointach. Prośba Piotra.
