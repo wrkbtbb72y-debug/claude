@@ -1,6 +1,10 @@
 # Mapa: co zostało do zrobienia (ED Official)
 
-> Stan 2026-12-22. Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
+> **Wersja graficzna (2026-12-23): https://claude.ai/artifact/GpWN34QkuKtWvtEXSjPLKx** - naczynia połączone, etapy, najbliższe kroki, 21 warunków kursu.
+> Po zmianie punktu popraw listę niżej oraz dane w `tools/mapa/build.py` (`AREAS`, `STAGES`, `TERAZ`, `KURS`, `STAN`), uruchom `python3 build.py plik.html`
+> i zaktualizuj ten sam artefakt (slug `801b21ea-881b-456f-93b8-680f47db03a7`).
+>
+> Stan 2026-12-23. Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
 > Rzeczy zrobione pominięte. Szczegóły punktów są w `backlog.md`. To materiał do wykresu / tabeli, o którą prosił Piotr.
 > Podział na „31.12” i „później” to propozycja Claude tam, gdzie Piotr nie podał terminu.
 > **[K nr]** = warunek zaliczenia KLIKA (`zaliczenie-klika.md`). **(st.)** = temat ze starszej listy, przypomniany 22.12.
@@ -10,7 +14,7 @@
 |---|---|
 | Sekcja About: urozmaicone wiersze Practice | 31.12 |
 | Sekcja About: obejrzeć w Preview sticky cytat ze słowami po kolei (zrobiony 22.12) | 31.12 |
-| **Kluczowe:** grafiki liniowe na Home, bez przeładowania - [trzy szkice](https://claude.ai/artifact/VX7TjHtae4G8rhyjQdVqPf) gotowe 22.12, także na kopiach Home we Framerze (`/home-test-a`, `-b`, `-c`, `-d`, usunąć przed publikacją), czeka na wybór Piotra | 31.12 |
+| **Kluczowe:** grafiki liniowe na Home, bez przeładowania - cztery warianty na kopiach Home we Framerze (`/home-test-a`, `-b`, `-c`, `-d`, usunąć przed publikacją), Claude poleca D (4 kolumny Practice wjeżdżające od dołu), czeka na wybór Piotra; wybór zamyka też wiersze Practice | 31.12 |
 | Przegląd całej strony i „latających kafelków”, korekta mentorki | 31.12 |
 | „Read more” bez linku → `/about` | 31.12 |
 | Oznaczenia sekcji: przywrócić czy usunąć ukryte paski | decyzja, nie na teraz |
@@ -22,13 +26,14 @@
 |---|---|
 | (st.) Locations na telefonie: grafika nachodzi na tekst, brak układu mobilnego | 31.12 |
 | (st.) Kłos bez roku: samotna kropka na liście | 31.12, dane od Ewy |
-| Hover w widoku List: obejrzeć w podglądzie, usunąć 9 stron testowych i komponenty „test hover” | 31.12 |
+| Hover w widoku List: ocenić wersję „(auto)” na `/hover-ostateczny`, usunąć 9 stron testowych i komponenty „test hover” | 31.12 |
 | (st.) Hover kafelków w widoku Grid | później |
 | (st.) Dymek obok kursora na kafelku, 1-2 animacje poklatkowe zamiast zdjęć | później |
 
 ## Strona pojedynczej pracy
 | Co | Kiedy |
 |---|---|
+| Wybór układu strony: dwie próby Słonecznego Stwora z 23.12 (`/sun-creature-robocza`: zdjęcie w tle, `/sun-creature-robocza-2`: niskie intro 40vh i zdjęcie pod nim) | 31.12, decyzja |
 | Galeria z wariantami wierszy, wyśrodkowany tekst między zdjęciami | 31.12 |
 | Tabelka w 3 kolumnach na końcu | 31.12 |
 | Sekcja o lokalizacji na 4 stronach (Herd, Słoneczny Stwór, Pełzacze, Kłos) | 31.12 |
@@ -48,7 +53,7 @@
 | (st.) Zamknąć próby: trawa, ikonki, układ drzew, odręczne logo w pasku | decyzja |
 | Sekcja Publications (układ do wyboru, potrzebne linki) | termin otwarty |
 | (st.) Oś czasu bio (propozycja w Figmie) | decyzja |
-| Machanie Ewy (C2 do oceny) i animacja grafik w intro | później |
+| Mruganie Ewy zamiast machania (szkic do oceny) i animacja grafik w intro | później |
 
 ## Stopka
 | Co | Kiedy |
@@ -67,6 +72,7 @@
 ## Tematy ogólne
 | Co | Kiedy |
 |---|---|
+| **Przed publikacją:** usunąć strony testowe. `/sun-creature-robocza` i `/sun-creature-robocza-2` NIE są szkicami (draft), więc weszłyby do publikacji | 31.12 |
 | Favicon i obraz do udostępniania **[K 17]** | 31.12 |
 | Tytuły i opisy podstron **[K 16]** | 31.12 |
 | Struktura i nazwy warstw: znaczniki, wrappery, kolory ze stylów, stopka jako komponent **[K 5, 6, 10, 11, 18, 19]** | 31.12, na koniec |

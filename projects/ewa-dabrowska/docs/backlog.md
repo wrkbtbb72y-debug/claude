@@ -7,7 +7,7 @@
 
 ## PRZEGLĄD TEMATÓW - ED Official (2026-12-19, lista Piotra)
 
-> **Skrót według stron i terminów (2026-12-22): `mapa-do-zrobienia.md`.** Nowe punkty dopisuj w obu miejscach.
+> **Skrót według stron i terminów: `mapa-do-zrobienia.md`, [mapa graficzna](https://claude.ai/artifact/GpWN34QkuKtWvtEXSjPLKx) (2026-12-23).** Nowe punkty dopisuj w obu miejscach.
 
 > Skrót wszystkich otwartych wątków, pogrupowany tematycznie. Szczegóły w sekcjach niżej. Termin: do 31.12.2026 strona gotowa do publikacji i zaliczenia.
 
