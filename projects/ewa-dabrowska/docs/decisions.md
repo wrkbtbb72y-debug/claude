@@ -4107,3 +4107,5 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - 2026-12-23 - Robocza 2: rysunek stwora wrócił nad podpis (bottom 66 px na wszystkich breakpointach), po tym jak był przesunięty w dół (bottom ok. -29 px). Prośba Piotra.
 - 2026-12-23 - Robocza 2: rysunek stwora obniżony tak, że dół stóp jest na linii dołu liter „Warsaw, Poland” (bottom: Desktop -5 px, Tablet -8 px, Phone 0 px; zmierzone na zrzutach). Prośba Piotra.
 - 2026-12-23 - Robocza 2: okruszki 40 px pod dolną krawędzią paska navi (60 px), czyli top 100 px na wszystkich breakpointach. Prośba Piotra.
+- 2026-12-23 - Robocza 2: rysunek stwora na Desktop przesunięty 24 px w prawo (ramka left 64, right 16), żeby nie stał tuż przy „Poland”. Tablet i Phone bez zmian (tam odstęp był wystarczający, a na tablecie przesunięcie zbliżało głowę do tytułu).
+- 2026-12-23 - Linia pod paskiem navi na robocza 2: krycie z powrotem 0,2 (przy 1 była za ciemna i za gruba, uwaga Piotra).
