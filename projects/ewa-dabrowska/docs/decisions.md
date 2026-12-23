@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-23 · Favicona, runda 2: numery 4, 5 i 6 - 🟡 propozycja (Piotr wybiera)
+- Piotr z 10 propozycji wybrał do dopracowania numery 4, 5 i 6. Każdy ma teraz trzy wersje (a, b, c): mniej promieni, grubsze linie.
+- Plansza: https://claude.ai/artifact/V2gGBTBJqi9c7MEEwUdjoB. SVG: `content/favicona/runda-2/`, PNG 64 px: folder projektu `ewa-dabrowska/favicona/runda-2/`.
+- Rekomendacja Claude: 6b (twarz z pofalowanym brzegiem), a jeśli mają być promienie, to 5a. Nic nie wgrane do Framera.
+
 ### 2026-12-23 · Favicona z głową Słonecznego Stwora: 10 propozycji - 🟡 propozycja (Piotr wybiera)
 - Piotr: ciekawie umieszczona głowa stwora, cała albo wycinek, mocno uproszczona, bo favicona jest malutka.
 - Plansza: https://claude.ai/artifact/LFE5eSKwQsLQNX7uEGoxXs. Pliki SVG: `content/favicona/`, skrypty: `tools/favicona/`, PNG 64 px: folder projektu `ewa-dabrowska/favicona/pliki/`.
