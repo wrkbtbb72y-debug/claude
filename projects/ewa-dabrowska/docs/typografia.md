@@ -67,7 +67,8 @@ Dwa kroje: Instrument Serif 400, Instrument Sans 400/500. To zostaje. Presetów:
 | Sans Medium | 16/16/15 | nazwy prac, menu, aktywne Grid / List |
 | Sans Link | 16/16/15 | linki w tekście, podkreślone |
 | Sans S | 14/14/13 | etykieta nad nagłówkiem, numery, materiał, prawa autorskie |
-| Sans Breadcrumb `geEDsquVL` | 15/15/14 | okruszki (dodany 23.12 na prośbę Piotra, 9. styl) |
+| Sans Breadcrumb `geEDsquVL` | 15/15/14 | okruszki, metryczka (miejsce) na stronie pracy (dodany 23.12, Piotr) |
+| Sans Breadcrumb Medium `gkI_aML8x` | 15/15/14, 500 | rok w metryczce (dodany 23.12, Piotr) |
 
 - **A (rekomendacja): nigdzie wersalików.** Wyjątek: skróty EN / PL. Powód: odręczne logo i szeryf są miękkie, a wersaliki konkurują z pracami; mniej wyjątków do pilnowania.
 - **B: wersaliki tylko w etykiecie nad nagłówkiem**, zawsze 12px i +.08em.
