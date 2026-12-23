@@ -73,7 +73,7 @@
 | Co | Kiedy |
 |---|---|
 | **Przed publikacją:** usunąć strony testowe. `/sun-creature-robocza` i `/sun-creature-robocza-2` NIE są szkicami (draft), więc weszłyby do publikacji | 31.12 |
-| Favicon (10 propozycji z 23.12 czeka na wybór) i obraz do udostępniania **[K 17]** | 31.12 |
+| Favicon (runda 2 z 23.12, wersje 4a-6c, czeka na wybór) i obraz do udostępniania **[K 17]** | 31.12 |
 | Tytuły i opisy podstron **[K 16]** | 31.12 |
 | Struktura i nazwy warstw: znaczniki, wrappery, kolory ze stylów, stopka jako komponent **[K 5, 6, 10, 11, 18, 19]** | 31.12, na koniec |
 | Test 1920 → 390 i pełny przegląd w podglądzie **[K 7]** | 31.12, na koniec |
