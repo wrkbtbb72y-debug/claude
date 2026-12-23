@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-23 · ED Official: pasek nawigacji znów chowa się przy scrollu w dół - ✅ (Preview do sprawdzenia)
+- Piotr (rozmowa głosowa): górny pasek ma się chować w górę przy scrollu w dół i wracać przy scrollu w górę. Cofa decyzję z 2026-12-21.
+- W `Overrides/FooterReveal.tsx` (`withNaviReveal`) przywrócona linia `else if (y > lastY + 1) setShown(false)`. Reszta bez zmian (na stopce pasek widoczny, wariant Navi footer).
+
 ### 2026-12-23 · Favicona, runda 2: numery 4, 5 i 6 - 🟡 propozycja (Piotr wybiera)
 - Piotr z 10 propozycji wybrał do dopracowania numery 4, 5 i 6. Każdy ma teraz trzy wersje (a, b, c): mniej promieni, grubsze linie.
 - Plansza: https://claude.ai/artifact/V2gGBTBJqi9c7MEEwUdjoB. SVG: `content/favicona/runda-2/`, PNG 64 px: folder projektu `ewa-dabrowska/favicona/runda-2/`.
