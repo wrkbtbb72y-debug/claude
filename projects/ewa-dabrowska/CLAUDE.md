@@ -17,7 +17,7 @@ są względem tego folderu** (np. `docs/brief.md` = `projects/ewa-dabrowska/docs
   - Jeśli Piotr nie powie, w którym projekcie pracujemy - zapytaj.
   - **Przenoszenie z robocze do Official (zasada Piotra, 2026-12-12):** każdy przeniesiony preset tekstu („font”) trafia tymczasowo do folderu
     **fonty robocze** w Assets → Text Styles (`cMbWcaX_C`), a przeniesione komponenty do folderu w Assets → Components (np. „Projects”).
-- **Figma „E.D. Web”** (makiety, logo, grafiki): https://www.figma.com/design/vsT7YlvsonKK7PozxBOnsw/E.D.-Web (file key `vsT7YlvsonKK7PozxBOnsw`).
+- **Figma „E.D. Web”** (makiety, logo, grafiki): https://www.figma.com/design/vsT7YlvsonKK7PozxBOnsw/E.D.-Web (file key `vsT7YlvsonKK7PozxBOnsw`). Strona „projekty” (`961:3`): statyczna makieta Sun Creature 1200 (stan z 23.12).
   Strony m.in.: `stopka` (605:2), **`footer`** (818:2, 2026-12-16: odwzorowanie obecnej stopki + warianty mobile), **`About`** (822:2: od 2026-12-19 aktualne makiety strony About z ED Official - Desktop `950:194`, Tablet `950:494`, Phone `950:814`; stare warianty A-D w ramce „Nieaktualne” `946:2`, opis w `docs/about-inspiracje.md`), `logo`, `grafiki`, `Aktualna strona`.
 - **Termin (priorytet przy planowaniu prac):** **do 31.12.2026** strona skończona albo przynajmniej gotowa do publikacji i wysłania na zaliczenie kursu KLIKA (Piotr, 2026-12-19); po 31.12 możliwe dalsze zmiany.
 - **Produkcja:** jeszcze nieopublikowana — domena: _TODO_
