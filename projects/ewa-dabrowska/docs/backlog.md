@@ -485,3 +485,4 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   pod istniejące style tekstowe, a dla których naprawdę trzeba dodać nowe style.
   2026-12-21: ✅ Piotr wybrał wersję bez wielkich liter, 8 stylów wdrożone w ED Official (`docs/typografia.md`). Zostało: obejrzeć w podglądzie.
   2026-12-21: ✅ nazwy prac na `/work` (List i Grid) i na Home szeryfem (Serif S). Zostało: obejrzeć w podglądzie.
+- [ ] Ewa: zatwierdzić lub podmienić roboczy tekst Statement o Sun Creature (robocza 2, sekcja pod dużym zdjęciem; tekst w decisions.md 2026-12-23).
