@@ -4246,3 +4246,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ## 2026-12-24 - Robocza 3: paralaksa drugiego szerokiego zdjęcia (sekcja 4)
 - Zdjęcie `jU4ioutel` miało już efekt jak pierwsze (y -40 / -11 / 20 px, telefon -14 / 0 / 6), ale znacznik końca `am4k2cc3_` nie był włączony jako cel scrolla (brak elementId i scrollTargetEnabled), więc ruch najpewniej nie działał. Włączone (elementId „znacznik-sekcji-4”). Zasada: każdy znacznik użyty jako target efektu scroll musi mieć elementId i scrollTargetEnabled.
+
+## 2026-12-24 - Robocza 3: zdanie na środku wypływa linia po linii (Piotr wybrał efekt „Lines”)
+- Tekst `trcqDWKFi`: natywny efekt tekstu Framera, podział na linie, każda wers wjeżdża 40 px od dołu i z przezroczystości, 1 s, miękkie wyhamowanie, kolejne linie co 0,12 s, start gdy połowa tekstu jest na ekranie, jednorazowo. Wszystkie rozmiary.
+- Różnica względem wzoru: we wzorze wersy wysuwają się zza niewidocznej krawędzi (maska), bez przezroczystości. Natywnie maska per wers wymagałaby ręcznego podziału tekstu na osobne wersy dla każdego rozmiaru ekranu (psuje się przy każdej zmianie tekstu). Do decyzji Piotra.
