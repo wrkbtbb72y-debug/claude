@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Figma, wariant E: odstęp nad zakładkami i pasek postępu - ✅ (prośba Piotra)
+- Tabs section: górny padding 160 zamiast 120 (tyle samo co nad galerią). Pasek postępu pod galerią na całą szerokość kolumny (1120 zamiast 910), licznik „1 / 5” pod paskiem.
+
 ### 2026-12-24 · Figma, wariant E: opis pracy szeryfem - 🟡 propozycja (rozmiar do potwierdzenia)
 - Piotr: szeryf służy do opowiadania, więc opis w kolumnie sticky raczej w Instrument Serif. Opis `981:31`: Instrument Serif 20 / 130% zamiast Sans 16. Nazwa (Serif S 24) i metryczka (Sans 16) bez zmian.
 - 24 px (Serif S) Piotr uznał wcześniej za za duże, a 20 px sam ustawił w swojej makiecie `961:366`. We Framerze nie ma stylu 20 px, więc po akceptacji potrzebny byłby nowy (zasada w `typografia.md`: Instrument Serif od ok. 22 px w górę).
