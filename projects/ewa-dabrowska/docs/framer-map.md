@@ -1059,7 +1059,7 @@ main x6eNt3Oet
 │  ├─ wrapper: kolumna opisu fHQUCRMeU → opis pracy adZLA93va (sticky 100) · zdjęcie pionowe eWAghR3bO
 │  └─ kotwica ae0SNuxhl (100vh, koniec paralaksy zdjęcia 2)
 ├─ Tabs section xUq0l0Ony → wrapper → 4 × zakładka + linia
-├─ Gallery section Wm397mmk2 (250vh, Phone 210vh)
+├─ Gallery section Wm397mmk2 (250vh; Phone auto, zdjęcia jedno pod drugim, bez sticky i przesuwu)
 │  ├─ ekran vEUzTciNw (sticky 100vh) → wrapper kPsfn4kyS → zdjęcia Pw23bivpv · pasek postępu oCkq4rjOr
 │  └─ kotwice: start voN8_Vboh, zakres kc0g2vWhg (= wysokość sekcji - 100vh)
 ├─ Project navigation section RoGdgo7Lo (stała wysokość 335 / 295 px, Phone auto)
@@ -1067,5 +1067,5 @@ main x6eNt3Oet
 └─ kotwica contact y_gQ_TwQZ (link Contact)
 ```
 
-- Galeria: przesuw zdjęć D = 2792 / 1710 / 914 px. Zmiana D = zmienić razem: przesuw `Pw23bivpv`, `right` wrappera (D - padding boczny ze znakiem minus), prawy padding paska postępu (D).
-- Czarny odcinek `DpDqV0MEy`: `right` = D + jego przesuw (840 / 572 / 268), czyli 3632 / 2282 / 1182.
+- Galeria: przesuw zdjęć D = 2792 / 1710 px (Desktop / Tablet; na Phone bez przesuwu od 2026-12-24). Zmiana D = zmienić razem: przesuw `Pw23bivpv`, `right` wrappera (D - padding boczny ze znakiem minus), prawy padding paska postępu (D).
+- Czarny odcinek `DpDqV0MEy`: `right` = D + jego przesuw (840 / 572), czyli 3632 / 2282.
