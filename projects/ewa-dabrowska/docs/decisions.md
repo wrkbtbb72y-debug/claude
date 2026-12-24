@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · ED Official: nowa strona Sun Creature robocza 3 (wariant E z Figmy) - ✅ (Preview do sprawdzenia)
+- Piotr: „Wdróż wariant E do Framera jako osobną nową stronę”. Wzór: Figma E.D. Web, węzeł 981:2 (tylko Desktop 1200).
+- Strona `/sun-creature-robocza-3` (`c71vWsLff`, „Sun Creature (robocza 3, wariant E, bez CMS)”) to kopia robocza 2 z własną kopią szablonu „Navi-Footer (robocza 3 - navi spychany zdjęciem)” (`N_JvsmWJG`). Robocza 1 i 2 bez zmian.
+- Intro / strefa navi (`D8Kj7u6YQ`) / kotwica paralaksy (`K9R3KTZUA`): 80vh Desktop, 70vh Tablet i Phone (równe).
+- Details: nagłówek (tytuł Serif S, h2; metryczka Sans) i opis przeniesione z drugiej sekcji Statement (usunięta) do kolumny informacji (sticky, top 100). Opis nowym stylem **Serif XS** 20/20/18 (Piotr wiedział, że dojdzie jeden styl). Padding sekcji 200 / 120 / 80 u góry.
+- Tabs section `wBsb_Pnyr`: 4 instancje komponentu „Zakładka (akordeon)”: Client, Specifications (otwarta: Material Reed, Year 2026, Dimensions [to be added]), Press, Location (Łąki Golędzinowskie meadows by the Vistula, Warsaw). Brakujące dane jako „[to be added]”, nic nie wymyślone.
+- Gallery `f1mehH7uG`: natywna karuzela (snap, bez pętli), 5 zdjęć 960×640 (T 600×400, P 300×200), wychodzi do prawej krawędzi ekranu. Pasek postępu: odręczna linia + odcinki z `carousel_dots` (aktywny ciemny), licznik `aktywna / wszystkie` ze zmiennych karuzeli. Na canvasie licznik pokazuje „1 /”, a odcinków 3 - liczba stron liczy się dopiero na żywo: sprawdzić w Preview.
+- Project navigation `aOXDFuTbQ`: Previous project „To Myself” (Do siebie), All works (`/work`), Next project „Rain Dance” (Taniec deszczu) - z pól Previous / Next work w CMS, linki do stron prac. Zdjęcie na hover - nie (tylko pomysł).
+- Bez kodu. Tekst opisu nadal roboczy (z Płanetnika), współautorstwo Jana Sajdaka niepotwierdzone.
+
 ### 2026-12-24 · Figma, wariant E: odstęp nad zakładkami i pasek postępu - ✅ (prośba Piotra)
 - Tabs section: górny padding 160 zamiast 120 (tyle samo co nad galerią). Pasek postępu pod galerią na całą szerokość kolumny (1120 zamiast 910), licznik „1 / 5” pod paskiem.
 
