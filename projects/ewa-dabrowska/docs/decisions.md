@@ -5,9 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Framer, nowy styl „Serif Statement (roboczy)” - ✅ (prośba Piotra)
+- Styl `rUQ4NsN7M` z ustawień zdania pod pierwszym zdjęciem na robocza 4: Instrument Serif 28 / 32 / 24 px, interlinia 130 / 140 / 130%, wyśrodkowany, Text Black, tag p. Przypisany do `sHMbGknbc` na 3 rozmiarach, wygląd bez zmian.
+- Leży w Assets → Text Styles → folder „fonty robocze” `cMbWcaX_C`. Dopisek „(roboczy)” na życzenie Piotra; po akceptacji zmienić nazwę i przenieść do Body.
+
 ### 2026-12-24 · Framer, robocza 4: luźniejsza interlinia zdania pod pierwszym zdjęciem - do oceny (prośba Piotra)
 - Zdanie „The sculpture is a homage…” `sHMbGknbc`: Desktop (28 px) i Phone (24 px) 120% → **130%** (najpierw 135%, zmniejszone po porównaniu z innymi systemami: Carbon 1,29, GOV.UK 1,25). Tablet (32 px) miał już 140%, zostaje. Efekt linia po linii i rozmiary bez zmian.
-- Tekst nie ma presetu (ustawienia na warstwie), więc zmiana jest tylko na robocza 4; robocza 2 i 3 mają nadal 120%. Rozmiary Tablet i Phone są jak w Serif M, różni się tylko Desktop (28 zamiast 36). 🟡 Do decyzji Piotra: czy podpiąć tekst pod styl.
+- Tekst nie miał presetu (ustawienia na warstwie), więc zmiana jest tylko na robocza 4; robocza 2 i 3 mają nadal 120%. Rozmiary Tablet i Phone są jak w Serif M, różni się tylko Desktop (28 zamiast 36). Tekst ma teraz własny styl, patrz niżej.
 
 ### 2026-12-24 · Framer, zakładki odsłaniane dolną krawędzią - do oceny w Preview (prośba Piotra)
 - Piotr: treść zakładki nie ma się „pojawiać”; dolna krawędź ma zsuwać się w dół i odsłaniać to, co już tam leży.
