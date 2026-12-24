@@ -1043,3 +1043,28 @@ Efekty na Desktop: 14 × appearEffect, 14 × styleTransformEffect.
 - Tokeny kolorów: Ink `dLrIqbBXT`, Paper `y2ty1fQ3X`, Line `Lgw6mIbcg`, Muted `NidFX33fI` (+ starszy `Black`).
 - Plan Framera **bez branchy** — zmiany od razu w głównej wersji (zob. decisions.md).
 - Publikacja: status „ready”, cel: production, brak URL produkcyjnego, staging wyłączony.
+
+## ED Official: Sun Creature robocza 4 (`l1K1vu7_z`, 2026-12-24)
+
+Adres `/sun-creature-robocza-4`, szablon `N_JvsmWJG` (wspólny z robocza 3).
+
+```
+main x6eNt3Oet
+├─ Intro section AQnHdzQc2 (#intro, 408 / 400 / 340 px = strefa navi w szablonie; cel paralaksy zdjęcia 1)
+│  └─ wrapper: okruszki · maska + tytuł PL · maska + tytuł EN (H1)
+├─ Photo 1 section keC9I_Bji → wrapper 16:9 (przycina) → zdjęcie E3NTm2lhV (paralaksa)
+├─ Statement section z1TtDPScI (Desktop 100vh) → wrapper → zdanie sHMbGknbc (linia po linii)
+├─ Photo 2 section RryXurhKK → wrapper 16:9 (przycina) → zdjęcie KtEwCtgEr (paralaksa)
+├─ Details section r1aEWvhdK
+│  ├─ wrapper: kolumna opisu fHQUCRMeU → opis pracy adZLA93va (sticky 100) · zdjęcie pionowe eWAghR3bO
+│  └─ kotwica ae0SNuxhl (100vh, koniec paralaksy zdjęcia 2)
+├─ Tabs section xUq0l0Ony → wrapper → 4 × zakładka + linia
+├─ Gallery section Wm397mmk2 (250vh, Phone 210vh)
+│  ├─ ekran vEUzTciNw (sticky 100vh) → wrapper kPsfn4kyS → zdjęcia Pw23bivpv · pasek postępu oCkq4rjOr
+│  └─ kotwice: start voN8_Vboh, zakres kc0g2vWhg (= wysokość sekcji - 100vh)
+├─ Project navigation section RoGdgo7Lo → wrapper (nav, sticky) · odstęp 160 px C16vigL5O
+└─ kotwica contact y_gQ_TwQZ (link Contact)
+```
+
+- Galeria: przesuw zdjęć D = 2792 / 1710 / 914 px. Zmiana D = zmienić razem: przesuw `Pw23bivpv`, `right` wrappera (D - padding boczny ze znakiem minus), prawy padding paska postępu (D).
+- Czarny odcinek `DpDqV0MEy`: `right` = D + jego przesuw (840 / 572 / 268), czyli 3632 / 2282 / 1182.

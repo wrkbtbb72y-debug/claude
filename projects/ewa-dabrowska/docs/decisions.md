@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · ED Official: Sun Creature robocza 4 (ta sama strona, czysta struktura) - ✅ zbudowana, 🟡 ruch do sprawdzenia w Preview
+- Prośba Piotra: spojrzeć na stronę jak na płaski obrazek, zbudować ją logicznie od zera według kursu, bez zbędnych stacków i kolumn; wygląd i wszystkie efekty bez zmian. Nazwa od Piotra: robocza 4.
+- Strona `/sun-creature-robocza-4` (`l1K1vu7_z`; Desktop `GZUDM37Ln`, Tablet `JtWn81hyr`, Phone `DLiWQQWz3`). Powstała z kopii robocza 3, przebudowanej według nowego planu, żeby ustawienia efektów przeszły bez przepisywania. Robocza 3 bez zmian. Drzewo i kotwice: `framer-map.md`.
+- 70 warstw zamiast 176 (82 z nich to ścieżki ukrytej kreski ziemi, bez nich było 94); 0 ukrytych na Desktopie zamiast 87.
+- Usunięte: trzy kolumny intro z ukrytym rysunkiem, rokiem i ziemią; podwójny stack i spacer przy zdaniu; kolumna i sticky wokół pionowego zdjęcia (nie dawały ruchu, bo zdjęcie wyznacza wysokość wiersza); zapasowe zdjęcie; stary licznik i odcinki karuzeli; osobna ramka linii postępu; osobna kotwica paralaksy zdjęcia 1 (celem jest teraz sama sekcja intro).
+- Zostały celowo: kolumna opisu (Framer nie przyjmuje szerokości `fr` na warstwie sticky), 2 maski napisów intro, 3 kotwice scrolla, odstęp 160 px pod Previous / Next (droga sticky; padding by nie zadziałał).
+- Tagi: jeden H1 w treści strony (tytuł EN). Tytuł PL, zdanie, opis i tytuły Previous / Next to P; wygląd bez zmian.
+- Szablon wspólny z robocza 3 (`N_JvsmWJG`), nietknięty: w kopii Previous / Next w stopce są jeszcze dwa H1. Wysokość intro (408 / 400 / 340) dalej musi się zgadzać ze strefą navi w szablonie.
+- Sprawdzone: zrzuty całej strony na 3 rozmiarach (Desktop identyczny co do piksela, na Tablecie i Phone tylko przesunięcia rzędu 1 px), porównanie ustawień efektów. Niesprawdzone: ruch na żywo i szerokości powyżej 1200.
+
 ### 2026-12-24 · ED Official: nowa strona Sun Creature robocza 3 (wariant E z Figmy) - ✅ (Preview do sprawdzenia)
 - Piotr: „Wdróż wariant E do Framera jako osobną nową stronę”. Wzór: Figma E.D. Web, węzeł 981:2 (tylko Desktop 1200).
 - Strona `/sun-creature-robocza-3` (`c71vWsLff`, „Sun Creature (robocza 3, wariant E, bez CMS)”) to kopia robocza 2 z własną kopią szablonu „Navi-Footer (robocza 3 - navi spychany zdjęciem)” (`N_JvsmWJG`). Robocza 1 i 2 bez zmian.
