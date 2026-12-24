@@ -5,10 +5,21 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-24 · ED Official: Previous / Next w stopce tylko na stronie pojedynczego projektu - ✅ zasada
+### 2026-12-24 · ED Official: robocza 4 - jedna para Previous / Next i niższa stopka - ✅ zbudowane, 🟡 ruch do sprawdzenia w Preview
+- Piotr: Previous / Next w Preview się dublują (para ze strony jedzie w górę, spod spodu wychodzi druga ze stopki). Stopka na stronie projektu ma być niższa, ustawienia animacji poklatkowej bez zmian, obrazek ma po prostu mniej urosnąć. Prosił o pomoc w decyzji, czy Previous / Next mają być w stopce.
+- Decyzja (Claude, za zgodą kierunku od koordynatora): Previous / Next tylko raz, w treści strony, nie w stopce. Robocza 3 i jej szablon bez zmian (tam dubel został).
+- Nowy szablon tylko dla robocza 4: „Navi-Footer (robocza 4 - niższa stopka)” `gPOasLPSY` (kopia `N_JvsmWJG`; Desktop `kZmQjiWeq`, Tablet `fbLXgXRjK`, Tablet landscape `u9NLSvYa_`, Phone `NhdZ2lI5J`).
+- Framer nie umie „100vh minus X”. Obejście: stopka `X1L72KaFM` dalej 100vh, ale jej góra to pusty pasek `cuSkggBP_` (145 px Desktop, 136 px Tablety, na telefonie ukryty). Na stronie sekcja `RoGdgo7Lo` ma stałą wysokość 335 / 295 px, a tor `ZnD2LbTpL` w środku jest wyższy i wystaje pod nią dokładnie o wysokość paska. Napisy (sticky) zatrzymują się 20 px od góry, biel dojeżdża do 40 px pod nimi i koniec, szara stopka zajmuje resztę ekranu.
+- **Zależność:** wysokość paska = wysokość napisów (wrapper `FFhiuqHjS`) + 25 px. Zmiana wielkości napisów = poprawić pasek w szablonie. Wysokość sekcji = górny padding toru + 175 px.
+- Obrazek: kontrolki komponentu wideo bez zmian. Ramka `cA9gB67T6` ma na Desktopie wysokość 45vh, a wideo `hP8VFAHyr` proporcje 3:2 i max 100% szerokości, więc w niskim oknie obrazek maleje w całości (bez przycięcia) i trzyma prawą krawędź. Min. wysokość stopki 725 px (Desktop, Tablet landscape), było 820.
+- Telefon: bez zmian (zwykły układ, bez sticky).
+- Sprawdzone: zrzuty szablonu (4 rozmiary) i strony (3), model końca strony w przeglądarce dla 1440×780, 1440×900, 1920×950. W oknie niższym niż 725 px napisy na samym końcu uciekają trochę ponad ekran. Niesprawdzone: Preview Framera (brak dostępu).
+
+### 2026-12-24 · ED Official: Previous / Next przy stopce tylko na stronie pojedynczego projektu - ✅ zasada
 - Piotr (rozmowa głosowa): „chcę mieć te previous i next w stopce, tylko i wyłącznie na tej stronie wybranego projektu”.
-- Sprawdzone: Previous / Next ma tylko szablon `N_JvsmWJG` (robocza 3 i 4). Home, About, Work, `/work/:slug`, strony testowe (`eXZyJj6ik`) i robocza 2 (`ZHcRxIssE`) mają stopkę bez nich.
-- Jak pilnować: nie dodawać Previous / Next do wspólnego szablonu `eXZyJj6ik` i nie ustawiać `N_JvsmWJG` na innych stronach. Przy przenoszeniu gotowego układu na docelową stronę projektu (`/work/:slug`) dać jej osobny szablon z Previous / Next, a nie zmieniać wspólnego. Tytuły w szablonie są wpisane na stałe („To Myself”, „Rain Dance”), więc wtedy trzeba rozwiązać podmianę na dane z CMS.
+- **Zmiana tego samego dnia:** na robocza 4 Previous / Next są w treści strony, nad stopką, a nie w szablonie (wpis wyżej). Żadna stopka nie powinna ich mieć; zostają jeszcze tylko w szablonie robocza 3.
+- Sprawdzone (stan przed zmianą): Previous / Next ma tylko szablon `N_JvsmWJG` (robocza 3 i 4). Home, About, Work, `/work/:slug`, strony testowe (`eXZyJj6ik`) i robocza 2 (`ZHcRxIssE`) mają stopkę bez nich.
+- Jak pilnować: nie dodawać Previous / Next do wspólnego szablonu `eXZyJj6ik` i nie ustawiać `N_JvsmWJG` na innych stronach. Przy przenoszeniu gotowego układu na docelową stronę projektu (`/work/:slug`) użyć szablonu niższej stopki `gPOasLPSY`, a nie zmieniać wspólnego. Previous / Next są w treści strony, więc można je podpiąć pod CMS.
 
 ### 2026-12-24 · ED Official: Sun Creature robocza 4 (ta sama strona, czysta struktura) - ✅ zbudowana, 🟡 ruch do sprawdzenia w Preview
 - Prośba Piotra: spojrzeć na stronę jak na płaski obrazek, zbudować ją logicznie od zera według kursu, bez zbędnych stacków i kolumn; wygląd i wszystkie efekty bez zmian. Nazwa od Piotra: robocza 4.

@@ -489,4 +489,5 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   2026-12-21: ✅ nazwy prac na `/work` (List i Grid) i na Home szeryfem (Serif S). Zostało: obejrzeć w podglądzie.
 - [ ] Ewa: zatwierdzić lub podmienić roboczy tekst Statement o Sun Creature (robocza 2, sekcja pod dużym zdjęciem; tekst w decisions.md 2026-12-23).
 - [ ] Sun Creature robocza 4 (czysta struktura): Piotr porównuje w Preview z robocza 3 (paralaksa 2 zdjęć, galeria, sticky opisu, końcówka ze stopką) i wybiera, na której pracujemy dalej.
+- [ ] Robocza 4, koniec strony: Piotr sprawdza w Preview, czy Previous / Next jest raz, zatrzymuje się u góry i czy wysokość stopki pasuje.
 - [x] Szablon `N_JvsmWJG` (robocza 3 i 4): tytuły w kopii Previous / Next w stopce (`fnYAYFpvZ`, `SWztzuryy`) zmienione z H1 na P (2026-12-24, zgoda Piotra).
