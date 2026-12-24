@@ -7,8 +7,8 @@
 
 - **Urodzona:** 1989, Warszawa
 - **Edukacja:** dyplom z wyróżnieniem (2018), pracownia prof. A.J. Pastwy, Wydział Rzeźby ASP w Warszawie
-- **Nagrody:** Inicjatywa ENTRY (2018) · Nagroda Towarzystwa Przyjaciół ASP im. prof. Stanisława
-  Stryjeńskiego (2018) · kwalifikacja do najlepszych dyplomów „Coming out” (2018)
+- **Nagrody:** Inicjatywa ENTRY (2018) · Nagroda Towarzystwa Przyjaciół ASP im. prof. Karola
+  Stryjeńskiego (2018; w portfolio „Stanisława”, zob. `awards-press.md`) · kwalifikacja do najlepszych dyplomów „Coming out” (2018)
 - **Stypendia:** MKiDN „Kultura w Sieci” (2020) · KPO dla kultury (2025) · Młoda Polska (2025)
 - **Kraje realizacji:** Polska, Węgry, Niemcy, Armenia, Ukraina, Włochy, Francja, Słowacja
 - **Dziedziny:** instalacje, happeningi, rzeźba tradycyjna, rysunek, land art, muzyka/śpiew, animacja poklatkowa
