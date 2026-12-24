@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Favicona 6b z samym konturem (runda 5) - 🟡 Piotr wybiera
+- Piotr: białe tło, czarne rysy, a falki grzywy jako sam obrys tej samej grubości co rysy, na zewnątrz albo na środku krawędzi.
+- Sprawdzone: obrys na środku (6b-11) prawie dotyka brwi i zlewa się z nimi w 16 px, więc lepszy jest obrys na zewnątrz.
+- 6b-10 biała ramka, obrys na zewnątrz · 6b-11 to samo, obrys na środku · 6b-12 większe fale · 6b-13 bez ramki · 6b-14 bez ramki, większe fale · 6b-15 odwrócona (biały kontur na czerni).
+- SVG: `content/favicona/runda-5/`, obrazek i PNG 64 px: folder projektu `ewa-dabrowska/favicona/runda-5-6b-kontur/`. Rekomendacja Claude: 6b-13 z wersji konturowych, 6b-2 ogółem. Nic nie wgrane do Framera.
+
 ### 2026-12-24 · Favicona: kierunek 6b, dziewięć wariantów (runda 4) - 🟡 Piotr wybiera
 - Piotr wybrał kierunek 6b (twarz z falbanką grzywy) i poprosił o warianty: odwrócone kolory na czarnym tle, część w ramce z zaokrąglonymi rogami jak w 4a-5c.
 - 6b-1 dotychczasowa bez ramki · 6b-2 biała głowa na czarnej ramce · 6b-3 czarna głowa, biała ramka z czarnym obrysem · 6b-4 czarna głowa na białej ramce · 6b-5 sam kontur · 6b-6 biała grzywa, czarna twarz · 6b-7 większe fale · 6b-8 zbliżenie zza rogu · 6b-9 głowa wschodząca od dołu.
