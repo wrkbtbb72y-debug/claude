@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Nagrody za prace: nazwa sekcji Publications na razie bez zmian - ✅ (Piotr)
+- Piotr: sprawdzić, ile prac ma nagrody; jeśli dużo, kiedyś zmienić nazwę sekcji na „Awards and Publications” (woli ją od „Publications and Awards”). Na razie nie zmieniać.
+- Wynik: 1 praca z nagrodą (Do siebie) i 1 wygrana w konkursie (Herd), do tego nagroda Entry za całokształt studiów. Źródła: `content/awards-press.md`.
+- 🟡 Propozycja Claude: to za mało na zmianę nazwy. Nagrodę pokazać przy samej pracy, a zbiorczo jako krótką listę w bio na About. Framer bez zmian.
+
 ### 2026-12-24 · Favicona 6b z samym konturem (runda 5) - 🟡 Piotr wybiera
 - Piotr: białe tło, czarne rysy, a falki grzywy jako sam obrys tej samej grubości co rysy, na zewnątrz albo na środku krawędzi.
 - Sprawdzone: obrys na środku (6b-11) prawie dotyka brwi i zlewa się z nimi w 16 px, więc lepszy jest obrys na zewnątrz.

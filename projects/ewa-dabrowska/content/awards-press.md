@@ -9,9 +9,23 @@
 
 | Rok | Nazwa |
 |---|---|
-| 2018 | Nagroda Towarzystwa Przyjaciół ASP im. prof. Stanisława Stryjeńskiego |
+| 2018 | Nagroda Towarzystwa Przyjaciół ASP im. prof. Karola Stryjeńskiego (w portfolio: „Stanisława”) |
 | 2018 | Nagroda Inicjatywy Entry |
 | 2018 | Kwalifikacja do najlepszych dyplomów „Coming out” (ASP w Warszawie) |
+
+### Które prace dostały nagrody (sprawdzone w sieci 2026-12-24; do potwierdzenia u Ewy)
+
+| Praca | Co | Rok | Źródło |
+|---|---|---|---|
+| Do siebie | Nagroda im. prof. Karola Stryjeńskiego za najlepszy dyplom artystyczny, rok akad. 2017/2018 (Towarzystwo Przyjaciół ASP w Warszawie) | 2018 | https://asp.waw.pl/towarzystwo-przyjaciol-asp-w-warszawie/tp-asp-nagroda-im-prof-karola-stryjenskiego/ |
+| Herd (Stado) | Laureatka międzynarodowego konkursu La Forêt Monumentale #2: jedna z 9 prac wybranych z 329 zgłoszeń. To wybór do realizacji, nie nagroda za gotową pracę | wystawa 2024 | https://www.onf.fr/vivre-la-foret/evenements-rendez-vous/+/1dfb::la-deuxieme-edition-de-foret-monumentale-connait-ses-laureats.html |
+
+- **Razem: 1 praca z nagrodą + 1 praca wygrana w konkursie.** Przy pozostałych nic nie znaleziono (to nie dowód, że nagród nie ma).
+- „Do siebie” to też dyplom z wyróżnieniem i kwalifikacja do „Coming out” 2018.
+- **Inicjatywa Entry** jest dla Ewy, nie dla jednej pracy: „za całokształt twórczości w czasie studiów” (https://defabryka.pl/nowe-projekty-ewy-dabrowskiej/, https://www.centrumjp2.pl/zmiany-zachodza-w-ciszy-i-swietle/).
+  Orońsko nazywa ją stypendium (https://artysci.rzezba-oronsko.pl/2020/09/21/dabrowska-ewa/), portfolio nagrodą.
+- **Imię patrona:** strona ASP podaje Karola Stryjeńskiego; „Stanisław” z portfolio powtarzają inne strony. Na stronie używać „Karola”, po potwierdzeniu u Ewy.
+- **Uwaga na biogram w DESA Home** (https://desahome.pl/ewa-dabrowska-popiersie-2021-124285.html): miesza Ewę z inną osobą (ASP w Krakowie, Wersal, galeria Atelier Ewa-D). Nie korzystać.
 
 ## Stypendia
 
@@ -86,3 +100,9 @@ Inicjatywa Entry · La Forêt Monumentale · Fundacja Latająca Ryba · Muzeum G
 | Rok | Tytuł | Medium | Link |
 |---|---|---|---|
 | TODO — w portfolio brak; zapytać artystkę | | | |
+
+Znalezione przy okazji (2026-12-24), kandydaci do sekcji Publications, wybór Piotra / Ewy:
+- defabryka.pl: „Nowe projekty Ewy Dąbrowskiej” https://defabryka.pl/nowe-projekty-ewy-dabrowskiej/ · „Głowy Ewy” http://defabryka.pl/glowy-ewy/ · „Artefakty zaginionej cywilizacji” https://defabryka.pl/artefakty-zaginionej-cywilizacji-rzezby-jana-sajdaka-i-ewy-dabrowskiej/
+- La Forêt Monumentale, strona pracy „Herd”: https://www.laforetmonumentale.fr/en/les-oeuvres/herd
+- Centrum Myśli Jana Pawła II, „Zmiany zachodzą w ciszy i świetle” (Słoneczny Stwór, 2026): https://www.centrumjp2.pl/zmiany-zachodza-w-ciszy-i-swietle/
+  - Według tej strony: Ewę zaprosiło Centrum Myśli Jana Pawła II, partner Dzielnica Wisła, współfinansowanie m.st. Warszawa; Łąki Golędzinowskie, okolice Pawilonu „Kamień”. Przydatne do zakładki Client, do potwierdzenia u Ewy.

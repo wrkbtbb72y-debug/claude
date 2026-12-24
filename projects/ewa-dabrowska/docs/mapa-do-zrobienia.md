@@ -101,4 +101,4 @@
 
 ## Czeka na Ewę
 E-mail, linki Instagram / Facebook, akceptacja opisów prac i bio, rok Kłosa, dane Słonecznego Stwora i Wszechkarmicielki,
-autorzy zdjęć, lista publikacji, animacja poklatkowa, logotypy, (st.) akceptacja podpisu-logo i angielskich tytułów.
+autorzy zdjęć, lista publikacji, potwierdzenie nagród (czy są inne niż Do siebie i Herd; Entry: nagroda czy stypendium; patron: Karol czy Stanisław Stryjeński), animacja poklatkowa, logotypy, (st.) akceptacja podpisu-logo i angielskich tytułów.
