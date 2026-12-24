@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Favicona tylko czarno-biała (runda 3) - ✅ zasada, 🟡 wybór wersji czeka
+- Piotr: nie chce kolorów w wariantach favicony, ma być monochromatyczna, czarno-biała. Złote wersje z rund 1 i 2 odpadają.
+- Wersje 4a-6c przerobione na czystą czerń i biel, numery te same. 4b i 5b to odwrócone 4a i 5a, 4c ma twarz bez obrysu (wyznaczają ją promienie). 6a, 6b, 6c mają osobny plik na ciemny motyw.
+- SVG: `content/favicona/runda-3/`, PNG 64 px i obrazek: folder projektu `ewa-dabrowska/favicona/runda-3-czarno-biala/`. Rekomendacja Claude: 6b. Nic nie wgrane do Framera.
+
 ### 2026-12-24 · Przyciski i linki: spójne stany i mało stylów tekstowych - zasada (Piotr)
 - Przyciski i linki mają w miarę możliwości zachowywać się tak samo na hover i na klik i mieć stany: **default, hover, focus, pressed**. Wygląd ujednolica Piotr sam; brakujących stanów na razie nie dodajemy.
 - Kurs Klika, lekcja **7.08** („AI w pracy z typografią”): osobny styl tekstowy na etykiety przycisków to dobra praktyka (w lekcji nazywa się „Action”), a stylów ma być jak najmniej; różnicę, np. kolor, ustawia się na warstwie. Lekcja **7.07**: styl linku ma stany domyślny, hover i current. O focus i pressed w notatkach z kursu nic nie ma (notatki kończą się na module 2, lekcja 1.07).
