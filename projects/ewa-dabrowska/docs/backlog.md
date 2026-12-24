@@ -113,6 +113,7 @@
 - [ ] Zmienna szablonu „Back to top link” i metadata title dla strony projektu
 - [ ] Treść: Short text Słonecznego Stwora to tekst Płanetnika; puste Description w Official
 - [ ] Ewentualnie: link do poprzedniej / następnej pracy
+- [ ] **Na później, do decyzji (Piotr, 2026-12-24):** sekcja Previous / Next project - po najechaniu pokazuje się zdjęcie danej pracy w wyskakującym okienku (pop-up). Piotr: „może bym chciał”, bez projektu na razie.
 - [ ] **Na później (Piotr, 2026-12-21):** badge kategorii na każdej stronie projektu - jakie kategorie i wygląd do ustalenia (w CMS jest pole Category).
 - [x] Nad tytułem lokalizacja (Location) zamiast materiału (2026-12-20, prośba Piotra)
 - [x] Skróty krajów i lokalizacja w faktach zostają na razie (Piotr, 2026-12-20)

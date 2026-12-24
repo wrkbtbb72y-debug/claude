@@ -42,6 +42,7 @@
 | (st.) 10 widocznych prac bez galerii, większość bez pionowego zdjęcia | 31.12: ukryć puste miejsca; zdjęcia później |
 | (st.) Autorzy zdjęć: podpisani tylko przy Stadzie i Homo Empathicus | zebrać od Ewy |
 | (st.) Filmy na stronach prac, animacja poklatkowa, znaczek kategorii, poprzednia / następna praca | później |
+| Previous / Next project: po najechaniu zdjęcie pracy w okienku (Piotr 24.12, „może”) | później, do decyzji |
 
 ## About
 | Co | Kiedy |
