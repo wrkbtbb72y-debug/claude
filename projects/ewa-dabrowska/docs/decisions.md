@@ -4221,3 +4221,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Zakładki (komponent Zakładka/akordeon): rozwijanie przez płynną zmianę wysokości treści z 0 do auto i pojawianie się (opacity), plus obraca się o 90° w minus (pionowa kreska kładzie się na poziomą). Przejście 0,5 s, ease-in-out [0.65, 0, 0.35, 1]. Natywnie, bez kodu. Do oceny przez Piotra w Preview.
 - Puste miejsce pod „Next project” na zrzutach to stopka (sticky, 100vh, odsłania się przy scrollu); w edytorze jej nie widać. To nie błąd.
 - Wszystkie zakładki, także Specifications, po załadowaniu strony są zwinięte, na każdym rozmiarze ekranu (Piotr, 2026-12-24).
+
+## 2026-12-24 - Robocza 3: galeria na sticky z poziomym scrollem (Piotr)
+- Zamiast karuzeli: sekcja galerii `f1mehH7uG` ma wysokość 300vh (telefon 250vh), w środku ekran `rY01CVd3e` na sticky (top 0, 100vh). Przy scrollu w dół pasek zdjęć `TChs3RAl7` jedzie w lewo (efekt Scroll Transform, wyzwalany kotwicami `vvO8vQgES` „galeria-start” i `uZlbnzwYZ` „galeria-koniec”). Strona rusza dalej dopiero po pokazaniu ostatniego zdjęcia. Natywnie, bez kodu.
+- Przesunięcie paska w px: Desktop -3776, Tablet -2334, Phone -1238. Przy zmianie liczby albo rozmiaru zdjęć trzeba je przeliczyć. Na ekranach szerszych niż 1200 px po ostatnim zdjęciu zostaje trochę pustego miejsca z prawej.
+- Pasek postępu: odcinek `no18t9cup` (1/5 szerokości) jedzie po linii razem ze scrollem. Linia ma stałą szerokość: 1120 / 762 / 358 px.
+- Licznik „1 / 5” ukryty (`ptAfYpVS8`): bez karuzeli Framer nie daje numeru zdjęcia. Do decyzji Piotra.
