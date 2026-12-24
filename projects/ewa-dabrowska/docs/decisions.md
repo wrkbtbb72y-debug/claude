@@ -4227,3 +4227,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Przesunięcie paska w px: Desktop -3776, Tablet -2334, Phone -1238. Przy zmianie liczby albo rozmiaru zdjęć trzeba je przeliczyć. Na ekranach szerszych niż 1200 px po ostatnim zdjęciu zostaje trochę pustego miejsca z prawej.
 - Pasek postępu: odcinek `no18t9cup` (1/5 szerokości) jedzie po linii razem ze scrollem. Linia ma stałą szerokość: 1120 / 762 / 358 px.
 - Licznik „1 / 5” ukryty (`ptAfYpVS8`): bez karuzeli Framer nie daje numeru zdjęcia. Do decyzji Piotra.
+
+## 2026-12-24 - Robocza 3: dopracowana kolumna z opisem (Details)
+- Autorzy i „miejsce · rok” w kolorze Text Grey (jak na liście prac), tytuł i opis zostają czarne. Style bez zmian.
+- Odstępy: tytuł - metryczka 6 px (było 8), nagłówek - opis 40 px (telefon 32).
+- Opis: maxWidth 420 px (było 440) i równoważenie wersów (text wrap: balance), żeby ostatni wers nie był sierotą.
