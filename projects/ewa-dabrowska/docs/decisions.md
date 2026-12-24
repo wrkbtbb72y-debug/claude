@@ -4254,3 +4254,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ## 2026-12-24 - Robocza 3: napisy w intro wysuwają się jak Hero na Home (Piotr)
 - „Słoneczny Stwór” i „Sun Creature” w ramkach-maskach (overflow clip, padding 4 px góra/dół na ogonki i akcenty; gap rodzica 0, więc odstęp bez zmian). Ustawienia skopiowane z „Land-Art & Sculpture” na Home: appear przy wczytaniu, wjazd od dołu bez przezroczystości, tween 1,4 s, krzywa [0.22, 1, 0.36, 1], opóźnienia 0,4 s i 0,52 s. Przesunięcie dopasowane do mniejszego tekstu: 40 px i 100 px (na Home 200 px). Wszystkie rozmiary.
+- Korekta (Piotr, 2026-12-24): „Sun Creature” wysuwał się za długo względem małego napisu. Teraz przesunięcie 76 px (było 100, napis z maską ma ok. 66 px, więc dalej startuje w całości schowany), czas 1,2 s (było 1,4), opóźnienie 0,48 s (było 0,52). Kończy ok. 1,68 s, mały ok. 1,8 s. Mały bez zmian.
