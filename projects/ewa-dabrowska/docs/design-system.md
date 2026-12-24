@@ -167,6 +167,38 @@ Komponent `Zakładka (akordeon)` (`JXG_7P92N`, 2026-12-24): warianty Zamknięta 
 ABC Diatype Trial zastąpiony Instrument Sans 2026-12-09 (wagi 300 → 400, bo Instrument Sans zaczyna się od 400; 500 bez zmian).
 ABC Arizona Mix Condensed usunięty 2026-12-09 (zastąpiony Instrument Serif; zostaje tylko na tablicy „Fonty - propozycje zamienników”).
 
+## Przyciski i linki - zasady (ED Official, przeczytaj przed robieniem przycisków)
+
+Przyjęte przez Piotra 2026-12-24: wszystkie zasady z lekcji Klika 7.07 i 7.08 oraz spójne stany.
+
+**Linki tekstowe (7.07)**
+- Każdy link tekstowy ma styl linku (Assets → Styles → Link). To osobna grupa, inna niż style tekstowe: styl tekstowy daje krój i rozmiar, styl linku kolor, podkreślenie i hover.
+- Trzy stany: domyślny, Hover, Current (strona, na której użytkownik właśnie jest).
+- Prosty przycisk da się zrobić samym stylem linku: Fill, Padding (w lekcji 4 px góra i dół, 10 px boki), Radius. Budować natywnie na warstwie tekstowej, bez dodatkowych frame'ów.
+- Płynny hover: Transition → Add.
+- Podkreślenie: Underline, Thickness 1 px (nie Auto), Offset odsuwa kreskę. Między stanami nie ustawiać None, tylko opacity dekoracji 0, inaczej kreska znika skokowo.
+
+**Napisy przycisków (7.08)**
+- Osobny styl tekstowy na etykiety przycisków (w kursie „Action”, u nas roboczo „Button”).
+- Jak najmniej stylów tekstowych. Prawie takie same łączyć, różnicę (np. kolor) ustawiać na warstwie.
+
+**Stany**
+- Spójne zachowanie na hover i klik; docelowo default, hover, focus, pressed. Styl linku nie ma pressed, więc element, który ma go mieć, musi być komponentem (warianty hover i pressed). Focus: do sprawdzenia, jak zrobić natywnie.
+
+**Podział - 🟡 propozycja Claude, czeka na Piotra**
+
+| Co | Elementy | Styl tekstowy |
+|---|---|---|
+| Styl linku | menu Work / About / Contact, Go Back, okruszek All Works, All works, EN / PL, Instagram, Facebook, Site credits, Grid / List, miejsce z pinezką | Sans (jest) |
+| Styl linku | mail | Serif M (jest) |
+| Komponent z etykietą | See the work, View selected works, Explore Works, Read more, Back to Top, dymek na mapie, Previous / Next | Button (nowy, 16 px, telefon 15) |
+| Tytuł w Previous / Next | nazwa pracy | Serif L (jest) |
+| Komponent bez zmiany stylu | Zakładka (Serif M), kopiowanie maila i ikony social (bez tekstu) | - |
+
+- Reguła podziału: sam tekst = styl linku; tekst ze strzałką, ikoną, ramką albo rysowaną kreską = komponent, bo styl linku zmienia tylko tekst, nie ikonę.
+- Razem 4 style tekstowe zamiast 7: Sans, Button, Serif M, Serif L. Style linków: 2 zamiast 5 (bez podkreślenia i podkreślony).
+- Do sprawdzenia przy robieniu: menu na ciemnym tle (kolor idzie ze zmiennej komponentu navi-top), Current przy EN / PL i Grid / List, oraz czy obecny hover „Sans Link Underline” używa opacity 0, a nie None.
+
 ## Komponenty
 
 | Komponent | ID | Warianty | Użycie |
