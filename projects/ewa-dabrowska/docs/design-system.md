@@ -55,6 +55,7 @@ Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekc
 | Sans Medium | `LJseoCv22` | Instrument Sans 500 | 16 / 16 / 15 | 140% | p | numery prac, aktywne Grid / List |
 | Sans Link | `DqNWHRW9F` | Instrument Sans 400 | 16 / 16 / 15 | 140% | p | linki podkreślone (kreska 80%: rgba(27,27,27,0.8); rysowane kreski opacity 0.8), miejsce na mapie i kafelku, aktywny język |
 | Sans S | `NPt4njGbH` | Instrument Sans 400 | 14 / 14 / 13 | 140% | p | etykiety nad nagłówkami, numery, licznik i materiał, „Get in touch”, Site credits, © |
+| Serif XS | `ZqAUi0g_P` | Instrument Serif 400 | 20 / 20 / 18 | 130% | p | opis pracy w kolumnie informacji na stronie projektu (wariant E, robocza 3; dodany 2026-12-24) |
 
 - Nowy tekst dostaje jeden z tych 8 stylów. Bez ręcznych rozmiarów, bez wersalików, bez nowych presetów „na jeden raz”.
 - Kolor presetów to Text Black (Serif XL biały). Na ciemnym tle jasny kolor ustawia się na warstwie, **także na Phone / Tablet** (repliki mają własne nadpisania; po zmianie koloru presetu sprawdzić cytat na Home).
@@ -156,6 +157,10 @@ Nowe elementy: używaj tokenów zamiast surowych wartości. Półprzezroczyste k
 duże zdanie po lewej na 404, 2026-12-02). Próg telefonu w tych stylach: 810 px.
 
 Link style: `Contact Email Link` (`JrZOvXHMr`).
+
+Link style `Sans Link Underline` (`HRmu0PwHt`, 2026-12-24): podkreślony, bez podkreślenia na hover; link „All works” w nawigacji projektu (robocza 3).
+
+Komponent `Zakładka (akordeon)` (`JXG_7P92N`, 2026-12-24): warianty Zamknięta / Otwarta (klik w wiersz przełącza), kontrolki Tytuł, 3 × Etykieta / Wartość (wiersz bez wartości znika), „Układ mobilny” (bez lewej połowy; włączone na Phone).
 
 **Fonty w użyciu:** Instrument Serif i Instrument Sans (Google, licencja OK), Syne, Inter.
 ABC Diatype Trial zastąpiony Instrument Sans 2026-12-09 (wagi 300 → 400, bo Instrument Sans zaczyna się od 400; 500 bez zmian).
