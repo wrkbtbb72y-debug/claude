@@ -98,7 +98,7 @@ Strona we Framerze nie była przy tym sprawdzana ani zmieniana.
 | „Bez kodu, bo projekt na zaliczenie” (16.12) | Kurs nie zabrania kodu (M3 8.06-8.10), nie ma tego też w 21 warunkach | Zasada zostaje jako wybór Piotra, ale powód był błędny. Zmiana tylko decyzją Piotra |
 | „Zdjęcie lub tytuł konkretnej pracy przy kursorze raczej wymaga kodu” (17.12, `hover-inspiracje.md` nr 9) | Da się natywnie dla stałych linków (M3 4.04, 4.08). Dla kafelków z CMS kurs tego nie pokazuje | Poprawione w pliku. Zdjęcie przy Previous / Next i kafelki z CMS: sprawdzić próbą, zanim powiemy „potrzebny kod” |
 | „O focus i pressed w kursie nic nie ma, notatki kończą się na M2” (24.12) | Pressed: M2 4.07, M3 6.03. Focus: M4 1.04, M3 7.06 | Poprawione w `decisions.md` |
-| Menu Work / About / Contact jako styl linku (propozycja 24.12) | Linki w pasku lepiej jako komponenty z hoverem (M3 6.02) | Czeka na Piotra, dopisane w `design-system.md` |
+| Menu Work / About / Contact jako styl linku (propozycja 24.12) | Linki w pasku lepiej jako komponenty z hoverem (M3 6.02) | Podział w `design-system.md` poprawiony, czeka na Piotra |
 | Max width 1680 na sekcji (18.12) | Max width na wrapperze (M2 3.03, 3.04) | Zastąpione zasadą z 19.12; Home, Work i About jeszcze po staremu (Home: minimum zmian) |
 | Rysowanie grafik intro tylko komponentem kodowym (19.12) | Samo rysowanie linii natywnie (M2 7.14, 7.15); wodzenie wzrokiem za kursorem w kursie nie jest pokazane | Najpierw próbować natywnie |
 | Tag `footer` na ramce w szablonie (audyt 19.12) | Stopka jako komponent, tag w środku (M2 6.09, M4 1.02) | Zrobić przy zamianie stopki na komponent |
