@@ -1067,6 +1067,6 @@ main x6eNt3Oet
 └─ kotwica contact y_gQ_TwQZ (link Contact)
 ```
 
-- Szerokie zdjęcia na Phone (od 2026-12-24): wrappery `IxbJJnMId` / `VwVocFS5J` 0,8 (4:5), zdjęcie 1 `E3NTm2lhV` 0,72, ostrość X 33%, zdjęcie 2 `KtEwCtgEr` 0,48, bottom -24 px, ostrość X 53%; Desktop i Tablet 16:9.
+- Szerokie zdjęcia na Phone (od 2026-12-24): wrappery `IxbJJnMId` / `VwVocFS5J` 0,8 (4:5), zdjęcie 1 `E3NTm2lhV` 0,72, ostrość X 33%, zdjęcie 2 `KtEwCtgEr` 0,72, ostrość X 55%; Desktop i Tablet 16:9.
 - Galeria: przesuw zdjęć D = 2792 / 1710 px (Desktop / Tablet; na Phone bez przesuwu od 2026-12-24). Zmiana D = zmienić razem: przesuw `Pw23bivpv`, `right` wrappera (D - padding boczny ze znakiem minus), prawy padding paska postępu (D).
 - Czarny odcinek `DpDqV0MEy`: `right` = D + jego przesuw (840 / 572), czyli 3632 / 2282.
