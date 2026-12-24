@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Figma, wariant E: opis pracy szeryfem - 🟡 propozycja (rozmiar do potwierdzenia)
+- Piotr: szeryf służy do opowiadania, więc opis w kolumnie sticky raczej w Instrument Serif. Opis `981:31`: Instrument Serif 20 / 130% zamiast Sans 16. Nazwa (Serif S 24) i metryczka (Sans 16) bez zmian.
+- 24 px (Serif S) Piotr uznał wcześniej za za duże, a 20 px sam ustawił w swojej makiecie `961:366`. We Framerze nie ma stylu 20 px, więc po akceptacji potrzebny byłby nowy (zasada w `typografia.md`: Instrument Serif od ok. 22 px w górę).
+
 ### 2026-12-24 · Figma: wariant E strony projektu - 🟡 propozycja (czeka na ocenę Piotra)
 - Prośba Piotra: przy opisie dyskretniejsza nazwa „Sun Creature” (kolejne powtórzenie), odrobinę większa niż tekst; w tej sekcji bez rysunku stwora, bo kolumna z tekstem będzie sticky; pod galerią pasek postępu z B.
 - Ramka **E - Dyskretna nazwa** `981:2`, kopia D (D bez zmian): nazwa Serif S 24 zamiast Serif L 48, rysunek usunięty (nowe miejsce czeka na wybór z 5 pomysłów; pomysły 2 i 3 odpadają, bo są w tej sekcji), pasek postępu z B.
