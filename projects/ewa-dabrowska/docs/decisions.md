@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Framer, robocza 4: przegląd Tablet i Phone - ✅ poprawki, 🟡 propozycja galerii czeka na Piotra
+- Zdanie pod pierwszym zdjęciem stało bliżej górnego zdjęcia (Tablet 96 / 193 px, Phone 56 / 85). Teraz równo: Tablet 145 / 144, Phone 71 / 70 (padding `z1TtDPScI` 105 / 144 i 47 / 70). Wysokość sekcji ta sama, więc paralaksa i galeria się nie przesunęły.
+- Phone: napis „Next project” był wcięty względem tytułu; blok `Ai4GYPw6G` ma teraz wyrównanie do lewej jak Previous.
+- Desktop bez zmian (porównany przed i po). Reszta układu na obu rozmiarach w porządku, animacji w Preview nie sprawdzono.
+- Propozycja, niezrobiona: na Phone zdjęcia galerii mają ok. 309 × 206 px na środku pełnego ekranu, więc nad i pod nimi jest ok. 300 px bieli. Można je powiększyć (np. pionowy kadr); trzeba wtedy przeliczyć przesuw galerii.
+
 ### 2026-12-24 · Framer, nowy styl „Serif Statement (roboczy)” - ✅ (prośba Piotra)
 - Styl `rUQ4NsN7M` z ustawień zdania pod pierwszym zdjęciem na robocza 4: Instrument Serif 28 / 32 / 24 px, interlinia 130 / 140 / 130%, wyśrodkowany, Text Black, tag p. Przypisany do `sHMbGknbc` na 3 rozmiarach, wygląd bez zmian.
 - Leży w Assets → Text Styles → folder „fonty robocze” `cMbWcaX_C`. Dopisek „(roboczy)” na życzenie Piotra; po akceptacji zmienić nazwę i przenieść do Body.
