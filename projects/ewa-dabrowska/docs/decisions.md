@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · ED Official: Previous / Next w stopce tylko na stronie pojedynczego projektu - ✅ zasada
+- Piotr (rozmowa głosowa): „chcę mieć te previous i next w stopce, tylko i wyłącznie na tej stronie wybranego projektu”.
+- Sprawdzone: Previous / Next ma tylko szablon `N_JvsmWJG` (robocza 3 i 4). Home, About, Work, `/work/:slug`, strony testowe (`eXZyJj6ik`) i robocza 2 (`ZHcRxIssE`) mają stopkę bez nich.
+- Jak pilnować: nie dodawać Previous / Next do wspólnego szablonu `eXZyJj6ik` i nie ustawiać `N_JvsmWJG` na innych stronach. Przy przenoszeniu gotowego układu na docelową stronę projektu (`/work/:slug`) dać jej osobny szablon z Previous / Next, a nie zmieniać wspólnego. Tytuły w szablonie są wpisane na stałe („To Myself”, „Rain Dance”), więc wtedy trzeba rozwiązać podmianę na dane z CMS.
+
 ### 2026-12-24 · ED Official: Sun Creature robocza 4 (ta sama strona, czysta struktura) - ✅ zbudowana, 🟡 ruch do sprawdzenia w Preview
 - Prośba Piotra: spojrzeć na stronę jak na płaski obrazek, zbudować ją logicznie od zera według kursu, bez zbędnych stacków i kolumn; wygląd i wszystkie efekty bez zmian. Nazwa od Piotra: robocza 4.
 - Strona `/sun-creature-robocza-4` (`l1K1vu7_z`; Desktop `GZUDM37Ln`, Tablet `JtWn81hyr`, Phone `DLiWQQWz3`). Powstała z kopii robocza 3, przebudowanej według nowego planu, żeby ustawienia efektów przeszły bez przepisywania. Robocza 3 bez zmian. Drzewo i kotwice: `framer-map.md`.
