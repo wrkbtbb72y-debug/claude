@@ -1,10 +1,10 @@
 # Mapa: co zostało do zrobienia (ED Official)
 
 > **Wersja graficzna (2026-12-23): https://claude.ai/artifact/GpWN34QkuKtWvtEXSjPLKx** - naczynia połączone, etapy, najbliższe kroki, 21 warunków kursu.
-> Po zmianie punktu popraw listę niżej oraz dane w `tools/mapa/build.py` (`AREAS`, `STAGES`, `TERAZ`, `KURS`, `STAN`), uruchom `python3 build.py plik.html`
+> Po zmianie punktu popraw listę niżej oraz dane w `tools/mapa/build.py` (`AREAS`, `STAGES`, `TERAZ`, `KURS`, `STAN`), uruchom `python3 build.py plik.html` (obrazek na telefon: `node obrazek.js plik.html obraz.png`)
 > i zaktualizuj ten sam artefakt (slug `801b21ea-881b-456f-93b8-680f47db03a7`).
 >
-> Stan 2026-12-23. Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
+> Stan 2026-12-24 (strona pracy i favicon odświeżone). Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
 > Rzeczy zrobione pominięte. Szczegóły punktów są w `backlog.md`. To materiał do wykresu / tabeli, o którą prosił Piotr.
 > Podział na „31.12” i „później” to propozycja Claude tam, gdzie Piotr nie podał terminu.
 > **[K nr]** = warunek zaliczenia KLIKA (`zaliczenie-klika.md`). **(st.)** = temat ze starszej listy, przypomniany 22.12.
@@ -33,15 +33,16 @@
 ## Strona pojedynczej pracy
 | Co | Kiedy |
 |---|---|
-| Wybór układu strony: dwie próby Słonecznego Stwora z 23.12 (`/sun-creature-robocza`: zdjęcie w tle, `/sun-creature-robocza-2`: niskie intro 40vh i zdjęcie pod nim) | 31.12, decyzja |
-| Galeria z wariantami wierszy, wyśrodkowany tekst między zdjęciami | 31.12 |
-| Tabelka w 3 kolumnach na końcu | 31.12 |
+| Zatwierdzić **robocza 4** w Preview (`/sun-creature-robocza-4`: nowy układ na 3 rozmiarach, galeria pozioma, zakładki, Previous / Next nad niższą stopką) | 31.12, decyzja |
+| Galeria robocza 4 na telefonie: czy powiększyć zdjęcia do pionowego kadru | 31.12, decyzja |
+| Przenieść zatwierdzony układ na `/work/:slug` (szablon `gPOasLPSY`) | 31.12 |
+| Zakładki Słonecznego Stwora: klient, wymiary, artykuły | 31.12, od Ewy |
 | Sekcja o lokalizacji na 4 stronach (Herd, Słoneczny Stwór, Pełzacze, Kłos) | 31.12 |
 | Opisy prac: w Official puste (teksty są w ED robocze, czekają na akceptację Ewy) **[K 3]** | 31.12 |
 | Krótkie teksty: brak w 4 pracach, Słoneczny Stwór ma tekst Płanetnika **[K 3]** | 31.12 |
 | (st.) 10 widocznych prac bez galerii, większość bez pionowego zdjęcia | 31.12: ukryć puste miejsca; zdjęcia później |
 | (st.) Autorzy zdjęć: podpisani tylko przy Stadzie i Homo Empathicus | zebrać od Ewy |
-| (st.) Filmy na stronach prac, animacja poklatkowa, znaczek kategorii, poprzednia / następna praca | później |
+| (st.) Filmy na stronach prac, animacja poklatkowa, znaczek kategorii, zdjęcie na hover przy Previous / Next, płynne przejście do kolejnej pracy | później |
 | Previous / Next project: po najechaniu zdjęcie pracy w okienku (Piotr 24.12, „może”) | później, do decyzji |
 | Na końcu strony projektu przy scrollu powoli, samo otwiera się kolejny projekt (Piotr 24.12, do przemyślenia jak) | później |
 
@@ -74,7 +75,7 @@
 ## Tematy ogólne
 | Co | Kiedy |
 |---|---|
-| **Przed publikacją:** usunąć strony testowe. `/sun-creature-robocza` i `/sun-creature-robocza-2` NIE są szkicami (draft), więc weszłyby do publikacji | 31.12 |
+| **Przed publikacją:** usunąć strony testowe. Strony `/sun-creature-robocza` do `-4` (1 i 2 sprawdzone, 3 i 4 do sprawdzenia) NIE są szkicami (draft), więc weszłyby do publikacji | 31.12 |
 | Favicon (runda 2 z 23.12, wersje 4a-6c, czeka na wybór) i obraz do udostępniania **[K 17]** | 31.12 |
 | Tytuły i opisy podstron **[K 16]** | 31.12 |
 | Struktura i nazwy warstw: znaczniki, wrappery, kolory ze stylów, stopka jako komponent **[K 5, 6, 10, 11, 18, 19]** | 31.12, na koniec |

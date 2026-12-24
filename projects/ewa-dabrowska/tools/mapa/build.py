@@ -4,7 +4,7 @@ Poziom w naczyniu = gotowe / (gotowe + do 31 grudnia), liczone punktami."""
 import re, sys, html
 from pathlib import Path
 IK = Path(__file__).resolve().parents[2] / 'content' / 'ikony'
-STAN = '23 grudnia 2026'
+STAN = '24 grudnia 2026'
 F = 'https://framer.com/projects/ED-Official--1pgu05VffCG4txkvvbcD?node='
 P, C, E = 'p', 'c', 'e'
 WHO = {P: 'Ty', C: 'Claude', E: 'Ewa'}
@@ -25,12 +25,14 @@ AREAS = [
    ('Rok pracy Kłos', E)],
   ['Hover kafelków w widoku Grid', 'Dymek obok kursora', 'Animacje poklatkowe zamiast zdjęć']),
  ('Strona pracy', 'sloneczny-stwor',
-  ['Wspólna strona działa dla 22 prac', 'Intro z tytułem i rysunkiem pracy', 'Zdjęcia mają opisy alt'],
-  [('Wybrać układ na dwóch próbach Słonecznego Stwora', P), ('Galeria z różnymi układami wierszy i tekstem na środku', C),
-   ('Tabelka w 3 kolumnach na końcu', C), ('Sekcja o miejscu w 4 pracach: Herd, Słoneczny Stwór, Pełzacze, Kłos', C),
+  ['Wspólna strona działa dla 22 prac', 'Zdjęcia mają opisy alt', 'Nowy układ na wzorze „robocza 4”: komputer, tablet, telefon',
+   'Zdanie na środku, które pojawia się linia po linii', 'Galeria przewijana w bok', 'Rozwijane zakładki z danymi pracy i animacją plusa',
+   'Previous i Next nad niższą stopką'],
+  [('Obejrzeć robocza 4 w Preview i zatwierdzić układ', P), ('Zdecydować, czy powiększyć zdjęcia galerii na telefonie', P),
+   ('Przenieść zatwierdzony układ na wszystkie prace', C), ('Sekcja o miejscu w 4 pracach: Herd, Słoneczny Stwór, Pełzacze, Kłos', C),
    ('Krótkie teksty: brakuje w 4 pracach, w Słonecznym Stworze do poprawy', C), ('Ukryć puste miejsca w 10 pracach bez galerii', C),
-   ('Zaakceptować opisy prac', E)],
-  ['Autorzy zdjęć', 'Filmy i animacja poklatkowa', 'Znaczek kategorii', 'Poprzednia i następna praca']),
+   ('Zaakceptować opisy prac', E), ('Klient, wymiary i artykuły do zakładek', E)],
+  ['Autorzy zdjęć', 'Filmy i animacja poklatkowa', 'Znaczek kategorii', 'Zdjęcie po najechaniu na Previous i Next', 'Płynne przejście do kolejnej pracy']),
  ('About', 'karmiaca',
   ['Intro z rysunkami', 'Tekst, którego słowa ciemnieją po kolei', 'Tekst wyrównany do dołu zdjęcia Ewy'],
   [('Zamknąć próby: trawa, ikonki, drzewa, odręczne logo', P), ('Ciekawsze wiersze Media, Themes, Materials i zakończenie strony', C),
@@ -41,13 +43,13 @@ AREAS = [
   [('„Site credits” i Privacy Policy: czy zostają', P), ('Prawdziwy e-mail', E), ('Linki do Instagrama i Facebooka', E)],
   []),
  ('Nawigacja', 'animal',
-  ['Trzy pozycje: Work, About, Contact', 'Pasek widoczny przez cały scroll', 'Pasek dopasowany do jasnych i ciemnych sekcji', 'Logo'],
+  ['Trzy pozycje: Work, About, Contact', 'Pasek chowa się przy scrollu w dół i wraca w górę', 'Pasek dopasowany do jasnych i ciemnych sekcji', 'Logo'],
   [('Hover na linkach w menu', C)],
   ['Układ linków: po prawej, panel czy „talerzyk” na dole', 'Ekran menu na telefonie']),
  ('Cała strona', 'rekonstrukcja-drzewa',
   ['8 stylów tekstu', 'Animacje wymagane w kursie', 'Opisy zdjęć i linków'],
   [('Przyciski w ramce: Go Back i View selected works', P), ('Domena i zgoda na publikację', P),
-   ('Favicon i obrazek do udostępniania', C), ('Tytuły i opisy podstron', C), ('Struktura i nazwy warstw według kursu', C),
+   ('Wybrać favicon: numer 4, 5 lub 6', P), ('Obrazek do udostępniania', C), ('Tytuły i opisy podstron', C), ('Struktura i nazwy warstw według kursu', C),
    ('Usunąć strony testowe i robocze', C), ('Test od 1920 do 390 px', C)],
   ['Język polski (na sam koniec)', 'Strona 404', 'Własny kursor i przejścia między stronami', 'Analityka i dane dla wyszukiwarek']),
 ]
@@ -57,11 +59,11 @@ STAGES = [('Budowa stron', 'Home, Work, strona pracy i About stoją', 'done'),
  ('Porządki pod kurs', 'Favicon, tytuły, warstwy, hover', ''),
  ('Test i wysłanie', 'Preview, domena, publikacja, zaliczenie', '')]
 TERAZ = [
+ ('Zatwierdź wygląd strony pracy', 'Obejrzyj robocza 4 w Preview: paralaksę, galerię, zakładki i koniec strony. Potem ten układ trafi na wszystkie prace.',
+  [('Otwórz robocza 4', F+'l1K1vu7_z')]),
  ('Wybierz rysunki na Home', 'Polecam D: cztery kolumny, każdy rysunek przy swoim tytule. Ten wybór zamyka też wiersze Practice.',
   [('A', F+'SwS7N2FTV'), ('B', F+'tfPoltmG2'), ('C', F+'NMd2fVzcP'), ('D', F+'Z7aw4yPZB')]),
- ('Wybierz układ strony pracy', 'Próba 1: zdjęcie w tle na cały ekran. Próba 2: niskie intro, a zdjęcie pod nim. Tu zostało najwięcej pracy.',
-  [('Próba 1', F+'LW0SfS6lT'), ('Próba 2', F+'jhCGEAfr1')]),
- ('Napisz do Ewy o brakujące rzeczy', 'Potrzebne: prawdziwy e-mail, linki do Instagrama i Facebooka, zgoda na opisy prac i bio, autor jej zdjęcia, rok Kłosa. Na odpowiedź trzeba czekać, więc lepiej wysłać to od razu.', []),
+ ('Napisz do Ewy o brakujące rzeczy', 'Potrzebne: prawdziwy e-mail, linki do Instagrama i Facebooka, zgoda na opisy prac i bio, autor jej zdjęcia, rok Kłosa, a do Słonecznego Stwora klient, wymiary i artykuły. Na odpowiedź trzeba czekać, więc lepiej wysłać to od razu.', []),
 ]
 # 21 warunków: 2 = spełniony, 1 = częściowo, 0 = brak
 KURS = {3: 'Teksty: brakuje opisów prac', 5: 'Header, main, section i footer na każdej stronie', 6: 'Wrappery z maksymalną szerokością',
