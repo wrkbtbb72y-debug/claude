@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Przyciski i linki: zasady z lekcji 7.07 i 7.08 obowiązują - ✅ przyjęte (Piotr), podział elementów 🟡 propozycja
+- Piotr: zapamiętać wszystkie zasady z tych lekcji na czas robienia przycisków. Pełna lista i podział: `design-system.md`, sekcja „Przyciski i linki - zasady”.
+- Propozycja: sam tekst dostaje styl linku, a tekst z ikoną, ramką lub kreską jest komponentem ze stylem „Button”. Razem 4 style tekstowe (Sans, Button, Serif M, Serif L); zastępuje propozycję 3 stylów z wpisu niżej. Na stronach nic nie zmienione.
+
 ### 2026-12-24 · Favicona tylko czarno-biała (runda 3) - ✅ zasada, 🟡 wybór wersji czeka
 - Piotr: nie chce kolorów w wariantach favicony, ma być monochromatyczna, czarno-biała. Złote wersje z rund 1 i 2 odpadają.
 - Wersje 4a-6c przerobione na czystą czerń i biel, numery te same. 4b i 5b to odwrócone 4a i 5a, 4c ma twarz bez obrysu (wyznaczają ją promienie). 6a, 6b, 6c mają osobny plik na ciemny motyw.

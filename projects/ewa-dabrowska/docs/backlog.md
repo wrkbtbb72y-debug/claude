@@ -68,7 +68,7 @@
 - Propozycja Claude: w ramce tylko „Go Back” `S4FEtybGJ` (ze strzałką, strona pracy) i „View selected works” `TKyIamanV` (Home). Reszta zostaje tekstem.
 - „Read more” na Home (`dFlKp6nsT`) nie ma linku - podpiąć do `/about`.
 - Strzałka przy „View selected works” (Home, sekcja 2): Piotr 2026-12-24 „na razie nie zmieniajmy”. Pomysł na później: najpierw napis, potem strzałka bez przesuwania (decisions.md).
-- Przyciski i linki (osobny temat): Piotr ujednolica wygląd; styl tekstowy „Button”, 7 stylów do 3 (propozycja), stany default / hover / focus / pressed, komponenty z elementów z czerwonym dopiskiem na stronie Design „Buttony”. Zob. decisions.md 2026-12-24, lekcja Klika 7.08.
+- Przyciski i linki (osobny temat): Piotr ujednolica wygląd; styl tekstowy „Button”, 7 stylów do 4 (propozycja; zasady i podział: design-system.md „Przyciski i linki - zasady”), stany default / hover / focus / pressed, komponenty z elementów z czerwonym dopiskiem na stronie Design „Buttony”. Zob. decisions.md 2026-12-24, lekcja Klika 7.08.
 - Do decyzji: usunąć nieużywany, podlinkowany Tile button (pill) z Assets → Workspace.
 
 **3ad. Tematy ogólne, cała strona (Piotr, 2026-12-22, rozmowa głosowa) - nic nie wdrożone**
