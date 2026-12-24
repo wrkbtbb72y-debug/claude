@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Framer, ED Official: folder „Buttony” w Assets i strona Design „Buttony” - ✅ zrobione (prośba Piotra)
+- Assets → Components → **Buttony** `RZE414gIS`: Tile button (pill) `LYr1HoRY6` (z folderu Work), Intro Subtext `vTPnZsDE8` (z folderu Home), Copy email button `pbBiJejav` (był luzem). Nowe komponenty przycisków dodawać tam. hamburger i navi-top zostają w Navigation.
+- Strona Design **Buttony** `MKTuKN2Vf` (ramka `nIye_EWX4`, 1200 px, niewidoczna na opublikowanej stronie): wszystkie przyciski i linki. Komponenty to żywe instancje; stany hover to odłączone kopie z ustawionymi kolorami, bo instancja nie pokazuje wariantu hover; linki spoza komponentów (sekcja „Linki i przyciski, które nie są komponentami”) to kopie. Po zmianie na stronie kopie i stany hover trzeba poprawić ręcznie.
+- Bez linku na 24.12: mail, Instagram, Facebook, EN / PL i Site credits w stopce, „Read more” i ikony social na Home.
+- W folderze Assets → Workspace leży podlinkowany z ED robocze Tile button (pill) `E7fEczoqfDCC5Tpc6Di6`, bez żadnego użycia. Nie usunięty, do decyzji Piotra.
+
+### 2026-12-24 · Framer, Home sekcja 2: strzałka przy „View selected works” zostaje bez zmian (decyzja Piotra)
+- Piotr zauważył, że strzałka przesuwa się przy pojawianiu. W ustawieniach: wariant 2 (ze strzałką) włącza się od znacznika `Ll1pKa3l5`, zaraz po starcie, a cała instancja `FmsctfxQ7` jedzie z y 16 px do 0 i z krycia 0 do 1 w trakcie scrolla przez `fCvZbz_QZ` (20vh). Ustalone z ustawień, nieobejrzane w Preview.
+- Propozycja (najpierw napis, potem strzałka w miejscu) odłożona: „na razie nie zmieniajmy nic w tej strzałce”.
+
 ### 2026-12-24 · Framer, robocza 4: przybliżenie drugiego zdjęcia na telefonie cofnięte - temat na później (decyzja Piotra)
 - Piotr: „Nie przybliżaj na razie. Później wrócimy.” Phone `KtEwCtgEr` wróciło do 0,72, wyśrodkowane w pionie, ostrość X 55%; kadr 4:5 zostaje. Wpis niżej o przybliżeniu 1,5× nieaktualny. Temat jest w backlog.md.
 

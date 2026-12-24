@@ -67,6 +67,8 @@
 - Kurs Klika: moduł 2, rozdział 4 „Components cz. 1”: 4.06 Variants, 4.07 Interakcje między wariantami (hover / pressed, jasny przycisk na hover ciemnieje), 4.09 Interaktywny komponent cz. 2 (warstwa tła w każdym wariancie). Element Copy do maila: moduł 2, lekcja 1.07. Kontrola przed publikacją: moduł 4, lekcja 1.03 „Zadbanie o przyciski”. Nasz przycisk jest zbudowany tak samo; różnica: ciemne tło pojawia się płynnie w miejscu, zamiast wjeżdżać od dołu, a dochodzi czwarty wariant Copied.
 - Propozycja Claude: w ramce tylko „Go Back” `S4FEtybGJ` (ze strzałką, strona pracy) i „View selected works” `TKyIamanV` (Home). Reszta zostaje tekstem.
 - „Read more” na Home (`dFlKp6nsT`) nie ma linku - podpiąć do `/about`.
+- Strzałka przy „View selected works” (Home, sekcja 2): Piotr 2026-12-24 „na razie nie zmieniajmy”. Pomysł na później: najpierw napis, potem strzałka bez przesuwania (decisions.md).
+- Do decyzji: usunąć nieużywany, podlinkowany Tile button (pill) z Assets → Workspace.
 
 **3ad. Tematy ogólne, cała strona (Piotr, 2026-12-22, rozmowa głosowa) - nic nie wdrożone**
 - **Jednolita animacja tekstów przy scrollu:** teksty na wszystkich stronach mają się zachowywać podobnie. Najpierw spisać, jakie efekty mają teraz, potem wybrać jedno rozwiązanie.
