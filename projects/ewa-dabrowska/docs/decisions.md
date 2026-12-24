@@ -4214,3 +4214,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - 2026-12-23: robocza 2 - sekcja 4: zdjęcie podmienione na to z warstwy sqJI5MhHm (stwór w trawie pod niebem z chmurami, 2000×1333, proporcje 1,5 jak poprzednie), alt-text skopiowany ze źródła. Ramka 16:9, kadr i paralaksa bez zmian; sekcja 2 bez zmian.
 - 2026-12-23: robocza 2 - „Wartości” (NZ2GocEj2) jednak w środkowej kolumnie „2 - Tytuł (fit)” (cidniBqf3): absolute, bottom 0, centerAnchorX 50% (dół kolumny, wyśrodkowane). Absolute, więc wyśrodkowanie tytułu bez zmian; stwór na miejscu, nic nie nachodzi na żadnym breakpoincie.
 - 2026-12-23: robocza 2 - „Wartości” (NZ2GocEj2) na razie ukryte na wszystkich breakpointach (Piotr). Warstwa zostaje w kolumnie tytułu, gotowa do włączenia.
+
+## 2026-12-24 - Robocza 3: niższe intro bez stwora, animacja zakładek
+- Intro na robocza 3 bez grafiki Słonecznego Stwora (w wariancie E w Figmie go nie ma; grafika tylko ukryta, nie usunięta).
+- Wysokość intro wg Figmy (zdjęcie sekcji 2 zaczyna się na 408 px): Desktop 408 px, Tablet 400 px, Phone 340 px. Strefa navi w szablonie i kotwica parallaxu zmienione razem z intro (te same wartości).
+- Zakładki (komponent Zakładka/akordeon): rozwijanie przez płynną zmianę wysokości treści z 0 do auto i pojawianie się (opacity), plus obraca się o 90° w minus (pionowa kreska kładzie się na poziomą). Przejście 0,5 s, ease-in-out [0.65, 0, 0.35, 1]. Natywnie, bez kodu. Do oceny przez Piotra w Preview.
+- Puste miejsce pod „Next project” na zrzutach to stopka (sticky, 100vh, odsłania się przy scrollu); w edytorze jej nie widać. To nie błąd.
