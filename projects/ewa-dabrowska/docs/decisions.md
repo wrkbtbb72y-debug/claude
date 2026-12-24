@@ -4236,3 +4236,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Kropka w „Warsaw, Poland · 2026” (Piotr, 2026-12-24): po obu stronach spacja półfiretowa niełamliwa (U+2002), z prawej dodatkowo spacja włosowa (U+200A), żeby odstęp był optycznie równy. Zwykłe spacje przeglądarka zlewała w jedną.
 - Zakładki pojawiają się przy scrollu jedna po drugiej (Piotr, 2026-12-24): efekt Appear (in view, próg 0,3, jednorazowo) na 4 instancjach i dolnej linii: z przezroczystości i 24 px niżej, 0,9 s, ease-out, opóźnienia 0 / 0,12 / 0,24 / 0,36 / 0,48 s. Wszystkie rozmiary ekranu.
 - Poprawka galerii (Piotr zgłosił 2026-12-24, że ruch szedł dopiero po odklejeniu): efekt Scroll Transform „onScrollTarget” liczy ruch w trakcie przewijania przez kotwicę (od jej górnej do dolnej krawędzi przy górze okna), a nie w punkcie. Kotwica końca `uZlbnzwYZ` ma teraz top 0 i wysokość = wysokość sekcji - 100vh (200vh / 200vh / 150vh), czyli dokładnie zakres, w którym ekran galerii jest przyklejony. Przy zmianie wysokości sekcji trzeba zmienić też tę kotwicę.
+
+## 2026-12-24 - Robocza 3: koniec strony - Previous / Next zatrzymuje się nad stopką (eksperyment Piotra)
+- Cel: na końcu scrolla nad stopką zostaje Previous / Next, teksty ok. 20 px od góry ekranu, pod nimi 40 px bieli.
+- Framer nie umie wysokości „100vh minus X”, więc zrobione tak: w kopii szablonu robocza 3 (`N_JvsmWJG`, tylko ta strona) stopka zostaje 100vh, ale na jej górze jest biały pasek z kopią nawigacji projektów `ukt4RJGIz` (padding 20 / 40, linki te same). Na stronie wrapper nawigacji `kqXdgDqTX` jest sticky (top -15 px, czyli teksty 20 px od góry), pod nim odstęp `dQo8r7gg0` 160 px, sekcja ma dolny padding 40. Teksty stoją, biel jedzie w górę i odsłania stopkę, a pod spodem w tym samym miejscu są już identyczne teksty ze stopki.
+- Przy zmianie linków prev/next na stronie trzeba je zmienić też w kopii w stopce.
+- Tablet: tak samo (padding 24). Telefon: zwykły układ (kopia ukryta, bez sticky).
+- Min. wysokość stopki 820 px na komputerze i tablecie (treść musi się zmieścić z białym paskiem), telefon 670 bez zmian.
