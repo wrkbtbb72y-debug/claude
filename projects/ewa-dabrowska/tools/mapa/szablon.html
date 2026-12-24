@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pl"><head><meta charset="utf-8">
 <title>Mapa strony Ewy</title>
-<meta name="claude:search" content="Graficzna mapa postępu strony artystki: co jest gotowe, co zostało do 31 grudnia i co może poczekać. Siedem naczyń połączonych z zielonym poziomem i rysunkowymi stworami, ścieżka pięciu etapów, lista najbliższych kroków i 21 listków z warunkami kursu. Inaczej: mapa myśli, lista zadań, tablica postępu.">
+<meta name="claude:search" content="Graficzna mapa postępu strony artystki: co jest gotowe, co zostało do 31 grudnia i co może poczekać. Osiem naczyń połączonych z zielonym poziomem i rysunkowymi stworami, ścieżka pięciu etapów, lista najbliższych kroków i 21 listków z warunkami kursu. Inaczej: mapa myśli, lista zadań, tablica postępu.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Instrument+Serif&display=swap">
 <style>
@@ -23,16 +23,16 @@ header p{margin-top:14px;font-size:17px}
 /* naczynia */
 .scene{background:var(--field);padding-block:32px 40px}
 .scene .top{display:flex;flex-wrap:wrap;gap:6px 32px;align-items:baseline;justify-content:space-between}
-.vs{position:relative;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(8px,1.6vw,24px);margin-top:84px}
-.v{position:relative;font:inherit;color:inherit;background:none;border:0;padding:0;text-align:center;cursor:pointer}
+.vs{position:relative;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(8px,1.6vw,24px);margin-top:84px}
+.v{position:relative;align-self:start;font:inherit;color:inherit;background:none;border:0;padding:0;text-align:center;cursor:pointer}
 .t{position:relative;display:block;height:270px;border:2px solid var(--ink);border-top:0;border-radius:0 0 26px 26px;margin-bottom:46px;background:var(--bg)}
 .w{position:absolute;inset:auto 4px 4px;height:calc(var(--p)*1% - 4px);background:var(--grow);border-radius:0 0 20px 20px}
 .w::before{content:"";position:absolute;inset:-7px 0 auto;height:8px;background:var(--grow);-webkit-mask:radial-gradient(10px 7px at 50% 100%,#000 98%,#0000) 0 0/22px 8px;mask:radial-gradient(10px 7px at 50% 100%,#000 98%,#0000) 0 0/22px 8px;animation:f 5s linear infinite}
 @keyframes f{to{-webkit-mask-position:22px 0;mask-position:22px 0}}
 .t .ik{position:absolute;left:50%;bottom:calc(var(--p)*1% + 4px);translate:-50% 0;height:min(86px,calc(9.2vw/var(--r)));aspect-ratio:var(--r)}
-.v:not(:first-child) .t::before,.v:not(:nth-child(7)) .t::after{content:"";position:absolute;bottom:-23px;height:12px;background:var(--grow);width:calc(50% + clamp(8px,1.6vw,24px)/2 + 2px)}
-.v:not(:first-child) .t::before{right:50%}.v:not(:nth-child(7)) .t::after{left:50%}
-.n{display:block;font:22px/1.15 "Instrument Serif",Georgia,serif}
+.v:not(:first-child) .t::before,.v:not(:nth-child(8)) .t::after{content:"";position:absolute;bottom:-23px;height:12px;background:var(--grow);width:calc(50% + clamp(8px,1.6vw,24px)/2 + 2px)}
+.v:not(:first-child) .t::before{right:50%}.v:not(:nth-child(8)) .t::after{left:50%}
+.n{display:block;font:clamp(18px,1.9vw,22px)/1.15 "Instrument Serif",Georgia,serif}
 .t+.n::before{content:"";position:absolute;left:calc(50% - 6px);top:268px;width:12px;height:25px;background:var(--grow)}
 .k{display:block;font-size:14px;margin-top:4px}
 .v[aria-expanded=true] .n{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}

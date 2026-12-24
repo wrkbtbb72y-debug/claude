@@ -34,7 +34,7 @@
 | Co | Kiedy |
 |---|---|
 | Zatwierdzić **robocza 4** w Preview (`/sun-creature-robocza-4`: nowy układ na 3 rozmiarach, galeria pozioma, zakładki, Previous / Next nad niższą stopką) | 31.12, decyzja |
-| Galeria robocza 4 na telefonie: czy powiększyć zdjęcia do pionowego kadru | 31.12, decyzja |
+| Szerokie zdjęcia: osobny kadr albo inne zdjęcie na telefon (Piotr: „później wrócimy”) | później |
 | Przenieść zatwierdzony układ na `/work/:slug` (szablon `gPOasLPSY`) | 31.12 |
 | Zakładki Słonecznego Stwora: klient, wymiary, artykuły | 31.12, od Ewy |
 | Sekcja o lokalizacji na 4 stronach (Herd, Słoneczny Stwór, Pełzacze, Kłos) | 31.12 |
@@ -72,6 +72,18 @@
 | Układ linków: po prawej, panel czy „talerzyk” na dole; telefon | ważne, nie na teraz |
 | (st.) Ekran menu z hamburgera i blokada przewijania | po decyzji o układzie |
 
+## Przyciski i linki (osobny temat, Piotr 2026-12-24)
+> Zasada Piotra: przyciski i linki w miarę możliwości mają spójny wygląd oraz spójne zachowanie na hover i klik, ze stanami default, hover, focus i pressed. Mało różnych stylów tekstowych.
+> Przegląd wszystkich przycisków: strona Design „Buttony” w ED Official. Kurs i spis stanów: wątek o komponentach (decisions.md, backlog.md).
+| Co | Kiedy |
+|---|---|
+| Wspólny wygląd, także ramka przy Go Back i View selected works | 31.12, decyzja (Piotr chce uporządkować sam) |
+| Previous / Next: co jest klikalne | 31.12, decyzja |
+| Osobny styl tekstowy przycisków | 31.12 |
+| Spójny hover i klik **[K 12]** (kurs wymaga hover) | 31.12 |
+| Komplet stanów: default, hover, focus, pressed | 31.12 (propozycja Claude) |
+| Luźne linki zamienić w komponenty; strzałka przy View selected works (na razie bez zmian) | później |
+
 ## Tematy ogólne
 | Co | Kiedy |
 |---|---|
@@ -80,7 +92,6 @@
 | Tytuły i opisy podstron **[K 16]** | 31.12 |
 | Struktura i nazwy warstw: znaczniki, wrappery, kolory ze stylów, stopka jako komponent **[K 5, 6, 10, 11, 18, 19]** | 31.12, na koniec |
 | Test 1920 → 390 i pełny przegląd w podglądzie **[K 7]** | 31.12, na koniec |
-| Przyciski w ramce (Go Back, View selected works) + hover **[K 12]** | decyzja |
 | Jednolita animacja tekstów przy scrollu | ustalić razem z sekcją About na Home |
 | Domena, publikacja, (st.) sprawdzenie pasków Safari na iPhonie | 31.12, na koniec |
 | (st.) Strona 404: jest w ED robocze, w Official jej nie ma | później |
