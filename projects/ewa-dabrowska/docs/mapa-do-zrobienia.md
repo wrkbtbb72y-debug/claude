@@ -43,6 +43,7 @@
 | (st.) Autorzy zdjęć: podpisani tylko przy Stadzie i Homo Empathicus | zebrać od Ewy |
 | (st.) Filmy na stronach prac, animacja poklatkowa, znaczek kategorii, poprzednia / następna praca | później |
 | Previous / Next project: po najechaniu zdjęcie pracy w okienku (Piotr 24.12, „może”) | później, do decyzji |
+| Na końcu strony projektu przy scrollu powoli, samo otwiera się kolejny projekt (Piotr 24.12, do przemyślenia jak) | później |
 
 ## About
 | Co | Kiedy |
