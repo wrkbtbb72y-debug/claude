@@ -4243,3 +4243,6 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Przy zmianie linków prev/next na stronie trzeba je zmienić też w kopii w stopce.
 - Tablet: tak samo (padding 24). Telefon: zwykły układ (kopia ukryta, bez sticky).
 - Min. wysokość stopki 820 px na komputerze i tablecie (treść musi się zmieścić z białym paskiem), telefon 670 bez zmian.
+
+## 2026-12-24 - Robocza 3: paralaksa drugiego szerokiego zdjęcia (sekcja 4)
+- Zdjęcie `jU4ioutel` miało już efekt jak pierwsze (y -40 / -11 / 20 px, telefon -14 / 0 / 6), ale znacznik końca `am4k2cc3_` nie był włączony jako cel scrolla (brak elementId i scrollTargetEnabled), więc ruch najpewniej nie działał. Włączone (elementId „znacznik-sekcji-4”). Zasada: każdy znacznik użyty jako target efektu scroll musi mieć elementId i scrollTargetEnabled.
