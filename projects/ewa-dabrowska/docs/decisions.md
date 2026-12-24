@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Framer, robocza 4: wyższe kadry (4:5) dwóch szerokich zdjęć na telefonie - ✅ zbudowane (zgoda Piotra)
+- Powód: kadr 16:9 był na telefonie za niski. Różne kadry tego samego zdjęcia na różnych ekranach są OK (art direction), bez nowych plików.
+- Tylko Phone: wrappery `IxbJJnMId` i `VwVocFS5J` proporcja 0,8 (358 × 447 px zamiast 358 × 201). Desktop i Tablet bez zmian (16:9).
+- Zdjęcia w środku mają proporcję 0,72, żeby został zapas na paralaksę (ok. 25 px z góry i z dołu; ruch -18 / 0 / 8 px bez zmian). Punkt ostrości w poziomie: zdjęcie 1 = 33%, zdjęcie 2 = 55%.
+- Pliki we Framerze to pełne 3:2 (4445×2964 i 2000×1333), 16:9 robi tylko ramka. Do sprawdzenia w Preview: ruch paralaksy.
+
 ### 2026-12-24 · Framer, robocza 4: galeria na telefonie jedno zdjęcie pod drugim - ✅ zbudowane (decyzja Piotra)
 - Piotr wolał zdjęcia jedno po drugim zamiast powiększania do pionowego kadru. Tylko Phone; Desktop i Tablet bez zmian (przewijanie w bok).
 - Phone: 4 zdjęcia na całą szerokość kolumny (358 px przy ekranie 390), odstęp 16 px, bez przycinania (zdjęcie 4 ma własną proporcję 1,36, reszta 1,5). Odstęp od zakładek 80 px.
