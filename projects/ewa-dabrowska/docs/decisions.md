@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Framer, zakładki odsłaniane dolną krawędzią - do oceny w Preview (prośba Piotra)
+- Piotr: treść zakładki nie ma się „pojawiać”; dolna krawędź ma zsuwać się w dół i odsłaniać to, co już tam leży.
+- Komponent „Zakładka (akordeon)” `JXG_7P92N`, natywnie: warianty Zamknięta `ZylExiuru` / Otwarta `iYH6xpwqH`. Ramka „treść” `fL9J8WEIX` ma w obu opacity 100% (było 0 w zamkniętej), Overflow Clip i treść wyrównaną do góry; różni się tylko wysokość: 0 / auto. Padding dolny 40 px przeniesiony z „treści” na główną ramkę wariantów, żeby zamknięta treść miała naprawdę 0 px (inaczej tekst wystawałby w paddingu).
+- Bez zmian: przejście 0,5 s [0.65, 0, 0.35, 1], ikona plus/minus, efekt wejścia zakładek przy scrollu.
+- Komponent jest wspólny, więc zmiana działa na robocza 3 i robocza 4 (po 4 zakładki). Sprawdzone na screenach zamknięte i otwarte, 3 rozmiary; ruchu w Preview nie sprawdzono.
+
 ### 2026-12-24 · ED Official: robocza 4 - jedna para Previous / Next i niższa stopka - ✅ zbudowane, 🟡 ruch do sprawdzenia w Preview
 - Piotr: Previous / Next w Preview się dublują (para ze strony jedzie w górę, spod spodu wychodzi druga ze stopki). Stopka na stronie projektu ma być niższa, ustawienia animacji poklatkowej bez zmian, obrazek ma po prostu mniej urosnąć. Prosił o pomoc w decyzji, czy Previous / Next mają być w stopce.
 - Decyzja (Claude, za zgodą kierunku od koordynatora): Previous / Next tylko raz, w treści strony, nie w stopce. Robocza 3 i jej szablon bez zmian (tam dubel został).
@@ -4244,7 +4250,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-24 - Robocza 3: niższe intro bez stwora, animacja zakładek
 - Intro na robocza 3 bez grafiki Słonecznego Stwora (w wariancie E w Figmie go nie ma; grafika tylko ukryta, nie usunięta).
 - Wysokość intro wg Figmy (zdjęcie sekcji 2 zaczyna się na 408 px): Desktop 408 px, Tablet 400 px, Phone 340 px. Strefa navi w szablonie i kotwica parallaxu zmienione razem z intro (te same wartości).
-- Zakładki (komponent Zakładka/akordeon): rozwijanie przez płynną zmianę wysokości treści z 0 do auto i pojawianie się (opacity), plus obraca się o 90° w minus (pionowa kreska kładzie się na poziomą). Przejście 0,5 s, ease-in-out [0.65, 0, 0.35, 1]. Natywnie, bez kodu. Do oceny przez Piotra w Preview.
+- Zakładki (komponent Zakładka/akordeon): rozwijanie przez płynną zmianę wysokości treści z 0 do auto i pojawianie się (opacity), plus obraca się o 90° w minus (pionowa kreska kładzie się na poziomą). Przejście 0,5 s, ease-in-out [0.65, 0, 0.35, 1]. Natywnie, bez kodu. Do oceny przez Piotra w Preview. **Od 2026-12-24 (później) bez opacity, patrz „zakładki odsłaniane dolną krawędzią”.**
 - Puste miejsce pod „Next project” na zrzutach to stopka (sticky, 100vh, odsłania się przy scrollu); w edytorze jej nie widać. To nie błąd.
 - Wszystkie zakładki, także Specifications, po załadowaniu strony są zwinięte, na każdym rozmiarze ekranu (Piotr, 2026-12-24).
 
