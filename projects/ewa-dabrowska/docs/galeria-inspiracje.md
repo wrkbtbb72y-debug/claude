@@ -8,7 +8,7 @@ Tylko research - nic nie zmienione we Framerze.
 **Zrzuty w 1200 px:** pliki projektu `ewa-dabrowska/galeria-przyklady-1200/` (numery jak niżej).
 Linki sprawdzone 2026-12-20.
 
-Ocena „natywnie” (bez kodu, zasada kursu KLIKA): ✅ natywnie · 🟡 natywnie z ograniczeniem · ❌ wymaga kodu.
+Ocena „natywnie” (bez kodu, zasada Piotra): ✅ natywnie · 🟡 natywnie z ograniczeniem · ❌ wymaga kodu.
 
 ## Przykłady
 
@@ -35,7 +35,7 @@ Ocena „natywnie” (bez kodu, zasada kursu KLIKA): ✅ natywnie · 🟡 natywn
   w prawej kolumnie → pozostałe zdjęcia w równej siatce 2-3 kolumn (jak Guardians). Kilka Repeatów z
   offset/limit, jak w obecnym szablonie; bez lightboxa i slajdów (prościej, mniej ryzyka przed 31.12).
 - **Nie robić:** podpisów pod każdym zdjęciem z pola Gallery (pole nie ma podpisu) ani powiększania ze
-  strzałkami (wymaga kodu).
+  strzałkami (wymaga kodu). Samo powiększenie jednego zdjęcia jest natywne: Lightbox (kurs M2 7.16).
 
 Odrzucone / niedostępne: Thomas Dambo (strona pracy to głównie tekst, zdjęcia ładują się dopiero przy
 przewijaniu), Sabine Marcelis (zdjęcia nie ładują się w środowisku), Faye Toogood (brak stron pojedynczych

@@ -42,6 +42,7 @@ są względem tego folderu** (np. `docs/brief.md` = `projects/ewa-dabrowska/docs
 | `docs/ustalenia/` | Dokument ustaleń z klientką (HTML → PDF, najnowsza wersja = najwyższy numer) | Gdy trzeba wysłać artystce aktualny stan ustaleń |
 | `docs/backlog.md` | Znane problemy i plan prac z priorytetami | Na start sesji roboczej |
 | `docs/zaliczenie-klika.md` | **Wymagania zaliczenia kursu KLIKA** (21 punktów) ze statusami ✅ / 🟡 / ⬜ / ❓ | Gdy Piotr pyta, co zostało do zaliczenia; przy planowaniu prac; po każdej zmianie we Framerze, która spełnia punkt |
+| `docs/kurs-klika.md` | **Cały kurs Klika w skrócie** (zasady z numerami lekcji) + różnice względem naszych ustaleń | **Zawsze**, zanim powiesz, jak coś zrobić we Framerze, co mówi kurs albo że czegoś „nie da się” |
 | `docs/mapa-do-zrobienia.md` | **Mapa tego, co zostało** (wersja graficzna: https://claude.ai/artifact/GpWN34QkuKtWvtEXSjPLKx, dane w `tools/mapa/build.py`): punkty według stron i tematów ogólnych, z terminem (31.12 / później / decyzja) | Gdy Piotr pyta, co zostało; po zamknięciu lub dodaniu punktu |
 | `content/works.csv` | Baza prac — źródło prawdy dla przyszłego CMS „Works” | Przy dodawaniu/edycji prac |
 | `content/bio.md`, `content/awards-press.md` | Biogram/CV; wystawy, nagrody, filmy, kandydaci na logotypy | Przy About / Exhibitions / Film / Press |
@@ -68,7 +69,7 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
   Prace na Home są nadal wpięte ręcznie na canvasie (nie z CMS).
 - **Zrzuty całej strony dla Piotra: ciemne tło naokoło strony** (stała zasada, 2026-12-24). Strona jest biała i zlewa się z tłem, więc przed wysłaniem dodaj ciemny margines ze wszystkich stron (np. Pillow: płótno `#1B1B1B`, ok. 80 px przy szerokości 1200). Samej strony we Framerze nie zmieniaj. Stopkę Framer pokazuje osobno (szablon), więc doklej ją na dole zrzutu.
 - **Animacje i efekty scrolla sprawdzaj zawsze w podglądzie (Preview), nie tylko na canvasie** (stała zasada Piotra, 2026-12-15). Screenshoty z canvasu nie pokazują animacji ani efektów scrolla. Sposób: przeglądarka w aplikacji Claude na komputerze Piotra (narzędzia `Claude_Browser`) - otwórz projekt we Framerze, uruchom Preview, przewiń i nagraj/obejrzyj klatki. Wymaga zalogowania Piotra do Framera w tej przeglądarce. Strony nie publikować bez wyraźnego polecenia.
-- **Bez kodu: tylko natywne narzędzia Framera** (prośba Piotra, 2026-12-05; potwierdzone 2026-12-16 - projekt na zaliczenie kursu KLIKA) - bez komponentów kodowych, code overrides i custom code. Jeśli czegoś naprawdę nie da się zrobić natywnie, **najpierw powiedz Piotrowi, zanim zaczniesz**.
+- **Bez kodu: tylko natywne narzędzia Framera** (prośba Piotra, 2026-12-05; potwierdzone 2026-12-16; to wybór Piotra, kurs KLIKA kodu nie zabrania, zob. `docs/kurs-klika.md`) - bez komponentów kodowych, code overrides i custom code. Jeśli czegoś naprawdę nie da się zrobić natywnie, **najpierw powiedz Piotrowi, zanim zaczniesz**.
   Wyjątki (2026-12-19, decisions.md): gotowy komponent Copy Clipboard przy mailu w stopce oraz komponenty kodowe do animacji grafik intro na `/about` i `/projects`.
   **Wyjątek (zgoda Piotra, 2026-12-19):** gotowy komponent Framera **Copy Clipboard** (z menu Insert, bez pisania kodu) - przycisk kopiowania maila w stopce.
 - Skill Framera **`ewa-brand`** trzyma zasady marki dla AI we Framerze — aktualizuj go razem z design-system.md.
@@ -96,7 +97,6 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
   jeszcze z niego usunąć, a linki czekają na podstrony. W nawigacji musi się zmieścić
   **przełącznik języków EN / PL**.
 - **E-mail na stronie (`e.dabrowska@mail.com`) jest przykładowy** — prawdziwy poda artystka.
-- **Brak CMS** — plan: kolekcja „Works” zgodna ze schematem `content/works.csv` (patrz backlog).
 
 ## Zasady treści (specyficzne dla tego projektu)
 
