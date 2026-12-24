@@ -183,21 +183,21 @@ Przyjęte przez Piotra 2026-12-24: wszystkie zasady z lekcji Klika 7.07 i 7.08 o
 - Jak najmniej stylów tekstowych. Prawie takie same łączyć, różnicę (np. kolor) ustawiać na warstwie.
 
 **Stany**
-- Spójne zachowanie na hover i klik; docelowo default, hover, focus, pressed. Styl linku nie ma pressed, więc element, który ma go mieć, musi być komponentem (warianty hover i pressed). Focus: do sprawdzenia, jak zrobić natywnie.
+- Spójne zachowanie na hover i klik; docelowo default, hover, focus, pressed. Styl linku nie ma pressed, więc element, który ma go mieć, musi być komponentem (warianty hover i pressed). Pressed w kursie: M2 4.07. Focus z klawiatury (Tab) daje sama przeglądarka (M4 1.04); własny wygląd focus kurs pokazuje tylko dla pól formularza, więc nic nie robimy, tylko sprawdzamy w podglądzie, czy jest widoczny.
 
-**Uwaga z kursu (M3 6.02, dopisane 2026-12-24):** linki w pasku nawigacji lepiej robić jako komponenty z hoverem niż jako zwykłe linki ze stylem. Menu Work / About / Contact w tabeli niżej warto więc przenieść do komponentów (czeka na Piotra).
+**Menu:** linki w pasku nawigacji to komponenty z hoverem, nie zwykłe linki ze stylem (M3 6.02). Tabela niżej poprawiona 2026-12-24.
 
-**Podział - 🟡 propozycja Claude, czeka na Piotra**
+**Podział - 🟡 propozycja Claude, czeka na Piotra (24.12: wróci do tego później; stylów na razie nie tworzyć)**
 
 | Co | Elementy | Styl tekstowy |
 |---|---|---|
-| Styl linku | menu Work / About / Contact, Go Back, okruszek All Works, All works, EN / PL, Instagram, Facebook, Site credits, Grid / List, miejsce z pinezką | Sans (jest) |
+| Styl linku | Go Back, okruszek All Works, All works, EN / PL, Instagram, Facebook, Site credits, Grid / List, miejsce z pinezką | Sans (jest) |
 | Styl linku | mail | Serif M (jest) |
-| Komponent z etykietą | See the work, View selected works, Explore Works, Read more, Back to Top, dymek na mapie, Previous / Next | Button (nowy, 16 px, telefon 15) |
+| Komponent z etykietą | menu Work / About / Contact, See the work, View selected works, Explore Works, Read more, Back to Top, dymek na mapie, Previous / Next | Button (nowy, 16 px, telefon 15) |
 | Tytuł w Previous / Next | nazwa pracy | Serif L (jest) |
 | Komponent bez zmiany stylu | Zakładka (Serif M), kopiowanie maila i ikony social (bez tekstu) | - |
 
-- Reguła podziału: sam tekst = styl linku; tekst ze strzałką, ikoną, ramką albo rysowaną kreską = komponent, bo styl linku zmienia tylko tekst, nie ikonę.
+- Reguła podziału: sam tekst = styl linku; tekst ze strzałką, ikoną, ramką albo rysowaną kreską = komponent, bo styl linku zmienia tylko tekst, nie ikonę. Wyjątek: menu to sam tekst, ale też komponent (M3 6.02).
 - Razem 4 style tekstowe zamiast 7: Sans, Button, Serif M, Serif L. Style linków: 2 zamiast 5 (bez podkreślenia i podkreślony).
 - Do sprawdzenia przy robieniu: menu na ciemnym tle (kolor idzie ze zmiennej komponentu navi-top), Current przy EN / PL i Grid / List, oraz czy obecny hover „Sans Link Underline” używa opacity 0, a nie None.
 
