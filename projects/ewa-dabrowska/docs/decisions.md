@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Favicona: kierunek 6b, dziewięć wariantów (runda 4) - 🟡 Piotr wybiera
+- Piotr wybrał kierunek 6b (twarz z falbanką grzywy) i poprosił o warianty: odwrócone kolory na czarnym tle, część w ramce z zaokrąglonymi rogami jak w 4a-5c.
+- 6b-1 dotychczasowa bez ramki · 6b-2 biała głowa na czarnej ramce · 6b-3 czarna głowa, biała ramka z czarnym obrysem · 6b-4 czarna głowa na białej ramce · 6b-5 sam kontur · 6b-6 biała grzywa, czarna twarz · 6b-7 większe fale · 6b-8 zbliżenie zza rogu · 6b-9 głowa wschodząca od dołu.
+- SVG: `content/favicona/runda-4/`, obrazek i PNG 64 px: folder projektu `ewa-dabrowska/favicona/runda-4-6b/`. Rekomendacja Claude: 6b-2. Nic nie wgrane do Framera.
+
 ### 2026-12-24 · Kurs Klika przeczytany w całości, skrót w `kurs-klika.md` - ✅ (prośba Piotra)
 - Piotr: Claude ma znać cały kurs, żeby nie prostować później swoich odpowiedzi. Przed odpowiedzią „jak to zrobić we Framerze”, „co mówi kurs” albo „nie da się” sprawdzić `kurs-klika.md`, a przy budowaniu otworzyć całą lekcję.
 - **Sprostowanie powodu zasady „bez kodu” (16.12):** kurs nie zabrania kodu (M3 8.06-8.10) i nie ma tego w 21 warunkach zaliczenia. Zasada dalej obowiązuje jako wybór Piotra, dopóki sam jej nie zmieni.
