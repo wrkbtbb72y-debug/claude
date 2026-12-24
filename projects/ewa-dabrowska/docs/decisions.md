@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Framer, robocza 4: drugie szerokie zdjęcie na telefonie bliżej, stwór wyżej - ✅ zbudowane (uwaga Piotra)
+- Piotr: stwór był za nisko, za dużo nieba. W pliku pod stworem jest tylko wąski pas trawy, więc samo przesunięcie w górę odsłoniłoby pustkę; kadr jest 1,5 raza bliżej i ucina niebo.
+- Tylko Phone, `KtEwCtgEr`: proporcja 0,48, przypięcie do dołu -24 px (zapas na paralaksę, ruch bez zmian), ostrość X 53%. Zastępuje 0,72 / 55% z wpisu niżej.
+- Plik ma 2000×1333 px; na telefonach o ekranie 3x może być lekko miękki. Większy oryginał by pomógł.
+
 ### 2026-12-24 · Framer, robocza 4: wyższe kadry (4:5) dwóch szerokich zdjęć na telefonie - ✅ zbudowane (zgoda Piotra)
 - Powód: kadr 16:9 był na telefonie za niski. Różne kadry tego samego zdjęcia na różnych ekranach są OK (art direction), bez nowych plików.
 - Tylko Phone: wrappery `IxbJJnMId` i `VwVocFS5J` proporcja 0,8 (358 × 447 px zamiast 358 × 201). Desktop i Tablet bez zmian (16:9).
