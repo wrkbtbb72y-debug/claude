@@ -95,7 +95,7 @@
 | Jednolita animacja tekstów przy scrollu | ustalić razem z sekcją About na Home |
 | Domena, publikacja, (st.) sprawdzenie pasków Safari na iPhonie | 31.12, na koniec |
 | (st.) Strona 404: jest w ED robocze, w Official jej nie ma | później |
-| Język polski | na sam koniec |
+| Język polski (dodatkowa wersja językowa we Framerze: ok. 78 zł/mies., kurs M4 4.05) | na sam koniec |
 | (st.) Własny kursor, przejścia między stronami, wspólna grubość linii grafik | później |
 | (st.) Analityka, dane dla wyszukiwarek, szybkość ładowania, press kit | później |
 

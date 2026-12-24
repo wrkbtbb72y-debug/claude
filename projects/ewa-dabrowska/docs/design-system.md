@@ -185,6 +185,8 @@ Przyjęte przez Piotra 2026-12-24: wszystkie zasady z lekcji Klika 7.07 i 7.08 o
 **Stany**
 - Spójne zachowanie na hover i klik; docelowo default, hover, focus, pressed. Styl linku nie ma pressed, więc element, który ma go mieć, musi być komponentem (warianty hover i pressed). Focus: do sprawdzenia, jak zrobić natywnie.
 
+**Uwaga z kursu (M3 6.02, dopisane 2026-12-24):** linki w pasku nawigacji lepiej robić jako komponenty z hoverem niż jako zwykłe linki ze stylem. Menu Work / About / Contact w tabeli niżej warto więc przenieść do komponentów (czeka na Piotra).
+
 **Podział - 🟡 propozycja Claude, czeka na Piotra**
 
 | Co | Elementy | Styl tekstowy |
