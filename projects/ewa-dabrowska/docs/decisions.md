@@ -12,7 +12,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Usunięte: trzy kolumny intro z ukrytym rysunkiem, rokiem i ziemią; podwójny stack i spacer przy zdaniu; kolumna i sticky wokół pionowego zdjęcia (nie dawały ruchu, bo zdjęcie wyznacza wysokość wiersza); zapasowe zdjęcie; stary licznik i odcinki karuzeli; osobna ramka linii postępu; osobna kotwica paralaksy zdjęcia 1 (celem jest teraz sama sekcja intro).
 - Zostały celowo: kolumna opisu (Framer nie przyjmuje szerokości `fr` na warstwie sticky), 2 maski napisów intro, 3 kotwice scrolla, odstęp 160 px pod Previous / Next (droga sticky; padding by nie zadziałał).
 - Tagi: jeden H1 w treści strony (tytuł EN). Tytuł PL, zdanie, opis i tytuły Previous / Next to P; wygląd bez zmian.
-- Szablon wspólny z robocza 3 (`N_JvsmWJG`), nietknięty: w kopii Previous / Next w stopce są jeszcze dwa H1. Wysokość intro (408 / 400 / 340) dalej musi się zgadzać ze strefą navi w szablonie.
+- Szablon wspólny z robocza 3 (`N_JvsmWJG`). Za zgodą Piotra (2026-12-24) tytuły w kopii Previous / Next w stopce zmienione z H1 na P, wygląd bez zmian: robocza 4 ma razem ze stopką jeden H1. W treści robocza 3 zostały dwa dodatkowe H1 (`Ros4doc1V`, `hKe4oF6Bf`), strona nieruszana jako wersja do porównania. Wysokość intro (408 / 400 / 340) dalej musi się zgadzać ze strefą navi w szablonie.
 - Sprawdzone: zrzuty całej strony na 3 rozmiarach (Desktop identyczny co do piksela, na Tablecie i Phone tylko przesunięcia rzędu 1 px), porównanie ustawień efektów. Niesprawdzone: ruch na żywo i szerokości powyżej 1200.
 
 ### 2026-12-24 · ED Official: nowa strona Sun Creature robocza 3 (wariant E z Figmy) - ✅ (Preview do sprawdzenia)
