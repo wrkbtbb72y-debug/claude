@@ -1073,4 +1073,4 @@ main x6eNt3Oet
 
 ## ED Official: strona Design „Buttony” (2026-12-24)
 
-`MKTuKN2Vf`, ramka `nIye_EWX4`: przegląd wszystkich przycisków i linków. Folder komponentów „Buttony” `RZE414gIS`. Szczegóły: decisions.md (2026-12-24).
+`MKTuKN2Vf`, ramka `nIye_EWX4`: przegląd wszystkich przycisków i linków w 8 sekcjach według wyglądu. Folder komponentów „Buttony” `RZE414gIS`. Szczegóły: decisions.md (2026-12-24).

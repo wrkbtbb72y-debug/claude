@@ -5,6 +5,18 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Przyciski i linki: spójne stany i mało stylów tekstowych - zasada (Piotr)
+- Przyciski i linki mają w miarę możliwości zachowywać się tak samo na hover i na klik i mieć stany: **default, hover, focus, pressed**. Wygląd ujednolica Piotr sam; brakujących stanów na razie nie dodajemy.
+- Kurs Klika, lekcja **7.08** („AI w pracy z typografią”): osobny styl tekstowy na etykiety przycisków to dobra praktyka (w lekcji nazywa się „Action”), a stylów ma być jak najmniej; różnicę, np. kolor, ustawia się na warstwie. Lekcja **7.07**: styl linku ma stany domyślny, hover i current. O focus i pressed w notatkach z kursu nic nie ma (notatki kończą się na module 2, lekcja 1.07).
+- Framer: komponent ma natywnie warianty hover i pressed. Wariantu focus w komponencie nie ma (jest tylko w polach formularza), więc własny wygląd focus trzeba osobno przemyśleć (zasada „bez kodu”).
+- Stan na 24.12: elementy klikalne używają 7 stylów (Sans, Sans Medium, Sans Link, Sans Breadcrumb, Sans S, Serif M, Serif L), żaden nie jest ustawiony ręcznie. **Propozycja, czeka na Piotra:** zejść do 3: nowy „Button” (16 px, telefon 15) na wszystkie etykiety, Serif M (mail, zakładki), Serif L (tytuł w Previous / Next).
+- Hover mają: Explore Works, Go Back, okruszek All Works, All works, Tile button (bez wariantu „Bez ramki”), kopiowanie maila. Pressed ma tylko kopiowanie maila. Własnego focus nie ma nic.
+
+### 2026-12-24 · Framer, ED Official: strona Design „Buttony” ułożona według wyglądu - ✅ zrobione (prośba Piotra)
+- Strona `MKTuKN2Vf`, ramka `nIye_EWX4` (nagłówek „Linki i przyciski”). 8 sekcji: 1 nawigacja, 2 sam tekst, 3 tekst z odręcznym podkreśleniem, 4 tekst i ikona bez ramki, 5 rozwijany wiersz, 6 sama ikona, 7 ramka z samą ikoną, 8 ramka z ikoną i tekstem.
+- Przy każdym elemencie: styl tekstowy, rozmiar, miejsce, stany (ma / brak) i komponent albo czerwony dopisek „Do zrobienia: komponent”. Zastępuje układ z wpisu niżej.
+- Previous / Next: klikalna jest cała ramka (strzałka, napis i tytuł pracy), nie tylko strzałka.
+
 ### 2026-12-24 · Framer, ED Official: folder „Buttony” w Assets i strona Design „Buttony” - ✅ zrobione (prośba Piotra)
 - Assets → Components → **Buttony** `RZE414gIS`: Tile button (pill) `LYr1HoRY6` (z folderu Work), Intro Subtext `vTPnZsDE8` (z folderu Home), Copy email button `pbBiJejav` (był luzem). Nowe komponenty przycisków dodawać tam. hamburger i navi-top zostają w Navigation.
 - Strona Design **Buttony** `MKTuKN2Vf` (ramka `nIye_EWX4`, 1200 px, niewidoczna na opublikowanej stronie): wszystkie przyciski i linki. Komponenty to żywe instancje; stany hover to odłączone kopie z ustawionymi kolorami, bo instancja nie pokazuje wariantu hover; linki spoza komponentów (sekcja „Linki i przyciski, które nie są komponentami”) to kopie. Po zmianie na stronie kopie i stany hover trzeba poprawić ręcznie.
