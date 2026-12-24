@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Framer, robocza 4: luźniejsza interlinia zdania pod pierwszym zdjęciem - do oceny (prośba Piotra)
+- Zdanie „The sculpture is a homage…” `sHMbGknbc`: Desktop i Phone 120% → 135%. Tablet miał już 140%, zostaje. Efekt linia po linii i rozmiary bez zmian.
+- Tekst nie ma presetu (ustawienia na warstwie), więc zmiana jest tylko na robocza 4; robocza 3 ma nadal 120%.
+
 ### 2026-12-24 · Framer, zakładki odsłaniane dolną krawędzią - do oceny w Preview (prośba Piotra)
 - Piotr: treść zakładki nie ma się „pojawiać”; dolna krawędź ma zsuwać się w dół i odsłaniać to, co już tam leży.
 - Komponent „Zakładka (akordeon)” `JXG_7P92N`, natywnie: warianty Zamknięta `ZylExiuru` / Otwarta `iYH6xpwqH`. Ramka „treść” `fL9J8WEIX` ma w obu opacity 100% (było 0 w zamkniętej), Overflow Clip i treść wyrównaną do góry; różni się tylko wysokość: 0 / auto. Padding dolny 40 px przeniesiony z „treści” na główną ramkę wariantów, żeby zamknięta treść miała naprawdę 0 px (inaczej tekst wystawałby w paddingu).
