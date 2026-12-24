@@ -37,6 +37,7 @@ są względem tego folderu** (np. `docs/brief.md` = `projects/ewa-dabrowska/docs
 | `docs/galeria-inspiracje.md` | 8 przykładów galerii ze stron projektów artystów (zrzuty 1200 px, ocena natywności) + propozycja układu | Przy projektowaniu galerii na stronie projektu |
 | `docs/intro-projektu-inspiracje.md` | 12 stron projektów z krótkim intro: co jest pod nagłówkiem | Przy projektowaniu góry strony projektu |
 | `docs/hover-inspiracje.md` | Przykłady hover dla kafelków listy projektów (z oceną, czy natywnie we Framerze) | Przy zmianie hovera na `/projects` |
+| `docs/animacje-tekstu-inspiracje.md` | Przykłady animacji wyśrodkowanego tekstu (z oceną, czy natywnie we Framerze) | Przy animowaniu zdań na środku ekranu |
 | `docs/decisions.md` | Log decyzji (co, dlaczego, kiedy) | Gdy coś wydaje się „dziwne” — może było celowe |
 | `docs/ustalenia/` | Dokument ustaleń z klientką (HTML → PDF, najnowsza wersja = najwyższy numer) | Gdy trzeba wysłać artystce aktualny stan ustaleń |
 | `docs/backlog.md` | Znane problemy i plan prac z priorytetami | Na start sesji roboczej |
