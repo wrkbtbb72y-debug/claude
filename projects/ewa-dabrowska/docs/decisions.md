@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Figma: wariant E strony projektu - 🟡 propozycja (czeka na ocenę Piotra)
+- Prośba Piotra: przy opisie dyskretniejsza nazwa „Sun Creature” (kolejne powtórzenie), odrobinę większa niż tekst; w tej sekcji bez rysunku stwora, bo kolumna z tekstem będzie sticky; pod galerią pasek postępu z B.
+- Ramka **E - Dyskretna nazwa** `981:2`, kopia D (D bez zmian): nazwa Serif S 24 zamiast Serif L 48, rysunek usunięty (nowe miejsce czeka na wybór z 5 pomysłów; pomysły 2 i 3 odpadają, bo są w tej sekcji), pasek postępu z B.
+- **Sprostowanie:** pasek postępu da się zrobić bez kodu. Wbudowany efekt **Carousel** we Framerze udostępnia numer aktywnego zdjęcia i powtarzane znaczniki (przewodnik Framera „Carousel”, sprawdzony 24.12, jeszcze nie zbudowany). Pasek składa się wtedy z odcinków i przeskakuje zdjęcie po zdjęciu, nie płynnie. Wcześniejsza uwaga „wymagałyby kodu” (wariant D) jest nieaktualna co do paska.
+
 ### 2026-12-24 · Figma: 5 pomysłów na rysunek stwora na stronie projektu - 🟡 propozycja (Piotr wybiera)
 - Fragmenty pod wariantami na stronie „projekty”, warianty A-D bez zmian: 1 Wschód zza zdjęcia `980:2`, 2 Grzywa w tle `980:19`, 3 Zza pionowego zdjęcia `980:53`, 4 Na linii zakładek `980:87`, 5 Na końcu galerii `980:144`. Zbiorczy zrzut: pliki projektu `ewa-dabrowska/makieta-sun-creature/stwor-5-pomyslow.png`.
 - Rekomendacja Claude: 1. Wszystkie do zrobienia bez kodu; przy innej skali potrzebny osobny plik SVG z dopasowaną grubością kreski (Framer skaluje kreskę razem z grafiką), dla każdej pracy osobno.
