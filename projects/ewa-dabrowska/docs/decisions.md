@@ -4233,3 +4233,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Odstępy: tytuł - metryczka 6 px (było 8), nagłówek - opis 40 px (telefon 32).
 - Opis: maxWidth 420 px (było 440) i równoważenie wersów (text wrap: balance), żeby ostatni wers nie był sierotą.
 - Plus w minus (Piotr, 2026-12-24, zamiast obrotu o 90°): pionowa kreska plusa skraca się równo z góry i z dołu do środka (18 px do 1,5 px), aż chowa się za poziomą. Przy zwijaniu odwrotnie. To samo przejście co rozsuwanie treści (0,5 s).
+- Kropka w „Warsaw, Poland · 2026” (Piotr, 2026-12-24): po obu stronach spacja półfiretowa niełamliwa (U+2002), z prawej dodatkowo spacja włosowa (U+200A), żeby odstęp był optycznie równy. Zwykłe spacje przeglądarka zlewała w jedną.
