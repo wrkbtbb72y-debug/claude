@@ -493,6 +493,10 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   2026-12-21: ✅ Piotr wybrał wersję bez wielkich liter, 8 stylów wdrożone w ED Official (`docs/typografia.md`). Zostało: obejrzeć w podglądzie.
   2026-12-21: ✅ nazwy prac na `/work` (List i Grid) i na Home szeryfem (Serif S). Zostało: obejrzeć w podglądzie.
 - [ ] Ewa: zatwierdzić lub podmienić roboczy tekst Statement o Sun Creature (robocza 2, sekcja pod dużym zdjęciem; tekst w decisions.md 2026-12-23).
+- [ ] **Ewa: zleceniodawca do każdej pracy** (prośba Piotra, 2026-12-24), do zakładki Client. Przy Słonecznym Stworze potwierdzić: Centrum Myśli Jana Pawła II (źródła w decisions.md 2026-12-24).
+- [x] Zakładka Client, Słoneczny Stwór: logotyp Centrum Myśli Jana Pawła II ze znakiem Warszawy wstawiony (2026-12-25).
+- [ ] Przed publikacją: Ewa pyta Centrum Myśli Jana Pawła II, czy możemy pokazać ich logotyp na jej stronie.
+- [ ] Dopracować wizualnie pozostałe zakładki na stronie pracy: Specifications, Press, Location (Piotr, 2026-12-24).
 - [ ] Sun Creature robocza 4 (czysta struktura): Piotr porównuje w Preview z robocza 3 (paralaksa 2 zdjęć, galeria, sticky opisu, końcówka ze stopką) i wybiera, na której pracujemy dalej.
 - [ ] Robocza 4, koniec strony: Piotr sprawdza w Preview, czy Previous / Next jest raz, zatrzymuje się u góry i czy wysokość stopki pasuje.
 - [ ] **Wrócić (prośba Piotra, 2026-12-24):** robocza 4, te same dwa szerokie zdjęcia poziomo na komputerze i tablecie (16:9), a pionowo na telefonie (4:5). Drugie zdjęcie na telefonie: stwór za nisko, za dużo nieba. Pod stworem jest w pliku tylko wąski pas trawy, więc podnieść go można tylko przybliżeniem (próba 1,5×, cofnięta; ustawienia w decisions.md), innym zdjęciem albo osobnym pionowym kadrem. Piotr: prawdopodobnie trzeba będzie dać dwa różne zdjęcia, jedno na komputer i tablet, a na telefon być może inne. Pytanie do Piotra: czy jest oryginał większy niż 2000×1333 px?

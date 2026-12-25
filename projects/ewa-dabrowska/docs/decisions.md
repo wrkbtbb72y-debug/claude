@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-24 · Framer, robocza 4: zakładka Client z logotypem po lewej - ✅ zbudowana (25.12), 🟡 zleceniodawca do potwierdzenia u Ewy
+- Prośba Piotra: Client to zleceniodawca pracy, po lewej stronie zakładki jego logotyp (najlepiej SVG). To początek dopracowania czterech zakładek (Client, Specifications, Press, Location), mają być atrakcyjne wizualnie.
+- **Słoneczny Stwór:** organizatorem projektu „Zmiany zachodzą w ciszy i świetle. Nowa sztuka nad Wisłą” (2026) jest **Centrum Myśli Jana Pawła II**, a nie miasto. Współfinansowanie: m.st. Warszawa; dofinansowanie: MKiDN, Fundusz Promocji Kultury; Zarząd Zieleni to jeden z partnerów. Źródła: https://www.centrumjp2.pl/zmiany-zachodza-w-ciszy-i-swietle/ i https://waw4free.pl/informacja-2749-zmiany-zachodza-w-ciszy-i-swietle-nowa-sztuka-nad-wisla. Żadne nie mówi wprost „zleceniodawca”, dlatego na stronie jest „Organiser”. Potwierdza Ewa.
+- Wpisane w zakładce: Organiser / Co-funded by / Partner (zamiast „[to be added]”).
+- Komponent `JXG_7P92N`: nowe zmienne obrazka „Logo (po lewej)” `R0N75jbZd` (280 px) i „Logo na telefonie (nad tekstem)” `A5WIWcCDA` (260 px, ustawiać tylko na Phone). Puste = nic się nie pokazuje, więc pozostałe zakładki i robocza 3 wyglądają jak wcześniej. Kierunek układu sterowany zmienną nie działał na Phone, stąd dwie zmienne.
+- Logotyp: czarna wersja SVG `content/logo/klienci/cmjp2-warszawa-black.svg`, wycięta z oficjalnej księgi znaku (paczka „organizator”, https://www.centrumjp2.pl/informacje_prasowe/). Bez dopisku „20 lat”. Księga (2.3) wymaga, żeby przy wydarzeniach organizowanych przez Centrum był obok znak „instytucja kultury m.st. Warszawy” z syrenką, minimum 1 cm wysokości; u nas ok. 61 / 57 px. Centrum udostępnia paczkę do materiałów projektów ze swoim udziałem; zgody na stronę artystki paczka wprost nie opisuje, więc przed publikacją warto, by Ewa zapytała Centrum. Nie brać logo z vectorseek.com: stary znak.
+- Znak promocyjny Warszawy: gdyby był potrzebny, zasady użycia trzeba sprawdzić na um.warszawa.pl/waw/markawarszawa (strony nie dało się odczytać automatycznie).
+
 ### 2026-12-24 · Nagrody za prace: nazwa sekcji Publications na razie bez zmian - ✅ (Piotr)
 - Piotr: sprawdzić, ile prac ma nagrody; jeśli dużo, kiedyś zmienić nazwę sekcji na „Awards and Publications” (woli ją od „Publications and Awards”). Na razie nie zmieniać.
 - Wynik: 1 praca z nagrodą (Do siebie) i 1 wygrana w konkursie (Herd), do tego nagroda Entry za całokształt studiów. Źródła: `content/awards-press.md`.
