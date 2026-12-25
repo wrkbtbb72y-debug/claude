@@ -96,7 +96,7 @@
 - ✅ (21.12) Style tekstowe: 8 stylów, wszystkie teksty podpięte (`typografia.md`).
 
 **5. Publikacja i zaliczenie KLIKA**
-- Favicon i obraz do udostępniania (OG).
+- Obraz do udostępniania (OG). Favicon ✅ 2026-12-25 (6b-12).
 - Linki w menu i stopce (+ aria-label przy ikonach), SEO tytuł / opis podstron.
 - Prawdziwy e-mail zamiast przykładowego.
 - Privacy Policy - otwarte pytanie, czy prawo UE / RODO jej wymaga (YouTube, cookies, analityka).
@@ -245,7 +245,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
       Kandydat z works.csv: https://maps.app.goo.gl/QPedJZPHeYAULs4K9 - do potwierdzenia przez Piotra / artystkę.
 - [x] **Licencje fontów.** Zamknięte 2026-12-09: ABC Diatype → Instrument Sans, ABC Arizona Mix Condensed → Instrument Serif (oba Google Fonts). Fonty Trial zostają tylko na tablicy „Fonty - propozycje zamienników”.
 - [x] **SEO / metadane** — tytuł „Ewa Dąbrowska · Land Art & Sculpture” i opis ustawione (2026-11-15).
-- [ ] **[KLIKA]** **Obraz społecznościowy (OG) i favicon** — do dodania (potrzebny wybór zdjęcia / znak). Favicon: czarno-białe warianty 6b-1 do 6b-15 (rundy 4 i 5) z 2026-12-24 czeka na wybór Piotra (https://claude.ai/artifact/V2gGBTBJqi9c7MEEwUdjoB).
+- [ ] **[KLIKA]** **Obraz społecznościowy (OG)** - do dodania (potrzebny wybór zdjęcia). Favicon ✅ 2026-12-25: 6b-12 wgrana do ED Official.
 - [x] **Alt-teksty** — 13 zdjęć prac i portret na Home mają opisy (2026-11-15); 6 grafik dekoracyjnych
       (ikony, kreski) celowo bez opisu.
 - [ ] **[KLIKA]** **Nawigacja i linki:** nie wykryto `href` w Nav Bar (Works / Info / Awards / Contact)

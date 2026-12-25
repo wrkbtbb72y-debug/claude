@@ -1039,7 +1039,7 @@ Efekty na Desktop: 14 × appearEffect, 14 × styleTransformEffect.
 ## Inne ustawienia
 
 - Custom code (plugin API, site-wide, head): `html, body { overscroll-behavior: none; }`
-- Metadane strony: tytuł „Ewa Dąbrowska · Land Art & Sculpture” + opis (2026-11-15). Brak OG i favicon.
+- Metadane strony: tytuł „Ewa Dąbrowska · Land Art & Sculpture” + opis (2026-11-15). Favicon 6b-12 (2026-12-25), brak OG.
 - Tokeny kolorów: Ink `dLrIqbBXT`, Paper `y2ty1fQ3X`, Line `Lgw6mIbcg`, Muted `NidFX33fI` (+ starszy `Black`).
 - Plan Framera **bez branchy** — zmiany od razu w głównej wersji (zob. decisions.md).
 - Publikacja: status „ready”, cel: production, brak URL produkcyjnego, staging wyłączony.

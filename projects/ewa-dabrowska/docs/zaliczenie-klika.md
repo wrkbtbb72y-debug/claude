@@ -27,7 +27,7 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 
 ### Do zrobienia
 
-1. Favicon i Social Image (#17).
+1. Social Image (#17); favicon gotowy 2026-12-25.
 2. Tytuły i opisy podstron (#16).
 3. Hover w menu, na „View selected works” i „Back to top” (#12).
 4. Teksty: opisy prac, bio (#3).
@@ -71,7 +71,7 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 | # | Wymaganie (dosłownie) | Stan | Dowód / gdzie to jest | Co jeszcze zrobić |
 |---|---|---|---|---|
 | 16 | Strona ma wypełnione pole Title i Description w Settings. | 🟡 | 2026-12-22: tytuł i opis całej strony są | Work, About i strona pracy bez własnego tytułu i opisu |
-| 17 | Dodana jest favikona i Social Image. | ⬜ | 2026-12-22: brak obu; 2026-12-23: 10 propozycji favicony, nic nie wgrane | Piotr wybiera favicon; przygotować Social Image |
+| 17 | Dodana jest favikona i Social Image. | ⬜ | 2026-12-22: brak obu; 2026-12-25: favicon 6b-12 wgrany (jasny i ciemny), Social Image dalej brak | Przygotować Social Image |
 | 18 | Warstwy są ponazywane. | 🟡 | 2026-12-22: większość nazwana | Kilkanaście ramek bez nazwy albo „Image”, „Section 2” (Home, Work, About) |
 | 19 | Ustawione są znaczniki elementów header, nav, main, section, footer. | 🟡 | 2026-12-22: zob. #5 | Home: `main` i `section`; szablon: `header` / `nav`, `footer` |
 | 20 | Wszystkie obrazy mają swój alt-text. | ✅ | 2026-12-22: wszystkie zdjęcia w CMS Works i zdjęcie Ewy | Nowe zdjęcia z opisem; ikony i kreski dekoracyjne bez opisu |
