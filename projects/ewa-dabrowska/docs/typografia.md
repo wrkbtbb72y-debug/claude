@@ -63,7 +63,7 @@ Dwa kroje: Instrument Serif 400, Instrument Sans 400/500. To zostaje. Presetów:
 | Serif L | 48/40/32 | główny napis strony, tytuł pracy |
 | Serif M | 36/32/24 | leady, cytat, e-mail, Media / Themes / Materials |
 | Serif S | 24/24/22 | lista Practice |
-| Sans | 16/16/15 | opisy, przyciski, lokalizacja, rok, linki w stopce |
+| Sans | 16/16/14 | opisy, przyciski, lokalizacja, rok, linki w stopce |
 | Sans Medium | 16/16/15 | nazwy prac, menu, aktywne Grid / List |
 | Sans Link | 16/16/15 | linki w tekście, podkreślone |
 | Sans S | 14/14/13 | etykieta nad nagłówkiem, numery, materiał, prawa autorskie |

@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-25 · Work, telefon: rysunki nad Grid / List mniejsze o 20% - ✅
+- Prośba Piotra. ED Official, tylko Phone, oba rysunki w skali 0,8 (kreski też są cieńsze o 20%). Stopy, lewa krawędź Słonecznego Stwora i prawa krawędź dzika zostały w miejscu.
+- Wykonanie: `WheF2hMkF` (Słoneczny Stwór) Scale 0,8; ramka ma teraz stały wymiar wektora 159,01 × 246,56, left -34, bottom -6,5 (wcześniej proporcje 0,65 i wysokość w %, przez co na canvasie rysunek stał gdzie indziej niż na stronie). `tXRDEnB9y` (Stado) Scale 0,8, a w krokach efektu scrolla skala zostaje 1 (na stronie obie skale się mnożą, więc 0,8 w obu miejscach daje 0,64).
+- W projekcie zastane i opublikowane razem z tą zmianą (nie robił ich ten wątek, pewnie ręczne zmiany Piotra): `view-switch-bar` na Phone gap 8 i padding dolny 24 (było 12 i 28), styl Sans na telefonie 14 px (było 15), ciaśniejsze menu w szablonie na telefonie.
+
 ### 2026-12-25 · Work, telefon: odstęp od kreski do obrazków w Grid 28 px - ✅ (wartość Piotra, zastępuje 40 px)
 - Wykonanie (ED Official, tylko Phone): `view-switch-bar` `p9JAqmb4w` padding dolny 28 (było 40), a `works-list` `uUEzf1run` padding górny 12, żeby widok List miał dalej 40 px. Desktop i Tablet bez zmian.
 - Sekcja Intro ma stałe 85vh, więc przełącznik, kreska i rysunki stoją teraz 12 px niżej, a obrazki zostały w miejscu.
