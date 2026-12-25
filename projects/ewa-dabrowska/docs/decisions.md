@@ -4432,3 +4432,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Żeby nagłówek „Discover the art on site” nie wjeżdżał pod menu na niższych ekranach: sticky `xvrSBsd1Q` na P padding górny **60 px** (było 104), spacer `L8AIoLqmI` ukryty na P. Odstęp nagłówek - mapa dalej 80 px, wysokość sticky dalej 85vh.
 - Sprawdzone na canvasie: 4 mapy na 390, jedna na 360. Preview nie sprawdzone. Nieopublikowane.
 - Dolna linia paska nad stopką (Piotr, 2026-12-25): w wariancie „Navi footer” `dXwdV8c94` (pokazywany nad odsłoniętą stopką przez override withNaviReveal) odręczna linia Navi-line `ELZCLCOFm` ma krycie 1 i kolor Night (jak napisy). W pozostałych wariantach bez zmian (krycie ze zmiennej Line opacity).
+
+## 2026-12-25 - ED Official, Work (Phone): paralaksa kolumn prac włączona - 🟡 do oceny w Preview
+- Prośba Piotra: „włącz paralakse na mobile”. Phone: column 1 `F3hhrDhwL` **92**, column 2 `Akx3aOsV0` **100** (propozycja z czatu). Desktop i Tablet bez zmian (88 / 92 / 96 / 100).
+- Dlaczego wcześniej była wyłączona (2026-12-09): 4 kolumny w siatce 2 × 2 nachodziłyby na siebie. Od 2026-12-15 na telefonie są tylko dwie kolumny obok siebie, więc ten powód odpadł.
+- Kolumna 1 zjeżdża na końcu listy o ok. 230-300 px, więc works-columns `c71iNjLDr` na Phone ma dolny padding **240 px** (było 120, teraz jak D/T), żeby ostatnia praca nie weszła na sekcję Locations.
+- Szacunek: przy końcu listy kolumna 1 kończy się ok. 80 px niżej niż kolumna 2. Prędkość 94 zrównałaby dół obu kolumn. Nieopublikowane.
