@@ -233,6 +233,7 @@ Ikony: zestaw z ikonami `Copy`, `Arrow Down`, `Facebook`, `Instagram` (+ własne
 
 ## Zasady przy rozbudowie
 
+- **Z Index Overlayów:** Main ma na stronach Z Index 8, nawigacja 10. Overlay na stronie musi mieć **9**, inaczej otwiera się niewidoczny pod treścią (błąd z 2026-12-25).
 - **Zdjęcia i grafiki na hover w liście prac (stała zasada Piotra, 2026-12-25):** wiersze 1-4 pokazują zdjęcie i grafikę **pod** wierszem, wiersze od 5 **nad** wierszem.
   Wyjątek: gdy wiersz stoi po przewinięciu tak wysoko, że zdjęcie nie zmieściłoby się w całości pod paskiem nawigacji (ucięłaby je krawędź ekranu albo pasek), pokazuje się **pod** wierszem.
   Zdjęcie na hover nigdy nie może być ucięte. Budowa: `decisions.md`, wpis z 2026-12-25 „Lista na Work”.
