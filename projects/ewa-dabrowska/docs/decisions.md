@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-25 · Figma: makiety strony Work (Grid) na 1200 / 810 / 390 - ✅ (czeka na obejrzenie przez Piotra)
+- Prośba Piotra: strona `/work` z ED Official przeniesiona do pliku „E.D. Web”, strona „Work official” (`1020:524`). Ramki: „Work - Desktop 1200” `1025:8`, „Work - Tablet 810” `1025:411`, „Work - Phone 390” `1025:814`.
+- Źródło: opublikowana strona, stan z 25.12 wieczorem. Teksty edytowalne, zdjęcia osobno, rysunki jako wektory, bez auto layoutu. Nie synchronizuje się z Framerem; we Framerze nic nie zmieniono.
+- Założenia: ekran 800 / 1080 / 844 px, kolumny prac bez paralaksy (stan przed przewinięciem), pasek nawigacji tylko na górze, film w stopce jako kadr z 8. sekundy.
+- Locations przewija się przez 4 miejsca, więc w makiecie strony jest Herd, a Słoneczny Stwór, Pełzacze i Kłos stoją jako osobne ramki po prawej (po 3 na breakpoint).
+- Widok List nie jest przeniesiony (Piotr nie wskazał widoku, zaczęliśmy od Grid).
+
 ### 2026-12-25 · Work, telefon: rysunki nad Grid / List mniejsze o 20% - ✅
 - Prośba Piotra. ED Official, tylko Phone, oba rysunki w skali 0,8 (kreski też są cieńsze o 20%). Stopy, lewa krawędź Słonecznego Stwora i prawa krawędź dzika zostały w miejscu.
 - Wykonanie: `WheF2hMkF` (Słoneczny Stwór) Scale 0,8; ramka ma teraz stały wymiar wektora 159,01 × 246,56, left -34, bottom -6,5 (wcześniej proporcje 0,65 i wysokość w %, przez co na canvasie rysunek stał gdzie indziej niż na stronie). `tXRDEnB9y` (Stado) Scale 0,8, a w krokach efektu scrolla skala zostaje 1 (na stronie obie skale się mnożą, więc 0,8 w obu miejscach daje 0,64).
