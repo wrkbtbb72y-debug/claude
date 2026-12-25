@@ -4499,3 +4499,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Nagłówek: ramka `EmsiUsbHd` na P wyrównanie **center** (D/T dalej do lewej).
 - Opublikowane i sprawdzone na żywo (393 × 745, wszystkie 4 mapy): pinezka, dymek i nagłówek na środku ekranu, brak przewijania w bok.
 - Podkreślenie w Nav link bliżej tekstu (Piotr, 2026-12-25): bottom -6 px → 0 px, na wszystkich breakpointach (jeden komponent), też w hoverze. Opublikowane.
+
+## 2026-12-25 - ED Official, Work, Locations: rozmiar rysunków Herd i Słoneczny Stwór na kafelkach
+- Prośba Piotra: na kafelkach Herd trochę za duży, Słoneczny Stwór trochę za mały. Zmienione na Desktop, Tablet i Phone.
+- **Herd -13 %** (w pliku 274 × 349: 206 × 135 → 179 × 118), **Słoneczny Stwór +15 %** (98 × 166 → 113 × 190, wysokość jak Kłos). Linia nóg, środek w poziomie i grubość linii bez zmian. Pełzacze i Kłos bez zmian.
+- Nowe maski w „tile graphic” `ToV51AwcH`, warstwa `alZ8MvF7n` (4 warianty, pliki `kafelek-*-v3.svg`); źródła w `content/grafiki/kafelki-locations/`, poprzednie wersje w historii repo.
+- Opublikowane i sprawdzone na żywo (1280, 820, 393).
