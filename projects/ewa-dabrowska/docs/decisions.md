@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-25 · Favicona: 6b-12 wgrana do ED Official - ✅ decyzja
+- Piotr wybrał 6b-12: biała zaokrąglona ramka, czarny kontur głowy z większymi falkami (obrys na zewnątrz), czarne rysy.
+- Wgrana w ustawieniach strony ED Official (wersja główna) jako PNG 64 × 64, ten sam plik dla jasnej i ciemnej karty. Wcześniej favicony nie było. Na żywo pojawi się dopiero po publikacji.
+- Źródło: `content/favicona/runda-5/6b-12.svg`. Osobnej ikony na ekran telefonu (Apple Touch Icon) nie ma.
+
 ### 2026-12-24 · Framer, robocza 4: zakładka Client z logotypem po lewej - ✅ zbudowana (25.12), 🟡 zleceniodawca do potwierdzenia u Ewy
 - Prośba Piotra: Client to zleceniodawca pracy, po lewej stronie zakładki jego logotyp (najlepiej SVG). To początek dopracowania czterech zakładek (Client, Specifications, Press, Location), mają być atrakcyjne wizualnie.
 - **Słoneczny Stwór:** organizatorem projektu „Zmiany zachodzą w ciszy i świetle. Nowa sztuka nad Wisłą” (2026) jest **Centrum Myśli Jana Pawła II**, a nie miasto. Współfinansowanie: m.st. Warszawa; dofinansowanie: MKiDN, Fundusz Promocji Kultury; Zarząd Zieleni to jeden z partnerów. Źródła: https://www.centrumjp2.pl/zmiany-zachodza-w-ciszy-i-swietle/ i https://waw4free.pl/informacja-2749-zmiany-zachodza-w-ciszy-i-swietle-nowa-sztuka-nad-wisla. Żadne nie mówi wprost „zleceniodawca”, dlatego na stronie jest „Organiser”. Potwierdza Ewa.
@@ -18,7 +23,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Wynik: 1 praca z nagrodą (Do siebie) i 1 wygrana w konkursie (Herd), do tego nagroda Entry za całokształt studiów. Źródła: `content/awards-press.md`.
 - 🟡 Propozycja Claude: to za mało na zmianę nazwy. Nagrodę pokazać przy samej pracy, a zbiorczo jako krótką listę w bio na About. Framer bez zmian.
 
-### 2026-12-24 · Favicona 6b z samym konturem (runda 5) - 🟡 Piotr wybiera
+### 2026-12-24 · Favicona 6b z samym konturem (runda 5) - ✅ wybrane 6b-12 (2026-12-25)
 - Piotr: białe tło, czarne rysy, a falki grzywy jako sam obrys tej samej grubości co rysy, na zewnątrz albo na środku krawędzi.
 - Sprawdzone: obrys na środku (6b-11) prawie dotyka brwi i zlewa się z nimi w 16 px, więc lepszy jest obrys na zewnątrz.
 - 6b-10 biała ramka, obrys na zewnątrz · 6b-11 to samo, obrys na środku · 6b-12 większe fale · 6b-13 bez ramki · 6b-14 bez ramki, większe fale · 6b-15 odwrócona (biały kontur na czerni).

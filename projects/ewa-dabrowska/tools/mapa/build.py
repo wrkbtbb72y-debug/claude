@@ -53,16 +53,16 @@ AREAS = [
    ('Komplet stanów: default, hover, focus, pressed', C)],
   ['Zamienić luźne linki w komponenty', 'Strzałka przy View selected works']),
  ('Cała strona', 'rekonstrukcja-drzewa',
-  ['8 stylów tekstu', 'Animacje wymagane w kursie', 'Opisy zdjęć i linków'],
+  ['8 stylów tekstu', 'Animacje wymagane w kursie', 'Opisy zdjęć i linków', 'Favicon (głowa Słonecznego Stwora)'],
   [('Domena i zgoda na publikację', P),
-   ('Wybrać favicon: numer 4, 5 lub 6', P), ('Obrazek do udostępniania', C), ('Tytuły i opisy podstron', C), ('Struktura i nazwy warstw według kursu', C),
+   ('Obrazek do udostępniania', C), ('Tytuły i opisy podstron', C), ('Struktura i nazwy warstw według kursu', C),
    ('Usunąć strony testowe i robocze', C), ('Test od 1920 do 390 px', C)],
   ['Język polski (na sam koniec)', 'Strona 404', 'Własny kursor i przejścia między stronami', 'Analityka i dane dla wyszukiwarek']),
 ]
 STAGES = [('Budowa stron', 'Home, Work, strona pracy i About stoją', 'done'),
  ('Dopracowanie wyglądu', 'Tu jesteś. Głównie Home, strona pracy i About', 'here'),
  ('Treści od Ewy', 'E-mail, linki, zgoda na opisy i bio', ''),
- ('Porządki pod kurs', 'Favicon, tytuły, warstwy, hover', ''),
+ ('Porządki pod kurs', 'Obrazek do udostępniania, tytuły, warstwy, hover', ''),
  ('Test i wysłanie', 'Preview, domena, publikacja, zaliczenie', '')]
 TERAZ = [
  ('Zatwierdź wygląd strony pracy', 'Obejrzyj robocza 4 w Preview: paralaksę, galerię, zakładki i koniec strony. Potem ten układ trafi na wszystkie prace.',
@@ -74,8 +74,8 @@ TERAZ = [
 # 21 warunków: 2 = spełniony, 1 = częściowo, 0 = brak
 KURS = {3: 'Teksty: brakuje opisów prac', 5: 'Header, main, section i footer na każdej stronie', 6: 'Wrappery z maksymalną szerokością',
  7: 'Test od 1920 do 390 px', 10: 'Wszystkie kolory ze stylów', 11: 'Stopka jako komponent', 12: 'Hover na każdym przycisku',
- 16: 'Tytuły i opisy podstron', 17: 'Favicon i obrazek do udostępniania', 18: 'Nazwy wszystkich warstw', 19: 'Znaczniki elementów'}
-KZERO = {7, 17}
+ 16: 'Tytuły i opisy podstron', 17: 'Obrazek do udostępniania (favicon gotowy)', 18: 'Nazwy wszystkich warstw', 19: 'Znaczniki elementów'}
+KZERO = {7}
 
 e = html.escape
 def icon(n):
