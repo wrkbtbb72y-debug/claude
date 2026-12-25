@@ -4401,8 +4401,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - Podkreślenie bieżącej strony w górnej nawigacji (Piotr, 2026-12-25): natywny styl linku `Nav Link Current` `GAy8YyGbg` ze stanem Current (lekcja Klika 7.07). Linki Work i About przeniesione z ramek `R8FL3377K` / `PahSkIvHN` na teksty `vhC2TL65T` / `NYAiQO8T1`. Styl nie ma koloru, więc kolor tekstu dalej daje wariant paska (biały/czarny/szary). Framer zaznacza tylko dokładną stronę: na /work i /about tak, na stronach pojedynczych prac (/work/...) Work nie jest podkreślony. Do sprawdzenia w Preview.
 
-## 2026-12-25 - ED Official, Locations (Work): zanik dołu ryciny Herd - podgląd, czeka na akceptację
+## 2026-12-25 - ED Official, Locations (Work): zanik dołu ryciny Herd
 - Prośba Piotra: dół mapy Herd ma płynnie zanikać jak u Słonecznego Stwora. Robić **edycją samego pliku grafiki**, nie warstwami / maskami we Framerze, i zachować oryginał.
 - Oryginał (plik z Framera, `vrKVQX9Gy8DXTA19IchyZhnIlD0.webp`): project-files `ewa-dabrowska/mapa-przyciecie/oryginaly/herd-oryginal-przed-zanikiem-2026-12-25.webp`.
 - Nowy plik `1_herd-zanik.webp` (3540 × 1570, ten sam folder): przezroczystość maleje od ok. 850 px do zera przy ok. 1520 px, krzywa zmierzona ze Słonecznego Stwora (ok. 65 % przy 1075, 36 % przy 1275, 15 % przy 1425). Powyżej 790 px bez zmian. Podgląd: `herd-zanik-podglad-2026-12-25.png`.
-- Framer jeszcze **bez zmian**. Po akceptacji: podmienić wypełnienie warstwy „1 Herd” `S2VlwTTIX` we wszystkich 12 wariantach map frame `R9mXNEqJ8`.
+- Piotr (po podglądzie): „jest dobrze, tylko odrobinę mocniej, ale nie na większym obszarze”. Ten sam obszar, krzywa podniesiona do potęgi 1,35: plik **`1_herd-zanik2.webp`** (podgląd `herd-zanik2-podglad-2026-12-25.png`).
+- **Podmienione w ED Official** (`2Y5QAMcFC1AfpZezdjMHDwWAZM.webp`): warstwa „1 Herd” `S2VlwTTIX`, wszystkie 12 wariantów map frame `R9mXNEqJ8`. Alt-text, kadr i pinezka bez zmian. Nieopublikowane.
