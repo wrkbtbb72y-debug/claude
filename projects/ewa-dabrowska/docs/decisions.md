@@ -4446,8 +4446,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - „map size” `NOH91HC_L` na P: min. wysokość **370 px** (było 260), żeby na niskich telefonach nie ucinało góry rysunku. Wysokość 50vh i marginesy 16 px bez zmian.
 - Sprawdzone na canvasie: 4 mapy na 390. Preview nie sprawdzone. Nieopublikowane.
 
-## 2026-12-25 - ED Official, Work (iPhone): „strona przesuwa się na boki” - 🟡 czeka na próbę Piotra
+## 2026-12-25 - ED Official, Work (iPhone): „strona przesuwa się na boki” - ✅ zamknięte
 - Zgłoszenie (Piotr, nagranie z iPhone'a, opublikowana strona): /work daje się lekko przesunąć w lewo i prawo.
 - Pomiar nagrania: cały widok, razem z przypiętym paskiem nawigacji i przyciskiem edycji, przeskakuje o ok. 1,3 px, a treść jest o ok. 0,3-0,4 % większa niż powinna. To wygląda na minimalnie powiększony widok w Safari (np. po niedokończonym geście dwoma palcami), a nie na element wystający poza ekran.
 - Pomiar opublikowanej strony (Chromium, szer. 390 / 393 / 402 / 430, góra strony i Locations): szerokość strony = szerokość ekranu, przewijanie w bok 0 px. Grafiki Stado i Słoneczny Stwór oraz mapa wychodzą poza swoje ramki, ale są przycinane (clip). W Safari nie sprawdzone.
 - We Framerze nic nie zmienione. Próba: nowa karta prywatna, /work, przesunąć jednym palcem w bok. Jeśli dalej się rusza, szukać dalej po stronie Safari. Nie blokować powiększania strony (dostępność).
+- (cd.) Piotr, 2026-12-25: „Już jest ok”. Bez zmian we Framerze.
