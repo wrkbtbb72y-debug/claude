@@ -233,6 +233,9 @@ Ikony: zestaw z ikonami `Copy`, `Arrow Down`, `Facebook`, `Instagram` (+ własne
 
 ## Zasady przy rozbudowie
 
+- **Zdjęcia i grafiki na hover w liście prac (stała zasada Piotra, 2026-12-25):** wiersze 1-4 pokazują zdjęcie i grafikę **pod** wierszem, wiersze od 5 **nad** wierszem.
+  Wyjątek: gdy wiersz stoi po przewinięciu tak wysoko, że zdjęcie nie zmieściłoby się w całości pod paskiem nawigacji (ucięłaby je krawędź ekranu albo pasek), pokazuje się **pod** wierszem.
+  Zdjęcie na hover nigdy nie może być ucięte. Budowa: `decisions.md`, wpis z 2026-12-25 „Lista na Work”.
 - Nowe sekcje: tło czarne lub białe, etykieta sekcji presetem **Heading 3** + linia
   pozioma (jak „Explore projects” / „My Journey”).
 - Listy numerowane: wzór Practice (numer 01–04 drobnym groteskiem + tytuł **Practice Title**,
