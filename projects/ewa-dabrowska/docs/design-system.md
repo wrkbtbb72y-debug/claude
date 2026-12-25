@@ -161,7 +161,7 @@ Link style: `Contact Email Link` (`JrZOvXHMr`).
 
 Link style `Sans Link Underline` (`HRmu0PwHt`, 2026-12-24): podkreślony, bez podkreślenia na hover; link „All works” w nawigacji projektu (robocza 3).
 
-Komponent `Zakładka (akordeon)` (`JXG_7P92N`, 2026-12-24): warianty Zamknięta / Otwarta (klik w wiersz przełącza), kontrolki Tytuł, 3 × Etykieta / Wartość (wiersz bez wartości znika), „Układ mobilny” (bez lewej połowy; włączone na Phone).
+Komponent `Zakładka (akordeon)` (`JXG_7P92N`, 2026-12-24): warianty Zamknięta / Otwarta (klik w wiersz przełącza), kontrolki Tytuł, 3 × Etykieta / Wartość (wiersz bez wartości znika), „Układ mobilny” (bez lewej połowy; włączone na Phone), „Logo (po lewej)” 280 px i „Logo na telefonie (nad tekstem)” 260 px (puste = brak logo).
 
 **Fonty w użyciu:** Instrument Serif i Instrument Sans (Google, licencja OK), Syne, Inter.
 ABC Diatype Trial zastąpiony Instrument Sans 2026-12-09 (wagi 300 → 400, bo Instrument Sans zaczyna się od 400; 500 bez zmian).

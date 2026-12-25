@@ -36,7 +36,8 @@
 | Zatwierdzić **robocza 4** w Preview (`/sun-creature-robocza-4`: nowy układ na 3 rozmiarach, galeria pozioma, zakładki, Previous / Next nad niższą stopką) | 31.12, decyzja |
 | Szerokie zdjęcia: osobny kadr albo inne zdjęcie na telefon (Piotr: „później wrócimy”) | później |
 | Przenieść zatwierdzony układ na `/work/:slug` (szablon `gPOasLPSY`) | 31.12 |
-| Zakładki Słonecznego Stwora: klient, wymiary, artykuły | 31.12, od Ewy |
+| Zakładki Słonecznego Stwora: klient (potwierdzić Centrum Myśli Jana Pawła II), wymiary, artykuły | 31.12, od Ewy |
+| Zleceniodawca do każdej pracy (zakładka Client, z logotypem) | od Ewy |
 | Sekcja o lokalizacji na 4 stronach (Herd, Słoneczny Stwór, Pełzacze, Kłos) | 31.12 |
 | Opisy prac: w Official puste (teksty są w ED robocze, czekają na akceptację Ewy) **[K 3]** | 31.12 |
 | Krótkie teksty: brak w 4 pracach, Słoneczny Stwór ma tekst Płanetnika **[K 3]** | 31.12 |
