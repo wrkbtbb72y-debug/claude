@@ -4422,6 +4422,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-25 - ED Official, Locations (Work): Tablet - mapy wyższe, przycięte po bokach
 - Prośba Piotra: na tablecie ryciny przycięte z lewej i z prawej, żeby zajmowały więcej wysokości ekranu; pinezka w tym samym miejscu rysunku, ale mniej więcej na środku pierwszej kolumny z works-columns.
 - Tablet: mapa ma **70vh** wysokości (wcześniej ok. 339 px przy szer. 810) i boczne marginesy 24 px (Piotr: „Chce marginesy/paddingi boczne”; pierwsza wersja sięgała do krawędzi ekranu). Pinezka na 10,7 % szerokości treści = **1/3 szerokości kolumny 1** od lewej (Piotr, późniejsza zmiana; wcześniej środek kolumny). Desktop i Phone wyglądają jak dotąd.
-- Budowa: w sticky `xvrSBsd1Q` nowa ramka **„map position”** `f221NCSB3` (100 %) → **„map size”** `NOH91HC_L` (D 100 %, max 1403, proporcje 2,25; P 178,5 %, 2,25; T 100 % × 70vh, overflow clip) → instancja map frame `sfWs_OIYt` (absolute, 100 % × 100 %; T szer. 114 %, środek X 43,18 %, dzięki czemu pinezka 21,51 % wypada na 10,7 % szerokości). **Rozmiar mapy zmieniaj w „map size”, nie w instancji.**
+- Budowa: w sticky `xvrSBsd1Q` nowa ramka **„map position”** `f221NCSB3` (100 %) → **„map size”** `NOH91HC_L` (D 100 %, max 1403, proporcje 2,25; P od wpisu niżej: 100 % × 50vh; T 100 % × 70vh, overflow clip) → instancja map frame `sfWs_OIYt` (absolute, 100 % × 100 %; T szer. 114 %, środek X 43,18 %, dzięki czemu pinezka 21,51 % wypada na 10,7 % szerokości). **Rozmiar mapy zmieniaj w „map size”, nie w instancji.**
 - W map frame `R9mXNEqJ8` cztery ryciny (12 wariantów) mają punkt kadru **21,51 % / 44,76 %** = pozycja pinezki. Dzięki temu pinezka trafia w to samo miejsce rysunku przy każdym przycięciu. **Zmiana pozycji pinezki = zmień też punkt kadru.**
 - Sprawdzone na canvasie: 4 mapy na 810, dwie mapy w poziomie 1180. Preview nie sprawdzone. Nieopublikowane.
+
+## 2026-12-25 - ED Official, Locations (Work): Phone - mapy wyższe, przycięte jak na tablecie
+- Prośba Piotra: „na mobile zrób podobnie z obrazkami mapy”. Phone: mapa **50vh** (min. 260 px; wcześniej ok. 284 px przy szer. 390), marginesy boczne 16 px, pinezka w 1/3 szerokości pierwszej z 2 kolumn works-columns (16,1 % szerokości treści).
+- „map size” `NOH91HC_L` na P: 100 % × 50vh, min. wys. 260 px, overflow clip; instancja `sfWs_OIYt`: szer. 108 %, środek X 46,9 %.
+- Żeby nagłówek „Discover the art on site” nie wjeżdżał pod menu na niższych ekranach: sticky `xvrSBsd1Q` na P padding górny **60 px** (było 104), spacer `L8AIoLqmI` ukryty na P. Odstęp nagłówek - mapa dalej 80 px, wysokość sticky dalej 85vh.
+- Sprawdzone na canvasie: 4 mapy na 390, jedna na 360. Preview nie sprawdzone. Nieopublikowane.
