@@ -4493,3 +4493,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Pinezka w 6 wariantach „(Phone)” map frame: **26 × 35 px** (było 20 × 27), przypięta czubkiem, więc wskazuje to samo miejsce. Ramki pinezki i dymka szer. 26, dymek bottom **43 px** (dalej 8 px nad pinezką).
 - Nagłówek: ramka `EmsiUsbHd` na P wyrównanie **center** (D/T dalej do lewej).
 - Opublikowane i sprawdzone na żywo (393 × 745, wszystkie 4 mapy): pinezka, dymek i nagłówek na środku ekranu, brak przewijania w bok.
+- Podkreślenie w Nav link bliżej tekstu (Piotr, 2026-12-25): bottom -6 px → 0 px, na wszystkich breakpointach (jeden komponent), też w hoverze. Opublikowane.
