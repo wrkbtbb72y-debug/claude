@@ -4480,3 +4480,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Pomiar opublikowanej strony (Chromium, szer. 390 / 393 / 402 / 430, góra strony i Locations): szerokość strony = szerokość ekranu, przewijanie w bok 0 px. Grafiki Stado i Słoneczny Stwór oraz mapa wychodzą poza swoje ramki, ale są przycinane (clip). W Safari nie sprawdzone.
 - We Framerze nic nie zmienione. Próba: nowa karta prywatna, /work, przesunąć jednym palcem w bok. Jeśli dalej się rusza, szukać dalej po stronie Safari. Nie blokować powiększania strony (dostępność).
 - (cd.) Piotr, 2026-12-25: „Już jest ok”. Bez zmian we Framerze.
+
+## 2026-12-25 - ED Official, Locations (Work, Phone): większa pinezka, nagłówek na środku
+- Prośba Piotra: na telefonie pinezka trochę większa, a „Discover the art on site” wyśrodkowany względem szerokości.
+- Pinezka w 6 wariantach „(Phone)” map frame: **26 × 35 px** (było 20 × 27), przypięta czubkiem, więc wskazuje to samo miejsce. Ramki pinezki i dymka szer. 26, dymek bottom **43 px** (dalej 8 px nad pinezką).
+- Nagłówek: ramka `EmsiUsbHd` na P wyrównanie **center** (D/T dalej do lewej).
+- Opublikowane i sprawdzone na żywo (393 × 745, wszystkie 4 mapy): pinezka, dymek i nagłówek na środku ekranu, brak przewijania w bok.
