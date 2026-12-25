@@ -4431,6 +4431,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - „map size” `NOH91HC_L` na P: 100 % × 50vh, min. wys. 260 px, overflow clip; instancja `sfWs_OIYt`: szer. 108 %, środek X 46,9 %.
 - Żeby nagłówek „Discover the art on site” nie wjeżdżał pod menu na niższych ekranach: sticky `xvrSBsd1Q` na P padding górny **60 px** (było 104), spacer `L8AIoLqmI` ukryty na P. Odstęp nagłówek - mapa dalej 80 px, wysokość sticky dalej 85vh.
 - Sprawdzone na canvasie: 4 mapy na 390, jedna na 360. Preview nie sprawdzone. Nieopublikowane.
+- Dolna linia paska nad stopką (Piotr, 2026-12-25): w wariancie „Navi footer” `dXwdV8c94` (pokazywany nad odsłoniętą stopką przez override withNaviReveal) odręczna linia Navi-line `ELZCLCOFm` ma krycie 1 i kolor Night (jak napisy). W pozostałych wariantach bez zmian (krycie ze zmiennej Line opacity).
 
 ## 2026-12-25 - ED Official, Work (Phone): paralaksa kolumn prac włączona - 🟡 do oceny w Preview
 - Prośba Piotra: „włącz paralakse na mobile”. Phone: column 1 `F3hhrDhwL` **92**, column 2 `Akx3aOsV0` **100** (propozycja z czatu). Desktop i Tablet bez zmian (88 / 92 / 96 / 100).
