@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-25 · Work, telefon: odstęp od kreski do obrazków w Grid 28 px - ✅ (wartość Piotra, zastępuje 40 px)
+- Wykonanie (ED Official, tylko Phone): `view-switch-bar` `p9JAqmb4w` padding dolny 28 (było 40), a `works-list` `uUEzf1run` padding górny 12, żeby widok List miał dalej 40 px. Desktop i Tablet bez zmian.
+- Sekcja Intro ma stałe 85vh, więc przełącznik, kreska i rysunki stoją teraz 12 px niżej, a obrazki zostały w miejscu.
+
 ### 2026-12-25 · ED Official: publikacja po każdej zmianie, bez pytania - ✅
 - Piotr: „Publikuj po zmianach”, a na pytanie, czy publikować samemu po każdej kolejnej zmianie bez pytania: „Tak”. Dotyczy tylko ED Official, nie ED robocze. Zasada w `CLAUDE.md` projektu.
 - Opublikowane tego dnia (wersja `5c087dba4`): od poprzedniej publikacji zmieniła się tylko strona Work (kreska pod Grid / List i odstęp do obrazków na telefonie). Sprawdzone na żywo w rozmiarze telefonu, widoki Grid i List: kreska na tej samej wysokości w obu, odstęp od długiej kreski do obrazków 40 px.
