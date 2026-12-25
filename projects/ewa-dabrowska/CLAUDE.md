@@ -20,7 +20,7 @@ są względem tego folderu** (np. `docs/brief.md` = `projects/ewa-dabrowska/docs
 - **Figma „E.D. Web”** (makiety, logo, grafiki): https://www.figma.com/design/vsT7YlvsonKK7PozxBOnsw/E.D.-Web (file key `vsT7YlvsonKK7PozxBOnsw`). Strona „projekty” (`961:3`): statyczna makieta Sun Creature 1200 (stan z 23.12) i 5 wariantów strony projektu (A `972:2`, B `972:197`, C `972:382`, D `974:2`, E `981:2`).
   Strony m.in.: `stopka` (605:2), **`footer`** (818:2, 2026-12-16: odwzorowanie obecnej stopki + warianty mobile), **`About`** (822:2: od 2026-12-19 aktualne makiety strony About z ED Official - Desktop `950:194`, Tablet `950:494`, Phone `950:814`; stare warianty A-D w ramce „Nieaktualne” `946:2`, opis w `docs/about-inspiracje.md`), `logo`, `grafiki`, `Aktualna strona`.
 - **Termin (priorytet przy planowaniu prac):** **do 31.12.2026** strona skończona albo przynajmniej gotowa do publikacji i wysłania na zaliczenie kursu KLIKA (Piotr, 2026-12-19); po 31.12 możliwe dalsze zmiany.
-- **Produkcja:** jeszcze nieopublikowana — domena: _TODO_
+- **Produkcja:** ED Official jest opublikowany pod https://heavy-professionals-102233.framer.app (adres Framera); własna domena: _TODO_
 - **Materiały od artystki (Google Drive):** portfolio PDF, zdjęcia Ewy, zdjęcia prac —
   https://drive.google.com/drive/folders/1ODdjKarffSbNv4YrUwelKkm0PLBD317T
 - **Język rozmowy z Claude:** polski. **Język treści na stronie:** patrz `docs/content-guidelines.md`.
@@ -63,12 +63,13 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
 - Strona Home ma rozbudowane triggery scrolla — po każdej zmianie sprawdź, czy kotwice
   z `docs/framer-map.md` nadal istnieją.
 - **Plan Framera nie obejmuje branchy** — każda zmiana trafia od razu do głównej wersji projektu.
-  Strona nie jest opublikowana; przed zmianą istniejących elementów zrób screenshot „przed”, po zmianie
+  Przed zmianą istniejących elementów zrób screenshot „przed”, po zmianie
   „po”, i powiedz Piotrowi, że cofnięcie jest w historii wersji Framera.
 - CMS: kolekcje **Works** (28 prac) i **Exhibitions** (18 wystaw) — ID pól w `docs/framer-map.md`.
   Prace na Home są nadal wpięte ręcznie na canvasie (nie z CMS).
 - **Zrzuty całej strony dla Piotra: ciemne tło naokoło strony** (stała zasada, 2026-12-24). Strona jest biała i zlewa się z tłem, więc przed wysłaniem dodaj ciemny margines ze wszystkich stron (np. Pillow: płótno `#1B1B1B`, ok. 80 px przy szerokości 1200). Samej strony we Framerze nie zmieniaj. Stopkę Framer pokazuje osobno (szablon), więc doklej ją na dole zrzutu.
-- **Animacje i efekty scrolla sprawdzaj zawsze w podglądzie (Preview), nie tylko na canvasie** (stała zasada Piotra, 2026-12-15). Screenshoty z canvasu nie pokazują animacji ani efektów scrolla. Sposób: przeglądarka w aplikacji Claude na komputerze Piotra (narzędzia `Claude_Browser`) - otwórz projekt we Framerze, uruchom Preview, przewiń i nagraj/obejrzyj klatki. Wymaga zalogowania Piotra do Framera w tej przeglądarce. Strony nie publikować bez wyraźnego polecenia.
+- **Animacje i efekty scrolla sprawdzaj zawsze w podglądzie (Preview), nie tylko na canvasie** (stała zasada Piotra, 2026-12-15). Screenshoty z canvasu nie pokazują animacji ani efektów scrolla. Sposób: przeglądarka w aplikacji Claude na komputerze Piotra (narzędzia `Claude_Browser`) - otwórz projekt we Framerze, uruchom Preview, przewiń i nagraj/obejrzyj klatki. Wymaga zalogowania Piotra do Framera w tej przeglądarce. Po publikacji ED Official można też sprawdzić opublikowaną stronę przeglądarką w chmurze.
+- **Publikowanie ED Official: po każdej skończonej i sprawdzonej zmianie publikuj sam, bez pytania** (stała zgoda Piotra, 2026-12-25; wyjątek od ogólnej zasady z głównego `CLAUDE.md`). Publikacja obejmuje cały projekt, więc najpierw sprawdź listę zmian (`api.publishing.status()`); jeśli jest tam coś wyraźnie niedokończonego (np. z innego wątku), najpierw napisz o tym Piotrowi. Po publikacji obejrzyj stronę na żywo. **ED robocze: zgoda nie obejmuje**, tam publikacja tylko na wyraźne polecenie.
 - **Bez kodu: tylko natywne narzędzia Framera** (prośba Piotra, 2026-12-05; potwierdzone 2026-12-16; to wybór Piotra, kurs KLIKA kodu nie zabrania, zob. `docs/kurs-klika.md`) - bez komponentów kodowych, code overrides i custom code. Jeśli czegoś naprawdę nie da się zrobić natywnie, **najpierw powiedz Piotrowi, zanim zaczniesz**.
   Wyjątki (2026-12-19, decisions.md): gotowy komponent Copy Clipboard przy mailu w stopce oraz komponenty kodowe do animacji grafik intro na `/about` i `/projects`.
   **Wyjątek (zgoda Piotra, 2026-12-19):** gotowy komponent Framera **Copy Clipboard** (z menu Insert, bez pisania kodu) - przycisk kopiowania maila w stopce.
