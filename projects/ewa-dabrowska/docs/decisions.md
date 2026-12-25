@@ -4505,3 +4505,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Herd -13 %** (w pliku 274 × 349: 206 × 135 → 179 × 118), **Słoneczny Stwór +15 %** (98 × 166 → 113 × 190, wysokość jak Kłos). Linia nóg, środek w poziomie i grubość linii bez zmian. Pełzacze i Kłos bez zmian.
 - Nowe maski w „tile graphic” `ToV51AwcH`, warstwa `alZ8MvF7n` (4 warianty, pliki `kafelek-*-v3.svg`); źródła w `content/grafiki/kafelki-locations/`, poprzednie wersje w historii repo.
 - Opublikowane i sprawdzone na żywo (1280, 820, 393).
+
+## 2026-12-25 - ED Official, Work, Locations: grafiki na kafelkach do ręcznego przesuwania
+- Prośba Piotra: ramka każdej grafiki w rozmiarze samej grafiki i ręczne ustawianie położenia osobno dla każdego kafelka. Wcześniej ramka była wielkości pola 274 × 349, a miejsce rysunku było zaszyte w pliku SVG.
+- Teraz w komponencie „tile graphic” `ToV51AwcH` warstwa „graphic” `alZ8MvF7n` ma w każdym wariancie rozmiar rysunku i położenie w % (centerAnchorX/Y). Przesunięcie lub zmiana rozmiaru tej warstwy działa od razu na stronie; grubość linii się nie skaluje.
+- 12 niezależnych wariantów: rząd 1 komputer (Herd, Słoneczny Stwór, Kłos, Pełzacze), rząd 2 „(Tablet)” (nowe: `SXE79RHWI`, `G5KbOPbrm`, `F_WwMyFxu`, `VTGWjZds0`), rząd 3 „(Phone)”. Kafelki na Work mają na tablecie ustawione warianty „(Tablet)”.
+- **Nie nadpisywać położeń ani rozmiarów z pamięci** - Piotr ustawia je ręcznie, zawsze najpierw odczytać stan.
+- Herd (komputer) to wariant główny: Tablet i Phone mają celowo wartości różne o 0,01 %, żeby nie dziedziczyły jego przesunięć.
+- Maski przycięte do rysunku: `content/grafiki/kafelki-locations/ramka/` (pliki bez „ramka” to wersje z pełnym polem 274 × 349).
+- Wygląd bez zmian (porównanie na żywo przed/po: 1280, 820, 393). Opublikowane.
