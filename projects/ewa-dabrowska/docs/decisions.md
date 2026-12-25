@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-25 · Work, telefon: kreska pod Grid / List bliżej napisu - ✅ (obejrzane na canvasie, bez Preview)
+- Prośba Piotra: na telefonie kreska pod aktywnym napisem trochę bliżej. Wartość dobrał Claude.
+- Wykonanie (ED Official, tylko Phone): `active-underline` pod Grid `KLzatwPsr` i pod List `m7JJyr3cM` mają bottom 3 px (było 0), czyli kreska 3 px wyżej: ok. 4,5 px pod literami zamiast ok. 7,5 px. Desktop i Tablet bez zmian.
+
 ### 2026-12-25 · Favicona: 6b-12 wgrana do ED Official - ✅ decyzja
 - Piotr wybrał 6b-12: biała zaokrąglona ramka, czarny kontur głowy z większymi falkami (obrys na zewnątrz), czarne rysy.
 - Wgrana w ustawieniach strony ED Official (wersja główna) jako PNG 64 × 64, ten sam plik dla jasnej i ciemnej karty. Wcześniej favicony nie było. Na żywo pojawi się dopiero po publikacji.
