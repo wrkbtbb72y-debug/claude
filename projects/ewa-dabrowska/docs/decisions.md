@@ -4437,4 +4437,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Prośba Piotra: „włącz paralakse na mobile”. Phone: column 1 `F3hhrDhwL` **92**, column 2 `Akx3aOsV0` **100** (propozycja z czatu). Desktop i Tablet bez zmian (88 / 92 / 96 / 100).
 - Dlaczego wcześniej była wyłączona (2026-12-09): 4 kolumny w siatce 2 × 2 nachodziłyby na siebie. Od 2026-12-15 na telefonie są tylko dwie kolumny obok siebie, więc ten powód odpadł.
 - Kolumna 1 zjeżdża na końcu listy o ok. 230-300 px, więc works-columns `c71iNjLDr` na Phone ma dolny padding **240 px** (było 120, teraz jak D/T), żeby ostatnia praca nie weszła na sekcję Locations.
-- Szacunek: przy końcu listy kolumna 1 kończy się ok. 80 px niżej niż kolumna 2. Prędkość 94 zrównałaby dół obu kolumn. Nieopublikowane.
+- (cd.) Piotr: „może 92 dla I a 98 dla drugiej na mobile” - column 2 **98** (było 100). Szacunek: gdy koniec listy wjeżdża na ekran, kolumna 1 kończy się ok. 20 px niżej niż kolumna 2, potem różnica rośnie do ok. 80 px. Padding 240 wystarcza. Nieopublikowane.
