@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-25 · ED Official: publikacja po każdej zmianie, bez pytania - ✅
+- Piotr: „Publikuj po zmianach”, a na pytanie, czy publikować samemu po każdej kolejnej zmianie bez pytania: „Tak”. Dotyczy tylko ED Official, nie ED robocze. Zasada w `CLAUDE.md` projektu.
+- Opublikowane tego dnia (wersja `5c087dba4`): od poprzedniej publikacji zmieniła się tylko strona Work (kreska pod Grid / List i odstęp do obrazków na telefonie). Sprawdzone na żywo w rozmiarze telefonu, widoki Grid i List: kreska na tej samej wysokości w obu, odstęp od długiej kreski do obrazków 40 px.
+
 ### 2026-12-25 · Work, telefon: mniejszy odstęp od kreski do obrazków w widoku Grid - ✅ (obejrzane na canvasie, bez Preview)
 - Prośba Piotra. Wartość dobrał Claude: od długiej kreski pod Grid / List do pierwszych obrazków 40 px (było 60).
 - Wykonanie (ED Official, tylko Phone): `works-columns` `c71iNjLDr` padding górny 0 (było 20). Zostaje 40 px z paddingu dolnego `view-switch-bar` `p9JAqmb4w`, wspólnego z widokiem List, dlatego lista się nie przesunęła. Desktop i Tablet bez zmian.
