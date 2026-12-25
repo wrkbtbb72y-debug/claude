@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-25 · Stopka: nieruchomy kadr, gdy telefon nie odtwarza filmu - ✅ wdrożone, 🟡 do sprawdzenia na iPhonie Piotra
+- Zgłoszenie Piotra: na iPhonie w stopce zamiast animacji poklatkowej puste szare tło.
+- Ustalenia: plik (MP4 H.264, 1200×800, 13 s, 1,3 MB) i ustawienia (Muted, Playing, Loop, playsinline) są poprawne, w symulacji telefonu film gra. Najbardziej prawdopodobna przyczyna: tryb niskiego zużycia energii (żółta bateria na zrzucie), w którym iOS wstrzymuje autoodtwarzanie. Niepotwierdzone na iPhonie. Komponent nie miał obrazka zastępczego (Poster), więc nie było widać nic.
+- Wykonanie (ED Official, natywnie): w komponencie Video włączony Poster = pierwszy kadr filmu, w czterech szablonach: Navi-Footer `In3hCanw3`, robocza 2 `yh03K2yEw`, robocza 3 `WNuW6lbC3`, robocza 4 `hP8VFAHyr` (breakpointy dziedziczą). Opublikowane, wersja `3f8054445`.
+- Ograniczenie: poster nie uruchamia filmu w trybie oszczędzania, pokazuje tylko nieruchomy kadr. Gdyby animacja miała grać także wtedy: możliwość do sprawdzenia to animowany obraz (WebP / GIF) zamiast filmu.
+- **Zmiana filmu w stopce = zmień też Poster na pierwszy kadr nowego filmu.**
+
 ### 2026-12-25 · Figma: makiety strony Work (Grid) na 1200 / 810 / 390 - ✅ (czeka na obejrzenie przez Piotra)
 - Prośba Piotra: strona `/work` z ED Official przeniesiona do pliku „E.D. Web”, strona „Work official” (`1020:524`). Ramki: „Work - Desktop 1200” `1025:8`, „Work - Tablet 810” `1025:411`, „Work - Phone 390” `1025:814`.
 - Źródło: opublikowana strona, stan z 25.12 wieczorem. Teksty edytowalne, zdjęcia osobno, rysunki jako wektory, bez auto layoutu. Nie synchronizuje się z Framerem; we Framerze nic nie zmieniono.
