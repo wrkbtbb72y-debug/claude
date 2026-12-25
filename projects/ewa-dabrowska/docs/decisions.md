@@ -4418,3 +4418,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ## 2026-12-25 - ED Official, Locations (Work): przejście między mapami 1 s
 - Prośba Piotra: czas przenikania map 1,2 s → **1 s** na Desktop/Tablet (6 wariantów map frame `R9mXNEqJ8` bez „(Phone)”). Opóźnienie 0,2 s i krzywa 0.45, 0, 0.55, 1 bez zmian. Phone bez zmian: 0,8 s, opóźnienie 0,1 s. Pinezki i dymki bez zmian.
+
+## 2026-12-25 - ED Official, Locations (Work): Tablet - mapy wyższe, przycięte po bokach
+- Prośba Piotra: na tablecie ryciny przycięte z lewej i z prawej, żeby zajmowały więcej wysokości ekranu; pinezka w tym samym miejscu rysunku, ale mniej więcej na środku pierwszej kolumny z works-columns.
+- Tablet: mapa ma **70vh** wysokości (wcześniej ok. 339 px przy szer. 810) i sięga do obu krawędzi ekranu. Pinezka na 16 % szerokości treści = środek kolumny 1 (3 kolumny, odstęp 16). Desktop i Phone wyglądają jak dotąd.
+- Budowa: w sticky `xvrSBsd1Q` nowa ramka **„map position (Tablet: pin = column 1 center)”** `f221NCSB3` (D/P 100 %, T 32 %, wyrównanie do środka) → **„map size”** `NOH91HC_L` (D 100 %, max 1403, proporcje 2,25; P 178,5 %, 2,25; T 151 % × 70vh) → instancja map frame `sfWs_OIYt` (absolute, 100 % × 100 %; T szer. 232,45 %, dzięki czemu pinezka 21,51 % wypada na środku ramki „map size”). **Rozmiar mapy zmieniaj w „map size”, nie w instancji.**
+- W map frame `R9mXNEqJ8` cztery ryciny (12 wariantów) mają punkt kadru **21,51 % / 44,76 %** = pozycja pinezki. Dzięki temu pinezka trafia w to samo miejsce rysunku przy każdym przycięciu. **Zmiana pozycji pinezki = zmień też punkt kadru.**
+- Sprawdzone na canvasie: 4 mapy na 810, dwie mapy w poziomie 1180. Preview nie sprawdzone. Nieopublikowane.
