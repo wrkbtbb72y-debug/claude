@@ -4514,3 +4514,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Herd (komputer) to wariant główny: Tablet i Phone mają celowo wartości różne o 0,01 %, żeby nie dziedziczyły jego przesunięć.
 - Maski przycięte do rysunku: `content/grafiki/kafelki-locations/ramka/` (pliki bez „ramka” to wersje z pełnym polem 274 × 349).
 - Wygląd bez zmian (porównanie na żywo przed/po: 1280, 820, 393). Opublikowane.
+
+## 2026-12-25 - About, intro, Phone: grafika Ewy zmniejszona do 75 %
+
+- **Powód (Piotr, zrzut z iPhone'a):** na telefonie lewa brzoza wchodziła na nagłówek „A Sculptor Working with the Forest Floor”.
+- **Wykonanie:** instancja grafiki na Phone `HQkBcs2hPyW_kYintS` dostała `scale` 0.75 z punktem odniesienia dół-środek (`transformOriginX` 50 %, `transformOriginY` 100 %). Było 230 × 365,5 px, jest na ekranie ok. 173 × 274 px. Stopy zostają na linii ziemi, bo skalowanie idzie od dołu. Kreski grafiki są przez to cieńsze (1,41 → ok. 1,06 px), linia ziemi bez zmian (1,2 px). Desktop i Tablet bez zmian.
+- Najpierw 0.82 - na opublikowanej stronie przy ekranie 390 × 664 brzoza dalej prawie dotykała nagłówka, stąd 0.75 (odstęp ok. 30 px przy 664 px wysokości; na wyższych ekranach większy).
+- Sprawdzone na opublikowanej stronie (emulacja iPhone 14). Opublikowane - stała zgoda Piotra z 2026-12-25 na publikację ED Official po każdej skończonej zmianie.
+- **Znalezione, niezmieniane:** znaczki na korze dwóch prawych brzóz mają na stałe kolor `#AAA` i kreskę 1 px (51 ścieżek w wariancie „Variant 10”), a lewa brzoza używa tokenu „Grafiki liniowe” (czarny). To nie błąd wyświetlania, tylko różnica w rysunku. Do decyzji Piotra, czy ujednolicić.
