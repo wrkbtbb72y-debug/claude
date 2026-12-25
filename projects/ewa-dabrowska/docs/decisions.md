@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-25 · Figma: makiety strony About na 1200 / 810 / 390, obok Work - ✅ (czeka na obejrzenie przez Piotra)
+- Prośba Piotra. Plik „E.D. Web”, strona „Work official” (`1020:524`), na prawo od makiet Work: „About - Desktop 1200” `1031:242`, „About - Tablet 810” `1031:540`, „About - Phone 390” `1031:835`. Makiet Work nie zmieniano.
+- Źródło: opublikowana `/about` z ED Official, stan z 25.12 wieczorem. Teksty edytowalne, rysunki jako wektory, bez auto layoutu. We Framerze nic nie zmieniono.
+- Założenia: ekran 800 / 1080 / 844 px; zdanie „Sculptor and land artist…” od razu całe czarne, jako jeden tekst u góry sekcji (na stronie to osobne słowa, które ciemnieją i stoją przy przewijaniu); nawigacja tylko na górze; film w stopce jako kadr.
+
 ### 2026-12-25 · Stopka: nieruchomy kadr, gdy telefon nie odtwarza filmu - ✅ wdrożone, 🟡 do sprawdzenia na iPhonie Piotra
 - Zgłoszenie Piotra: na iPhonie w stopce zamiast animacji poklatkowej puste szare tło.
 - Ustalenia: plik (MP4 H.264, 1200×800, 13 s, 1,3 MB) i ustawienia (Muted, Playing, Loop, playsinline) są poprawne, w symulacji telefonu film gra. Najbardziej prawdopodobna przyczyna: tryb niskiego zużycia energii (żółta bateria na zrzucie), w którym iOS wstrzymuje autoodtwarzanie. Niepotwierdzone na iPhonie. Komponent nie miał obrazka zastępczego (Poster), więc nie było widać nic.
