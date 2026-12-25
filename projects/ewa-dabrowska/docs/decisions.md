@@ -4415,3 +4415,6 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Nowe pliki w project-files `ewa-dabrowska/mapa-przyciecie/`: `4_pelzacze-zanik3.webp`, `3_klos-zanik2.webp`, podgląd `pelzacze-klos-zanik-podglad-2026-12-25.png`. Poprzednie wersje z Framera: `oryginaly/pelzacze-przed-mocniejszym-zanikiem-2026-12-25.webp`, `oryginaly/klos-przed-mocniejszym-zanikiem-2026-12-25.webp`.
 - Podmienione w map frame `R9mXNEqJ8` we wszystkich 12 wariantach: „4 Pełzacze” `J0UKK4bEs` (`0oBOubszcCH9OQhWXt2brKm0eLM.webp`), „3 Kłos” `mjOuugfHX` (`KrJ3Q4Cy0CuBtJhegvIcrP0v2dw.webp`). Pinezki, kadr i alt-teksty bez zmian. Nieopublikowane.
 - (cd.) Piotr: „pełzacze ok, kłos trochę mocniej”. Kłos: ten sam obszar, krzywa bazowa do potęgi 2,0 (było 1,35) - plik `3_klos-zanik3.webp`, podgląd `klos-zanik3-podglad-2026-12-25.png`, w Framerze `PIYJuWcAxlHImZf5ocQI9ySg.webp` (12 wariantów). Pełzacze zaakceptowane.
+
+## 2026-12-25 - ED Official, Locations (Work): przejście między mapami 1 s
+- Prośba Piotra: czas przenikania map 1,2 s → **1 s** na Desktop/Tablet (6 wariantów map frame `R9mXNEqJ8` bez „(Phone)”). Opóźnienie 0,2 s i krzywa 0.45, 0, 0.55, 1 bez zmian. Phone bez zmian: 0,8 s, opóźnienie 0,1 s. Pinezki i dymki bez zmian.
