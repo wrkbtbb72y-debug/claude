@@ -4438,3 +4438,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Dlaczego wcześniej była wyłączona (2026-12-09): 4 kolumny w siatce 2 × 2 nachodziłyby na siebie. Od 2026-12-15 na telefonie są tylko dwie kolumny obok siebie, więc ten powód odpadł.
 - Kolumna 1 zjeżdża na końcu listy o ok. 230-300 px, więc works-columns `c71iNjLDr` na Phone ma dolny padding **240 px** (było 120, teraz jak D/T), żeby ostatnia praca nie weszła na sekcję Locations.
 - (cd.) Piotr: „może 92 dla I a 98 dla drugiej na mobile” - column 2 **98** (było 100). Szacunek: gdy koniec listy wjeżdża na ekran, kolumna 1 kończy się ok. 20 px niżej niż kolumna 2, potem różnica rośnie do ok. 80 px. Padding 240 wystarcza. Nieopublikowane.
+
+## 2026-12-25 - ED Official, Locations (Work, Phone): pinezka na środku ekranu, dymek nad nią
+- Prośba Piotra: na telefonie pinezka na środku szerokości ekranu, a dymek z lokalizacją nad nią, wycentrowany względem pinezki. Zastępuje pinezkę w 1/3 pierwszej kolumny (tylko Phone; Tablet zostaje w 1/3, Desktop bez zmian).
+- Instancja map frame `sfWs_OIYt` na P: szer. **233 %**, środek X **116,38 %** (pinezka 21,51 % wypada na 50 %). Mniejsza szerokość odsłoniłaby puste miejsce z lewej.
+- Dymki w 6 wariantach „(Phone)” map frame: środek X 50 %, bottom **35 px** (8 px nad pinezką 27 px); wcześniej left 27, bottom -6.
+- „map size” `NOH91HC_L` na P: min. wysokość **370 px** (było 260), żeby na niskich telefonach nie ucinało góry rysunku. Wysokość 50vh i marginesy 16 px bez zmian.
+- Sprawdzone na canvasie: 4 mapy na 390. Preview nie sprawdzone. Nieopublikowane.
