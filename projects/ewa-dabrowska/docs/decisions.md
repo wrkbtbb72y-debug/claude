@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-25 · Work, telefon: mniejszy odstęp od kreski do obrazków w widoku Grid - ✅ (obejrzane na canvasie, bez Preview)
+- Prośba Piotra. Wartość dobrał Claude: od długiej kreski pod Grid / List do pierwszych obrazków 40 px (było 60).
+- Wykonanie (ED Official, tylko Phone): `works-columns` `c71iNjLDr` padding górny 0 (było 20). Zostaje 40 px z paddingu dolnego `view-switch-bar` `p9JAqmb4w`, wspólnego z widokiem List, dlatego lista się nie przesunęła. Desktop i Tablet bez zmian.
+
 ### 2026-12-25 · Work, telefon: kreska pod Grid / List bliżej napisu - ✅ (obejrzane na canvasie, bez Preview)
 - Prośba Piotra: na telefonie kreska pod aktywnym napisem trochę bliżej. Wartość dobrał Claude.
 - Wykonanie (ED Official, tylko Phone): `active-underline` pod Grid `KLzatwPsr` i pod List `m7JJyr3cM` mają bottom 3 px (było 0), czyli kreska 3 px wyżej: ok. 4,5 px pod literami zamiast ok. 7,5 px. Desktop i Tablet bez zmian.
