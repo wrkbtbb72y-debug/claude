@@ -160,7 +160,7 @@ duże zdanie po lewej na 404, 2026-12-02). Próg telefonu w tych stylach: 810 px
 Link style: `Contact Email Link` (`JrZOvXHMr`).
 
 Link style `Sans Link Underline` (`HRmu0PwHt`, 2026-12-24): podkreślony, bez podkreślenia na hover; link „All works” w nawigacji projektu (robocza 3).
-Link style `Nav Link Current` (`GAy8YyGbg`, 2026-12-25): bez koloru (kolor zostaje z wariantu paska), normalnie bez podkreślenia, w stanie Current podkreślenie 1 px, odstęp 5 px. Na tekstach Work i About w komponencie navi-top (link przeniesiony z ramki na tekst, bo stan Current działa tylko na linkach tekstowych). Contact bez tego stylu (nie ma własnej strony).
+Podkreślenie bieżącej strony w navi-top (2026-12-25, poprawione): linia 1 px pod tekstem (`podkreślenie Work` `Lw8mcSQfc`, `podkreślenie About` `zpwlMtS9m`, absolutne, 6 px pod tekstem, kolor jak tekst w danym wariancie). Widoczność z przełączników komponentu „Work aktywny” `mA6kZD9vq` / „About aktywny” `ItyQbQ2SQ`, podpiętych do zmiennych szablonu Navi-Footer „Navi: Work podkreślony” `Wb1IdLeH5` / „Navi: About podkreślony” `PX3pcWjNG`; ustawione na true na /work, stronach prac /work/... i /about. Linki zostają na ramkach nav-link.
 
 Komponent `Zakładka (akordeon)` (`JXG_7P92N`, 2026-12-24): warianty Zamknięta / Otwarta (klik w wiersz przełącza), kontrolki Tytuł, 3 × Etykieta / Wartość (wiersz bez wartości znika), „Układ mobilny” (bez lewej połowy; włączone na Phone), „Logo (po lewej)” 280 px i „Logo na telefonie (nad tekstem)” 260 px (puste = brak logo).
 
