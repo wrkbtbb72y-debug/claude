@@ -5,11 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-26 · Work, intro na telefonie: Grid / List nad kreską, z boku Stwora (próby F i G) - 🟡 (czeka na wybór Piotra; NIE wdrażać na `/work`)
+### 2026-12-26 · Work, intro na telefonie: Grid / List nad kreską, z boku Stwora (próby F, G i H) - 🟡 (czeka na wybór Piotra; NIE wdrażać na `/work`)
 - Piotr (głos) o wariantach A-D z dłuższym korpusem: „wyglądają trochę absurdalnie”. W E przeszkadza mu, że na telefonie napis byłby pod kreską, a na komputerze i tablecie jest nad nią. Poprosił o wariant z napisem nad kreską, z boku Stwora w zwykłych proporcjach.
 - **F:** Stwór na środku, napis przy prawej krawędzi treści (margines 16 px). Odstęp od nogi 45 px przy 390, 30 px przy 360.
-- **G (polecany):** Stwór 50 px w lewo, napis 28 px za nim; razem wyśrodkowani. Najbliżej About, gdzie Ewa stoi ok. 35 px na lewo od środka, a kadr równoważą brzozy po prawej. Wolne po bokach 83 px przy 390, 68 px przy 360.
-- Oba: napis mieści się w jednej linii, Grid i List klikalne (symulacja na opublikowanej stronie, 390 × 844 i 360 × 800, bez zapisu). Kreska jak na About. Kopie we Framerze obejrzane na canvasie (telefon), nie testowane w Preview.
+- **G:** Stwór 50 px w lewo, napis 28 px za nim; razem wyśrodkowani. Najbliżej About, gdzie Ewa stoi ok. 35 px na lewo od środka, a kadr równoważą brzozy po prawej. Wolne po bokach 83 px przy 390, 68 px przy 360.
+- **H (na prośbę Piotra, 19:04; polecany):** Stwór na środku, napis przy lewej krawędzi treści (margines 16 px), równo z logo i zdjęciami. Odstęp od przedniej nogi 67 px przy 390, 52 px przy 360, czyli luźniej niż w F. Zrzut: `proba-stwor-telefon-napis-z-lewej-2026-12-26.png` w tym samym folderze co niżej.
+- Wszystkie trzy: napis mieści się w jednej linii, Grid i List klikalne (symulacja na opublikowanej stronie, 390 × 844 i 360 × 800, bez zapisu). Kreska jak na About. Kopie we Framerze obejrzane na canvasie (telefon), nie testowane w Preview.
 - Zrzut: `/mnt/project-files/ewa-dabrowska/work-podglad/proba-stwor-telefon-napis-z-boku-2026-12-26.png`.
 
 ### 2026-12-26 · Work, intro na telefonie jak na About: 5 prób na kopii - 🟡 (czeka na wybór Piotra; NIE wdrażać na `/work`)
