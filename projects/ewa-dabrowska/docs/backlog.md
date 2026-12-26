@@ -17,7 +17,8 @@
 - Nie robimy: Contact (link przewija do stopki), Press, Film / Performance, Exhibitions.
 
 - [x] ✅ 2026-12-26 Intro Work na telefonie: wariant E wdrożony i opublikowany, szkice usunięte (`decisions.md`).
-- [ ] **Obrazek Stwora na telefon: czeka na wybór Piotra (1-4, polecany 2: brzozy, krzew, trawa)**, 2026-12-26. Po wyborze: wdrożyć na Phone Work, oryginał na stronę „grafiki” (jeśli zostanie sam Stwór, też dodać jego wersję telefonową), opublikować.
+- [x] ✅ 2026-12-26 Obrazek Stwora na telefon: brzozy, krzew i trawa z About, opublikowane (`decisions.md`).
+- [ ] Najmniejsze telefony (320 px): „Contact” w menu ucięte; na Work brzoza tuż pod nagłówkiem, krzew lekko za kreską.
 
 **2. Nawigacja (menu)**
 - Ekran menu po kliknięciu w hamburgera - 3 pozycje: Projects (lub Work) · About · Contact (→ stopka bieżącej strony).
