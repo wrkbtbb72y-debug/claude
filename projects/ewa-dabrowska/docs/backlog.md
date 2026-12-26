@@ -16,7 +16,8 @@
 - Wygląd listy projektów w widoku List na `/projects` - w tym przemyśleć animację po najechaniu na wiersz (teraz wysuwa się czarne tło; Piotr nie jest pewien, czy to najlepsze rozwiązanie, 2026-12-19).
 - Nie robimy: Contact (link przewija do stopki), Press, Film / Performance, Exhibitions.
 
-- [ ] **Intro Work na telefonie: czeka na wybór Piotra (E, F, G lub H, polecany H; A-D Piotr ocenił jako absurdalne)**, 2026-12-26. Po wyborze: przenieść na Phone strony Work, sprawdzić w Preview, opublikować, usunąć pięć stron-szkiców i niewybrane rysunki ze strony „grafiki” (ID w `framer-map.md`).
+- [x] ✅ 2026-12-26 Intro Work na telefonie: wariant E wdrożony i opublikowany, szkice usunięte (`decisions.md`).
+- [ ] **Obrazek Stwora na telefon: czeka na wybór Piotra (1-4, polecany 2: brzozy, krzew, trawa)**, 2026-12-26. Po wyborze: wdrożyć na Phone Work, oryginał na stronę „grafiki” (jeśli zostanie sam Stwór, też dodać jego wersję telefonową), opublikować.
 
 **2. Nawigacja (menu)**
 - Ekran menu po kliknięciu w hamburgera - 3 pozycje: Projects (lub Work) · About · Contact (→ stopka bieżącej strony).
