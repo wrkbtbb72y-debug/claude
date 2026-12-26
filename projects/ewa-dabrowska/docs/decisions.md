@@ -17,6 +17,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-26 · Figma: grafiki intro na „About” Desktop i Tablet jak w ED Official - ✅ (czeka na obejrzenie przez Piotra)
 - Zgoda Piotra (rozmowa głosowa). Plik „E.D. Web”: Desktop `1031:242` i Tablet `1031:540`. Grupa „Ewa i brzozy” 3 px wyżej, prawa brzoza krótsza, nowa grupa „Kłos i brzozy” (Desktop `1037:86`, Tablet `1037:87`) z Kłosem i czterema brzozami. Porównane z opublikowaną `/about`.
 - (cd. tego samego dnia) Po zmianie we Framerze naniesione też: Kłos większy o 12 % (grubości linii bez zmian), skrajna lewa brzoza o 16 px niższa, jej gałązki o 26 px niżej. Znów zgodne ze stroną.
+- (cd. tego samego dnia, 2) Naniesione też na Desktop, Tablet, Phone 391 `1032:1711` i Phone 392 `1032:2014`: brzozy, krzew i trawa przy Ewie szare (krycie warstwy 55 %, kolory i grubości linii bez zmian); Ewa, Kłos i linia ziemi czarne. Desktop i Tablet: brzozy przy Kłosie też 55 %, obie lewe o 20 px niższe, nowe odstępy jak na stronie. Zgodne z opublikowaną `/about`; trawa w Figmie zmieniona równolegle ze zmianą we Framerze (wątek „Zbuduj stronę About”).
 - Telefon: „About - Phone 390” `1031:835` już nie istnieje, na jego miejscu stoi „About - Phone 392” `1032:2014`, identyczna z poprawioną wcześniej „Phone 391” `1032:1711`. Bez zmian.
 
 ### 2026-12-26 · Figma: grafiki intro na „About - Phone 391” jak w ED Official - ✅ (czeka na obejrzenie przez Piotra)
