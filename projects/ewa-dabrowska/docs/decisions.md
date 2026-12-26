@@ -5,7 +5,19 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-26 · Work, intro na telefonie: Grid / List nad kreską, z boku Stwora (próby F, G i H) - 🟡 (czeka na wybór Piotra; NIE wdrażać na `/work`)
+### 2026-12-26 · Work, obrazek Stwora tylko na telefon: 4 próby z brzozami z About - 🟡 (czeka na wybór Piotra; NIE wdrażać na `/work`)
+- Piotr (głos): na telefonie obrazek „trochę pusty”; chce zobaczyć wariant z brzozami z rysunku Ewy na About po lewej i prawej stronie Stwora, jedną trochę za nim.
+- **1** trzy brzozy; **2 (polecany)** brzozy, krzew i trawa; **3** sam Stwór z kreskami trzciny; **4** wszystko razem. Drzewa to te same rysunki co na About: szare (krycie 55 %), w tej samej wielkości i grubości. Pień za Stworem zasłania biały podkład pod jego sylwetką i przycięcie nad grzbietem.
+- Tylko symulacja na opublikowanej stronie (390 × 844; wariant 2 także 360 × 800, 375 × 667, 320 × 568), we Framerze nic nie dodano. Bez przewijania w poziomie. Na 320 × 568 najwyższa brzoza jest 8 px pod nagłówkiem, a krzew wychodzi poza kreskę: przy wdrożeniu 1, 2 lub 4 skrócić brzozę albo zmniejszyć grupę.
+- Plansza: `/mnt/project-files/ewa-dabrowska/work-podglad/stwor-telefon-brzozy-warianty-2026-12-26.png`, rysunki SVG: `/mnt/project-files/ewa-dabrowska/work-podglad/svg-brzozy/`.
+- Po wyborze: wdrożyć na Phone strony Work, oryginał na stronę „grafiki”, sprawdzić, opublikować.
+
+### 2026-12-26 · Work, intro na telefonie: wybrany wariant E (Grid / List pod kreską) - ✅ (opublikowane, wersja `69dd8cbba`)
+- Piotr wybrał E: Stwór w zwykłych proporcjach na środku, bez świnki, kreska jak na About, Grid / List na środku pod kreską. Komputer i tablet bez zmian.
+- **Odstępy (Piotr):** od kreski do przycisku tyle samo co od przycisku do listy. Zmierzone na żywej stronie: 24 i 25 px (390 i 360 px). Grid i List przełączają. Niesprawdzone na prawdziwym telefonie.
+- A-D (dłuższy korpus), F, G i H odrzucone; szkice `/work-proba-telefon-1` do `-5` i rysunki A-D usunięte z Framera 26.12. Kopie SVG A-D: `/mnt/project-files/ewa-dabrowska/work-podglad/svg-odrzucone/`.
+
+### 2026-12-26 · Work, intro na telefonie: Grid / List nad kreską, z boku Stwora (próby F, G i H) - ❌ (wybrany E, wpis wyżej)
 - Piotr (głos) o wariantach A-D z dłuższym korpusem: „wyglądają trochę absurdalnie”. W E przeszkadza mu, że na telefonie napis byłby pod kreską, a na komputerze i tablecie jest nad nią. Poprosił o wariant z napisem nad kreską, z boku Stwora w zwykłych proporcjach.
 - **F:** Stwór na środku, napis przy prawej krawędzi treści (margines 16 px). Odstęp od nogi 45 px przy 390, 30 px przy 360.
 - **G:** Stwór 50 px w lewo, napis 28 px za nim; razem wyśrodkowani. Najbliżej About, gdzie Ewa stoi ok. 35 px na lewo od środka, a kadr równoważą brzozy po prawej. Wolne po bokach 83 px przy 390, 68 px przy 360.
@@ -13,7 +25,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Wszystkie trzy: napis mieści się w jednej linii, Grid i List klikalne (symulacja na opublikowanej stronie, 390 × 844 i 360 × 800, bez zapisu). Kreska jak na About. Kopie we Framerze obejrzane na canvasie (telefon), nie testowane w Preview.
 - Zrzut: `/mnt/project-files/ewa-dabrowska/work-podglad/proba-stwor-telefon-napis-z-boku-2026-12-26.png`.
 
-### 2026-12-26 · Work, intro na telefonie jak na About: 5 prób na kopii - 🟡 (czeka na wybór Piotra; NIE wdrażać na `/work`)
+### 2026-12-26 · Work, intro na telefonie jak na About: 5 prób na kopii - ✅ E, ❌ A-D (wpis wyżej)
 - Prośba Piotra (głos): na telefonie sam Słoneczny Stwór na środku, bez świnki i bez pustej kolumny środkowej, kreska ziemi na tej samej wysokości co na About, Grid / List na środku. Komputer i tablet bez zmian.
 - **Warianty (odstęp nogi od napisu z każdej strony):** A 12 px, grzbiet opada; B 18 px, prosty; **C 24 px, lekkie siodło i uniesiony zad (polecany)**; D 30 px, prosty, najdłuższy; E zwykłe proporcje Stwora, Grid / List 12 px pod kreską, prace zaczynają się ok. 39 px niżej. Odstęp i grzbiet można mieszać.
 - Dlaczego C: na zdjęciu z boku rzeźba jest prawie tak szeroka jak wysoka, a C to ok. 213 × 212 px. Wada A-D: zmiana tekstu lub rozmiaru Grid / List może wymagać poprawki rysunku.
