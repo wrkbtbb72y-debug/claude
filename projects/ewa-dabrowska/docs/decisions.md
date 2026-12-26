@@ -4579,3 +4579,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   - wysoka lewa (`XrYPLI8u0` / `ZiLraDgZ1`): bez zmian;
   - wysoka prawa (`qJ2tJQ6Vq` / `ZnV7B_HDI`): wyższa o 14 px, ukryta krótka gałązka.
 - Elementy ukryte przez `visible:false`, nie usunięte. Opublikowane.
+
+## 2026-12-26 - Kłos z brzozami: skrajna lewa brzoza niższa, gałązki po lewej
+- **Decyzja (Piotr):** ostatnie drzewo po lewej jeszcze trochę niższe, a gałązki mają wystawać po lewej stronie pnia, nie po prawej.
+- **Zrobione (About `XrYPLI8u0` i kopia na stronie „grafiki” `ZiLraDgZ1`):** czubek obniżony o kolejne 16 px (pień zaczyna się na y = 46,5; teraz jest o 30 px niższa od prawej wysokiej), dwa najwyższe znamiona ukryte, obie gałązki odbite lustrzanie na lewą stronę pnia. Opublikowane.
