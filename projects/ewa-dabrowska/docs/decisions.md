@@ -4625,3 +4625,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   - B `zK6YRJGRc` (left 585): brzozy szare (krycie 55%), grubość bez zmian (1,53 / 1,41 px).
 - **Podglądy całego intro** (wyrenderowane na opublikowanej stronie przez podmianę stylów w przeglądarce, bez zapisu): `about-podglad/proba-klos-A-…` i `proba-klos-B-…` dla 1200 i 810.
 - **Status:** czeka na wybór Piotra (A, B albo zostaje czarne). Po wyborze przenieść na About (`cpFshhLvo`) i do oryginału `leVfRECqZ`, kopie prób usunąć.
+
+## 2026-12-26 - Kłos i Ewa: próba C, wszystkie brzozy szare (tylko podgląd)
+- **Piotr (głosowo):** grubość linii zostaje obecna (wariant A z cienkimi odpada); otwarty jest tylko kolor. Chce zobaczyć wersję, w której brzozy przy Ewie i przy Kłosie mają ten sam kolor.
+- **Podgląd C:** wszystkie 7 brzóz szare (krycie 55%), Ewa, Kłos, krzew i trawa czarne. Pliki `about-podglad/proba-klos-C-wszystkie-brzozy-szare-…` (1200 i 810), wyrenderowane w przeglądarce bez zapisu. Strona i canvas About bez zmian.
+- **Status:** czeka na wybór: B (szare tylko przy Kłosie), C (wszystkie szare) albo czarne jak teraz. Przy wdrożeniu C: krycie 0,55 na kontenerach brzóz w wariancie 10 grafiki Ewy (`VxbW3NPY5uhFr6uOMA`, `…t8KVNsa8A`, `…F3vEgu3Au`; w pierwszym są też 4 kępki trawy, które zszarzeją razem z nim) i na 4 brzozach w `cpFshhLvo`.
