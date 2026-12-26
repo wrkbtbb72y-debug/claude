@@ -27,7 +27,6 @@
 | (st.) Locations na telefonie: grafika nachodzi na tekst, brak układu mobilnego | 31.12 |
 | (st.) Kłos bez roku: samotna kropka na liście | 31.12, dane od Ewy |
 | Hover w widoku List: obejrzeć nową wersję na `/work` w Preview, usunąć 9 stron testowych i komponenty „test hover” | 31.12 |
-| Intro na telefonie zrobione (wariant E). Obrazek Stwora na telefon: Piotr wybiera 1-4, polecany 2 z brzozami (`decisions.md` 2026-12-26) | 31.12, decyzja Piotra |
 | (st.) Hover kafelków w widoku Grid | później |
 | (st.) Dymek obok kursora na kafelku, 1-2 animacje poklatkowe zamiast zdjęć | później |
 

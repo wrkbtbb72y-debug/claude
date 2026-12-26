@@ -58,6 +58,7 @@ Home = `/`, Projects = `/projects#projects-intro` (Intro section `S26bLNKJM` (do
 ### ED Official: intro Work tylko na telefonie (2026-12-26)
 Zmiany tylko na Phone `oDR5W1m24` (ID w replice = `oDR5W1m24<węzeł>`). Szkice prób usunięte.
 - Stwór na telefon: ramka `eC6DtYEe1` w hero `xgvf_nXYu` (ukryta na komputerze i tablecie), wektor `hWcSOpDle` (linie 1,01 i 0,92 px). Dawne grafiki `DBzEnhWhR` ukryte na Phone.
+- Brzozy, krzew i trawa: wektor `jDlbP1HIm` w tej samej ramce, za Stworem (krycie 55 %, 288 × 275, left −48,99, top −52). Kopia rysunków z wariantu „Variant 10” `VxbW3NPY5` komponentu About, więc zmiana na About nie przenosi się sama. Oryginał na stronie „grafiki”: `lv932oi3_`.
 - Hero: padding dolny 198. Pasek `p9JAqmb4w`: kreska `WFixoUnFc` przed `switch` `zJWrx6eck`, gap 20, wysokość 23. Lista prac `Ka5q2LxFK`: padding górny 47. Sekcja `S26bLNKJM`: zIndex 1.
 
 ### ED Official: strona projektu (CMS) `/projects/:FFbJUpHDa` `oVFwZQrX5` (2026-12-19)

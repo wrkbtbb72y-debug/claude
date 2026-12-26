@@ -5,12 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-26 · Work, obrazek Stwora tylko na telefon: 4 próby z brzozami z About - 🟡 (czeka na wybór Piotra; NIE wdrażać na `/work`)
+### 2026-12-26 · Work, obrazek Stwora tylko na telefon: brzozy, krzew i trawa z About - ✅ (wybrany wariant 2, opublikowane, wersja `d96824d97`)
 - Piotr (głos): na telefonie obrazek „trochę pusty”; chce zobaczyć wariant z brzozami z rysunku Ewy na About po lewej i prawej stronie Stwora, jedną trochę za nim.
 - **1** trzy brzozy; **2 (polecany)** brzozy, krzew i trawa; **3** sam Stwór z kreskami trzciny; **4** wszystko razem. Drzewa to te same rysunki co na About: szare (krycie 55 %), w tej samej wielkości i grubości. Pień za Stworem zasłania biały podkład pod jego sylwetką i przycięcie nad grzbietem.
 - Tylko symulacja na opublikowanej stronie (390 × 844; wariant 2 także 360 × 800, 375 × 667, 320 × 568), we Framerze nic nie dodano. Bez przewijania w poziomie. Na 320 × 568 najwyższa brzoza jest 8 px pod nagłówkiem, a krzew wychodzi poza kreskę: przy wdrożeniu 1, 2 lub 4 skrócić brzozę albo zmniejszyć grupę.
 - Plansza: `/mnt/project-files/ewa-dabrowska/work-podglad/stwor-telefon-brzozy-warianty-2026-12-26.png`, rysunki SVG: `/mnt/project-files/ewa-dabrowska/work-podglad/svg-brzozy/`.
-- Po wyborze: wdrożyć na Phone strony Work, oryginał na stronę „grafiki”, sprawdzić, opublikować.
+- **Wdrożone 26.12 (wariant 2):** jeden wektor za Stworem, tylko na Phone; pień kończy się na linii grzbietu, więc biały podkład nie jest potrzebny. Oryginał na stronie „grafiki”. Żywa strona sprawdzona w emulacji: 390, 360, 320, tablet 810 i komputer 1200 (bez zmian), bez przewijania w poziomie. Niesprawdzone na prawdziwym telefonie.
+- Na 320 px szerokości (najmniejsze telefony) najwyższa brzoza jest tuż pod nagłówkiem, a krzew lekko wychodzi za kreskę; „Contact” w menu jest tam też ucięte (wada wcześniejsza).
 
 ### 2026-12-26 · Work, intro na telefonie: wybrany wariant E (Grid / List pod kreską) - ✅ (opublikowane, wersja `69dd8cbba`)
 - Piotr wybrał E: Stwór w zwykłych proporcjach na środku, bez świnki, kreska jak na About, Grid / List na środku pod kreską. Komputer i tablet bez zmian.
