@@ -4673,3 +4673,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Piotr (głosowo):** „też te liście traw musi być zmienione na szare”. Kontener trawy w wariancie 10 grafiki Ewy (`VxbW3NPY5R50udZi92`) dostał krycie 0,55, jak brzozy i krzew. Linia ziemi czarna.
 - Trawa przy Kłosie jest częścią maski SVG i ma tam już krycie 0,5 - zostawiona bez zmian (różnica niewidoczna).
 - Figmę (makiety About) aktualizuje osobny wątek.
+
+## 2026-12-27 - About intro: kreska ziemi już się nie chowa (opublikowane)
+- **Piotr:** „usuń chowanie kreski w sekcji intro na stronie about”.
+- **Wykonanie:** z instancji `vW3PYzC3E` („bar-line (ziemia)”, wcześniej „…znika ze scrollem”) usunięty efekt przełączania wariantu przy scrollu (Visible → Hidden przy sekcji `RVD9GwAb5`). Kreska zostaje w wariancie Visible na wszystkich breakpointach. Efekt przesuwania przy scrollu (y 0 → -160) bez zmian. Komponent „bar-line (switch)” i strona Work nietknięte.
+- **Sprawdzone** na opublikowanej stronie (1200 / 810 / 390): po przewinięciu o 300 i 1800 px kreska ma pełną szerokość.
