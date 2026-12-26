@@ -4609,3 +4609,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Brzoza `XrYPLI8u0`:** czubek niżej o kolejne 16 px (pień od y = 62,5), gałązki przesunięte o 26 px w dół, jedno znamię ukryte.
 - **Strona „grafiki”:** to samo w kopii (`gnQDWFOka`, `ZiLraDgZ1`); ramka `leVfRECqZ` ma teraz 365 × 376, `top: 440`.
 - **Grubości linii w intro About (stan):** Ewa z drzewami: 1,53 px (pnie, część konturów), 1,41 px (większość rysunku), 1 px (szare znamiona kory). Kłos: 1,53 px (kontur, łodyga), ok. 0,93 px (trawa), ok. 0,73 px (poprzeczki, odciągi; szare przez przezroczystość). Linia ziemi 1 px.
+
+## 2026-12-26 - Kłos z brzozami: obie lewe brzozy niższe o 20 px i 20 px w lewo
+- **Decyzja (Piotr, głosowo):** obie brzozy po lewej stronie Kłosa skrócić mniej więcej o tyle samo; przesunąć je razem trochę w lewo, dalej od Kłosa.
+- **Zrobione (About i kopia na stronie „grafiki”):** wysoka lewa (`XrYPLI8u0` / `ZiLraDgZ1`) pień od y = 82,5, `right: 314` (było 294); mała lewa (`E0pQL3_I9` / `tovkMb1lT`) pień od y = 45,5, `right: 267` (było 247). Gałązki obu przesunięte o 20 px w dół, znamiona przy nowym czubku ukryte. Odstęp między nimi bez zmian. Na tablecie 810 do brzozy przy Ewie zostaje ok. 150 px.
