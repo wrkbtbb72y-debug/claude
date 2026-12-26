@@ -4556,3 +4556,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** replika Tablet `PF3Ja7o5PZ1Z0SGa7U` ma `scale` 1 i `bottom: -14` (było 0,75 i -10). Kłos ma 365 × 336 px na obu breakpointach.
 - **Powód:** Piotr: „nie zmniejszaj grafiki kłosa na tablet względem desktopa”.
 - **Sprawdzone:** zrzut sekcji intro na tablecie 810 - Kłos nie dotyka nagłówka ani prawej brzozy. Opublikowane.
+
+## 2026-12-26 - About, intro: osobna grafika Kłosa z brzozami (zamiast świerków)
+- **Decyzja (Piotr):** na About Kłos ma własną wersję rysunku: zamiast świerków brzozy takie jak przy Ewie, w tych samych miejscach co świerki w poprzedniej wersji; bez krótkiej kreski podłogi pod Kłosem. Komponent „Grafika · Kłos” (`sqDUJloxZ`, lista prac) bez zmian.
+- **Budowa w kolumnie 3 (`cpFshhLvo`):**
+  - `Z1Z0SGa7U` „Kłos (rysunek, maska SVG)”: 141 × 336, `right: 112`, `bottom: -17`; maska `klos-about-bez-podlogi.svg` (asset `AwPXHlcrQL2m2uaWiOBnFzQRQ4Q.svg`): sam Kłos z odciągami i trawą, bez kreski podstawy i bez świerków. Łodyga dochodzi do wspólnej linii ziemi.
+  - 4 natywne brzozy (ShapeContainer, skopiowane ścieżki z wariantu 10 grafiki Ewy, edytowalne): `XrYPLI8u0` średnia `right: 294`, `E0pQL3_I9` mała `right: 247`, `yY7wJ2lEm` mała `right: 87`, `qJ2tJQ6Vq` średnia `right: 25`; `bottom` 0 (małe 1).
+- Tablet: te same wymiary i pozycje co Desktop (Piotr: nie zmniejszać). Telefon: kolumna ukryta.
+- Stare pliki SVG z poprzednich prób (`klos-about.svg`, `klos-about-sam.svg`) nie są już używane.
+- **Sprawdzone:** opublikowana strona, komputer 1280 i tablet 810. Opublikowane.
