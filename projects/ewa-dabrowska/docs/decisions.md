@@ -5,10 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-26 · Figma: grafiki intro na „About” Desktop i Tablet jak w ED Official - ✅ (czeka na obejrzenie przez Piotra)
+- Zgoda Piotra (rozmowa głosowa). Plik „E.D. Web”: Desktop `1031:242` i Tablet `1031:540`. Grupa „Ewa i brzozy” 3 px wyżej, prawa brzoza krótsza, nowa grupa „Kłos i brzozy” (Desktop `1037:86`, Tablet `1037:87`) z Kłosem i czterema brzozami. Porównane z opublikowaną `/about`.
+- Telefon: „About - Phone 390” `1031:835` już nie istnieje, na jego miejscu stoi „About - Phone 392” `1032:2014`, identyczna z poprawioną wcześniej „Phone 391” `1032:1711`. Bez zmian.
+
 ### 2026-12-26 · Figma: grafiki intro na „About - Phone 391” jak w ED Official - ✅ (czeka na obejrzenie przez Piotra)
 - Prośba Piotra. Ramka `1032:1711` (kopia makiety telefonu, plik „E.D. Web”) dopasowana do opublikowanej `/about`; w projekcie nie było niepublikowanych zmian.
 - Grupa „Ewa i brzozy” w skali 0,75 (kreski też cieńsze), x 94,5, y 421,89; linia ziemi 21 px niżej; prawa brzoza krótsza jak na stronie.
-- Nie ruszane: „About - Phone 390” `1031:835`, Tablet `1031:540` i Desktop `1031:242` mają dalej stan z 25.12 (bez krótszej brzozy, a Tablet i Desktop bez Kłosa z czterema brzozami).
+- Pozostałe makiety About: patrz wpis wyżej (zaktualizowane tego samego dnia).
 
 ### 2026-12-26 · Work, Grid: szersze zdjęcie „Do siebie” na tablecie i telefonie - ✅ opublikowane (wersja `8b2284d05`)
 - Prośba Piotra: nowe, szersze zdjęcie, na tablecie i telefonie bez przycinania z żadnej strony, na komputerze kadr z taką samą wielkością i pozycją postaci jak dotąd. „Lista na stronie Work” = widok Grid (w widoku List na telefonie nie ma zdjęć).
