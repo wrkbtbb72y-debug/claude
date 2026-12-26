@@ -56,9 +56,11 @@ Home = `/`, Projects = `/projects#projects-intro` (Intro section `S26bLNKJM` (do
 - **Kafelki Locations (2026-12-13)** - luzem na canvasie strony, poza breakpointami (jeszcze nie na stronie): 4 instancje komponentu **Locations tile** `U5tFslXt5`: Herd `HzIxPxGhj` (wariant No border), Słoneczny Stwór `ujoc3CVyY`, Kłos `aQ0xjeyzh`, Pełzacze `qh3HM8b4D`.
 
 ### ED Official: próby intro Work na telefonie (szkice, 2026-12-26, do usunięcia po wyborze)
-Duplikaty strony Work, obie **Draft** (nie publikować). Zmiany tylko na Phone.
+Duplikaty strony Work, wszystkie cztery **Draft** (nie publikować). Zmiany tylko na Phone.
 - `/work-proba-telefon-1` `sw9tcXOze` (Grid / List między nogami): Phone `So96ju5m3`, sekcja `LHO4AFaDW`, hero `HUdPIQ4no`, dawne grafiki `QEWmuvFA2` (ukryte na Phone), pasek Grid / List `QeTcxhugt`. Ramki Stwora: A `D60iJTXX9`, B `v0Y3JlcEB`, C `qf4wSWnNu` (włączona na Phone), D `NK1n0PXn9`. Inny wariant = na Phone włączyć widoczność innej ramki.
 - `/work-proba-telefon-2` `T9w5C8gvv` (Grid / List pod kreską, wariant E): Phone `IqR9MMlbT`, sekcja `mJOrxZRFM`, hero `pxwfJwHKg`, dawne grafiki `o6d5T6fqG`, pasek `B11F9g2qJ`, lista `PRcTFRqMU` (padding górny 39), Stwór `d6o_Gj7Em`.
+- `/work-proba-telefon-3` `DH0XoXtKb` (wariant F): Phone `BPgROZ5nC`, sekcja `vY9U1Hj6O`, pasek `YvH8cnNwL` (na Phone wyrównany do prawej), Stwór `TzdBiPakq`.
+- `/work-proba-telefon-4` `HQZG7Xl_p` (wariant G): Phone `n3rnnNxhC`, sekcja `bbgwtnQtz`, `switch` `SEKoryoFc` (na Phone padding lewy 154), Stwór `JaO4MhXg9` (ramka na Phone 268 px).
 - Oryginały na stronie „grafiki” `qrXREeJez` (top 900): A `kciiIkF_f`, B `STTIJKqj3`, C `CkXj5KBMG`, D `sXKSxgqVB`.
 
 ### ED Official: strona projektu (CMS) `/projects/:FFbJUpHDa` `oVFwZQrX5` (2026-12-19)

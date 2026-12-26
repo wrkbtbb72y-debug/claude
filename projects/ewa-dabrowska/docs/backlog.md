@@ -16,7 +16,7 @@
 - Wygląd listy projektów w widoku List na `/projects` - w tym przemyśleć animację po najechaniu na wiersz (teraz wysuwa się czarne tło; Piotr nie jest pewien, czy to najlepsze rozwiązanie, 2026-12-19).
 - Nie robimy: Contact (link przewija do stopki), Press, Film / Performance, Exhibitions.
 
-- [ ] **Intro Work na telefonie: czeka na wybór Piotra (A-E, polecany C)**, 2026-12-26. Po wyborze: przenieść na Phone strony Work, sprawdzić w Preview, opublikować, usunąć obie strony-szkice i niewybrane rysunki ze strony „grafiki” (ID w `framer-map.md`).
+- [ ] **Intro Work na telefonie: czeka na wybór Piotra (E, F lub G, polecany F; A-D Piotr ocenił jako absurdalne)**, 2026-12-26. Po wyborze: przenieść na Phone strony Work, sprawdzić w Preview, opublikować, usunąć cztery strony-szkice i niewybrane rysunki ze strony „grafiki” (ID w `framer-map.md`).
 
 **2. Nawigacja (menu)**
 - Ekran menu po kliknięciu w hamburgera - 3 pozycje: Projects (lub Work) · About · Contact (→ stopka bieżącej strony).

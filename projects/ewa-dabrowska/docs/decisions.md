@@ -5,13 +5,20 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-26 · Work, intro na telefonie: Grid / List nad kreską, z boku Stwora (próby F i G) - 🟡 (czeka na wybór Piotra; NIE wdrażać na `/work`)
+- Piotr (głos) o wariantach A-D z dłuższym korpusem: „wyglądają trochę absurdalnie”. W E przeszkadza mu, że na telefonie napis byłby pod kreską, a na komputerze i tablecie jest nad nią. Poprosił o wariant z napisem nad kreską, z boku Stwora w zwykłych proporcjach.
+- **F (polecany):** Stwór na środku, napis przy prawej krawędzi treści (margines 16 px). Odstęp od nogi 45 px przy 390, 30 px przy 360.
+- **G:** Stwór 50 px w lewo, napis 28 px za nim; razem wyśrodkowani. Wolne po bokach 83 px przy 390, 68 px przy 360.
+- Oba: napis mieści się w jednej linii, Grid i List klikalne (symulacja na opublikowanej stronie, 390 × 844 i 360 × 800, bez zapisu). Kreska jak na About. Kopie we Framerze obejrzane na canvasie (telefon), nie testowane w Preview.
+- Zrzut: `/mnt/project-files/ewa-dabrowska/work-podglad/proba-stwor-telefon-napis-z-boku-2026-12-26.png`.
+
 ### 2026-12-26 · Work, intro na telefonie jak na About: 5 prób na kopii - 🟡 (czeka na wybór Piotra; NIE wdrażać na `/work`)
 - Prośba Piotra (głos): na telefonie sam Słoneczny Stwór na środku, bez świnki i bez pustej kolumny środkowej, kreska ziemi na tej samej wysokości co na About, Grid / List na środku. Komputer i tablet bez zmian.
 - **Warianty (odstęp nogi od napisu z każdej strony):** A 12 px, grzbiet opada; B 18 px, prosty; **C 24 px, lekkie siodło i uniesiony zad (polecany)**; D 30 px, prosty, najdłuższy; E zwykłe proporcje Stwora, Grid / List 12 px pod kreską, prace zaczynają się ok. 39 px niżej. Odstęp i grzbiet można mieszać.
 - Dlaczego C: na zdjęciu z boku rzeźba jest prawie tak szeroka jak wysoka, a C to ok. 213 × 212 px. Wada A-D: zmiana tekstu lub rozmiaru Grid / List może wymagać poprawki rysunku.
 - We wszystkich próbach nagłówek podniesiony do wysokości z About (y 222,9 zamiast 308,4 przy ekranie 390 × 844); kreska y 694,4 jak dziś na obu stronach. Grubości linii takie, jakie dziś widać na telefonie (1,01 i 0,92 px).
 - Sprawdzone w symulacji na opublikowanej stronie (390 × 844, bez zapisu): Grid i List klikalne we wszystkich pięciu. Kopie we Framerze obejrzane na canvasie, telefon i komputer; nie testowane w Preview.
-- Gdzie: dwie strony-szkice (Draft) w ED Official, ID w `framer-map.md`. Zgoda na publikowanie po każdej zmianie nie obejmuje tej próby. Przed każdą publikacją ED Official sprawdzić, że obie strony nadal mają status Draft.
+- Gdzie: dwie strony-szkice (Draft) w ED Official, ID w `framer-map.md`. Zgoda na publikowanie po każdej zmianie nie obejmuje tej próby. Przed każdą publikacją ED Official sprawdzić, że wszystkie strony `/work-proba-telefon-…` nadal mają status Draft.
 - Zrzuty: `/mnt/project-files/ewa-dabrowska/work-podglad/proba-stwor-telefon-warianty-2026-12-26.png`.
 
 ### 2026-12-26 · Wspólna grubość i kolor grafik liniowych: sprawdzenie i propozycja - 🟡 (decyzja odłożona przez Piotra na później, 26.12)
