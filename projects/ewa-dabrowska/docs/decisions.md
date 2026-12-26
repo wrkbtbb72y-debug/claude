@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-26 · Wspólna grubość i kolor grafik liniowych: sprawdzenie i propozycja - 🟡 (czeka na wybór Piotra)
+- Prośba Piotra: wszystkie grafiki na tych samych dwóch grubościach i jednym kolorze, zmiana wszędzie w jednym miejscu. Etap 1: tylko odczyt, we Framerze nic nie zmieniono.
+- **Kolor:** intro na Work, Ewa, Kłos, ikony i komponenty „Grafika · …” biorą go z tokenu „Grafiki liniowe” `nsNStuS4a` (#1B1B1B). Odstają: kreski na korze brzóz (#AAA na sztywno), kafelki Locations (token Night, ten sam odcień, krycie 80 %), rysunki z CMS (kolor w pliku SVG), półprzezroczyste kreski Kłosa i większości rysunków z CMS.
+- **Grubość (px):** Work intro i Ewa 1,53 / 1,41, promienie Stwora 1,79, kora 1; Kłos 1,53 / 0,93 / 0,73; ikony 1,41; kafelki 1,53 / 1,41 (Phone 1,26 / 1,15); linia ziemi na podstronie pracy i linia przełącznika na Work 1. Na Phone warstwy są skalowane (Work 0,8, About 0,75), więc linie chudną.
+- **Rysunki prac z CMS** (22 na podstrony `GrAph1cLn`, 22 do hovera `bN1VRZ1JI`), sprawdzone pliki: 0,9 / 1 / 1,15 / 1,35 / 1,5 / 1,62 / 1,89 / 2,16, każdy ma od 2 do 5 grubości. Hover jest zmniejszany inaczej w wierszach 1-4 (ok. 0,71) niż od 5. (ok. 0,95), więc grubość na ekranie też się różni (wyliczone z rozmiarów).
+- **Jak zrobić wspólne sterowanie bez kodu:** Vector Set ze zmiennymi „Kolor”, „Linia główna”, „Linia cienka” (kurs M2 4.11). Framer nie ma stylu liczbowego na cały projekt, tylko style kolorów. Rysunki muszą być ścieżkami, nie obrazkami SVG; pola obrazkowe w CMS trzeba zamienić na pola z ikoną z zestawu. Linie skalują się razem z rysunkiem, więc inne skale wymagają osobnej wersji rysunku lub wartości.
+- **Niesprawdzone:** czy zmiana wartości domyślnej w zestawie przechodzi na wszystkie wstawione grafiki. Od tego trzeba zacząć (próba na jednej grafice).
+- Propozycja: próba teraz, reszta grafik po 31.12.
+
 ### 2026-12-26 · Figma: grafiki intro na „About” Desktop i Tablet jak w ED Official - ✅ (czeka na obejrzenie przez Piotra)
 - Zgoda Piotra (rozmowa głosowa). Plik „E.D. Web”: Desktop `1031:242` i Tablet `1031:540`. Grupa „Ewa i brzozy” 3 px wyżej, prawa brzoza krótsza, nowa grupa „Kłos i brzozy” (Desktop `1037:86`, Tablet `1037:87`) z Kłosem i czterema brzozami. Porównane z opublikowaną `/about`.
 - (cd. tego samego dnia) Po zmianie we Framerze naniesione też: Kłos większy o 12 % (grubości linii bez zmian), skrajna lewa brzoza o 16 px niższa, jej gałązki o 26 px niżej. Znów zgodne ze stroną.
