@@ -4685,3 +4685,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Grubość kresek wpisana jako 2 px (było 1,5): przeglądarka i tak pokazywała 2 px, a przy 1,5 kreski w minusie nie nakładały się idealnie i na tablecie minus był grubszy. Nie wracać do 1,5 px.
 - **Sprawdzone** na opublikowanej stronie robocza 4 (1200 / 810 / 390): kąty w trakcie ruchu i końcowy minus. Podgląd: project-files `ewa-dabrowska/plus-w-minus/plus-w-minus-efekt-z-linku.mp4`.
 - **Zmiana tego samego dnia (Piotr: „animacja plusa bez ruchu poziomej kreski”, opublikowane):** pozioma kreska stoi, obraca się tylko pionowa o 90° i nakłada się na poziomą; przy zwijaniu wraca. W wariancie Otwarta `DoZdwzOHv` ma obrót 0° (było 180°). Czas, krzywa i wymiary bez zmian. Sprawdzone na opublikowanej roboczej 4 (1200 / 810 / 390), otwieranie i zwijanie.
+
+## 2026-12-27 - Sun Creature robocza 4: pusty pasek stopki 129 px na Desktop (opublikowane)
+- **Piotr:** zmienił dolny padding „toru napisów” `ZnD2LbTpL` (Desktop 40 → 24 px) i poprosił o dopasowanie wysokości stopki. Napisał „na about”, ale warstwa o tej nazwie jest tylko na stronie Sun Creature robocza 4 (`l1K1vu7_z`); na About nic nie zmieniono.
+- **Wykonanie:** pusty pasek `cuSkggBP_` w szablonie `gPOasLPSY` (tylko ta strona): Desktop 145 → **129 px** (tor 464 px - sekcja 335 px). Tablet i Tablet landscape bez zmian (padding toru dalej 40 px, pasek 136 px). Phone: pasek ukryty.
+- Zasada: wysokość paska = wysokość toru minus wysokość sekcji `RoGdgo7Lo`. Zmiana paddingu toru = zmienić pasek o tyle samo.
