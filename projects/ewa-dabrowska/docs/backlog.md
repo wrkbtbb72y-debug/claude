@@ -214,7 +214,8 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
   - 2026-12-22: zrobione 8 stron testowych z efektami najechania (draft, ścieżki `/test-hover-1` … `/test-hover-8`, widok List od wejścia). Czeka na wybór Piotra. **Przed publikacją usunąć strony testowe i komponenty „test hover …”.** Film Wszechkarmicielki w okienku: na razie nie (Piotr, 2026-12-22).
   - 2026-12-22: dziewiąty wariant „hover ostateczny” (`/hover-ostateczny`, szkic) - składany na życzenie Piotra. Do sprawdzenia w Preview: czy opóźnienie 0,4 s (wcześniej 0,2 s, za mało) wystarcza, żeby zdjęcia nie migały przy przewijaniu. Do decyzji: czy nowe rysunki Pełzaczy i Państwa Gąbczakowie wstawić też na strony tych prac (pole Graphic) i do kafelka Pełzaczy w Locations. ✅ Przeniesione na `/work` 2026-12-22 (Preview do sprawdzenia przez Piotra; bez kresek między wierszami - decyzja Piotra). Strony-szkice do usunięcia po zgodzie Piotra; **komponentu „hover ostateczny” NIE usuwać**, używa go `/work`.
   - [x] 2026-12-25: wersja „(auto)” na `/work` z zasadą Piotra: wiersze 1-4 pod, od 5 nad, a przy górze ekranu pod (design-system, decisions).
-  - [ ] 2026-12-25: naprawione niewidoczne obrazki na hover (Z Index Overlayów 3 → 9). Piotr: opublikować i sprawdzić listę.
+  - [x] 2026-12-25: naprawione niewidoczne obrazki na hover (Z Index Overlayów 3 → 9). Opublikowane 2026-12-26.
+  - [ ] 2026-12-26: większe zdjęcia i grafiki na hover listy (Desktop i Tablet). Piotr: opublikować i ocenić rozmiar.
   - [ ] Piotr sprawdza to w Preview na `/work` i publikuje.
   Przemyśleć też animację po najechaniu na wiersz (teraz wysuwa się czarne tło).
 - [ ] Intro-section i lista: sprawdzić odstępy na Tablet / Phone w Preview (intro ma własny padding 40 + main 24 / 16).
