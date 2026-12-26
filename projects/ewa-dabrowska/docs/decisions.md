@@ -4638,3 +4638,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Strona „grafiki”:** oryginał `leVfRECqZ` ma brzozy z tym samym kryciem; kopie prób A i B usunięte.
 - **Sprawdzone** na opublikowanej stronie (1200 / 810 / 390): zrzuty `about-podglad/about-intro-szare-brzozy-…-2026-12-26.png`.
 - Szarość to krycie, nie osobny kolor: gdyby kiedyś brzozy nachodziły na inne linie, będą przez nie prześwitywać.
+
+## 2026-12-26 - About intro: trawa przy Ewie też szara (opublikowane)
+- **Piotr (głosowo):** „też te liście traw musi być zmienione na szare”. Kontener trawy w wariancie 10 grafiki Ewy (`VxbW3NPY5R50udZi92`) dostał krycie 0,55, jak brzozy i krzew. Linia ziemi czarna.
+- Trawa przy Kłosie jest częścią maski SVG i ma tam już krycie 0,5 - zostawiona bez zmian (różnica niewidoczna).
+- Figmę (makiety About) aktualizuje osobny wątek.
