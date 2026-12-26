@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-26 · Figma: grafiki intro na „About - Phone 391” jak w ED Official - ✅ (czeka na obejrzenie przez Piotra)
+- Prośba Piotra. Ramka `1032:1711` (kopia makiety telefonu, plik „E.D. Web”) dopasowana do opublikowanej `/about`; w projekcie nie było niepublikowanych zmian.
+- Grupa „Ewa i brzozy” w skali 0,75 (kreski też cieńsze), x 94,5, y 421,89; linia ziemi 21 px niżej; prawa brzoza krótsza jak na stronie.
+- Nie ruszane: „About - Phone 390” `1031:835`, Tablet `1031:540` i Desktop `1031:242` mają dalej stan z 25.12 (bez krótszej brzozy, a Tablet i Desktop bez Kłosa z czterema brzozami).
+
 ### 2026-12-26 · Work, Grid: szersze zdjęcie „Do siebie” na tablecie i telefonie - ✅ opublikowane (wersja `8b2284d05`)
 - Prośba Piotra: nowe, szersze zdjęcie, na tablecie i telefonie bez przycinania z żadnej strony, na komputerze kadr z taką samą wielkością i pozycją postaci jak dotąd. „Lista na stronie Work” = widok Grid (w widoku List na telefonie nie ma zdjęć).
 - Nowy plik (1364 × 1818) to to samo ujęcie w tej samej skali co stare (1080 × 1920): szerzej o 142 px z każdej strony, ale o 102 px mniej tła u góry. Dlatego na komputerze zostaje dotychczasowy plik: daje dokładnie ten sam kadr, a z nowego zabrakłoby paska tła nad głową.
