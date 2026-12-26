@@ -5,7 +5,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-26 · Work, Grid: szersze zdjęcie „Do siebie” na tablecie i telefonie - ✅ we Framerze, 🟡 publikacja czeka
+### 2026-12-26 · Work, Grid: szersze zdjęcie „Do siebie” na tablecie i telefonie - ✅ opublikowane (wersja `8b2284d05`)
 - Prośba Piotra: nowe, szersze zdjęcie, na tablecie i telefonie bez przycinania z żadnej strony, na komputerze kadr z taką samą wielkością i pozycją postaci jak dotąd. „Lista na stronie Work” = widok Grid (w widoku List na telefonie nie ma zdjęć).
 - Nowy plik (1364 × 1818) to to samo ujęcie w tej samej skali co stare (1080 × 1920): szerzej o 142 px z każdej strony, ale o 102 px mniej tła u góry. Dlatego na komputerze zostaje dotychczasowy plik: daje dokładnie ten sam kadr, a z nowego zabrakłoby paska tła nad głową.
 - Wykonanie (ED Official): nowe pole CMS Works **„Cover image (tablet, phone)”** `MlbTshKKU` i zmienna **Image (tablet, phone)** `lR_oq7h7a` w komponencie work-image-reveal `mgqTauKA6`, podpięta tylko na Tablet i Phone. Puste pole = zwykła okładka (Cover image), więc innych prac nie trzeba uzupełniać.
