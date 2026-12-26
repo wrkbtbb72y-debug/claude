@@ -4522,3 +4522,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Najpierw 0.82 - na opublikowanej stronie przy ekranie 390 × 664 brzoza dalej prawie dotykała nagłówka, stąd 0.75 (odstęp ok. 30 px przy 664 px wysokości; na wyższych ekranach większy).
 - Sprawdzone na opublikowanej stronie (emulacja iPhone 14). Opublikowane - stała zgoda Piotra z 2026-12-25 na publikację ED Official po każdej skończonej zmianie.
 - **Znalezione, niezmieniane:** znaczki na korze dwóch prawych brzóz mają na stałe kolor `#AAA` i kreskę 1 px (51 ścieżek w wariancie „Variant 10”), a lewa brzoza używa tokenu „Grafiki liniowe” (czarny). To nie błąd wyświetlania, tylko różnica w rysunku. Do decyzji Piotra, czy ujednolicić.
+
+## 2026-12-26 - Kreska pod grafikami intro: usunięte białe tło komponentu
+- **Decyzja:** w komponencie „bar-line (switch)” (`njZpInVQw`) oba warianty (Visible `bMvGiCha0`, Hidden `Gw1NccVAS`) mają teraz `fill` pusty zamiast `#FFFFFF`.
+- **Powód:** po schowaniu kreski zostawał biały pasek 3 px, który przecinał rysunek (stopy, brzozy, trawa na `/about`) - zgłoszenie Piotra ze screenem z telefonu.
+- **Zakres:** jeden komponent, więc poprawka działa wszędzie, gdzie jest użyty: About (kreska-ziemia) i Work (kreski intro i listy, też strony testowe hover). Home nie ma tego komponentu. W projekcie nie ma innych cienkich białych ramek tego typu.
+- **Sprawdzone:** strona na żywo po publikacji, About po przewinięciu (telefon, tablet, komputer) - rysunek cały, bez białego paska; Work bez zmian w wyglądzie. Opublikowane.
