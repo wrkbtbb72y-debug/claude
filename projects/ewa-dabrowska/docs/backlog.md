@@ -473,7 +473,10 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] Dane strukturalne JSON-LD (`Person`, `VisualArtwork`) dla SEO.
 - [ ] Wydajność: rozmiary zdjęć i wideo (Bandwidth), `prefers-reduced-motion` dla efektów scrolla.
 - [ ] Porządek w design page „Robocze”.
-- [ ] Temat na później (prośba Piotra, 2026-12-18): zmiana grubości linii wszystkich grafik liniowych naraz (About, Intro na Projects, komponenty „Grafika · …”), natywnie, bez kodu. Kolor już jest wspólny (token „Grafiki liniowe” `nsNStuS4a`), grubość nie - każda ścieżka ma własny Stroke. Wymaga wcześniej ustalenia kilku innych tematów (Piotr). Piotr wrócił do tematu 26.12: sprawdzone, propozycja w decisions.md (26.12), czeka na jego wybór. Do tego czasu nic nie zmieniać we Framerze.
+- [ ] **Decyzja do podjęcia później (Piotr, 2026-12-26; temat z 2026-12-18): kiedy przebudować grafiki liniowe** na dwie wspólne grubości i jeden kolor, zmieniane w jednym miejscu, natywnie, bez kodu. Do decyzji Piotra nic nie zmieniać we Framerze i nie robić próby.
+  - Opcje: (1) próba na kopii jednej grafiki, reszta po 31.12 (polecane przez Claude); (2) wszystko przed 31.12: jednolite linie na zaliczenie, ale 44 pliki rysunków prac i animowane intro do przerobienia tuż przed terminem; (3) całość po 31.12.
+  - Stan: grubości jest kilkanaście (intro na Work i About głównie 1,53 / 1,41 px, Kłos też 0,93 / 0,73, rysunki prac 0,9-2,16). Kolor wspólny (token „Grafiki liniowe” `nsNStuS4a`) tylko w części grafik; odstają kora brzóz, kafelki Locations i rysunki prac z CMS.
+  - Sposób: Vector Set (kurs M2 4.11). Do sprawdzenia próbą, czy jedna zmiana przechodzi na wszystkie wstawione grafiki. Pełne pomiary: decisions.md, 2026-12-26.
 - [x] Framer project skill **`ewa-brand`** z zasadami marki i listą kotwic scrolla (2026-11-15).
 - [x] Pole **Gallery** w CMS Works uzupełnione zdjęciami z Google Drive (2026-12-08, 26 zdjęć w 14 pracach, alt po angielsku, bez duplikatów okładki).
 - [ ] Gallery - brak dodatkowych zdjęć: Płanetnik, Płomyki, Zwierzę, Liście, Rekonstrukcja drzewa, Wirowanie, Singers from Cered, Nowy gatunek, Ślad, Billboard (na Drive tylko zdjęcie okładki). Kłos uzupełniony 2026-12-08 (3 zdjęcia z czatu). Słoneczny Stwór uzupełniony 2026-12-08 (6 zdjęć z czatu).
