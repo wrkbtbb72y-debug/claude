@@ -4617,3 +4617,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-26 - Kłos z brzozami: skrajna prawa brzoza 8 px w prawo, reszta 16 px w lewo
 - **Decyzja (Piotr, głosowo):** skrajne prawe drzewo ok. 8 px w prawo; dwie lewe brzozy, Kłos i niższa prawa brzoza ok. 16 px w lewo.
 - **Zrobione (About i kopia na stronie „grafiki”), wartości `right`:** wysoka prawa `qJ2tJQ6Vq` 17 (było 25); wysoka lewa `XrYPLI8u0` 330; mała lewa `E0pQL3_I9` 283; Kłos `Z1Z0SGa7U` 119,5; mała prawa `yY7wJ2lEm` 103. Ramka oryginału `leVfRECqZ` poszerzona do 380 px (`left: 145`), żeby mieściła lewą brzozę.
+
+## 2026-12-26 - Kłos z brzozami: próba z szarymi brzozami (tylko kopie, strona bez zmian)
+- **Tło (Piotr, głosowo):** Kłos za mało odróżnia się od brzóz, bo rysowany jest taką samą linią; nie chce nowych rodzajów linii.
+- **Próby na stronie „grafiki” (rząd `top: 880`), opublikowana strona About bez zmian:**
+  - A `jHNLPkTeS` (left 145): brzozy szare (krycie 55%, jak szare linie Kłosa) i cienkie (0,73 px, jak poprzeczki Kłosa);
+  - B `zK6YRJGRc` (left 585): brzozy szare (krycie 55%), grubość bez zmian (1,53 / 1,41 px).
+- **Podglądy całego intro** (wyrenderowane na opublikowanej stronie przez podmianę stylów w przeglądarce, bez zapisu): `about-podglad/proba-klos-A-…` i `proba-klos-B-…` dla 1200 i 810.
+- **Status:** czeka na wybór Piotra (A, B albo zostaje czarne). Po wyborze przenieść na About (`cpFshhLvo`) i do oryginału `leVfRECqZ`, kopie prób usunąć.
