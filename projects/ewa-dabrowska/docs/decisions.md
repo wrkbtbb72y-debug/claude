@@ -4592,3 +4592,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-26 - Kłos z brzozami: skrajna lewa brzoza niższa, gałązki po lewej
 - **Decyzja (Piotr):** ostatnie drzewo po lewej jeszcze trochę niższe, a gałązki mają wystawać po lewej stronie pnia, nie po prawej.
 - **Zrobione (About `XrYPLI8u0` i kopia na stronie „grafiki” `ZiLraDgZ1`):** czubek obniżony o kolejne 16 px (pień zaczyna się na y = 46,5; teraz jest o 30 px niższa od prawej wysokiej), dwa najwyższe znamiona ukryte, obie gałązki odbite lustrzanie na lewą stronę pnia. Opublikowane.
+
+## 2026-12-26 - Kłos z brzozami: wyższy Kłos, skrajna lewa brzoza jeszcze niższa
+- **Decyzja (Piotr, głosowo):** Kłos odrobinę większy, żeby był wyższy; pierwsza brzoza z lewej jeszcze trochę niższa, jej gałązki niżej na pniu.
+- **Kłos:** ramka `Z1Z0SGa7U` 158 × 376 (było 141 × 336, +12%), `right: 103,5`, `bottom: -19`; środek i podstawa w tym samym miejscu. Sam Kłos ma ok. 340 px od ziemi do czubka (było 304). Nowa maska `klos-about-wyzszy.svg` (asset `ndILaxLTPiai1NKhsFQWEdIMfA.svg`) z przeliczoną grubością linii, żeby została taka sama. Desktop i Tablet jednakowo.
+- **Brzoza `XrYPLI8u0`:** czubek niżej o kolejne 16 px (pień od y = 62,5), gałązki przesunięte o 26 px w dół, jedno znamię ukryte.
+- **Strona „grafiki”:** to samo w kopii (`gnQDWFOka`, `ZiLraDgZ1`); ramka `leVfRECqZ` ma teraz 365 × 376, `top: 440`.
+- **Grubości linii w intro About (stan):** Ewa z drzewami: 1,53 px (pnie, część konturów), 1,41 px (większość rysunku), 1 px (szare znamiona kory). Kłos: 1,53 px (kontur, łodyga), ok. 0,93 px (trawa), ok. 0,73 px (poprzeczki, odciągi; szare przez przezroczystość). Linia ziemi 1 px.
