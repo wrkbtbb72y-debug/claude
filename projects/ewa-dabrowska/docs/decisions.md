@@ -4678,3 +4678,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Piotr:** „usuń chowanie kreski w sekcji intro na stronie about”.
 - **Wykonanie:** z instancji `vW3PYzC3E` („bar-line (ziemia)”, wcześniej „…znika ze scrollem”) usunięty efekt przełączania wariantu przy scrollu (Visible → Hidden przy sekcji `RVD9GwAb5`). Kreska zostaje w wariancie Visible na wszystkich breakpointach. Efekt przesuwania przy scrollu (y 0 → -160) bez zmian. Komponent „bar-line (switch)” i strona Work nietknięte.
 - **Sprawdzone** na opublikowanej stronie (1200 / 810 / 390): po przewinięciu o 300 i 1800 px kreska ma pełną szerokość.
+
+## 2026-12-27 - Zakładki na stronie pracy: nowy ruch plusa w minus (opublikowane)
+- **Piotr:** wskazał efekt https://codepen.io/axe312/pen/RNzZXE, po obejrzeniu podglądu: „ok zrobmy tak”. Zastępuje wersję z 2026-12-24 (obrót całej ikony i kurczenie pionowej kreski).
+- **Wykonanie:** komponent „Zakładka (akordeon)” `JXG_7P92N`, natywnie. W wariancie Otwarta pozioma kreska `DoZdwzOHv` obrócona o 180°, pionowa `DJ84nyhdZ` o 90°, obie zostają 18 px; cała ikona `fdw2QEqu0` się nie obraca. Przejście 0,5 s, ease [0.25, 0.1, 0.25, 1].
+- Grubość kresek wpisana jako 2 px (było 1,5): przeglądarka i tak pokazywała 2 px, a przy 1,5 kreski w minusie nie nakładały się idealnie i na tablecie minus był grubszy. Nie wracać do 1,5 px.
+- **Sprawdzone** na opublikowanej stronie robocza 4 (1200 / 810 / 390): kąty w trakcie ruchu i końcowy minus. Podgląd: project-files `ewa-dabrowska/plus-w-minus/plus-w-minus-efekt-z-linku.mp4`.
