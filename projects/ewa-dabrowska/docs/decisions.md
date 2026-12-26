@@ -4544,3 +4544,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Jak:** zmienione ścieżki obu linii pnia (`…ZLbaFDDys`, `…rAwB6g_oY`); najwyższe znamię kory `…D8omK2rjw` ukryte (`visible:false`, nie usunięte), kolejne `…ZfTgKu6Za` przesunięte o 5 px w dół, żeby nie stało przy samym czubku. Tylko wariant 10, inne warianty grafiki bez zmian.
 - **Powód:** prośba Piotra ze zrzutem (czerwony prostokąt przy czubku prawego drzewa).
 - **Sprawdzone:** opublikowana strona `/about` na telefonie, tablecie i komputerze. Opublikowane.
+
+## 2026-12-26 - About, intro: rysunek Kłosa w kolumnie 3 (Desktop i Tablet)
+- **Decyzja:** w kolumnie 3 intro (`cpFshhLvo`, nazwa zmieniona na „3 - Kłos”) jest ramka `Z1Z0SGa7U` „Kłos (rysunek, maska SVG)”: 365 × 336 px, absolutna, `right: 0`, `bottom: -14` (podstawa Kłosa stoi na linii ziemi), wypełnienie tokenem koloru linii + maska SVG. Tablet: `scale` 0,75 od prawego dolnego rogu, `bottom: -10`. Telefon: kolumna 3 jest ukryta, bez zmian.
+- **Rysunek:** ten sam co komponent „Grafika · Kłos” (`sqDUJloxZ`), ale osobny plik `klos-about.svg` (asset `aMab2Az2TPgBRgRBxWFkqp0GU.svg`): grubość linii przeliczona tak, żeby po powiększeniu 3,2× główna linia miała ok. 1,5 px jak w grafice Ewy; usunięte szare odcinki ziemi z rysunku, bo ziemię robi wspólna kreska intro (która znika przy scrollu).
+- **Wielkość:** Kłos z czubkiem mniej więcej na wysokości lewej brzozy, żeby obie grafiki ważyły podobnie po dwóch stronach nagłówka. To wybór Claude, Piotr nie podał wymiaru.
+- **Ruch:** kolumna 3 ma ten sam scroll transform co kolumna 1 (y 0 → -160 px).
+- **Sprawdzone:** opublikowana strona, komputer 1280 i tablet 810; telefon bez zmian. Opublikowane.
