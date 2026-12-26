@@ -71,7 +71,7 @@ Komponenty (Official, 2026-12-12): **work-image-reveal** `mgqTauKA6` (Rest `KiyC
 (Visible `bMvGiCha0`, Hidden `Gw1NccVAS`), **work-row curtain** `y1tAX1jJE` (Rest `LUF6s6v8j`, Active `lILmpthBx`).
 
 CMS w Official: **Works** `FFbJUpHDa` - 27 prac (bez pustego szkicu), te same pola co w robocze, inne ID. Najważniejsze: Title `W9dTpoMPQ`,
-Slug `LvhSEknoj`, Show on Works `xEuM54mgH`, Year `M2WFSGrF4`, Category `DelUlOiiY`, Cover image `ENeVKrdEC`, Gallery `FWmJ_rvoi`,
+Slug `LvhSEknoj`, Show on Works `xEuM54mgH`, Year `M2WFSGrF4`, Category `DelUlOiiY`, Cover image `ENeVKrdEC`, Cover image (tablet, phone) `MlbTshKKU` (opcjonalne, Grid na T/P; puste = Cover image), Gallery `FWmJ_rvoi`,
 Location `awK3BngDg`, Works column `sRg13SFmy` (1 `eg_5MpcMi`, 2 `BB8DmFgJr`, 3 `EoCvA5_90`, 4 `nQRtEzFKr`), Works column (tablet) `qpj73toNT` (1 `dOYU4lHag`, 2 `Dv3lgnVb9`, 3 `hROvtEZyl` - kolumna w siatce na Tablecie), Previous / Next work `m0Ve1j61z` / `npJbQ9T1t`.
 
 Design page (brudnopis): **Robocze** `juyxNVARq` — wersje robocze stopki, About,
