@@ -55,6 +55,12 @@ Home = `/`, Projects = `/projects#projects-intro` (Intro section `S26bLNKJM` (do
 
 - **Kafelki Locations (2026-12-13)** - luzem na canvasie strony, poza breakpointami (jeszcze nie na stronie): 4 instancje komponentu **Locations tile** `U5tFslXt5`: Herd `HzIxPxGhj` (wariant No border), Słoneczny Stwór `ujoc3CVyY`, Kłos `aQ0xjeyzh`, Pełzacze `qh3HM8b4D`.
 
+### ED Official: próby intro Work na telefonie (szkice, 2026-12-26, do usunięcia po wyborze)
+Duplikaty strony Work, obie **Draft** (nie publikować). Zmiany tylko na Phone.
+- `/work-proba-telefon-1` `sw9tcXOze` (Grid / List między nogami): Phone `So96ju5m3`, sekcja `LHO4AFaDW`, hero `HUdPIQ4no`, dawne grafiki `QEWmuvFA2` (ukryte na Phone), pasek Grid / List `QeTcxhugt`. Ramki Stwora: A `D60iJTXX9`, B `v0Y3JlcEB`, C `qf4wSWnNu` (włączona na Phone), D `NK1n0PXn9`. Inny wariant = na Phone włączyć widoczność innej ramki.
+- `/work-proba-telefon-2` `T9w5C8gvv` (Grid / List pod kreską, wariant E): Phone `IqR9MMlbT`, sekcja `mJOrxZRFM`, hero `pxwfJwHKg`, dawne grafiki `o6d5T6fqG`, pasek `B11F9g2qJ`, lista `PRcTFRqMU` (padding górny 39), Stwór `d6o_Gj7Em`.
+- Oryginały na stronie „grafiki” `qrXREeJez` (top 900): A `kciiIkF_f`, B `STTIJKqj3`, C `CkXj5KBMG`, D `sXKSxgqVB`.
+
 ### ED Official: strona projektu (CMS) `/projects/:FFbJUpHDa` `oVFwZQrX5` (2026-12-19)
 
 Szablon Navi-Footer (zmienne strony od 2026-12-20 jak na About: Navi variant `X9aezXAzQ` „Navi black” (jak About i Projects od 2026-12-20; wcześniej `WyPiokuKx` „logo odręczne”) - widoczny górny pasek, tło strony Paper; Back to top link jeszcze pusty); breakpointy Desktop `xlxcDBEOM`, Tablet `pMXHuYRoD`, Phone `R8PTYx1SJ`; Lenis `D7jieyo_r`. Struktura Klika: **main** `trElzeY57` (Paper, z 8, gap 0, bez paddingu) →
