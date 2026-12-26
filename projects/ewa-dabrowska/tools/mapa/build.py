@@ -57,7 +57,8 @@ AREAS = [
   [('Domena i zgoda na publikację', P),
    ('Obrazek do udostępniania', C), ('Tytuły i opisy podstron', C), ('Struktura i nazwy warstw według kursu', C),
    ('Usunąć strony testowe i robocze', C), ('Test od 1920 do 390 px', C)],
-  ['Język polski (na sam koniec)', 'Strona 404', 'Własny kursor i przejścia między stronami', 'Analityka i dane dla wyszukiwarek']),
+  ['Język polski (na sam koniec)', 'Strona 404', 'Własny kursor i przejścia między stronami',
+   'Decyzja: kiedy przebudować rysunki na dwie wspólne grubości linii i jeden kolor', 'Analityka i dane dla wyszukiwarek']),
 ]
 STAGES = [('Budowa stron', 'Home, Work, strona pracy i About stoją', 'done'),
  ('Dopracowanie wyglądu', 'Tu jesteś. Głównie Home, strona pracy i About', 'here'),
