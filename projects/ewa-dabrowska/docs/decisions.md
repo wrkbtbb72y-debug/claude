@@ -4551,3 +4551,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Wielkość:** Kłos z czubkiem mniej więcej na wysokości lewej brzozy, żeby obie grafiki ważyły podobnie po dwóch stronach nagłówka. To wybór Claude, Piotr nie podał wymiaru.
 - **Ruch:** kolumna 3 ma ten sam scroll transform co kolumna 1 (y 0 → -160 px).
 - **Sprawdzone:** opublikowana strona, komputer 1280 i tablet 810; telefon bez zmian. Opublikowane.
+
+## 2026-12-26 - About, intro: Kłos na tablecie tej samej wielkości co na komputerze
+- **Decyzja:** replika Tablet `PF3Ja7o5PZ1Z0SGa7U` ma `scale` 1 i `bottom: -14` (było 0,75 i -10). Kłos ma 365 × 336 px na obu breakpointach.
+- **Powód:** Piotr: „nie zmniejszaj grafiki kłosa na tablet względem desktopa”.
+- **Sprawdzone:** zrzut sekcji intro na tablecie 810 - Kłos nie dotyka nagłówka ani prawej brzozy. Opublikowane.
