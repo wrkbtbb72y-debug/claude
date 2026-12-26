@@ -4565,3 +4565,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Tablet: te same wymiary i pozycje co Desktop (Piotr: nie zmniejszać). Telefon: kolumna ukryta.
 - Stare pliki SVG z poprzednich prób (`klos-about.svg`, `klos-about-sam.svg`) nie są już używane.
 - **Sprawdzone:** opublikowana strona, komputer 1280 i tablet 810. Opublikowane.
+
+## 2026-12-26 - Strona „grafiki”: oryginał nowego Kłosa (z brzozami) + stała zasada
+- **Zasada (Piotr):** „zawsze jak robisz nowe grafiki tego typu to ich oryginał umieszczaj na tej stronie” - dopisane do `CLAUDE.md` projektu (sekcja o Framerze).
+- **Zrobione:** na stronie `grafiki` (`qrXREeJez`) ramka `leVfRECqZ` „Kłos (About, z brzozami)” 365 × 336 na pozycji 160 / 480, na prawo od starego Kłosa (`mSirYIlcc`). W środku kopia maski Kłosa i 4 natywnych brzóz. To kopia, nie komponent: zmiana na About nie zmienia jej sama (i odwrotnie).
+- **Przesunięte o 400 px w prawo, żeby nic się nie nakładało:** Państwo Gąbczakowie (560), Billboard (720), Nowy gatunek (880), dwie ramki „Rzeźby kameralne” (1040, 1138) oraz duża ramka „Rzeźby kameralne - rysunek Piotra (1:1)” (1440).
