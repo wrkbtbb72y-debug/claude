@@ -4538,3 +4538,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Powód:** po schowaniu kreski zostawał biały pasek 3 px, który przecinał rysunek (stopy, brzozy, trawa na `/about`) - zgłoszenie Piotra ze screenem z telefonu.
 - **Zakres:** jeden komponent, więc poprawka działa wszędzie, gdzie jest użyty: About (kreska-ziemia) i Work (kreski intro i listy, też strony testowe hover). Home nie ma tego komponentu. W projekcie nie ma innych cienkich białych ramek tego typu.
 - **Sprawdzone:** strona na żywo po publikacji, About po przewinięciu (telefon, tablet, komputer) - rysunek cały, bez białego paska; Work bez zmian w wyglądzie. Opublikowane.
+
+## 2026-12-26 - About, grafika intro: prawa brzoza skrócona od góry o ok. 9%
+- **Decyzja:** w wariancie 10 (`VxbW3NPY5`) komponentu grafiki `s6HLGVkdg` prawa brzoza „Brzoza 3 (mniejsza)” (`VxbW3NPY5F3vEgu3Au`) zaczyna się teraz na y = 30,5 zamiast 2,55 (krótsza o 28 px z 306). Podstawa na linii ziemi bez zmian.
+- **Jak:** zmienione ścieżki obu linii pnia (`…ZLbaFDDys`, `…rAwB6g_oY`); najwyższe znamię kory `…D8omK2rjw` ukryte (`visible:false`, nie usunięte), kolejne `…ZfTgKu6Za` przesunięte o 5 px w dół, żeby nie stało przy samym czubku. Tylko wariant 10, inne warianty grafiki bez zmian.
+- **Powód:** prośba Piotra ze zrzutem (czerwony prostokąt przy czubku prawego drzewa).
+- **Sprawdzone:** opublikowana strona `/about` na telefonie, tablecie i komputerze. Opublikowane.
