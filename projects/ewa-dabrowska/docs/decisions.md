@@ -4630,3 +4630,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Piotr (głosowo):** grubość linii zostaje obecna (wariant A z cienkimi odpada); otwarty jest tylko kolor. Chce zobaczyć wersję, w której brzozy przy Ewie i przy Kłosie mają ten sam kolor.
 - **Podgląd C:** wszystkie 7 brzóz szare (krycie 55%), Ewa, Kłos, krzew i trawa czarne. Pliki `about-podglad/proba-klos-C-wszystkie-brzozy-szare-…` (1200 i 810), wyrenderowane w przeglądarce bez zapisu. Strona i canvas About bez zmian.
 - **Status:** czeka na wybór: B (szare tylko przy Kłosie), C (wszystkie szare) albo czarne jak teraz. Przy wdrożeniu C: krycie 0,55 na kontenerach brzóz w wariancie 10 grafiki Ewy (`VxbW3NPY5uhFr6uOMA`, `…t8KVNsa8A`, `…F3vEgu3Au`; w pierwszym są też 4 kępki trawy, które zszarzeją razem z nim) i na 4 brzozach w `cpFshhLvo`.
+
+## 2026-12-26 - About intro: brzozy i krzew szare (wdrożone, opublikowane)
+- **Piotr (głosowo):** „Wstaw, ale ten taki krzew przy jej prawej nodze to też byś zrób szarym”. Wybrany wariant C: wszystkie brzozy szare, obecna grubość linii.
+- **Wykonanie:** krycie 0,55 na kontenerach brzóz i krzewów w wariancie 10 grafiki Ewy (`VxbW3NPY5` + `uhFr6uOMA`, `t8KVNsa8A`, `GgzfjtINm`, `F3vEgu3Au`, `eupXNC2iK`, `plIUnxd1e`) oraz na 4 brzozach przy Kłosie w `cpFshhLvo`. Ewa, Kłos i trawa czarne. Działa na komputerze, tablecie i telefonie (ten sam wariant).
+- **Strona „grafiki”:** oryginał `leVfRECqZ` ma brzozy z tym samym kryciem; kopie prób A i B usunięte.
+- **Sprawdzone** na opublikowanej stronie (1200 / 810 / 390): zrzuty `about-podglad/about-intro-szare-brzozy-…-2026-12-26.png`.
+- Szarość to krycie, nie osobny kolor: gdyby kiedyś brzozy nachodziły na inne linie, będą przez nie prześwitywać.
