@@ -4613,3 +4613,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-26 - Kłos z brzozami: obie lewe brzozy niższe o 20 px i 20 px w lewo
 - **Decyzja (Piotr, głosowo):** obie brzozy po lewej stronie Kłosa skrócić mniej więcej o tyle samo; przesunąć je razem trochę w lewo, dalej od Kłosa.
 - **Zrobione (About i kopia na stronie „grafiki”):** wysoka lewa (`XrYPLI8u0` / `ZiLraDgZ1`) pień od y = 82,5, `right: 314` (było 294); mała lewa (`E0pQL3_I9` / `tovkMb1lT`) pień od y = 45,5, `right: 267` (było 247). Gałązki obu przesunięte o 20 px w dół, znamiona przy nowym czubku ukryte. Odstęp między nimi bez zmian. Na tablecie 810 do brzozy przy Ewie zostaje ok. 150 px.
+
+## 2026-12-26 - Kłos z brzozami: skrajna prawa brzoza 8 px w prawo, reszta 16 px w lewo
+- **Decyzja (Piotr, głosowo):** skrajne prawe drzewo ok. 8 px w prawo; dwie lewe brzozy, Kłos i niższa prawa brzoza ok. 16 px w lewo.
+- **Zrobione (About i kopia na stronie „grafiki”), wartości `right`:** wysoka prawa `qJ2tJQ6Vq` 17 (było 25); wysoka lewa `XrYPLI8u0` 330; mała lewa `E0pQL3_I9` 283; Kłos `Z1Z0SGa7U` 119,5; mała prawa `yY7wJ2lEm` 103. Ramka oryginału `leVfRECqZ` poszerzona do 380 px (`left: 145`), żeby mieściła lewą brzozę.
