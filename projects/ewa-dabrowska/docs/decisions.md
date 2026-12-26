@@ -4570,3 +4570,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Zasada (Piotr):** „zawsze jak robisz nowe grafiki tego typu to ich oryginał umieszczaj na tej stronie” - dopisane do `CLAUDE.md` projektu (sekcja o Framerze).
 - **Zrobione:** na stronie `grafiki` (`qrXREeJez`) ramka `leVfRECqZ` „Kłos (About, z brzozami)” 365 × 336 na pozycji 160 / 480, na prawo od starego Kłosa (`mSirYIlcc`). W środku kopia maski Kłosa i 4 natywnych brzóz. To kopia, nie komponent: zmiana na About nie zmienia jej sama (i odwrotnie).
 - **Przesunięte o 400 px w prawo, żeby nic się nie nakładało:** Państwo Gąbczakowie (560), Billboard (720), Nowy gatunek (880), dwie ramki „Rzeźby kameralne” (1040, 1138) oraz duża ramka „Rzeźby kameralne - rysunek Piotra (1:1)” (1440).
+
+## 2026-12-26 - Kłos z brzozami: drzewa w parach różnią się od siebie
+- **Decyzja (Piotr):** dwa niższe drzewa mają się trochę różnić, dwa wyższe też; z niższych lewe ma być trochę niższe od prawego. Miejsca drzew bez zmian.
+- **Zrobione (About `cpFshhLvo` i kopia na stronie „grafiki” `leVfRECqZ`):**
+  - mała lewa (`E0pQL3_I9` / `tovkMb1lT`): krótsza od góry o 24 px, trzy najwyższe znamiona ukryte;
+  - mała prawa (`yY7wJ2lEm` / `YZUJqi1Tg`): pełna wysokość, ukryta dłuższa gałązka (zostaje krótka);
+  - wysoka lewa (`XrYPLI8u0` / `ZiLraDgZ1`): bez zmian;
+  - wysoka prawa (`qJ2tJQ6Vq` / `ZnV7B_HDI`): wyższa o 14 px, ukryta krótka gałązka.
+- Elementy ukryte przez `visible:false`, nie usunięte. Opublikowane.
