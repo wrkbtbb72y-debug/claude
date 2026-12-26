@@ -10,7 +10,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Nowy plik (1364 × 1818) to to samo ujęcie w tej samej skali co stare (1080 × 1920): szerzej o 142 px z każdej strony, ale o 102 px mniej tła u góry. Dlatego na komputerze zostaje dotychczasowy plik: daje dokładnie ten sam kadr, a z nowego zabrakłoby paska tła nad głową.
 - Wykonanie (ED Official): nowe pole CMS Works **„Cover image (tablet, phone)”** `MlbTshKKU` i zmienna **Image (tablet, phone)** `lR_oq7h7a` w komponencie work-image-reveal `mgqTauKA6`, podpięta tylko na Tablet i Phone. Puste pole = zwykła okładka (Cover image), więc innych prac nie trzeba uzupełniać.
 - W komponencie doszły warstwy `sizer (tablet, phone)` `aU8EwlFgO` i `photo (tablet, phone)` `KpMTXZTFZ` (piny 6 / 0 / 6 / 6, żeby okienko nie ucinało 6 px z boków i z dołu).
-- Bez zmian: zdjęcie przy najechaniu w widoku List i Home.
+- Bez zmian: Home.
+- (cd., prośba Piotra) **Widok List, zdjęcie po najechaniu:** też szersze zdjęcie, poziome okienko bez zmian. Pole CMS „Cover for list hover” `owi2IsC9a` = nowy plik, pozycja 50 % / 3 % (było 50 % / 12 % na starym). Widać więcej tła po bokach i więcej postaci, głowa w całości. Opublikowane, wersja `70eaafd76`.
 
 ### 2026-12-25 · Figma: makiety strony About na 1200 / 810 / 390, obok Work - ✅ (czeka na obejrzenie przez Piotra)
 - Prośba Piotra. Plik „E.D. Web”, strona „Work official” (`1020:524`), na prawo od makiet Work: „About - Desktop 1200” `1031:242`, „About - Tablet 810” `1031:540`, „About - Phone 390” `1031:835`. Makiet Work nie zmieniano.
