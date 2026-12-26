@@ -74,6 +74,7 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
   Wyjątki (2026-12-19, decisions.md): gotowy komponent Copy Clipboard przy mailu w stopce oraz komponenty kodowe do animacji grafik intro na `/about` i `/projects`.
   **Wyjątek (zgoda Piotra, 2026-12-19):** gotowy komponent Framera **Copy Clipboard** (z menu Insert, bez pisania kodu) - przycisk kopiowania maila w stopce.
 - Skill Framera **`ewa-brand`** trzyma zasady marki dla AI we Framerze — aktualizuj go razem z design-system.md.
+- **Oryginały grafik liniowych na stronie „grafiki” (stała zasada Piotra, 2026-12-26):** każdą nową grafikę tego typu (rysunek liniowy pracy, nowa wersja istniejącego rysunku) umieszczaj w oryginale na stronie `grafiki` w sekcji Design w ED Official (`qrXREeJez`), obok jej starszej wersji, jeśli taka jest (nowa na prawo od starej; resztę rzędu przesuń, żeby nic się nie nakładało).
 
 ## Kluczowe fakty (skrót — szczegóły w docs/)
 
