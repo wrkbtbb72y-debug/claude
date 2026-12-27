@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Solar Creature robocza 4: opis pracy 22 / 20 / 18 px, interlinia 150% - ✅ prośba Piotra (opublikowane, wersja `f1594f952`)
+
+- Styl „Serif XS robocze” `dF0AvVlI9`: komputer 20 → 22, tablet 18 → 20, telefon 18 bez zmian; interlinia 140% → 150% wszędzie. Odstęp akapitów 12 i Max Width 800 / 800 / 340 bez zmian.
+- Piotr zgodził się na 22 px i 150% na komputerze i zapytał o pozostałe rozmiary; tablet i telefon dobrał Claude. Powód: strony z szeryfowym opisem mają 19-30 px i 140-160% (`opis-pracy-inspiracje.md`), a Instrument Serif jest wąski i wygląda na mniejszy.
+
 ### 2026-12-27 · Solar Creature robocza 4: pod nazwą miejsce i rok, autorzy w Specifications - ✅ prośba Piotra (opublikowane, wersja `277e1f453`)
 
 - Wzór: przykład 2 (Thomas Dambo). „podpis” `QcP6FOB9v`: linia 1 „lokalizacja” `DL6YheCVv` „Warsaw, Poland” (styl Sans), linia 2 „rok” `DoOJYy2MW` „2026” (styl Sans Medium, grubość 500). Zastępuje układ „2026 · Warsaw, Poland” z tego samego dnia. Miejsce przeszło ze stylu Sans Breadcrumb (15) na Sans (16), żeby obie linie były tej samej wielkości; na telefonie 14 i 15.

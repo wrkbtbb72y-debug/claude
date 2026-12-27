@@ -18,7 +18,7 @@ Zrzuty: pliki projektu `ewa-dabrowska/opis-pracy-formatowanie/` (`wzory-4-przykl
 Dwa ostatnie sprawdzone po wysłaniu wzorów Piotrowi (nie ma ich na obrazku); wspomnieć przy jego następnej wiadomości.
 Nie obejrzane: Studio Roosegaarde i Echelman (adresy z www są zablokowane w sieci środowiska), Storm King (zabezpieczenie przed botami).
 
-## Wersje na treści Solar Creature (🟡 czeka na wybór Piotra)
+## Wersje na treści Solar Creature (nieaktualne: wybrany szeryf, patrz niżej)
 
 - **A, obecna:** podpis 15 px czarny, opis Instrument Serif 22 px.
 - **B, propozycja Claude:** podpis 15 px Text Grey, opis Instrument Sans 16 px, interlinia 150 %, szerokość do 480 px.
@@ -39,6 +39,6 @@ Długi opis pracy pisany czcionką szeryfową. Zmierzone na stronach przy szerok
 
 **Solar Creature w tym momencie (na żywo, 1200 px):** Instrument Serif 20 px, 140 %, kolumna 558 px, podpis Instrument Sans 16 px (miejsce, pod nim rok grubszy).
 Rozmiar i interlinia mieszczą się w tych wzorach. Instrument Serif jest wąski, więc wygląda na mniejszy niż Plantin tej samej wielkości.
-Sugestia Claude (🟡, Piotr nie wybrał): zostać przy szeryfie, spróbować 22 px i interlinii 150 %. Wersja B (opis bezszeryfowy) odpada, jeśli Piotr chce szeryfu.
+✅ Wybrane 27.12: opis zostaje szeryfowy, 22 / 20 / 18 px (komputer / tablet / telefon), interlinia 150 %. Wdrożone na robocza 4, szczegóły w `decisions.md`.
 
 Szeryfowego opisu nie mają (sprawdzone): Holt/Smithson Foundation, Dia, Echelman, Public Art Fund, David Zwirner, Hauser & Wirth, Galerie Lelong, e-flux, Castello di Rivoli.
