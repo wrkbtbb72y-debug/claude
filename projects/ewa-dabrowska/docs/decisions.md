@@ -5,11 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-27 · Serif L na telefonie: 32 czy 36 px - 🟡 sprawdzone, czeka na decyzję Piotra (nic nie zmienione we Framerze)
+### 2026-12-27 · Serif L na telefonie: 32 → 36 px - ✅ zgoda Piotra („Tak”, opublikowane, wersja `60c50205e`)
 - Powód: Piotr zastanawia się, czy tytuł EN na robocza 4 nie jest „trochę za mały na urządzenia mobilne”. Styl Serif L (`SMF_u1Uak`) ma na telefonie 32 px.
 - Na telefonie na żywo widać go w 4 miejscach: nagłówek Work, nagłówek About, tytuł EN na robocza 4, tytuł na obecnych stronach prac `/work/:slug`. Poza tym: opublikowana próba `/work-proba-stopka`, nieużywany szablon „robocza 3” (Previous / Next, na telefonie ukryte) i tablica „Buttony”.
 - Próba 36 px (podmiana CSS na żywej stronie, 390 i 320 px): Work i About dalej po 2 linie. Wszystkie tytuły prac w 1 linii, wyjątek „Reconstruction of a Tree” przy 320 px (2 linie; ma 293 px, miejsca jest 288).
-- **Polecane: 36 px dla całego stylu.** Razem ze zmianą trzeba podnieść strefę menu na telefonie w szablonie robocza 4 z 340.6 na **345.4 px** (tytuł jest wyższy o 4,8 px). Przy 320 px nagłówek Work i About zbliża się do brzozy o ok. 5 px, nie dotyka jej.
+- **Zrobione:** styl na telefonie 36 px (poprzednio 32), strefa menu na telefonie `NhdZ2lI5Jeq6pxx7GK` 345.4 px (poprzednio 340.6, bo tytuł jest wyższy o 4,8 px). Sprawdzone na żywo na 320, 390, 810 i 1200: intro i strefa równe, tablet i komputer bez zmian. Tablica „Fonty” poprawiona. Przy 320 px nagłówek Work i About zbliża się do brzozy o ok. 5 px, nie dotyka jej.
 - Osobno, niezależnie od rozmiaru: tytuł EN na robocza 4 i jego maska mają szerokość Fit, a „Sun Creature” ma twardą spację. W teście z podmienionym tekstem tytuły ze zwykłą spacją łamały się prawie po każdym słowie. Przed podpięciem CMS ustawić maskę i tytuł na Fill (z Fill w teście jest dobrze).
 - Porównania: pliki projektu `ewa-dabrowska/serif-l-telefon/`.
 
@@ -17,7 +17,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Piotr: „chciałbym, żeby ta wysokość tej sekcji intro wynikała właśnie z tych ustawionych odstępów nad i pod tym (...) tekstem po polsku i po angielsku”, odległości „bazując na tym, co było przed” (wzór: estudioniksen.com, sekcja bez ustawionej wysokości). Bez vh, bez stałej i minimalnej wysokości.
 - Sekcja `AQnHdzQc2` i wrapper `qWMig0Oqw`: Fit. O wysokości decyduje tylko padding wrappera, góra / dół: Desktop **241 / 81**, Tablet **215 / 110**, Phone **190 / 86** px. Górny liczy się od góry ekranu (okruszki leżą w nim na 92 / 84 / 84 px, absolute). Odstęp okruszki - tytuł PL: 128 / 110 / 86 px. Sekcja nie ma już paddingu dolnego (było 20).
 - Wychodzi 407 / 401 / 341 px, czyli różnica do 1 px względem 408 / 400 / 340. Takie samo w każdej wysokości okna.
-- Strefa menu w szablonie `eq6pxx7GK`: 407.2 / 400.6 / 400.6 / 340.6 px. **Zmiana paddingu = zmienić też strefę** (padding góra + dół + teksty 85.2 / 75.6 / 64.6).
+- Strefa menu w szablonie `eq6pxx7GK`: 407.2 / 400.6 / 400.6 / 345.4 px (telefon do 27.12: 340.6). **Zmiana paddingu = zmienić też strefę** (padding góra + dół + teksty 85.2 / 75.6 / 69.4).
 - Tytuł na kilka linii powiększa sekcję, odstępy zostają. Szablon nie zna jednak wysokości tytułu, więc przy takim tytule menu odjeżdża wcześniej, zanim dojedzie do niego zdjęcie (backlog).
 - **Poprzednie wartości:** próba vh = wpis niżej; przed próbami sekcja 408 / 400 / 340 px z paddingiem dolnym 20, wrapper 1fr z paddingiem górnym 180 / 125 / 124.
 
