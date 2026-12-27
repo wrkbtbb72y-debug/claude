@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Solar Creature robocza 4: w podpisie najpierw rok, potem miejsce - ✅ prośba Piotra (opublikowane, wersja `ad2ad3380`)
+
+- „Warsaw, Poland · 2026” → „2026 · Warsaw, Poland”, wszystkie breakpointy. Warstwa `DL6YheCVv` nazywa się teraz „rok · miejsce”. Ta sama kropka; spacja włosowa (U+200A) przeszła na lewą stronę kropki, żeby odstępy wyglądały równo.
+- **Stan zastany na canvasie (zmienione poza tym wątkiem, najpewniej ręcznie przez Piotra):** „Serif XS robocze” 20 / 18 / 18, odstęp akapitów 12 na wszystkich, Max Width opisu 800 / 800 / 340. Nie przywracać starszych wartości (22 / 20 / 18, 40 / 40 / 24, 560).
+
 ### 2026-12-27 · Robocza 4: zakładka „Client” nazywa się „Partners” - ✅ decyzja Piotra
 - Nagłówek i nazwa warstwy: „zakładka: Partners” (`hbd3l2Vm0`), na wszystkich rozmiarach; opublikowane i sprawdzone na żywo. Starsze wpisy mówią jeszcze „zakładka Client”, chodzi o tę samą.
 - **Maila do Zarządu Zieleni o akceptację logotypu nie przygotowujemy** (Piotr: „Nie przygotowuj mi żadnego maila”). Nie wracać do tego bez jego prośby.
