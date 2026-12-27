@@ -5,19 +5,29 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Robocza 4: Stwór pod cytatem, Press w ramkach, bez „All works”, bez postoju Details - ✅ prośby Piotra (we Framerze, NIEOPUBLIKOWANE)
+- **Postój Details Section cofnięty** („jednak tego nie chcę”). Wyższe zdjęcie, przyklejony opis i animacja tekstów zostają.
+- **„All works” między Previous i Next usunięte** („usun przycisk all works”) we Framerze i w makietach Desktop i Tablet (na telefonie w makiecie go nie było). Okruszek All Works u góry strony zostaje.
+- **Stwór:** „grafika pracy (rysunek liniowy)” `XbMTjqeDm` w wrapperze `AQBBTY9DQ`, wymiary i odstępy z makiety. Trzy pliki SVG z różną grubością kreski: `content/grafiki/statement/`. Bez animacji. Sekcja ma nadal wysokość 76 / 60 / 56 vh, treść stoi teraz przy dole (End, padding dolny 5 / 5 / 4), więc na wyższym ekranie rośnie odstęp nad cytatem, a Stwór zawsze stoi tuż nad zdjęciem.
+- **Press:** komponenty „Link z ikoną (Press)” `qlfkiMeCo` (hover: podkreślenie 1 px i strzałka 2 px w górę i w prawo, klikany tytuł z ikoną) oraz „Press - pozycja (ramka)” `QWksBOS9e` (warianty Ramka A i B różnią się tylko rysunkiem linii). W „Zakładka (akordeon)” nowe opcje kontrolki „Układ treści”: Press (komputer) / (tablet) / (telefon).
+- **Treść Press** wpisuje się w panelu instancji „Zakładki pracy” `sejZ8ScYX`: miejsce na 6 pozycji, po 6 pól (tytuł, tytuł w dwóch liniach, link, rodzaj, źródło, data). Pusty tytuł chowa ramkę, pusty tytuł 1 chowa całą zakładkę. Dawne pola „Press: etykieta / treść” usunięte.
+- **Tytuł nie łamie się sam** (Framer nie umie wtedy trzymać ikony przy tekście). Długie tytuły, od ok. 32 znaków, wpisać z ręcznym podziałem linii w polu „tytuł w dwóch liniach (tablet i telefon)”; na komputerze jedna linia mieści ok. 55 znaków.
+- Wstawione cztery pozycje z makiety z prawdziwymi linkami (`content/awards-press.md`), w nowej karcie. Filmu nikt nie obejrzał, jego daty nie znamy.
+- Sprawdzone: canvas w 3 szerokościach i lokalny test kodu komponentu (360-1600 px: otwieranie, hover, nowa karta, zwijanie). Cała strona w Preview niesprawdzona.
+
 ### 2026-12-27 · Robocza 4: dwie kreski nad Previous / Next zamiast jednej - ✅ prośba Piotra (we Framerze i w Figmie, NIEOPUBLIKOWANE)
 - „długą kreskę na całą szerokość kolumny przedziel na dwie kreski, każda po pół szerokości głównej kolumny, z gapem po środku”. Przerwa 24 px, jak między kolumnami w Details section, na komputerze, tablecie i telefonie.
 - Framer: stack „dwie kreski” `V2toqUVrd` (gap 24) → „linia lewa” `qmeMxtMCQ` i „linia prawa” `O8qPhTwOs`. Ten sam rysunek, przyłożony do lewej i do prawej, więc kreski nie są identyczne. Grubość i krycie 40 % bez zmian.
 - Figma, aktualne makiety: Desktop `1096:181` + `1109:62`, Tablet `1096:393` + `1109:65`, Phone `1096:597` + `1109:68`.
 
-### 2026-12-27 · Statement section: Stwór pod cytatem, na środku, nad zdjęciem - ✅ ułożenie Piotra („takie ulozenie grafiki jak zrobilem na wariancie 2”); Framer jeszcze niezrobiony
+### 2026-12-27 · Statement section: Stwór pod cytatem, na środku, nad zdjęciem - ✅ ułożenie Piotra („takie ulozenie grafiki jak zrobilem na wariancie 2”); we Framerze zrobione 2026-12-27 (wpis wyżej)
 
 - Piotr sam przestawił grafikę w wariancie 2 (`1108:265`, grafika `1108:507`). To wzór, nie nadpisywać.
 - **Aktualne makiety:** grafika Desktop `1109:2`, Tablet `1109:22`, Mobile `1109:42`. Wysokość rysunku 215 / 188 / 160 px, kreska 1,4 / 1,4 / 1,3 px, odstęp od tekstu 69 / 60 / 48 px, od zdjęcia 5 / 5 / 4 px (tak ustawił Piotr na komputerze), odstęp nad tekstem 229 / 229 / 168 px.
 - Wysokość sekcji: 608 / 561 / 473 px. Tablet był 648, skrócony, żeby odstępy były jak na komputerze. Tablet i telefon to dopasowanie Claude, do oceny Piotra.
 - Przed zmianą: historia wersji Figmy, „Przed wstawieniem Stwora pod cytatem”.
 
-### 2026-12-27 · Robocza 4: Details Section stoi przez 300 px scrolla po dojechaniu do dołu zdjęcia - ✅ prośba Piotra („tak”); 🟡 NIEOPUBLIKOWANE, czeka na ocenę w Preview
+### 2026-12-27 · Robocza 4: Details Section stoi przez 300 px scrolla po dojechaniu do dołu zdjęcia - ❌ COFNIĘTE tego samego dnia (Piotr: „jednak tego nie chcę”), warstwy usunięte
 - Tylko komputer (od 1200 px), natywnie, bez kodu. Tablet i telefon wyglądają jak wcześniej.
 - Dlaczego nie „sticky na całej sekcji”: wysokość zdjęcia zależy od szerokości okna (768 px przy 1200, 1104 px od 1680), a Top przyjmuje tylko stałe px, więc postój wypadałby w różnych miejscach. Zamiast tego przykleja się dolna krawędź zdjęcia.
 - Budowa w wrapperze `Myy1UPk31`: „kolumna zdjęcia (tor dla sticky)” `pqaCb6Neo` → „rozpórka (wysokość zdjęcia)” `w9gjNrRVU` (proporcja 0,57, musi być taka sama jak ramki zdjęcia) · „zaczep zdjęcia (sticky)” `IQfQRJsHw` (1 px, Top 526, wyrównany do dołu, więc ramka `eWAghR3bO` wystaje z niego w górę) · „postój sekcji (długość scrolla)” `u84tMxtj1` (300 px). Na Tablet i Phone rozpórka i postój ukryte, zaczep zwykły (relative, auto).
@@ -32,7 +42,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Wcześniej (24.12) Piotr prosił o inne miejsce rysunku niż pod wyśrodkowanym tekstem; pomysł 3 jest najbliżej tamtego układu.
 - To szablon dla wszystkich prac: 1 i 2 da się powtórzyć z rysunkiem każdej pracy, 3-5 wymagają osobnego rysowania. Aktualne makiety i Framer bez zmian.
 
-### 2026-12-27 · Zakładka Press: układ 2 (ramki), tytuł jest linkiem z ikoną - ✅ decyzja Piotra („press - wariant 2 ale tytuł musi być linkiem i miec przy sobie ikonę”); Framer jeszcze niezrobiony
+### 2026-12-27 · Zakładka Press: układ 2 (ramki), tytuł jest linkiem z ikoną - ✅ decyzja Piotra („press - wariant 2 ale tytuł musi być linkiem i miec przy sobie ikonę”); we Framerze zrobione 2026-12-27 (wpis wyżej)
 
 - **W trzech aktualnych makietach:** Desktop `1106:2`, Tablet `1106:35`, Mobile `1106:72`. Komputer i tablet dwie ramki w rzędzie, telefon jedna pod drugą. Tytuł szeryfem 24 / 24 / 22 px (Serif S), pod kreską źródło, rodzaj i data 14 / 14 / 13 px (na tablecie i telefonie w dwóch liniach).
 - **Ikona (wybór Claude, do oceny Piotra):** jedna dla wszystkich materiałów, strzałka ukośna Lucide arrow-up-right. Piotr: „ikona musi być trochę większa”, więc powiększona z 18 na 24 px (sama strzałka 10,5 px, kreska 1,2 px). Odstęp: auto layout z **gap 8 px** między tytułem a ikoną 24 px, tak jak Piotr sam ustawił w `1106:5` („gap miedzy tytulem a strzałką 8px”); widoczna przerwa to ok. 15 px, bo ikona ma własny margines. Przy tytule w dwóch liniach stoi przy ostatniej.
