@@ -553,7 +553,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [x] ~~Wysłać Zarządowi Zieleni stronę z ich logotypem do akceptacji~~ - Piotr zdecydował 27.12: maila nie przygotowujemy.
 - [ ] Przed publikacją: Ewa pyta Centrum Myśli Jana Pawła II, czy możemy pokazać ich logotyp na jej stronie.
 - [ ] Zakładki pracy: po publikacji sprawdzić na żywo klikanie (jedna otwarta naraz); także przewijanie na iPhonie; ocena Piotra, czy przewijanie na telefonie zostaje (decisions.md 2026-12-27).
-- [ ] Dopracować wizualnie pozostałe zakładki na stronie pracy: Press, Location (Piotr, 2026-12-24). Specifications gotowe we Framerze 2026-12-27 (układ 2, nieopublikowane; po publikacji sprawdzić klik na żywo).
+- [ ] Dopracować wizualnie ostatnią zakładkę na stronie pracy: Location (Piotr, 2026-12-24). Press gotowe we Framerze 2026-12-27 (ramki, nieopublikowane). Specifications gotowe we Framerze 2026-12-27 (układ 2, nieopublikowane; po publikacji sprawdzić klik na żywo).
   - 2026-12-27: 7 materiałów do Press o Słonecznym Stworze oraz wymiary i materiały z katalogu: `content/awards-press.md` → „Słoneczny Stwór (Solar Creature)”. Czeka na wybór Piotra.
 - [x] Solar Creature, telefon: odstęp akapitów opisu ustawiony roboczo na 24 px (było 0) - Piotr ma potwierdzić. → w stylu jest teraz 12 px (27.12).
 - [ ] Solar Creature robocza 4 (czysta struktura): Piotr porównuje w Preview z robocza 3 (paralaksa 2 zdjęć, galeria, sticky opisu, końcówka ze stopką) i wybiera, na której pracujemy dalej.

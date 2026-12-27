@@ -1066,10 +1066,10 @@ main x6eNt3Oet
 ├─ Intro section AQnHdzQc2 (#intro, Fit: 407 / 401 / 341 px z paddingu wrappera = strefa navi w szablonie; cel paralaksy zdjęcia 1)
 │  └─ wrapper qWMig0Oqw (padding góra / dół 240 / 80, 216 / 72, 192 / 64; gap 0): okruszki · stack „tytuły (PL + EN)” AyqgTYSqP (Fill, gap 8; maski bez paddingu): maska + tytuł PL · maska + tytuł EN (H1)
 ├─ Photo 1 section keC9I_Bji → wrapper „kadr zdjęcia” (przycina) → zdjęcie E3NTm2lhV (paralaksa)
-├─ Statement section z1TtDPScI (Fit, Min Height 76 / 60 / 56 vh, padding 120 / 96 / 72) → wrapper AQBBTY9DQ (Max Width 652 / 572 / 320) → zdanie sHMbGknbc (bez limitu, linia po linii, twarde spacje)
+├─ Statement section z1TtDPScI (Fit, Min Height 76 / 60 / 56 vh, End, padding górny 120 / 96 / 72, dolny 5 / 5 / 4) → wrapper AQBBTY9DQ (Max Width 502 / 427 / 320, gap 69 / 60 / 48) → zdanie sHMbGknbc (linia po linii) · grafika pracy (rysunek liniowy) XbMTjqeDm (wys. 215 / 188 / 160)
 ├─ Photo 2 section RryXurhKK → wrapper „kadr zdjęcia” (przycina) → zdjęcie KtEwCtgEr (paralaksa)
 ├─ Details section r1aEWvhdK
-│  ├─ wrapper: kolumna opisu fHQUCRMeU → opis pracy adZLA93va (sticky 100) · kolumna zdjęcia pqaCb6Neo → rozpórka w9gjNrRVU (tylko Desktop) · zaczep zdjęcia IQfQRJsHw (Desktop: sticky 526) → zdjęcie pionowe (ramka) eWAghR3bO → obraz (paralaksa) ZV7cdXhVS · postój sekcji u84tMxtj1 (300 px, tylko Desktop)
+│  ├─ wrapper: kolumna opisu fHQUCRMeU → opis pracy adZLA93va (sticky 100) · zdjęcie pionowe (ramka) eWAghR3bO → obraz (paralaksa) ZV7cdXhVS
 │  └─ kotwica ae0SNuxhl (100vh, koniec paralaksy zdjęcia 2)
 ├─ Tabs section xUq0l0Ony → wrapper → 4 × zakładka + linia
 ├─ Gallery section Wm397mmk2 (ramki zdjęć → obrazy z paralaksą, decisions 27.12; 350vh; Phone auto, zdjęcia jedno pod drugim, bez sticky i przesuwu)
