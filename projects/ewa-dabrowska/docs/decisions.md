@@ -4933,3 +4933,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-27 - ED Official: próba „stopka nakrywa mapę” na kopii strony Work
 - Pytanie Piotra („na próbę”). Kopia strony `/work-proba-stopka` (`F20MaSfns`) z kopią szablonu (`N8_0UP9CT`): stopka absolute, dół 0, z-index 9 (było sticky, 4); spacer po ostatnim kafelku 200vh (było 100vh). Bez nowych warstw i bez nowego kodu. Decyzja, czy przenieść na /work - Piotr.
 - Szczegóły i sposób wycofania: backlog.md → „stopka najeżdża na nieruchomą sekcję Locations”.
+
+## 2026-12-27 - About: lead „Sculptor and land artist…” w stylu Serif Statement (opublikowane)
+- **Piotr (głosowo):** tekst w sekcji „The Artist - tekst + zdjęcie” jest błędnie w stylu nagłówkowym.
+- **Było:** styl **Serif M** `XPPeAIioJ` (tag stylu h2; 36 / 32 / 28 px, interlinia 120 / 140 / 120 %). **Jest:** **Serif Statement (roboczy)** `rUQ4NsN7M` (32 / 28 / 22 px, interlinia 130 %), rozmiarów stylu nie zmieniano.
+- **Zmienione warstwy:** tekst „słowo” `fcweGxiW8` w komponencie „Słowo leadu (jasne / czarne)” `GaHOswr6g` (oba warianty; 19 instancji tylko na About, Desktop i Tablet) oraz zwykły „lead” `N6gdawDie` (widoczny na Phone) na wszystkich breakpointach. Styl Statement jest wyśrodkowany, więc wyrównanie wpisane ręcznie: Desktop / Tablet do lewej, Phone do środka (jak było). Max width (540 / 440 px), odstępy i znaczniki słów bez zmian.
+- **Sprawdzone** na opublikowanej stronie (1200 / 810 / 390): 3 / 4 / 3 linie (było 3 / 4 / 4), słowa dalej ciemnieją ze scrollem, zdjęcie i wiersze kategorii na miejscu. Zrzuty: `about-podglad/about-lead-styl-przed-po-…-2026-12-27.png`.
+- Tytuły wierszy Media / Themes / Materials dalej używają Serif M (to nagłówki). Nazwa „(roboczy)” przestaje pasować, bo styl jest już na dwóch stronach - propozycja: „Serif Statement”; nazwy nie zmieniono.
