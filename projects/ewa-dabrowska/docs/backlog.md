@@ -271,7 +271,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 
 ## P0 — przed publikacją
 
-- [ ] **Usunąć kopię Home** `/home-test-a` (pozostałych od 27.12 już nie ma) i komponent „Home test B - lista z rysunkiem” `FbCsNSJWn`, jeśli jeszcze istnieje. Wariant wybrany, rysunki są na Home.
+- [x] Usunąć kopie Home (27.12, nie ma już żadnej). Do sprawdzenia: czy w Assets został komponent „Home test B - lista z rysunkiem” `FbCsNSJWn`, do usunięcia.
 - [ ] **Link do mapy Słonecznego Stwora** - przycisk „See on Map” (`SrR4aksza`) i „See more” w panelu Locations nie mają linku.
       Kandydat z works.csv: https://maps.app.goo.gl/QPedJZPHeYAULs4K9 - do potwierdzenia przez Piotra / artystkę.
 - [x] **Licencje fontów.** Zamknięte 2026-12-09: ABC Diatype → Instrument Sans, ABC Arizona Mix Condensed → Instrument Serif (oba Google Fonts). Fonty Trial zostają tylko na tablicy „Fonty - propozycje zamienników”.

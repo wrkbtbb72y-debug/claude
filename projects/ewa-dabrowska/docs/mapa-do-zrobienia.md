@@ -13,7 +13,7 @@
 | Co | Kiedy |
 |---|---|
 | Sekcja About: obejrzeć w Preview sticky cytat ze słowami po kolei (zrobiony 22.12) | 31.12 |
-| ✅ Grafiki liniowe na Home i wiersze Practice: wybrany wariant A, wstawione 27.12. Została do usunięcia kopia `/home-test-a` | 31.12 |
+| ✅ Grafiki liniowe na Home i wiersze Practice: wybrany wariant A, opublikowane 27.12 | 31.12 |
 | Przegląd całej strony i „latających kafelków”, korekta mentorki | 31.12 |
 | „Read more” bez linku → `/about` | 31.12 |
 | Oznaczenia sekcji: przywrócić czy usunąć ukryte paski | decyzja, nie na teraz |
@@ -87,7 +87,7 @@
 ## Tematy ogólne
 | Co | Kiedy |
 |---|---|
-| **Przed publikacją:** usunąć strony testowe. Robocze 1-3 Sun Creature zniknęły z projektu 27.12. Zostały `/home-test-a` (draft) i `/sun-creature-robocza-4` (nie draft) | 31.12 |
+| **Przed publikacją:** usunąć strony testowe. Robocze 1-3 Sun Creature zniknęły z projektu 27.12. Kopii Home też już nie ma. Została `/sun-creature-robocza-4` (nie draft) | 31.12 |
 | Obraz do udostępniania **[K 17]** (favicon ✅ 25.12, 6b-12) | 31.12 |
 | Tytuły i opisy podstron **[K 16]** | 31.12 |
 | Struktura i nazwy warstw: znaczniki, wrappery, kolory ze stylów, stopka jako komponent **[K 5, 6, 10, 11, 18, 19]** | 31.12, na koniec |
