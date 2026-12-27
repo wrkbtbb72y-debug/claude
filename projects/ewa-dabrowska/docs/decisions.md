@@ -4774,3 +4774,6 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Poprawka (jedna nowa warstwa): ramka „hero-explore-link” `SFF_NibSK` w „subtext”, stack poziomy, szerokość jak dawniej tekst (498 / 377 / 215 px), overflow visible. W środku tekst `eBvZBRowr` (szerokość auto) i strzałka `FkWyMEgp5` (absolute, left 86 px, top 14 px; Phone left 76, top 13). Strzałka liczy pozycję od początku napisu, więc nie zależy od szerokości okna. Link /work i hover bez zmian.
 - Sprawdzone na opublikowanej stronie: 390, 600, 809, 810, 1000, 1199, 1200, 1440, 1920 px - ogonek zawsze ok. 20 px pod końcem „Works”, strzałka widoczna po animacji. Opublikowane.
 - Uwaga: na canvasie Tablet (810) zdjęcie zasłania początek „Explore Works” i „&” - to stan sprzed zmiany, nie ruszane.
+
+## 2026-12-27 - Locations: mniejsza pinezka na telefonie
+- Prośba Piotra: pinezka na mapach na telefonie szer. **22 px**, wysokość proporcjonalnie (było 26 × 35) → **22 × 30 px**. Zmienione we wszystkich 6 wariantach „(Phone)” map frame `R9mXNEqJ8` (ramka pinezki, SVG, ramka „dymek (bez obrotu)” szer. 22). Czubek w tym samym punkcie mapy. Dymek nad pinezką: bottom 43 → **38 px** (odstęp 8 px bez zmian). Komputer i tablet bez zmian (25 × 34). Opublikowane.
