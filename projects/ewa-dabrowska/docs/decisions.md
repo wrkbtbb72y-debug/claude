@@ -5,19 +5,26 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Sun Creature robocza 4: paralaksa w pionowym zdjęciu Ewy ze Stworem - ✅ (opublikowane, wersja `c283dfe2d`)
+- Prośba Piotra: „w tym też paralax”. Ruch w pionie jak w dwóch szerokich zdjęciach, na komputerze, tablecie i telefonie. Ramka i układ bez zmian, natywnie.
+- Budowa: ramka `eWAghR3bO` (Clip, bez wypełnienia, proporcja 2:3) → „obraz (paralaksa)” `ZV7cdXhVS` (zdjęcie i alt tutaj). Kotwice: ramka (`#zdjecie-pionowe`) i `eFfjcQDEM` (`#zdjecie-pionowe-koniec`, 100vh, w zaczepie `Z59CACf92` na dole sekcji).
+- Y: Desktop -21 → -2 → 21, Tablet -13 → -3 → 13, Phone -13 → -2 → 13; zapas góra / dół 22 / 14 / 14 px. Razem 42 / 26 / 26 px. Mocniej się nie da bez ucięcia grzywy (zaczyna się na 6,9 % wysokości zdjęcia, kadr ucina najwyżej 6,1 %).
+- Sprawdzone na żywo na 1200, 1440, 810 i 390: brak pustych krawędzi, głowa Stwora i stopy Ewy całe.
+
 ### 2026-12-27 · Strona pracy, zakładki: równe odstępy nagłówka od kresek - ✅ (opublikowane, wersja `c70c45461`)
 - Piotr: odległość od nagłówków zakładek do górnej i dolnej kreski ma być równa. Było ok. 34 px u góry i 74 px na dole.
 - Komponent `JXG_7P92N`: padding dolny 40 px przeniesiony z głównej ramki obu wariantów na „lista” `xNumFbOLY` i „lewa połowa (logo)” `quXbfsyEn` (w środku przycinanej „treści”). Dzięki temu zamknięta zakładka ma tylko 24 px paddingu wiersza z każdej strony, a otwarta nadal 40 px pod treścią. Nie dawać paddingu na „treść” `fL9J8WEIX`: zamknięta nie zeszłaby do 0. Zastępuje ustalenie o paddingu z 24.12.
 - Zmierzone na żywo od liter (bez ogonka „p”) do kreski, góra / dół: komputer 34 / 34, tablet 36 / 37, telefon 32 / 32 px. Rozwijanie i zwijanie płynne, plus bez zmian. Dotyczy roboczej 3 i 4.
 - Razem z tym weszły wcześniejsze zmiany na roboczej 4, nie z tego wątku (prawdopodobnie ręczne Piotra): górny padding Tabs section na komputerze 160 → 120 px; Previous / Next: odstęp etykiety od tytułu 8 → 24 px i mniejszy tytuł.
 
-### 2026-12-27 · Sun Creature, galeria pozioma: paralaksa zdjęć w ramkach (próba) - 🟡 czeka na ocenę Piotra
+### 2026-12-27 · Sun Creature, galeria pozioma: paralaksa zdjęć w ramkach - ✅ (Piotr: „wstaw”, opublikowane na roboczej 4)
 - Prośba Piotra: paralaksa w zdjęciach na poziomym scrollu; „ok” na delikatny ruch, zdjęcia większe o ok. 10%, komputer i tablet, telefon bez zmian.
-- Próba na kopii robocza 4: `/proba-paralaksa-galeria` (`Ey_INPK1f`), **Draft**, więc nie wchodzi do publikacji. Robocza 4 bez zmian. Natywnie, bez kodu.
+- Najpierw próba na kopii strony, po „wstaw” przeniesione na robocza 4 z tymi samymi liczbami; strona próbna usunięta. Natywnie, bez kodu.
 - Budowa: „ramka zdjęcia N” (Clip, bez wypełnienia) → „obraz N (paralaksa)” (absolute, wystaje 48 / 32 px Desktop, 30 / 20 px Tablet, 0 Phone; zdjęcie i alt są tutaj). Efekt Scroll Transform z tymi samymi kotwicami co rząd zdjęć.
 - Przesuw X od → do: Desktop 0→195, -50→145, -144→51, -195→0 (7% drogi rzędu); Tablet 0→171, -49→122, -121→50, -171→0 (10%). Phone bez efektu. Duże wartości nie odsłaniają krawędzi, bo przypadają, gdy zdjęcie jest poza ekranem (policzone dla 810-1199 i 1200-2560 px).
 - Sprawdzone w Preview Framera na 1200 i 810. Nagrania (symulacja na opublikowanej stronie z tymi samymi liczbami): `/mnt/project-files/ewa-dabrowska/galeria-paralaksa/`.
-- Po akceptacji: przenieść to samo na robocza 4 (`Wm397mmk2`, zdjęcia `HJYEKdb6A`, `jnWPeJtYI`, `o9Vq5kwr5`, `QuK5Fu2Lc`), opublikować, usunąć stronę próbną. Zmiana przesuwu rzędu D = przeliczyć też przesuwy obrazów.
+- Węzły: sekcja `Wm397mmk2`, ramki `HJYEKdb6A`, `jnWPeJtYI`, `o9Vq5kwr5`, `QuK5Fu2Lc` → obrazy `K8WJKZOD4`, `MtOgxmy5Z`, `A9I197c3Z`, `Qr5NrqgsO`. Podmiana zdjęcia i altu: na obrazie, nie na ramce. Zmiana przesuwu rzędu D = przeliczyć też przesuwy obrazów.
+- Sprawdzone na żywo (emulacja 1200, 1199, 1920, 810): brak pustych krawędzi; 390 bez ruchu, jak było.
 
 ### 2026-12-26 · Work, obrazek Stwora tylko na telefon: brzozy, krzew i trawa z About - ✅ (wybrany wariant 2, opublikowane, wersja `d96824d97`)
 - Piotr (głos): na telefonie obrazek „trochę pusty”; chce zobaczyć wariant z brzozami z rysunku Ewy na About po lewej i prawej stronie Stwora, jedną trochę za nim.

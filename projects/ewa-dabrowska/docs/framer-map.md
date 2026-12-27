@@ -1063,10 +1063,10 @@ main x6eNt3Oet
 ├─ Statement section z1TtDPScI (Desktop 100vh) → wrapper → zdanie sHMbGknbc (linia po linii)
 ├─ Photo 2 section RryXurhKK → wrapper 16:9 (przycina) → zdjęcie KtEwCtgEr (paralaksa)
 ├─ Details section r1aEWvhdK
-│  ├─ wrapper: kolumna opisu fHQUCRMeU → opis pracy adZLA93va (sticky 100) · zdjęcie pionowe eWAghR3bO
+│  ├─ wrapper: kolumna opisu fHQUCRMeU → opis pracy adZLA93va (sticky 100) · zdjęcie pionowe (ramka) eWAghR3bO → obraz (paralaksa) ZV7cdXhVS
 │  └─ kotwica ae0SNuxhl (100vh, koniec paralaksy zdjęcia 2)
 ├─ Tabs section xUq0l0Ony → wrapper → 4 × zakładka + linia
-├─ Gallery section Wm397mmk2 (250vh; Phone auto, zdjęcia jedno pod drugim, bez sticky i przesuwu)
+├─ Gallery section Wm397mmk2 (ramki zdjęć → obrazy z paralaksą, decisions 27.12; 250vh; Phone auto, zdjęcia jedno pod drugim, bez sticky i przesuwu)
 │  ├─ ekran vEUzTciNw (sticky 100vh) → wrapper kPsfn4kyS → zdjęcia Pw23bivpv · pasek postępu oCkq4rjOr
 │  └─ kotwice: start voN8_Vboh, zakres kc0g2vWhg (= wysokość sekcji - 100vh)
 ├─ Project navigation section RoGdgo7Lo (stała wysokość 335 / 295 px, Phone auto)
