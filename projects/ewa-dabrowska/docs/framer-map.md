@@ -1066,9 +1066,9 @@ main x6eNt3Oet
 ├─ Intro section AQnHdzQc2 (#intro, Fit: 407 / 401 / 341 px z paddingu wrappera = strefa navi w szablonie; cel paralaksy zdjęcia 1)
 │  └─ wrapper qWMig0Oqw (padding góra / dół 240 / 80, 216 / 72, 192 / 64; gap 0): okruszki · stack „tytuły (PL + EN)” AyqgTYSqP (Fill, gap 8; maski bez paddingu): maska + tytuł PL · maska + tytuł EN (H1)
 ├─ Photo 1 section keC9I_Bji → wrapper „kadr zdjęcia” (przycina) → zdjęcie E3NTm2lhV (paralaksa)
-├─ Statement section z1TtDPScI (Desktop 100vh) → wrapper → zdanie sHMbGknbc (linia po linii)
+├─ Statement section z1TtDPScI (Fit, Min Height 76 / 60 / 56 vh, padding 120 / 96 / 72) → wrapper → zdanie sHMbGknbc (linia po linii)
 ├─ Photo 2 section RryXurhKK → wrapper „kadr zdjęcia” (przycina) → zdjęcie KtEwCtgEr (paralaksa)
-├─ Details section r1aEWvhdK (stąd do Project navigation tło Background Grey `SZKik_9V3`, 2026-12-27)
+├─ Details section r1aEWvhdK
 │  ├─ wrapper: kolumna opisu fHQUCRMeU → opis pracy adZLA93va (sticky 100) · zdjęcie pionowe (ramka) eWAghR3bO → obraz (paralaksa) ZV7cdXhVS
 │  └─ kotwica ae0SNuxhl (100vh, koniec paralaksy zdjęcia 2)
 ├─ Tabs section xUq0l0Ony → wrapper → 4 × zakładka + linia

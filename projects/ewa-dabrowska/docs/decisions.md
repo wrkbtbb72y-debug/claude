@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Sun Creature robocza 4: Statement section w vh, rozmiary tekstu, koniec szarego tła - ✅ prośby Piotra (opublikowane, wersja `7020f872a`)
+- **Wysokość Statement `z1TtDPScI`:** 76 / 60 / 56 vh (Desktop / Tablet / Phone; Piotr chciał vh i wielokrotności 4, tablet wizualnie zbliżony do komputera). We Framerze: Height Fit + **Min Height w vh** + równe minimalne paddingi góra i dół 120 / 96 / 72 px, więc dłuższy opis powiększa sekcję, zamiast wyjść na zdjęcia. Tekst dokładnie w połowie między zdjęciami.
+- Poprzednio: Desktop 100vh z paddingiem 0 / 33; Tablet Fit 105 / 144; Phone Fit 47 / 70. Nierówność wyrównywała dolny padding Photo 1 section `keC9I_Bji` (Tablet 40, Phone 24); teraz ma on 0 jak na Desktop.
+- Wychodzi: 1440 x 900 684 px (po 280 px nad i pod tekstem), 810 x 1080 648 (288), 390 x 844 473 (174). Animacja tekstu i paralaksa zdjęć sprawdzone, bez pustych krawędzi.
+- **Styl „Serif Statement (roboczy)” `rUQ4NsN7M`:** 32 / 28 / 24 px, interlinia 130% wszędzie (poprzednio 28 / 32 / 24, Tablet 140%). Użyty tylko w tym zdaniu. Łamie się na 3 / 2 / 4 linie.
+- **Szare tło #F0F0F0 od Details do Previous / Next usunięte** (Piotr: „jednak mi nie pasuje”): `r1aEWvhdK`, `xUq0l0Ony`, `Wm397mmk2`, `RoGdgo7Lo`, `ZnD2LbTpL` mają Paper `qchUt9AVM` jak sekcje wyżej (własne tło jest potrzebne, bo pod treścią leży stopka sticky). Token Background Grey `SZKik_9V3` usunięty, nic innego go nie używało.
+
 ### 2026-12-27 · Sun Creature robocza 4: paddingi intro w proporcji 3 : 1 - ✅ zgoda Piotra („Tak”, opublikowane, wersja `9e2c8e3e1`)
 - Piotr chce, żeby proporcja odstępu nad i pod tytułami była na każdym ekranie jak na komputerze. Wrapper `qWMig0Oqw`, góra / dół: Desktop 240 / 80 (bez zmian), Tablet **216 / 72** (poprzednio 216 / 112), Phone **192 / 64** (poprzednio 192 / 88).
 - Strefa menu w szablonie `eq6pxx7GK`: 405.2 / **363.6 / 363.6 / 325.4** px (poprzednio 405.2 / 403.6 / 403.6 / 349.4). Na żywo w 7 rozmiarach okna menu odjeżdża dokładnie ze zdjęciem.
@@ -74,7 +81,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Pozostałe brzozy miały na nacięciach dodatkowy jaśniejszy obrys #AAA. Usunięty z 249 nacięć: About (Ewa i Kłos), Work na telefonie i oryginały na „grafiki”. Przez to nacięcia są o ok. 0,5 px mniejsze z każdej strony (Work na telefonie ok. 0,4), jak we wzorze. Pnie, gałązki i położenie bez zmian.
 - Nieużywane warianty komponentu `s6HLGVkdg` też mają brzozy w kryciu 55 %. Nowa brzoza: bez obrysu na nacięciach. Makiet w Figmie nie zmieniano.
 
-### 2026-12-27 · Sun Creature robocza 4: szare tło #F0F0F0 od Details w dół - ✅ prośba Piotra (opublikowane, wersja `5454b8299`)
+### 2026-12-27 · Sun Creature robocza 4: szare tło #F0F0F0 od Details w dół - ❌ cofnięte tego samego dnia (wpis wyżej)
 - Details, Tabs, Gallery i Project navigation (z torem napisów `ZnD2LbTpL`) mają nowy kolor **Background Grey** `SZKik_9V3` (#F0F0F0) na Desktop, Tablet i Phone. Góra strony zostaje biała, stopka i szablon bez zmian. Koloru #F0F0F0 nie było w Assets.
 - Na szarym wyszła biała kreska 3-4 px nad stopką (tor napisów był niższy od pustego paska w szablonie, 123 z 127 px). Dolny padding toru: Desktop 24 → 28, Tablet 40 → 44. Pozycja napisów bez zmian.
 - Sprawdzone na żywo: 1200, 810 i 390 ze wszystkimi zakładkami otwartymi (logotypy bez białych ramek), koniec strony także na 1920 i 1000.
