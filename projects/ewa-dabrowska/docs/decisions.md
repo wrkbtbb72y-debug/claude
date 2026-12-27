@@ -10,7 +10,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Nazwa:** w całym ED Official „Sun Creature” → „Solar Creature”: robocza 4 (H1, breadcrumb, nazwa w Details, alt zdjęcia), Work (Grid, List, dymki na mapie w „map frame”), `/work-proba-stopka`, CMS (Title (EN) i alty rysunków). Polska nazwa „Słoneczny Stwór” bez zmian. Starsze wpisy w tym pliku mówią jeszcze „Sun Creature” - to ta sama praca.
 - **Bez zmian celowo:** adres `/sun-creature-robocza-4` (Piotr go używa; docelowy adres będzie z CMS, slug `sloneczny-stwor`). ED robocze nietknięte.
 - **Opis w Details** (`rbuJh9V3y`, warstwa nazywa się teraz „opis pracy”): trzy akapity w miejsce tekstu roboczego. Styl „Serif XS robocze” bez zmian. Zawijanie „balance” → „pretty” (balance działa tylko na krótkich tekstach), twarde spacje po krótkich słowach. Telefon miał własną kopię tekstu - zdjęta, teraz bierze tekst z desktopu (zostało tylko Max Width 340).
-- **Do decyzji Piotra:** na telefonie odstęp akapitów w stylu to 0, więc trzy akapity zlewają się w jeden blok.
+- **Odstęp akapitów na telefonie:** „Serif XS robocze” 0 → 24 px, bo trzy akapity zlewały się w jeden blok (wybór roboczy Claude, Piotr jeszcze nie potwierdził; wersja `409b75b24`). Komputer i tablet zostają na 40 px.
 
 - **Sprawdzone na żywo:** starej nazwy nie ma nigdzie (Home, Work, About, robocza 4; 4 szerokości), tytuł w 1 linii od 320 px, trzy teksty pojawiają się po kolei i zostają. Sticky: na komputerze opis (ok. 517 px + 100 od góry) mieści się od wysokości okna ok. 620 px; niżej dół widać dopiero pod koniec sekcji. Na tablecie 810 opis (538 px) jest wyższy niż zdjęcie (442 px), więc tam praktycznie się nie przykleja.
 
