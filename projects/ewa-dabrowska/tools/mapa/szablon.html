@@ -58,7 +58,7 @@ header p{margin-top:14px;font-size:17px}
 .st span{display:block;font-size:15px;color:var(--soft);margin-top:4px}
 .st .here span{color:var(--ink)}
 .st .ik{position:absolute;bottom:calc(100% + 6px);left:0;height:84px}
-.now{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(20px,3vw,48px);margin-top:24px}
+.now{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(20px,3vw,48px);margin-top:24px}
 .now>li{border-top:2px solid var(--ink);padding-top:14px}
 .now p{margin-top:8px}.now .l{margin-top:14px}
 .l{display:flex;flex-wrap:wrap;gap:8px}
@@ -85,7 +85,7 @@ footer{padding-block:28px 48px;font-size:14px;color:var(--soft)}
 .v:first-child .t::before,.v:not(:first-child) .t::before{content:"";position:absolute;display:block;left:-22px;right:auto;bottom:32px;height:10px;width:22px;background:var(--grow)}
 .t+.n::before{display:none}
 .t .ik{left:calc(var(--p)*1% + 6px);bottom:8px;translate:none;height:min(58px,calc(74px/var(--r)))}
-.v[style*="--p:80"] .ik{translate:-34% 0}
+.v[style*="--p:8"] .ik{translate:-34% 0}
 .n{align-self:end;font-size:20px}.k{align-self:start;margin:2px 0 0}
 .goal{left:auto;right:118px;top:-6px;bottom:-6px;border-top:0;border-right:2px dashed var(--ink)}
 .goal span{right:-2px;bottom:100%;white-space:nowrap;padding:0 0 4px}
@@ -103,13 +103,13 @@ footer{padding-block:28px 48px;font-size:14px;color:var(--soft)}
 <header class="in"><h1>Strony stoją, trwa dopracowanie wyglądu</h1>
 <p>Gotowe jest {{D}} z {{ALL}} rzeczy potrzebnych do 31 grudnia. <b id="dni"></b></p></header>
 <div class="scene"><div class="in">
-<div class="top"><h2>Od wczoraj najmocniej ruszyła strona pracy</h2><p>Im bliżej przerywanej linii stoi stwór, tym mniej zostało. Wybierz naczynie, żeby zobaczyć jego listę.</p></div>
+<div class="top"><h2>Najwięcej zostało na stronie pracy</h2><p>Im bliżej przerywanej linii stoi stwór, tym mniej zostało. Wybierz naczynie, żeby zobaczyć jego listę.</p></div>
 <div class="vs">{{VES}}<div class="goal"><span>gotowe na 31 grudnia</span></div></div>
 </div></div>
 <main class="in">
 <div class="pan" id="pan">{{PAN}}</div>
 <section class="block"><h2>Jesteś na drugim z pięciu etapów</h2><ol class="st">{{STAGES}}</ol></section>
-<section class="block"><h2>Trzy rzeczy, od których warto zacząć</h2><ul class="now">{{TERAZ}}</ul>
+<section class="block"><h2>Plan na 27 grudnia: strona pracy, Work i About</h2><ul class="now">{{TERAZ}}</ul>
 <details><summary>Wszystkie {{N}} {{NO}}: {{PC}} dla Ciebie, {{CC}} dla Claude, {{EC}} dla Ewy</summary><div class="tri">
 <div><h3>Twoje decyzje <small>{{PN}}</small></h3><ul>{{PL}}</ul></div>
 <div><h3>Zrobi Claude, gdy powiesz <small>{{CN}}</small></h3><ul>{{CL}}</ul></div>
