@@ -45,6 +45,7 @@ Tekst na stronie (wygładzony):
 - **Gdzie:** plik „E.D. Web”, strona „Strona wybranego projektu” (`961:3`), na samej górze (y -6466), obok siebie: „Solar Creature - Desktop 1200” `1068:904`, „- Tablet 810” `1068:1216`, „- Phone 390” `1068:1528`. Żadna wcześniejsza makieta nie była aktualna (wszystkie tylko Desktop). Starsze zostały niżej, nietknięte.
 - **Źródło:** żywa strona `/sun-creature-robocza-4`, nie notatki. Wszystkie zakładki (Client, Specifications, Press, Location) otwarte. Teksty edytowalne, grafiki wektorowe, zdjęcia jako wypełnienia.
 - **Stan zatrzymany w makiecie:** animacje zakończone, zdjęcia wyśrodkowane w kadrach, galeria na początku i bez drogi scrolla (350vh → jeden ekran), Previous / Next tuż nad stopką, film w stopce jako klatka. Dlatego makieta jest krótsza niż strona.
+- **Aktualizacja 27.12, 21:20:** nowy opis pracy (trzy akapity) i gotowa zakładka Client z logotypami przeniesione z żywej strony do tych samych ramek (ID bez zmian).
 - **Nazwa:** Piotr: „Sun Creature to się jednak nazywa Solar Creature”. W nowych makietach oraz w aktualnych makietach Home (`1058:32` / `181` / `327`) i Work (`1025:8` / `411` / `814` i kafelki Locations 02 `1025:301` / `701` / `1081`) podpis to „Solar Creature” (było „Słoneczny Stwór”). Inne prace mają tam nadal polskie podpisy. Starsze makiety, kopia „Work - Phone 391” i makiety 404 na stronie „grafiki” bez zmian.
 
 ### 2026-12-27 · Sun Creature robocza 4: teksty w Details ruszają razem, po kolei - ✅ prośba Piotra (opublikowane, wersja `249419b85`)
