@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Sun Creature robocza 4: Statement - nowy tekst, twarde spacje, limit na wrapperze - ✅ prośby Piotra (opublikowane, wersja `73ef6ae69`); treść 🟡 czeka na Ewę
+- **Nowy tekst `sHMbGknbc` (ROBOCZY, do akceptacji Ewy):** „A shepherd of clouds stands in the meadows by the Vistula, calling the rain to dry land.” Piotr chciał tekst bliższy rzeźbie, krótszy, na telefonie najwyżej 4 linie. Napisany przez Claude na podstawie opisu pracy i lokalizacji ze strony.
+- **Poprzedni tekst:** „The sculpture is a homage to agriculture, using red and blue light waves to enhance plant growth and celebrate farming innovation.”
+- **Twarde spacje** po krótkich słowach (a, of, the, to), żeby nie wisiały na końcu linii. **Uwaga:** efekt „linia po linii” Framera przecina w środku słowa grupy sklejone twardymi spacjami, gdy grupa ma ponad 12 znaków, więc grupy muszą mieć najwyżej 12. Dlatego „in” i „by” zostają niesklejone, a „in” na telefonie stoi na końcu pierwszej linii. Zmiana tekstu na Desktop nie przeszła na Tablet i Phone, trzeba ją wpisać na 3 rozmiarach.
+- **Limit szerokości na wrapperze `AQBBTY9DQ`:** Max Width 652 / 572 / 320 px, tekst bez limitu. Poprzednio wrapper 1600 wszędzie, tekst 653 / 572 / 653. Wrappery w innych sekcjach zostają na 1600.
+- **Styl `rUQ4NsN7M`, telefon:** 22 px, zmienione ręcznie przez Piotra (poprzednio 24). Piotr zastanawia się nad rozmiarem; dostał porównanie 24 i 22, decyzja jego.
+- **Sprawdzone na żywo:** 23 szerokości 320-1920, żadne słowo nie jest przecięte; 2 linie od 810 px, 3 linie na telefonie (także przy 24 px na 320). Sekcja nadal 76 / 60 / 56 vh, tekst w połowie między zdjęciami, animacja kończy się poprawnie.
+
 ### 2026-12-27 · Zakładki: pionowa kreska plusa znika od góry do dołu - ✅ prośba Piotra (opublikowane, wersja `5d7632d6c`)
 - **Piotr (głosowo):** po kliknięciu plusa pionowa kreska znika od góry do dołu, po kliknięciu minusa pojawia się od dołu do góry. Pozioma stoi. Zastępuje obrót pionowej o 90°.
 - **Wykonanie:** komponent `JXG_7P92N`, natywnie. Ikona `fdw2QEqu0` (18 x 18) ma Overflow Clip, a pionowa kreska `DJ84nyhdZ` (2 x 18, wyśrodkowana w poziomie) zjeżdża w dół poza ramkę: Top 0 w Zamkniętej, 19 px w Otwartej. Wygląda to jak znikanie od góry. 19 zamiast 18, żeby na dole nie został włosek. Przejście bez zmian: 0,5 s, ease [0.25, 0.1, 0.25, 1].

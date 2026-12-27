@@ -55,7 +55,7 @@ Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekc
 | Sans Medium | `LJseoCv22` | Instrument Sans 500 | 16 / 16 / 15 | 140% | p | numery prac, aktywne Grid / List |
 | Sans Link | `DqNWHRW9F` | Instrument Sans 400 | 16 / 16 / 15 | 140% | p | linki podkreślone (kreska 80%: rgba(27,27,27,0.8); rysowane kreski opacity 0.8), miejsce na mapie i kafelku, aktywny język |
 | Sans S | `NPt4njGbH` | Instrument Sans 400 | 14 / 14 / 13 | 140% | p | etykiety nad nagłówkami, numery, licznik i materiał, „Get in touch”, Site credits, © |
-| Serif Statement (roboczy) | `rUQ4NsN7M` | Instrument Serif 400 | 32 / 28 / 24 | 130% | p | zdanie pod pierwszym zdjęciem na robocza 4 (wyśrodkowane); folder „fonty robocze” `cMbWcaX_C`, dodany 2026-12-24 |
+| Serif Statement (roboczy) | `rUQ4NsN7M` | Instrument Serif 400 | 32 / 28 / 22 | 130% | p | zdanie pod pierwszym zdjęciem na robocza 4 (wyśrodkowane); folder „fonty robocze” `cMbWcaX_C`, dodany 2026-12-24 |
 
 - Nowy tekst dostaje jeden z tych 8 stylów. Bez ręcznych rozmiarów, bez wersalików, bez nowych presetów „na jeden raz”.
 - Kolor presetów to Text Black (Serif XL biały). Na ciemnym tle jasny kolor ustawia się na warstwie, **także na Phone / Tablet** (repliki mają własne nadpisania; po zmianie koloru presetu sprawdzić cytat na Home).
