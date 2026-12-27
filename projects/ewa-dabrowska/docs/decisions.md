@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Sun Creature robocza 4: paddingi intro w proporcji 3 : 1 - ✅ zgoda Piotra („Tak”, opublikowane, wersja `9e2c8e3e1`)
+- Piotr chce, żeby proporcja odstępu nad i pod tytułami była na każdym ekranie jak na komputerze. Wrapper `qWMig0Oqw`, góra / dół: Desktop 240 / 80 (bez zmian), Tablet **216 / 72** (poprzednio 216 / 112), Phone **192 / 64** (poprzednio 192 / 88).
+- Strefa menu w szablonie `eq6pxx7GK`: 405.2 / **363.6 / 363.6 / 325.4** px (poprzednio 405.2 / 403.6 / 403.6 / 349.4). Na żywo w 7 rozmiarach okna menu odjeżdża dokładnie ze zdjęciem.
+- Tytuł EN zostaje na Fill z Balance (temat Fit zamknięty; Piotr: „zróbmy po prostu tak, żeby on się dobrze łamał, i tyle”).
+
 ### 2026-12-27 · Sun Creature robocza 4: okrągłe paddingi intro - ✅ prośba Piotra („No to dawaj, zmień”, opublikowane, wersja `b29e67ac6`)
 - Wrapper `qWMig0Oqw`, góra / dół: Desktop **240 / 80** (poprzednio 241 / 81), Tablet **216 / 112** (215 / 110), Phone **192 / 88** (190 / 86). Desktop podał Piotr, tablet i telefon to najbliższe wielokrotności 8.
 - Strefa menu w szablonie `eq6pxx7GK`: **405.2 / 403.6 / 403.6 / 349.4** px (poprzednio 407.2 / 400.6 / 400.6 / 345.4). Okruszki bez zmian. Na żywo sprawdzone w 7 rozmiarach okna: menu odjeżdża dokładnie ze zdjęciem.
@@ -13,7 +18,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Piotr chciał stack „tytuły (PL + EN)” i tytuł EN na Fit z Max Width 100% i bez Balance. Próba na osobnej, usuniętej już tablicy, tytuł „Reconstruction of a Tree”, szerokości jak komputer / 390 / 320.
 - Wszystko Fit + Max Width (100% albo px): tekst łamie się **po każdej literze**, także na komputerze; z Balance po słowie. Rodzic Fit bierze szerokość z tekstu, a tekst z Max Width może się łamać, więc ściskają się nawzajem.
 - Wszystko Fit bez Max Width i Balance: 1 linia, ale przy 320 px tytuł jest ucięty z obu stron.
-- **Działa:** stack i maska Fill, sam tytuł Fit + Max Width 100% bez Balance (1 linia, przy 320 px 2 linie: „Reconstruction of a / Tree”). Obecny stan (wszystko Fill, Balance) łamie równiej. 🟡 Wybór czeka na Piotra.
+- **Działa:** stack i maska Fill, sam tytuł Fit + Max Width 100% bez Balance (1 linia, przy 320 px 2 linie: „Reconstruction of a / Tree”). Obecny stan (wszystko Fill, Balance) łamie równiej. Zostaje obecny stan (wpis wyżej).
 
 ### 2026-12-27 · Sun Creature robocza 4: oba tytuły intro w jednym stacku - ✅ prośba Piotra (opublikowane, wersja `c3f082b01`)
 - Piotr chciał, żeby „maska: tytuł PL” i „maska: tytuł EN” były w jednym stacku. Nowy stack „tytuły (PL + EN)” `AyqgTYSqP` we wrapperze `qWMig0Oqw`: szerokość Fill, wysokość Fit, wyśrodkowany, **gap 8 px (odstęp PL - EN zmieniać tutaj)**. Okruszki zostały poza nim. Gap wrappera 0 (poprzednio 8, już nic nie rozdziela).
