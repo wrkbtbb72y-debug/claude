@@ -35,7 +35,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-27 · Zakładka Press: układ 2 (ramki), tytuł jest linkiem z ikoną - ✅ decyzja Piotra („press - wariant 2 ale tytuł musi być linkiem i miec przy sobie ikonę”); Framer jeszcze niezrobiony
 
 - **W trzech aktualnych makietach:** Desktop `1106:2`, Tablet `1106:35`, Mobile `1106:72`. Komputer i tablet dwie ramki w rzędzie, telefon jedna pod drugą. Tytuł szeryfem 24 / 24 / 22 px (Serif S), pod kreską źródło, rodzaj i data 14 / 14 / 13 px (na tablecie i telefonie w dwóch liniach).
-- **Ikona (wybór Claude, do oceny Piotra):** jedna dla wszystkich materiałów, strzałka ukośna Lucide arrow-up-right. Piotr: „ikona musi być trochę większa”, więc powiększona z 18 na 24 px (sama strzałka 10,5 px, kreska 1,2 px, 8 px od tytułu). Przy tytule w dwóch liniach stoi przy ostatniej.
+- **Ikona (wybór Claude, do oceny Piotra):** jedna dla wszystkich materiałów, strzałka ukośna Lucide arrow-up-right. Piotr: „ikona musi być trochę większa”, więc powiększona z 18 na 24 px (sama strzałka 10,5 px, kreska 1,2 px). Odstęp: auto layout z **gap 8 px** między tytułem a ikoną 24 px, tak jak Piotr sam ustawił w `1106:5` („gap miedzy tytulem a strzałką 8px”); widoczna przerwa to ok. 15 px, bo ikona ma własny margines. Przy tytule w dwóch liniach stoi przy ostatniej.
 - **Hover (propozycja Claude):** podkreślenie tytułu 1 px przez opacity i strzałka 2 px w górę i w prawo. Plansza stanów `1106:109`. We Framerze to komponent, bo styl linku nie zmienia ikony (design-system.md).
 - Artykuły nadal przykładowe, niezatwierdzone. Stary wygląd: historia wersji Figmy, „Przed wstawieniem układu 2 Press”.
 
