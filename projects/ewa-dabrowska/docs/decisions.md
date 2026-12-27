@@ -5,11 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-27 · Zakładka Press: 4 układy na pełnych makietach Desktop w Figmie - 🟡 czeka na wybór Piotra
+### 2026-12-27 · Zakładka Press: układ 2 (ramki), tytuł jest linkiem z ikoną - ✅ decyzja Piotra („press - wariant 2 ale tytuł musi być linkiem i miec przy sobie ikonę”); Framer jeszcze niezrobiony
+
+- **W trzech aktualnych makietach:** Desktop `1106:2`, Tablet `1106:35`, Mobile `1106:72`. Komputer i tablet dwie ramki w rzędzie, telefon jedna pod drugą. Tytuł szeryfem 24 / 24 / 22 px (Serif S), pod kreską źródło, rodzaj i data 14 / 14 / 13 px (na tablecie i telefonie w dwóch liniach).
+- **Ikona (wybór Claude, do oceny Piotra):** jedna dla wszystkich materiałów, strzałka ukośna Lucide arrow-up-right 18 px, ta sama kreska co strzałki Previous / Next. Przy tytule w dwóch liniach stoi przy ostatniej.
+- **Hover (propozycja Claude):** podkreślenie tytułu 1 px przez opacity i strzałka 2 px w górę i w prawo. Plansza stanów `1106:109`. We Framerze to komponent, bo styl linku nie zmienia ikony (design-system.md).
+- Artykuły nadal przykładowe, niezatwierdzone. Stary wygląd: historia wersji Figmy, „Przed wstawieniem układu 2 Press”.
+
+### 2026-12-27 · Zakładka Press: 4 układy na pełnych makietach Desktop w Figmie - ✅ wybrany układ 2 (wpis wyżej)
 
 - Sekcja `1104:2`, na prawo od aktualnych makiet (propozycje Specifications przesunięte dalej w prawo). 1. cztery kolumny z pionowymi kreskami `1104:4`; 2. ramki jak w Partners, dwie w rzędzie `1104:233`; 3. lista wierszy na całą szerokość `1104:463` (polecana: długie tytuły i dowolna liczba pozycji); 4. dwie kolumny do lewej `1104:696`.
 - **Treść jest przykładowa**, Piotr jej nie zatwierdził: cztery pozycje z `content/awards-press.md`. Film nie ma daty, bo jej nie znamy. Tytuły zostały po polsku, rodzaj i data po angielsku.
-- Aktualne makiety i Framer bez zmian. Tablet i telefon dopiero po wyborze.
 
 ### 2026-12-27 · Nie publikować, dopóki Piotr sam nie poprosi - ✅ decyzja Piotra
 - „no i oczywiscie nie publikuj juz”. Odwołuje stałą zgodę z 2026-12-25 na publikowanie ED Official po każdej zmianie. Dotyczy też ED robocze. Zasada zapisana w `CLAUDE.md` projektu.
