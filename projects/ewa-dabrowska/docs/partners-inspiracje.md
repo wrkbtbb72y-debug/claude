@@ -49,3 +49,15 @@ Skąd zasady (przeczytany tekst stron, nie obejrzane):
 - https://afnizarnur.com/writing/making-the-logo-grid-not-look-terrible - każde logo w polu tej samej wielkości i z tym samym obszarem w środku; równe są pola, nie logotypy.
 - https://stephanieevergreen.com/arranging-logos-on-a-slide/ - wyrównywać na oko, nie automatem; jednolity kolor zmniejsza bałagan.
 - https://www.shadcnblocks.com/block/logos35 - siatka równych pól z cienkimi liniami.
+
+## Trzecia runda: układ 10 poprawiony (2026-12-27, ok. 22:15)
+Piotr: ramki z 10 są za szerokie, mają być w stylu ręcznie rysowanych kresek strony, a „Organiser” / „Partner” w środku ramki, nad albo pod logotypem. Wybór: czeka na Piotra.
+
+| Układ | Sekcja (x -4691) | Cała strona (y -6466) |
+|---|---|---|
+| 10A. Podpis nad logotypem | `1090:3` | `1090:39` |
+| 10B. Podpis pod logotypem | `1090:276` | `1090:312` |
+
+- Ramka 357 x 238 px (3:2, było 357 x 168), odstęp 24,5 px. Każda narysowana osobno, linie lekko falują i przecinają się w rogach; grubość 1 px, kolor i przezroczystość (18 %) jak linie między zakładkami.
+- Sekcja jest o ok. 46 px wyższa niż w układzie 10 i o ok. 202 px wyższa niż w aktualnej makiecie.
+- Zrzut: `ewa-dabrowska/partners-uklady/partners-10-rysowane-ramki.png` (pliki projektu).
