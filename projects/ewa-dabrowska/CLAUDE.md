@@ -65,6 +65,7 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
 - **Home: minimum zmian w układzie i strukturze warstw (stała zasada Piotra, 2026-12-18).** Nie przebudowuj układu ani drzewa warstw strony Home (nie przenoś, nie owijaj w nowe ramki, nie zmieniaj nazw) - Piotr musi się w niej dalej łatwo odnaleźć. Zmiany rób na istniejących warstwach; jeśli trzeba coś dodać, to jak najmniej nowych warstw, w miejscu, gdzie logicznie pasują. Większą zmianę struktury najpierw opisz Piotrowi i poczekaj na zgodę.
 - Strona Home ma rozbudowane triggery scrolla — po każdej zmianie sprawdź, czy kotwice
   z `docs/framer-map.md` nadal istnieją.
+- **Limit transferu (2026-12-27):** ED Official ma na darmowym planie 5 GB miesięcznie; automatyczne otwieranie żywej strony go wyczerpało i zablokowało publikację. Sprawdzaj na screenshotach z Framera, żywą stronę otwieraj automatem rzadko, z zablokowanymi filmami i zdjęciami.
 - **Plan Framera nie obejmuje branchy** — każda zmiana trafia od razu do głównej wersji projektu.
   Przed zmianą istniejących elementów zrób screenshot „przed”, po zmianie
   „po”, i powiedz Piotrowi, że cofnięcie jest w historii wersji Framera.

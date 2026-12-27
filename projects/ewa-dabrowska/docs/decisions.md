@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Partners z ramkami (10B) we Framerze, robocza 4 - ✅ zgoda Piotra („tak”); 🟡 NIEOPUBLIKOWANE, publikacja zablokowana limitem transferu
+
+- **Blokada publikacji ED Official:** darmowy plan ma 5 GB transferu na miesiąc, zużyte 5,105 GB (3,9 GB tylko 27.12). Ok. 4,8 GB to automatyczne przeglądarki Claude (HeadlessChrome) na żywej stronie, najwięcej film `XiCzw1IX…mp4` (1,9 GB). Odblokowanie: plan Basic (50 GB) albo 1 stycznia. Przekroczenie dwa miesiące z rzędu wyłącza stronę (https://www.framer.com/help/articles/understanding-bandwidth-usage/). Czeka na decyzję Piotra.
+- **Zasada dla wątków:** sprawdzać na screenshotach z Framera; żywą stronę otwierać automatem jak najrzadziej i z zablokowanymi filmami i zdjęciami.
+- **Komponent `JXG_7P92N`, natywnie:** nowa warstwa „partnerzy (ramki)” `NhA9lM1Gm` w „treść”, w niej „ramki” `d7DJvMjAM` (poziomy stack z Wrap) i ramki 1-3 `gPqjULcMQ` / `o867pdhhR` / `OoM9Y2667` (1fr, min. 236 px). Dzięki temu trzy stoją obok siebie na komputerze i tablecie, jedna pod drugą na telefonie, a jedna sama zajmuje całą szerokość. Dwie dzielą szerokość na pół (układ dla 2 nieomówiony z Piotrem).
+- **Ramka:** cztery osobne linie SVG (18 %), które się przycinają, a nie rozciągają, więc grubość jest zawsze ta sama. Kreska nad rolą 0,75 px, 13 %.
+- **Kontrolki:** „Logo 1 (włącza ramki)” `R0N75jbZd`, Logo 2, Logo 3; role = Etykieta 1-3; pod ramkami Etykieta 4 / Wartość 4 („Co-funded by”). Nowe liczby: skala logo `eeOBF8Wak` (1 / 0,79 / 0,86), odstęp wokół logo `LdSinz7Nu` (46 / 19 / 20), wokół roli `Ho_IEyzHW` (20 / 13 / 13), między ramkami `KQpZKR1cl` (24 / 16 / 12). Przy ramkach „Układ mobilny” ma być włączony na każdej szerokości (chowa pustą lewą połowę). Padding i gap przyjmują tylko zmienne typu liczba.
+- **Wysokość logotypów jest stała dla miejsca:** 57 / 66 / 82 px. Przy szablonie CMS trzeba przygotować pliki logo pod te wysokości.
+- Usunięte jako nieużywane: stare warstwy logotypów `Zvsz3fz2i`, `BQJg6CyiA`, `z9lGRHfix` i pole „Logo na telefonie” `A5WIWcCDA`. Specifications, Press i Location bez zmian. Sprawdzone na canvasie (3 szerokości, zamknięte i otwarte, 1, 2 i 3 partnerów); klik na żywo do sprawdzenia po publikacji.
+
 ### 2026-12-27 · Zakładka Partners: wybrany układ 10B (rysowane ramki, rola pod logotypem) - ✅ decyzja Piotra
 - Trzy ramki 3:2 kreską jak rysowana ręcznie, w środku logotyp, delikatna kreska i pod nią rola. Bez pisanych nazw instytucji. Figma: `1090:276`, cała strona `1090:312`; szczegóły w `partners-inspiracje.md`.
 - Desktop zaakceptowany (22:26). Tablet (`1094:2`), telefon (`1094:239`) i wersja z jednym partnerem są w Figmie, czekają na ocenę Piotra. Framer jeszcze niezrobiony.

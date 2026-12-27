@@ -63,7 +63,7 @@ Piotr: ramki z 10 są za szerokie, mają być w stylu ręcznie rysowanych kresek
 - Zrzut: `ewa-dabrowska/partners-uklady/partners-10-rysowane-ramki.png` (pliki projektu).
 
 **✅ Wybrane przez Piotra (27.12, 22:13): 10B, rola pod logotypem, z dodaną delikatną kreską nad rolą.** Dorysowana w `1090:276` i `1090:312`: warstwa „kreska nad rolą”, 309 px szerokości (24 px od boków ramki), 178 px od góry ramki, falująca jak ramka, ale na prośbę Piotra (22:25) jaśniejsza i cieńsza: 0,75 px, 13 % (ramka 1 px, 18 %). Logotyp wyśrodkowany nad kreską, rola między kreską a dołem ramki. Zrzut: `partners-10B-jasniejsza-kreska.png`.
-Kreska zaakceptowana przez Piotra (22:26: „Jest okej”). Do zrobienia: Framer (robocza 4, komponent `JXG_7P92N`).
+Kreska zaakceptowana przez Piotra (22:26: „Jest okej”). Framer: zrobione 27.12 ok. 22:50, nieopublikowane (szczegóły w decisions.md).
 
 ### Różna liczba partnerów (zasada Piotra, 27.12, 22:14)
 W różnych projektach będzie różna liczba partnerów i układ ma to obsłużyć. **Jeden partner = jedna ramka na łączną szerokość trzech obecnych ramek (1120 px na Desktop).**
