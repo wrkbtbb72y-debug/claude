@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Zakładka Press: 4 układy na pełnych makietach Desktop w Figmie - 🟡 czeka na wybór Piotra
+
+- Sekcja `1104:2`, na prawo od aktualnych makiet (propozycje Specifications przesunięte dalej w prawo). 1. cztery kolumny z pionowymi kreskami `1104:4`; 2. ramki jak w Partners, dwie w rzędzie `1104:233`; 3. lista wierszy na całą szerokość `1104:463` (polecana: długie tytuły i dowolna liczba pozycji); 4. dwie kolumny do lewej `1104:696`.
+- **Treść jest przykładowa**, Piotr jej nie zatwierdził: cztery pozycje z `content/awards-press.md`. Film nie ma daty, bo jej nie znamy. Tytuły zostały po polsku, rodzaj i data po angielsku.
+- Aktualne makiety i Framer bez zmian. Tablet i telefon dopiero po wyborze.
+
 ### 2026-12-27 · Nie publikować, dopóki Piotr sam nie poprosi - ✅ decyzja Piotra
 - „no i oczywiscie nie publikuj juz”. Odwołuje stałą zgodę z 2026-12-25 na publikowanie ED Official po każdej zmianie. Dotyczy też ED robocze. Zasada zapisana w `CLAUDE.md` projektu.
 
