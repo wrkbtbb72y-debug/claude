@@ -4742,3 +4742,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Prośba Piotra: przy pinezkach nie lokalizacja, tylko nazwa projektu (jak tytuł na kafelku): Herd, Słoneczny Stwór, Pełzacze, Kłos. Lokalizacja zostaje na kafelkach.
 - Teksty dymków (`z9hJ2FSrF`, `UuUUIrjkt`, `lTEW9UfPM`, `uOSOnCsP8`, warstwy „project name”) zmienione we wszystkich wariantach map frame `R9mXNEqJ8` (też Phone i „koniec (bez pinezki)”). Link do Google Maps i ikona bez zmian; aria-label np. „Herd - Rouen, France, open in Google Maps”. Dymek ma szerokość auto, więc dopasował się do nazwy.
 - Opublikowane (stała zgoda Piotra z 25.12 na publikowanie ED Official po zmianach).
+
+## 2026-12-27 - ED Official, Work, Locations (telefon): kafelki chowają się pod nagłówkiem - PRÓBA
+- Prośba Piotra: na telefonie kafelki jadące w górę mają chować się za stackiem z nagłówkiem „Discover the art on site” i nie pokazywać się nad nim.
+- Kolejność warstw na telefonie: mapa (z-index 1), kafelki „text” `TaKRtC7tX` (2), nagłówek z tłem (3). Sam z-index nagłówka nie wystarczał, bo leżał w sticky razem z mapą.
+- Nowe w Wrapper `pLJXWn4ta`: „title layer (phone) - over tiles” `lJJI6Vcxt` (absolute, na całą wysokość, top 120 px = górny padding Wrappera na telefonie, pointer-events none) > „sticky (title)” `rzojI16J3` (sticky 0, 85vh jak sticky mapy) > „title + background (hides tiles)” `Zpxg5FjrB` (tło 240, padding 100 / 0 / 16 / 0) > tekst `MqTbS0Dhd`. Widoczne tylko na telefonie.
+- Na telefonie stary stack nagłówka `EmsiUsbHd` jest ukryty, a padding górny „sticky (title + image)” `xvrSBsd1Q` ma 174 px zamiast 100 (100 + nagłówek 34 + odstęp 40), więc mapa stoi tam, gdzie stała.
+- **Uwaga:** tekst nagłówka jest teraz w dwóch warstwach (telefon osobno). Zmiana treści = zmiana w obu. Zmiana wysokości sticky mapy (85vh) lub paddingu Wrappera (120) na telefonie = ta sama zmiana w nowej warstwie.
+- **Cofnięcie:** usunąć `lJJI6Vcxt`, na telefonie pokazać `EmsiUsbHd` i ustawić padding górny `xvrSBsd1Q` na 100 px.
+- Sprawdzone na żywo: 393 i 360 px; tablet 820 i komputer 1280 bez żadnej różnicy względem stanu sprzed zmiany. Opublikowane.
