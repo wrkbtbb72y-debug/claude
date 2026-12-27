@@ -4787,7 +4787,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-27 - Locations: angielskie nazwy prac w dymkach i na kafelkach
 - Prośba Piotra: nad pinezkami i na kafelkach angielskie nazwy: Słoneczny Stwór → **Sun Creature**, Pełzacze → **Crawlers**, Kłos → **Ear of Grain** (Herd bez zmian). Zmienione: teksty dymków we wszystkich wariantach map frame `R9mXNEqJ8` + aria-label, tytuł (kontrolka `zY9AxGHVS`) kafelków na /work `Ytv86yZmw`, `dU6cgQFwd`, `WBzJCjg2z` i ich replik Tablet/Phone (miały własne nadpisania). Kopie kafelków na stronach testowych nieruszane.
 - CMS Works: pole **Title** jest po polsku dla wszystkich prac (Herd = „Stado”), angielskie nazwy już są w **Title (EN)**. Lista/siatka/hover na /work pokazują Title, strona pracy pokazuje Title (EN). Slugi (sloneczny-stwor, pelzacze, klos) i Key nie zależą od zmiany. Decyzja Piotra co do CMS - w toku.
-- Niepublikowane od razu: równolegle wątek porządkujący warstwy sekcji Locations zmienia /work; publikacja razem z jego zmianami.
+- Opublikowane 27.12 razem z porządkami warstw sekcji Locations (inny wątek).
 
 ## 2026-12-27 - ED Official, Work, Locations: porządki w warstwach (zgoda Piotra „ok”)
 - **Błędy:** dymki przy wszystkich pinezkach są klikalne (wcześniej tylko Herd na początku). „See the work” na 4 kafelkach (zmienna `zQJ_q4MXD`) prowadzi do stron prac: herd, sloneczny-stwor, pelzacze, klos. Nagłówek jest H2 i nie jest ukryty przed czytnikami.
