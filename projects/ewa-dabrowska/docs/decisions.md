@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Partners bez górnej kreski, robocza 4 - 🟡 próba na prośbę Piotra („może bez górnej kreski w sekcji partners”), czeka na ocenę; NIEOPUBLIKOWANE
+
+- Zniknęła pozioma kreska na samej górze listy zakładek, nad „Partners”, na trzech szerokościach. Kreski między zakładkami, ramki i kreska nad rolą bez zmian. Rozumienie „górnej kreski” jest nasze, Piotr może mieć na myśli inną.
+- Komponent `JXG_7P92N`: nowa kontrolka „Kreska na górze” `jCHtF_Z0z` (domyślnie włączona), w Partners wyłączona. Powrót: włączyć ją.
+- Aktualne makiety w Figmie: ukryte warstwy `1096:83` / `1096:295` / `1096:506`.
+
 ### 2026-12-27 · Specifications w układzie 2 (cztery kolumny) we Framerze, robocza 4 - ✅ prośba Piotra („wdróż propozycję numer 2”); 🟡 NIEOPUBLIKOWANE (limit transferu)
 
 - Komputer i tablet: cztery kolumny z pionowymi, rysowanymi kreskami. Telefon: 2 × 2 (Artists, Material / Year, Status). Makiety w Figmie: `1101:26` / `1101:38` / `1101:53`. Sprawdzone na zrzutach z projektu (otwarta zakładka, 3 szerokości); klik na żywo do sprawdzenia po publikacji.
