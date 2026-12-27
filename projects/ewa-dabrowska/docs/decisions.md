@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Zakładka Press: 4 układy na pełnych makietach Desktop w Figmie - 🟡 czeka na wybór Piotra
+
+- Sekcja `1104:2`, na prawo od aktualnych makiet (propozycje Specifications przesunięte dalej w prawo). 1. cztery kolumny z pionowymi kreskami `1104:4`; 2. ramki jak w Partners, dwie w rzędzie `1104:233`; 3. lista wierszy na całą szerokość `1104:463` (polecana: długie tytuły i dowolna liczba pozycji); 4. dwie kolumny do lewej `1104:696`.
+- **Treść jest przykładowa**, Piotr jej nie zatwierdził: cztery pozycje z `content/awards-press.md`. Film nie ma daty, bo jej nie znamy. Tytuły zostały po polsku, rodzaj i data po angielsku.
+- Aktualne makiety i Framer bez zmian. Tablet i telefon dopiero po wyborze.
+
 ### 2026-12-27 · Otwarcie jednej zakładki zwija poprzednią, robocza 4 - ✅ prośba Piotra („zrób”); 🟡 NIEOPUBLIKOWANE (limit transferu)
 
 - **Nowy komponent „Zakładki pracy” `wI8ReI3Da`**, natywnie, bez kodu. Zawiera cztery instancje „Zakładka (akordeon)” `JXG_7P92N` i dolną kreskę. Na stronie jedna instancja `sejZ8ScYX` w wrapperze `BF7KwJrQK` (Tabs section `xUq0l0Ony`); stare osobne zakładki `hbd3l2Vm0`, `cULFz9ZPK`, `A_hq0hehp`, `WnJSlvMqj` i linia `I_1TuAFNb` usunięte ze strony.
