@@ -4760,3 +4760,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Zmiana wysokości nagłówka na telefonie = ta sama zmiana paddingu w `f221NCSB3`.**
 - **Cofnięcie samej tej zmiany:** `Zpxg5FjrB` padding górny 100, `f221NCSB3` wysokość auto, padding 0, rozkład Start, `xvrSBsd1Q` padding górny 174. Pełne cofnięcie próby z wpisu wyżej: dodatkowo jak opisano tam (`xvrSBsd1Q` = 100).
 - Sprawdzone na żywo 393 i 360 px; tablet i komputer bez zmian. Opublikowane.
+
+## 2026-12-27 - ED Official, Work, Locations (telefon): gradient pod nagłówkiem
+- Prośba Piotra: kafelki mają znikać pod nagłówkiem płynnie, bez ostrej linii.
+- Nowa warstwa „fade (tiles disappear softly)” `Jkcy1xkZL` w „sticky (title)” `rzojI16J3`, zaraz pod nagłówkiem: 60 px, gradient z rgb(240, 240, 240) do tego samego koloru z kryciem 0, pointer-events none (kafelki pod nią są klikalne).
+- Dolny padding `Zpxg5FjrB` 16 → 6 px, gradient zaczyna się tuż pod nagłówkiem (120-180 px od góry ekranu) i kończy nad mapą.
+- **Cofnięcie:** usunąć `Jkcy1xkZL`, dolny padding `Zpxg5FjrB` = 16 px. Zmiana tła sekcji = zmiana koloru także w `Zpxg5FjrB` i w gradiencie.
+- Sprawdzone na żywo 393 i 360 px; na tablecie i komputerze warstwy nie widać. Opublikowane.
