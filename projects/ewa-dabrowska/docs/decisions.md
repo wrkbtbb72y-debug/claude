@@ -5,7 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-27 · Sun Creature robocza 4: wysokość intro w vh, 52 / 40 / 46 - 🟡 próba, opublikowana (Piotr: „No, nie wiem, spróbujmy.”, wersja `672799eb8`)
+### 2026-12-27 · Sun Creature robocza 4: wysokość intro z odstępów nad i pod tytułami (Fit content) - ✅ prośba Piotra (opublikowane, wersja `f45b8dde5`)
+- Piotr: „chciałbym, żeby ta wysokość tej sekcji intro wynikała właśnie z tych ustawionych odstępów nad i pod tym (...) tekstem po polsku i po angielsku”, odległości „bazując na tym, co było przed” (wzór: estudioniksen.com, sekcja bez ustawionej wysokości). Bez vh, bez stałej i minimalnej wysokości.
+- Sekcja `AQnHdzQc2` i wrapper `qWMig0Oqw`: Fit. O wysokości decyduje tylko padding wrappera, góra / dół: Desktop **241 / 81**, Tablet **215 / 110**, Phone **190 / 86** px. Górny liczy się od góry ekranu (okruszki leżą w nim na 92 / 84 / 84 px, absolute). Odstęp okruszki - tytuł PL: 128 / 110 / 86 px. Sekcja nie ma już paddingu dolnego (było 20).
+- Wychodzi 407 / 401 / 341 px, czyli różnica do 1 px względem 408 / 400 / 340. Takie samo w każdej wysokości okna.
+- Strefa menu w szablonie `eq6pxx7GK`: 407.2 / 400.6 / 400.6 / 340.6 px. **Zmiana paddingu = zmienić też strefę** (padding góra + dół + teksty 85.2 / 75.6 / 64.6).
+- Tytuł na kilka linii powiększa sekcję, odstępy zostają. Szablon nie zna jednak wysokości tytułu, więc przy takim tytule menu odjeżdża wcześniej, zanim dojedzie do niego zdjęcie (backlog).
+- **Poprzednie wartości:** próba vh = wpis niżej; przed próbami sekcja 408 / 400 / 340 px z paddingiem dolnym 20, wrapper 1fr z paddingiem górnym 180 / 125 / 124.
+
+### 2026-12-27 · Sun Creature robocza 4: wysokość intro w vh, 52 / 40 / 46 - ❌ zastąpiona tego samego dnia przez Fit content (wpis wyżej)
 - Piotr chciał wysokości w vh, podobnych do dotychczasowych. Sekcja `AQnHdzQc2`: Desktop 52vh (min 344 px), Tablet 40vh (min 280), Phone 46vh (min 280). Paddingi, odstępy i wyrównanie tytułów bez zmian. To nie jest ustawienie tytułów jak na Work (tamta próba cofnięta).
 - Strefa menu w szablonie `eq6pxx7GK` ma te same wartości (Tablet landscape jak Tablet). Zmieniać razem.
 - Zmierzone na żywo: 1440×780 = 406 px, 810×1010 = 404, 390×745 = 343; niskie okna 1440×500 = 344, 375×553 = 280; wysokie 1920×1200 = 624, 820×1366 = 546; tablet poziomo 1024×768 = 307. Tytuły nigdzie nie wchodzą na okruszki ani zdjęcie, menu odjeżdża razem ze zdjęciem.
