@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Specifications w układzie 2 (cztery kolumny) we Framerze, robocza 4 - ✅ prośba Piotra („wdróż propozycję numer 2”); 🟡 NIEOPUBLIKOWANE (limit transferu)
+
+- Komputer i tablet: cztery kolumny z pionowymi, rysowanymi kreskami. Telefon: 2 × 2 (Artists, Material / Year, Status). Makiety w Figmie: `1101:26` / `1101:38` / `1101:53`. Sprawdzone na zrzutach z projektu (otwarta zakładka, 3 szerokości); klik na żywo do sprawdzenia po publikacji.
+- **Świadoma różnica względem makiety:** wartość ma istniejący styl Serif S (24 / 24 / 22) zamiast 26 / 22 / 22, żeby nie dodawać nowego stylu.
+- **Komponent `JXG_7P92N`, natywnie:** nowa kontrolka **„Układ treści”** `Uf71L_j4U`: Lista (domyślnie) / Ramki (partnerzy) / 4 kolumny / Kolumny 2 × 2 (telefon). To ona włącza teraz ramki partnerów, a nie samo Logo 1 (nazwa kontrolki skrócona do „Logo 1”). Partners ma „Ramki”, Press i Location „Lista”.
+- Nowa warstwa „kolumny” `p3bJ7u9hN` w „treść”: „para 1” `ViD27LRaR` i „para 2” `I4kKbopMs`, a między nimi „nowy rząd (tylko 2 × 2)” `OSCMg7xan`, który na telefonie zrzuca drugą parę niżej. Kierunek stacka sterowany zmienną nie działa (sprawdzone znowu), stąd ta warstwa. Mała warstwa „odstęp (centruje wartość)” w każdej kolumnie trzyma jednolinijkową wartość na środku, a etykiety w jednej linii.
+- Liczba „Kolumny: odstęp wokół wartości” `ebDJY3oOE`: 25 / 16 / 17. „Układ mobilny” przy kolumnach włączony na każdej szerokości (chowa pustą lewą połowę). Wartość ma maks. szerokość 160 px; imiona i nazwiska z twardą spacją.
+- Pusta wartość chowa kolumnę. Układ jest pomyślany na cztery informacje; przy trzech ostatnia zajmie połowę szerokości.
+
 ### 2026-12-27 · Solar Creature robocza 4, Specifications: Status zamiast Dimensions - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
 
 - Wiersz Dimensions usunięty (Piotr: niektóre rzeźby ciężko zmierzyć). W jego miejsce „Status: Permanent installation” (Piotr: „Na stałe”, „dawaj permanent installation”). Kolejność: Artists, Material, Year, Status. Dotyczy też innych prac: bez Dimensions, ze Statusem.
