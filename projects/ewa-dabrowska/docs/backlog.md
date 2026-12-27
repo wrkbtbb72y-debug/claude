@@ -508,6 +508,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] Przed publikacją: Ewa pyta Centrum Myśli Jana Pawła II, czy możemy pokazać ich logotyp na jej stronie.
 - [ ] Dopracować wizualnie pozostałe zakładki na stronie pracy: Specifications, Press, Location (Piotr, 2026-12-24).
 - [ ] Sun Creature robocza 4 (czysta struktura): Piotr porównuje w Preview z robocza 3 (paralaksa 2 zdjęć, galeria, sticky opisu, końcówka ze stopką) i wybiera, na której pracujemy dalej.
+- [ ] Paralaksa w galerii (próba `/proba-paralaksa-galeria`, szkic): Piotr ocenia nagranie; po „tak” przenieść na robocza 4 i usunąć próbę (decisions.md, 2026-12-27).
 - [ ] Robocza 4, koniec strony: Piotr sprawdza w Preview, czy Previous / Next jest raz, zatrzymuje się u góry i czy wysokość stopki pasuje.
 - [ ] **Wrócić (prośba Piotra, 2026-12-24):** robocza 4, te same dwa szerokie zdjęcia poziomo na komputerze i tablecie (16:9), a pionowo na telefonie (4:5). Drugie zdjęcie na telefonie: stwór za nisko, za dużo nieba. Pod stworem jest w pliku tylko wąski pas trawy, więc podnieść go można tylko przybliżeniem (próba 1,5×, cofnięta; ustawienia w decisions.md), innym zdjęciem albo osobnym pionowym kadrem. Piotr: prawdopodobnie trzeba będzie dać dwa różne zdjęcia, jedno na komputer i tablet, a na telefon być może inne. Pytanie do Piotra: czy jest oryginał większy niż 2000×1333 px?
 - [x] Szablon `N_JvsmWJG` (robocza 3 i 4): tytuły w kopii Previous / Next w stopce (`fnYAYFpvZ`, `SWztzuryy`) zmienione z H1 na P (2026-12-24, zgoda Piotra).
