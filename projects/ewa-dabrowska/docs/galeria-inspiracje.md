@@ -41,3 +41,29 @@ Odrzucone / niedostępne: Thomas Dambo (strona pracy to głównie tekst, zdjęci
 przewijaniu), Sabine Marcelis (zdjęcia nie ładują się w środowisku), Faye Toogood (brak stron pojedynczych
 prac w linkach), Antony Gormley (zabezpieczenie przed botami), Studio Drift (adres przekierowuje na host
 niedostępny w środowisku).
+
+## Skalowanie zdjęć w galerii: Studio Roosegaarde, Van Gogh Path (2026-12-27)
+
+Pytanie Piotra. https://www.studioroosegaarde.net/project/van-gogh-path, sekcja Gallery (Webflow, slider Swiper).
+Odczytane z CSS i zmierzone w przeglądarce w 10 rozmiarach okna.
+
+- **Okno od 992 px szerokości:** ramka zdjęcia ma wysokość **90vh** i szerokość 90 % slidera (slider max 2000 px, boczne paddingi 4rem = 64 px).
+  Bez min i max wysokości.
+- **Okno do 991 px (tablet, telefon):** bez vh. Szerokość 100 %, **proporcje 3:2**, wysokość wynika z szerokości.
+- **Zdjęcie:** 100 % × 100 % ramki, object-fit **cover**, object-position **50 % 50 %**. Tak samo dla wszystkich 12 zdjęć.
+- Wszystkie zdjęcia są poziome: 11 ma 3:2, jedno (11.) ok. 1,72:1. Pionowych brak, więc strona nie pokazuje, jak traktować pion.
+
+Ile zdjęcia 3:2 jest ucięte (razem z obu stron):
+
+| Okno | Ramka | Góra + dół | Boki |
+|---|---|---|---|
+| 1440 × 500 | 1181 × 450 | 43 % | 0 |
+| 1440 × 867 | 1181 × 780 | 1 % | 0 |
+| 1440 × 1200 | 1181 × 1080 | 0 | 27 % |
+| 1920 × 1080 | 1613 × 972 | 10 % | 0 |
+| 2560 × 900 | 1685 × 810 | 28 % | 0 |
+| 992 × 900 | 786 × 810 | 0 | 35 % |
+| 991, 810, 390 | 873 × 582, 696 × 464, 366 × 244 | 0 | 0 |
+
+**Odpowiednik we Framerze (bez kodu, nic nie wdrożone):** Desktop: ramka Height 90vh, obraz Fill, pozycja Center. Tablet i Phone: Width Fill,
+proporcje 3:2 zamiast vh. Dla zdjęć, których nie wolno ciąć: proporcje oryginału zamiast vh na każdym breakpoincie.
