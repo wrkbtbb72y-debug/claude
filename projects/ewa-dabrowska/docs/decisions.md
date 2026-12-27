@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Work, telefon: kreska pod Stworem nie znika przy scrollu, lewa brzoza +8 px - ✅ (Piotr; opublikowane, wersja `7ef386565`)
+- Kreska `WFixoUnFc`: na Phone zdjęty efekt zmiany wariantu przy scrollu, więc jest widoczna cały czas (Grid i List). Desktop i Tablet bez zmian, tam nadal się chowa.
+- Lewa brzoza z kępką trawy przy pniu przesunięta o 8 px w prawo w `jDlbP1HIm`, tak samo w oryginale na stronie „grafiki” (`HJQGReFMx`).
+- Sprawdzone na żywo na 390 i 360 px przy kilku pozycjach scrolla.
+
 ### 2026-12-27 · Sun Creature robocza 4, galeria: wolniejszy ruch, 250vh → 350vh - ✅ (Piotr: „ok”, opublikowane, wersja `426f5544f`)
 - Desktop i Tablet: sekcja `Wm397mmk2` 350vh, kotwica `kc0g2vWhg` 250vh (zawsze sekcja minus 100vh, zmieniać razem). Ruch około 40 % wolniejszy. Phone bez zmian.
 - Przesuwy w px (rząd, pasek, paralaksa) bez zmian, bo zależą od drogi w bok, nie od wysokości.
