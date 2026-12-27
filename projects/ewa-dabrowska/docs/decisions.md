@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Robocza 4, zakładka Client: trzy logotypy - ✅ prośba Piotra; 🟡 role instytucji do potwierdzenia przez Ewę
+- **Piotr:** trzej partnerzy: Centrum Myśli Jana Pawła II, Dzielnica Wisła, Zarząd Zieleni m.st. Warszawy. To jego słowa, Ewa jeszcze nie potwierdziła. Waha się, czy nazwać zakładkę „Partners” zamiast „Client”; na razie bez zmian.
+- **Pliki** w `content/logo/klienci/`, wszystkie #000, bez tła:
+  - `cmjp2-warszawa-black.svg`: ten sam oficjalny wektor co wcześniej, tylko kolor #231F20 → #000, żeby wszystkie trzy były równo czarne. Piotr przysłał PNG 300 x 82 z tym samym znakiem JP2, ale napisał, że lepszy ma zostać. Znak „instytucja kultury m.st. Warszawy” zostaje.
+  - `dzielnica-wisla-black.svg`: przerysowane z PNG Piotra (256 x 256), litery z fontu Ubuntu Bold zamienione na krzywe, ramka jest częścią znaku. Zgodność sprawdzona nakładaniem. To nie jest oficjalny plik.
+  - `zarzad-zieleni-warszawa-black.svg`: wersja 03 (czarna, pełna tarcza, na jasne tło), wycięta z oficjalnej księgi znaku: https://zzw.waw.pl/wp-content/uploads/2025/11/KSIEGA-ZNAKU-ZZW-2025.pdf.
+- **Księga Zarządu Zieleni prosi, żeby materiały partnerów z ich logotypem wysłać wcześniej do akceptacji: grafika@zzw.waw.pl.** Do zrobienia przez Ewę lub Piotra. Zasad dla znaku Dzielnica Wisła księga nie podaje.
+- **Komponent `JXG_7P92N`:** nowe zmienne „Logo 2” `A8nTLQVdX` i „Logo 3” `zjU2kfs3y` (puste = nic się nie pokazuje). Wspólne dla obu układów, ustawia się raz. „lewa połowa (logo)” `quXbfsyEn` i „logo na telefonie” `z9lGRHfix` to teraz poziome stacki z Wrap, gap 24 / 32 px. Logo 2 i 3 są w ramkach `BQJg6CyiA` / `bjlCl6cIJ`, żeby przechodziły do drugiego rzędu razem.
+- **Wielkości:** wysokość na komputerze i tablecie 61 / 56 / 61 px, na telefonie 57 / 52 / 57 px. Tarcze z syrenką mają ten sam rozmiar, Wisła jest niższa, bo gruba ramka optycznie ją powiększa.
+- Wiersze tekstu: „Organisers: The Centre for the Thought of John Paul II, Dzielnica Wisła” i „Partner: Zarząd Zieleni m.st. Warszawy”. Zgodnie z opisem pracy od Piotra (27.12): „organised by Centrum Myśli Jana Pawła II and Dzielnica Wisła”.
+
 ### 2026-12-27 · Figma: aktualne makiety strony projektu (robocza 4) na 1200 / 810 / 390 - ✅ prośba Piotra
 - **Gdzie:** plik „E.D. Web”, strona „Strona wybranego projektu” (`961:3`), na samej górze (y -6466), obok siebie: „Solar Creature - Desktop 1200” `1068:904`, „- Tablet 810” `1068:1216`, „- Phone 390” `1068:1528`. Żadna wcześniejsza makieta nie była aktualna (wszystkie tylko Desktop). Starsze zostały niżej, nietknięte.
 - **Źródło:** żywa strona `/sun-creature-robocza-4`, nie notatki. Wszystkie zakładki (Client, Specifications, Press, Location) otwarte. Teksty edytowalne, grafiki wektorowe, zdjęcia jako wypełnienia.
