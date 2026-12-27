@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Solar Creature robocza 4, Specifications: Status zamiast Dimensions - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+
+- Wiersz Dimensions usunięty (Piotr: niektóre rzeźby ciężko zmierzyć). W jego miejsce „Status: Permanent installation” (Piotr: „Na stałe”, „dawaj permanent installation”). Kolejność: Artists, Material, Year, Status. Dotyczy też innych prac: bez Dimensions, ze Statusem.
+- Czeka na publikację razem z ramkami Partners (limit transferu w ED Official). Po publikacji sprawdzić zakładkę.
+- Katalog wystawy i strona Centrum nie podają, jak długo praca stoi. Wstęp katalogu mówi jednak o „założonej zmienności i efemeryczności prac” - zgłoszone Piotrowi.
+- Materiał w katalogu: konstrukcja spawana z prętów i profili metalowych, wiązki słomy i trzciny, maska. Na stronie jest tylko „Reed” - do decyzji Piotra.
+- Zakładka Location (Piotr, 27.12, na rozmowie): na razie tylko dla 4 prac, które mają lokalizację w terenie.
+
 ### 2026-12-27 · Figma: aktualne makiety strony projektu osobno na górze i 5 propozycji Specifications - 🟡 układ czeka na wybór Piotra
 - **Aktualne makiety** (prośba Piotra): sekcja „AKTUALNE - strona projektu” `1096:632` na samej górze strony `961:3`, od lewej Desktop `1068:904`, Tablet `1068:1216`, Mobile `1068:1528` (te same ID co wcześniej). Mają układ Partners 10B i w Specifications „Status: Permanent installation” w miejscu Dimensions. Wszystko niżej, pod napisem „STARSZE MAKIETY I PROPOZYCJE (nieaktualne)”, to archiwum; nic nie usunięto.
 - **Propozycje Specifications, Desktop** (sekcja `1096:638`, na prawo od aktualnych), każda z otwartą zakładką Partners u góry i Specifications pod nią (kolejność jak w aktualnych makietach, poprawka Piotra: „partners jest nad specifications”): 1. ramki jak w Partners `1096:703`; 2. cztery kolumny z pionowymi kreskami `1096:764`; 3. trzy kolumny równo pod ramkami Partners `1096:823` (polecana; materiał i rok razem: „Reed, 2026”); 4. cztery kolumny do lewej `1096:885`; 5. wiersze na całą szerokość `1096:946`. Na całej stronie: 3 `1096:953`, 1 `1096:1222`.
