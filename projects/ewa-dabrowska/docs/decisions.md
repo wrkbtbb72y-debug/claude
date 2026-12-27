@@ -4777,3 +4777,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ## 2026-12-27 - Locations: mniejsza pinezka na telefonie
 - Prośba Piotra: pinezka na mapach na telefonie szer. **22 px**, wysokość proporcjonalnie (było 26 × 35) → **22 × 30 px**. Zmienione we wszystkich 6 wariantach „(Phone)” map frame `R9mXNEqJ8` (ramka pinezki, SVG, ramka „dymek (bez obrotu)” szer. 22). Czubek w tym samym punkcie mapy. Dymek nad pinezką: bottom 43 → **38 px** (odstęp 8 px bez zmian). Komputer i tablet bez zmian (25 × 34). Opublikowane.
+
+## 2026-12-27 - ED Official, Work, Locations (telefon): mapy z pinezkami 60 px wyżej
+- Prośba Piotra. „map position” `f221NCSB3` na telefonie: padding dolny 0 → **120 px** (mapa jest wyśrodkowana, więc 120 px na dole = 60 px w górę); góra dalej 114 px. Dymki i pinezki jadą razem z mapą. Zastępuje „mapa na środku” z wpisu wyżej.
+- Na ekranie 393 × 745 nic nie zasłania mapy. Na niskich ekranach (360 × 640) gradient pod nagłówkiem rozjaśnia górne ok. 45 px mapy; pinezki i dymki są odsłonięte.
+- **Cofnięcie:** padding dolny `f221NCSB3` = 0.
+- Przed tą publikacją na żywej stronie na telefonie nie było nagłówka „Discover the art on site” (warstwy `lJJI6Vcxt` nie było w opublikowanej wersji, choć we Framerze była włączona). Po publikacji jest. Razem z tym poszła czekająca zmiana na Home (telefon): strzałka przy „Explore Works” ok. 14 px w prawo.
