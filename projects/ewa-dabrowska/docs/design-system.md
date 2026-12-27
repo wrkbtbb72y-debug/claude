@@ -48,7 +48,7 @@ Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekc
 | Styl | ID | Krój | D / T / P | Interlinia | Tag | Gdzie |
 |---|---|---|---|---|---|---|
 | Serif XL | `M58DMX1xc` | Instrument Serif 400 | 132 / 100 / 56 | 80% | h1 | hero na Home (biały) |
-| Serif L | `SMF_u1Uak` | Instrument Serif 400 | 48 / 40 / 32 | 120% | h1 | tytuł strony (Work, About), nazwa pracy na jej stronie |
+| Serif L | `SMF_u1Uak` | Instrument Serif 400 | 48 / 40 / 36 | 120% | h1 | tytuł strony (Work, About), nazwa pracy na jej stronie |
 | Serif M | `XPPeAIioJ` | Instrument Serif 400 | 36 / 32 / 24 | 120% (T 140%) | h2 | cytaty, nagłówki sekcji, Media / Themes / Materials, e-mail |
 | Serif S | `Q3bQosXBo` | Instrument Serif 400 | 24 / 24 / 22 | 120% | h3 | lista Practice, nazwy prac na `/work` (List i Grid) i Home, tytuły na kafelkach miejsc |
 | Sans | `hlV5_YYPM` | Instrument Sans 400 | 16 / 16 / 14 | 140% | p | opisy, rok i miejsce, przyciski, linki w stopce, PL i „/” |
