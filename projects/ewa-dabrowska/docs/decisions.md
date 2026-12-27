@@ -4751,3 +4751,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Uwaga:** tekst nagłówka jest teraz w dwóch warstwach (telefon osobno). Zmiana treści = zmiana w obu. Zmiana wysokości sticky mapy (85vh) lub paddingu Wrappera (120) na telefonie = ta sama zmiana w nowej warstwie.
 - **Cofnięcie:** usunąć `lJJI6Vcxt`, na telefonie pokazać `EmsiUsbHd` i ustawić padding górny `xvrSBsd1Q` na 100 px.
 - Sprawdzone na żywo: 393 i 360 px; tablet 820 i komputer 1280 bez żadnej różnicy względem stanu sprzed zmiany. Opublikowane.
+
+## 2026-12-27 - ED Official, Work, Locations (telefon): nagłówek wyżej, mapa na środku
+- Prośba Piotra: nagłówek trochę wyżej, mapa wyśrodkowana między dolną krawędzią nagłówka a dołem ekranu.
+- Nagłówek 100 → 80 px od góry ekranu (nawigacja ma 60 px): padding „title + background (hides tiles)” `Zpxg5FjrB` 80 / 0 / 16 / 0.
+- „map position” `f221NCSB3` na telefonie: wysokość 100vh, padding górny 114 px (80 + nagłówek 34), rozkład Center; padding „sticky (title + image)” `xvrSBsd1Q` = 0. Sticky dalej ma 85vh, więc droga scrolla i kafelki bez zmian.
+- Na ekranie 393 × 745 nad i pod mapą jest po ok. 119 px (wcześniej 40 nad i 198 pod).
+- **Zmiana wysokości nagłówka na telefonie = ta sama zmiana paddingu w `f221NCSB3`.**
+- **Cofnięcie samej tej zmiany:** `Zpxg5FjrB` padding górny 100, `f221NCSB3` wysokość auto, padding 0, rozkład Start, `xvrSBsd1Q` padding górny 174. Pełne cofnięcie próby z wpisu wyżej: dodatkowo jak opisano tam (`xvrSBsd1Q` = 100).
+- Sprawdzone na żywo 393 i 360 px; tablet i komputer bez zmian. Opublikowane.
