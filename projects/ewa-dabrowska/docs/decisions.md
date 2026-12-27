@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Solar Creature robocza 4: nazwa pracy w stylu „Serif L 2” - naprawiony drugi H1 (opublikowane, wersja `11f058965`)
+
+- Nowy styl „Serif L 2” `N0e6F5vrK` (42 / 36 / 32, 120%), najpewniej zrobiony przez Piotra, użyty tylko w „nazwa pracy” `ndUCVYkpc`. Rozmiarów i nazwy nie ruszać.
+- Styl miał tag h1, więc na stronie były dwa H1. Zmienione na h2 w stylu i w warstwie. Na żywo znów jeden H1.
+- Start animacji zależy od wysokości nazwy (wysokość + 40 px): `scrollMarginTop` nazwy -98 / -88 / -84 → -91 / -84 / -79. Przy każdej zmianie rozmiaru nazwy przeliczyć ponownie.
+
 ### 2026-12-27 · Solar Creature robocza 4: opis pracy 22 / 20 / 18 px, interlinia 150% - ✅ prośba Piotra (opublikowane, wersja `f1594f952`)
 
 - Styl „Serif XS robocze” `dF0AvVlI9`: komputer 20 → 22, tablet 18 → 20, telefon 18 bez zmian; interlinia 140% → 150% wszędzie. Odstęp akapitów 12 i Max Width 800 / 800 / 340 bez zmian.
