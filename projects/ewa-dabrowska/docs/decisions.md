@@ -5,12 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-27 · Home, grafiki liniowe: wariant A na prawdziwej Home - ✅ wybór Piotra (wstawione, publikacja w toku)
+### 2026-12-27 · Home, grafiki liniowe: wariant A na prawdziwej Home - ✅ wybór Piotra (opublikowane, wersja `fff39beeb`)
 - Piotr: „przenies te obrazki do oficjalnej strony home”, ze zrzutem `/home-test-a`. Zamyka wybór A / B / C / D z 22.12 i temat urozmaicenia wierszy Practice.
 - ED Official, Home `augiA20Il`: po jednym SVG w istniejących wierszach `practice-row`, bez innych nowych warstw: dzik `ylZjdNRp7` (`XGAIvuQ9w`), leżąca bogini `nqnrtfiS9` (`ciV6C2k4m`), ślimak `mARQUQmlg` (`ghMBykLox`), Singers from Cered `dGTycSu2L` (`ZdBuDcrn9`).
 - Absolute, bottom -1 (stoją na kresce), right 16; telefon right 4 i rozmiar ok. 77 %. Wartości jak na `/home-test-a`.
 - Pionowy padding wierszy 20 → 34 (telefon 16 → 26), jak na stronie testowej: przy starej wysokości dzik i śpiewaczki dotykałyby górnej kreski. Sekcja About jest przez to wyższa o ok. 112 px (telefon ok. 80). Reszta sekcji bez zmian.
-- Obejrzane na canvasie na trzech szerokościach. Stron `/home-test-b`, `-c`, `-d` i `/sun-creature-robocza`, `-2`, `-3` nie ma już w projekcie (27.12, usunięte poza tym wątkiem). Została `/home-test-a` (draft).
+- Obejrzane na canvasie na trzech szerokościach. Stron `/home-test-b`, `-c`, `-d` i `/sun-creature-robocza`, `-2`, `-3` nie ma już w projekcie (27.12, usunięte poza tym wątkiem). Zniknęła też `/home-test-a`. Zdjęcie roboczych 1-3 z żywej strony potwierdził Piotr na karcie.
+- Sprawdzone na żywej stronie na 1440 / 1200 / 810 / 390 / 320: rysunki stoją na kreskach. Na 320 px dzik i ślimak nachodzą na koniec tytułu (20 i 11 px); od ok. 345 px szerokości już nie (wyliczone).
 
 ### 2026-12-27 · Figma: Home (3 breakpointy) i sekcja About z home-test-a / b / c - 🟡 (do obejrzenia przez Piotra)
 - Strona „Strona Główna” (`1047:2310`) w „E.D. Web”: Home Desktop `1058:32`, Tablet `1058:181`, Phone `1058:327` (y 0). Pod spodem 9 makiet samej sekcji About, rzędami: a `1058:470` / `1058:522` / `1058:574`, b `1058:626` / `1058:679` / `1058:732`, c `1058:785` / `1058:836` / `1058:887`.
