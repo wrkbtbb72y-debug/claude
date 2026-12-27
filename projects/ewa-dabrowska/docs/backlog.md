@@ -552,6 +552,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] Ewa potwierdza role trzech instytucji przy Słonecznym Stworze (Centrum, Dzielnica Wisła, Zarząd Zieleni).
 - [x] ~~Wysłać Zarządowi Zieleni stronę z ich logotypem do akceptacji~~ - Piotr zdecydował 27.12: maila nie przygotowujemy.
 - [ ] Przed publikacją: Ewa pyta Centrum Myśli Jana Pawła II, czy możemy pokazać ich logotyp na jej stronie.
+- [ ] Zakładki pracy: po publikacji sprawdzić na żywo klikanie (jedna otwarta naraz); decyzja Piotra o przewijaniu do otwartego nagłówka na telefonie (decisions.md 2026-12-27).
 - [ ] Dopracować wizualnie pozostałe zakładki na stronie pracy: Press, Location (Piotr, 2026-12-24). Specifications gotowe we Framerze 2026-12-27 (układ 2, nieopublikowane; po publikacji sprawdzić klik na żywo).
   - 2026-12-27: 7 materiałów do Press o Słonecznym Stworze oraz wymiary i materiały z katalogu: `content/awards-press.md` → „Słoneczny Stwór (Solar Creature)”. Czeka na wybór Piotra.
 - [x] Solar Creature, telefon: odstęp akapitów opisu ustawiony roboczo na 24 px (było 0) - Piotr ma potwierdzić. → w stylu jest teraz 12 px (27.12).

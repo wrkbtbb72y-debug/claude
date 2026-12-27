@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Otwarcie jednej zakładki zwija poprzednią, robocza 4 - ✅ prośba Piotra („zrób”); 🟡 NIEOPUBLIKOWANE (limit transferu)
+
+- **Nowy komponent „Zakładki pracy” `wI8ReI3Da`**, natywnie, bez kodu. Zawiera cztery instancje „Zakładka (akordeon)” `JXG_7P92N` i dolną kreskę. Na stronie jedna instancja `sejZ8ScYX` w wrapperze `BF7KwJrQK` (Tabs section `xUq0l0Ony`); stare osobne zakładki `hbd3l2Vm0`, `cULFz9ZPK`, `A_hq0hehp`, `WnJSlvMqj` i linia `I_1TuAFNb` usunięte ze strony.
+- **Warianty:** Wszystko zamknięte `FF9KSj0kc`, Otwarte: Partners `XHlmrzfUq`, Specifications `pJnmzSnCE`, Press `IJKoMIEsx`, Location `a55Oc1Xfr`. Klik w nagłówek przełącza cały komponent na wariant tej zakładki, klik w otwartą wraca do zamkniętych. Nowa zakładka = nowa instancja w środku + nowy wariant.
+- W `JXG_7P92N` wiersz ma teraz dwie akcje: własne przełączanie (dla starych stron, np. robocza 3) i zdarzenie „Klik” `AgbZULCpD` dla komponentu nadrzędnego. Nie usuwać żadnej.
+- **Treść (szablon, CMS):** wszystkie logotypy, role i teksty to kontrolki instancji `sejZ8ScYX`, do podpięcia pod CMS. Puste pole chowa zakładkę: Partners bez logo 1, Specifications bez wartości 1, Press / Location bez treści. Loga nie mają wartości domyślnej, bo puste pole pokazywałoby logo z tej pracy.
+- **„Szerokość ekranu” `NLae6c7HO`** (Komputer / Tablet / Telefon) ustawia naraz odstępy ramek i kolumn oraz układ 2 × 2. Na każdym breakpoincie musi być ustawiona właściwa.
+- Bez zmian: pojawianie się zakładek po kolei (Appear), brak kreski nad Partners, przejście 0,5 s, Flow na wrapperze, sekcji i main.
+- **Sprawdzone:** wygląd na zrzutach z Framera (3 szerokości) oraz klikanie w prawdziwym kodzie komponentu uruchomionym lokalnie (bez żywej strony): zawsze najwyżej jedna otwarta, zwijanie i rozwijanie idą równocześnie. Sposób na test bez transferu: `api.components.url(id)` → pobrać moduł, zbudować z paczką `unframer`. Na całej stronie sprawdzić po publikacji.
+- **🟡 Do decyzji Piotra:** gdy zwija się wyższa zakładka powyżej, kliknięty nagłówek ucieka do góry: na telefonie Partners → Specifications o ok. 670 px, zwykle poza ekran (komputer 330, tablet 450). Pomysł: przewinięcie do otwartego nagłówka; niesprawdzone, czy da się natywnie.
+
 ### 2026-12-27 · Partners bez górnej kreski, robocza 4 - 🟡 próba na prośbę Piotra („może bez górnej kreski w sekcji partners”), czeka na ocenę; NIEOPUBLIKOWANE
 
 - Zniknęła pozioma kreska na samej górze listy zakładek, nad „Partners”, na trzech szerokościach. Kreski między zakładkami, ramki i kreska nad rolą bez zmian. Rozumienie „górnej kreski” jest nasze, Piotr może mieć na myśli inną.
