@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Statement section: Stwór pod cytatem, na środku, nad zdjęciem - ✅ ułożenie Piotra („takie ulozenie grafiki jak zrobilem na wariancie 2”); Framer jeszcze niezrobiony
+
+- Piotr sam przestawił grafikę w wariancie 2 (`1108:265`, grafika `1108:507`). To wzór, nie nadpisywać.
+- **Aktualne makiety:** grafika Desktop `1109:2`, Tablet `1109:22`, Mobile `1109:42`. Wysokość rysunku 215 / 188 / 160 px, kreska 1,4 / 1,4 / 1,3 px, odstęp od tekstu 69 / 60 / 48 px, od zdjęcia 5 / 5 / 4 px (tak ustawił Piotr na komputerze), odstęp nad tekstem 229 / 229 / 168 px.
+- Wysokość sekcji: 608 / 561 / 473 px. Tablet był 648, skrócony, żeby odstępy były jak na komputerze. Tablet i telefon to dopasowanie Claude, do oceny Piotra.
+- Przed zmianą: historia wersji Figmy, „Przed wstawieniem Stwora pod cytatem”.
+
 ### 2026-12-27 · Robocza 4: Details Section stoi przez 300 px scrolla po dojechaniu do dołu zdjęcia - ✅ prośba Piotra („tak”); 🟡 NIEOPUBLIKOWANE, czeka na ocenę w Preview
 - Tylko komputer (od 1200 px), natywnie, bez kodu. Tablet i telefon wyglądają jak wcześniej.
 - Dlaczego nie „sticky na całej sekcji”: wysokość zdjęcia zależy od szerokości okna (768 px przy 1200, 1104 px od 1680), a Top przyjmuje tylko stałe px, więc postój wypadałby w różnych miejscach. Zamiast tego przykleja się dolna krawędź zdjęcia.
@@ -13,7 +20,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Opis ma 492 px przy 1200, 426 przy 1280-1440 i 393 od 1470. Dlatego równo z dołem tekstu jest przy 1280-1440; od 1470 px zdjęcie staje 33 px niżej niż koniec tekstu, a przy 1200 ok. 66 px wyżej (tam tekst rusza pod koniec postoju). Po postoju wszystko się wyrównuje.
 - Sprawdzone lokalnie na kodzie wygenerowanym przez Framera z kopii samej sekcji (kopia usunięta), okna od 1200 × 900 do 2560 × 1300 oraz niskie 1366 × 650 i 1280 × 560: postój, sticky opisu, trzy teksty po kolei, paralaksa bez pustych krawędzi. Cele animacji podpięte w teście ręcznie. Cała strona w Preview niesprawdzona. Zdjęcie w ramce przesuwa się podczas postoju jeszcze o maks. ok. 8 px (paralaksa).
 
-### 2026-12-27 · Statement section: 5 pomysłów na grafikę Słonecznego Stwora przy cytacie, Desktop w Figmie - 🟡 czeka na wybór Piotra
+### 2026-12-27 · Statement section: 5 pomysłów na grafikę Słonecznego Stwora przy cytacie, Desktop w Figmie - ✅ wybrany 2 w ułożeniu Piotra (wpis wyżej)
 
 - Prośba Piotra. Sekcja `1108:2`, na prawo od aktualnych makiet (propozycje Press i Specifications przesunięte dalej w prawo), pełne strony: 1. znak nad cytatem `1108:4`; 2. stoi na zdjęciu `1108:265` (polecany); 3. wschód zza zdjęcia `1108:526`; 4. cytat w grzywie `1108:777`; 5. pasterz chmur `1108:1023` (chmury i deszcz dorysował Claude).
 - Wysokość sekcji: 1 i 2 bez zmian (608), 3: 800, 4: 880, 5: 760. Rysunek z `content/grafiki/kafelki-locations/sloneczny-stwor.svg`, kreska 1,2-1,5 px niezależnie od skali.
