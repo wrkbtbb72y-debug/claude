@@ -64,3 +64,7 @@ Piotr: ramki z 10 są za szerokie, mają być w stylu ręcznie rysowanych kresek
 
 **✅ Wybrane przez Piotra (27.12, 22:13): 10B, rola pod logotypem, z dodaną delikatną kreską nad rolą.** Dorysowana w `1090:276` i `1090:312`: warstwa „kreska nad rolą”, 309 px szerokości (24 px od boków ramki), 178 px od góry ramki, styl jak ramka. Logotyp wyśrodkowany nad kreską, rola między kreską a dołem ramki. Zrzut: `partners-10B-z-kreska.png`.
 Do zrobienia: tablet i telefon w Figmie, potem Framer (robocza 4, komponent `JXG_7P92N`).
+
+### Różna liczba partnerów (zasada Piotra, 27.12, 22:14)
+W różnych projektach będzie różna liczba partnerów i układ ma to obsłużyć. **Jeden partner = jedna ramka na łączną szerokość trzech obecnych ramek (1120 px na Desktop).**
+Otwarte: położenie jednego partnera w szerokiej ramce (do lewej czy na środku; Claude poleca środek, tak jak w trzech ramkach). Dwóch, czterech i więcej partnerów Piotr jeszcze nie omówił. Rozstrzygnąć przed budową we Framerze.
