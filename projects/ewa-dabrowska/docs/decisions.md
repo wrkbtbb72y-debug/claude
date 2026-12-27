@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Sun Creature robocza 4: okrągłe paddingi intro - ✅ prośba Piotra („No to dawaj, zmień”, opublikowane, wersja `b29e67ac6`)
+- Wrapper `qWMig0Oqw`, góra / dół: Desktop **240 / 80** (poprzednio 241 / 81), Tablet **216 / 112** (215 / 110), Phone **192 / 88** (190 / 86). Desktop podał Piotr, tablet i telefon to najbliższe wielokrotności 8.
+- Strefa menu w szablonie `eq6pxx7GK`: **405.2 / 403.6 / 403.6 / 349.4** px (poprzednio 407.2 / 400.6 / 400.6 / 345.4). Okruszki bez zmian. Na żywo sprawdzone w 7 rozmiarach okna: menu odjeżdża dokładnie ze zdjęciem.
+
 ### 2026-12-27 · Sun Creature robocza 4: tytuły intro na Fit z Max Width 100% - ❌ sprawdzone, nie działa (nic nie zmienione na stronie)
 - Piotr chciał stack „tytuły (PL + EN)” i tytuł EN na Fit z Max Width 100% i bez Balance. Próba na osobnej, usuniętej już tablicy, tytuł „Reconstruction of a Tree”, szerokości jak komputer / 390 / 320.
 - Wszystko Fit + Max Width (100% albo px): tekst łamie się **po każdej literze**, także na komputerze; z Balance po słowie. Rodzic Fit bierze szerokość z tekstu, a tekst z Max Width może się łamać, więc ściskają się nawzajem.
