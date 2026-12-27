@@ -4737,3 +4737,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Piotr:** zmienił dolny padding „toru napisów” `ZnD2LbTpL` (Desktop 40 → 24 px) i poprosił o dopasowanie wysokości stopki. Napisał „na about”, ale warstwa o tej nazwie jest tylko na stronie Sun Creature robocza 4 (`l1K1vu7_z`); na About nic nie zmieniono.
 - **Wykonanie:** pusty pasek `cuSkggBP_` w szablonie `gPOasLPSY` (tylko ta strona): Desktop 145 → **129 px** (tor 464 px - sekcja 335 px). Tablet i Tablet landscape bez zmian (padding toru dalej 40 px, pasek 136 px). Phone: pasek ukryty.
 - Zasada: wysokość paska = wysokość toru minus wysokość sekcji `RoGdgo7Lo`. Zmiana paddingu toru = zmienić pasek o tyle samo.
+
+## 2026-12-27 - Work, Locations: w dymkach przy pinezkach nazwa projektu zamiast lokalizacji
+- Prośba Piotra: przy pinezkach nie lokalizacja, tylko nazwa projektu (jak tytuł na kafelku): Herd, Słoneczny Stwór, Pełzacze, Kłos. Lokalizacja zostaje na kafelkach.
+- Teksty dymków (`z9hJ2FSrF`, `UuUUIrjkt`, `lTEW9UfPM`, `uOSOnCsP8`, warstwy „project name”) zmienione we wszystkich wariantach map frame `R9mXNEqJ8` (też Phone i „koniec (bez pinezki)”). Link do Google Maps i ikona bez zmian; aria-label np. „Herd - Rouen, France, open in Google Maps”. Dymek ma szerokość auto, więc dopasował się do nazwy.
+- Opublikowane (stała zgoda Piotra z 25.12 na publikowanie ED Official po zmianach).
