@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Sun Creature robocza 4, galeria: wolniejszy ruch, 250vh → 350vh - ✅ (Piotr: „ok”, opublikowane, wersja `426f5544f`)
+- Desktop i Tablet: sekcja `Wm397mmk2` 350vh, kotwica `kc0g2vWhg` 250vh (zawsze sekcja minus 100vh, zmieniać razem). Ruch około 40 % wolniejszy. Phone bez zmian.
+- Przesuwy w px (rząd, pasek, paralaksa) bez zmian, bo zależą od drogi w bok, nie od wysokości.
+- Sprawdzone na żywo na 1200, 1920 i 810: start po przyklejeniu, koniec na ostatnim zdjęciu, pasek równo z nimi, brak pustych krawędzi.
+- W tej samej publikacji weszła zmiana nie z tego wątku (prawdopodobnie ręczna Piotra): zakładki `JXG_7P92N`, padding wiersza `LsKFh5nZt` 24 / 22 → 28 / 26 px.
+
 ### 2026-12-27 · Strona pracy, zakładki: dolna kreska odsłania i zakrywa treść - ✅ (opublikowane, wersja `9da5c6010`)
 - Piotr: dolna kreska ma jechać i odsłaniać treść; teraz znikała i pojawiała się niżej. Jego pomysł („CHYBA”): pierwsza zakładka z kreską górną i dolną, pozostałe tylko z dolną.
 - Przyczyna: komponent animował tylko siebie, a sąsiednie zakładki (z kreskami) i galeria przeskakiwały od razu. Samo przełożenie kresek by tego nie naprawiło, więc układ kresek został: każda zakładka ma górną, na końcu jest „linia (dół)”, dubli nie ma.
