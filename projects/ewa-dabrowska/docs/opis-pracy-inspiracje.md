@@ -25,3 +25,20 @@ Nie obejrzane: Studio Roosegaarde i Echelman (adresy z www są zablokowane w sie
 - **C:** jak B, ale pierwszy akapit Instrument Serif 28 px, interlinia 130 %.
 
 Wersje to podmiana stylów na zrzucie żywej strony, tylko komputer 1200. Tablet i telefon nie były sprawdzane.
+
+## Opis szeryfowy (prośba Piotra, 2026-12-27)
+
+Długi opis pracy pisany czcionką szeryfową. Zmierzone na stronach przy szerokości 1200 px. Zrzut: `wzory-szeryfowe.png` w tym samym folderze.
+
+| Strona | Opis | Reszta bloku |
+|---|---|---|
+| Heatherwick Studio https://heatherwick.com/project/pier55/ (po kliknięciu DESCRIPTION) | Plantin 18,8 px, 140 %, kolumna 900 px | **Najbliżej prośby:** tytuł szeryfowy, pod nim miejsce i rok małym drukiem bezszeryfowym, niżej długi opis; nagłówek wyśrodkowany |
+| Ekebergparken https://ekebergparken.com/en/artworks/orgo (park rzeźby, Oslo) | Martina Plantijn 20 px, 150 %, kolumna 665 px | Nazwisko, tytuł kursywą, dane w tabelce obok zdjęcia; wszystko jedną szeryfową |
+| Tomás Saraceno https://studiotomassaraceno.org/particular-matters-artwork/ (druga część tekstu) | Sabon Next 21 px, 160 %, kolumna 1000 px | Tytuł i dane bezszeryfowe |
+| Formafantasma https://formafantasma.com/work/forest-collection | Times 30 px, 140 %, kolumna 780 px | Małe dane nad tekstem |
+
+**Solar Creature w tym momencie (na żywo, 1200 px):** Instrument Serif 20 px, 140 %, kolumna 558 px, podpis Instrument Sans 16 px (miejsce, pod nim rok grubszy).
+Rozmiar i interlinia mieszczą się w tych wzorach. Instrument Serif jest wąski, więc wygląda na mniejszy niż Plantin tej samej wielkości.
+Sugestia Claude (🟡, Piotr nie wybrał): zostać przy szeryfie, spróbować 22 px i interlinii 150 %. Wersja B (opis bezszeryfowy) odpada, jeśli Piotr chce szeryfu.
+
+Szeryfowego opisu nie mają (sprawdzone): Holt/Smithson Foundation, Dia, Echelman, Public Art Fund, David Zwirner, Hauser & Wirth, Galerie Lelong, e-flux, Castello di Rivoli.
