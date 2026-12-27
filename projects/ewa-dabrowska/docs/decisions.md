@@ -5,8 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Sun Creature robocza 4: wysokość intro w vh, 52 / 40 / 46 - 🟡 próba, opublikowana (Piotr: „No, nie wiem, spróbujmy.”, wersja `672799eb8`)
+- Piotr chciał wysokości w vh, podobnych do dotychczasowych. Sekcja `AQnHdzQc2`: Desktop 52vh (min 344 px), Tablet 40vh (min 280), Phone 46vh (min 280). Paddingi, odstępy i wyrównanie tytułów bez zmian. To nie jest ustawienie tytułów jak na Work (tamta próba cofnięta).
+- Strefa menu w szablonie `eq6pxx7GK` ma te same wartości (Tablet landscape jak Tablet). Zmieniać razem.
+- Zmierzone na żywo: 1440×780 = 406 px, 810×1010 = 404, 390×745 = 343; niskie okna 1440×500 = 344, 375×553 = 280; wysokie 1920×1200 = 624, 820×1366 = 546; tablet poziomo 1024×768 = 307. Tytuły nigdzie nie wchodzą na okruszki ani zdjęcie, menu odjeżdża razem ze zdjęciem.
+- **Poprzednie wartości:** 408 / 400 / 340 px, bez minimum (sekcja i strefa menu).
+
 ### 2026-12-27 · Sun Creature robocza 4: tytuły w tym samym miejscu co na Work i About - ❌ próba cofnięta tego samego dnia (Piotr: „cofnij na razie te zmiany.”)
-- **Cofnięte 27.12:** intro i strefa menu mają znów „Poprzednie wartości” z listy niżej, „blok tytułów” i odstęp w strefie usunięte. Zostają: maski bez paddingu (gap wrappera 8) i zdjęcia 3:2. Piotr w rozmowie głosowej: zmiana wysokości na vh była niepotrzebna. Nie wracać do vh w intro bez jego prośby. Opis niżej = próba (wersja `46ed9bc42`).
+- **Cofnięte 27.12:** intro i strefa menu mają znów „Poprzednie wartości” z listy niżej, „blok tytułów” i odstęp w strefie usunięte. Zostają: maski bez paddingu (gap wrappera 8) i zdjęcia 3:2. Piotr w rozmowie głosowej: zmiana wysokości na vh była niepotrzebna. Opis niżej = próba (wersja `46ed9bc42`).
 - Piotr: „Spróbujmy dać te dwa teksty tak, żeby one stały w identycznym miejscu, co na stronach takich jak About i Work.” Na Work i About miejsce zależy od wysokości okna (intro 88vh / 85vh, środek), więc na roboczej 4 też teraz zależy.
 - Budowa: wrapper `qWMig0Oqw` ma 44vh (Phone 42.5vh; min 232 / 215 / 282 px, żeby tytuł nie wszedł na okruszki), treść do dołu. W nim nowa ramka „blok tytułów” `ib1DE3kCY` o stałej wysokości 95 / 85.5 / 162 px, tytuły od góry, odstęp 12 / 12 / 8. Dzięki temu dłuższy, dwuliniowy tytuł zaczyna się w tym samym miejscu. Sekcja `AQnHdzQc2` auto, padding dolny 76 / 104 / 0.
 - Zmiana intro na Work lub About = policzyć te liczby od nowa.
