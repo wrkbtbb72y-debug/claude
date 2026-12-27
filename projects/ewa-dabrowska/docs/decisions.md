@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Robocza 4, zakładka Partners: bez znaku „instytucja kultury m.st. Warszawy” - ✅ decyzja Piotra
+- Zostają tylko trzy logotypy: Centrum Myśli Jana Pawła II, Dzielnica Wisła, Zarząd Zieleni. Zastępuje wcześniejsze „znak zostaje”. Wiersz tekstu „Co-funded by: City of Warsaw…” bez zmian.
+- Nowy plik `content/logo/klienci/cmjp2-black.svg`: ta sama grafika, wycięta tylko część JP2. Stary `cmjp2-warszawa-black.svg` zostaje w repo, na stronie nieużywany.
+- Komponent `JXG_7P92N`: szerokość pierwszego logo 280 → 152 px (`Zvsz3fz2i`), na telefonie 260 → 138 px (`fMN8AWJHm`). Dzięki temu trzy logotypy stoją w jednym rzędzie na komputerze, tablecie i telefonie; dopiero przy 360 px przechodzą do dwóch rzędów.
+
 ### 2026-12-27 · Solar Creature robocza 4: w podpisie najpierw rok, potem miejsce - ✅ prośba Piotra (opublikowane, wersja `ad2ad3380`)
 
 - „Warsaw, Poland · 2026” → „2026 · Warsaw, Poland”, wszystkie breakpointy. Warstwa `DL6YheCVv` nazywa się teraz „rok · miejsce”. Ta sama kropka; spacja włosowa (U+200A) przeszła na lewą stronę kropki, żeby odstępy wyglądały równo.
