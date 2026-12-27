@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Serif L na telefonie: 32 czy 36 px - 🟡 sprawdzone, czeka na decyzję Piotra (nic nie zmienione we Framerze)
+- Powód: Piotr zastanawia się, czy tytuł EN na robocza 4 nie jest „trochę za mały na urządzenia mobilne”. Styl Serif L (`SMF_u1Uak`) ma na telefonie 32 px.
+- Na telefonie na żywo widać go w 4 miejscach: nagłówek Work, nagłówek About, tytuł EN na robocza 4, tytuł na obecnych stronach prac `/work/:slug`. Poza tym: opublikowana próba `/work-proba-stopka`, nieużywany szablon „robocza 3” (Previous / Next, na telefonie ukryte) i tablica „Buttony”.
+- Próba 36 px (podmiana CSS na żywej stronie, 390 i 320 px): Work i About dalej po 2 linie. Wszystkie tytuły prac w 1 linii, wyjątek „Reconstruction of a Tree” przy 320 px (2 linie; ma 293 px, miejsca jest 288).
+- **Polecane: 36 px dla całego stylu.** Razem ze zmianą trzeba podnieść strefę menu na telefonie w szablonie robocza 4 z 340.6 na **345.4 px** (tytuł jest wyższy o 4,8 px). Przy 320 px nagłówek Work i About zbliża się do brzozy o ok. 5 px, nie dotyka jej.
+- Osobno, niezależnie od rozmiaru: tytuł EN na robocza 4 i jego maska mają szerokość Fit, a „Sun Creature” ma twardą spację. W teście z podmienionym tekstem tytuły ze zwykłą spacją łamały się prawie po każdym słowie. Przed podpięciem CMS ustawić maskę i tytuł na Fill (z Fill w teście jest dobrze).
+- Porównania: pliki projektu `ewa-dabrowska/serif-l-telefon/`.
+
 ### 2026-12-27 · Sun Creature robocza 4: wysokość intro z odstępów nad i pod tytułami (Fit content) - ✅ prośba Piotra (opublikowane, wersja `f45b8dde5`)
 - Piotr: „chciałbym, żeby ta wysokość tej sekcji intro wynikała właśnie z tych ustawionych odstępów nad i pod tym (...) tekstem po polsku i po angielsku”, odległości „bazując na tym, co było przed” (wzór: estudioniksen.com, sekcja bez ustawionej wysokości). Bez vh, bez stałej i minimalnej wysokości.
 - Sekcja `AQnHdzQc2` i wrapper `qWMig0Oqw`: Fit. O wysokości decyduje tylko padding wrappera, góra / dół: Desktop **241 / 81**, Tablet **215 / 110**, Phone **190 / 86** px. Górny liczy się od góry ekranu (okruszki leżą w nim na 92 / 84 / 84 px, absolute). Odstęp okruszki - tytuł PL: 128 / 110 / 86 px. Sekcja nie ma już paddingu dolnego (było 20).
