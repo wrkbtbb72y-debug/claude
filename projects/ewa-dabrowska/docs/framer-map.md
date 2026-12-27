@@ -1080,7 +1080,7 @@ main x6eNt3Oet
 └─ kotwica contact y_gQ_TwQZ (link Contact)
 ```
 
-- Szerokie zdjęcia (od 2026-12-27): wrappery `IxbJJnMId` / `VwVocFS5J` Desktop 16:9, Tablet 3:2, Phone 5:4 (próba); obrazy `E3NTm2lhV` / `KtEwCtgEr` Desktop 1,5, Tablet 1,4, Phone 1,18, ostrość 50 %. Paralaksa Y: Tablet ±17, Phone ±6.
+- Szerokie zdjęcia (od 2026-12-27): wrappery `IxbJJnMId` / `VwVocFS5J` Desktop 16:9, Tablet 3:2, Phone 5:4; obrazy `E3NTm2lhV` / `KtEwCtgEr` Desktop 1,5, Tablet 1,4, Phone 1,18, ostrość 50 %. Paralaksa Y: Tablet ±17, Phone ±6.
 - Galeria: przesuw zdjęć D = 2792 / 1710 px (Desktop / Tablet; na Phone bez przesuwu od 2026-12-24). Zmiana D = zmienić razem: przesuw `Pw23bivpv`, `right` wrappera (D - padding boczny ze znakiem minus), prawy padding paska postępu (D).
 - Czarny odcinek `DpDqV0MEy`: `right` = D + jego przesuw (840 / 572), czyli 3632 / 2282.
 
