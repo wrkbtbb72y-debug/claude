@@ -61,3 +61,6 @@ Piotr: ramki z 10 są za szerokie, mają być w stylu ręcznie rysowanych kresek
 - Ramka 357 x 238 px (3:2, było 357 x 168), odstęp 24,5 px. Każda narysowana osobno, linie lekko falują i przecinają się w rogach; grubość 1 px, kolor i przezroczystość (18 %) jak linie między zakładkami.
 - Sekcja jest o ok. 46 px wyższa niż w układzie 10 i o ok. 202 px wyższa niż w aktualnej makiecie.
 - Zrzut: `ewa-dabrowska/partners-uklady/partners-10-rysowane-ramki.png` (pliki projektu).
+
+**✅ Wybrane przez Piotra (27.12, 22:13): 10B, rola pod logotypem, z dodaną delikatną kreską nad rolą.** Dorysowana w `1090:276` i `1090:312`: warstwa „kreska nad rolą”, 309 px szerokości (24 px od boków ramki), 178 px od góry ramki, styl jak ramka. Logotyp wyśrodkowany nad kreską, rola między kreską a dołem ramki. Zrzut: `partners-10B-z-kreska.png`.
+Do zrobienia: tablet i telefon w Figmie, potem Framer (robocza 4, komponent `JXG_7P92N`).

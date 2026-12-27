@@ -5,7 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-27 · Zakładka Partners: układ 10 z rysowanymi ramkami (10A, 10B) - 🟡 czeka na wybór Piotra
+### 2026-12-27 · Zakładka Partners: wybrany układ 10B (rysowane ramki, rola pod logotypem) - ✅ decyzja Piotra
+- Trzy ramki 3:2 kreską jak rysowana ręcznie, w środku logotyp, delikatna kreska i pod nią rola. Bez pisanych nazw instytucji. Figma: `1090:276`, cała strona `1090:312`; szczegóły w `partners-inspiracje.md`.
+- Na razie tylko Desktop w Figmie. Tablet, telefon i Framer jeszcze niezrobione.
+
+### 2026-12-27 · Zakładka Partners: układ 10 z rysowanymi ramkami (10A, 10B) - ✅ wybrane 10B (wpis wyżej)
 - Prośba Piotra: lepsze proporcje ramek (3:2), kreska jak rysowana ręcznie, podpis roli w środku nad (10A) lub pod (10B) logotypem. ID: `partners-inspiracje.md`. Framer i aktualna makieta bez zmian.
 
 ### 2026-12-27 · Zakładka Partners: druga runda układów (7-11) i podgląd na całej stronie - 🟡 czeka na wybór Piotra
