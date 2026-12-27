@@ -29,3 +29,23 @@ Uwaga: dwa logotypy (JP2, Zarząd Zieleni) zawierają już nazwę, więc nazwa o
 | Kaiko https://maxibestof.one/sections/kaiko-section-customer-logo-strip-eiqarb | Nagłówek i cztery logotypy w ramkach | tylko opis w katalogu |
 
 Więcej: https://maxibestof.one/sections/partners. Tych stron poza pierwszą nie da się otworzyć w przeglądarce środowiska (sieć je blokuje).
+
+## Druga runda (2026-12-27, wieczorem)
+Piotr: treść ma być estetyczna i uporządkowana mimo różnych kształtów logotypów; można usunąć zbędne nagłówki i powtórzone nazwy, rozważyć pionowe kreski; logotypy zostają. Chciał też pomysłów z sieci i podglądu na kopii całej strony.
+
+Zasady układów: równe pola, znaki na jednej osi poziomej, podobna wielkość optyczna. Nazwy pisane usunięte (są w logotypach; mają zostać w alt-tekstach), rola zostaje. Wybór: czeka na Piotra; Claude poleca 8.
+
+| Układ | Sekcja (x -4691) | Cała strona (y -6466) |
+|---|---|---|
+| 7. Trzy równe pola, pionowe kreski, same logotypy | `1088:3` | `1088:137` |
+| 8. Cztery pola do lewej, współfinansowanie w czwartym | `1088:42` | `1088:375` |
+| 9. Same znaki i nazwy fontem strony (przycina logotypy, więc wymagałoby sprawdzenia zasad ich użycia) | `1088:84` | brak |
+| 10. Ramki o równej wielkości | `1089:3` | `1089:42` |
+| 11. Tabela w kolumnach jak Specifications | `1089:282` | `1089:322` |
+
+Zrzuty: pliki projektu `ewa-dabrowska/partners-uklady/` (`partners-na-stronie-4-uklady.png`, `partners-uklad-8-cala-strona.png`).
+
+Skąd zasady (przeczytany tekst stron, nie obejrzane):
+- https://afnizarnur.com/writing/making-the-logo-grid-not-look-terrible - każde logo w polu tej samej wielkości i z tym samym obszarem w środku; równe są pola, nie logotypy.
+- https://stephanieevergreen.com/arranging-logos-on-a-slide/ - wyrównywać na oko, nie automatem; jednolity kolor zmniejsza bałagan.
+- https://www.shadcnblocks.com/block/logos35 - siatka równych pól z cienkimi liniami.
