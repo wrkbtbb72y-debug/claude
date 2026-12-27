@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Robocza 4: dwie kreski nad Previous / Next zamiast jednej - ✅ prośba Piotra (we Framerze i w Figmie, NIEOPUBLIKOWANE)
+- „długą kreskę na całą szerokość kolumny przedziel na dwie kreski, każda po pół szerokości głównej kolumny, z gapem po środku”. Przerwa 24 px, jak między kolumnami w Details section, na komputerze, tablecie i telefonie.
+- Framer: stack „dwie kreski” `V2toqUVrd` (gap 24) → „linia lewa” `qmeMxtMCQ` i „linia prawa” `O8qPhTwOs`. Ten sam rysunek, przyłożony do lewej i do prawej, więc kreski nie są identyczne. Grubość i krycie 40 % bez zmian.
+- Figma, aktualne makiety: Desktop `1096:181` + `1109:62`, Tablet `1096:393` + `1109:65`, Phone `1096:597` + `1109:68`.
+
 ### 2026-12-27 · Robocza 4: Details Section stoi przez 300 px scrolla po dojechaniu do dołu zdjęcia - ✅ prośba Piotra („tak”); 🟡 NIEOPUBLIKOWANE, czeka na ocenę w Preview
 - Tylko komputer (od 1200 px), natywnie, bez kodu. Tablet i telefon wyglądają jak wcześniej.
 - Dlaczego nie „sticky na całej sekcji”: wysokość zdjęcia zależy od szerokości okna (768 px przy 1200, 1104 px od 1680), a Top przyjmuje tylko stałe px, więc postój wypadałby w różnych miejscach. Zamiast tego przykleja się dolna krawędź zdjęcia.
