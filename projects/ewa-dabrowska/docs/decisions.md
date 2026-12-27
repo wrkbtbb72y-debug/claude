@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Robocza 4: dwie kreski nad Previous / Next zamiast jednej - ✅ prośba Piotra (we Framerze i w Figmie, NIEOPUBLIKOWANE)
+- „długą kreskę na całą szerokość kolumny przedziel na dwie kreski, każda po pół szerokości głównej kolumny, z gapem po środku”. Przerwa 24 px, jak między kolumnami w Details section, na komputerze, tablecie i telefonie.
+- Framer: stack „dwie kreski” `V2toqUVrd` (gap 24) → „linia lewa” `qmeMxtMCQ` i „linia prawa” `O8qPhTwOs`. Ten sam rysunek, przyłożony do lewej i do prawej, więc kreski nie są identyczne. Grubość i krycie 40 % bez zmian.
+- Figma, aktualne makiety: Desktop `1096:181` + `1109:62`, Tablet `1096:393` + `1109:65`, Phone `1096:597` + `1109:68`.
+
 ### 2026-12-27 · Statement section: Stwór pod cytatem, na środku, nad zdjęciem - ✅ ułożenie Piotra („takie ulozenie grafiki jak zrobilem na wariancie 2”); Framer jeszcze niezrobiony
 
 - Piotr sam przestawił grafikę w wariancie 2 (`1108:265`, grafika `1108:507`). To wzór, nie nadpisywać.

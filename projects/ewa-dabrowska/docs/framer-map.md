@@ -1076,7 +1076,7 @@ main x6eNt3Oet
 │  ├─ ekran vEUzTciNw (sticky 100vh) → wrapper kPsfn4kyS → zdjęcia Pw23bivpv · pasek postępu oCkq4rjOr
 │  └─ kotwice: start voN8_Vboh, zakres kc0g2vWhg (= wysokość sekcji - 100vh)
 ├─ Project navigation section RoGdgo7Lo (stała wysokość 335 / 295 px, Phone auto)
-│  └─ tor ZnD2LbTpL (wystaje na pusty pasek stopki; musi go zakryć w całości, inaczej widać białą kreskę) → wrapper FFhiuqHjS (nav, sticky) · odstęp 160 px C16vigL5O
+│  └─ tor ZnD2LbTpL (wystaje na pusty pasek stopki; musi go zakryć w całości, inaczej widać białą kreskę) → wrapper FFhiuqHjS (nav, sticky; w środku dwie kreski V2toqUVrd i poprzednia / następna ecFXZnBlZ) · odstęp 160 px C16vigL5O
 └─ kotwica contact y_gQ_TwQZ (link Contact)
 ```
 
