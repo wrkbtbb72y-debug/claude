@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Sun Creature robocza 4: tytuły w tym samym miejscu co na Work i About - 🟡 próba, opublikowana (prośba Piotra, wersja `46ed9bc42`)
+- Piotr: „Spróbujmy dać te dwa teksty tak, żeby one stały w identycznym miejscu, co na stronach takich jak About i Work.” Na Work i About miejsce zależy od wysokości okna (intro 88vh / 85vh, środek), więc na roboczej 4 też teraz zależy.
+- Budowa: wrapper `qWMig0Oqw` ma 44vh (Phone 42.5vh; min 232 / 215 / 282 px, żeby tytuł nie wszedł na okruszki), treść do dołu. W nim nowa ramka „blok tytułów” `ib1DE3kCY` o stałej wysokości 95 / 85.5 / 162 px, tytuły od góry, odstęp 12 / 12 / 8. Dzięki temu dłuższy, dwuliniowy tytuł zaczyna się w tym samym miejscu. Sekcja `AQnHdzQc2` auto, padding dolny 76 / 104 / 0.
+- Zmiana intro na Work lub About = policzyć te liczby od nowa.
+- Strefa menu w szablonie (`eq6pxx7GK`) ma tę samą wysokość co Intro: Desktop i Tablet auto = pasek 60 + odstęp 16 / 44 + `DOT1ryJNZ` 44vh; Phone 42.5vh. Zmieniać razem.
+- Zmierzone na żywo na 1920, 1200, 1000, 810, 390: zgodność z Work do 0,5 px (About różni się od Work o 1,2 px na komputerze i tablecie). Style i rozmiary tekstów te same. Przy oknie telefonu niższym niż 664 px tytuł stoi do 10 px niżej niż na Work.
+- **Poprzednie wartości:** sekcja 408 / 400 / 340 px, padding dolny 20; wrapper 1fr, padding górny 180 / 125 / 124, gap 8, treść wyśrodkowana, bez „bloku tytułów”; strefa menu 408 / 400 / 340 px, gap 0.
+- Wcześniej tego dnia: usunięty padding 4 px z masek `yliOdr0UD` i `gtGj1nKlJ` (Piotr: „tak”), animacja bez ucięć, tytuły wtedy nie drgnęły.
+
 ### 2026-12-27 · Sun Creature robocza 4: dwa szerokie zdjęcia 3:2 na tablecie i telefonie - 🟡 opublikowane, do oceny Piotra
 - Piotr: „A nie lepiej byłoby zrobić na tej stronie pierwsze 2 szerokie zdjęcia na tablet i mobile ustawione na proporcję 3:2.” Desktop zostaje na 16:9. Powód: szablon dla wszystkich prac, stałe proporcje bez vh, kadr jak w oryginale.
 - Ramki `IxbJJnMId` / `VwVocFS5J`: 1,5. Obrazy `E3NTm2lhV` / `KtEwCtgEr`: 1,4 (zapas na paralaksę), ostrość 50 / 50 %. W każdej chwili widać ok. 93 % szerokości i 93 % wysokości zdjęcia.
