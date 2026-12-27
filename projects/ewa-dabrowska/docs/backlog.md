@@ -545,7 +545,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] Ewa: zatwierdzić lub podmienić roboczy tekst Statement o Sun Creature (robocza 4, pod pierwszym zdjęciem): „A shepherd of clouds stands in the meadows by the Vistula, calling the rain to dry land.” (nowy z 2026-12-27; poprzedni w decisions.md).
 - [ ] Piotr: rozmiar Statement na telefonie, 22 (teraz) czy 24 px.
 - [x] Szerokie zdjęcia na telefonie (robocza 4): zostaje 5:4 (Piotr, 2026-12-27).
-- [ ] **Partners, układ 10B:** makieta na tablet i telefon, potem wdrożenie na robocza 4 (`partners-inspiracje.md`).
+- [ ] **Partners, układ 10B:** makiety na trzy szerokości gotowe w Figmie; zostaje wdrożenie na robocza 4 (`partners-inspiracje.md`).
 - [ ] **Partners przy innej liczbie partnerów:** jeden = jedna szeroka ramka; ustalić z Piotrem położenie treści oraz układ dla 2, 4 i więcej.
 - [ ] **Ewa: zleceniodawca do każdej pracy** (prośba Piotra, 2026-12-24), do zakładki Partners (dawniej Client). Przy Słonecznym Stworze potwierdzić: Centrum Myśli Jana Pawła II (źródła w decisions.md 2026-12-24).
 - [x] Zakładka Client, Słoneczny Stwór: logotyp Centrum Myśli Jana Pawła II ze znakiem Warszawy wstawiony (2026-12-25).
