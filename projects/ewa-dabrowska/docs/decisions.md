@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Figma: Home (3 breakpointy) i sekcja About z home-test-a / b / c - 🟡 (do obejrzenia przez Piotra)
+- Strona „Strona Główna” (`1047:2310`) w „E.D. Web”: Home Desktop `1058:32`, Tablet `1058:181`, Phone `1058:327` (y 0). Pod spodem 9 makiet samej sekcji About, rzędami: a `1058:470` / `1058:522` / `1058:574`, b `1058:626` / `1058:679` / `1058:732`, c `1058:785` / `1058:836` / `1058:887`.
+- **Litery stron testowych się zmieniły** (Piotr przełożył strony we Framerze): a = rysunek przy wierszach, b = rysunki na wspólnej linii (dawne C), c = cztery kolumny Practice (dawne D). Dawnego B już nie ma. Starsze notatki używają starych liter.
+- Źródło: strona na żywo (Home) i canvas Framera (strony testowe). Warstwy i nazwy jak we Framerze, teksty edytowalne, zdjęcia osobno, rysunki jako wektory. Stopka i menu skopiowane z makiet Work i porównane ze stroną.
+- Zamrożone: zdjęcia w sekcji Work stoją jak na canvasie Framera (bez ruchu przy scrollu), cytat w pełni biały, menu tylko na górze, film w stopce jako kadr. Na telefonie napis „A multidisciplinary art…” leży na zdjęciu Stwora, tak samo jak na canvasie.
+- Makiety nie aktualizują się same po zmianach we Framerze. We Framerze i na stronie „home old” nic nie zmienione.
+
 ### 2026-12-27 · Work, telefon: kreska pod Stworem nie znika przy scrollu, lewa brzoza +8 px - ✅ (Piotr; opublikowane, wersja `7ef386565`)
 - Kreska `WFixoUnFc`: na Phone zdjęty efekt zmiany wariantu przy scrollu, więc jest widoczna cały czas (Grid i List). Desktop i Tablet bez zmian, tam nadal się chowa.
 - Lewa brzoza z kępką trawy przy pniu przesunięta o 8 px w prawo w `jDlbP1HIm`, tak samo w oryginale na stronie „grafiki” (`HJQGReFMx`).

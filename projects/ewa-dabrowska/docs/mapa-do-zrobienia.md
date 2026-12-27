@@ -14,7 +14,7 @@
 |---|---|
 | Sekcja About: urozmaicone wiersze Practice | 31.12 |
 | Sekcja About: obejrzeć w Preview sticky cytat ze słowami po kolei (zrobiony 22.12) | 31.12 |
-| **Kluczowe:** grafiki liniowe na Home, bez przeładowania - cztery warianty na kopiach Home we Framerze (`/home-test-a`, `-b`, `-c`, `-d`, usunąć przed publikacją), Claude poleca D (4 kolumny Practice wjeżdżające od dołu), czeka na wybór Piotra; wybór zamyka też wiersze Practice | 31.12 |
+| **Kluczowe:** grafiki liniowe na Home, bez przeładowania - trzy warianty na kopiach Home we Framerze (`/home-test-a`, `-b`, `-c`, usunąć przed publikacją; makiety w Figmie „Strona Główna”), Claude poleca c, dawne D (4 kolumny Practice wjeżdżające od dołu), czeka na wybór Piotra; wybór zamyka też wiersze Practice | 31.12 |
 | Przegląd całej strony i „latających kafelków”, korekta mentorki | 31.12 |
 | „Read more” bez linku → `/about` | 31.12 |
 | Oznaczenia sekcji: przywrócić czy usunąć ukryte paski | decyzja, nie na teraz |
