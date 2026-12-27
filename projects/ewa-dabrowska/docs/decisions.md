@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Sun Creature robocza 4: szare tło #F0F0F0 od Details w dół - ✅ prośba Piotra (opublikowane, wersja `5454b8299`)
+- Details, Tabs, Gallery i Project navigation (z torem napisów `ZnD2LbTpL`) mają nowy kolor **Background Grey** `SZKik_9V3` (#F0F0F0) na Desktop, Tablet i Phone. Góra strony zostaje biała, stopka i szablon bez zmian. Koloru #F0F0F0 nie było w Assets.
+- Na szarym wyszła biała kreska 3-4 px nad stopką (tor napisów był niższy od pustego paska w szablonie, 123 z 127 px). Dolny padding toru: Desktop 24 → 28, Tablet 40 → 44. Pozycja napisów bez zmian.
+- Sprawdzone na żywo: 1200, 810 i 390 ze wszystkimi zakładkami otwartymi (logotypy bez białych ramek), koniec strony także na 1920 i 1000.
+- Razem z tym wyszła niepublikowana zmiana na `/work` spoza tego wątku (canvas obejrzany przed publikacją, wyglądał na skończony).
+
 ### 2026-12-27 · Assets w ED Official: usunięte nieużywane pozycje - ✅ prośba Piotra
 - Piotr: „usun we framerze wszystkie komponenty i assety ktore nie sa nigdzie juz wykorzystywane na stronie”. Użycie sprawdzone we wszystkich stronach, szablonach, stronach Design, CMS i innych komponentach.
 - Usunięte komponenty (9): „test hover 1” do „test hover 8”, „Home test B - lista z rysunkiem”.

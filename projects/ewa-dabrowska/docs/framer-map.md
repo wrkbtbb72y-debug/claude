@@ -1059,7 +1059,7 @@ Efekty na Desktop: 14 × appearEffect, 14 × styleTransformEffect.
 
 ## ED Official: Sun Creature robocza 4 (`l1K1vu7_z`, 2026-12-24)
 
-Adres `/sun-creature-robocza-4`, własny szablon `gPOasLPSY` „Navi-Footer (robocza 4 - niższa stopka)”: na górze stopki pusty pasek `cuSkggBP_` 145 / 136 px na napisy Previous / Next ze strony.
+Adres `/sun-creature-robocza-4`, własny szablon `gPOasLPSY` „Navi-Footer (robocza 4 - niższa stopka)”: na górze stopki pusty pasek `cuSkggBP_` 127 / 144 px na napisy Previous / Next ze strony.
 
 ```
 main x6eNt3Oet
@@ -1068,7 +1068,7 @@ main x6eNt3Oet
 ├─ Photo 1 section keC9I_Bji → wrapper 16:9 (przycina) → zdjęcie E3NTm2lhV (paralaksa)
 ├─ Statement section z1TtDPScI (Desktop 100vh) → wrapper → zdanie sHMbGknbc (linia po linii)
 ├─ Photo 2 section RryXurhKK → wrapper 16:9 (przycina) → zdjęcie KtEwCtgEr (paralaksa)
-├─ Details section r1aEWvhdK
+├─ Details section r1aEWvhdK (stąd do Project navigation tło Background Grey `SZKik_9V3`, 2026-12-27)
 │  ├─ wrapper: kolumna opisu fHQUCRMeU → opis pracy adZLA93va (sticky 100) · zdjęcie pionowe (ramka) eWAghR3bO → obraz (paralaksa) ZV7cdXhVS
 │  └─ kotwica ae0SNuxhl (100vh, koniec paralaksy zdjęcia 2)
 ├─ Tabs section xUq0l0Ony → wrapper → 4 × zakładka + linia
@@ -1076,7 +1076,7 @@ main x6eNt3Oet
 │  ├─ ekran vEUzTciNw (sticky 100vh) → wrapper kPsfn4kyS → zdjęcia Pw23bivpv · pasek postępu oCkq4rjOr
 │  └─ kotwice: start voN8_Vboh, zakres kc0g2vWhg (= wysokość sekcji - 100vh)
 ├─ Project navigation section RoGdgo7Lo (stała wysokość 335 / 295 px, Phone auto)
-│  └─ tor ZnD2LbTpL (wystaje na pusty pasek stopki) → wrapper FFhiuqHjS (nav, sticky) · odstęp 160 px C16vigL5O
+│  └─ tor ZnD2LbTpL (wystaje na pusty pasek stopki; musi go zakryć w całości, inaczej widać białą kreskę) → wrapper FFhiuqHjS (nav, sticky) · odstęp 160 px C16vigL5O
 └─ kotwica contact y_gQ_TwQZ (link Contact)
 ```
 
