@@ -63,8 +63,19 @@ Piotr: ramki z 10 są za szerokie, mają być w stylu ręcznie rysowanych kresek
 - Zrzut: `ewa-dabrowska/partners-uklady/partners-10-rysowane-ramki.png` (pliki projektu).
 
 **✅ Wybrane przez Piotra (27.12, 22:13): 10B, rola pod logotypem, z dodaną delikatną kreską nad rolą.** Dorysowana w `1090:276` i `1090:312`: warstwa „kreska nad rolą”, 309 px szerokości (24 px od boków ramki), 178 px od góry ramki, falująca jak ramka, ale na prośbę Piotra (22:25) jaśniejsza i cieńsza: 0,75 px, 13 % (ramka 1 px, 18 %). Logotyp wyśrodkowany nad kreską, rola między kreską a dołem ramki. Zrzut: `partners-10B-jasniejsza-kreska.png`.
-Do zrobienia: tablet i telefon w Figmie, potem Framer (robocza 4, komponent `JXG_7P92N`).
+Kreska zaakceptowana przez Piotra (22:26: „Jest okej”). Do zrobienia: Framer (robocza 4, komponent `JXG_7P92N`).
 
 ### Różna liczba partnerów (zasada Piotra, 27.12, 22:14)
 W różnych projektach będzie różna liczba partnerów i układ ma to obsłużyć. **Jeden partner = jedna ramka na łączną szerokość trzech obecnych ramek (1120 px na Desktop).**
 Otwarte: położenie jednego partnera w szerokiej ramce (do lewej czy na środku; Claude poleca środek, tak jak w trzech ramkach). Dwóch, czterech i więcej partnerów Piotr jeszcze nie omówił. Rozstrzygnąć przed budową we Framerze.
+
+### 10B na tablet, telefon i z jednym partnerem (27.12, ok. 22:30) - 🟡 czeka na ocenę Piotra
+| Wersja | ID | Ramka |
+|---|---|---|
+| Tablet 810, cała strona | `1094:2` | trzy obok siebie, 243 x 166 px, odstęp 16 |
+| Phone 390, cała strona | `1094:239` | trzy jedna pod drugą, 358 x 168 px, odstęp 12 |
+| Jeden partner: Desktop / Tablet / Phone (same sekcje) | `1094:469` / `1094:558` / `1094:647` | 1120 x 238 / 762 x 166 / 358 x 168 px |
+
+- Jeden partner: logotyp i rola na środku (propozycja Claude). Logotyp przykładowy, bez wiersza Co-funded by.
+- Na telefonie otwarta zakładka jest o 428 px wyższa niż w aktualnej makiecie; „Co-funded by” wyśrodkowane, etykieta nad nazwami.
+- Zrzuty: `partners-10B-tablet-telefon.png`, `partners-10B-jeden-partner.png` w `ewa-dabrowska/partners-uklady/`.

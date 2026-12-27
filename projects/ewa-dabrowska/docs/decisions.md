@@ -7,7 +7,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ### 2026-12-27 · Zakładka Partners: wybrany układ 10B (rysowane ramki, rola pod logotypem) - ✅ decyzja Piotra
 - Trzy ramki 3:2 kreską jak rysowana ręcznie, w środku logotyp, delikatna kreska i pod nią rola. Bez pisanych nazw instytucji. Figma: `1090:276`, cała strona `1090:312`; szczegóły w `partners-inspiracje.md`.
-- Na razie tylko Desktop w Figmie. Tablet, telefon i Framer jeszcze niezrobione.
+- Desktop zaakceptowany (22:26). Tablet (`1094:2`), telefon (`1094:239`) i wersja z jednym partnerem są w Figmie, czekają na ocenę Piotra. Framer jeszcze niezrobiony.
 - **Różna liczba partnerów (Piotr):** jeden partner = jedna ramka na szerokość wszystkich trzech. Czy treść w niej do lewej, czy na środku: do ustalenia.
 
 ### 2026-12-27 · Zakładka Partners: układ 10 z rysowanymi ramkami (10A, 10B) - ✅ wybrane 10B (wpis wyżej)
