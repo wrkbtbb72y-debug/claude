@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Zakładki: pionowa kreska plusa znika od góry do dołu - ✅ prośba Piotra (opublikowane, wersja `5d7632d6c`)
+- **Piotr (głosowo):** po kliknięciu plusa pionowa kreska znika od góry do dołu, po kliknięciu minusa pojawia się od dołu do góry. Pozioma stoi. Zastępuje obrót pionowej o 90°.
+- **Wykonanie:** komponent `JXG_7P92N`, natywnie. Ikona `fdw2QEqu0` (18 x 18) ma Overflow Clip, a pionowa kreska `DJ84nyhdZ` (2 x 18, wyśrodkowana w poziomie) zjeżdża w dół poza ramkę: Top 0 w Zamkniętej, 19 px w Otwartej. Wygląda to jak znikanie od góry. 19 zamiast 18, żeby na dole nie został włosek. Przejście bez zmian: 0,5 s, ease [0.25, 0.1, 0.25, 1].
+- **Poprzednio (do powrotu):** ikona bez Clip, kreska wyśrodkowana 50% / 50%, obrót 0° w Zamkniętej i 90° w Otwartej.
+- Rozwijanie treści bez zmian. Komponent jest użyty na roboczej 4 (4 zakładki) i na stronie Design „Buttony”; roboczej 3 już go nie ma.
+- **Sprawdzone** na opublikowanej roboczej 4 (1200 / 810 / 390): otwieranie, zwijanie i szybkie klikanie (kreska zawraca z miejsca, w którym jest, i kończy we właściwym stanie).
+
 ### 2026-12-27 · Sun Creature robocza 4: Statement section w vh, rozmiary tekstu, koniec szarego tła - ✅ prośby Piotra (opublikowane, wersja `7020f872a`)
 - **Wysokość Statement `z1TtDPScI`:** 76 / 60 / 56 vh (Desktop / Tablet / Phone; Piotr chciał vh i wielokrotności 4, tablet wizualnie zbliżony do komputera). We Framerze: Height Fit + **Min Height w vh** + równe minimalne paddingi góra i dół 120 / 96 / 72 px, więc dłuższy opis powiększa sekcję, zamiast wyjść na zdjęcia. Tekst dokładnie w połowie między zdjęciami.
 - Poprzednio: Desktop 100vh z paddingiem 0 / 33; Tablet Fit 105 / 144; Phone Fit 47 / 70. Nierówność wyrównywała dolny padding Photo 1 section `keC9I_Bji` (Tablet 40, Phone 24); teraz ma on 0 jak na Desktop.
