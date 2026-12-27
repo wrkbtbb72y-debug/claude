@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Sun Creature robocza 4: teksty w Details ruszają razem, po kolei - ✅ prośba Piotra (opublikowane, wersja `249419b85`)
+- **Piotr:** gdy zacznie się pojawiać „Sun Creature”, podpis i opis mają iść za nim jeden po drugim, niezależnie od scrolla, i zostać.
+- **Błąd (odtworzony):** każdy tekst miał własny Appear On in View z progiem 1, czyli czekał, aż sam będzie w całości na ekranie. Przy wolnym scrollu na telefonie podpis czasem nie pojawiał się wcale, w niskim oknie to samo działo się z opisem.
+- **Teraz:** nazwa `ndUCVYkpc`, podpis `QcP6FOB9v` i opis `rbuJh9V3y` mają Appear z wyzwalaczem **Section in View**, wszystkie wskazują na nazwę (`#nazwa-pracy`), próg 1, bez Replay, **bez efektu Exit**. Opóźnienia 0 / 0,25 / 0,5 s, czas 1,6 s i ruch 40 px bez zmian.
+- **Uwaga:** przy Section in View efekt Exit musi być usunięty, inaczej teksty znikają po przewinięciu sekcji (tak było na żywo przez kilka minut w wersji `a4c0e7e6b`).
+- Scroll margin top nazwy -98 / -88 / -84 px (Desktop / Tablet / Phone) ustawia start w tym samym miejscu co wcześniej: wysokość jednej linii nazwy + 40 px. **Przy zmianie rozmiaru nazwy przeliczyć.**
+- Sprawdzone na żywo: 6 rozmiarów okna, 6 sposobów (wolno, szybko, skok, stop po starcie nazwy, od dołu, odświeżenie), do tego góra i dół w kółko. Teksty zawsze są i nie znikają. Przy wejściu od dołu animacja kończy się, zanim teksty wjadą na ekran.
+- Ten sam próg 1 ma jeszcze zdanie w Statement `sHMbGknbc` (efekt linia po linii), nie zmieniane.
+- **Nazwa pracy:** Piotr dał jej styl Serif L `SMF_u1Uak` (48 / 40 / 36), który ma tag h1. Tag w warstwie ustawiony na h2, żeby na stronie był jeden H1. Wygląd bez zmian.
+- **Styl „Serif XS robocze” `dF0AvVlI9`:** interlinia 140% wszędzie (Piotr: „Tak”; poprzednio 130 / 130 / 120%), rozmiary Piotra 22 / 20 / 18 px.
+
 ### 2026-12-27 · Sun Creature robocza 4: opis pracy jest paragrafem, nie H3 - ✅ prośba Piotra (opublikowane, wersja `59f50d534`)
 - Styl „Serif XS robocze” `dF0AvVlI9`: tag **p** (poprzednio h3). Używa go tylko opis `rbuJh9V3y` w Details; tag zmieniony też w warstwie, bo zmiana w samym stylu do niej nie przeszła. Wygląd bez zmian.
 - Na żywo na 1440 / 810 / 390 opis to P; nagłówki: H1 nazwa, dalej H2.
