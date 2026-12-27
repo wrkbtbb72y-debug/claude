@@ -8,14 +8,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-27 · Sun Creature robocza 4: opis pracy jest paragrafem, nie H3 - ✅ prośba Piotra (opublikowane, wersja `59f50d534`)
 - Styl „Serif XS robocze” `dF0AvVlI9`: tag **p** (poprzednio h3). Używa go tylko opis `rbuJh9V3y` w Details; tag zmieniony też w warstwie, bo zmiana w samym stylu do niej nie przeszła. Wygląd bez zmian.
 - Na żywo na 1440 / 810 / 390 opis to P; nagłówki: H1 nazwa, dalej H2.
-- Style ustawione ręcznie, prawdopodobnie przez Piotra (nie ruszać): Desktop i Tablet `dF0AvVlI9` (20 / 18 px), Phone `rUQ4NsN7M` (22 px). Na telefonie opis jest przez to większy niż na komputerze; Piotr zapytany, czy tak ma być.
+- Piotr sam przypiął `dF0AvVlI9` także na Phone (wcześniej był tam `rUQ4NsN7M`, 22 px), więc opis ma jeden styl: 20 / 18 / 16 px. Sprawdzone na żywo.
 
 ### 2026-12-27 · Sun Creature robocza 4: dwa szerokie zdjęcia na telefonie 5:4 - ✅ Piotr: „Okay”, zostaje (opublikowane, wersja `f27740094`)
 - Piotr: „Na urządzeniach mobilnych te pierwsze dwa zdjęcia szerokie są trochę za niskie.” Tylko Phone; Tablet 3:2 i Desktop 16:9 bez zmian.
 - Ramki `IxbJJnMId` / `VwVocFS5J` na Phone: **1,25** (poprzednio 1,5). Obrazy `E3NTm2lhV` / `KtEwCtgEr` na Phone: **1,18** (poprzednio 1,4). Ruch paralaksy ±6 px i ostrość 50 % bez zmian. Na 390 px wysokość 286 zamiast 239.
 - Sprawdzone na żywo na 320, 390 i 600 px: bez pustych krawędzi, Stwór cały na obu zdjęciach, po bokach widać ok. 79 % szerokości zdjęcia.
 - Dla wariantu 1:1: ramka 1, obraz ok. 0,95. Porównanie: `/mnt/project-files/sun-creature-robocza-4/telefon-zdjecia-3x2-5x4-1x1.jpg`.
-- Przy okazji zauważone: opis w Details `rbuJh9V3y` ma na Phone styl `rUQ4NsN7M` (zmiana nie moja, prawdopodobnie Piotra), więc zmiana tego stylu zmienia dwa teksty.
 
 ### 2026-12-27 · Sun Creature robocza 4: Statement - nowy tekst, twarde spacje, limit na wrapperze - ✅ prośby Piotra (opublikowane, wersja `73ef6ae69`); treść 🟡 czeka na Ewę
 - **Nowy tekst `sHMbGknbc` (ROBOCZY, do akceptacji Ewy):** „A shepherd of clouds stands in the meadows by the Vistula, calling the rain to dry land.” Piotr chciał tekst bliższy rzeźbie, krótszy, na telefonie najwyżej 4 linie. Napisany przez Claude na podstawie opisu pracy i lokalizacji ze strony.
