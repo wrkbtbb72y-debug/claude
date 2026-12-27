@@ -1064,7 +1064,7 @@ Adres `/sun-creature-robocza-4`, własny szablon `gPOasLPSY` „Navi-Footer (rob
 ```
 main x6eNt3Oet
 ├─ Intro section AQnHdzQc2 (#intro, Fit: 407 / 401 / 341 px z paddingu wrappera = strefa navi w szablonie; cel paralaksy zdjęcia 1)
-│  └─ wrapper qWMig0Oqw (padding góra / dół 240 / 80, 216 / 112, 192 / 88; gap 0): okruszki · stack „tytuły (PL + EN)” AyqgTYSqP (Fill, gap 8; maski bez paddingu): maska + tytuł PL · maska + tytuł EN (H1)
+│  └─ wrapper qWMig0Oqw (padding góra / dół 240 / 80, 216 / 72, 192 / 64; gap 0): okruszki · stack „tytuły (PL + EN)” AyqgTYSqP (Fill, gap 8; maski bez paddingu): maska + tytuł PL · maska + tytuł EN (H1)
 ├─ Photo 1 section keC9I_Bji → wrapper „kadr zdjęcia” (przycina) → zdjęcie E3NTm2lhV (paralaksa)
 ├─ Statement section z1TtDPScI (Desktop 100vh) → wrapper → zdanie sHMbGknbc (linia po linii)
 ├─ Photo 2 section RryXurhKK → wrapper „kadr zdjęcia” (przycina) → zdjęcie KtEwCtgEr (paralaksa)
