@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Brzozy: jeden kolor na wszystkie elementy - ✅ (Piotr; opublikowane, wersja `5e51d2f4c`)
+- Prośba Piotra: każda brzoza w jednym kolorze, jak lewa brzoza przy Ewie (`VxbW3NPY5`). Wzór: token „Grafiki liniowe” + krycie 55 % na całej warstwie drzewa, nacięcia kory to samo wypełnienie bez obrysu.
+- Pozostałe brzozy miały na nacięciach dodatkowy jaśniejszy obrys #AAA. Usunięty z 249 nacięć: About (Ewa i Kłos), Work na telefonie i oryginały na „grafiki”. Przez to nacięcia są o ok. 0,5 px mniejsze z każdej strony (Work na telefonie ok. 0,4), jak we wzorze. Pnie, gałązki i położenie bez zmian.
+- Nieużywane warianty komponentu `s6HLGVkdg` też mają brzozy w kryciu 55 %. Nowa brzoza: bez obrysu na nacięciach. Makiet w Figmie nie zmieniano.
+
 ### 2026-12-27 · Sun Creature robocza 4: szare tło #F0F0F0 od Details w dół - ✅ prośba Piotra (opublikowane, wersja `5454b8299`)
 - Details, Tabs, Gallery i Project navigation (z torem napisów `ZnD2LbTpL`) mają nowy kolor **Background Grey** `SZKik_9V3` (#F0F0F0) na Desktop, Tablet i Phone. Góra strony zostaje biała, stopka i szablon bez zmian. Koloru #F0F0F0 nie było w Assets.
 - Na szarym wyszła biała kreska 3-4 px nad stopką (tor napisów był niższy od pustego paska w szablonie, 123 z 127 px). Dolny padding toru: Desktop 24 → 28, Tablet 40 → 44. Pozycja napisów bez zmian.
