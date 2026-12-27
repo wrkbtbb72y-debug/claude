@@ -544,7 +544,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   2026-12-21: ✅ nazwy prac na `/work` (List i Grid) i na Home szeryfem (Serif S). Zostało: obejrzeć w podglądzie.
 - [ ] Ewa: zatwierdzić lub podmienić roboczy tekst Statement o Sun Creature (robocza 4, pod pierwszym zdjęciem): „A shepherd of clouds stands in the meadows by the Vistula, calling the rain to dry land.” (nowy z 2026-12-27; poprzedni w decisions.md).
 - [ ] Piotr: rozmiar Statement na telefonie, 22 (teraz) czy 24 px.
-- [ ] Piotr: szerokie zdjęcia na telefonie (robocza 4): 5:4 (teraz), 3:2 czy 1:1.
+- [x] Szerokie zdjęcia na telefonie (robocza 4): zostaje 5:4 (Piotr, 2026-12-27).
 - [ ] **Ewa: zleceniodawca do każdej pracy** (prośba Piotra, 2026-12-24), do zakładki Client. Przy Słonecznym Stworze potwierdzić: Centrum Myśli Jana Pawła II (źródła w decisions.md 2026-12-24).
 - [x] Zakładka Client, Słoneczny Stwór: logotyp Centrum Myśli Jana Pawła II ze znakiem Warszawy wstawiony (2026-12-25).
 - [ ] Przed publikacją: Ewa pyta Centrum Myśli Jana Pawła II, czy możemy pokazać ich logotyp na jej stronie.

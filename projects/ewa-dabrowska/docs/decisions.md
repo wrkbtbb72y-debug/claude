@@ -5,7 +5,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-27 · Sun Creature robocza 4: dwa szerokie zdjęcia na telefonie 5:4 - 🟡 próba, opublikowane (wersja `f27740094`), wybiera Piotr
+### 2026-12-27 · Sun Creature robocza 4: dwa szerokie zdjęcia na telefonie 5:4 - ✅ Piotr: „Okay”, zostaje (opublikowane, wersja `f27740094`)
 - Piotr: „Na urządzeniach mobilnych te pierwsze dwa zdjęcia szerokie są trochę za niskie.” Tylko Phone; Tablet 3:2 i Desktop 16:9 bez zmian.
 - Ramki `IxbJJnMId` / `VwVocFS5J` na Phone: **1,25** (poprzednio 1,5). Obrazy `E3NTm2lhV` / `KtEwCtgEr` na Phone: **1,18** (poprzednio 1,4). Ruch paralaksy ±6 px i ostrość 50 % bez zmian. Na 390 px wysokość 286 zamiast 239.
 - Sprawdzone na żywo na 320, 390 i 600 px: bez pustych krawędzi, Stwór cały na obu zdjęciach, po bokach widać ok. 79 % szerokości zdjęcia.
