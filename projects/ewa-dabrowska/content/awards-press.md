@@ -106,3 +106,21 @@ Znalezione przy okazji (2026-12-24), kandydaci do sekcji Publications, wybór Pi
 - La Forêt Monumentale, strona pracy „Herd”: https://www.laforetmonumentale.fr/en/les-oeuvres/herd
 - Centrum Myśli Jana Pawła II, „Zmiany zachodzą w ciszy i świetle” (Słoneczny Stwór, 2026): https://www.centrumjp2.pl/zmiany-zachodza-w-ciszy-i-swietle/
   - Według tej strony: Ewę zaprosiło Centrum Myśli Jana Pawła II, partner Dzielnica Wisła, współfinansowanie m.st. Warszawa; Łąki Golędzinowskie, okolice Pawilonu „Kamień”. Przydatne do zakładki Client, do potwierdzenia u Ewy.
+
+### Słoneczny Stwór (Solar Creature): materiały do zakładki Press (szukane 2026-12-27)
+
+Wszystkie wymieniają Ewę i pracę z nazwy. Wybór należy do Piotra, na stronie nic jeszcze nie zmienione.
+
+| Data | Tytuł | Źródło | Ile o pracy | Link |
+|---|---|---|---|---|
+| 2026-09-10 | Sztuka wkracza nad Wisłę. Sześć opowieści o relacji człowieka z naturą | Polskie Radio, Dwójka, „Kwadrans bez muzyki” (Olga Borzyszkowska) | Ewa wśród 6 artystów, praca w podpisie zdjęcia (link od Piotra) | https://www.polskieradio.pl/8/3669/artykul/3729550,sztuka-wkracza-nad-wisle-szesc-opowiesci-o-relacji-czlowieka-z-natura |
+| 2026-08-13 | Zmiany zachodzą w ciszy i świetle | Centrum Myśli Jana Pawła II (organizator) | opis pracy i biogram (link od Piotra) | https://www.centrumjp2.pl/zmiany-zachodza-w-ciszy-i-swietle/ |
+| 2026 (data filmu niesprawdzona) | Czy natura może być miejscem ukojenia? \| Ewa Dąbrowska | film YouTube osadzony na stronie Centrum | cały o Ewie według tytułu, filmu nie obejrzano | https://www.youtube.com/watch?v=Ecj1ilW5Sr0 |
+| 2026-08 | Katalog prac „Zmiany zachodzą w ciszy i świetle” (PDF) | Centrum Myśli Jana Pawła II | opis, materiały, wymiary | https://www.centrumjp2.pl/wp-content/uploads/2026/08/Zmiany-zachodza-w-ciszy-i-swietle_katalog.pdf |
+| 2026-09-08 | „Zmiany zachodzą w ciszy i świetle. Nowa sztuka nad Wisłą” - sześć wielkoformatowych instalacji odmieni dwa brzegi Wisły | Warszawska Organizacja Turystyczna (partner) | na liście prac + zdjęcie | https://wot.waw.pl/en/project/zmiany-zachodza-w-ciszy-i-swietle-nowa-sztuka-nad-wisla-szesc-wielkoformatowych-instalacji-odmieni-dwa-brzegi-wisly/ |
+| 2026-08-13 | Zmiany zachodzą w ciszy i świetle. Nowa sztuka nad Wisłą | waw4free (patron medialny; tekst Centrum) | na liście prac + zdjęcie | https://waw4free.pl/informacja-2749-zmiany-zachodza-w-ciszy-i-swietle-nowa-sztuka-nad-wisla |
+| 2026-10-19 | Dzielnica Wisła - wyjątkowe, kulturalno-towarzyskie serce Warszawy | WP Kultura (**materiał sponsorowany** przez Dzielnicę Wisła) | jedno zdanie | https://kultura.wp.pl/dzielnica-wisla-wyjatkowe-kulturalno-towarzyskie-serce-warszawy-7337076478704032a |
+
+- Rekomendacja Claude: Polskie Radio, Centrum, film z Ewą, katalog. Pozostałe słabsze (powtórzony tekst organizatora, reklama).
+- Nie znaleziono tekstów o pracy u patronów: Magazyn Szum, NN6T, RDC, TVP3 Warszawa, Życie Śródmieścia. To nie dowód, że ich nie ma.
+- **Dane z katalogu do Specifications (potwierdza Ewa):** ok. 250 cm, długość ok. 300 cm; stelaż ze spawanych prętów i profili metalowych, wiązki słomy i trzciny, maska. Na stronie jest dziś tylko „Reed” i brak wymiarów.
