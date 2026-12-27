@@ -73,6 +73,7 @@ Tekst na stronie (wygładzony):
 - **Aktualizacja 27.12, 21:20:** nowy opis pracy (trzy akapity) i gotowa zakładka Client z logotypami przeniesione z żywej strony do tych samych ramek (ID bez zmian).
 - **Aktualizacja 27.12, 21:30:** makiety zrównane z żywą stroną: Partners z trzema logotypami w jednym rzędzie (bez znaku „Instytucja kultury m.st. Warszawy”), podpis „2026 · Warsaw, Poland”, opis 20 / 18 / 18 px z odstępem akapitów 12 px. ID ramek bez zmian.
 - **Aktualizacja 27.12, 21:40:** podpis pod nazwą to „Warsaw, Poland”, niżej „2026” grubszym fontem (Medium), bez autorów; autorzy w Specifications jako „Artists”. Przeniesione z żywej strony do tych samych ramek.
+- **Aktualizacja 27.12, 21:45:** opis pracy 22 / 20 / 18 px z interlinią 150 %, nazwa pracy w Details 42 / 36 / 32 px, jak na żywej stronie.
 - **Zakładka „Client” nazywa się w makietach „Partners”** (Piotr, 27.12: „Tak, zmieni na Partners”), na wszystkich trzech szerokościach.
 - **Nazwa:** Piotr: „Sun Creature to się jednak nazywa Solar Creature”. W nowych makietach oraz w aktualnych makietach Home (`1058:32` / `181` / `327`) i Work (`1025:8` / `411` / `814` i kafelki Locations 02 `1025:301` / `701` / `1081`) podpis to „Solar Creature” (było „Słoneczny Stwór”). Inne prace mają tam nadal polskie podpisy. Starsze makiety, kopia „Work - Phone 391” i makiety 404 na stronie „grafiki” bez zmian.
 
