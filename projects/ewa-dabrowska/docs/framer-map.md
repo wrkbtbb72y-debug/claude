@@ -1069,7 +1069,7 @@ main x6eNt3Oet
 ├─ Statement section z1TtDPScI (Fit, Min Height 76 / 60 / 56 vh, padding 120 / 96 / 72) → wrapper AQBBTY9DQ (Max Width 652 / 572 / 320) → zdanie sHMbGknbc (bez limitu, linia po linii, twarde spacje)
 ├─ Photo 2 section RryXurhKK → wrapper „kadr zdjęcia” (przycina) → zdjęcie KtEwCtgEr (paralaksa)
 ├─ Details section r1aEWvhdK
-│  ├─ wrapper: kolumna opisu fHQUCRMeU → opis pracy adZLA93va (sticky 100) · zdjęcie pionowe (ramka) eWAghR3bO → obraz (paralaksa) ZV7cdXhVS
+│  ├─ wrapper: kolumna opisu fHQUCRMeU → opis pracy adZLA93va (sticky 100) · kolumna zdjęcia pqaCb6Neo → rozpórka w9gjNrRVU (tylko Desktop) · zaczep zdjęcia IQfQRJsHw (Desktop: sticky 526) → zdjęcie pionowe (ramka) eWAghR3bO → obraz (paralaksa) ZV7cdXhVS · postój sekcji u84tMxtj1 (300 px, tylko Desktop)
 │  └─ kotwica ae0SNuxhl (100vh, koniec paralaksy zdjęcia 2)
 ├─ Tabs section xUq0l0Ony → wrapper → 4 × zakładka + linia
 ├─ Gallery section Wm397mmk2 (ramki zdjęć → obrazy z paralaksą, decisions 27.12; 350vh; Phone auto, zdjęcia jedno pod drugim, bez sticky i przesuwu)

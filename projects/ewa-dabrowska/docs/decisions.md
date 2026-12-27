@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Robocza 4: Details Section stoi przez 300 px scrolla po dojechaniu do dołu zdjęcia - ✅ prośba Piotra („tak”); 🟡 NIEOPUBLIKOWANE, czeka na ocenę w Preview
+- Tylko komputer (od 1200 px), natywnie, bez kodu. Tablet i telefon wyglądają jak wcześniej.
+- Dlaczego nie „sticky na całej sekcji”: wysokość zdjęcia zależy od szerokości okna (768 px przy 1200, 1104 px od 1680), a Top przyjmuje tylko stałe px, więc postój wypadałby w różnych miejscach. Zamiast tego przykleja się dolna krawędź zdjęcia.
+- Budowa w wrapperze `Myy1UPk31`: „kolumna zdjęcia (tor dla sticky)” `pqaCb6Neo` → „rozpórka (wysokość zdjęcia)” `w9gjNrRVU` (proporcja 0,57, musi być taka sama jak ramki zdjęcia) · „zaczep zdjęcia (sticky)” `IQfQRJsHw` (1 px, Top 526, wyrównany do dołu, więc ramka `eWAghR3bO` wystaje z niego w górę) · „postój sekcji (długość scrolla)” `u84tMxtj1` (300 px). Na Tablet i Phone rozpórka i postój ukryte, zaczep zwykły (relative, auto).
+- **Zmiana długości postoju:** tylko wysokość `u84tMxtj1`. **Top 526** = 100 (Top opisu) + 426 (wysokość opisu). Przy innej długości opisu (kolejne prace, CMS) trzeba go przeliczyć.
+- Opis ma 492 px przy 1200, 426 przy 1280-1440 i 393 od 1470. Dlatego równo z dołem tekstu jest przy 1280-1440; od 1470 px zdjęcie staje 33 px niżej niż koniec tekstu, a przy 1200 ok. 66 px wyżej (tam tekst rusza pod koniec postoju). Po postoju wszystko się wyrównuje.
+- Sprawdzone lokalnie na kodzie wygenerowanym przez Framera z kopii samej sekcji (kopia usunięta), okna od 1200 × 900 do 2560 × 1300 oraz niskie 1366 × 650 i 1280 × 560: postój, sticky opisu, trzy teksty po kolei, paralaksa bez pustych krawędzi. Cele animacji podpięte w teście ręcznie. Cała strona w Preview niesprawdzona. Zdjęcie w ramce przesuwa się podczas postoju jeszcze o maks. ok. 8 px (paralaksa).
+
 ### 2026-12-27 · Statement section: 5 pomysłów na grafikę Słonecznego Stwora przy cytacie, Desktop w Figmie - 🟡 czeka na wybór Piotra
 
 - Prośba Piotra. Sekcja `1108:2`, na prawo od aktualnych makiet (propozycje Press i Specifications przesunięte dalej w prawo), pełne strony: 1. znak nad cytatem `1108:4`; 2. stoi na zdjęciu `1108:265` (polecany); 3. wschód zza zdjęcia `1108:526`; 4. cytat w grzywie `1108:777`; 5. pasterz chmur `1108:1023` (chmury i deszcz dorysował Claude).
