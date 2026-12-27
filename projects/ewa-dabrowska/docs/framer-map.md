@@ -869,7 +869,7 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
 └─ 404-work-list `hQWV05psn` (lista CMS Works, limit 1, filtr Key = Current work; Empty State `wE4yuHrJU`)
    └─ 404-work `MA26rQnMR` (jedyny element, cały ekran, stack pionowy)
       ├─ 404 headlines `wajfB1Psj` - ramka ze **zwykłym tekstem (bez CMS)**: warstwy „headline - <tytuł pracy>”, każda
-      │    (od 2026-12-02: 8) widoczna tylko, gdy Current work = slug tej pracy (np. `QMMozJn19` - Sun Creature). Tekst wpisujesz ręcznie na canvasie;
+      │    (od 2026-12-02: 8) widoczna tylko, gdy Current work = slug tej pracy (np. `QMMozJn19` - Solar Creature). Tekst wpisujesz ręcznie na canvasie;
       │    preset 404 Headline, kursywa = fragment z fontem Instrument Serif Italic. ABSOLUTE: left 56 (T 24), środek wysokości,
       │    szer. 640 (T 400); P: w przepływie, na górze, 100%. Nowa praca w pokazie 404 = zduplikuj warstwę i zmień slug w Visible.
       ├─ 404-info `enIdhGHuA` (1fr, dół; padding dolny D 19 / T 48 / P 24; Appear 1,1 s przenikanie)
@@ -1057,7 +1057,7 @@ Efekty na Desktop: 14 × appearEffect, 14 × styleTransformEffect.
 - Plan Framera **bez branchy** — zmiany od razu w głównej wersji (zob. decisions.md).
 - Publikacja: status „ready”, cel: production, brak URL produkcyjnego, staging wyłączony.
 
-## ED Official: Sun Creature robocza 4 (`l1K1vu7_z`, 2026-12-24)
+## ED Official: Solar Creature robocza 4 (`l1K1vu7_z`, 2026-12-24)
 
 Adres `/sun-creature-robocza-4`, własny szablon `gPOasLPSY` „Navi-Footer (robocza 4 - niższa stopka)”: na górze stopki pusty pasek `cuSkggBP_` 127 / 144 px na napisy Previous / Next ze strony.
 

@@ -359,7 +359,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
       bo teraz ma tę samą biel co nagłówek - mniej „in your face”, ale ruchem nadal zachęca do scrollowania.
 - [x] **„Back to top” - płynne przewinięcie** (1:50-2:20) ✅ 2026-12-09: link `/#page-top` z płynnym przewijaniem; sprawdzić w Preview / po publikacji, czy działa razem z Lenisem zamiast natychmiastowego skoku: szybkie, ale widoczne
       przewinięcie całej strony, żeby było jasne, że wróciło się na górę. Bez kodowych overridów (ustawienie linku / Lenis).
-- [ ] (opcjonalnie, z części o 404, 0:20) Sun Creature na 404 mógłby reagować na kursor (np. patrzeć za myszą).
+- [ ] (opcjonalnie, z części o 404, 0:20) Solar Creature na 404 mógłby reagować na kursor (np. patrzeć za myszą).
 
 - [ ] **Widok List na `/prace` (2026-12-06):** uzupełnić w CMS pole **Can visit** we wszystkich pracach i wtedy włączyć
       status w wierszu (`AtjQe7jTl`, teraz ukryty). Strzałka ↗ w wierszu (`UST2pXncf`) jest na razie ozdobą - podpiąć link,
@@ -415,7 +415,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
       podstrony prac, i zdjąć aria-disabled. **[2026-12-09: See the work podpięte]** Słoneczny Stwór: przycisk „Open in Maps” `D8gjC9XXP` ukryty - czeka na potwierdzony link mapy.
 
 - [ ] **Strona 404 - do akceptacji artystki (2026-12-01).** Podpisy są w CMS Works (pola „Title (EN)”,
-      „Short text”). Proponowane tytuły EN: Sun Creature (Słoneczny Stwór), Rain Dance (Taniec deszczu),
+      „Short text”). Proponowane tytuły EN: Solar Creature (Słoneczny Stwór), Rain Dance (Taniec deszczu),
       Reclining Goddess (Leżąca bogini), The All-Nourisher (Wszechkarmicielka), Little Flames (Płomyki), Leaves (Liście),
       Crawlers (Pełzacze), Reconstruction of a Tree (Rekonstrukcja drzewa), The Nursing Mother (Homo empathicus / Karmiąca),
       Whirling (Wirowanie), Trace (Ślad), To Myself (Do siebie), Ear of Grain (Kłos), Mr and Mrs Sponge (Państwo Gąbczakowie),
@@ -551,7 +551,8 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] Wysłać Zarządowi Zieleni stronę z ich logotypem do akceptacji (grafika@zzw.waw.pl, wymóg z księgi znaku); przy okazji zapytać o znak Dzielnica Wisła.
 - [ ] Przed publikacją: Ewa pyta Centrum Myśli Jana Pawła II, czy możemy pokazać ich logotyp na jej stronie.
 - [ ] Dopracować wizualnie pozostałe zakładki na stronie pracy: Specifications, Press, Location (Piotr, 2026-12-24).
-- [ ] Sun Creature robocza 4 (czysta struktura): Piotr porównuje w Preview z robocza 3 (paralaksa 2 zdjęć, galeria, sticky opisu, końcówka ze stopką) i wybiera, na której pracujemy dalej.
+- [ ] Solar Creature, telefon: odstęp akapitów w „Serif XS robocze” to 0, trzy akapity opisu się zlewają. Propozycja dla Piotra: 24 px.
+- [ ] Solar Creature robocza 4 (czysta struktura): Piotr porównuje w Preview z robocza 3 (paralaksa 2 zdjęć, galeria, sticky opisu, końcówka ze stopką) i wybiera, na której pracujemy dalej.
 - [x] Paralaksa w galerii i w pionowym zdjęciu na robocza 4: wdrożone i opublikowane 27.12 (decisions.md).
 - [ ] Robocza 4, koniec strony: Piotr sprawdza w Preview, czy Previous / Next jest raz, zatrzymuje się u góry i czy wysokość stopki pasuje.
 - [ ] Robocza 4 jako szablon, długie tytuły: strefa menu w szablonie ma stałą wysokość dla tytułu w 1 linii, więc przy 2+ liniach menu znika za wcześnie. Łamanie tytułu EN po każdym słowie: naprawione 27.12 (szerokość Fill, decisions.md).

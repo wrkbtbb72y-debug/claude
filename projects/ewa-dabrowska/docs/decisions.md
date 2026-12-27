@@ -5,6 +5,31 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Praca nazywa się po angielsku „Solar Creature” (dawniej „Sun Creature”) i ma nowy opis - ✅ prośba Piotra (opublikowane, wersja `45a53aa49`)
+
+- **Nazwa:** w całym ED Official „Sun Creature” → „Solar Creature”: robocza 4 (H1, breadcrumb, nazwa w Details, alt zdjęcia), Work (Grid, List, dymki na mapie w „map frame”), `/work-proba-stopka`, CMS (Title (EN) i alty rysunków). Polska nazwa „Słoneczny Stwór” bez zmian. Starsze wpisy w tym pliku mówią jeszcze „Sun Creature” - to ta sama praca.
+- **Bez zmian celowo:** adres `/sun-creature-robocza-4` (Piotr go używa; docelowy adres będzie z CMS, slug `sloneczny-stwor`). ED robocze nietknięte.
+- **Opis w Details** (`rbuJh9V3y`, warstwa nazywa się teraz „opis pracy”): trzy akapity w miejsce tekstu roboczego. Styl „Serif XS robocze” bez zmian. Zawijanie „balance” → „pretty” (balance działa tylko na krótkich tekstach), twarde spacje po krótkich słowach. Telefon miał własną kopię tekstu - zdjęta, teraz bierze tekst z desktopu (zostało tylko Max Width 340).
+- **Do decyzji Piotra:** na telefonie odstęp akapitów w stylu to 0, więc trzy akapity zlewają się w jeden blok.
+
+- **Sprawdzone na żywo:** starej nazwy nie ma nigdzie (Home, Work, About, robocza 4; 4 szerokości), tytuł w 1 linii od 320 px, trzy teksty pojawiają się po kolei i zostają. Sticky: na komputerze opis (ok. 517 px + 100 od góry) mieści się od wysokości okna ok. 620 px; niżej dół widać dopiero pod koniec sekcji. Na tablecie 810 opis (538 px) jest wyższy niż zdjęcie (442 px), więc tam praktycznie się nie przykleja.
+
+Tekst Piotra (oryginał):
+
+> One of six installations created for “Changes Happen in Silence and Light. New Art by the Vistula”. Located at Łąki Golędzinowskie near Pawilon Edukacyjny Kamień.
+>
+> Conceived as a site-specific work, the installation exists in direct relation to the riverside landscape. Within the project, the Vistula is treated not simply as a background but as an active component, while weather and natural processes become part of how the works are experienced.
+>
+> The project is organised by Centrum Myśli Jana Pawła II and Dzielnica Wisła.
+
+Tekst na stronie (wygładzony):
+
+> One of six installations created for “Changes Happen in Silence and Light. New Art by the Vistula”, set in the riverside meadows of Łąki Golędzinowskie, near Pawilon Edukacyjny Kamień.
+>
+> The work was conceived for this site and exists in direct relation to the river landscape. Here the Vistula is not a backdrop but an active part of the project, and weather and natural processes shape how the installation is experienced.
+>
+> The project is organised by Centrum Myśli Jana Pawła II and Dzielnica Wisła.
+
 ### 2026-12-27 · Robocza 4, zakładka Client: trzy logotypy - ✅ prośba Piotra; 🟡 role instytucji do potwierdzenia przez Ewę
 - **Piotr:** trzej partnerzy: Centrum Myśli Jana Pawła II, Dzielnica Wisła, Zarząd Zieleni m.st. Warszawy. To jego słowa, Ewa jeszcze nie potwierdziła. Waha się, czy nazwać zakładkę „Partners” zamiast „Client”; na razie bez zmian.
 - **Pliki** w `content/logo/klienci/`, wszystkie #000, bez tła:
