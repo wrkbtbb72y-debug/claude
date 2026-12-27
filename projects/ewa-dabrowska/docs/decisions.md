@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Sun Creature, galeria pozioma: paralaksa zdjęć w ramkach (próba) - 🟡 czeka na ocenę Piotra
+- Prośba Piotra: paralaksa w zdjęciach na poziomym scrollu; „ok” na delikatny ruch, zdjęcia większe o ok. 10%, komputer i tablet, telefon bez zmian.
+- Próba na kopii robocza 4: `/proba-paralaksa-galeria` (`Ey_INPK1f`), **Draft**, więc nie wchodzi do publikacji. Robocza 4 bez zmian. Natywnie, bez kodu.
+- Budowa: „ramka zdjęcia N” (Clip, bez wypełnienia) → „obraz N (paralaksa)” (absolute, wystaje 48 / 32 px Desktop, 30 / 20 px Tablet, 0 Phone; zdjęcie i alt są tutaj). Efekt Scroll Transform z tymi samymi kotwicami co rząd zdjęć.
+- Przesuw X od → do: Desktop 0→195, -50→145, -144→51, -195→0 (7% drogi rzędu); Tablet 0→171, -49→122, -121→50, -171→0 (10%). Phone bez efektu. Duże wartości nie odsłaniają krawędzi, bo przypadają, gdy zdjęcie jest poza ekranem (policzone dla 810-1199 i 1200-2560 px).
+- Sprawdzone w Preview Framera na 1200 i 810. Nagrania (symulacja na opublikowanej stronie z tymi samymi liczbami): `/mnt/project-files/ewa-dabrowska/galeria-paralaksa/`.
+- Po akceptacji: przenieść to samo na robocza 4 (`Wm397mmk2`, zdjęcia `HJYEKdb6A`, `jnWPeJtYI`, `o9Vq5kwr5`, `QuK5Fu2Lc`), opublikować, usunąć stronę próbną. Zmiana przesuwu rzędu D = przeliczyć też przesuwy obrazów.
+
 ### 2026-12-26 · Work, obrazek Stwora tylko na telefon: brzozy, krzew i trawa z About - ✅ (wybrany wariant 2, opublikowane, wersja `d96824d97`)
 - Piotr (głos): na telefonie obrazek „trochę pusty”; chce zobaczyć wariant z brzozami z rysunku Ewy na About po lewej i prawej stronie Stwora, jedną trochę za nim.
 - **1** trzy brzozy; **2 (polecany)** brzozy, krzew i trawa; **3** sam Stwór z kreskami trzciny; **4** wszystko razem. Drzewa to te same rysunki co na About: szare (krycie 55 %), w tej samej wielkości i grubości. Pień za Stworem zasłania biały podkład pod jego sylwetką i przycięcie nad grzbietem.
