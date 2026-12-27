@@ -13,10 +13,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Materiał w katalogu: konstrukcja spawana z prętów i profili metalowych, wiązki słomy i trzciny, maska. Na stronie jest tylko „Reed” - do decyzji Piotra.
 - Zakładka Location (Piotr, 27.12, na rozmowie): na razie tylko dla 4 prac, które mają lokalizację w terenie.
 
-### 2026-12-27 · Figma: aktualne makiety strony projektu osobno na górze i 4 propozycje Specifications - 🟡 układ czeka na wybór Piotra
+### 2026-12-27 · Figma: aktualne makiety strony projektu osobno na górze i 4 propozycje Specifications - ✅ Piotr wybrał układ 2 (cztery kolumny z pionowymi kreskami)
 - **Aktualne makiety** (prośba Piotra): sekcja „AKTUALNE - strona projektu” `1096:632` na samej górze strony `961:3`, od lewej Desktop `1068:904`, Tablet `1068:1216`, Mobile `1068:1528` (te same ID co wcześniej). Mają układ Partners 10B i w Specifications „Status: Permanent installation” w miejscu Dimensions. Wszystko niżej, pod napisem „STARSZE MAKIETY I PROPOZYCJE (nieaktualne)”, to archiwum; nic nie usunięto.
 - **Propozycje Specifications, Desktop** (sekcja `1096:638`, na prawo od aktualnych), każda z otwartą zakładką Partners u góry i Specifications pod nią (kolejność jak w aktualnych makietach, poprawka Piotra: „partners jest nad specifications”): 1. ramki jak w Partners `1096:703`; 2. cztery kolumny z pionowymi kreskami `1096:764`; 3. trzy kolumny równo pod ramkami Partners `1096:823` (polecana; materiał i rok razem: „Reed, 2026”); 4. cztery kolumny do lewej `1096:885`. Piątą (wiersze na całą szerokość) Piotr kazał usunąć. **Pełne makiety Desktop** obok, od lewej: 1 `1096:1222`, 2 `1098:2`, 3 `1096:953`, 4 `1098:273`.
-- **Kolejność zakładek bez zmian: Partners, Specifications, Press, Location.** Tablet i telefon dopiero po wyborze.
+- **Kolejność zakładek bez zmian: Partners, Specifications, Press, Location.**
+- **Wybrany układ 2 jest w trzech aktualnych makietach** (treść: Desktop `1101:26`, Tablet `1101:38`, Mobile `1101:53`): komputer i tablet cztery kolumny, telefon 2 × 2 (Artists, Material / Year, Status) z pionową kreską w każdym rzędzie. Wartość szeryfem 26 / 22 / 22 px, etykieta 14 / 14 / 13 px. Framer wdraża wątek „Zbuduj czystą wersję Sun Creature (robocza 4)”. Stary wygląd makiet: historia wersji Figmy, „Przed wstawieniem układu 2 Specifications”.
 
 ### 2026-12-27 · Partners z ramkami (10B) we Framerze, robocza 4 - ✅ zgoda Piotra („tak”); 🟡 NIEOPUBLIKOWANE, publikacja zablokowana limitem transferu
 
