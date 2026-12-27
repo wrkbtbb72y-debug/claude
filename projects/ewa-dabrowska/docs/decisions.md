@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Sun Creature robocza 4: oba tytuły intro w jednym stacku - ✅ prośba Piotra (opublikowane, wersja `c3f082b01`)
+- Piotr chciał, żeby „maska: tytuł PL” i „maska: tytuł EN” były w jednym stacku. Nowy stack „tytuły (PL + EN)” `AyqgTYSqP` we wrapperze `qWMig0Oqw`: szerokość Fill, wysokość Fit, wyśrodkowany, **gap 8 px (odstęp PL - EN zmieniać tutaj)**. Okruszki zostały poza nim. Gap wrappera 0 (poprzednio 8, już nic nie rozdziela).
+- Na żywo 390 / 810 / 1200 / 1920: obraz identyczny co do piksela z wersją sprzed zmiany, animacja wysuwania i odjazd menu działają jak wcześniej.
+- Blokada (Lock) warstwy „Strefa navi” w szablonie, żeby dało się klikać warstwy intro na canvasie: narzędzia Claude nie mają tej opcji, Piotr ma włączyć sam (⌘L). 🟡 Nie wiadomo jeszcze, czy pomaga.
+
 ### 2026-12-27 · Serif L na telefonie: 32 → 36 px - ✅ zgoda Piotra („Tak”, opublikowane, wersja `60c50205e`)
 - Powód: Piotr zastanawia się, czy tytuł EN na robocza 4 nie jest „trochę za mały na urządzenia mobilne”. Styl Serif L (`SMF_u1Uak`) ma na telefonie 32 px.
 - Na telefonie na żywo widać go w 4 miejscach: nagłówek Work, nagłówek About, tytuł EN na robocza 4, tytuł na obecnych stronach prac `/work/:slug`. Poza tym: opublikowana próba `/work-proba-stopka`, nieużywany szablon „robocza 3” (Previous / Next, na telefonie ukryte) i tablica „Buttony”.
