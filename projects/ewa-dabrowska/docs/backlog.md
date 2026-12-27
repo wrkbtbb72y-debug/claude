@@ -157,8 +157,12 @@ Sekcja `sB2PiVwIF` miała 27 warstw, da się zejść do ok. 22 bez zmiany dział
 
 **Zostawić:** „map position” i „map size” (kadr i środek mapy na telefonie), „title layer (phone)” z gradientem, ramki tile 1-4 i spacer 100vh (cele zmiany map i zniknięcia pinezki), ramki „dymek (bez obrotu)” (pinezka się obraca), 12 wariantów mapy.
 
-## ED Official, Work: stopka najeżdża na nieruchomą sekcję Locations (2026-12-27) - pytanie Piotra, nic nie zmienione
-- [ ] **Czeka na decyzję Piotra, czy robić próbę.** Da się natywnie. Symulacja w przeglądarce na /work (1280, 820, 393, 375 × 600) działa: mapa stoi, stopka wjeżdża od dołu, długość strony, nawigacja nad stopką i link Contact bez zmian.
+## ED Official, Work: stopka najeżdża na nieruchomą sekcję Locations (2026-12-27) - próba na kopii
+- [ ] **Próba gotowa i opublikowana (2026-12-27), czeka na ocenę Piotra:** https://heavy-professionals-102233.framer.app/work-proba-stopka
+  - Strona `F20MaSfns` „Work (PRÓBA - stopka nakrywa mapę)”, szablon `N8_0UP9CT` „Navi-Footer (PRÓBA - stopka nakrywa mapę)”, stopka `zmrXrcore`, spacer `AV9P22qo1`. Obecny /work i wspólny szablon nieruszone.
+  - **Odrzucona:** usunąć stronę i szablon próbny. **Przyjęta:** przenieść zmiany na /work (spacer 200vh + szablon), usunąć stronę próbną. **Przed zaliczeniem kursu strony próbnej nie może być na żywo** (jest w mapie strony).
+  - Sprawdzone przy 1920, 1280, 820 i 393: mapa stoi, stopka ją nakrywa, link Contact, linki w stopce (komputer).
+- Ocena przed próbą: da się natywnie. Symulacja w przeglądarce na /work (1280, 820, 393, 375 × 600) działa: mapa stoi, stopka wjeżdża od dołu, długość strony, nawigacja nad stopką i link Contact bez zmian.
   - Szablon: „Footer” `Ov5Codofq` ze sticky bottom na **absolute, dół 0, z-index 9** (main ma 8). Tylko w kopii szablonu Navi-Footer, bo oryginał mają Home, About i strony prac.
   - Strona: spacer `Z9WQGTWHJ` ze 100vh na **200vh** (najpierw odjeżdża ostatni kafelek, potem wjeżdża stopka). Nowych warstw 0.
   - Koszt na stałe: dwa szablony = zmiany w stopce i nawigacji robić dwa razy, chyba że stopka zostanie komponentem (i tak zalecane, M3 rozdz. 6).
