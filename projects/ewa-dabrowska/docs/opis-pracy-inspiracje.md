@@ -12,6 +12,11 @@ Zrzuty: pliki projektu `ewa-dabrowska/opis-pracy-formatowanie/` (`wzory-4-przykl
 | Thomas Dambo https://www.thomasdambo.com/works/mama-zeldas-hair | Tytuł 49 px, miejsce i rok 18 px w osobnych liniach; tekst dopiero pod zdjęciem |
 | Olafur Eliasson https://olafureliasson.net/artwork/riverbed-2014/ | Sam opis: bezszeryfowy 13 px, interlinia 200 %, kolumna 555 px |
 | Formafantasma https://formafantasma.com/work/superwire | Małe dane nad tekstem, pierwsze zdanie wyraźnie większe |
+| Heatherwick Studio https://heatherwick.com/project/pier55/ | Szeryfowy tytuł 37 px, nad nim rok, pod nim miejsce, oba bezszeryfowe 14 px; opisu na pierwszym ekranie brak. Ten sam kontrast czcionek co w wersji B |
+| Marshmallow Laser Feast https://marshmallowlaserfeast.com/project/works-of-nature/ | Tytuł 90 px, wstęp 30 px, pod nim dane w 4 kolumnach (14 px), dalej drobny opis 17 px. Najbliżej wersji C |
+
+Dwa ostatnie sprawdzone po wysłaniu wzorów Piotrowi (nie ma ich na obrazku); wspomnieć przy jego następnej wiadomości.
+Nie obejrzane: Studio Roosegaarde i Echelman (adresy z www są zablokowane w sieci środowiska), Storm King (zabezpieczenie przed botami).
 
 ## Wersje na treści Solar Creature (🟡 czeka na wybór Piotra)
 
