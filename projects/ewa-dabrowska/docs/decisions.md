@@ -4788,3 +4788,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Prośba Piotra: nad pinezkami i na kafelkach angielskie nazwy: Słoneczny Stwór → **Sun Creature**, Pełzacze → **Crawlers**, Kłos → **Ear of Grain** (Herd bez zmian). Zmienione: teksty dymków we wszystkich wariantach map frame `R9mXNEqJ8` + aria-label, tytuł (kontrolka `zY9AxGHVS`) kafelków na /work `Ytv86yZmw`, `dU6cgQFwd`, `WBzJCjg2z` i ich replik Tablet/Phone (miały własne nadpisania). Kopie kafelków na stronach testowych nieruszane.
 - CMS Works: pole **Title** jest po polsku dla wszystkich prac (Herd = „Stado”), angielskie nazwy już są w **Title (EN)**. Lista/siatka/hover na /work pokazują Title, strona pracy pokazuje Title (EN). Slugi (sloneczny-stwor, pelzacze, klos) i Key nie zależą od zmiany. Decyzja Piotra co do CMS - w toku.
 - Niepublikowane od razu: równolegle wątek porządkujący warstwy sekcji Locations zmienia /work; publikacja razem z jego zmianami.
+
+## 2026-12-27 - ED Official, Work, Locations: porządki w warstwach (zgoda Piotra „ok”)
+- **Błędy:** dymki przy wszystkich pinezkach są klikalne (wcześniej tylko Herd na początku). „See the work” na 4 kafelkach (zmienna `zQJ_q4MXD`) prowadzi do stron prac: herd, sloneczny-stwor, pelzacze, klos. Nagłówek jest H2 i nie jest ukryty przed czytnikami.
+- **Usunięte:** 8 luźnych elementów na canvasie Work, w Locations tile dwie martwe warstwy, wariant No border i zmienne Graphic, Font Size, Gap, Fill, w map frame zmienna Overflow.
+- **Układ:** sekcja ma 5 warstw mniej, aktualna budowa w framer-map.md. Kafelki szersze o 9 px (komputer) i 10 px (tablet), telefon bez zmian.
+- **Wpadka:** usunięcie zmiennej Fill zabrało białe tło kafelków na telefonie; przez kilka minut było to na żywej stronie. Przywrócone (biel 85 %). Wniosek: przed usunięciem zmiennej sprawdzić ją w każdym wariancie, a po zmianie porównywać też obraz, nie tylko położenie.
+- Sprawdzone na opublikowanej stronie przy 1920, 1280, 820 i 393: zmiana map, chowanie kafelków, dymki, linki. Na telefonie zrzuty jak sprzed zmian. Na telefonie dymek nie działa tylko wtedy, gdy zasłania go sam kafelek.
+- Opublikowane razem z angielskimi nazwami prac (wpis wyżej). Strony robocze `/test-hover-1…8` i `/hover-ostateczny` zniknęły z projektu w trakcie prac, nie usuwał ich ten wątek.
