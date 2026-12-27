@@ -14,7 +14,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **„Szerokość ekranu” `NLae6c7HO`** (Komputer / Tablet / Telefon) ustawia naraz odstępy ramek i kolumn oraz układ 2 × 2. Na każdym breakpoincie musi być ustawiona właściwa.
 - Bez zmian: pojawianie się zakładek po kolei (Appear), brak kreski nad Partners, przejście 0,5 s, Flow na wrapperze, sekcji i main.
 - **Sprawdzone:** wygląd na zrzutach z Framera (3 szerokości) oraz klikanie w prawdziwym kodzie komponentu uruchomionym lokalnie (bez żywej strony): zawsze najwyżej jedna otwarta, zwijanie i rozwijanie idą równocześnie. Sposób na test bez transferu: `api.components.url(id)` → pobrać moduł, zbudować z paczką `unframer`. Na całej stronie sprawdzić po publikacji.
-- **🟡 Do decyzji Piotra:** gdy zwija się wyższa zakładka powyżej, kliknięty nagłówek ucieka do góry: na telefonie Partners → Specifications o ok. 670 px, zwykle poza ekran (komputer 330, tablet 450). Pomysł: przewinięcie do otwartego nagłówka; niesprawdzone, czy da się natywnie.
+- **Kliknięty nagłówek zostaje na ekranie (telefon)** - 🟡 próba, decyzja koordynatora, do oceny Piotra. Bez tego po zwinięciu wyższej zakładki nagłówek uciekał o ok. 670 px do góry (komputer 330, tablet 450; tam zostawione bez zmian). Teraz, tylko gdy zwija się zakładka powyżej klikniętej, strona płynnie przewija się do początku listy zakładek.
+  - Natywnie: zwykły link Framera do sekcji. Wrapper `BF7KwJrQK` ma ID `zakladki` i na telefonie Scroll Margin 60 px (wysokość górnego paska). Link płynie: instancja `sejZ8ScYX` „Telefon: link do początku zakładek” `ng0wVfreN` (ustawiony tylko na Phone) → „Link nagłówka” `WY35qJzI2` w `JXG_7P92N`, podpięty tylko w wariantach, w których otwarta jest zakładka powyżej.
+  - Celem jest początek listy, a nie kliknięty nagłówek, bo ten jest w trakcie animacji i przewijanie trafiałoby w stare miejsce.
+  - Skutki uboczne: adres dostaje końcówkę `#zakladki`; nagłówek w trakcie ruchu najpierw lekko opada, potem wraca do góry.
+  - Cofnięcie: wyczyścić to jedno pole na Phone. **Na nowej stronie (szablon, CMS) ustawić link na jej własną sekcję `zakladki`.**
+  - Sprawdzone lokalnie w kodzie komponentu z routerem Framera (390 x 844, Chromium): otwarty nagłówek był widoczny w każdej próbie. Nie sprawdzone w Safari na iPhonie ani na całej stronie.
 
 ### 2026-12-27 · Partners bez górnej kreski, robocza 4 - 🟡 próba na prośbę Piotra („może bez górnej kreski w sekcji partners”), czeka na ocenę; NIEOPUBLIKOWANE
 
