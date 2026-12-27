@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Robocza 4 to przyszły szablon stron wszystkich prac - ✅ (Piotr, rozmowa głosowa)
+- Piotr dopracowuje `/sun-creature-robocza-4` do końca, w tym listę podpunktów. Dopiero gotową trzeba przepiąć jako wzór dla podstron CMS (`/work/:slug`).
+- Priorytet na 27.12 (Piotr): 1. strona pracy (robocza 4), 2. Work, 3. About.
+- Podpunkty do dopracowania są też na `/about`. Przyjęte (bez potwierdzenia): na About to Media / Themes / Materials, na roboczej 4 Client / Specifications / Press / Location.
+
 ### 2026-12-27 · Brzozy: jeden kolor na wszystkie elementy - ✅ (Piotr; opublikowane, wersja `5e51d2f4c`)
 - Prośba Piotra: każda brzoza w jednym kolorze, jak lewa brzoza przy Ewie (`VxbW3NPY5`). Wzór: token „Grafiki liniowe” + krycie 55 % na całej warstwie drzewa, nacięcia kory to samo wypełnienie bez obrysu.
 - Pozostałe brzozy miały na nacięciach dodatkowy jaśniejszy obrys #AAA. Usunięty z 249 nacięć: About (Ewa i Kłos), Work na telefonie i oryginały na „grafiki”. Przez to nacięcia są o ok. 0,5 px mniejsze z każdej strony (Work na telefonie ok. 0,4), jak we wzorze. Pnie, gałązki i położenie bez zmian.

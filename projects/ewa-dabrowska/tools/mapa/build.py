@@ -4,7 +4,7 @@ Poziom w naczyniu = gotowe / (gotowe + do 31 grudnia), liczone punktami."""
 import re, sys, html
 from pathlib import Path
 IK = Path(__file__).resolve().parents[2] / 'content' / 'ikony'
-STAN = '24 grudnia 2026'
+STAN = '27 grudnia 2026'
 F = 'https://framer.com/projects/ED-Official--1pgu05VffCG4txkvvbcD?node='
 P, C, E = 'p', 'c', 'e'
 WHO = {P: 'Ty', C: 'Claude', E: 'Ewa'}
@@ -19,23 +19,24 @@ AREAS = [
    ('Tablet: „& Sculpture” wchodzi na rzeźbę', C)],
   ['Oznaczenia sekcji: przywrócić czy usunąć', 'Logotypy instytucji']),
  ('Work', 'herd',
-  ['Widok Grid i widok List', 'Zdjęcie i rysunek po najechaniu na wiersz listy', 'Sekcja Locations z mapami i pineskami',
+  ['Widok Grid i widok List', 'Zdjęcie i rysunek po najechaniu na wiersz listy', 'Sekcja Locations z mapami i pineskami, także na telefonie',
    'Rysunki i linia ziemi w intro', 'Jednolite nazwy i numery prac'],
-  [('Ocenić hover, w którym zdjęcie nie chowa się pod paskiem', P), ('Locations na telefonie: grafika nachodzi na tekst', C),
+  [('Ocenić próbę, w której stopka nakrywa mapę', P),
    ('Rok pracy Kłos', E)],
   ['Hover kafelków w widoku Grid', 'Dymek obok kursora', 'Animacje poklatkowe zamiast zdjęć']),
  ('Strona pracy', 'sloneczny-stwor',
   ['Wspólna strona działa dla 22 prac', 'Zdjęcia mają opisy alt', 'Nowy układ na wzorze „robocza 4”: komputer, tablet, telefon',
    'Zdanie na środku, które pojawia się linia po linii', 'Galeria: przewijana w bok, na telefonie zdjęcia jedno pod drugim', 'Rozwijane zakładki z danymi pracy i animacją plusa',
    'Previous i Next nad niższą stopką'],
-  [('Obejrzeć robocza 4 w Preview i zatwierdzić układ', P),
-   ('Przenieść zatwierdzony układ na wszystkie prace', C), ('Sekcja o miejscu w 4 pracach: Herd, Słoneczny Stwór, Pełzacze, Kłos', C),
+  [('Dopracować listę podpunktów: Client, Specifications, Press, Location', P),
+   ('Dopracować robocza 4 do końca, bo będzie wzorem dla wszystkich prac', P),
+   ('Przepiąć gotową robocza 4 jako wzór podstron wszystkich prac w CMS', C), ('Sekcja o miejscu w 4 pracach: Herd, Słoneczny Stwór, Pełzacze, Kłos', C),
    ('Krótkie teksty: brakuje w 4 pracach, w Słonecznym Stworze do poprawy', C), ('Ukryć puste miejsca w 10 pracach bez galerii', C),
    ('Zaakceptować opisy prac', E), ('Klient, wymiary i artykuły do zakładek', E)],
   ['Szerokie zdjęcia: osobny kadr albo zdjęcie na telefon', 'Autorzy zdjęć', 'Filmy i animacja poklatkowa', 'Znaczek kategorii', 'Zdjęcie po najechaniu na Previous i Next', 'Płynne przejście do kolejnej pracy']),
  ('About', 'karmiaca',
   ['Intro z rysunkami', 'Tekst, którego słowa ciemnieją po kolei', 'Tekst wyrównany do dołu zdjęcia Ewy'],
-  [('Zamknąć próby: trawa, ikonki, drzewa, odręczne logo', P), ('Ciekawsze wiersze Media, Themes, Materials i zakończenie strony', C),
+  [('Dopracować listę podpunktów: Media, Themes, Materials', P), ('Zamknąć próby: trawa, ikonki, drzewa, odręczne logo', P), ('Zakończenie strony: puste miejsce pod Materials', C),
    ('Przegląd według zasad kursu', C), ('Telefon: wyrównanie dużego tekstu', C), ('Ostateczny tekst bio i autor zdjęcia', E)],
   ['Sekcja Publications (termin otwarty)', 'Mruganie Ewy i ruch rysunków w intro', 'Oś czasu bio']),
  ('Stopka', 'owl-spirit',
@@ -43,8 +44,8 @@ AREAS = [
   [('„Site credits” i Privacy Policy: czy zostają', P), ('Prawdziwy e-mail', E), ('Linki do Instagrama i Facebooka', E)],
   []),
  ('Nawigacja', 'animal',
-  ['Trzy pozycje: Work, About, Contact', 'Pasek chowa się przy scrollu w dół i wraca w górę', 'Pasek dopasowany do jasnych i ciemnych sekcji', 'Logo'],
-  [('Hover na linkach w menu', C)],
+  ['Trzy pozycje: Work, About, Contact', 'Pasek chowa się przy scrollu w dół i wraca w górę', 'Pasek dopasowany do jasnych i ciemnych sekcji', 'Logo', 'Podkreślenie po najechaniu i na bieżącej stronie'],
+  [('Najwęższe telefony (320 px): „Contact” jest ucięte', C)],
   ['Układ linków: po prawej, panel czy „talerzyk” na dole', 'Ekran menu na telefonie']),
  ('Przyciski', 'wirowanie',
   ['Folder „Buttony” w Assets', 'Strona robocza ze wszystkimi przyciskami i linkami', 'Hover mają Explore Works, Go Back i kopiowanie maila'],
@@ -53,22 +54,26 @@ AREAS = [
    ('Komplet stanów: default, hover, focus, pressed', C)],
   ['Zamienić luźne linki w komponenty', 'Strzałka przy View selected works']),
  ('Cała strona', 'rekonstrukcja-drzewa',
-  ['8 stylów tekstu', 'Animacje wymagane w kursie', 'Opisy zdjęć i linków', 'Favicon (głowa Słonecznego Stwora)'],
-  [('Domena i zgoda na publikację', P),
+  ['8 stylów tekstu', 'Animacje wymagane w kursie', 'Opisy zdjęć i linków', 'Favicon (głowa Słonecznego Stwora)', 'Strona opublikowana pod adresem roboczym'],
+  [('Własna domena', P),
    ('Obrazek do udostępniania', C), ('Tytuły i opisy podstron', C), ('Struktura i nazwy warstw według kursu', C),
    ('Usunąć strony testowe i robocze', C), ('Test od 1920 do 390 px', C)],
   ['Język polski (na sam koniec)', 'Strona 404', 'Własny kursor i przejścia między stronami',
    'Decyzja: kiedy przebudować rysunki na dwie wspólne grubości linii i jeden kolor', 'Analityka i dane dla wyszukiwarek']),
 ]
 STAGES = [('Budowa stron', 'Home, Work, strona pracy i About stoją', 'done'),
- ('Dopracowanie wyglądu', 'Tu jesteś. Głównie Home, strona pracy i About', 'here'),
+ ('Dopracowanie wyglądu', 'Tu jesteś. Głównie strona pracy i About', 'here'),
  ('Treści od Ewy', 'E-mail, linki, zgoda na opisy i bio', ''),
- ('Porządki pod kurs', 'Obrazek do udostępniania, tytuły, warstwy, hover', ''),
- ('Test i wysłanie', 'Preview, domena, publikacja, zaliczenie', '')]
+ ('Porządki pod kurs', 'Obrazek do udostępniania, tytuły, warstwy, przyciski', ''),
+ ('Test i wysłanie', 'Test na ekranach, domena, zaliczenie', '')]
 TERAZ = [
- ('Zatwierdź wygląd strony pracy', 'Obejrzyj robocza 4 w Preview: paralaksę, galerię, zakładki i koniec strony. Potem ten układ trafi na wszystkie prace.',
-  [('Otwórz robocza 4', F+'l1K1vu7_z')]),
- ('Napisz do Ewy o brakujące rzeczy', 'Potrzebne: prawdziwy e-mail, linki do Instagrama i Facebooka, zgoda na opisy prac i bio, autor jej zdjęcia, rok Kłosa, a do Słonecznego Stwora klient, wymiary i artykuły. Na odpowiedź trzeba czekać, więc lepiej wysłać to od razu.', []),
+ ('1. Dopracuj robocza 4', 'Najpierw lista podpunktów: Client, Specifications, Press i Location. Ta strona będzie wzorem dla wszystkich prac, więc dopiero gotową przepniemy w CMS.',
+  [('Zobacz stronę', 'https://heavy-professionals-102233.framer.app/sun-creature-robocza-4'), ('Otwórz we Framerze', F+'l1K1vu7_z')]),
+ ('2. Domknij Work', 'Oceń próbę, w której stopka nakrywa mapę: przenosimy ją na Work albo usuwamy. Poza tym brakuje tylko roku Kłosa od Ewy.',
+  [('Zobacz próbę', 'https://heavy-professionals-102233.framer.app/work-proba-stopka#locations-start')]),
+ ('3. Dopracuj About', 'Lista podpunktów: Media, Themes i Materials. Do tego koniec strony pod Materials, duży tekst na telefonie i decyzja o próbach: trawa, ikonki, drzewa, logo.',
+  [('Zobacz About', 'https://heavy-professionals-102233.framer.app/about')]),
+ ('Równolegle: napisz do Ewy', 'Potrzebne: prawdziwy e-mail, linki do Instagrama i Facebooka, zgoda na opisy prac i bio, autor jej zdjęcia, rok Kłosa, a do Słonecznego Stwora klient, wymiary i artykuły. Na odpowiedź trzeba czekać, więc lepiej wysłać to od razu.', []),
 ]
 # 21 warunków: 2 = spełniony, 1 = częściowo, 0 = brak
 KURS = {3: 'Teksty: brakuje opisów prac', 5: 'Header, main, section i footer na każdej stronie', 6: 'Wrappery z maksymalną szerokością',

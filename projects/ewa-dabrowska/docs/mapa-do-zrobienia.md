@@ -4,10 +4,13 @@
 > Po zmianie punktu popraw listę niżej oraz dane w `tools/mapa/build.py` (`AREAS`, `STAGES`, `TERAZ`, `KURS`, `STAN`), uruchom `python3 build.py plik.html` (obrazek na telefon: `node obrazek.js plik.html obraz.png`)
 > i zaktualizuj ten sam artefakt (slug `801b21ea-881b-456f-93b8-680f47db03a7`).
 >
-> Stan 2026-12-24 (strona pracy i favicon odświeżone). Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
+> Stan 2026-12-27. Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
 > Rzeczy zrobione pominięte. Szczegóły punktów są w `backlog.md`. To materiał do wykresu / tabeli, o którą prosił Piotr.
 > Podział na „31.12” i „później” to propozycja Claude tam, gdzie Piotr nie podał terminu.
 > **[K nr]** = warunek zaliczenia KLIKA (`zaliczenie-klika.md`). **(st.)** = temat ze starszej listy, przypomniany 22.12.
+
+## Priorytet na 27.12 (Piotr)
+Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
 
 ## Home
 | Co | Kiedy |
@@ -23,18 +26,20 @@
 ## Work (lista prac)
 | Co | Kiedy |
 |---|---|
-| (st.) Locations na telefonie: grafika nachodzi na tekst, brak układu mobilnego | 31.12 |
+| ✅ Locations na telefonie: układ mobilny gotowy i opublikowany 27.12 | 31.12 |
+| Próba „stopka nakrywa mapę” (`/work-proba-stopka`): Piotr ocenia, potem przenieść albo usunąć | decyzja |
 | (st.) Kłos bez roku: samotna kropka na liście | 31.12, dane od Ewy |
-| Hover w widoku List: obejrzeć nową wersję na `/work` w Preview, usunąć 9 stron testowych i komponenty „test hover” | 31.12 |
+| ✅ Hover w widoku List: ostateczna wersja opublikowana, komponenty „test hover” usunięte 27.12 | 31.12 |
 | (st.) Hover kafelków w widoku Grid | później |
 | (st.) Dymek obok kursora na kafelku, 1-2 animacje poklatkowe zamiast zdjęć | później |
 
 ## Strona pojedynczej pracy
 | Co | Kiedy |
 |---|---|
-| Zatwierdzić **robocza 4** w Preview (`/sun-creature-robocza-4`: nowy układ na 3 rozmiarach, galeria pozioma, zakładki, Previous / Next nad niższą stopką) | 31.12, decyzja |
+| **Dopracować listę podpunktów** (Piotr 27.12): rozwijane Client, Specifications, Press, Location. Robi Piotr | 31.12 |
+| Dopracować do końca **robocza 4**: docelowo wzór (szablon) stron wszystkich prac (Piotr 27.12) (`/sun-creature-robocza-4`: nowy układ na 3 rozmiarach, galeria pozioma, zakładki, Previous / Next nad niższą stopką) | 31.12, decyzja |
 | Szerokie zdjęcia: osobny kadr albo inne zdjęcie na telefon (Piotr: „później wrócimy”) | później |
-| Przenieść zatwierdzony układ na `/work/:slug` (szablon `gPOasLPSY`) | 31.12 |
+| Gdy robocza 4 będzie gotowa: przepiąć ją jako wzór podstron wszystkich prac w CMS, `/work/:slug` (Piotr 27.12; szablon `gPOasLPSY`) | 31.12, po dopracowaniu |
 | Zakładki Słonecznego Stwora: klient (potwierdzić Centrum Myśli Jana Pawła II), wymiary, artykuły | 31.12, od Ewy |
 | Zleceniodawca do każdej pracy (zakładka Client, z logotypem) | od Ewy |
 | Sekcja o lokalizacji na 4 stronach (Herd, Słoneczny Stwór, Pełzacze, Kłos) | 31.12 |
@@ -49,7 +54,8 @@
 ## About
 | Co | Kiedy |
 |---|---|
-| Media / Themes / Materials i zakończenie strony (pusto pod Materials) | 31.12 |
+| **Dopracować listę podpunktów** (Piotr 27.12): wiersze Media / Themes / Materials. Robi Piotr | 31.12 |
+| Zakończenie strony (pusto pod Materials) | 31.12 |
 | Przegląd wg zasad kursu | 31.12 |
 | (st.) Ostateczny tekst bio i autor zdjęcia Ewy **[K 3]** | 31.12, od Ewy |
 | (st.) Telefon: duży tekst wyśrodkowany, reszta do lewej | 31.12 |
@@ -68,7 +74,8 @@
 ## Nawigacja
 | Co | Kiedy |
 |---|---|
-| Hover na linkach Work / About / Contact **[K 12]** | 31.12 |
+| ✅ Hover na linkach Work / About / Contact (komponent `Nav link`, 25.12) **[K 12]** | 31.12 |
+| Najwęższe telefony (320 px): „Contact” ucięte w menu | 31.12 |
 | Układ linków: po prawej, panel czy „talerzyk” na dole; telefon | ważne, nie na teraz |
 | (st.) Ekran menu z hamburgera i blokada przewijania | po decyzji o układzie |
 
