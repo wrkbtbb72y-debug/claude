@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Zakładka Partners: druga runda układów (7-11) i podgląd na całej stronie - 🟡 czeka na wybór Piotra
+- Bez pisanych nazw instytucji (są w logotypach), równe pola, pionowe kreski lub ramki. Cztery układy wstawione do kopii całej strony Desktop w Figmie. ID: `partners-inspiracje.md`. Framer i aktualna makieta bez zmian.
+
 ### 2026-12-27 · Zakładka Partners: 6 układów na Desktop w Figmie - 🟡 czeka na wybór Piotra
 - Na lewo od makiety Desktop strony projektu; ID, opis i przykłady z sieci: `partners-inspiracje.md`. Framer i aktualne makiety bez zmian. Tablet i telefon dopiero po wyborze.
 
