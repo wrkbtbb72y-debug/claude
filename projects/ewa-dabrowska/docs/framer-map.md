@@ -997,6 +997,7 @@ jKwXMbO36  Desktop Large Primary (fill #000, stack vertical)
    │    F9wbx7YX3 wszechkarmicielka-video (Video)
    └─ WsnqpbDjZ  footer-reveal-wrap
         ├─ vJjOZlmbG About  #about — jOjY0LRDG „My Journey”, WofT2fgDc cytat,
+        │     (ED Official, inny projekt: rysunki w wierszach Practice, ID w decisions.md 2026-12-27)
         │     Practice: jmcxRpJ7U / xcfzwDUar / tGNhInyzO / Mi6naZeIe,
         │     DJOzTCWGP „Read more” + Dn5XeEUW7 Read More Underline
         └─ stopka NMyUr1YCD (wariant B od 2026-12-03, patrz niżej): XX1mW0A7e „Get in touch” (preset Footer Get in touch `eXP5KgFQR`, podkreślenie 80 px; w Navi-Footer `C1piT0kqO`), mTqFRSUk0 e-mail,

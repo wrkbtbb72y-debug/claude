@@ -13,8 +13,8 @@ WHO = {P: 'Ty', C: 'Claude', E: 'Ewa'}
 AREAS = [
  ('Home', 'nowy-gatunek',
   ['Pierwszy ekran z przyciskiem Explore Works', 'Rozsypane zdjęcia prac ruszające się przy scrollu',
-   'Cytat, który się zatrzymuje, a słowa rozjaśniają się po kolei', 'Układ na komputer, tablet i telefon'],
-  [('Grafiki liniowe i wiersze Practice: wybór wariantu A, B, C lub D', P), ('Obejrzeć cytat w Preview', P),
+   'Cytat, który się zatrzymuje, a słowa rozjaśniają się po kolei', 'Układ na komputer, tablet i telefon', 'Rysunki przy wierszach Practice'],
+  [('Obejrzeć cytat w Preview', P),
    ('Przegląd „latających kafelków” i uwag mentorki', C), ('Podpiąć „Read more” do strony About', C),
    ('Tablet: „& Sculpture” wchodzi na rzeźbę', C)],
   ['Oznaczenia sekcji: przywrócić czy usunąć', 'Logotypy instytucji']),
@@ -68,8 +68,6 @@ STAGES = [('Budowa stron', 'Home, Work, strona pracy i About stoją', 'done'),
 TERAZ = [
  ('Zatwierdź wygląd strony pracy', 'Obejrzyj robocza 4 w Preview: paralaksę, galerię, zakładki i koniec strony. Potem ten układ trafi na wszystkie prace.',
   [('Otwórz robocza 4', F+'l1K1vu7_z')]),
- ('Wybierz rysunki na Home', 'Polecam D: cztery kolumny, każdy rysunek przy swoim tytule. Ten wybór zamyka też wiersze Practice.',
-  [('A', F+'SwS7N2FTV'), ('B', F+'tfPoltmG2'), ('C', F+'NMd2fVzcP'), ('D', F+'Z7aw4yPZB')]),
  ('Napisz do Ewy o brakujące rzeczy', 'Potrzebne: prawdziwy e-mail, linki do Instagrama i Facebooka, zgoda na opisy prac i bio, autor jej zdjęcia, rok Kłosa, a do Słonecznego Stwora klient, wymiary i artykuły. Na odpowiedź trzeba czekać, więc lepiej wysłać to od razu.', []),
 ]
 # 21 warunków: 2 = spełniony, 1 = częściowo, 0 = brak
