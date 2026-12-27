@@ -1065,9 +1065,9 @@ Adres `/sun-creature-robocza-4`, własny szablon `gPOasLPSY` „Navi-Footer (rob
 main x6eNt3Oet
 ├─ Intro section AQnHdzQc2 (#intro, 408 / 400 / 340 px = strefa navi w szablonie; cel paralaksy zdjęcia 1)
 │  └─ wrapper: okruszki · maska + tytuł PL · maska + tytuł EN (H1)
-├─ Photo 1 section keC9I_Bji → wrapper 16:9 (przycina) → zdjęcie E3NTm2lhV (paralaksa)
+├─ Photo 1 section keC9I_Bji → wrapper „kadr zdjęcia” (przycina) → zdjęcie E3NTm2lhV (paralaksa)
 ├─ Statement section z1TtDPScI (Desktop 100vh) → wrapper → zdanie sHMbGknbc (linia po linii)
-├─ Photo 2 section RryXurhKK → wrapper 16:9 (przycina) → zdjęcie KtEwCtgEr (paralaksa)
+├─ Photo 2 section RryXurhKK → wrapper „kadr zdjęcia” (przycina) → zdjęcie KtEwCtgEr (paralaksa)
 ├─ Details section r1aEWvhdK (stąd do Project navigation tło Background Grey `SZKik_9V3`, 2026-12-27)
 │  ├─ wrapper: kolumna opisu fHQUCRMeU → opis pracy adZLA93va (sticky 100) · zdjęcie pionowe (ramka) eWAghR3bO → obraz (paralaksa) ZV7cdXhVS
 │  └─ kotwica ae0SNuxhl (100vh, koniec paralaksy zdjęcia 2)
@@ -1080,7 +1080,7 @@ main x6eNt3Oet
 └─ kotwica contact y_gQ_TwQZ (link Contact)
 ```
 
-- Szerokie zdjęcia na Phone (od 2026-12-24): wrappery `IxbJJnMId` / `VwVocFS5J` 0,8 (4:5), zdjęcie 1 `E3NTm2lhV` 0,72, ostrość X 33%, zdjęcie 2 `KtEwCtgEr` 0,72, ostrość X 55%; Desktop i Tablet 16:9.
+- Szerokie zdjęcia (od 2026-12-27): wrappery `IxbJJnMId` / `VwVocFS5J` Desktop 16:9, Tablet i Phone 3:2; obrazy `E3NTm2lhV` / `KtEwCtgEr` Desktop 1,5, Tablet i Phone 1,4, ostrość 50 %. Paralaksa Y: Tablet ±17, Phone ±6.
 - Galeria: przesuw zdjęć D = 2792 / 1710 px (Desktop / Tablet; na Phone bez przesuwu od 2026-12-24). Zmiana D = zmienić razem: przesuw `Pw23bivpv`, `right` wrappera (D - padding boczny ze znakiem minus), prawy padding paska postępu (D).
 - Czarny odcinek `DpDqV0MEy`: `right` = D + jego przesuw (840 / 572), czyli 3632 / 2282.
 

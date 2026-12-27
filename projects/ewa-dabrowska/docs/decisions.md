@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Sun Creature robocza 4: dwa szerokie zdjęcia 3:2 na tablecie i telefonie - 🟡 opublikowane, do oceny Piotra
+- Piotr: „A nie lepiej byłoby zrobić na tej stronie pierwsze 2 szerokie zdjęcia na tablet i mobile ustawione na proporcję 3:2.” Desktop zostaje na 16:9. Powód: szablon dla wszystkich prac, stałe proporcje bez vh, kadr jak w oryginale.
+- Ramki `IxbJJnMId` / `VwVocFS5J`: 1,5. Obrazy `E3NTm2lhV` / `KtEwCtgEr`: 1,4 (zapas na paralaksę), ostrość 50 / 50 %. W każdej chwili widać ok. 93 % szerokości i 93 % wysokości zdjęcia.
+- Paralaksa zmniejszona, żeby mniej ucinać: Tablet Y -17 / 3 / 17, Phone -6 / 2 / 6.
+- **Poprzednie wartości (do cofnięcia):** Tablet ramka 1,78, obraz 1,5, Y -38 / -3 / 21. Phone ramka 0,8, obraz 0,72, ostrość X 33 % (zdjęcie 1) i 55 % (zdjęcie 2), Y -18 / 0 / 8.
+- Sprawdzone na żywo przy przewijaniu na 320, 390, 600, 810, 1100 i 1200: brak pustych krawędzi (najmniejszy zapas 0,9 px przy 320). Desktop bez zmian. Nie dawać na Phone ruchu większego niż ±6 px bez niższej proporcji obrazu.
+
 ### 2026-12-27 · Robocza 4 to przyszły szablon stron wszystkich prac - ✅ (Piotr, rozmowa głosowa)
 - Piotr dopracowuje `/sun-creature-robocza-4` do końca, w tym listę podpunktów. Dopiero gotową trzeba przepiąć jako wzór dla podstron CMS (`/work/:slug`).
 - Priorytet na 27.12 (Piotr): 1. strona pracy (robocza 4), 2. Work, 3. About.
