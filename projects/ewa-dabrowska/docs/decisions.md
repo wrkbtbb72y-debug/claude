@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Sun Creature robocza 4: tytuły intro na Fit z Max Width 100% - ❌ sprawdzone, nie działa (nic nie zmienione na stronie)
+- Piotr chciał stack „tytuły (PL + EN)” i tytuł EN na Fit z Max Width 100% i bez Balance. Próba na osobnej, usuniętej już tablicy, tytuł „Reconstruction of a Tree”, szerokości jak komputer / 390 / 320.
+- Wszystko Fit + Max Width (100% albo px): tekst łamie się **po każdej literze**, także na komputerze; z Balance po słowie. Rodzic Fit bierze szerokość z tekstu, a tekst z Max Width może się łamać, więc ściskają się nawzajem.
+- Wszystko Fit bez Max Width i Balance: 1 linia, ale przy 320 px tytuł jest ucięty z obu stron.
+- **Działa:** stack i maska Fill, sam tytuł Fit + Max Width 100% bez Balance (1 linia, przy 320 px 2 linie: „Reconstruction of a / Tree”). Obecny stan (wszystko Fill, Balance) łamie równiej. 🟡 Wybór czeka na Piotra.
+
 ### 2026-12-27 · Sun Creature robocza 4: oba tytuły intro w jednym stacku - ✅ prośba Piotra (opublikowane, wersja `c3f082b01`)
 - Piotr chciał, żeby „maska: tytuł PL” i „maska: tytuł EN” były w jednym stacku. Nowy stack „tytuły (PL + EN)” `AyqgTYSqP` we wrapperze `qWMig0Oqw`: szerokość Fill, wysokość Fit, wyśrodkowany, **gap 8 px (odstęp PL - EN zmieniać tutaj)**. Okruszki zostały poza nim. Gap wrappera 0 (poprzednio 8, już nic nie rozdziela).
 - Na żywo 390 / 810 / 1200 / 1920: obraz identyczny co do piksela z wersją sprzed zmiany, animacja wysuwania i odjazd menu działają jak wcześniej.
