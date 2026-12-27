@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Solar Creature robocza 4: pod nazwą miejsce i rok, autorzy w Specifications - ✅ prośba Piotra (opublikowane, wersja `277e1f453`)
+
+- Wzór: przykład 2 (Thomas Dambo). „podpis” `QcP6FOB9v`: linia 1 „lokalizacja” `DL6YheCVv` „Warsaw, Poland” (styl Sans), linia 2 „rok” `DoOJYy2MW` „2026” (styl Sans Medium, grubość 500). Zastępuje układ „2026 · Warsaw, Poland” z tego samego dnia. Miejsce przeszło ze stylu Sans Breadcrumb (15) na Sans (16), żeby obie linie były tej samej wielkości; na telefonie 14 i 15.
+- Warstwa „autorzy” usunięta spod nazwy (Piotr: „nie dawajmy tych autorów”). Autorzy są w zakładce Specifications jako pierwszy wiersz: Artists - Ewa Dąbrowska, Jan Sajdak (Piotr: „Możesz przenieść”). Potem Material, Year, Dimensions jak dotąd.
+- Komponent „Zakładka (akordeon)” `JXG_7P92N` ma teraz 4 wiersze: nowe pola „Etykieta 4” `bfbCuTxDI` i „Wartość 4” `jaNqzwSvc`, warstwa „wiersz 4” `r5UbAshaF`. Pusta wartość = wiersz ukryty, więc inne zakładki bez zmian.
+
 ### 2026-12-27 · Robocza 4, zakładka Partners: bez znaku „instytucja kultury m.st. Warszawy” - ✅ decyzja Piotra
 - Zostają tylko trzy logotypy: Centrum Myśli Jana Pawła II, Dzielnica Wisła, Zarząd Zieleni. Zastępuje wcześniejsze „znak zostaje”. Wiersz tekstu „Co-funded by: City of Warsaw…” bez zmian.
 - Nowy plik `content/logo/klienci/cmjp2-black.svg`: ta sama grafika, wycięta tylko część JP2. Stary `cmjp2-warszawa-black.svg` zostaje w repo, na stronie nieużywany.
