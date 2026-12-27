@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Strona pracy, zakładki: równe odstępy nagłówka od kresek - ✅ (opublikowane, wersja `c70c45461`)
+- Piotr: odległość od nagłówków zakładek do górnej i dolnej kreski ma być równa. Było ok. 34 px u góry i 74 px na dole.
+- Komponent `JXG_7P92N`: padding dolny 40 px przeniesiony z głównej ramki obu wariantów na „lista” `xNumFbOLY` i „lewa połowa (logo)” `quXbfsyEn` (w środku przycinanej „treści”). Dzięki temu zamknięta zakładka ma tylko 24 px paddingu wiersza z każdej strony, a otwarta nadal 40 px pod treścią. Nie dawać paddingu na „treść” `fL9J8WEIX`: zamknięta nie zeszłaby do 0. Zastępuje ustalenie o paddingu z 24.12.
+- Zmierzone na żywo od liter (bez ogonka „p”) do kreski, góra / dół: komputer 34 / 34, tablet 36 / 37, telefon 32 / 32 px. Rozwijanie i zwijanie płynne, plus bez zmian. Dotyczy roboczej 3 i 4.
+- Razem z tym weszły wcześniejsze zmiany na roboczej 4, nie z tego wątku (prawdopodobnie ręczne Piotra): górny padding Tabs section na komputerze 160 → 120 px; Previous / Next: odstęp etykiety od tytułu 8 → 24 px i mniejszy tytuł.
+
 ### 2026-12-27 · Sun Creature, galeria pozioma: paralaksa zdjęć w ramkach (próba) - 🟡 czeka na ocenę Piotra
 - Prośba Piotra: paralaksa w zdjęciach na poziomym scrollu; „ok” na delikatny ruch, zdjęcia większe o ok. 10%, komputer i tablet, telefon bez zmian.
 - Próba na kopii robocza 4: `/proba-paralaksa-galeria` (`Ey_INPK1f`), **Draft**, więc nie wchodzi do publikacji. Robocza 4 bez zmian. Natywnie, bez kodu.
@@ -211,7 +217,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ### 2026-12-24 · Framer, zakładki odsłaniane dolną krawędzią - do oceny w Preview (prośba Piotra)
 - Piotr: treść zakładki nie ma się „pojawiać”; dolna krawędź ma zsuwać się w dół i odsłaniać to, co już tam leży.
-- Komponent „Zakładka (akordeon)” `JXG_7P92N`, natywnie: warianty Zamknięta `ZylExiuru` / Otwarta `iYH6xpwqH`. Ramka „treść” `fL9J8WEIX` ma w obu opacity 100% (było 0 w zamkniętej), Overflow Clip i treść wyrównaną do góry; różni się tylko wysokość: 0 / auto. Padding dolny 40 px przeniesiony z „treści” na główną ramkę wariantów, żeby zamknięta treść miała naprawdę 0 px (inaczej tekst wystawałby w paddingu).
+- Komponent „Zakładka (akordeon)” `JXG_7P92N`, natywnie: warianty Zamknięta `ZylExiuru` / Otwarta `iYH6xpwqH`. Ramka „treść” `fL9J8WEIX` ma w obu opacity 100% (było 0 w zamkniętej), Overflow Clip i treść wyrównaną do góry; różni się tylko wysokość: 0 / auto. Padding dolny 40 px przeniesiony z „treści” na główną ramkę wariantów, żeby zamknięta treść miała naprawdę 0 px (inaczej tekst wystawałby w paddingu). **Od 27.12 padding jest wewnątrz treści, patrz „równe odstępy nagłówka od kresek”.**
 - Bez zmian: przejście 0,5 s [0.65, 0, 0.35, 1], ikona plus/minus, efekt wejścia zakładek przy scrollu.
 - Komponent jest wspólny, więc zmiana działa na robocza 3 i robocza 4 (po 4 zakładki). Sprawdzone na screenach zamknięte i otwarte, 3 rozmiary; ruchu w Preview nie sprawdzono.
 
