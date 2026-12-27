@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Zakładka Partners: 6 układów na Desktop w Figmie - 🟡 czeka na wybór Piotra
+- Na lewo od makiety Desktop strony projektu; ID, opis i przykłady z sieci: `partners-inspiracje.md`. Framer i aktualne makiety bez zmian. Tablet i telefon dopiero po wyborze.
+
 ### 2026-12-27 · Solar Creature robocza 4: nazwa pracy w stylu „Serif L 2” - naprawiony drugi H1 (opublikowane, wersja `11f058965`)
 
 - Nowy styl „Serif L 2” `N0e6F5vrK` (42 / 36 / 32, 120%), najpewniej zrobiony przez Piotra, użyty tylko w „nazwa pracy” `ndUCVYkpc`. Rozmiarów i nazwy nie ruszać.
