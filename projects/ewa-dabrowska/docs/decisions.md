@@ -4783,3 +4783,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Na ekranie 393 × 745 nic nie zasłania mapy. Na niskich ekranach (360 × 640) gradient pod nagłówkiem rozjaśnia górne ok. 45 px mapy; pinezki i dymki są odsłonięte.
 - **Cofnięcie:** padding dolny `f221NCSB3` = 0.
 - Przed tą publikacją na żywej stronie na telefonie nie było nagłówka „Discover the art on site” (warstwy `lJJI6Vcxt` nie było w opublikowanej wersji, choć we Framerze była włączona). Po publikacji jest. Razem z tym poszła czekająca zmiana na Home (telefon): strzałka przy „Explore Works” ok. 14 px w prawo.
+
+## 2026-12-27 - Locations: angielskie nazwy prac w dymkach i na kafelkach
+- Prośba Piotra: nad pinezkami i na kafelkach angielskie nazwy: Słoneczny Stwór → **Sun Creature**, Pełzacze → **Crawlers**, Kłos → **Ear of Grain** (Herd bez zmian). Zmienione: teksty dymków we wszystkich wariantach map frame `R9mXNEqJ8` + aria-label, tytuł (kontrolka `zY9AxGHVS`) kafelków na /work `Ytv86yZmw`, `dU6cgQFwd`, `WBzJCjg2z` i ich replik Tablet/Phone (miały własne nadpisania). Kopie kafelków na stronach testowych nieruszane.
+- CMS Works: pole **Title** jest po polsku dla wszystkich prac (Herd = „Stado”), angielskie nazwy już są w **Title (EN)**. Lista/siatka/hover na /work pokazują Title, strona pracy pokazuje Title (EN). Slugi (sloneczny-stwor, pelzacze, klos) i Key nie zależą od zmiany. Decyzja Piotra co do CMS - w toku.
+- Niepublikowane od razu: równolegle wątek porządkujący warstwy sekcji Locations zmienia /work; publikacja razem z jego zmianami.
