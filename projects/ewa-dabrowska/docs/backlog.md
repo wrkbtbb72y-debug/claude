@@ -134,6 +134,27 @@
   (też na nowej stronie projektu) i poprawić wg listy w `zasady-klika-struktura.md` → „Audyt ED Official”:
   tagi main/section/footer, jeden H1 na Home i Projects, kolejność nagłówków na About, max width na wrapperach, nazwy warstw.
 
+## ED Official, Work, Locations: przegląd warstw (2026-12-27, tylko odczyt, nic nie zmienione) - czeka na decyzję Piotra
+Sekcja `sB2PiVwIF` ma 27 warstw, da się zejść do ok. 22 bez zmiany działania. Sprawdzone na opublikowanej stronie (1920, 1280, 820, 393), próby tylko w przeglądarce.
+
+**Błędy znalezione przy okazji**
+- [ ] **Dymki przy pinezkach: klikalny tylko Herd, na początku sekcji.** Potem stos kafelków („text” `TaKRtC7tX`, na telefonie ramki tile) zasłania mapę, a w samym map frame niewidoczne ryciny i dymki leżą na widocznym. Naprawa (sprawdzona próbą): pointer events none na „text”, „column 2”, ramkach tile 1-4 i spacerze, auto na samych kafelkach; w map frame none na rycinach i ukrytych dymkach, auto na widocznym dymku (12 wariantów). Kurs M4 1.03.
+- [ ] **„See the work” na 4 kafelkach nie ma linku** (zmienna `zQJ_q4MXD` pusta; punkt odhaczony 09.12 dotyczył ED robocze). Podpiąć strony prac.
+- [ ] **Nagłówek „Discover the art on site” ukryty przed czytnikami** (aria-hidden na `EmsiUsbHd` i `Zpxg5FjrB`), na komputerze i tablecie ma tag P. Ma być H2 bez aria-hidden. Pozostałość po kopii nagłówka z 16.12.
+
+**Uproszczenia sekcji (układ bez zmian)**
+- [ ] `aYLp96gD_` (bez nazwy) + „Wrapper” `pLJXWn4ta` → jeden „wrapper”: paddingi 40 / 24 / 16 na sekcję, max width 1600 (1680 minus paddingi), zachować padding górny T 200 / P 120 i clip. Kurs M2 3.03.
+- [ ] „column 1” `EiNm3UDQT` (pusta) usunąć, „text” i „column 2” połączyć w „tiles” (z-index 2, do prawej, D 50 %, T 66 %, P 100 %). Kafelki szersze o ok. 9 px (D) i 4 px (T).
+- [ ] spacer `L8AIoLqmI` usunąć, w zamian padding dolny 88 px w sticky `xvrSBsd1Q` na D/T (mapa stoi co do piksela tak samo).
+- [ ] ramka `EmsiUsbHd` wokół jednego tekstu: tekst wprost w sticky (na telefonie ukryty).
+
+**Do usunięcia (nie widać na stronie)**
+- [ ] Luzem na canvasie Work: kafelki `aQ0xjeyzh`, `HzIxPxGhj`, `ujoc3CVyY`, `qh3HM8b4D`, `JnBMwXZXY`, `YPMoVPX3H`, mapa `WxOVALLZ7`, nagłówek `CxDveno_1`. Obrazki „Image” i wektor Stwora obok nie należą do Locations.
+- [ ] Locations tile `U5tFslXt5`: luźna ramka „top” `jgDwHdJ6C`, ukryta „work graphic” `Jp1TJqwEc`, zmienne Graphic, Font Size, Gap i Fill (nic nie zmieniają), wariant „No border” `sOO6Gp3fz` (używają go tylko luźne kafelki i szkice test-hover).
+- [ ] map frame `R9mXNEqJ8`: zmienna Overflow `Xm8HeSE1A` (nigdzie nie ustawiana).
+
+**Zostawić:** „map position” i „map size” (kadr i środek mapy na telefonie), „title layer (phone)” z gradientem, ramki tile 1-4 i spacer 100vh (cele zmiany map i zniknięcia pinezki), ramki „dymek (bez obrotu)” (pinezka się obraca), 12 wariantów mapy.
+
 ## ED Official, Locations: dymki przy pinezkach (2026-12-19)
 - [x] Dymek z nazwą miejsca + ikona external link przy każdej pinezce (map frame `R9mXNEqJ8`).
 - [x] Link Google Maps dla „Warsaw, Poland” (Łąki Golędzinowskie, 2026-12-21) - w dymku i w kafelku.
