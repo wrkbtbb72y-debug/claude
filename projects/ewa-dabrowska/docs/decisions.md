@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Nie publikować, dopóki Piotr sam nie poprosi - ✅ decyzja Piotra
+- „no i oczywiscie nie publikuj juz”. Odwołuje stałą zgodę z 2026-12-25 na publikowanie ED Official po każdej zmianie. Dotyczy też ED robocze. Zasada zapisana w `CLAUDE.md` projektu.
+
+### 2026-12-27 · Robocza 4: nowe zdjęcie pionowe obok opisu - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- `ZV7cdXhVS`: nowy plik „stwór 3 pion dlugi.jpg” (ta sama scena, więcej nieba i trawy), zmniejszony do 2400 × 4213 px. Alt bez zmian.
+- Ramka `eWAghR3bO`: proporcja 0,67 → 0,57 na wszystkich szerokościach. Powód: w ramce 2:3 nowe zdjęcie byłoby przycięte prawie do starego kadru. Wybór Claude, do oceny Piotra; cofnięcie = `aspectRatio` 0.67. Paralaksa i przypięty opis bez zmian w ustawieniach.
+- Stare zdjęcie (`xGfcckXogOhxgWxjRnWInwI0hX4.jpg`) zostało w CMS Works, praca Słoneczny Stwór, pole `P_XvYd11f`. Celowo nie ruszone.
+- Sprawdzone na zrzutach z canvasu (komputer, tablet, telefon); paralaksa nie była oglądana w Preview.
+
 ### 2026-12-27 · Otwarcie jednej zakładki zwija poprzednią, robocza 4 - ✅ prośba Piotra („zrób”); 🟡 NIEOPUBLIKOWANE (limit transferu)
 
 - **Nowy komponent „Zakładki pracy” `wI8ReI3Da`**, natywnie, bez kodu. Zawiera cztery instancje „Zakładka (akordeon)” `JXG_7P92N` i dolną kreskę. Na stronie jedna instancja `sejZ8ScYX` w wrapperze `BF7KwJrQK` (Tabs section `xUq0l0Ony`); stare osobne zakładki `hbd3l2Vm0`, `cULFz9ZPK`, `A_hq0hehp`, `WnJSlvMqj` i linia `I_1TuAFNb` usunięte ze strony.
@@ -316,7 +325,7 @@ Tekst na stronie (wygładzony):
 
 ### 2026-12-27 · Sun Creature robocza 4: paralaksa w pionowym zdjęciu Ewy ze Stworem - ✅ (opublikowane, wersja `c283dfe2d`)
 - Prośba Piotra: „w tym też paralax”. Ruch w pionie jak w dwóch szerokich zdjęciach, na komputerze, tablecie i telefonie. Ramka i układ bez zmian, natywnie.
-- Budowa: ramka `eWAghR3bO` (Clip, bez wypełnienia, proporcja 2:3) → „obraz (paralaksa)” `ZV7cdXhVS` (zdjęcie i alt tutaj). Kotwice: ramka (`#zdjecie-pionowe`) i `eFfjcQDEM` (`#zdjecie-pionowe-koniec`, 100vh, w zaczepie `Z59CACf92` na dole sekcji).
+- Budowa: ramka `eWAghR3bO` (Clip, bez wypełnienia, proporcja 2:3, od 2026-12-27 0,57) → „obraz (paralaksa)” `ZV7cdXhVS` (zdjęcie i alt tutaj). Kotwice: ramka (`#zdjecie-pionowe`) i `eFfjcQDEM` (`#zdjecie-pionowe-koniec`, 100vh, w zaczepie `Z59CACf92` na dole sekcji).
 - Y: Desktop -21 → -2 → 21, Tablet -13 → -3 → 13, Phone -13 → -2 → 13; zapas góra / dół 22 / 14 / 14 px. Razem 42 / 26 / 26 px. Mocniej się nie da bez ucięcia grzywy (zaczyna się na 6,9 % wysokości zdjęcia, kadr ucina najwyżej 6,1 %).
 - Sprawdzone na żywo na 1200, 1440, 810 i 390: brak pustych krawędzi, głowa Stwora i stopy Ewy całe.
 
