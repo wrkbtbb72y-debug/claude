@@ -4767,3 +4767,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Dolny padding `Zpxg5FjrB` 16 → 6 px, gradient zaczyna się tuż pod nagłówkiem (120-180 px od góry ekranu) i kończy nad mapą.
 - **Cofnięcie:** usunąć `Jkcy1xkZL`, dolny padding `Zpxg5FjrB` = 16 px. Zmiana tła sekcji = zmiana koloru także w `Zpxg5FjrB` i w gradiencie.
 - Sprawdzone na żywo 393 i 360 px; na tablecie i komputerze warstwy nie widać. Opublikowane.
+
+### 2026-12-27 · ED Official Home: strzałka „Explore Works” przypięta do tekstu - ✅
+- Zgłoszenie Piotra: strzałka przesuwa się przy skalowaniu okna i znika.
+- Przyczyna: strzałka była przypięta do ramki „subtext” (`WBZmTzWqw`, prawa krawędź 542 px + przesunięcie), a tekst jest wyśrodkowany w tej ramce. Przy innej szerokości okna i na Tablecie strzałka odjeżdżała od napisu (na Tablecie była ok. 120 px na lewo od tekstu), a na Phone miała zniekształconą szerokość (23 px, dwa piny).
+- Poprawka (jedna nowa warstwa): ramka „hero-explore-link” `SFF_NibSK` w „subtext”, stack poziomy, szerokość jak dawniej tekst (498 / 377 / 215 px), overflow visible. W środku tekst `eBvZBRowr` (szerokość auto) i strzałka `FkWyMEgp5` (absolute, left 86 px, top 14 px; Phone left 76, top 13). Strzałka liczy pozycję od początku napisu, więc nie zależy od szerokości okna. Link /work i hover bez zmian.
+- Sprawdzone na opublikowanej stronie: 390, 600, 809, 810, 1000, 1199, 1200, 1440, 1920 px - ogonek zawsze ok. 20 px pod końcem „Works”, strzałka widoczna po animacji. Opublikowane.
+- Uwaga: na canvasie Tablet (810) zdjęcie zasłania początek „Explore Works” i „&” - to stan sprzed zmiany, nie ruszane.
