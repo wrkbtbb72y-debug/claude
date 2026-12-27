@@ -55,7 +55,7 @@ Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekc
 | Sans Medium | `LJseoCv22` | Instrument Sans 500 | 16 / 16 / 15 | 140% | p | numery prac, aktywne Grid / List |
 | Sans Link | `DqNWHRW9F` | Instrument Sans 400 | 16 / 16 / 15 | 140% | p | linki podkreślone (kreska 80%: rgba(27,27,27,0.8); rysowane kreski opacity 0.8), miejsce na mapie i kafelku, aktywny język |
 | Sans S | `NPt4njGbH` | Instrument Sans 400 | 14 / 14 / 13 | 140% | p | etykiety nad nagłówkami, numery, licznik i materiał, „Get in touch”, Site credits, © |
-| Serif Statement (roboczy) | `rUQ4NsN7M` | Instrument Serif 400 | 28 / 32 / 24 | 130% (T 140%) | p | zdanie pod pierwszym zdjęciem na robocza 4 (wyśrodkowane); folder „fonty robocze” `cMbWcaX_C`, dodany 2026-12-24 |
+| Serif Statement (roboczy) | `rUQ4NsN7M` | Instrument Serif 400 | 32 / 28 / 24 | 130% | p | zdanie pod pierwszym zdjęciem na robocza 4 (wyśrodkowane); folder „fonty robocze” `cMbWcaX_C`, dodany 2026-12-24 |
 
 - Nowy tekst dostaje jeden z tych 8 stylów. Bez ręcznych rozmiarów, bez wersalików, bez nowych presetów „na jeden raz”.
 - Kolor presetów to Text Black (Serif XL biały). Na ciemnym tle jasny kolor ustawia się na warstwie, **także na Phone / Tablet** (repliki mają własne nadpisania; po zmianie koloru presetu sprawdzić cytat na Home).
@@ -97,7 +97,6 @@ Tabela niżej opisuje głównie ED robocze.
 | **Grafiki liniowe** `nsNStuS4a` (ED Official) - `#1B1B1B` | kreski wszystkich grafik liniowych: Ewa z brzozą (About), wektory Intro (Projects), komponenty „Grafika · …” (domyślny Kolor) i ich instancje | token (2026-12-18), osobny kolor tylko dla grafik; ta sama wartość co Night |
 | **Row Hover** `s0h658AY7` (ED Official) - `#F0EFEB` | jasne tło wiersza listy prac (widok List na `/work`) po najechaniu - kurtyna `work-row curtain`, ramka wipe | token (2026-12-21), teksty wiersza zostają w kolorach Text Black / Text Grey |
 | **Row Hover Grey** `UQKPpH2Zd` (ED Official) - `#F5F5F5` | jasnoszare tło wiersza po najechaniu w komponencie „hover ostateczny” (`/work`, widok List, i szkic `/hover-ostateczny`) | token (2026-12-22), neutralna szarość, jaśniejsza niż Row Hover |
-| **Background Grey** `SZKik_9V3` (ED Official) - `#F0F0F0` | tło sekcji od Details do Previous / Next na `/sun-creature-robocza-4` | token (2026-12-27), folder Colors; stopka ma ciemniejszą szarość |
 
 Karty IN SITU: karta 1 = **Card Stone** (jaśniejsza szarość stopki; Line zostaje dla stopki), karty 2-4 = tokeny Card *. To przygaszone powierzchnie z materiałów prac,
 nie kolory akcentowe - nie używać do tekstu ani przycisków. Kreski między faktami na kartach: Night 20% (`rgba(27,27,27,0.2)`).
