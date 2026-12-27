@@ -542,7 +542,8 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   pod istniejące style tekstowe, a dla których naprawdę trzeba dodać nowe style.
   2026-12-21: ✅ Piotr wybrał wersję bez wielkich liter, 8 stylów wdrożone w ED Official (`docs/typografia.md`). Zostało: obejrzeć w podglądzie.
   2026-12-21: ✅ nazwy prac na `/work` (List i Grid) i na Home szeryfem (Serif S). Zostało: obejrzeć w podglądzie.
-- [ ] Ewa: zatwierdzić lub podmienić roboczy tekst Statement o Sun Creature (robocza 2, sekcja pod dużym zdjęciem; tekst w decisions.md 2026-12-23).
+- [ ] Ewa: zatwierdzić lub podmienić roboczy tekst Statement o Sun Creature (robocza 4, pod pierwszym zdjęciem): „A shepherd of clouds stands in the meadows by the Vistula, calling the rain to dry land.” (nowy z 2026-12-27; poprzedni w decisions.md).
+- [ ] Piotr: rozmiar Statement na telefonie, 22 (teraz) czy 24 px.
 - [ ] **Ewa: zleceniodawca do każdej pracy** (prośba Piotra, 2026-12-24), do zakładki Client. Przy Słonecznym Stworze potwierdzić: Centrum Myśli Jana Pawła II (źródła w decisions.md 2026-12-24).
 - [x] Zakładka Client, Słoneczny Stwór: logotyp Centrum Myśli Jana Pawła II ze znakiem Warszawy wstawiony (2026-12-25).
 - [ ] Przed publikacją: Ewa pyta Centrum Myśli Jana Pawła II, czy możemy pokazać ich logotyp na jej stronie.
