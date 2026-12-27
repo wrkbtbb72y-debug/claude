@@ -5,7 +5,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-27 · Sun Creature robocza 4: tytuły w tym samym miejscu co na Work i About - 🟡 próba, opublikowana (prośba Piotra, wersja `46ed9bc42`)
+### 2026-12-27 · Sun Creature robocza 4: tytuły w tym samym miejscu co na Work i About - ❌ próba cofnięta tego samego dnia (Piotr: „cofnij na razie te zmiany.”)
+- **Cofnięte 27.12:** intro i strefa menu mają znów „Poprzednie wartości” z listy niżej, „blok tytułów” i odstęp w strefie usunięte. Zostają: maski bez paddingu (gap wrappera 8) i zdjęcia 3:2. Piotr w rozmowie głosowej: zmiana wysokości na vh była niepotrzebna. Nie wracać do vh w intro bez jego prośby. Opis niżej = próba (wersja `46ed9bc42`).
 - Piotr: „Spróbujmy dać te dwa teksty tak, żeby one stały w identycznym miejscu, co na stronach takich jak About i Work.” Na Work i About miejsce zależy od wysokości okna (intro 88vh / 85vh, środek), więc na roboczej 4 też teraz zależy.
 - Budowa: wrapper `qWMig0Oqw` ma 44vh (Phone 42.5vh; min 232 / 215 / 282 px, żeby tytuł nie wszedł na okruszki), treść do dołu. W nim nowa ramka „blok tytułów” `ib1DE3kCY` o stałej wysokości 95 / 85.5 / 162 px, tytuły od góry, odstęp 12 / 12 / 8. Dzięki temu dłuższy, dwuliniowy tytuł zaczyna się w tym samym miejscu. Sekcja `AQnHdzQc2` auto, padding dolny 76 / 104 / 0.
 - Zmiana intro na Work lub About = policzyć te liczby od nowa.
