@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Strona pracy, zakładki: dolna kreska odsłania i zakrywa treść - ✅ (opublikowane, wersja `9da5c6010`)
+- Piotr: dolna kreska ma jechać i odsłaniać treść; teraz znikała i pojawiała się niżej. Jego pomysł („CHYBA”): pierwsza zakładka z kreską górną i dolną, pozostałe tylko z dolną.
+- Przyczyna: komponent animował tylko siebie, a sąsiednie zakładki (z kreskami) i galeria przeskakiwały od razu. Samo przełożenie kresek by tego nie naprawiło, więc układ kresek został: każda zakładka ma górną, na końcu jest „linia (dół)”, dubli nie ma.
+- Rozwiązanie natywne z kursu (M2 7.18): **efekt Flow** na wszystkich stackach-rodzicach: wrapper, Tabs section, main (robocza 3 i 4, wszystkie breakpointy). Przejście musi być takie samo jak w komponencie: 0,5 s [0.65, 0, 0.35, 1]. Kopiując zakładki na nową stronę, dodać tam Flow.
+- Zwijanie: zamknięta „treść” `fL9J8WEIX` ma teraz **2 px zamiast 0**. Przy 0 treść gasła od razu na początku ruchu. Wyrównane tak: wiersz `LsKFh5nZt` padding 24 / 22, „lista” i „lewa połowa (logo)” padding góra 3, dół 39. Odstępy nagłówka od kresek bez zmian (34 / 34, 36 / 37, 32 / 32 px).
+- Sprawdzone na żywo klatka po klatce, w obie strony, 1200 / 1000 / 810 / 390 (robocza 3 bez 1000): kreska i krawędź treści jadą razem (różnica do 1 px), galeria płynie z nimi. Plus i pojawianie się zakładek bez zmian. Niesprawdzone na prawdziwym telefonie.
+- Pusty pasek stopki roboczej 4 (`cuSkggBP_`) dopasowany do nowych napisów Previous / Next (odstęp etykiety od tytułu teraz 20 px): Desktop 129 → **127**, Tablet i Tablet landscape 136 → **144 px**; Phone ukryty. Wzór: wysokość „tor napisów” minus wysokość sekcji (335 / 295). Zmiana odstępu o 1 px = pasek o 1 px.
+
 ### 2026-12-27 · Sun Creature robocza 4: paralaksa w pionowym zdjęciu Ewy ze Stworem - ✅ (opublikowane, wersja `c283dfe2d`)
 - Prośba Piotra: „w tym też paralax”. Ruch w pionie jak w dwóch szerokich zdjęciach, na komputerze, tablecie i telefonie. Ramka i układ bez zmian, natywnie.
 - Budowa: ramka `eWAghR3bO` (Clip, bez wypełnienia, proporcja 2:3) → „obraz (paralaksa)” `ZV7cdXhVS` (zdjęcie i alt tutaj). Kotwice: ramka (`#zdjecie-pionowe`) i `eFfjcQDEM` (`#zdjecie-pionowe-koniec`, 100vh, w zaczepie `Z59CACf92` na dole sekcji).
