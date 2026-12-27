@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Robocza 4: zakładka „Client” nazywa się „Partners” - ✅ decyzja Piotra
+- Nagłówek i nazwa warstwy: „zakładka: Partners” (`hbd3l2Vm0`), na wszystkich rozmiarach; opublikowane i sprawdzone na żywo. Starsze wpisy mówią jeszcze „zakładka Client”, chodzi o tę samą.
+- **Maila do Zarządu Zieleni o akceptację logotypu nie przygotowujemy** (Piotr: „Nie przygotowuj mi żadnego maila”). Nie wracać do tego bez jego prośby.
+
 ### 2026-12-27 · Praca nazywa się po angielsku „Solar Creature” (dawniej „Sun Creature”) i ma nowy opis - ✅ prośba Piotra (opublikowane, wersja `45a53aa49`)
 
 - **Nazwa:** w całym ED Official „Sun Creature” → „Solar Creature”: robocza 4 (H1, breadcrumb, nazwa w Details, alt zdjęcia), Work (Grid, List, dymki na mapie w „map frame”), `/work-proba-stopka`, CMS (Title (EN) i alty rysunków). Polska nazwa „Słoneczny Stwór” bez zmian. Starsze wpisy w tym pliku mówią jeszcze „Sun Creature” - to ta sama praca.
@@ -31,12 +35,12 @@ Tekst na stronie (wygładzony):
 > The project is organised by Centrum Myśli Jana Pawła II and Dzielnica Wisła.
 
 ### 2026-12-27 · Robocza 4, zakładka Client: trzy logotypy - ✅ prośba Piotra; 🟡 role instytucji do potwierdzenia przez Ewę
-- **Piotr:** trzej partnerzy: Centrum Myśli Jana Pawła II, Dzielnica Wisła, Zarząd Zieleni m.st. Warszawy. To jego słowa, Ewa jeszcze nie potwierdziła. Waha się, czy nazwać zakładkę „Partners” zamiast „Client”; na razie bez zmian.
+- **Piotr:** trzej partnerzy: Centrum Myśli Jana Pawła II, Dzielnica Wisła, Zarząd Zieleni m.st. Warszawy. To jego słowa, Ewa jeszcze nie potwierdziła. Waha się, czy nazwać zakładkę „Partners” zamiast „Client”; na razie bez zmian (później tego dnia zdecydował: Partners, wpis wyżej).
 - **Pliki** w `content/logo/klienci/`, wszystkie #000, bez tła:
   - `cmjp2-warszawa-black.svg`: ten sam oficjalny wektor co wcześniej, tylko kolor #231F20 → #000, żeby wszystkie trzy były równo czarne. Piotr przysłał PNG 300 x 82 z tym samym znakiem JP2, ale napisał, że lepszy ma zostać. Znak „instytucja kultury m.st. Warszawy” zostaje.
   - `dzielnica-wisla-black.svg`: przerysowane z PNG Piotra (256 x 256), litery z fontu Ubuntu Bold zamienione na krzywe, ramka jest częścią znaku. Zgodność sprawdzona nakładaniem. To nie jest oficjalny plik.
   - `zarzad-zieleni-warszawa-black.svg`: wersja 03 (czarna, pełna tarcza, na jasne tło), wycięta z oficjalnej księgi znaku: https://zzw.waw.pl/wp-content/uploads/2025/11/KSIEGA-ZNAKU-ZZW-2025.pdf.
-- **Księga Zarządu Zieleni prosi, żeby materiały partnerów z ich logotypem wysłać wcześniej do akceptacji: grafika@zzw.waw.pl.** Do zrobienia przez Ewę lub Piotra. Zasad dla znaku Dzielnica Wisła księga nie podaje.
+- **Księga Zarządu Zieleni prosi, żeby materiały partnerów z ich logotypem wysłać wcześniej do akceptacji: grafika@zzw.waw.pl.** Piotr zdecydował, że maila nie przygotowujemy. Zasad dla znaku Dzielnica Wisła księga nie podaje.
 - **Komponent `JXG_7P92N`:** nowe zmienne „Logo 2” `A8nTLQVdX` i „Logo 3” `zjU2kfs3y` (puste = nic się nie pokazuje). Wspólne dla obu układów, ustawia się raz. „lewa połowa (logo)” `quXbfsyEn` i „logo na telefonie” `z9lGRHfix` to teraz poziome stacki z Wrap, gap 24 / 32 px. Logo 2 i 3 są w ramkach `BQJg6CyiA` / `bjlCl6cIJ`, żeby przechodziły do drugiego rzędu razem.
 - **Wielkości:** wysokość na komputerze i tablecie 61 / 56 / 61 px, na telefonie 57 / 52 / 57 px. Tarcze z syrenką mają ten sam rozmiar, Wisła jest niższa, bo gruba ramka optycznie ją powiększa.
 - Wiersze tekstu: „Organisers: The Centre for the Thought of John Paul II, Dzielnica Wisła” i „Partner: Zarząd Zieleni m.st. Warszawy”. Zgodnie z opisem pracy od Piotra (27.12): „organised by Centrum Myśli Jana Pawła II and Dzielnica Wisła”.

@@ -545,10 +545,10 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] Ewa: zatwierdzić lub podmienić roboczy tekst Statement o Sun Creature (robocza 4, pod pierwszym zdjęciem): „A shepherd of clouds stands in the meadows by the Vistula, calling the rain to dry land.” (nowy z 2026-12-27; poprzedni w decisions.md).
 - [ ] Piotr: rozmiar Statement na telefonie, 22 (teraz) czy 24 px.
 - [x] Szerokie zdjęcia na telefonie (robocza 4): zostaje 5:4 (Piotr, 2026-12-27).
-- [ ] **Ewa: zleceniodawca do każdej pracy** (prośba Piotra, 2026-12-24), do zakładki Client. Przy Słonecznym Stworze potwierdzić: Centrum Myśli Jana Pawła II (źródła w decisions.md 2026-12-24).
+- [ ] **Ewa: zleceniodawca do każdej pracy** (prośba Piotra, 2026-12-24), do zakładki Partners (dawniej Client). Przy Słonecznym Stworze potwierdzić: Centrum Myśli Jana Pawła II (źródła w decisions.md 2026-12-24).
 - [x] Zakładka Client, Słoneczny Stwór: logotyp Centrum Myśli Jana Pawła II ze znakiem Warszawy wstawiony (2026-12-25).
 - [ ] Ewa potwierdza role trzech instytucji przy Słonecznym Stworze (Centrum, Dzielnica Wisła, Zarząd Zieleni).
-- [ ] Wysłać Zarządowi Zieleni stronę z ich logotypem do akceptacji (grafika@zzw.waw.pl, wymóg z księgi znaku); przy okazji zapytać o znak Dzielnica Wisła.
+- [x] ~~Wysłać Zarządowi Zieleni stronę z ich logotypem do akceptacji~~ - Piotr zdecydował 27.12: maila nie przygotowujemy.
 - [ ] Przed publikacją: Ewa pyta Centrum Myśli Jana Pawła II, czy możemy pokazać ich logotyp na jej stronie.
 - [ ] Dopracować wizualnie pozostałe zakładki na stronie pracy: Specifications, Press, Location (Piotr, 2026-12-24).
 - [ ] Solar Creature, telefon: odstęp akapitów opisu ustawiony roboczo na 24 px (było 0) - Piotr ma potwierdzić.

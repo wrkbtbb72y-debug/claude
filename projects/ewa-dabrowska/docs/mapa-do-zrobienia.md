@@ -41,7 +41,7 @@ Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
 | Szerokie zdjęcia: osobny kadr albo inne zdjęcie na telefon (Piotr: „później wrócimy”) | później |
 | Gdy robocza 4 będzie gotowa: przepiąć ją jako wzór podstron wszystkich prac w CMS, `/work/:slug` (Piotr 27.12; szablon `gPOasLPSY`) | 31.12, po dopracowaniu |
 | Zakładki Słonecznego Stwora: klient (potwierdzić Centrum Myśli Jana Pawła II), wymiary, artykuły | 31.12, od Ewy |
-| Zleceniodawca do każdej pracy (zakładka Client, z logotypem) | od Ewy |
+| Zleceniodawca do każdej pracy (zakładka Partners, z logotypem) | od Ewy |
 | Sekcja o lokalizacji na 4 stronach (Herd, Słoneczny Stwór, Pełzacze, Kłos) | 31.12 |
 | Opisy prac: w Official puste (teksty są w ED robocze, czekają na akceptację Ewy) **[K 3]** | 31.12 |
 | Krótkie teksty: brak w 4 pracach, Słoneczny Stwór ma tekst Płanetnika **[K 3]** | 31.12 |
