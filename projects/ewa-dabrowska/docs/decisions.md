@@ -7,8 +7,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ### 2026-12-27 · Figma: aktualne makiety strony projektu osobno na górze i 5 propozycji Specifications - 🟡 układ czeka na wybór Piotra
 - **Aktualne makiety** (prośba Piotra): sekcja „AKTUALNE - strona projektu” `1096:632` na samej górze strony `961:3`, od lewej Desktop `1068:904`, Tablet `1068:1216`, Mobile `1068:1528` (te same ID co wcześniej). Mają układ Partners 10B i w Specifications „Status: Permanent installation” w miejscu Dimensions. Wszystko niżej, pod napisem „STARSZE MAKIETY I PROPOZYCJE (nieaktualne)”, to archiwum; nic nie usunięto.
-- **Propozycje Specifications, Desktop** (sekcja `1096:638`, na prawo od aktualnych), każda z otwartą zakładką Specifications NAD Partners: 1. ramki jak w Partners `1096:703`; 2. cztery kolumny z pionowymi kreskami `1096:764`; 3. trzy kolumny równo nad ramkami Partners `1096:823` (polecana; materiał i rok razem: „Reed, 2026”); 4. cztery kolumny do lewej `1096:885`; 5. wiersze na całą szerokość `1096:946`. Na całej stronie: 3 `1096:953`, 1 `1096:1222`.
-- Aktualne makiety i Framer mają nadal kolejność Partners, Specifications. Zamiana kolejności, tablet i telefon dopiero po wyborze. Zrzut: pliki projektu `ewa-dabrowska/specifications-uklady/`.
+- **Propozycje Specifications, Desktop** (sekcja `1096:638`, na prawo od aktualnych), każda z otwartą zakładką Partners u góry i Specifications pod nią (kolejność jak w aktualnych makietach, poprawka Piotra: „partners jest nad specifications”): 1. ramki jak w Partners `1096:703`; 2. cztery kolumny z pionowymi kreskami `1096:764`; 3. trzy kolumny równo pod ramkami Partners `1096:823` (polecana; materiał i rok razem: „Reed, 2026”); 4. cztery kolumny do lewej `1096:885`; 5. wiersze na całą szerokość `1096:946`. Na całej stronie: 3 `1096:953`, 1 `1096:1222`.
+- **Kolejność zakładek bez zmian: Partners, Specifications, Press, Location.** Tablet i telefon dopiero po wyborze. Zrzut: pliki projektu `ewa-dabrowska/specifications-uklady/`.
 
 ### 2026-12-27 · Partners z ramkami (10B) we Framerze, robocza 4 - ✅ zgoda Piotra („tak”); 🟡 NIEOPUBLIKOWANE, publikacja zablokowana limitem transferu
 
