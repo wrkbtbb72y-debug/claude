@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-27 · Assets w ED Official: usunięte nieużywane pozycje - ✅ prośba Piotra
+- Piotr: „usun we framerze wszystkie komponenty i assety ktore nie sa nigdzie juz wykorzystywane na stronie”. Użycie sprawdzone we wszystkich stronach, szablonach, stronach Design, CMS i innych komponentach.
+- Usunięte komponenty (9): „test hover 1” do „test hover 8”, „Home test B - lista z rysunkiem”.
+- Usunięte style tekstu (2): Serif XS `ZqAUi0g_P`, Sans Breadcrumb Medium `gkI_aML8x`. Kolory (2): Muted `QnKzT9KpQ`, drugi Line `Lgw6mIbcg` (zostaje używany Line `grRLMTkH4`, ta sama wartość). Podlinkowany z ED robocze Tile button (pill) `E7fEczoqfDCC5Tpc6Di6` (lokalny `LYr1HoRY6` zostaje).
+- Usunięte puste foldery: Workspace oraz Footer w Text Styles.
+- Zostawione, do decyzji Piotra: szablony „Navi-Footer (robocza 2)” `ZHcRxIssE` i „(robocza 3)” `N_JvsmWJG` (żadna strona ich nie używa).
+- Zostawione celowo: komponenty „Grafika · …” (strona „grafiki”), warianty przycisków widoczne tylko na „Buttony”.
+- Strony obejrzane na canvasie po usunięciu (3 szerokości), bez zmian. Nie opublikowane: na żywej stronie nic by się nie zmieniło, a na robocza 4 były w tym czasie niepublikowane zmiany Piotra. Cofnięcie: historia wersji Framera.
+
 ### 2026-12-27 · Home, grafiki liniowe: wariant A na prawdziwej Home - ✅ wybór Piotra (opublikowane, wersja `fff39beeb`)
 - Piotr: „przenies te obrazki do oficjalnej strony home”, ze zrzutem `/home-test-a`. Zamyka wybór A / B / C / D z 22.12 i temat urozmaicenia wierszy Practice.
 - ED Official, Home `augiA20Il`: po jednym SVG w istniejących wierszach `practice-row`, bez innych nowych warstw: dzik `ylZjdNRp7` (`XGAIvuQ9w`), leżąca bogini `nqnrtfiS9` (`ciV6C2k4m`), ślimak `mARQUQmlg` (`ghMBykLox`), Singers from Cered `dGTycSu2L` (`ZdBuDcrn9`).

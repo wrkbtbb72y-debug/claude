@@ -239,7 +239,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
   Potem **ujednolicić na całej stronie** (Piotr, 2026-12-19: teraz raz jest „work”, raz „project”) - teksty, przyciski
   (np. „Explore Works”, „See the work”), menu, adresy stron (`/projects`, `/prace`).
 - [ ] **Wygląd listy projektów w widoku List** na `/projects` (prośba Piotra, 2026-12-19) - opracować projekt wyglądu.
-  - 2026-12-22: zrobione 8 stron testowych z efektami najechania (draft, ścieżki `/test-hover-1` … `/test-hover-8`, widok List od wejścia). Czeka na wybór Piotra. **Przed publikacją usunąć strony testowe i komponenty „test hover …”.** Film Wszechkarmicielki w okienku: na razie nie (Piotr, 2026-12-22).
+  - 2026-12-22: zrobione 8 stron testowych z efektami najechania (draft, ścieżki `/test-hover-1` … `/test-hover-8`, widok List od wejścia). Czeka na wybór Piotra. Strony testowe i komponenty „test hover …” usunięte (27.12). Film Wszechkarmicielki w okienku: na razie nie (Piotr, 2026-12-22).
   - 2026-12-22: dziewiąty wariant „hover ostateczny” (`/hover-ostateczny`, szkic) - składany na życzenie Piotra. Do sprawdzenia w Preview: czy opóźnienie 0,4 s (wcześniej 0,2 s, za mało) wystarcza, żeby zdjęcia nie migały przy przewijaniu. Do decyzji: czy nowe rysunki Pełzaczy i Państwa Gąbczakowie wstawić też na strony tych prac (pole Graphic) i do kafelka Pełzaczy w Locations. ✅ Przeniesione na `/work` 2026-12-22 (Preview do sprawdzenia przez Piotra; bez kresek między wierszami - decyzja Piotra). Strony-szkice do usunięcia po zgodzie Piotra; **komponentu „hover ostateczny” NIE usuwać**, używa go `/work`.
   - [x] 2026-12-25: wersja „(auto)” na `/work` z zasadą Piotra: wiersze 1-4 pod, od 5 nad, a przy górze ekranu pod (design-system, decisions).
   - [x] 2026-12-25: naprawione niewidoczne obrazki na hover (Z Index Overlayów 3 → 9). Opublikowane 2026-12-26.
@@ -271,7 +271,8 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 
 ## P0 — przed publikacją
 
-- [x] Usunąć kopie Home (27.12, nie ma już żadnej). Do sprawdzenia: czy w Assets został komponent „Home test B - lista z rysunkiem” `FbCsNSJWn`, do usunięcia.
+- [ ] Szablony „Navi-Footer (robocza 2)” i „(robocza 3)” nie są używane na żadnej stronie: usunąć, jeśli Piotr potwierdzi.
+- [x] Usunąć kopie Home (27.12, nie ma już żadnej). Komponent „Home test B - lista z rysunkiem” usunięty z Assets 27.12.
 - [ ] **Link do mapy Słonecznego Stwora** - przycisk „See on Map” (`SrR4aksza`) i „See more” w panelu Locations nie mają linku.
       Kandydat z works.csv: https://maps.app.goo.gl/QPedJZPHeYAULs4K9 - do potwierdzenia przez Piotra / artystkę.
 - [x] **Licencje fontów.** Zamknięte 2026-12-09: ABC Diatype → Instrument Sans, ABC Arizona Mix Condensed → Instrument Serif (oba Google Fonts). Fonty Trial zostają tylko na tablicy „Fonty - propozycje zamienników”.
