@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Home, Practice: ślimak rysuje się kreska po kresce, głowa olmecka lekko się obraca (Piotr)
+- **Ślimak** (`mARQUQmlg`, Drawing & Stop-Motion) nie miał wcześniej animacji. Piotr poprosił o ruch; Claude wybrał rysowanie, bo Piotr mówił wcześniej, że ślimak ma być czytelny jako coś rysowanego (wariant H).
+  Cykl 8 s: cały rysunek, 0,5 s znika, 3,8 s rysuje się od nowa (muszla, łuki w środku, kolce, ogon), potem 3,6 s stoi cały. Kształt i grubość linii bez zmian.
+  Nowa kopia na „grafiki”: `aBBoMrC_H` (svg `eBxG6ZoiF`). Generator: `snail`, czasy w tablicy `SNAIL`.
+- **Głowa olmecka** (`nqnrtfiS9`, kopia `SdPq97hFE`): za spojrzeniem w lewo głowa lekko obraca się w lewo (ok. 8 stopni, 0,6 s), zostaje tak ok. 1,1 s i wraca. Podstawa stoi.
+  Cykl 6,5 s (było 6), oczy zamknięte 2,3 s. Wartości: `ANGLE`, `frames3`, `BLINK`. Zastępuje „Głowa się nie rusza” z wpisu niżej.
+- Wgrane osobno na Desktop, Tablet i Phone. Sprawdzone w Chromium w czasie rzeczywistym, nie w Preview. Nieopublikowane.
+
 ## 2026-12-28 - Stopka na telefonie: nowa ikona Facebooka (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
 - Ikona z obrazka Piotra przerysowana do SVG (`content/ikony/facebook-stopka.svg`, siatka 24): kwadrat z obrysem, pełne „f” z prawej, sięga dolnej krawędzi.
 - Podmieniona tylko maska w `vLnP2vZwM` (szablon Navi-Footer, widoczne na telefonie, ≤ 809 px). Ramka 20 × 20 px, zewnętrzny wymiar kwadratu (20,6 / 24), kolor (Text Black) i aria-label bez zmian. Linku i hovera nie miała i nie ma.
