@@ -41,7 +41,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - ⚠ Po każdej zmianie zmiennych w tym szablonie sprawdzić pasek na wszystkich stronach. Zmiana wartości domyślnej potrafi przestawić stronę, która miała tę samą wartość (Home zmienił się wtedy na czarny i trzeba go było ustawić ponownie).
 - ⚠ Preview otwierać przyciskiem play z canvasu. Po wejściu linkiem z `view=preview` strony biorą wartości domyślne szablonu, więc teraz Home ma tam ciemny, niewidoczny pasek.
 - Sprawdzone w Preview: robocza 4 na 1200 / 820 / 390 (też powrót w górę i stopka na 820), Home na 1200 / 820 / 390, Work, About i strona pracy z CMS na 1200. Work i About na tablecie i telefonie tylko na canvasie.
-- Pytanie o białe napisy nad ciemnym zdjęciem na roboczej 4 dalej czeka na decyzję Piotra.
+- **Białe napisy w pasku nad ciemnym zdjęciem: na razie nie robimy** (Piotr, 2026-12-28). Pasek zostaje ciemny; wracamy do tego tylko, gdy Piotr sam o to poprosi.
 
 ### 2026-12-28 · Robocza 4: porządki i mniej stylów tekstu - ✅ wybór Piotra na karcie (we Framerze, NIEOPUBLIKOWANE)
 - Zakres z `audyt-robocza-4.md`: A1, A3-A7, C1-C4. Zrzuty z canvasu 3 szerokości porównane przed / po: wysokość strony ta sama na Desktop i Tablet, na Phone -4 px. **Preview niesprawdzone** (przeglądarka na komputerze Piotra niezalogowana do Framera).
@@ -79,7 +79,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Przy okazji: „Back to Top” na roboczej 4 nie działał (pusty link), ustawiony na `#intro`.
 - Usunięte: strony `/work-proba-stopka` i `/work-proba-stopka-paralaksa` z szablonami `N8_0UP9CT` i `mpHE4oUxu`. Szablon `gPOasLPSY` nieużywany, zostaje.
 - Sprawdzone w Preview (okno 782 px): Work i Home 1200 / 820 / 390 (na Home przy 820 i 390 sam ruch, nie koniec strony), About i robocza 4 1200 / 1024 / 820 / 390. Niesprawdzone: prawdziwy telefon, Safari, `/work/:slug`.
-- ⚠ Pasek bez tła na roboczej 4 przy scrollu w górę nad ciemnym zdjęciem: czarne „Work / About / Contact” prawie niewidoczne. Czeka na decyzję Piotra.
+- ⚠ Pasek bez tła na roboczej 4 przy scrollu w górę nad ciemnym zdjęciem: czarne „Work / About / Contact” prawie niewidoczne. Piotr 2026-12-28: białych napisów na razie nie robimy.
 - Zastępuje: „nie używać wspólnego szablonu na stronie pracy, tylko `gPOasLPSY`” (starsze wpisy).
 
 ### 2026-12-28 · Robocza 4: zakładka Location z mapą (wariant 3) - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
