@@ -5719,3 +5719,13 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Na Work w gallery-tab `w78pDJNZW` i list-tab `klgXCk_om` są po dwie instancje (aktywna i nieaktywna), widoczność ze zmiennej strony `yCNS6gv4T` jak wcześniej; kliknięcie dalej na ramce zakładki. Stare etykiety i SVG usunięte, padding zakładek 0. Kopia na stronie Design „Buttony” bez zmian.
 - Sprawdzone w Preview (1200 / 810 / 390): odległość od liter zgodna z nawigacją do ok. 0,5 px, animacja i przełączanie działają, nic nie przycięte. Nieopublikowane.
 - 28.12, później: kreska pod linkami nawigacji (Nav link) ma opacity 60% (było 50%), we wszystkich stanach (Piotr). Grid / List bez zmian (rysowana kreska, opacity 80%).
+
+## 2026-12-28 - Jedna strzałka-komponent w Explore Works, Read more i View selected works (NIEOPUBLIKOWANE)
+- **Prośba Piotra:** przyciski z „kreską” jak Explore Works mają mieć jednakową odległość kreski od prawego dolnego rogu napisu i to samo zachowanie na hover; najlepiej jeden komponent kreski z animacją w środku. „Kreska” zrozumiana jako rysowana strzałka (te przyciski nie mają podkreślenia).
+- Nowy komponent „Strzałka rysowana (kreska)” `E6xhKWwGt`: Spoczynek `fgMfWanRJ`, Hover `Vc3ybBiw8` (kształt, ruch po łuku i 0,35 s przeniesione bez zmian z `wci2F3QUS`; grot `FyrWjt0pO`, maska `ERrvU2Yaa`, linia `oRCqCBRLi`). ID `lcxjbJWuf`, `h0nT_Il5Z`, `LORRsEgmV`, `G2iXyB9XD` z wcześniejszych wpisów już nie istnieją.
+- **Odległość:** right −19, bottom −4 od napisu we wszystkich trzech i na każdej szerokości. Wcześniej pozycja była liczona od góry napisu, a w Read more od lewej, więc na mniejszych szerokościach odległości się różniły. Desktop: ok. 0,4 px niżej niż było, telefon: ok. 2 px bliżej napisu.
+- **Explore Works** `Fbcd_RtFK`: strzałka `aQYxlQUAo` w komponencie `wci2F3QUS`, nowe zmienne Kolor napisu `OjxjzvJUw` i Krycie strzałki `T3BdNdeFr`. Wygląd i jaśnienie bez zmian.
+- **Read more:** instancja `wci2F3QUS` = `GBFmPrYAV` w `rjtIbkVxZ` (biała także w spoczynku). Stare `dFlKp6nsT` i `zVbjLx00C` ukryte, nie usunięte.
+- **View selected works:** strzałka `ZVB3xz_sG` w Intro Subtext, nowy stan hover `uT3QZEeIO` dla wariantu 2, pole najechania `Z4uU6ZXyj` obejmuje strzałkę.
+- Sprawdzone w Preview: 1200 px hover i powrót we wszystkich trzech; 390 px tylko wygląd Read more. Tablet tylko na canvasie (Read more).
+- ⚠ Read more i View selected works nie mają podpiętego linku.
