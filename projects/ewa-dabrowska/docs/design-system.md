@@ -48,9 +48,10 @@ Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekc
 | Styl | ID | Krój | D / T / P | Interlinia | Tag | Gdzie |
 |---|---|---|---|---|---|---|
 | Serif XL | `M58DMX1xc` | Instrument Serif 400 | 132 / 100 / 56 | 80% | h1 | hero na Home (biały) |
-| Serif L | `SMF_u1Uak` | Instrument Serif 400 | 48 / 40 / 36 | 120% | h1 | tytuł strony (Work, About), nazwa pracy na jej stronie |
-| Serif M | `XPPeAIioJ` | Instrument Serif 400 | 36 / 32 / 30 | 120% (T 140%) | h2 | cytaty, nagłówki sekcji, Media / Themes / Materials, e-mail, nazwa pracy w Details |
-| Serif S | `Q3bQosXBo` | Instrument Serif 400 | 24 / 24 / 22 | 120% | h3 | lista Practice, nazwy prac na `/work` (List i Grid) i Home, tytuły na kafelkach miejsc, wartości w Specifications na robocza 4 (tam tag p) |
+| **Serif XL** (do 28.12 Serif L; ⚠ ta sama nazwa co hero) | `SMF_u1Uak` | Instrument Serif 400 | 48 / 40 / 36 | 120% | h1 | tytuł strony (Work, About), nazwa pracy na jej stronie |
+| **Serif L** (do 28.12 Serif M) | `XPPeAIioJ` | Instrument Serif 400 | 36 / 32 / 30 | 120% (T 140%) | h2 | cytaty, nagłówki sekcji, Media / Themes / Materials, e-mail, nazwa pracy w Details |
+| **Serif M** (nowy, Piotr 28.12) | `z2K7O_qxH` | Instrument Serif 400 | 28 / 24 / 20 | 120% | h3 | na próbę: tytuły Practice na Home |
+| Serif S | `Q3bQosXBo` | Instrument Serif 400 | 24 / 24 / 22 | 120% | h3 | nazwy prac na `/work` (List i Grid) i Home, tytuły na kafelkach miejsc, wartości w Specifications na robocza 4 (tam tag p) |
 | Sans | `hlV5_YYPM` | Instrument Sans 400 | 16 / 16 / 14 | 140% | p | opisy, okruszki, rok i miejsce, przyciski, linki w stopce, PL i „/” |
 | Sans Medium | `LJseoCv22` | Instrument Sans 500 | 16 / 16 / 15 | 140% | p | numery prac, aktywne Grid / List |
 | Sans Link | `DqNWHRW9F` | Instrument Sans 400 | 16 / 16 / 15 | 140% | p | linki podkreślone (kreska 80%: rgba(27,27,27,0.8); rysowane kreski opacity 0.8), miejsce na mapie i kafelku, aktywny język |
@@ -58,7 +59,9 @@ Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekc
 | Serif Statement (roboczy) | `rUQ4NsN7M` | Instrument Serif 400 | 32 / 28 / 22 | 140% | p | zdanie pod pierwszym zdjęciem (wyśrodkowane) na robocza 4, nazwa miejsca w Location (na warstwie wyrównana do lewej, h3); folder „fonty robocze” `cMbWcaX_C`, dodany 2026-12-24 |
 | Serif XS robocze | `dF0AvVlI9` | Instrument Serif 400 | 22 / 20 / 18 | 150% | p | opis w Details na robocza 4; odstęp akapitów 12 / 12 / 12 |
 
-- Nowy tekst dostaje jeden z tych 10 stylów. Bez ręcznych rozmiarów, bez wersalików, bez nowych presetów „na jeden raz”.
+- ⚠ **Nazwy zmienione przez Piotra 28.12.** We wpisach sprzed tej daty „Serif L” = dziś Serif XL (48 px), „Serif M” = dziś Serif L (36 px). Pewne jest ID.
+- ⚠ Kolory stylów Serif są tymczasowo zmienione (28.12), oryginały w `decisions.md`.
+- Nowy tekst dostaje jeden z tych 11 stylów. Bez ręcznych rozmiarów, bez wersalików, bez nowych presetów „na jeden raz”.
 - Kolor presetów to Text Black (Serif XL biały). Na ciemnym tle jasny kolor ustawia się na warstwie, **także na Phone / Tablet** (repliki mają własne nadpisania; po zmianie koloru presetu sprawdzić cytat na Home).
 - Podkreślenia rysowane mają stałą szerokość: „Read more” `uQzebqCsa` 79 / 79 / 74 px, „Get in touch” `gGN8_IW__` 80 / 80 / 74 px. Po zmianie rozmiaru Sans / Sans S sprawdzić, czy pokrywają tekst. Strzałka w hero `FkWyMEgp5`: centerAnchorX 50.65% / 50.95%, Phone left 102 px.
 - Stare presety (Heading 2-4, Body 1-3, Caption…, Button…, Footer…, Links, Work Title, Works List Title) usunięte lub przemianowane; mapowanie w `typografia.md`.
@@ -204,13 +207,13 @@ Przyjęte przez Piotra 2026-12-24: wszystkie zasady z lekcji Klika 7.07 i 7.08 o
 | Co | Elementy | Styl tekstowy |
 |---|---|---|
 | Styl linku | Go Back, okruszek All Works, All works, EN / PL, Instagram, Facebook, Site credits, Grid / List, miejsce z pinezką | Sans (jest) |
-| Styl linku | mail | Serif M (jest) |
+| Styl linku | mail | Serif L, 36 px (jest) |
 | Komponent z etykietą | menu Work / About / Contact, See the work, View selected works, Explore Works, Read more, Back to Top, dymek na mapie, Previous / Next | Button (nowy, 16 px, telefon 15) |
-| Tytuł w Previous / Next | nazwa pracy | Serif L (jest) |
-| Komponent bez zmiany stylu | Zakładka (Serif M), kopiowanie maila i ikony social (bez tekstu) | - |
+| Tytuł w Previous / Next | nazwa pracy | Serif XL, 48 px (jest) |
+| Komponent bez zmiany stylu | Zakładka (Serif L, 36 px), kopiowanie maila i ikony social (bez tekstu) | - |
 
 - Reguła podziału: sam tekst = styl linku; tekst ze strzałką, ikoną, ramką albo rysowaną kreską = komponent, bo styl linku zmienia tylko tekst, nie ikonę. Wyjątek: menu to sam tekst, ale też komponent (M3 6.02).
-- Razem 4 style tekstowe zamiast 7: Sans, Button, Serif M, Serif L. Style linków: 2 zamiast 5 (bez podkreślenia i podkreślony).
+- Razem 4 style tekstowe zamiast 7: Sans, Button, Serif L, Serif XL (nazwy po 28.12). Style linków: 2 zamiast 5 (bez podkreślenia i podkreślony).
 - Do sprawdzenia przy robieniu: menu na ciemnym tle (kolor idzie ze zmiennej komponentu navi-top), Current przy EN / PL i Grid / List, oraz czy obecny hover „Sans Link Underline” używa opacity 0, a nie None.
 
 ## Komponenty
