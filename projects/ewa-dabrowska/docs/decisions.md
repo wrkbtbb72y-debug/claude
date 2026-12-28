@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Home, Practice: kontur rysunków 1 px (komputer, tablet) i 0,8 px (telefon) (Piotr)
+- Było 1,25 / 1,25 / ok. 1,06 px faktycznej grubości na ekranie. Linie wewnętrzne pocienione w tej samej proporcji.
+  Najcieńsze są kreski w ciałach śpiewaczek: ok. 0,78 px, telefon 0,63 px.
+- Wartości `stroke-width` w SVG różnią się, bo każdy rysunek ma inną skalę (są w `tools/ruch-home/generate.mjs`; ślimak `mARQUQmlg`
+  0,946 / 0,871, telefon 0,976 / 0,9; usta śpiewaczek 0,774, telefon 0,887).
+- Kopie ruchu na „grafiki” (śpiewaczki, dzik, głowa) też pocienione. Oryginały bez zmian. Opacity 50% i animacje bez zmian. Nieopublikowane.
+
 ## 2026-12-28 - Home, Practice: rysunki opacity 50% zamiast 70% (Piotr)
 - Wszystkie cztery rysunki na 3 szerokościach. Nieopublikowane.
 

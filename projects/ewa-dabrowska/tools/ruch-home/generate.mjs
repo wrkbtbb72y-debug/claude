@@ -119,5 +119,5 @@ for (let n = 1; n <= 7; n++) { t3.push(1.9 + n / 10); u3.push(1 - ease(n / 7)) }
 const kt3 = ` begin="${START}s" keyTimes="${t3.map((t) => +(t / BLINK).toFixed(5)).join(";")}"`
 const show = (min) => `<animate attributeName="opacity" dur="${BLINK}s" repeatCount="indefinite" calcMode="discrete"${kt3} values="${u3.map((u) => (u < min ? 0 : 1)).join(";")}"/>`
 const olmec = (a, b) => svg("0 0 66 64", 66, 64, `<path stroke-width="${a}" d="${OLMEC_THICK}"/><path stroke-width="${b}" d="${OLMEC_THIN}"/><g stroke-width="${b}" opacity="0">${show(0.01)}${LIDS.map(([p, q, iris]) => `<path d="${p}">${anim(u3.map((u) => mix(p, q, u)), BLINK, kt3)}${iris ? show(0.6) : ""}</path>`).join("")}</g>`)
-const files = { "singers-desktop": singers(1.051, 0.968, 0.823), "singers-phone": singers(1.274, 1.174, 0.998), "boar-desktop": boar(1.262, 1.163), "boar-phone": boar(1.383, 1.275), "olmec-desktop": olmec(1.25, 1.152), "olmec-phone": olmec(1.371, 1.264) }
+const files = { "singers-desktop": singers(0.841, 0.774, 0.658), "singers-phone": singers(0.962, 0.887, 0.754), "boar-desktop": boar(1.01, 0.93), "boar-phone": boar(1.044, 0.962), "olmec-desktop": olmec(1, 0.922), "olmec-phone": olmec(1.035, 0.954) }
 for (const [n, s] of Object.entries(files)) { fs.writeFileSync(`${out}/${n}.svg`, s); console.log(n, s.length) }
