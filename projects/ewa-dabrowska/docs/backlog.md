@@ -16,6 +16,11 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 ## Home, wiersze Practice (2026-12-28)
 - [ ] Piotr wybiera rysunki i animacje (warianty A-L) oraz wysokość wierszy; potem wdrożyć i sprawdzić w Preview. Szczegóły: `decisions.md` 2026-12-28.
 
+## Jedna rysowana strzałka (2026-12-28)
+- [x] „Explore Works” i „Read more” na Home.
+- [ ] „View selected works”: czeka na odpowiedź Piotra. Potem odświeżyć przykłady na stronie Design „Buttony”.
+- [ ] Po akceptacji strzałki usunąć ukryte: `FkWyMEgp5` (stara strzałka), `uQzebqCsa` (podkreślenie Read more). Sprawdzić w Preview.
+
 ## PRZEGLĄD TEMATÓW - ED Official (2026-12-19, lista Piotra)
 
 > **Skrót według stron i terminów: `mapa-do-zrobienia.md`, [mapa graficzna](https://claude.ai/artifact/GpWN34QkuKtWvtEXSjPLKx) (2026-12-23).** Nowe punkty dopisuj w obu miejscach.
