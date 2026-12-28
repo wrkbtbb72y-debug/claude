@@ -5,6 +5,20 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Nowa skala Serif i Statement połączony z Serif M - 🟡 próba, Piotr ogląda (we Framerze, NIEOPUBLIKOWANE)
+- **Pomysł Piotra:** teksty z Serif Statement przechodzą na Serif M, Statement zostanie usunięty. Zgoda na próbę („ok”). **Statement `rUQ4NsN7M` usunąć dopiero po zatwierdzeniu efektu.**
+- Zastępuje rozmiary Statement z propozycji niżej.
+
+| Styl | Było D / T / P | Jest |
+|---|---|---|
+| Serif M `z2K7O_qxH` | 28 / 24 / 20, 120% | 28 / 26 / 24, 130% |
+| Serif S `Q3bQosXBo` | 24 / 24 / 22, 120% (dwa progi: 810 i 0) | 24 / 22 / 20, 120% (trzy progi) |
+| Serif L `XPPeAIioJ` | 36 / 32 / 30, 120 / 140 / 120% | te same rozmiary, 120% wszędzie |
+
+- **Przepięte ze Statement na Serif M** (wszystkie breakpointy / warianty): lead na About `N6gdawDie` i słowa `fcweGxiW8`; zdanie na stronie pracy `uz0uHBhO4` i roboczej 4 `sHMbGknbc`; nazwa miejsca w Location `uELETuAPQ`. Tagi (p, p, p, p, h3) i wyrównanie zostają jak były; Statement był wyśrodkowany w samym stylu, więc na `uz0uHBhO4` i `sHMbGknbc` wyśrodkowanie trafia na warstwę.
+- **Miejsca zależne od wysokości tekstu, poprzednie wartości:** `text row` Practice 280 / 246 / 230 px (telefon ustawiony na 214); `scrollMarginTop` nazwy pracy `ndUCVYkpc` i `gtjOA8qZZ` -83 / -85 / -76; padding-bottom wiersza About `Zl7x1yq0C` 11 / 12 / 0 px.
+- **Kolory próbne:** przepięte teksty zielone jak Serif M. Przy przywracaniu kolorów `N6gdawDie` i `fcweGxiW8` wracają do wartości z `kolory-serif-oryginaly.json`, pozostałe biorą kolor ze stylu Serif M.
+
 ### 2026-12-28 · Skala stylów Serif na trzech szerokościach - 🟡 propozycja, czeka na Piotra (nic nie zmienione)
 - **Pytanie Piotra:** czy rozmiary są dobre na każdym breakpoincie i proporcjonalne do siebie.
 - Obejrzane na zrzutach canvasu Home, Work, About, `/work/:slug` (Tablet: bez Work). Proponowane rozmiary policzone, nie wypróbowane.
