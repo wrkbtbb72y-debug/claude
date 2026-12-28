@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Assets: nieużywane style tekstu (prośba Piotra) - ✅ nic do usunięcia
+- Sprawdzone użycie wszystkich 10 stylów tekstu w całym ED Official (strony, szablon, komponenty z wariantami, 3 szerokości, CMS, kod): każdy jest w widocznym tekście na stronach docelowych, a nie tylko na roboczej 4, w archiwum czy na „Buttony”. Żaden styl nie został usunięty.
+- Najrzadsze: Serif XS (tylko opis na stronie pracy, `/work/:slug` i robocza 4), Serif XXL (tylko hasło na Home), Sans Medium (tylko Work).
+- Usunięty pusty wpis po Serif Statement (`entity-ref-rUQ4NsN7M`) w folderze Assets „fonty robocze”. Puste wpisy po trzech usuniętych szablonach (`gPOasLPSY`, `N8_0UP9CT`, `mpHE4oUxu`) zostały.
+- Style linków, nic nie zmienione: „Sans Link Underline” `HRmu0PwHt` jest tylko na „Buttony”, „Back Link” `d0WMtOXWj` tylko na „Buttony” i w archiwum `/work-archive`.
+
 ## 2026-12-28 - Home, Practice: poprawki ruchu po obejrzeniu w podglądzie (Piotr)
 - Dzik: nogi stoją nieruchomo (kopytka, boki, kreski na nogach), unosi się tylko tułów, 3 j. zamiast 5. Zwrot głowy bez zmian.
 - Głowa olmecka: oczy co 6 s (pierwszy raz 4,6 s po załadowaniu), otwarte szerzej, 2,7 s razem z ruchem. Poprzednio co 12 s,
