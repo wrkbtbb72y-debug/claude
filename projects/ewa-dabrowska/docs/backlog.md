@@ -165,8 +165,10 @@ Sekcja `sB2PiVwIF` miała 27 warstw, da się zejść do ok. 22 bez zmiany dział
   - Strona `F20MaSfns` „Work (PRÓBA - stopka nakrywa mapę)”, szablon `N8_0UP9CT` „Navi-Footer (PRÓBA - stopka nakrywa mapę)”, stopka `zmrXrcore`, spacer `AV9P22qo1`. Obecny /work i wspólny szablon nieruszone.
   - **Odrzucona:** usunąć stronę i szablon próbny. **Przyjęta:** przenieść zmiany na /work (spacer 200vh + szablon), usunąć stronę próbną. **Przed zaliczeniem kursu strony próbnej nie może być na żywo** (jest w mapie strony).
   - Sprawdzone przy 1920, 1280, 820 i 393: mapa stoi, stopka ją nakrywa, link Contact, linki w stopce (komputer).
-- [ ] **Próba 2 (2026-12-28), czeka na ocenę Piotra w Preview:** Locations odjeżdża do góry, stopka jedzie za nią, treść stopki z paralaksą. Samo nakrycie Piotr odrzucił. Strona `OACWuIbBf` `/work-proba-stopka-paralaksa` (Draft), szablon `mpHE4oUxu`, warstwa z efektem `aeEc2ioXh`. Szczegóły: decisions.md, 2026-12-28.
+- [x] **PRZYJĘTA 28.12 i przeniesiona na wszystkie strony, obie próby usunięte (decisions.md, 2026-12-28).** Próba 2: Locations odjeżdża do góry, stopka jedzie za nią, treść stopki z paralaksą. Samo nakrycie Piotr odrzucił. Strona `OACWuIbBf` `/work-proba-stopka-paralaksa` (Draft), szablon `mpHE4oUxu`, warstwa z efektem `aeEc2ioXh`. Szczegóły: decisions.md, 2026-12-28.
   - **Przyjęta:** na /work podpiąć szablon próby 2 (spacer 100vh bez zmian), potem usunąć obie strony próbne i szablon próby 1. **Odrzucona:** usunąć też szablon próby 2.
+- [ ] Robocza 4: pasek nawigacji bez tła jest nieczytelny nad ciemnymi zdjęciami przy scrollu w górę - decyzja Piotra.
+- [ ] `/work/:slug`: „Back to Top” ma pusty link; ustawić przy przepinaniu roboczej 4 na wzór prac.
 - Ocena przed próbą: da się natywnie. Symulacja w przeglądarce na /work (1280, 820, 393, 375 × 600) działa: mapa stoi, stopka wjeżdża od dołu, długość strony, nawigacja nad stopką i link Contact bez zmian.
   - Szablon: „Footer” `Ov5Codofq` ze sticky bottom na **absolute, dół 0, z-index 9** (main ma 8). Tylko w kopii szablonu Navi-Footer, bo oryginał mają Home, About i strony prac.
   - Strona: spacer `Z9WQGTWHJ` ze 100vh na **200vh** (najpierw odjeżdża ostatni kafelek, potem wjeżdża stopka). Nowych warstw 0.
