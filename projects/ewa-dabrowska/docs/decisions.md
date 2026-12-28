@@ -5780,3 +5780,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Piotr:** „tak” na pytanie, czy podpiąć Read more do About, a View selected works do Work.
 - Read more `GBFmPrYAV` → `/3.-about`, View selected works `FmsctfxQ7` → `/2.-work` (ten sam adres co Explore Works). Tablet i Phone dziedziczą linki. Otwierają się w tej samej karcie.
 - Sprawdzone kliknięciem w Preview na 1200 px; Tablet i Phone tylko wartości linków.
+
+## 2026-12-28 - About: zdjęcie Ewy na Phone na całą szerokość kolumny (nieopublikowane)
+- **Piotr:** „Na mobile to zdjęcie na całą szerokość kolumny”.
+- **Wykonanie:** ramka zdjęcia `pFjenpbkA` na Phone: szerokość 280 px → Fill (1fr), wysokość 358 px → Auto, bez sztywnej proporcji (jak na Desktop i Tablet; zdjęcie w środku ma wysokość z proporcji pliku). Przy 390 px: 358 × ok. 467 px (było 280 × 358). Desktop i Tablet bez zmian.
+- Uwaga: breakpoint Phone na About sięga do 809 px, więc na szerokich telefonach / małych tabletach zdjęcie rośnie razem z kolumną (do ok. 777 px szerokości).
+- Sprawdzone na zrzucie z canvasu (390 px): wiersze kategorii pod zdjęciem na miejscu. Bez Preview, nie opublikowano.
