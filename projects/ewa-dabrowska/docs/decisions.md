@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Work (Grid): The All-Nourisher najpierw gra film poklatkowy, potem zostaje zdjęcie (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- Film ze stopki (ten sam plik, 13 s, 1,26 MB) gra raz, bez dźwięku, gdy połowa kafelka jest na ekranie. Po prawdziwym końcu filmu (zdarzenie onEnd komponentu Video, nie ustawiony czas) zdjęcie wyłania się w 0,6 s. Powtórka dopiero po ponownym wejściu na stronę. Bez kodu.
+- **Komponent work-image-reveal `mgqTauKA6`:** warstwa `FXeLch8X3` (film `U4Fd5Xrt6`, Fit cover, pointer events none) w `zI81K29yG`; warianty Static `lGKF24aRz` → „Video 1: start” `KJi40TZx_` → „Video 2: gra” `zAEnZBKqX` (onPlay) → „Video 3: koniec, zdjęcie” `IVWTj1MoR` (onEnd). Zmienne Video `XlqdPVmz4` i pierwszy kadr `GIQ5HdH0L`.
+- **Zabezpieczenie:** jeśli film nie ruszy w 4 s (np. iPhone w trybie oszczędzania energii), kafelek sam przechodzi na zdjęcie.
+- **CMS Works:** pola „Grid video (plays once, then cover)” `i9vBMSApT` i „Grid video first frame” `OTMlk9dK7`. Inna praca z filmem = wypełnić oba pola; puste = zwykłe zdjęcie. Zmiana filmu = zmień też pierwszy kadr.
+- 4 instancje w kolumnach Work: Scroll Variant onInView (próg 0,5, bez powtórki) Static → Video 1. Nie usuwać, uruchamia film.
+- Film ma proporcje 3:2, więc boki są lekko przycięte do kadru zdjęcia. Widok List i stopka bez zmian.
+- Sprawdzone w Preview (Chrome) na 1200, 810, 600 i 390. Zabezpieczenia i Safari / iPhone nie sprawdzono.
+- **Transfer:** w grudniu ten plik zużył 1,88 GB z 5 GB. Stopka używa tego samego pliku, więc przeglądarka zwykle nie pobiera go drugi raz.
+
 ## 2026-12-28 - Home, Practice: świnka po obrocie głowy macha ogonkiem (Piotr)
 - Trzy machnięcia (2,1-3,7 s cyklu 6 s), gdy świnka patrzy na widza; potem głowa wraca do profilu. Do 38 stopni na zewnątrz i tylko 8 w stronę tułowia, żeby ogonek nie wchodził w kontur. Reszta ruchu bez zmian.
 - Ogonek jest osobną ścieżką w SVG (`TAIL`, `WAG` w `tools/ruch-home/generate.mjs`). Wgrane w `ylZjdNRp7` na 3 szerokościach i w kopii `GpyEXcoqz` na „grafiki”. Nieopublikowane.

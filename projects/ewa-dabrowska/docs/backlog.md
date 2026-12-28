@@ -282,7 +282,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 - [ ] **Filmy i animacje poklatkowe (Piotr, 2026-12-19):**
   - Filmy (YouTube lub pliki od Ewy) osadzić na wybranych stronach projektów (zamiast strony Film). YouTube = cookies → wiąże się z pytaniem o Privacy Policy.
   - Animacja poklatkowa (ma przyjść od Ewy) na stronie projektu, którego dotyczy.
-  - 1-2 animacje poklatkowe zamiast zdjęć w kafelkach listy projektów (widok Grid na `/projects`).
+  - 1-2 animacje poklatkowe zamiast zdjęć w kafelkach listy projektów (widok Grid na `/projects`). Pierwsza zrobiona 2026-12-28: The All-Nourisher (film raz, potem zdjęcie), nieopublikowane.
   - **Przypomnieć Ewie**, żeby wysłała jeszcze jedną animację poklatkową (czeka na artystkę).
 - [ ] **Publikacje o Ewie - gdzie je umieścić? (Piotr, 2026-12-19, na później):** są artykuły o Ewie, część ciekawa i jest ich sporo.
   Do zastanowienia, gdzie je dać na stronie (osobnej strony Press z formularzem dla prasy nie robimy).
