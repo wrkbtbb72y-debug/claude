@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Zdjęcia i rysunki do stron wszystkich prac - 🟡 wybór Claude, czeka na obejrzenie przez Piotra (NIEOPUBLIKOWANE)
+- **Prośba Piotra:** do każdej pracy 2 zdjęcia poziome (początek strony), 1 pionowe (Details) i rysunek liniowy (Statement).
+- **Pełna lista:** `content/wybor-zdjec-i-grafik.json` (plik Framera, alt po angielsku, rysunki na 3 szerokości). Do CMS wpisuje ją wątek „Podepnij stronę projektu pod CMS”. Focal wszędzie 50% 50%.
+- **Komplet:** Słoneczny Stwór, Taniec deszczu, Herd, Rzeźby kameralne, Wszechkarmicielka, Pełzacze, Homo empathicus (karmiaca), Kłos, ukryta Panna z kokiem. Część ujęć to wycinki większych zdjęć z CMS (np. drugie poziome Herd, Homo empathicus i Kłosa z okładek).
+- **Zasada:** zdjęcia za małe na całą szerokość (711-904 px) nie są wstawiane, pole zostaje puste. Braki: `backlog.md`.
+- **Rysunki:** 22 istniejące z CMS przycięte ciasno, kreska 1,4 / 1,4 / 1,3 px jak u Stwora, mieszczą się w 300×215 / 260×188 / 220×160 px; pliki `content/grafiki/statement/<slug>-{desktop,tablet,phone}.svg`. Rzeźby kameralne: rysunek maski (rysunek Piotra).
+- **Nowe rysunki** Micro voyagers `IKmyNbPS3` i Panna z kokiem `wieP4vBDr`, narysowane ze zdjęć prac, są też na stronie „grafiki” `qrXREeJez`.
+- **Dysk Ewy:** 15 zdjęć „Do siebie” wgranych do plików ED Official, nigdzie niewstawione. O użycie 5 zdjęć z Dysku Piotr jest pytany na karcie.
+
 ### 2026-12-28 · Robocza 4 przepięta jako strona każdej pracy z CMS - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
 - **Nowa strona „Work detail” `U0KYpEZeK`, `/work/:slug`**: kopia roboczej 4 z treścią z kolekcji Works. **Robocza 4 zostaje** (prośba Piotra), stary szablon też: `oVFwZQrX5` „Work detail (archive, old template)”, `/work-archive/:slug`, draft. Powrót: zamienić ścieżki. Wszystkie linki do prac w projekcie prowadzą na nową stronę.
 - **Kolekcja Works, nowe pola** (bez nowej kolekcji, bo plan Basic ma dwie): Photo 1 i 2 (horizontal), Statement graphic (komputer / tablet / telefon), Artists, Material (project page), Status, Partner 1-3 (logo, rola) + dopisek, Location (place, description, map), Press 1-4 (tytuł, tytuł w dwóch liniach, link, rodzaj, źródło, data). ID: `framer-map.md`.
