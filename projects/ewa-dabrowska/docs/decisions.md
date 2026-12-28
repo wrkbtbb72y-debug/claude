@@ -5758,12 +5758,20 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Nowy komponent „Strzałka rysowana (kreska)” `E6xhKWwGt`: Spoczynek `fgMfWanRJ`, Hover `Vc3ybBiw8` (kształt, ruch po łuku i 0,35 s przeniesione bez zmian z `wci2F3QUS`; grot `FyrWjt0pO`, maska `ERrvU2Yaa`, linia `oRCqCBRLi`). ID `lcxjbJWuf`, `h0nT_Il5Z`, `LORRsEgmV`, `G2iXyB9XD` z wcześniejszych wpisów już nie istnieją.
 - **Odległość:** right −19, bottom −4 od napisu we wszystkich trzech i na każdej szerokości. Wcześniej pozycja była liczona od góry napisu, a w Read more od lewej, więc na mniejszych szerokościach odległości się różniły. Desktop: ok. 0,4 px niżej niż było, telefon: ok. 2 px bliżej napisu.
 - **Explore Works** `Fbcd_RtFK`: strzałka `aQYxlQUAo` w komponencie `wci2F3QUS`, nowe zmienne Kolor napisu `OjxjzvJUw` i Krycie strzałki `T3BdNdeFr`. Wygląd i jaśnienie bez zmian.
-- **Read more:** instancja `wci2F3QUS` = `GBFmPrYAV` w `rjtIbkVxZ` (biała także w spoczynku). Stare `dFlKp6nsT` i `zVbjLx00C` ukryte, nie usunięte.
+- **Read more:** instancja `wci2F3QUS` = `GBFmPrYAV` w `rjtIbkVxZ` (początkowo biała także w spoczynku, tego samego dnia zmienione, patrz wpis „Read more: krycie jak Explore Works”). Stare `dFlKp6nsT` i `zVbjLx00C` ukryte, nie usunięte.
 - **View selected works:** strzałka `ZVB3xz_sG` w Intro Subtext, nowy stan hover `uT3QZEeIO` dla wariantu 2, pole najechania `Z4uU6ZXyj` obejmuje strzałkę.
-- Sprawdzone w Preview: 1200 px hover i powrót we wszystkich trzech; 390 px tylko wygląd Read more. Tablet tylko na canvasie (Read more).
+- Sprawdzone w Preview: 1200 px hover we wszystkich trzech, powrót w View selected works i Read more (w Explore Works nie uchwycony); 390 px tylko wygląd Read more. Tablet tylko na canvasie (Read more).
 - ⚠ Read more i View selected works nie mają podpiętego linku.
 
 ## 2026-12-28 - About: lead w „The Artist” wyżej na Desktop i Tablet (nieopublikowane)
 - **Piotr:** „desktop i tablet, ten tekst trochę wyżej” (zrzut leadu „Sculptor and land artist…”).
 - **Wykonanie:** „Tekst (sticky)” `ORiib6YUZ`: górny padding Desktop 40 → 16 px, Tablet 32 → 12 px (tekst 24 / 20 px wyżej względem góry zdjęcia). Żeby tekst po przyklejeniu stał w tym samym miejscu ekranu co dotąd (84 px od góry, pod nawigacją), sticky top podniesiony o tyle samo: 44 → 68 i 52 → 72 px. Phone bez zmian. Zdjęcie, odstęp od kreski (40 px) i znaczniki słów nietknięte.
 - Nie sprawdzano w Preview, nie opublikowano.
+
+## 2026-12-28 - Read more: krycie jak Explore Works (NIEOPUBLIKOWANE)
+- **Prośba Piotra:** Read more na Home ma mieć to samo opacity w spoczynku i na hover co Explore Works w hero oraz ten sam styl tekstu.
+- **Zmiana:** `GBFmPrYAV`: Kolor napisu Paper → **Line** `rgb(196,196,196)`, Krycie strzałki 1 → **0,74**. Na hover: napis biały, strzałka 1, 0,35 s. Dotyczy wszystkich szerokości. Explore Works bez zmian.
+- Szarość napisu to kolor, a nie krycie warstwy (krycie warstw w obu = 1).
+- **Styl tekstu** był już wspólny: „Sans Buttons” `hlV5_YYPM` (16 / 15 / 14 px).
+- **View selected works** (bez zmian): ten sam styl, ale pełny kolor i strzałka 1 także w spoczynku, więc na hover rusza się tylko strzałka.
+- Sprawdzone: wartości na Desktop / Tablet / Phone; Preview 1200 px spoczynek, hover i powrót. Tablet i telefon tylko na canvasie.
