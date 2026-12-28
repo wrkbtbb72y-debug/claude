@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Stopka na telefonie: nowa ikona Facebooka (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- Ikona z obrazka Piotra przerysowana do SVG (`content/ikony/facebook-stopka.svg`, siatka 24): kwadrat z obrysem, pełne „f” z prawej, sięga dolnej krawędzi.
+- Podmieniona tylko maska w `vLnP2vZwM` (szablon Navi-Footer, widoczne na telefonie, ≤ 809 px). Ramka 20 × 20 px, zewnętrzny wymiar kwadratu (20,6 / 24), kolor (Text Black) i aria-label bez zmian. Linku i hovera nie miała i nie ma.
+- „Mniejsza stopka” = stopka na telefonie: tylko tam jest ikona, na komputerze i tablecie jest napis „Facebook”.
+- Ikona Facebooka w hero na Home (`B3rx02Stn`) i jej kopia na stronie „Buttony” zostały stare. Instagram bez zmian (narożniki kwadratu ma trochę bardziej zaokrąglone).
+- Powrót: poprzednia maska `GMZG2EYOvIIlZFCARfTi6M0KJE.svg`.
+- Sprawdzone na zrzucie z Framera; Preview niesprawdzone.
+
 ## 2026-12-28 - Stopka: hover „Back to Top”: strzałka rusza w górę - ✅ wybór Piotra, wdrożone, NIEOPUBLIKOWANE
 - Ruch jak w Explore Works: grot 4 px w górę, ogonek skraca się o tyle samo, 0,35 s, krzywa 0.22, 1, 0.36, 1. Kolor bez zmian (Text Black).
 - Komponent **„Back to Top (hover)” `ymgrea87s`** (Assets → Components → Buttony): Default `aEZqJ0_tR`, hover `UhxLv_1Nk`, zmienne Label i Link. W stopce Navi-Footer instancja `O6Jgony5u` zamiast ramki `axbVNZODY` (usunięta); link dalej ze zmiennej szablonu Back to top link. Płynne przewijanie jest w komponencie.
