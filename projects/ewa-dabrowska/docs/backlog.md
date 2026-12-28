@@ -127,7 +127,7 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
   Pomysł na własny ruch (niezależny od kursora): postać Ewy w pierwszej sekcji `/about` co jakiś czas delikatnie macha ręką.
   Szkic wariantów w `tools/ewa-machanie/`; wybrany kierunek C, poprawiony jako C2 według szkicu Piotra (2026-12-21). 2026-12-22 Piotr: zamiast machania mruganie oczami (szkic `mruganie.html`, do akceptacji); potem komponent kodowy.
   Oprócz własnego ruchu: interaktywność na kursor - postać podąża za kursorem wzrokiem albo ręką (do ustalenia później).
-- 🟡 Łagodniejsze przejścia między stronami (28.12): próba we Framerze, czeka na ocenę Piotra (decisions.md). Rysowanie kreski (punkt niżej) to możliwy kolejny krok.
+- ✅ Łagodniejsze przejścia między stronami (28.12): Piotr zaakceptował, nieopublikowane (decisions.md). Rysowanie kreski (punkt niżej) to możliwy kolejny krok.
 - Animacja ładowania stron / podstron (Piotr, 2026-12-21): przy przejściu między stronami (np. z Projects na About) najpierw rysuje się kreska od lewej do prawej, a dopiero po niej pojawia się grafika. Na razie tylko zapisane - nic nie wdrażać; sposób (natywnie czy komponent) do ustalenia.
 - Własny kursor (custom cursor) na stronie (Piotr, 2026-12-19) - wygląd do ustalenia.
 - Pomysł do rozważenia (Piotr, 2026-12-19): po najechaniu na kafelek projektu (widok Grid na `/projects`) dymek rozwijający się na prawo od kursora; łączy się z custom cursorem.
