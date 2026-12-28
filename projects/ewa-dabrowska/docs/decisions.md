@@ -5,7 +5,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2026-12-28 - Przejścia między stronami: najpierw znika stara strona, potem pojawiają się rysunki - 🟡 próba, czeka na ocenę Piotra (NIEOPUBLIKOWANE)
+## 2026-12-28 - Przejścia między stronami: najpierw znika stara strona, potem pojawiają się rysunki - ✅ decyzja Piotra („tak jest dobrze”), NIEOPUBLIKOWANE
 - **Prośba:** łagodniejsza zmiana stron; dotąd rysunki dwóch stron (Ewa i lew) przez chwilę nakładały się na siebie.
 - **Jest:** Page Effect na Home (Desktop `WQLkyLRf1`, All Pages): tylko Enter, opacity 0, **0,3 s**, delay 0, krzywa 0.27, 0, 0.51, 1.
   Do tego nowy efekt Appear (on mount, opacity 0, **0,6 s, delay 0,3 s**, krzywa 0.44, 0, 0.56, 1) na ramkach rysunków: Work `DBzEnhWhR` (komputer, tablet) i `eC6DtYEe1` (telefony), About `tlQJg0rqY`. Linia ziemi bez efektu, więc stoi w miejscu.
