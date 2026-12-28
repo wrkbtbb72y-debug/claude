@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Robocza 4: opis pracy bez zdania o organizatorach - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- Usunięty ostatni akapit „The project is organised by Centrum Myśli Jana Pawła II and Dzielnica Wisła.” w „opis pracy” `rbuJh9V3y` (tekst wpisany na stronie, nie w CMS). Pozostałe dwa akapity i zakładka Partners bez zmian.
+
 ### 2026-12-28 · Robocza 4: każda kreska Previous / Next w stacku swojej pracy - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
 - „lepiej i logicznie byłoby, gdyby każda z tych dwóch kresek była w stacku przynależnym do siebie”. Wrapper `FFhiuqHjS` jest teraz poziomy i ma dwa stacki 1fr: „poprzednia praca (kreska + link)” `k37misFZl` (linia lewa + link `jhXdjN9KJ`) i „następna praca (kreska + link)” `OTJ9j4Spj` (linia prawa + link `Ai4GYPw6G`). W każdym odstęp 24 px między kreską a linkiem.
 - Przerwa między stackami 40 px: taka była na stronie w chwili zmiany (wcześniejszy wpis mówi 24), zostawiona bez zmian.
@@ -212,7 +215,7 @@ Tekst Piotra (oryginał):
 >
 > The project is organised by Centrum Myśli Jana Pawła II and Dzielnica Wisła.
 
-Tekst na stronie (wygładzony):
+Tekst na stronie (wygładzony; ostatnie zdanie usunięte 2026-12-28):
 
 > One of six installations created for “Changes Happen in Silence and Light. New Art by the Vistula”, set in the riverside meadows of Łąki Golędzinowskie, near Pawilon Edukacyjny Kamień.
 >
