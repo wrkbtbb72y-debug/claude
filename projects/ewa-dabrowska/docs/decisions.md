@@ -5331,3 +5331,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   - z `Overrides/FooterReveal.tsx` funkcja `withFooterReveal` i mapa `SHOW` (od dawna nieprzypięte do żadnej warstwy). `withNaviReveal` bez zmian.
   - Powrót: historia wersji Framera.
 - **Zostawione, do decyzji Piotra:** wariant „Navi black - logo odręczne” `WyPiokuKx` (nieużywany, ale to próba odręcznego logo); ukryta kreska „Navi-line” `nfJXqgJk7` (krycie 0 we wszystkich wariantach); zmienna szablonu „Navi linia (krycie)” (wszystkie strony mają teraz 0, więc kreska w pasku widać tylko nad stopką); dwa egzemplarze paska na stronie Design „Buttony”.
+
+### 2026-12-28 · Figma „E.D. Web”: przycisk „Explore Works” na stronie `buttons` - ✅
+- Prośba Piotra: przenieść przycisk z hero na Home (ED Official) do Figmy, strzałka jako edytowalny wektor.
+- Ramka `1136:2` (ciemne tło #1B1B1B, tylko podkład), w niej przycisk `1136:3`: tekst Instrument Sans Regular 16 px / 140 % i „Strzałka” `1136:5` (jeden wektor, 5 punktów, 34 × 9 px, kreska 0,73 px, left 86, top 14). Kolor obu: 196/196/196 (token Line). Wymiary jak we Framerze na Desktopie. We Framerze nic nie zmieniono.
