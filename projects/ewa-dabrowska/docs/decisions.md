@@ -28,7 +28,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 | Styl | Teraz D / T / P | Propozycja |
 |---|---|---|
-| Serif XL (hero) `M58DMX1xc` | 132 / 100 / 56 | bez zmian |
+| Serif XXL (hero) `M58DMX1xc` | 132 / 100 / 56 | bez zmian |
 | Serif XL `SMF_u1Uak` | 48 / 40 / 36 | bez zmian |
 | Serif L `XPPeAIioJ` | 36 / 32 / 30, tablet 140% | rozmiar bez zmian, tablet 120% (audyt C5) |
 | Serif Statement `rUQ4NsN7M` | 32 / 28 / 22 | 32 / 28 / **24** |
@@ -45,7 +45,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 | Styl (nazwa z 28.12) | ID | Oryginalny `textColor` | Tymczasowy |
 |---|---|---|---|
-| Serif XL (132 px, hero) | `M58DMX1xc` | `rgb(255, 255, 255)` | czerwony `rgb(229, 52, 43)` |
+| Serif XXL (132 px, hero) | `M58DMX1xc` | `rgb(255, 255, 255)` | czerwony `rgb(229, 52, 43)` |
 | Serif XL (48 px) | `SMF_u1Uak` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | różowy `rgb(224, 51, 154)` |
 | Serif L | `XPPeAIioJ` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | niebieski `rgb(47, 111, 234)` |
 | Serif M (nowy) | `z2K7O_qxH` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | zielony `rgb(30, 148, 64)` |
