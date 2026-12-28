@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Zakładka Location: 4 układy z mapą na pełnych makietach Desktop w Figmie - 🟡 czeka na wybór Piotra
+
+- Sekcja `1114:2`, na prawo od aktualnych makiet (sekcję `1096:632` Piotr sam przeniósł wyżej, na y -26741). 1. panorama i trzy kolumny `1114:4`; 2. mapa w rysowanej ramce `1114:285` (polecana); 3. tekst z lewej, mapa z prawej `1114:561`; 4. mapa od krawędzi do krawędzi z kafelkiem `1114:837`.
+- **Mapa:** ta sama rycina i pinezka co w Locations na Work (makieta Work `1025:306`, `1025:307`). Położenie pinezki jest umowne, niepotwierdzone (framer-map.md).
+- **Brakuje:** link do mapy („See on map” i strzałka to na razie sam wygląd). Adresu ani współrzędnych nie zmyślono.
+- Aktualne makiety i Framer bez zmian. Tablet i telefon dopiero po wyborze.
+
 ### 2026-12-27 · Robocza 4: Stwór pod cytatem, Press w ramkach, bez „All works”, bez postoju Details - ✅ prośby Piotra (we Framerze, NIEOPUBLIKOWANE)
 - **Postój Details Section cofnięty** („jednak tego nie chcę”). Wyższe zdjęcie, przyklejony opis i animacja tekstów zostają.
 - **„All works” między Previous i Next usunięte** („usun przycisk all works”) we Framerze i w makietach Desktop i Tablet (na telefonie w makiecie go nie było). Okruszek All Works u góry strony zostaje.
