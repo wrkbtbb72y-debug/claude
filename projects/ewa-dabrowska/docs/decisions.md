@@ -98,6 +98,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Generator: `tools/ruch-home/generate.mjs`. Kopie na „grafiki”: `XdNpCODrt` (dzik), `kmPd3qxKY` (głowa).
 - Nieopublikowane. Do obejrzenia w podglądzie Framera i w Safari.
 
+### 2026-12-28 · Napisy w intro: krótszy delay - ✅ decyzja Piotra (NIEOPUBLIKOWANE)
+- Work, About i strony prac, wszystkie szerokości: mały napis delay 0,2 s (było 0,4), ruch 0,95 s (było 1,1); nagłówek (komponent `zZDztY6c6`) delay 0,28 s (było 0,48), ruch 0,95 s. Krzywa bez zmian: 0.22, 1, 0.36, 1. Home bez zmian (start przy scrollu, bez delay).
+- Kurs: tekst 1 s i delay 0,2 s (M2 7.09); przy wjeździe spod krawędzi delay nie może być zerowy, bo animacja się nie odtwarza (M3 2.07). **Nie schodzić poniżej 0,2 s.**
+- Preview (szerokość tabletu): startuje po odświeżeniu i po przejściu z innej strony.
+
 ### 2026-12-28 · Próba opacity 0 → 100 w napisach na About - ❌ cofnięta (decyzja Piotra)
 - Zostaje samo wysuwanie linijek, takie jak na pozostałych stronach. Próbne warianty „z opacity” usunięte z komponentu `zZDztY6c6`.
 
