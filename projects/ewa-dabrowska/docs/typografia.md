@@ -4,7 +4,7 @@ Status: ✅ Piotr wybrał A (nigdzie wielkich liter); 21.12 wdrożone w ED Offic
 Strona dla Piotra (porównanie wersji, style, inspiracje): https://claude.ai/artifact/2BAiJN5K8YMpJvAhDxxKEf
 Pliki strony: `/mnt/project-files/ewa-dabrowska/typografia/`.
 
-> Stan z Framera 28.12: stylów jest 14. Serif M na telefonie ma 30 px (nie 24), Serif Statement interlinię 140% i jest też na About. Propozycje łączenia: `audyt-robocza-4.md`.
+> Stan z Framera 28.12 (po porządkach): stylów jest 10. Serif M na telefonie ma 30 px (nie 24), Serif Statement interlinię 140% i jest też na About i w Location. Co połączono: `decisions.md` 28.12.
 
 ## Wdrożenie (21.12)
 
@@ -69,7 +69,6 @@ Dwa kroje: Instrument Serif 400, Instrument Sans 400/500. To zostaje. Presetów:
 | Sans Medium | 16/16/15 | nazwy prac, menu, aktywne Grid / List |
 | Sans Link | 16/16/15 | linki w tekście, podkreślone |
 | Sans S | 14/14/13 | etykieta nad nagłówkiem, numery, materiał, prawa autorskie |
-| Sans Breadcrumb `geEDsquVL` | 15/15/14 | okruszki, metryczka (miejsce) na stronie pracy (dodany 23.12, Piotr) |
 
 - **A (rekomendacja): nigdzie wersalików.** Wyjątek: skróty EN / PL. Powód: odręczne logo i szeryf są miękkie, a wersaliki konkurują z pracami; mniej wyjątków do pilnowania.
 - **B: wersaliki tylko w etykiecie nad nagłówkiem**, zawsze 12px i +.08em.

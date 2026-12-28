@@ -290,7 +290,9 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 
 ## P0 — przed publikacją
 
-- [ ] Szablony „Navi-Footer (robocza 2)” i „(robocza 3)” nie są używane na żadnej stronie: usunąć, jeśli Piotr potwierdzi.
+- [x] Szablony „Navi-Footer (robocza 2)” i „(robocza 3)” usunięte (28.12, wybór Piotra).
+- [ ] Robocza 4: sprawdzić w Preview przyklejanie opisu i start animacji nazwy pracy po porządkach z 28.12.
+- [ ] Robocza 4: odstępy (część D w `audyt-robocza-4.md`) i interlinia Serif M na tablecie (C5), do decyzji Piotra.
 - [x] Usunąć kopie Home (27.12, nie ma już żadnej). Komponent „Home test B - lista z rysunkiem” usunięty z Assets 27.12.
 - [ ] **Link do mapy Słonecznego Stwora** - przycisk „See on Map” (`SrR4aksza`) i „See more” w panelu Locations nie mają linku.
       Kandydat z works.csv: https://maps.app.goo.gl/QPedJZPHeYAULs4K9 - do potwierdzenia przez Piotra / artystkę.

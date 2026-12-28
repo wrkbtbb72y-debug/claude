@@ -49,17 +49,16 @@ Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekc
 |---|---|---|---|---|---|---|
 | Serif XL | `M58DMX1xc` | Instrument Serif 400 | 132 / 100 / 56 | 80% | h1 | hero na Home (biały) |
 | Serif L | `SMF_u1Uak` | Instrument Serif 400 | 48 / 40 / 36 | 120% | h1 | tytuł strony (Work, About), nazwa pracy na jej stronie |
-| Serif M | `XPPeAIioJ` | Instrument Serif 400 | 36 / 32 / 30 | 120% (T 140%) | h2 | cytaty, nagłówki sekcji, Media / Themes / Materials, e-mail |
+| Serif M | `XPPeAIioJ` | Instrument Serif 400 | 36 / 32 / 30 | 120% (T 140%) | h2 | cytaty, nagłówki sekcji, Media / Themes / Materials, e-mail, nazwa pracy w Details |
 | Serif S | `Q3bQosXBo` | Instrument Serif 400 | 24 / 24 / 22 | 120% | h3 | lista Practice, nazwy prac na `/work` (List i Grid) i Home, tytuły na kafelkach miejsc, wartości w Specifications na robocza 4 (tam tag p) |
-| Sans | `hlV5_YYPM` | Instrument Sans 400 | 16 / 16 / 14 | 140% | p | opisy, rok i miejsce, przyciski, linki w stopce, PL i „/” |
+| Sans | `hlV5_YYPM` | Instrument Sans 400 | 16 / 16 / 14 | 140% | p | opisy, okruszki, rok i miejsce, przyciski, linki w stopce, PL i „/” |
 | Sans Medium | `LJseoCv22` | Instrument Sans 500 | 16 / 16 / 15 | 140% | p | numery prac, aktywne Grid / List |
 | Sans Link | `DqNWHRW9F` | Instrument Sans 400 | 16 / 16 / 15 | 140% | p | linki podkreślone (kreska 80%: rgba(27,27,27,0.8); rysowane kreski opacity 0.8), miejsce na mapie i kafelku, aktywny język |
 | Sans S | `NPt4njGbH` | Instrument Sans 400 | 14 / 14 / 13 | 140% | p | etykiety nad nagłówkami, numery, licznik i materiał, „Get in touch”, Site credits, © |
-| Serif Statement (roboczy) | `rUQ4NsN7M` | Instrument Serif 400 | 32 / 28 / 22 | 140% | p | zdanie pod pierwszym zdjęciem (wyśrodkowane) na robocza 4; folder „fonty robocze” `cMbWcaX_C`, dodany 2026-12-24 |
-| Serif L 2 | `N0e6F5vrK` | Instrument Serif 400 | 42 / 36 / 32 | 120% | h2 | nazwa pracy w Details na robocza 4 |
+| Serif Statement (roboczy) | `rUQ4NsN7M` | Instrument Serif 400 | 32 / 28 / 22 | 140% | p | zdanie pod pierwszym zdjęciem (wyśrodkowane) na robocza 4, nazwa miejsca w Location (na warstwie wyrównana do lewej, h3); folder „fonty robocze” `cMbWcaX_C`, dodany 2026-12-24 |
 | Serif XS robocze | `dF0AvVlI9` | Instrument Serif 400 | 22 / 20 / 18 | 150% | p | opis w Details na robocza 4; odstęp akapitów 12 / 12 / 12 |
 
-- Nowy tekst dostaje jeden z tych 8 stylów. Bez ręcznych rozmiarów, bez wersalików, bez nowych presetów „na jeden raz”.
+- Nowy tekst dostaje jeden z tych 10 stylów. Bez ręcznych rozmiarów, bez wersalików, bez nowych presetów „na jeden raz”.
 - Kolor presetów to Text Black (Serif XL biały). Na ciemnym tle jasny kolor ustawia się na warstwie, **także na Phone / Tablet** (repliki mają własne nadpisania; po zmianie koloru presetu sprawdzić cytat na Home).
 - Podkreślenia rysowane mają stałą szerokość: „Read more” `uQzebqCsa` 79 / 79 / 74 px, „Get in touch” `gGN8_IW__` 80 / 80 / 74 px. Po zmianie rozmiaru Sans / Sans S sprawdzić, czy pokrywają tekst. Strzałka w hero `FkWyMEgp5`: centerAnchorX 50.65% / 50.95%, Phone left 102 px.
 - Stare presety (Heading 2-4, Body 1-3, Caption…, Button…, Footer…, Links, Work Title, Works List Title) usunięte lub przemianowane; mapowanie w `typografia.md`.
@@ -160,7 +159,7 @@ duże zdanie po lewej na 404, 2026-12-02). Próg telefonu w tych stylach: 810 px
 
 Link style: `Contact Email Link` (`JrZOvXHMr`).
 
-Link style `Sans Link Underline` (`HRmu0PwHt`, 2026-12-24): podkreślony, bez podkreślenia na hover; link „All works” w nawigacji projektu (robocza 3).
+Link style `Sans Link Underline` (`HRmu0PwHt`, 2026-12-24): podkreślony, bez podkreślenia na hover; szablon robocza 3 usunięty 28.12, został tylko na tablicy Buttony.
 Komponent `Nav link` (`NPrBuaq0c`, 2026-12-25): link w górnej nawigacji (zgodnie z Klika M3 6.02). Warianty: Zwykły `n4Ke_B5xJ`, Podkreślony `n2Rw9aHSJ` (strona, na której jesteś), hover Zwykłego (pokazuje podkreślenie). Podkreślenie: linia 1 px przy dolnej krawędzi pola tekstu (bottom 0, ok. 2-3 px pod literami; do 25.12 było -6 px), zmiana przez opacity (0 → 1, 0,25 s), nie przez Visible. Zmienne: Label, Link, Text color (kolor tekstu i linii). Tekst stylem Sans. W navi-top trzy instancje (Work `KrWWx0PoC`, About `UijgVUvAT`, Contact `kZ7U22Yud`); kolor podawany z wariantu paska; wariant Work/About wybierany przez przełączniki navi-top „Work aktywny” / „About aktywny”, a te przez zmienne szablonu „Navi: Work podkreślony” `Wb1IdLeH5` / „Navi: About podkreślony” `PX3pcWjNG` (true na /work, stronach prac i /about). Linki: Work → /work#work-intro, About → /about#about-intro, logo → /#hero, z płynnym przewijaniem (klik na bieżącej stronie wraca płynnie na górę).
 
 Komponent `Zakładki pracy` (`wI8ReI3Da`, 2026-12-27): cała lista zakładek na stronie pracy, otwarta najwyżej jedna; na stronach używać tego, nie pojedynczych zakładek. Kontrolki: „Szerokość ekranu” (ustawić na każdym breakpoincie) i cała treść; puste pole chowa zakładkę. Location: komponent `Location - miejsce i mapa` (`WpO_XwqYO`), nazwa miejsca w stylu `Serif Place (roboczy)` (`Gb6x2WXFS`, 32 / 28 / 28 px).

@@ -1,6 +1,7 @@
 # Audyt strony robocza 4: warstwy, Assets, typografia, odstępy (2026-12-28)
 
-Status: 🟡 propozycje, czekają na wybór Piotra. We Framerze tylko odczyt, nic nie zmienione.
+Status: Piotr wybrał „Porządki i style tekstu” (2026-12-28). **Zrobione (nieopublikowane): A1, A3-A7, C1-C4.** A2 wycofane, C5, B i D niezrobione. Szczegóły: `decisions.md`, wpis z 2026-12-28.
+Tabele niżej to stan sprzed zmian.
 Sprawdzone: `/sun-creature-robocza-4` (3 breakpointy), komponenty zakładek, użycie stylów, szablonów i komponentów w całym ED Official. Preview nieoglądane.
 Pasek i kreska (`zTQKmaoIC`, `LkB2eNS7J`, `FooterReveal.tsx`) pominięte: pracują nad nimi inne wątki.
 
@@ -9,7 +10,7 @@ Pasek i kreska (`zTQKmaoIC`, `LkB2eNS7J`, `FooterReveal.tsx`) pominięte: pracuj
 | # | Co | Gdzie | Uwagi |
 |---|---|---|---|
 | A1 | Usunąć stack „tor napisów”, paddingi przenieść na sekcję | `ZnD2LbTpL` → `RoGdgo7Lo` | został po starym ruchu stopki; układ znów section → wrapper |
-| A2 | Usunąć stack „kolumna opisu (tor dla sticky)” | `fHQUCRMeU`, opis `adZLA93va` prosto do wrappera `Myy1UPk31` | szerokość 2fr (telefon 1fr) na opis; przyklejanie sprawdzić w Preview |
+| A2 ❌ | (nie robić, zob. decisions.md) Usunąć stack „kolumna opisu (tor dla sticky)” | `fHQUCRMeU`, opis `adZLA93va` prosto do wrappera `Myy1UPk31` | szerokość 2fr (telefon 1fr) na opis; przyklejanie sprawdzić w Preview |
 | A3 | „Warsaw, Poland” i „2026”: token Night → Text Black | `DL6YheCVv`, `DoOJYy2MW` | ta sama wartość koloru |
 | A4 | Tytuły w Previous / Next: H2 → P | `PYqjmk9EZ`, `DxPGNFI2b` | to linki, nie nagłówki tej strony |
 | A5 | Usunąć szablony „robocza 2” i „robocza 3” | `ZHcRxIssE`, `N_JvsmWJG` | żadna strona ich nie używa |

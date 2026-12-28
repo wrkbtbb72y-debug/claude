@@ -1069,14 +1069,14 @@ main x6eNt3Oet
 ├─ Statement section z1TtDPScI (Fit, Min Height 76 / 60 / 56 vh, End, padding górny 120 / 96 / 72, dolny 5 / 5 / 4) → wrapper AQBBTY9DQ (Max Width 502 / 427 / 320, gap 69 / 60 / 48) → zdanie sHMbGknbc (linia po linii) · grafika pracy (rysunek liniowy) XbMTjqeDm (wys. 215 / 188 / 160)
 ├─ Photo 2 section RryXurhKK → wrapper „kadr zdjęcia” (przycina) → zdjęcie KtEwCtgEr (paralaksa)
 ├─ Details section r1aEWvhdK
-│  ├─ wrapper: kolumna opisu fHQUCRMeU → opis pracy adZLA93va (sticky 100) · zdjęcie pionowe (ramka) eWAghR3bO → obraz (paralaksa) ZV7cdXhVS
+│  ├─ wrapper: kolumna opisu qRa0o9ZDE (musi zostać, decisions 28.12) → opis pracy adZLA93va (sticky 100) · zdjęcie pionowe (ramka) eWAghR3bO → obraz (paralaksa) ZV7cdXhVS
 │  └─ kotwica ae0SNuxhl (100vh, koniec paralaksy zdjęcia 2)
 ├─ Tabs section xUq0l0Ony → wrapper → 4 × zakładka + linia
 ├─ Gallery section Wm397mmk2 (ramki zdjęć → obrazy z paralaksą, decisions 27.12; 350vh; Phone auto, zdjęcia jedno pod drugim, bez sticky i przesuwu)
 │  ├─ ekran vEUzTciNw (sticky 100vh) → wrapper kPsfn4kyS → zdjęcia Pw23bivpv · pasek postępu oCkq4rjOr
 │  └─ kotwice: start voN8_Vboh, zakres kc0g2vWhg (= wysokość sekcji - 100vh)
-├─ Project navigation section RoGdgo7Lo (Fit)
-│  └─ tor ZnD2LbTpL (padding góra / dół 160 / 160, 120 / 120, 80 / 96) → wrapper FFhiuqHjS (nav; poziomy, gap 40; w środku dwa stacki 1fr: poprzednia praca k37misFZl = linia lewa + link, następna praca OTJ9j4Spj = linia prawa + link)
+├─ Project navigation section RoGdgo7Lo (Fit, padding góra / dół 160 / 80, 120 / 120, 80 / 96)
+│  └─ wrapper FFhiuqHjS (nav; poziomy, gap 40; w środku dwa stacki 1fr: poprzednia praca k37misFZl = linia lewa + link, następna praca OTJ9j4Spj = linia prawa + link)
 └─ kotwica contact y_gQ_TwQZ (link Contact)
 ```
 
