@@ -8,6 +8,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-28 · Śpiewaczki na Home: linie w ciele równo rozstawione przy pełnym rozchyleniu - 🟡 prośba Piotra, do obejrzenia w Preview (we Framerze, NIEOPUBLIKOWANE)
 - Linie wewnętrzne obracają się mocniej (inaczej niż na 404): przy maksymalnym rozchyleniu ich końce stoją w równych odstępach między zewnętrznymi bokami (`TURN` w `tools/ruch-home/generate.mjs`). Boki dalej ok. 14°, reszta ruchu i pozycja spoczynkowa bez zmian. Kopia `CUKZVg3na` też zmieniona.
 
+### 2026-12-28 · Home, cytat: animacja słów usunięta - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- „Every blade of grass…” jest od razu biały na 3 szerokościach. Jeden zwykły tekst `qt9sZsl_v` w `about-quote` `Gao9VgtXv`; zmiana treści cytatu = tylko ten tekst.
+- **Zostaje (Piotr o tym nie mówił):** na komputerze cytat dalej jest przypięty i jedzie obok zdjęcia. Sticky top 84 i wysokość 76 px (do linii bazowej 2. wiersza, ogonki wystają, nic nie przycina) są teraz na `qt9sZsl_v`, proporcje 1,5 na `about-quote`. Tablet i telefon: relative, wysokość auto.
+- **Usunięte:** stack słów `ag6D4yGhE` (11 instancji), znaczniki `jm6NZqkg5` (11) i `eaTdblo8K`, komponent „Słowo cytatu Home” `P64NhqemE` z wpisem w Assets, Text Effect na tablecie i telefonie. Nic innego ich nie używało. Animacja słów na About (`GaHOswr6g`) bez zmian.
+- **Gdyby przywracać:** znaczniki, tempo i komponent opisują dwa wpisy z 2026-12-22. Każde słowo N miało Scroll Variant (On Scroll Target, replay, threshold 0) na wariant Białe dla znaczników od N do 11 i końcowego; przejście tween 0,35 s. Tablet / telefon: Text Effect po słowach, on in view, threshold 1, opacity 0,25, tween 0,5 s, delay 0,09 s.
+
 ### 2026-12-28 · Śpiewaczki na Home: mniejsze rozchylenie, bez dodatkowych linii - 🟡 prośba Piotra, do obejrzenia w Preview (we Framerze, NIEOPUBLIKOWANE)
 - Zmienia wpis niżej: wychylenie boków 0,30 → 0,24 rad (ok. 17° → 14°), łuk w tej samej proporcji. Usunięte cienkie kopie boków, które na 404 wysuwają się z zewnętrznej linii i wypełniają lukę. Drżenie, tempo, usta i dzik bez zmian. Kopia na „grafiki” `CUKZVg3na` też zmieniona.
 
