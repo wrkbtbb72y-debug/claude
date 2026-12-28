@@ -5097,6 +5097,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   Uwaga: warianty Active (`mz310D2zu…`, `nEc9giQDr…`) mają własną wartość, zmieniać oba. Wartość dobrał Claude: przy 40 px rysunki dotykałyby
   kolumny z miejscem w oknie 1200 px. Wyjątek: Herd (najszerszy) w oknach węższych niż ok. 1280 px lekko dotyka tej kolumny nogami ostatniego prosiaka.
   Zdjęcia i odstęp 28 px bez zmian. Test lokalny na komponentach (1200-1920 px). **NIEOPUBLIKOWANE**, w Preview niesprawdzone.
+- 2026-12-28 (Piotr: „jeszcze 40 px w prawo”): **hover listy Work - grafiki liniowe kolejne 40 px w prawo, tylko komputer** (razem 72 px tego dnia).
+  Left „line graphic” (Rest i Active): `cAdTYz5rJ` **20224**, `lR3o7bmaK` **26965,3**. Tablet i zdjęcia bez zmian.
+  Skutek w wąskich oknach: Herd zachodzi na nazwy miejsc do ok. 1340-1355 px szerokości, a do ok. 1280 px także m.in. Crawlers, Little Flames,
+  Billboard, Singers from Cered. Szerzej nic nie zachodzi. Propozycja (niewdrożona, decyzja Piotra): mniejsze przesunięcie tylko
+  w oknach 1200-1360 px, przez dodatkowy breakpoint i wariant. **NIEOPUBLIKOWANE**, w Preview niesprawdzone.
 - Stan szkicu przed wdrożeniem: `/work` i strony `/test-hover-1` … `8` bez zmian. Sprawdzone na canvasie D/T/P; Preview niesprawdzony (przeglądarka Claude nie jest zalogowana do Framera).
 
 ## 2026-12-22 - Home, „Discover the art on site”: ostatnia pineska znika, gdy sekcja wyjeżdża
