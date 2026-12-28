@@ -6,7 +6,7 @@
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
 ## ⚠ NAJPIERW, PRZED PUBLIKACJĄ (2026-12-28)
-- [ ] **Przywrócić oryginalne kolory 6 stylów Serif i warstw z `docs/kolory-serif-oryginaly.json`** (tymczasowe kolory do podglądu). Wartości: `decisions.md` 28.12 „Style Serif: tymczasowe kolory”. Czekać na sygnał Piotra, ale nie publikować przed przywróceniem.
+- [ ] Practice na Home: obejrzeć w Preview i w Safari ruch śpiewaczek i dzika (animacja w SVG, `decisions.md` 28.12).
 - [ ] Nowa skala Serif (M, S, L) wprowadzona na próbę: Piotr ogląda. Sprawdzić w Preview ciemniejący lead na About i start animacji nazwy pracy na tablecie.
 - [x] Dwa style miały nazwę „Serif XL”: styl hero (132 px) to od 28.12 Serif XXL.
 
