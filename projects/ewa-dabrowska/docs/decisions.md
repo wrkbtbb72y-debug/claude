@@ -5046,6 +5046,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   Opublikowane (`2e9362c6e`), sprawdzone na żywo: 1200, 1280, 1920 i 834 px.
 - 2026-12-27 (Piotr): **lista Work na telefonie ma górną kreskę nad pierwszym wierszem.** Warstwa `top-line` w wierszu jest na telefonie
   zawsze widoczna (komputer i tablet: dalej ukryta w pierwszym wierszu), więc kreska zostaje też po zmianie kolejności prac. Opublikowane (`8af6e3d0c`).
+- 2026-12-28 (Piotr: „przesun troche w prawo moze 40px”): **hover listy Work, tylko komputer - zdjęcia 40 px w prawo**, przy wszystkich pracach.
+  „Image shift (px)” na `/work`: A **20321** (było 20281), B **27094** (było 27041, bo skala 0,75: 40 / 0,75 = 53). Tablet (20185 / 26913),
+  telefon i grafiki liniowe bez zmian. Z wyliczenia (pomiary z 27.12): przy oknie 1200 px od zdjęcia do strzałek zostaje ok. 12 px, przy 1440 ok. 130 px;
+  bardziej w prawo przy 1200 już się nie zmieści. **NIEOPUBLIKOWANE**, hover niesprawdzony w Preview (przeglądarka Claude niezalogowana do Framera).
 - Stan szkicu przed wdrożeniem: `/work` i strony `/test-hover-1` … `8` bez zmian. Sprawdzone na canvasie D/T/P; Preview niesprawdzony (przeglądarka Claude nie jest zalogowana do Framera).
 
 ## 2026-12-22 - Home, „Discover the art on site”: ostatnia pineska znika, gdy sekcja wyjeżdża
