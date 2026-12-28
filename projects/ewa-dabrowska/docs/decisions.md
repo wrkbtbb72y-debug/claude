@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Jednolite nazwy triggerów i anchorów w ED Official - ✅ prośba Piotra („ujednolić teraz”) (we Framerze, NIEOPUBLIKOWANE)
+- Home, Work, About, `/work/:slug`, robocza 4: „Trigger · …”, „znacznik …”, „…-marker”, „… range”, „kotwica: …” → „trigger …” (animacja) albo „anchor …” (cel linku). Zasada: `zasady-klika-struktura.md`, lista ze starymi i nowymi nazwami: `framer-map.md`.
+- Zmienione tylko nazwy warstw i Scroll Section triggerów. `contact` i Scroll Section sekcji bez zmian.
+- Sprawdzone: 3938 warstw stron i szablonów porównanych przed / po (wszystkie ustawienia i kolejność poza nazwami), różnic zero; nazwy Scroll Section bez powtórzeń. Preview nieoglądane.
+
 ### 2026-12-28 · Białe logo i linki w pasku na roboczej 4 - ✅ naprawione (we Framerze, NIEOPUBLIKOWANE)
 - **Zgłoszenie Piotra:** na roboczej 4 pasek „ustawił się biały” (logo, linki, napisy). Na canvasie to samo było na Work i About, więc usterka była wspólna.
 - **Co się działo:** strony miały dobre ustawienie „Navi variant” (Navi black), ale pokazywała się wartość domyślna szablonu Navi-Footer `eXZyJj6ik`, czyli Navi white. Zaczęło się po dodaniu nowej zmiennej w szablonie; że to ona była przyczyną, to przypuszczenie.
