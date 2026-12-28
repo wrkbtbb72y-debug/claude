@@ -5050,6 +5050,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   „Image shift (px)” na `/work`: A **20321** (było 20281), B **27094** (było 27041, bo skala 0,75: 40 / 0,75 = 53). Tablet (20185 / 26913),
   telefon i grafiki liniowe bez zmian. Z wyliczenia (pomiary z 27.12): przy oknie 1200 px od zdjęcia do strzałek zostaje ok. 12 px, przy 1440 ok. 130 px;
   bardziej w prawo przy 1200 już się nie zmieści. **NIEOPUBLIKOWANE**, hover niesprawdzony w Preview (przeglądarka Claude niezalogowana do Framera).
+- 2026-12-28 (Piotr): **hover listy Work - zdjęcia i grafiki 24 px dalej od wiersza**, odstęp 12 → **36 px**, komputer i tablet, pod i nad wierszem.
+  Overlay Offset Y w `cAdTYz5rJ` (`snoMHatzS`, `jDYZtxEAF`): 36, w `lR3o7bmaK` (`dxO9FE17P`, `fkxmHZDaW`): -36. Zasada z 25.12 działa dalej:
+  gdy zdjęcie nad wierszem zaczynałoby się wyżej niż ok. 84 px od góry okna, pokazuje się pod wierszem, też 36 px od niego.
+  Sprawdzone lokalnym testem na komponentach pobranych z Framera (1200, 1920, 810 px). **NIEOPUBLIKOWANE**, w Preview niesprawdzone.
 - Stan szkicu przed wdrożeniem: `/work` i strony `/test-hover-1` … `8` bez zmian. Sprawdzone na canvasie D/T/P; Preview niesprawdzony (przeglądarka Claude nie jest zalogowana do Framera).
 
 ## 2026-12-22 - Home, „Discover the art on site”: ostatnia pineska znika, gdy sekcja wyjeżdża
