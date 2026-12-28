@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Wystawa „Żywiciało” po angielsku nazywa się „Nourbody” (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- **Piotr:** „Nazwa żywiciało po angielsku zamień wszędzie na Nourbody”.
+- **Zmienione w CMS Works, The All-Nourisher `HyQHTegat`:** opis (The exhibition “Nourbody” speaks about us…) i tytuł pierwszej pozycji Press `IdmqaTfjH`. Przeszukany cały ED Official (strony, komponenty, CMS, alty): więcej wystąpień nie ma.
+- **Bez zmian:** link `rzezba-oronsko.pl/wystawy/zywicialo/`, tytuł artykułu Radia UWM FM i polska nazwa „Żywiciało” w polskich notatkach oraz w portfolio.
+- **Cofnięcie:** w obu miejscach wpisać „Żywiciało”.
+
 ## 2026-12-28 - Dodane zdjęcia wybrane przez Piotra i ukryta praca Obsesja w CMS (Piotr) - NIEOPUBLIKOWANE
 - **Piotr:** „c - dodaj, kłos - dodaj, pełzacze - dodaj, herd - dodaj, obsesja - dodaj ale nie robimy na razie tego na widocznej stronie”.
 - **Na koniec Gallery `FWmJ_rvoi`:** Kłos DSC03288, Pełzacze 6, Herd fot. A. Aubry, Wszechkarmicielka fot. Kaja Tarłowska 2 i 6. Alty po angielsku, stare wpisy i kolejność bez zmian.

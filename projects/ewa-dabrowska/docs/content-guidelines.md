@@ -33,6 +33,7 @@
 
 ## Nazewnictwo prac (spójne z `content/works.csv`)
 
+- Wystawa „Żywiciało” (Orońsko 2024): w tekstach angielskich zawsze **Nourbody** (Piotr, 2026-12-28). Adresów linków nie zmieniać.
 - `title_pl` — tytuł oryginalny (nadrzędny), `title_en` — tłumaczenie.
 - `slug` — z tytułu oryginalnego, bez polskich znaków, kebab-case: `sloneczny-stwor`.
 - Kategoria — dokładnie jedna z 4 z sekcji Practice:
