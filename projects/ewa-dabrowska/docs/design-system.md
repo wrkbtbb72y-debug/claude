@@ -50,7 +50,7 @@ Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekc
 | **Serif XXL** (do 28.12 Serif XL) | `M58DMX1xc` | Instrument Serif 400 | 132 / 100 / 56 | 80% | h1 | hero na Home (biały) |
 | **Serif XL** (do 28.12 Serif L) | `SMF_u1Uak` | Instrument Serif 400 | 48 / 40 / 36 | 120% | h1 | tytuł strony (Work, About), nazwa pracy na jej stronie |
 | **Serif L** (do 28.12 Serif M) | `XPPeAIioJ` | Instrument Serif 400 | 36 / 32 / 30 | 120% | h2 | cytaty, nagłówki sekcji, Media / Themes / Materials, e-mail, nazwa pracy w Details |
-| **Serif M** (nowy, Piotr 28.12) | `z2K7O_qxH` | Instrument Serif 400 | 28 / 26 / 22 | 130% | h3 | tytuły Practice na Home; lead na About, zdanie na stronie pracy (tag p, na stronie pracy wyśrodkowane na warstwie), nazwa miejsca w Location |
+| **Serif M** (nowy, Piotr 28.12) | `z2K7O_qxH` | Instrument Serif 400 | 28 / 26 / 22 | 130% | h3 | tytuły Practice na Home; lead na About, zdanie na stronie pracy (tag p, na stronie pracy wyśrodkowane na warstwie), nazwa miejsca w Location, nazwy na kafelkach miejsc (Work) |
 | Serif S | `Q3bQosXBo` | Instrument Serif 400 | 24 / 22 / 20 | 120% | h3 | nazwy prac na `/work` (List i Grid) i Home, tytuły na kafelkach miejsc, wartości w Specifications na robocza 4 (tam tag p) |
 | Sans | `hlV5_YYPM` | Instrument Sans 400 | 16 / 16 / 14 | 140% | p | opisy, okruszki, rok i miejsce, przyciski, linki w stopce, PL i „/” |
 | Sans Medium | `LJseoCv22` | Instrument Sans 500 | 16 / 16 / 15 | 140% | p | numery prac, aktywne Grid / List |

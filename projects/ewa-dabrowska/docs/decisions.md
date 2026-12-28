@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Nazwy na kafelkach miejsc (Work): Serif M zamiast Serif L - ✅ Piotr (we Framerze, NIEOPUBLIKOWANE)
+- **Powód:** kafelki miały ten sam styl co nagłówek sekcji „Discover the art on site”. Komponent Locations tile, warstwa `Y27yp0ON4` (3 warianty): 36 / 32 / 30 → 28 / 26 / 22 px, tag p bez zmian. Wysokość kafelków stała, bez zmian. Kolor próbny zielony; oryginalny kolor w `kolory-serif-oryginaly.json` bez zmian.
+
 ### 2026-12-28 · Numerki 01-04 w Practice: szerokość 20 px - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
 - `o_S4co8OV`, `lcB6cSSaF`, `x6UmL5DiC`, `M3VqiU8j9`: 32 → 20 px na 3 szerokościach. Tytuły 12 px bliżej numerka; `text row` 280 / 264 / 246 i rysunki bez zmian. Stała szerokość zostaje, bo cyfry mają różną szerokość, a tytuły mają stać w jednej linii.
 
