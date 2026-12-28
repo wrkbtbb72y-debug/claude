@@ -101,6 +101,8 @@ Inicjatywa Entry · La Forêt Monumentale · Fundacja Latająca Ryba · Muzeum G
 |---|---|---|---|
 | TODO — w portfolio brak; zapytać artystkę | | | |
 
+**Artykuły do stron poszczególnych prac (2026-12-28): `content/press-prace.md`.**
+
 Znalezione przy okazji (2026-12-24), kandydaci do sekcji Publications, wybór Piotra / Ewy:
 - defabryka.pl: „Nowe projekty Ewy Dąbrowskiej” https://defabryka.pl/nowe-projekty-ewy-dabrowskiej/ · „Głowy Ewy” http://defabryka.pl/glowy-ewy/ · „Artefakty zaginionej cywilizacji” https://defabryka.pl/artefakty-zaginionej-cywilizacji-rzezby-jana-sajdaka-i-ewy-dabrowskiej/
 - La Forêt Monumentale, strona pracy „Herd”: https://www.laforetmonumentale.fr/en/les-oeuvres/herd
