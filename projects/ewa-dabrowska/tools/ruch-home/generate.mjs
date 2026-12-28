@@ -64,18 +64,55 @@ const singers = (a, b) => {
 // ---- dzik ----
 const BODY = "M9 37C12 29 19 25 29 21C41 15 61 13 77 17C91 20 101 29 101 41C101 49 97 54 93 57L93 70C93 73.5 87 73.5 87 70L86 60L79 60L78 70C78 73.5 72 73.5 72 70L71 59C61 60 53 60 47 59L46 70C46 73.5 40 73.5 40 70L39 58L34 57L33 69C33 72.5 27 72.5 27 69L27 54C21 50 15 48 11 46C6.5 44 6.5 40 9 37"
 const wave = (x, y, q, s, n) => `M${x} ${y}` + ` q${q} 2.8 ${s} 0`.repeat(n)
-const UPPER_THIN = ["M8.6 38.2c-1.5.9-1.9 3.6-.9 5.6 1 1.9 2.6 1.7 3.1-.1.5-1.9-.3-5.3-2.2-5.5M30 22.5 32.6 11.8c.4-1.5 1.6-1.6 2.5-.5L40.5 19", "M101 39.5c3.3-.6 5.2-3.4 4-5.8-.9-1.7-3-1.4-3.1.3", "M38 16.8l-0.17 -4.47M43 15.1l-0.38 -5.24M48 14l-0.43 -5.21M53 13.4l-0.05 -4.31M58 13.2l0.25 -5.76M63 13.4l0.87 -5.34M68 14.1l1.18 -4.69M73 15.2l0.75 -5.64M78 16.7l0.72 -4.09M83 18.6l1.36 -3.75", wave(40, 26.5, 2.5, 5, 9) + wave(33, 35, 2.6, 5.2, 11) + wave(46, 44, 2.5, 5, 10) + wave(30, 51, 2.5, 5, 10)].join("")
-const UPPER = "M19.5 31.2c.4.5 1.4 1.5 2.2 1.5.8 0 1.8-.9 2.2-1.4M14.6 46.3c1.8-.6 3.6-2.6 3.4-6"
+const UPPER_THIN = ["M101 39.5c3.3-.6 5.2-3.4 4-5.8-.9-1.7-3-1.4-3.1.3", "M38 16.8l-0.17 -4.47M43 15.1l-0.38 -5.24M48 14l-0.43 -5.21M53 13.4l-0.05 -4.31M58 13.2l0.25 -5.76M63 13.4l0.87 -5.34M68 14.1l1.18 -4.69M73 15.2l0.75 -5.64M78 16.7l0.72 -4.09M83 18.6l1.36 -3.75", wave(40, 26.5, 2.5, 5, 9) + wave(33, 35, 2.6, 5.2, 11) + wave(46, 44, 2.5, 5, 10) + wave(30, 51, 2.5, 5, 10)].join("")
+// Zwrot glowy ku widzowi (Piotr 28.12): [profil, zwrot]; te same punkty, wiec ksztalty przechodza plynnie.
+const BODY_TURN = BODY.replace("M9 37C12 29 19 25 29 21", "M11.5 35.5C13 28.5 20 24.5 29 21").replace("C21 50 15 48 11 46C6.5 44 6.5 40 9 37", "C22 52 16.5 51 13 47.5C9.5 44 9.8 39.5 11.5 35.5")
+const HEAD = [
+  // [grubosc: 0 = gruba, 1 = cienka, profil, zwrot, czy pojawia sie dopiero przy zwrocie]
+  [1, "M8.6 38.2C7.1 39.1 6.7 41.8 7.7 43.8C8.7 45.7 10.3 45.5 10.8 43.7C11.3 41.8 10.5 38.4 8.6 38.2", "M15 38.4C11.2 38.4 9.9 42.8 12.2 45.5C14.2 47.7 17.8 46.8 18.8 43.8C19.8 41 18 38.4 15 38.4", 0],
+  [1, "M30 22.5L32.6 11.8C33 10.3 34.2 10.2 35.1 11.3L40.5 19", "M31.5 21.8L34.6 11.2C35.1 9.8 36.3 9.8 37.1 11L41.5 18.6", 0],
+  [1, "M22.5 23.8L24 23.2C24.4 23 24.8 22.8 25.2 22.6L27 21.9", "M20.8 24.7L21.3 15.6C21.5 14.2 22.6 13.9 23.5 14.9L27.8 21.4", 1],
+  [0, "M19.5 31.2C19.9 31.7 20.9 32.7 21.7 32.7C22.5 32.7 23.5 31.8 23.9 31.3", "M22.6 32.2C23.1 32.8 24.2 33.9 25.1 33.9C26 33.9 27.1 32.9 27.6 32.3", 0],
+  [0, "M12.6 31.8C12.7 31.9 12.8 32 12.9 32C13 32 13.1 31.9 13.2 31.8", "M14.9 32C15.2 32.6 15.9 33.5 16.6 33.5C17.3 33.5 18 32.7 18.4 32.1", 1],
+  [0, "M14.6 46.3C16.4 45.7 18.2 43.7 18 40.3", "M19.6 48.9C21.6 48.4 23.9 46.4 24 43.2", 0],
+  [1, "M8.4 41V42M9.6 41V42", "M13.7 42V43.5M16.2 41.8V43.3", 1],
+]
+const mix = (a, b, h) => { const n = b.match(/-?[\d.]+/g); let i = 0; return a.replace(/-?[\d.]+/g, (v) => f(+v + (+n[i++] - +v) * h)) }
 const wt = (y) => (y <= LEG_TOP ? 1 : y >= FEET ? 0 : (FEET - y) / (FEET - LEG_TOP))
-const body = (h) => BODY.replace(/([\d.]+) ([\d.]+)/g, (_, x, y) => `${x} ${f(+y - LIFT * h * wt(+y))}`)
+const body = (h, turn = 0) => mix(BODY, BODY_TURN, turn).replace(/([\d.]+) ([\d.]+)/g, (_, x, y) => `${x} ${f(+y - LIFT * h * wt(+y))}`)
 const legs = (h) => [[28, 64, 5], [40, 65.5, 6], [72, 65.5, 6], [87, 65, 6]].map(([x, y, w]) => `M${x} ${f(y - LIFT * h * wt(y))}h${w}`).join("")
 const CYC = 6, times = [0], hs = [0]
 for (let n = 1; n <= 6; n++) { times.push(0.5 + n / 10); hs.push(ease(n / 6)) }
 for (let n = 1; n <= 6; n++) { times.push(3 + n / 10); hs.push(1 - ease(n / 6)) }
 const kt = ` keyTimes="${times.map((t) => +(t / CYC).toFixed(4)).join(";")}"`
 const move = `<animateTransform attributeName="transform" type="translate" dur="${CYC}s" repeatCount="indefinite" calcMode="discrete"${kt} values="${hs.map((h) => "0 " + f(-LIFT * h)).join(";")}"/>`
+// zwrot glowy co 12 s (co drugie uniesienie): 1,4-2,0 s w strone widza, 3,9-4,5 s z powrotem do profilu
+const LONG = 12, t2 = [0], u2 = [0]
+for (let n = 1; n <= 6; n++) { t2.push(1.4 + n / 10); u2.push(ease(n / 6)) }
+for (let n = 1; n <= 6; n++) { t2.push(3.9 + n / 10); u2.push(1 - ease(n / 6)) }
+const at = (ts, vs, t) => { let v = vs[0]; ts.forEach((x, i) => { if (x <= t + 1e-6) v = vs[i] }); return v }
+const all = [...new Set([...times, ...times.map((t) => t + CYC), ...t2].map((t) => +t.toFixed(2)))].sort((a, b) => a - b)
+const keys = (ts) => ` keyTimes="${ts.map((t) => +(t / LONG).toFixed(5)).join(";")}"`
+const head = (a, b) => HEAD.map(([thin, p, q, late]) => `<path stroke-width="${thin ? b : a}" d="${p}"${late ? ' opacity="0"' : ""}>${anim(u2.map((u) => mix(p, q, u)), LONG, keys(t2))}${late ? `<animate attributeName="opacity" dur="${LONG}s" repeatCount="indefinite" calcMode="discrete"${keys(t2)} values="${u2.map((u) => (u < 0.1 ? 0 : 1)).join(";")}"/>` : ""}</path>`).join("")
 // ramka wyzsza o 6 px u gory (przy 106 x 68), dol bez zmian; skala bez zmian (0.9907)
 const EXTRA = 6 * (107 / 106)
-const boar = (a, b) => svg(`2.5 ${f(6.5 - EXTRA)} 107 ${f(68.5 + EXTRA)}`, 106, 74, `<path stroke-width="${a}" d="${BODY}">${anim(hs.map(body), CYC, kt)}</path><path stroke-width="${b}" d="${legs(0)}">${anim(hs.map(legs), CYC, kt)}</path><g>${move}<path stroke-width="${b}" d="${UPPER_THIN}"/><path stroke-width="${a}" d="${UPPER}"/></g>`)
-const files = { "singers-desktop": singers(1.051, 0.968), "singers-phone": singers(1.274, 1.174), "boar-desktop": boar(1.262, 1.163), "boar-phone": boar(1.383, 1.275) }
+const boar = (a, b) => svg(`2.5 ${f(6.5 - EXTRA)} 107 ${f(68.5 + EXTRA)}`, 106, 74, `<path stroke-width="${a}" d="${BODY}">${anim(all.map((t) => body(at(times, hs, t % CYC), at(t2, u2, t))), LONG, keys(all))}</path><path stroke-width="${b}" d="${legs(0)}">${anim(hs.map(legs), CYC, kt)}</path><g>${move}<path stroke-width="${b}" d="${UPPER_THIN}"/>${head(a, b)}</g>`)
+
+// ---- glowa olmecka (Piotr 28.12): lekkie uchylenie oczu i powrot do rysunku wyjsciowego ----
+// Cykl 12 s jak u dzika; oczy otwieraja sie 7,2-8,1 s i zamykaja 9,6-10,5 s, czyli nie w chwili zwrotu glowy dzika.
+const OLMEC_THICK = "M 5.86 61.22 C 4.51 52.66 4.96 38.23 6.76 29.21 C 8.57 15.69 14.43 1.26 32.91 1.08 C 51.39 1.26 55.9 13.89 58.16 28.31 C 60.59 38.23 60.86 52.66 59.51 61.22 C 55.9 62.75 9.92 62.93 5.86 61.22 ZM 7.75 22.45 C 6.76 19.3 4.06 18.84 3.97 22.45 C 4.33 29.21 1.8 37.33 1.08 44.54 C 1.62 46.34 4.06 46.16 5.41 45.26M 57.52 22.45 C 58.16 18.84 60.86 18.84 60.86 22.45 C 60.23 29.21 63.57 37.33 64.92 45.44 C 64.02 46.8 61.76 46.16 60.41 44.54"
+const OLMEC_THIN = "M 13.07 25.79 C 16.23 28.49 21.64 28.67 25.7 26.69M 37.87 27.23 C 41.48 29.03 47.79 28.85 50.94 26.69M 13.52 19.3 C 17.13 16.59 23.44 16.59 27.05 19.75M 37.42 19.75 C 41.48 16.14 47.79 16.59 51.39 19.3M 27.05 28.31 C 26.6 31.92 22.09 34.17 22.09 37.33 C 22.54 40.03 26.15 39.85 27.95 38.68 C 30.66 40.48 33.36 40.48 35.61 38.68 C 37.87 39.85 40.75 39.31 40.75 36.43 C 40.57 34.17 37.42 32.37 36.97 28.76M 21.64 49.23 C 25.25 42.74 28.85 42.74 31.74 43.82 C 34.71 42.74 39.22 43.19 41.93 49.23 C 36.07 47.7 27.05 47.7 21.64 49.23 C 25.25 53.56 37.87 53.11 41.93 49.23M 28.4 57.16 C 30.66 56.08 33.81 56.08 35.61 57.16"
+// [zamkniete = na linii powieki, uchylone]: gorna powieka i teczowka wystajaca spod niej
+const LIDS = [
+  ["M13.07 25.79C16.23 28.49 21.64 28.67 25.7 26.69", "M13.07 25.79C16.23 22.3 21.64 22.4 25.7 26.69"],
+  ["M37.87 27.23C41.48 29.03 47.79 28.85 50.94 26.69", "M37.87 27.23C41.48 22.8 47.79 22.6 50.94 26.69"],
+  ["M17.1 27.6C17.3 27.7 21.5 27.8 21.7 27.7", "M17 23.6C17 27.3 21.6 27.3 21.6 23.8", 1],
+  ["M42.2 28.4C42.4 28.5 46.6 28.5 46.8 28.2", "M42.1 24.2C42.1 27.8 46.7 27.8 46.7 24", 1],
+]
+const t3 = [0], u3 = [0]
+for (let n = 1; n <= 9; n++) { t3.push(7.2 + n / 10); u3.push(ease(n / 9)) }
+for (let n = 1; n <= 9; n++) { t3.push(9.6 + n / 10); u3.push(1 - ease(n / 9)) }
+const show = (min) => `<animate attributeName="opacity" dur="${LONG}s" repeatCount="indefinite" calcMode="discrete"${keys(t3)} values="${u3.map((u) => (u < min ? 0 : 1)).join(";")}"/>`
+const olmec = (a, b) => svg("0 0 66 64", 66, 64, `<path stroke-width="${a}" d="${OLMEC_THICK}"/><path stroke-width="${b}" d="${OLMEC_THIN}"/><g stroke-width="${b}" opacity="0">${show(0.01)}${LIDS.map(([p, q, iris]) => `<path d="${p}">${anim(u3.map((u) => mix(p, q, u)), LONG, keys(t3))}${iris ? show(0.6) : ""}</path>`).join("")}</g>`)
+const files = { "singers-desktop": singers(1.051, 0.968), "singers-phone": singers(1.274, 1.174), "boar-desktop": boar(1.262, 1.163), "boar-phone": boar(1.383, 1.275), "olmec-desktop": olmec(1.25, 1.152), "olmec-phone": olmec(1.371, 1.264) }
 for (const [n, s] of Object.entries(files)) { fs.writeFileSync(`${out}/${n}.svg`, s); console.log(n, s.length) }

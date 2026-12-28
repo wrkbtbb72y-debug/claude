@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Home, Practice: dzik zwraca głowę do widza, głowa olmecka uchyla oczy (Piotr)
+- Dzik (`ylZjdNRp7`): cykl 12 s, przy co drugim uniesieniu głowa obraca się w 0,6 s w stronę widza (ryj okrągły z dziurkami,
+  drugie oko, drugie ucho), zostaje ok. 2 s i wraca do profilu. Grubość linii i ruch góra-dół bez zmian.
+- Głowa olmecka (`nqnrtfiS9`): cykl 12 s, oczy uchylają się w 7,2-8,1 s i zamykają w 9,6-10,5 s, czyli nie w chwili zwrotu dzika.
+  W spoczynku rysunek identyczny jak wcześniej (porównany piksel w piksel w Chromium).
+- Animacja w samym SVG, bez kodu. Telefon ma osobne SVG (grubsze linie): przy zmianie poprawiać też `lMfzssFrB…`.
+  Generator: `tools/ruch-home/generate.mjs`. Kopie na „grafiki”: `XdNpCODrt` (dzik), `kmPd3qxKY` (głowa).
+- Nieopublikowane. Do obejrzenia w podglądzie Framera i w Safari.
+
 ### 2026-12-28 · Śpiewaczki na Home: linie w ciele równo rozstawione przy pełnym rozchyleniu - 🟡 prośba Piotra, do obejrzenia w Preview (we Framerze, NIEOPUBLIKOWANE)
 - Linie wewnętrzne obracają się mocniej (inaczej niż na 404): przy maksymalnym rozchyleniu ich końce stoją w równych odstępach między zewnętrznymi bokami (`TURN` w `tools/ruch-home/generate.mjs`). Boki dalej ok. 14°, reszta ruchu i pozycja spoczynkowa bez zmian. Kopia `CUKZVg3na` też zmieniona.
 
