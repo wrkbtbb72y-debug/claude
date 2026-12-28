@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Strona pracy `/work/:slug` sprawdzona w Preview, 3 poprawki - ✅ (NIEOPUBLIKOWANE)
+- **Sprawdzone w Preview (okno 782 px):** Słoneczny Stwór 1200 i 390, Herd 820 i 390, Rzeźby kameralne 820. Działa: chowanie menu, galeria przesuwana scrollem, galeria w kolumnie na telefonie, Previous / Next, odsłanianie stopki, otwieranie zakładek (Partners, Specifications, Press, Location). Nowe angielskie opisy mieszczą się; Animal i Kłos sprawdzone tylko na canvasie. Nie sprawdzone: prawdziwy telefon, Safari.
+- **Schowane menu łapało kliknięcia (błąd na wszystkich stronach):** górne 60 px ekranu było niewidoczną, klikalną ramką, np. zakładka Partners pod nią się nie otwierała. Natywnie: szablon Navi-Footer, `top-bar` `k71iw8WZV` → Pointer events: none (widoczne menu włącza klikanie samo, w `withNaviReveal`). Nie przestawiać na auto.
+- **Specifications na telefonie, trzy kolumny:** „Dąbrowska” łamała się na „Dąbrowsk / a”. Wartości w `JXG_7P92N` (`uoic3FcjF`, `zYfmb818p`, `l4gsNcbOQ`, `qAKcfR5Zv`, `rXWgJUHAG`) mają min. szerokość 100 px. Słowo dłuższe niż ok. 100 px znów by się złamało.
+- **Opis pracy** `oj_RvS8MK`: max 880 → 640 px, bo bez pionowego zdjęcia wiersze były za długie.
+- ⚠ **Linki przewijające (Contact, Back to Top) nie ruszają strony w Preview**, także na About i roboczej 4 (Back to Top sprawdzony tylko na stronie pracy). Nie wiadomo, czy to Preview, czy błąd: sprawdzić po publikacji.
+- ⚠ Po zmianie w szablonie lub komponencie odświeżyć całą kartę Framera; samo wyjście i wejście do Preview pokazuje starą wersję.
+
 ### 2026-12-28 · Opisy prac po angielsku z portfolio, z limitem długości - 🟡 propozycja, czeka na Piotra i zgodę Ewy (w CMS ED Official, NIEOPUBLIKOWANE)
 - **Prośba Piotra:** wziąć teksty z portfolio, przetłumaczyć i zaproponować na liście CMS i podstronach prac; narzucić im maksymalną wielkość, żeby pasowały do układu strony.
 - **Limit (przyjęty przez Claude):** Description do ok. 420 znaków i 2 akapitów (wzór: Solar Creature, 422), Short text do ok. 115 znaków. Minimum nie ma. Style tekstu bez zmian.
