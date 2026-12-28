@@ -5794,3 +5794,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Wykonanie:** ramka zdjęcia `pFjenpbkA` na Phone: szerokość 280 px → Fill (1fr), wysokość 358 px → Auto, bez sztywnej proporcji (jak na Desktop i Tablet; zdjęcie w środku ma wysokość z proporcji pliku). Przy 390 px: 358 × ok. 467 px (było 280 × 358). Desktop i Tablet bez zmian.
 - Uwaga: breakpoint Phone na About sięga do 809 px, więc na szerokich telefonach / małych tabletach zdjęcie rośnie razem z kolumną (do ok. 777 px szerokości).
 - Sprawdzone na zrzucie z canvasu (390 px): wiersze kategorii pod zdjęciem na miejscu. Bez Preview, nie opublikowano.
+
+## 2026-12-28 - Home, Tablet: „Explore Works” równo z „& Sculpture” (NIEOPUBLIKOWANE)
+- **Prośba Piotra:** lewa krawędź „Explore Works” na tablecie ma się zgadzać z „& Sculpture”, jak na desktopie. Było ok. 5,5 px za bardzo w lewo, bo nagłówek ma na Tablecie skalę 0,92, a przycisk nie.
+- **Zmiana:** `subtext` `WBZmTzWqw`, tylko Tablet: lewy padding 239,04 → **250 px** (treść jest wyśrodkowana, więc przesunięcie to połowa różnicy). Zastępuje wartość dla Tabletu z wpisu 2026-12-12. Przesunięcie nagłówka nie zależy od szerokości okna, więc krawędzie zgadzają się na całym zakresie Tabletu.
+- Zmieniając skalę lub tekst heading-02, przelicz ten padding. Desktop i Phone bez zmian.
+- Sprawdzone: Preview 810 × 779. Na wysokim ekranie (canvas 810 × 1080) rzeźba nadal zasłania „&” i słowo „Explore” (znane od 2026-12-12, nieruszane).
