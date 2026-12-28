@@ -5,6 +5,21 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Practice na telefonie: numerki 01-04 ukryte - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- Tylko Phone: `o_S4co8OV`, `lcB6cSSaF`, `x6UmL5DiC`, `M3VqiU8j9` mają Visible: No. Stacki z tekstem 222 → 190 px, tytuły od lewej krawędzi, rysunki dalej równo pod sobą, wiersze bez zmian (81 px). Powrót: Visible: Yes i 222 px.
+
+### 2026-12-28 · Style Serif: oryginalne kolory przywrócone, próbne zapisane - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- 6 stylów i 93 pozycje warstw mają oryginalny `textColor`; porównane z plikiem, w całym projekcie nie ma żadnego koloru próbnego. Zrzuty: Home, Work, About, robocza 4 (Desktop), Home i About (Phone).
+- **Piotr chce jeszcze wrócić do kolorów próbnych.** Pełny zestaw: `docs/kolory-serif-probne.json` (`probny` / `oryginal` dla stylów i warstw, w środku instrukcja). Gdy są włączone, nie publikować.
+- Pułapka: `u9xSzeUF_fcweGxiW8` (słowo leadu, wariant Czarne) nie wraca razem z warstwą główną, ustawić osobno.
+
+### 2026-12-28 · Practice na Home: ruch ciał śpiewaczek i unoszenie dzika jak na 404 - 🟡 prośba Piotra, do obejrzenia w Preview (we Framerze, NIEOPUBLIKOWANE)
+- **Bez komponentu kodowego i bez nowych warstw:** ruch jest zapisany w samym pliku SVG (znaczniki `animate`), w tych samych warstwach. Wartości wzięte z `ArtworkMorph404.tsx` w ED robocze (tylko odczyt).
+- **Śpiewaczki `dGTycSu2L`:** cykl 4 s, 10 klatek/s, wachlarz, łuk i wydłużanie linii jak na 404. Na prośbę Piotra spokojniej: wychylenie 0,36 → 0,30 rad (ok. 21° → 17°), łuk w tej samej proporcji, drżenie 75% wartości z 404. Głowy nieruchome, usta bez zmian. Warstwa 125,26% ramki, wyśrodkowana, żeby rozchylone boki nie były ucięte; skala rysunku i grubość linii bez zmian.
+- **Dzik `ylZjdNRp7`:** jak na 404: cykl 6 s, w górę 0,5-1,1 s, w górze do 3,0 s, w dół do 3,6 s, 5 jednostek (ok. 5 px, telefon 4 px). Stopy stoją, wydłużają się nogi. Ogonek i głowa się nie ruszają (na 404 się ruszają; Piotr prosił tylko o górę i dół). Warstwa wyższa u góry (68 → 74, telefon 52 → 57), wysokość wiersza bez zmian.
+- **Zmiana liczb:** `tools/ruch-home/generate.mjs` (`ROT`, `TREMBLE`, `LIFT`, `PERIOD`), wynik wkleić w pole SVG; telefon ma osobny SVG z grubszą kreską. Kopie na „grafiki”: `CUKZVg3na`, `XdNpCODrt`. Nieruchomy oryginał śpiewaczek: `q1yub43De`.
+- **Sprawdzone:** klatki ruchu i odtwarzanie w Chromium poza Framerem, spoczynek na canvasie w 3 szerokościach. **Nie sprawdzone:** Preview Framera (brak logowania w przeglądarce) i Safari. SVG nie reaguje na ustawienie „ogranicz ruch” w systemie.
+
 ### 2026-12-28 · Sculpture w Practice: głowa olmecka zamiast leżącej bogini - 🟡 prośba Piotra („może”), do obejrzenia (we Framerze, NIEOPUBLIKOWANE)
 - Gotowy rysunek C ze strony „grafiki” (`KznGilOBN`), wg rzeźby Ewy (lipa, 2024). Podmieniony SVG w tej samej warstwie `nqnrtfiS9` (teraz „rysunek · Głowa olmecka”): 66 × 64 px, telefon 51 × 49. `stroke-width` 1.25 / 1.152, telefon 1.371 / 1.264 (na ekranie 1,25 i 1,05 jak reszta).
 - **Powrót do bogini:** kształt na „grafiki” `V41qJPhtQ` (wersja A), warstwa 118 × 40, telefon 91 × 31, `stroke-width` z tabeli niżej.
@@ -66,7 +81,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Błąd w obecnej skali:** Serif M równy Serif S na tablecie i mniejszy od niego na telefonie. Po zmianie kroki S → M → L → XL: tablet 1,18 / 1,23 / 1,25, telefon 1,2 / 1,25 / 1,2 (kurs M1 7.08 proponuje skalę 1,25); komputer 1,17 / 1,29 / 1,33.
 - **Przy wdrożeniu:** `text row` w Practice ok. 262 px na tablecie i 246 px na telefonie; stałe wysokości podpisów na Home (Serif S, decyzja z 21.12) i `scrollMarginTop` nazwy pracy na tablecie (Serif L) przeliczyć.
 
-### 2026-12-28 · Style Serif: tymczasowe kolory do podglądu - ⚠ DO PRZYWRÓCENIA na prośbę Piotra (NIEOPUBLIKOWANE)
+### 2026-12-28 · Style Serif: tymczasowe kolory do podglądu - przywrócone 28.12 (wpis wyżej)
 - **Prośba Piotra:** każdy styl Serif na próbę w innym kolorze, żeby było widać, który tekst z którego korzysta; potem powrót do poprzednich kolorów.
 - Zmieniony tylko `textColor` stylów (jeden kolor na wszystkie breakpointy), warstwy bez zmian. **Oryginały do przywrócenia, dosłownie:**
 
