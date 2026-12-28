@@ -47,8 +47,8 @@ Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekc
 
 | Styl | ID | Krój | D / T / P | Interlinia | Tag | Gdzie |
 |---|---|---|---|---|---|---|
-| Serif XL | `M58DMX1xc` | Instrument Serif 400 | 132 / 100 / 56 | 80% | h1 | hero na Home (biały) |
-| **Serif XL** (do 28.12 Serif L; ⚠ ta sama nazwa co hero) | `SMF_u1Uak` | Instrument Serif 400 | 48 / 40 / 36 | 120% | h1 | tytuł strony (Work, About), nazwa pracy na jej stronie |
+| **Serif XXL** (do 28.12 Serif XL) | `M58DMX1xc` | Instrument Serif 400 | 132 / 100 / 56 | 80% | h1 | hero na Home (biały) |
+| **Serif XL** (do 28.12 Serif L) | `SMF_u1Uak` | Instrument Serif 400 | 48 / 40 / 36 | 120% | h1 | tytuł strony (Work, About), nazwa pracy na jej stronie |
 | **Serif L** (do 28.12 Serif M) | `XPPeAIioJ` | Instrument Serif 400 | 36 / 32 / 30 | 120% | h2 | cytaty, nagłówki sekcji, Media / Themes / Materials, e-mail, nazwa pracy w Details |
 | **Serif M** (nowy, Piotr 28.12) | `z2K7O_qxH` | Instrument Serif 400 | 28 / 26 / 24 | 130% | h3 | tytuły Practice na Home; lead na About, zdanie na stronie pracy (tag p, na stronie pracy wyśrodkowane na warstwie), nazwa miejsca w Location |
 | Serif S | `Q3bQosXBo` | Instrument Serif 400 | 24 / 22 / 20 | 120% | h3 | nazwy prac na `/work` (List i Grid) i Home, tytuły na kafelkach miejsc, wartości w Specifications na robocza 4 (tam tag p) |
@@ -58,10 +58,10 @@ Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekc
 | Sans S | `NPt4njGbH` | Instrument Sans 400 | 14 / 14 / 13 | 140% | p | etykiety nad nagłówkami, numery, licznik i materiał, „Get in touch”, Site credits, © |
 | Serif XS | `dF0AvVlI9` | Instrument Serif 400 | 22 / 20 / 18 | 150% | p | opis w Details na robocza 4; odstęp akapitów 12 / 12 / 12 |
 
-- ⚠ **Nazwy zmienione przez Piotra 28.12.** We wpisach sprzed tej daty „Serif L” = dziś Serif XL (48 px), „Serif M” = dziś Serif L (36 px). Pewne jest ID.
+- ⚠ **Nazwy zmienione przez Piotra 28.12.** We wpisach sprzed tej daty „Serif XL” = dziś Serif XXL (132 px, hero; nazwę wybrał Claude, Piotr może zmienić), „Serif L” = dziś Serif XL (48 px), „Serif M” = dziś Serif L (36 px). Pewne jest ID.
 - ⚠ Kolory stylów Serif są tymczasowo zmienione (28.12), oryginały w `decisions.md`.
 - Nowy tekst dostaje jeden z tych 10 stylów. Bez ręcznych rozmiarów, bez wersalików, bez nowych presetów „na jeden raz”.
-- Kolor presetów to Text Black (Serif XL biały). Na ciemnym tle jasny kolor ustawia się na warstwie, **także na Phone / Tablet** (repliki mają własne nadpisania; po zmianie koloru presetu sprawdzić cytat na Home).
+- Kolor presetów to Text Black (Serif XXL biały). Na ciemnym tle jasny kolor ustawia się na warstwie, **także na Phone / Tablet** (repliki mają własne nadpisania; po zmianie koloru presetu sprawdzić cytat na Home).
 - Podkreślenia rysowane mają stałą szerokość: „Read more” `uQzebqCsa` 79 / 79 / 74 px, „Get in touch” `gGN8_IW__` 80 / 80 / 74 px. Po zmianie rozmiaru Sans / Sans S sprawdzić, czy pokrywają tekst. Strzałka w hero `FkWyMEgp5`: centerAnchorX 50.65% / 50.95%, Phone left 102 px.
 - Stare presety (Heading 2-4, Body 1-3, Caption…, Button…, Footer…, Links, Work Title, Works List Title) usunięte lub przemianowane; mapowanie w `typografia.md`.
 - Tablica **Fonty** (design page `hGGeRWpBi`, ramka `I5wfzkoxQ`) pokazuje te 8 stylów (21.12). Nie używa presetów (prośba Piotra), więc po zmianie stylu poprawić ją ręcznie.
