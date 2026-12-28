@@ -5,6 +5,20 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Home, Hero: link „Explore Works” działa (prośba Piotra), hover do wyboru
+- **Link do Work był ustawiony, ale nie dało się w niego kliknąć:** przezroczysta ramka zdjęcia `pGkiHBdZx` „photo wrapper” leży nad napisem i łapała kliknięcia i hover. Ustawione na niej **Pointer events: none** (3 szerokości), wygląd bez zmian. Nie przywracać auto.
+- Sprawdzone na opublikowanej stronie w oknie 1024 px: przed zmianą kursor trafia w „photo wrapper”, po wyłączeniu w tej ramce trafia w link. We Framerze na canvasie; Preview nie. Strzałka sama nie jest klikalna. Nieopublikowane.
+- **Hover - 🟡 czeka na wybór Piotra:** A strzałka przesuwa się o 6 px, B strzałka rysuje się od nowa, C ogonek wydłuża się w podkreślenie (rekomendacja Claude). Każdy z rozjaśnieniem do bieli i tą samą strzałką w spoczynku. Podgląd: https://claude.ai/artifact/FDroyuk3hRBwukDTWqPYgB
+- Wdrożenie: komponent z wariantem Hover (tekst ze strzałką = komponent, `design-system.md`), klikalny razem ze strzałką.
+- ⚠ Adresy stron we Framerze to teraz `/2.-work`, `/2.-work/:slug` i `/3.-about` (było `/work`, `/about`). Nie wiadomo, kto zmienił. Nic nie ruszane; wyjaśnić z Piotrem przed publikacją.
+
+## 2026-12-28 - Home, Hero: ikony social w jednej linii z „Contact” na każdej szerokości desktop (Piotr)
+- Punkt odniesienia: prawa krawędź linku „Contact” w nawigacji (nawigacja bez zmian).
+- Powód błędu: `bottom elements` (`jmG4wNrd5`) miał max width 1520 px, a nawigacja 1600 px, więc od 1600 px szerokości okna ikony zostawały w lewo.
+  Max width usunięty (szerokość ogranicza sam Hero, 1680 px).
+- Desktop: `right` 43 px zamiast 40 (rząd nawigacji ma 4 px paddingu, ikona ok. 1 px pustego brzegu). Strzałka po lewej, tablet i telefon bez zmian.
+- Sprawdzone w Preview: 1200, 1645, 1920, 2560 px. Nieopublikowane.
+
 ## 2026-12-28 - Home, Sound: kreski korpusu śpiewaków ok. 10% dłuższe w dół (Piotr)
 - Końce wszystkich kresek 3,5 j. niżej (ok. 4 px na komputerze i tablecie, 3 px na telefonie). Głowy, usta, szerokość ciał i grubość linii bez zmian.
 - Obrót 0,24 -> 0,217 (`ROT`), żeby przy dłuższych kreskach końce rozchylały się tak samo szeroko jak przedtem.

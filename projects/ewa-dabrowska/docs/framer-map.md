@@ -1002,6 +1002,8 @@ jKwXMbO36  Desktop Large Primary (fill #000, stack vertical)
    │    replikach T/P); ikona ma Loop wg karolinahess.com (od 2026-12-09): y 6 px, mirror, 0,4 s, ease [0.42,0,0.58,1],
    │    przerwa 0,6 s na obu końcach (cykl ok. 2 s), pauza poza ekranem.
    │    Ikony socials w hero (`yHGi8N2BH` Facebook, `VbGICyBgM` Instagram) też biel 50% od 2026-12-09, jak strzałka.
+   │    (ED Official, 2026-12-28: `bottom elements` `jmG4wNrd5` → strzałka `n938il7Qq` + socials `BPIYdvKE_`; Desktop left 40 / right 43, bez max width,
+   │    żeby ikony trzymały prawą krawędź „Contact”.)
    │    Odstęp między nimi (gap `FxENfZO11`) 40 px od 2026-12-09 (wcześniej 28 px); repliki T/P dziedziczą.
    ├─ a4blNq1t9  Projects-pasek sticky (59px) — vd9XkMmi0 „Explore projects”
    ├─ vwdTZARvA  Projects        #work (Scroll runway RPSCNyuOK)

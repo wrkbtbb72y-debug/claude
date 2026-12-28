@@ -24,7 +24,11 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 - [ ] Piotr wybiera rysunek do Land Art (D-G), animację ślimaka (H-I); wysokość wierszy na komputerze i tablecie ustawił sam (ok. 109 px); potem wdrożyć i sprawdzić w Preview. Szczegóły: `decisions.md` 2026-12-28.
 - [ ] Śpiewaczki z samym ruchem ust są na Home: Piotr ogląda w Preview i decyduje, czy zostają tak, czy z kręgami (J-L).
 
+## Przed publikacją: adresy stron (2026-12-28)
+- [ ] `/2.-work` i `/3.-about`: przywrócić `/work` i `/about` (za zgodą Piotra).
+
 ## Jedna rysowana strzałka (2026-12-28)
+- [ ] Hover „Explore Works”: Piotr wybiera A / B / C, potem komponent. Szczegóły: `decisions.md` 2026-12-28.
 - [x] „Explore Works” i „Read more” na Home.
 - [x] „View selected works” i przykłady na stronie Design „Buttony”.
 - [ ] Po akceptacji strzałki usunąć ukryte: `FkWyMEgp5` (stara strzałka), `uQzebqCsa` (podkreślenie Read more). Sprawdzić w Preview.
