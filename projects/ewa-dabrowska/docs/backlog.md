@@ -18,8 +18,10 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 - [ ] Brak 2 poziomych, pion z małego pliku: Płanetnik, Liście.
 - [ ] Brak 2 poziomych: Do siebie (jedno jest na Dysku), Państwo Gąbczakowie (na Dysku tylko pionowe).
 - [ ] Brak drugiego poziomego: Duch sowy, Kroppemaan.
-- [ ] Folder wetransfer/images: Piotr decyduje o 5 zdjęciach zdjętych 09.12, 2 podobnych „Do siebie”, 5 z Obsesji oraz o powtórkach w CMS (`decisions.md` 28.12).
-- [ ] Zdjęcia Kai Tarłowskiej (Wszechkarmicielka, Homo empathicus): potwierdzić u Ewy zgodę i podpis.
+- [x] Folder wetransfer/images: dodane Kłos, Pełzacze, Herd, 2 zdjęcia Kai Tarłowskiej i ukryta Obsesja (`decisions.md` 28.12).
+- [ ] Powtórki i drobne błędy zdjęć w CMS (Rzeźby kameralne, Słoneczny Stwór, obrócone zdjęcie Państwa Gąbczaków): Piotr jeszcze nie zdecydował.
+- [ ] Obsesja (ukryta, Draft): rok 2014 czy 2015, tytuł angielski, opis, wymiary, miejsce, podpis zdjęć.
+- [ ] Zdjęcia Kai Tarłowskiej (Wszechkarmicielka, Homo empathicus): potwierdzić u Ewy zgodę i podpis **przed publikacją** (2 zdjęcia są w Gallery Wszechkarmicielki od 28.12).
 
 ## Home, wiersze Practice (2026-12-28)
 - [x] ✅ 2026-12-28 Sculpture: wersja A na Home.

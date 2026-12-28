@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Dodane zdjęcia wybrane przez Piotra i ukryta praca Obsesja w CMS (Piotr) - NIEOPUBLIKOWANE
+- **Piotr:** „c - dodaj, kłos - dodaj, pełzacze - dodaj, herd - dodaj, obsesja - dodaj ale nie robimy na razie tego na widocznej stronie”.
+- **Na koniec Gallery `FWmJ_rvoi`:** Kłos DSC03288, Pełzacze 6, Herd fot. A. Aubry, Wszechkarmicielka fot. Kaja Tarłowska 2 i 6. Alty po angielsku, stare wpisy i kolejność bez zmian.
+- **⚠ Przed publikacją / pokazaniem na stronie:** zgoda i podpis Kai Tarłowskiej do potwierdzenia u Ewy. Podpis A. Aubry przy Herd też (backlog, podpisy zdjęć).
+- **Obsesja** `yaPJS5Fct` (slug `obsesja`, Order 27): **Draft** + Show on Works = Off, bez poprzedniej / następnej pracy; żadna inna praca do niej nie prowadzi. Okładka + 4 zdjęcia w Gallery (wybór okładki: Claude). Kategoria Sculpture, materiał „paper, yarn”, link do Dysku.
+  Brakuje: rok (portfolio 2014, nazwy plików 2015), tytuł angielski, opis, wymiary, miejsce, podpis zdjęć, zdjęcia poziome i grafika. Żeby ją pokazać: uzupełnić, wyłączyć Draft, włączyć Show on Works, ustawić kolumny, Works no. oraz Previous / Next.
+- **Sprawdzone w Preview (1200 px):** nie ma jej w Grid, List ani w Previous / Next przy Billboard; Locations i Home nie korzystają z listy prac CMS. Adresu `/2.-work/obsesja` nie sprawdzono, bo to wymaga publikacji (pozycje Draft nie wchodzą do publikacji).
+- **Sprostowanie:** stare miniatury z Gallery na liście Work są ukryte na wszystkich breakpointach, więc obecnie Gallery nie widać nigdzie na stronie.
+- **Niedodane:** dłoń „Do siebie” i „stwór 1” (grupa A), 2 podobne „Do siebie” (grupa B). Piotr o nich nie napisał.
+
 ## 2026-12-28 - Work (Grid): Herd najpierw gra film, potem zostaje zdjęcie (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
 - Ten sam mechanizm co The All-Nourisher (wpis niżej); wypełnione tylko pola CMS `i9vBMSApT` i `OTMlk9dK7` w Herd. Komponent bez zmian.
 - Plik Piotra `dziki3 zbliżenie.MP4` (27,8 s, 269 MB) → fragment 6-17 s (**11 s**, od zbliżenia na oko do całej głowy dzika), pionowy kadr 720 × 968 jak zdjęcie okładki, 25 kl./s, bez dźwięku, **0,85 MB**. Kadr przesuwa się lekko za dzikiem. Wybór fragmentu przez Claude, do oceny Piotra.
@@ -16,7 +26,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Prośba:** sprawdzić, czy wszystkie zdjęcia z folderu na komputerze Piotra (78) są w CMS Works przy swoich pracach, bez duplikatów pod inną nazwą lub w innym kadrze.
 - **Wynik:** 52 już są (także inny kadr, rozmiar lub kolor), 12 dodanych, 9 czeka na decyzję Piotra, 5 z pracy Obsesja, której w CMS nie ma.
 - **Dodane na koniec Gallery `FWmJ_rvoi`:** Do siebie 9 (warstwy 1, 2, 3 i profil twarzy), Państwo Gąbczakowie 1 (dłoń), Wszechkarmicielka 1 (cała maciora, pion), Rzeźby kameralne 1 (płaskorzeźba z przodu). Alty po angielsku. Okładki, kolejność i pozostałe pola bez zmian.
-- **Nie widać ich na stronie:** Gallery pokazuje tylko 2 pierwsze zdjęcia w hoverze listy na Work. Strona pracy bierze zdjęcia z Photo 1, Photo 2 i Project page gallery `LQu8DwI5z` (przy 4+ slajder pokazuje tylko 4 pierwsze, kadr 3:2).
+- **Nie widać ich na stronie:** Gallery nie jest dziś nigdzie wyświetlana (miniatury na liście Work są ukryte, patrz wpis wyżej). Strona pracy bierze zdjęcia z Photo 1, Photo 2 i Project page gallery `LQu8DwI5z` (przy 4+ slajder pokazuje tylko 4 pierwsze, kadr 3:2).
 - **Niedodane, zdjęte 09.12 na prośbę Piotra:** Do siebie dłoń, Pełzacze 6, Herd fot. A. Aubry, Kłos DSC03288, Słoneczny Stwór „stwór 1”. Pliki są w zasobach Framera (nazwy: wpis z 09.12).
 - **Niedodane, bardzo podobne do dodanych:** Do siebie „2warstwa…rzeźba” i „3warstwa…całość” (to osobne ujęcia, nie kadry tego samego zdjęcia).
 - **Niedodane, zgoda:** Wszechkarmicielka, fot. Kaja Tarłowska 2 i 6.
