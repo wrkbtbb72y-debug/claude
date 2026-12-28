@@ -5492,6 +5492,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-28 - Locations: odstęp pinezka - dymek 12 px
 - Prośba Piotra: odstęp między pinezką a dymkiem 8 → **12 px** na wszystkich mapach i rozmiarach. Desktop/Tablet: dymek left 33 → **37 px** (pinezka 25 + 12). Phone (dymek nad pinezką): bottom 38 → **42 px** (pinezka 30 + 12). Wszystkie warianty map frame `R9mXNEqJ8`, też „koniec (bez pinezki)”. Odstęp tekst - ikona w dymku bez zmian (8 px). Bez publikacji (publikowanie zablokowane limitem transferu, Piotr nie chce teraz publikować).
 
+## 2026-12-28 - Locations: odstęp pinezka - dymek 16 px w rzędzie
+- Prośba Piotra: tam, gdzie dymek stoi obok pinezki (Desktop, Tablet i Mobile large 500-809 px, który korzysta z wariantów desktopowych), odstęp 12 → **16 px**: dymek left 37 → **41 px** (pinezka 25 + 16), 24 dymki we wszystkich 6 wariantach desktopowych map frame `R9mXNEqJ8`, też „koniec”. Pinezki bez zmian, więc czubek stoi w tym samym punkcie. Mobile small (dymek nad pinezką): zostaje 12 px (bottom 42). Ear of Grain mieści się też przy 500 px (prawa krawędź dymka ok. 220 px z 468 px widocznej mapy). Bez publikacji.
+
 ## 2026-12-28 - Work: próba 2, stopka nakrywa mapę + paralaksa treści stopki (na kopii)
 - **Piotr:** „tak” na próbę paralaksy treści stopki połączonej z nakryciem, bez kodu i bez publikacji. Która wersja trafi na /work (obecna, samo nakrycie, nakrycie + paralaksa): decyzja Piotra.
 - **Gdzie:** ED Official, strona `OACWuIbBf` „Work (PRÓBA 2 - nakrycie + paralaksa)”, `/work-proba-stopka-paralaksa`, **Draft** (nie publikuje się); szablon `mpHE4oUxu` „Navi-Footer (PRÓBA 2 - nakrycie + paralaksa)”. Kopie próby 1 (`F20MaSfns`, `N8_0UP9CT`); /work, próba 1 i wspólny szablon bez zmian.
