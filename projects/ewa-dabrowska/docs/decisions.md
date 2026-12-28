@@ -5178,3 +5178,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ## 2026-12-28 - Locations: odstęp pinezka - dymek 12 px
 - Prośba Piotra: odstęp między pinezką a dymkiem 8 → **12 px** na wszystkich mapach i rozmiarach. Desktop/Tablet: dymek left 33 → **37 px** (pinezka 25 + 12). Phone (dymek nad pinezką): bottom 38 → **42 px** (pinezka 30 + 12). Wszystkie warianty map frame `R9mXNEqJ8`, też „koniec (bez pinezki)”. Odstęp tekst - ikona w dymku bez zmian (8 px). Bez publikacji (publikowanie zablokowane limitem transferu, Piotr nie chce teraz publikować).
+
+## 2026-12-28 - Work: próba 2, stopka nakrywa mapę + paralaksa treści stopki (na kopii)
+- **Piotr:** „tak” na próbę paralaksy treści stopki połączonej z nakryciem, bez kodu i bez publikacji. Która wersja trafi na /work (obecna, samo nakrycie, nakrycie + paralaksa): decyzja Piotra.
+- **Gdzie:** ED Official, strona `OACWuIbBf` „Work (PRÓBA 2 - nakrycie + paralaksa)”, `/work-proba-stopka-paralaksa`, **Draft** (nie publikuje się); szablon `mpHE4oUxu` „Navi-Footer (PRÓBA 2 - nakrycie + paralaksa)”. Kopie próby 1 (`F20MaSfns`, `N8_0UP9CT`); /work, próba 1 i wspólny szablon bez zmian.
+- **Budowa:** w stopce `v6UrP3oJK` (Clip) nowa warstwa `aeEc2ioXh` „footer-content (paralaksa)” (1fr × 1fr, z-index 3) obejmuje footer-top i footer-bottom. Tło stopki i footer-bar są poza nią, więc się nie przesuwają. Końcowy układ stopki taki sam jak w próbie 1.
+- **Efekt:** natywny Scroll Transform, trigger `onInView` (Layer in View), viewport end: krycie 0,3 → 1 i y -140 → 0 px (Desktop, Tablet landscape), -80 → 0 px (Tablet, Phone S). Przy -140 na pionowym tablecie górna krawędź stopki ucinała na początku „Get in touch”, stąd -80.
+- **Sprawdzone w Preview** (okno 782 px wysokości; 1200, 1024, 820, 390): ruch działa, na końcu strony treść jest na swoim miejscu i ma pełne krycie. Niesprawdzone: prawdziwy telefon, Safari. Uwaga: po zmianie efektu Preview trzeba odświeżyć, bo pokazuje starą wartość.

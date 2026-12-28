@@ -27,7 +27,7 @@ Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
 | Co | Kiedy |
 |---|---|
 | ✅ Locations na telefonie: układ mobilny gotowy i opublikowany 27.12 | 31.12 |
-| Próba „stopka nakrywa mapę” (`/work-proba-stopka`): Piotr ocenia, potem przenieść albo usunąć | decyzja |
+| Próby „stopka nakrywa mapę” (`/work-proba-stopka`) i z paralaksą (`/work-proba-stopka-paralaksa`): Piotr ocenia, potem przenieść albo usunąć | decyzja |
 | (st.) Kłos bez roku: samotna kropka na liście | 31.12, dane od Ewy |
 | ✅ Hover w widoku List: ostateczna wersja opublikowana, komponenty „test hover” usunięte 27.12 | 31.12 |
 | (st.) Hover kafelków w widoku Grid | później |
