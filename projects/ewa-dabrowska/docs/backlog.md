@@ -59,7 +59,7 @@
 - **Oznaczenia sekcji na Home - ważne, nie na teraz** (Piotr, 2026-12-22): czy użytkownik widzi, na jaką sekcję wjeżdża. Stan (sprawdzony tylko do odczytu 22.12): „Explore bar” i „About bar” („My Journey”) ukryte na wszystkich breakpointach, sekcja About bez widocznej etykiety (tylko małe „Practice” nad listą). Do decyzji: przywrócić oznaczenia (u góry albo z boku) czy usunąć ukryte paski. Do tej decyzji pasków nie usuwać.
 
 **3aab. Strona pojedynczej pracy `/work/:slug` - do dopracowania (Piotr, 2026-12-22, rozmowa głosowa)**
-- [ ] **Dopracować listę podpunktów na robocza 4** (Piotr, 2026-12-27, rozmowa głosowa). Przyjęte: chodzi o rozwijane Client / Specifications / Press / Location. Pracuje nad tym Piotr.
+- [ ] **Dopracować listę podpunktów na robocza 4** (Piotr, 2026-12-27, rozmowa głosowa). Przyjęte: chodzi o rozwijane Client / Specifications / Press / Location. Pracuje nad tym Piotr. **Stan 2026-12-28:** Location z mapą zrobione we Framerze (decisions.md), nieopublikowane.
 - [ ] **Robocza 4 będzie szablonem stron wszystkich prac** (Piotr, 2026-12-27). Gdy Piotr ją dopracuje do końca: przepiąć ją jako wzór podstron CMS `/work/:slug`. Nie wcześniej.
 - Osobny temat, strona ogólnie jeszcze niedopracowana. Galeria: komponenty z wariantami, gdzie każdy wariant to jeden układ wiersza (ustalenie z 21.12).
 - Pomysł do przemyślenia: czasem wyśrodkowany tekst, sam w wierszu, między zdjęciami albo na początku. Wypowiedź urwana, Piotr może dopowiedzieć. Punkt odniesienia: w ED robocze pod pierwszym zdjęciem był duży tekst z pola Short text (`Sdb9H9ANT`, decisions.md 2026-12-09).
