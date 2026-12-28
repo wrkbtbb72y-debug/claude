@@ -580,7 +580,8 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [x] Szablon `N_JvsmWJG` (robocza 3 i 4): tytuły w kopii Previous / Next w stopce (`fnYAYFpvZ`, `SWztzuryy`) zmienione z H1 na P (2026-12-24, zgoda Piotra).
 
 ## Strona projektu z CMS (2026-12-28)
-- [ ] Preview nowej strony `/work/:slug` na 3 szerokościach (animacje, galeria, zakładki), gdy komputer Piotra jest online.
+- [x] ✅ 28.12 Preview nowej strony `/work/:slug` na 3 szerokościach (decisions.md).
+- [ ] Po publikacji: czy Contact w menu i „Back to Top” przewijają stronę (w Preview nie działają na żadnej sprawdzonej stronie).
 - [x] Rysunki wszystkich prac i zdjęcia, które były w projekcie (28.12). Wybór czeka na ocenę Piotra.
 - [ ] Większe zdjęcia od Ewy (poziome min. ok. 2400 px): Planetnik, Little Flames, Animal, Leaves, Reconstruction of a Tree, Whirling, Singers from Cered, Trace, Billboard, New Species; drugie poziome: Owl Spirit, Kroppemaan; poziome: To Myself, Mr and Mrs Sponge.
 - [ ] Od Ewy: opisy (Description) wszystkich prac poza Słonecznym Stworem; Short text: rzezby-kameralne, wszechkarmicielka, klos, panstwo-gabczakowie; rok Kłosa; status i partnerzy prac.
