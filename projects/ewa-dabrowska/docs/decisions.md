@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Rysunki w Practice: opacity 70% - ✅ prośba Piotra, wartość wybrał koordynator (we Framerze, NIEOPUBLIKOWANE)
+- `ylZjdNRp7`, `nqnrtfiS9`, `mARQUQmlg`, `sjsE845Xr`: 1 → 0,7 na 3 szerokościach. Ustawione na całej warstwie rysunku (u śpiewaczek na ramce z ustami), więc przecięcia linii nie są jaśniejsze ani ciemniejsze.
+
 ### 2026-12-28 · Practice na telefonie: numerki 01-04 ukryte - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
 - Tylko Phone: `o_S4co8OV`, `lcB6cSSaF`, `x6UmL5DiC`, `M3VqiU8j9` mają Visible: No. Stacki z tekstem 222 → 190 px, tytuły od lewej krawędzi, rysunki dalej równo pod sobą, wiersze bez zmian (81 px). Powrót: Visible: Yes i 222 px.
 
