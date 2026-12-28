@@ -98,6 +98,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Generator: `tools/ruch-home/generate.mjs`. Kopie na „grafiki”: `XdNpCODrt` (dzik), `kmPd3qxKY` (głowa).
 - Nieopublikowane. Do obejrzenia w podglądzie Framera i w Safari.
 
+### 2026-12-28 · PRÓBA na About: napisy w intro pojawiają się też z opacity 0 → 100 - 🟡 czeka na ocenę Piotra (NIEOPUBLIKOWANE)
+- Tylko „About” `QsYIyes8a` i nagłówek `VT5erw5uo`, wszystkie szerokości. Opacity biegnie razem z wysuwaniem, ten sam czas. Work, Home i strony prac bez zmian.
+- Zrobione jako osobne warianty komponentu `zZDztY6c6`: „Desktop / Tablet / Phone - z opacity” (`xTrErkX8u`, `lGLKzidDQ`, `oQ2eolVQy`). Preview: komputer i telefon.
+- **Cofnięcie:** na `VT5erw5uo` wrócić do wariantów Desktop / Tablet / Phone, w `QsYIyes8a` appear opacity 1. **Rozszerzenie:** te same warianty na Work i stronie CMS; komponent Home `v_7vbcR4R` wymaga jeszcze dorobienia takich wariantów.
+
 ### 2026-12-28 · Duże napisy: każda linijka wyjeżdża osobno, wszystkie naraz - ✅ prośba Piotra (NIEOPUBLIKOWANE)
 - Dotyczy: Work, About, nazwy prac (strona z CMS), Home (Work text i cytat). Czas bez zmian (0,95 s), bez opóźnień między linijkami, bez kodu.
 - Framer nie ma natywnej maski na linijkę, więc zrobione dwoma wspólnymi komponentami: niewidoczny prawdziwy tekst (trzyma wysokość, nagłówek dla czytników) + 4 maski po jednej linijce, w każdej kopia tekstu przesunięta o swoją linijkę.
