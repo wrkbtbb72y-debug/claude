@@ -1,0 +1,979 @@
+{
+ "opis": "Prosty zestaw kolorów próbnych Serif (Piotr, 28.12.2026), żeby widzieć, który tekst z którego stylu korzysta. Włączenie: ustawić textColor stylów i warstw na 'probny'. Wyłączenie: na 'oryginal'. Najpierw style, potem warstwy główne (samo ID), potem wersje z breakpointów / wariantów, na końcu porównać wszystkie.",
+ "style": [
+  {
+   "id": "M58DMX1xc",
+   "nazwa": "Serif XXL",
+   "kolor": "czerwony",
+   "probny": "rgb(230, 0, 0)",
+   "oryginal": "rgb(255, 255, 255)"
+  },
+  {
+   "id": "SMF_u1Uak",
+   "nazwa": "Serif XL",
+   "kolor": "pomarańczowy",
+   "probny": "rgb(255, 122, 0)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+  },
+  {
+   "id": "XPPeAIioJ",
+   "nazwa": "Serif L",
+   "kolor": "niebieski",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+  },
+  {
+   "id": "z2K7O_qxH",
+   "nazwa": "Serif M",
+   "kolor": "zielony",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+  },
+  {
+   "id": "Q3bQosXBo",
+   "nazwa": "Serif S",
+   "kolor": "fioletowy",
+   "probny": "rgb(130, 0, 210)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+  },
+  {
+   "id": "dF0AvVlI9",
+   "nazwa": "Serif XS",
+   "kolor": "różowy",
+   "probny": "rgb(255, 70, 175)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+  }
+ ],
+ "warstwy": [
+  {
+   "id": "uhIbD45Iz",
+   "gdzie": "Home",
+   "warstwa": "Main text · difference",
+   "wariant": "Desktop",
+   "styl": "Serif L",
+   "probny": "rgb(255, 175, 0)",
+   "oryginal": "rgb(255, 255, 255)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "pQ60RKsXouhIbD45Iz",
+   "gdzie": "Home",
+   "warstwa": "Main text · difference",
+   "wariant": "Tablet",
+   "styl": "Serif L",
+   "probny": "rgb(255, 175, 0)",
+   "oryginal": "rgb(255, 255, 255)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "lMfzssFrBuhIbD45Iz",
+   "gdzie": "Home",
+   "warstwa": "Main text · difference",
+   "wariant": "Phone",
+   "styl": "Serif L",
+   "probny": "rgb(255, 175, 0)",
+   "oryginal": "rgb(255, 255, 255)",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "qt9sZsl_v",
+   "gdzie": "Home",
+   "warstwa": "quote-text",
+   "wariant": "Desktop",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "pQ60RKsXoqt9sZsl_v",
+   "gdzie": "Home",
+   "warstwa": "quote-text",
+   "wariant": "Tablet",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "lMfzssFrBqt9sZsl_v",
+   "gdzie": "Home",
+   "warstwa": "quote-text",
+   "wariant": "Phone",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "eQnp7iU3E",
+   "gdzie": "Home",
+   "warstwa": "practice-title-01",
+   "wariant": "Desktop",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "pQ60RKsXoeQnp7iU3E",
+   "gdzie": "Home",
+   "warstwa": "practice-title-01",
+   "wariant": "Tablet",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "lMfzssFrBeQnp7iU3E",
+   "gdzie": "Home",
+   "warstwa": "practice-title-01",
+   "wariant": "Phone",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "L4WzE34CX",
+   "gdzie": "Home",
+   "warstwa": "practice-title-02",
+   "wariant": "Desktop",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "pQ60RKsXoL4WzE34CX",
+   "gdzie": "Home",
+   "warstwa": "practice-title-02",
+   "wariant": "Tablet",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "lMfzssFrBL4WzE34CX",
+   "gdzie": "Home",
+   "warstwa": "practice-title-02",
+   "wariant": "Phone",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "Iq9fCk4PE",
+   "gdzie": "Home",
+   "warstwa": "practice-title-03",
+   "wariant": "Desktop",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "pQ60RKsXoIq9fCk4PE",
+   "gdzie": "Home",
+   "warstwa": "practice-title-03",
+   "wariant": "Tablet",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "lMfzssFrBIq9fCk4PE",
+   "gdzie": "Home",
+   "warstwa": "practice-title-03",
+   "wariant": "Phone",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "zmFpg1F1q",
+   "gdzie": "Home",
+   "warstwa": "practice-title-04",
+   "wariant": "Desktop",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "pQ60RKsXozmFpg1F1q",
+   "gdzie": "Home",
+   "warstwa": "practice-title-04",
+   "wariant": "Tablet",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "lMfzssFrBzmFpg1F1q",
+   "gdzie": "Home",
+   "warstwa": "practice-title-04",
+   "wariant": "Phone",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "Pusf_SNpC",
+   "gdzie": "Słowo cytatu Home (komponent)",
+   "warstwa": "słowo",
+   "wariant": "Jasne",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "Y1KOcY6PLPusf_SNpC",
+   "gdzie": "Słowo cytatu Home (komponent)",
+   "warstwa": "słowo",
+   "wariant": "Białe",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-qchUt9AVM)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "hpqjD0NJd",
+   "gdzie": "Work",
+   "warstwa": "Title (lista)",
+   "wariant": "Desktop",
+   "styl": "Serif S",
+   "probny": "rgb(130, 0, 210)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "eVsIWaTfQhpqjD0NJd",
+   "gdzie": "Work",
+   "warstwa": "Title (lista)",
+   "wariant": "Tablet",
+   "styl": "Serif S",
+   "probny": "rgb(130, 0, 210)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "oDR5W1m24hpqjD0NJd",
+   "gdzie": "Work",
+   "warstwa": "Title (lista)",
+   "wariant": "Phone",
+   "styl": "Serif S",
+   "probny": "rgb(130, 0, 210)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "kmO2Y0n7v",
+   "gdzie": "Work",
+   "warstwa": "statement (H1)",
+   "wariant": "Desktop",
+   "styl": "Serif XL",
+   "probny": "rgb(255, 122, 0)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "eVsIWaTfQkmO2Y0n7v",
+   "gdzie": "Work",
+   "warstwa": "statement (H1)",
+   "wariant": "Tablet",
+   "styl": "Serif XL",
+   "probny": "rgb(255, 122, 0)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "oDR5W1m24kmO2Y0n7v",
+   "gdzie": "Work",
+   "warstwa": "statement (H1)",
+   "wariant": "Phone",
+   "styl": "Serif XL",
+   "probny": "rgb(255, 122, 0)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "MqTbS0Dhd",
+   "gdzie": "Work",
+   "warstwa": "Discover the art on site",
+   "wariant": "Desktop",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-y6um7al0w, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "eVsIWaTfQMqTbS0Dhd",
+   "gdzie": "Work",
+   "warstwa": "Discover the art on site",
+   "wariant": "Tablet",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-y6um7al0w, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "oDR5W1m24MqTbS0Dhd",
+   "gdzie": "Work",
+   "warstwa": "Discover the art on site",
+   "wariant": "Phone",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-y6um7al0w, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "tBi7njlhK",
+   "gdzie": "Work",
+   "warstwa": "Discover the art on site",
+   "wariant": "Desktop",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-y6um7al0w, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "eVsIWaTfQtBi7njlhK",
+   "gdzie": "Work",
+   "warstwa": "Discover the art on site",
+   "wariant": "Tablet",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-y6um7al0w, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "oDR5W1m24tBi7njlhK",
+   "gdzie": "Work",
+   "warstwa": "Discover the art on site",
+   "wariant": "Phone",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-y6um7al0w, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "Y27yp0ON4",
+   "gdzie": "Locations tile (komponent)",
+   "warstwa": "title",
+   "wariant": "Desktop",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-y6um7al0w, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "ZjpzlqB7oY27yp0ON4",
+   "gdzie": "Locations tile (komponent)",
+   "warstwa": "title",
+   "wariant": "Tablet",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-y6um7al0w, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "fLsQZm3moY27yp0ON4",
+   "gdzie": "Locations tile (komponent)",
+   "warstwa": "title",
+   "wariant": "Phone",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-y6um7al0w, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "ZGuGpUgzZ",
+   "gdzie": "About",
+   "warstwa": "statement (H1)",
+   "wariant": "Desktop",
+   "styl": "Serif XL",
+   "probny": "rgb(255, 122, 0)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "PF3Ja7o5PZGuGpUgzZ",
+   "gdzie": "About",
+   "warstwa": "statement (H1)",
+   "wariant": "Tablet",
+   "styl": "Serif XL",
+   "probny": "rgb(255, 122, 0)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "HQkBcs2hPZGuGpUgzZ",
+   "gdzie": "About",
+   "warstwa": "statement (H1)",
+   "wariant": "Phone",
+   "styl": "Serif XL",
+   "probny": "rgb(255, 122, 0)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "N6gdawDie",
+   "gdzie": "About",
+   "warstwa": "lead",
+   "wariant": "Desktop",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-y6um7al0w, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "PF3Ja7o5PN6gdawDie",
+   "gdzie": "About",
+   "warstwa": "lead",
+   "wariant": "Tablet",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-y6um7al0w, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "HQkBcs2hPN6gdawDie",
+   "gdzie": "About",
+   "warstwa": "lead",
+   "wariant": "Phone",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-y6um7al0w, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "IeTaBB_Xd",
+   "gdzie": "About",
+   "warstwa": "tytuł Media / Themes / Materials",
+   "wariant": "Desktop",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "PF3Ja7o5PIeTaBB_Xd",
+   "gdzie": "About",
+   "warstwa": "tytuł Media / Themes / Materials",
+   "wariant": "Tablet",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "HQkBcs2hPIeTaBB_Xd",
+   "gdzie": "About",
+   "warstwa": "tytuł Media / Themes / Materials",
+   "wariant": "Phone",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "CWWr3QrcC",
+   "gdzie": "About",
+   "warstwa": "tytuł Media / Themes / Materials",
+   "wariant": "Desktop",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "PF3Ja7o5PCWWr3QrcC",
+   "gdzie": "About",
+   "warstwa": "tytuł Media / Themes / Materials",
+   "wariant": "Tablet",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "HQkBcs2hPCWWr3QrcC",
+   "gdzie": "About",
+   "warstwa": "tytuł Media / Themes / Materials",
+   "wariant": "Phone",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "jHh76mFF9",
+   "gdzie": "About",
+   "warstwa": "tytuł Media / Themes / Materials",
+   "wariant": "Desktop",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "PF3Ja7o5PjHh76mFF9",
+   "gdzie": "About",
+   "warstwa": "tytuł Media / Themes / Materials",
+   "wariant": "Tablet",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "HQkBcs2hPjHh76mFF9",
+   "gdzie": "About",
+   "warstwa": "tytuł Media / Themes / Materials",
+   "wariant": "Phone",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "fcweGxiW8",
+   "gdzie": "Słowo leadu (komponent)",
+   "warstwa": "słowo",
+   "wariant": "Jasne",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-y6um7al0w, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "u9xSzeUF_fcweGxiW8",
+   "gdzie": "Słowo leadu (komponent)",
+   "warstwa": "słowo",
+   "wariant": "Czarne",
+   "styl": "Serif M",
+   "probny": "rgb(0, 150, 50)",
+   "oryginal": "var(--token-y6um7al0w, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "cytPwhT64",
+   "gdzie": "Archiwum strony pracy",
+   "warstwa": "Title (EN)",
+   "wariant": "Desktop",
+   "styl": "Serif XL",
+   "probny": "rgb(255, 122, 0)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "pMXHuYRoDcytPwhT64",
+   "gdzie": "Archiwum strony pracy",
+   "warstwa": "Title (EN)",
+   "wariant": "Tablet",
+   "styl": "Serif XL",
+   "probny": "rgb(255, 122, 0)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "R8PTYx1SJcytPwhT64",
+   "gdzie": "Archiwum strony pracy",
+   "warstwa": "Title (EN)",
+   "wariant": "Phone",
+   "styl": "Serif XL",
+   "probny": "rgb(255, 122, 0)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "wVjEKuoYh",
+   "gdzie": "Archiwum strony pracy",
+   "warstwa": "Short text (gdy brak opisu)",
+   "wariant": "Desktop",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-y6um7al0w)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "pMXHuYRoDwVjEKuoYh",
+   "gdzie": "Archiwum strony pracy",
+   "warstwa": "Short text (gdy brak opisu)",
+   "wariant": "Tablet",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-y6um7al0w)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "R8PTYx1SJwVjEKuoYh",
+   "gdzie": "Archiwum strony pracy",
+   "warstwa": "Short text (gdy brak opisu)",
+   "wariant": "Phone",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-y6um7al0w)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "rC8yEJrH2",
+   "gdzie": "Archiwum strony pracy",
+   "warstwa": "Short text (duży)",
+   "wariant": "Desktop",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "pMXHuYRoDrC8yEJrH2",
+   "gdzie": "Archiwum strony pracy",
+   "warstwa": "Short text (duży)",
+   "wariant": "Tablet",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "R8PTYx1SJrC8yEJrH2",
+   "gdzie": "Archiwum strony pracy",
+   "warstwa": "Short text (duży)",
+   "wariant": "Phone",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "Iw3Ibuid0",
+   "gdzie": "Navi-Footer (szablon)",
+   "warstwa": "email-text",
+   "wariant": "email-row",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "hNXa7TrCj",
+   "gdzie": "Navi-Footer (szablon)",
+   "warstwa": "email-text",
+   "wariant": "Desktop",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "HP104kvZBhNXa7TrCj",
+   "gdzie": "Navi-Footer (szablon)",
+   "warstwa": "email-text",
+   "wariant": "Tablet",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "JtKXhT5kRhNXa7TrCj",
+   "gdzie": "Navi-Footer (szablon)",
+   "warstwa": "email-text",
+   "wariant": "Tablet landscape",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "WqXfnilYrhNXa7TrCj",
+   "gdzie": "Navi-Footer (szablon)",
+   "warstwa": "email-text",
+   "wariant": "Phone S",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "GDlXufqns",
+   "gdzie": "hover ostateczny (komponent)",
+   "warstwa": "Title",
+   "wariant": "Rest",
+   "styl": "Serif S",
+   "probny": "rgb(130, 0, 210)",
+   "oryginal": "var(--token-ddd15e2b-5a19-4c64-b16d-584d754d4ba3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "vEl0BTgpxGDlXufqns",
+   "gdzie": "hover ostateczny (komponent)",
+   "warstwa": "Title",
+   "wariant": "Active",
+   "styl": "Serif S",
+   "probny": "rgb(130, 0, 210)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "yyOLI6glYGDlXufqns",
+   "gdzie": "hover ostateczny (komponent)",
+   "warstwa": "Title",
+   "wariant": "Rest tablet",
+   "styl": "Serif S",
+   "probny": "rgb(130, 0, 210)",
+   "oryginal": "var(--token-ddd15e2b-5a19-4c64-b16d-584d754d4ba3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "ngNGxoTqKGDlXufqns",
+   "gdzie": "hover ostateczny (komponent)",
+   "warstwa": "Title",
+   "wariant": "Active tablet",
+   "styl": "Serif S",
+   "probny": "rgb(130, 0, 210)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "DIYty73hC",
+   "gdzie": "hover ostateczny (auto) (komponent)",
+   "warstwa": "Title",
+   "wariant": "Rest",
+   "styl": "Serif S",
+   "probny": "rgb(130, 0, 210)",
+   "oryginal": "var(--token-ddd15e2b-5a19-4c64-b16d-584d754d4ba3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "mz310D2zuDIYty73hC",
+   "gdzie": "hover ostateczny (auto) (komponent)",
+   "warstwa": "Title",
+   "wariant": "Active",
+   "styl": "Serif S",
+   "probny": "rgb(130, 0, 210)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "Lp9qkVX1GDIYty73hC",
+   "gdzie": "hover ostateczny (auto) (komponent)",
+   "warstwa": "Title",
+   "wariant": "Rest tablet",
+   "styl": "Serif S",
+   "probny": "rgb(130, 0, 210)",
+   "oryginal": "var(--token-ddd15e2b-5a19-4c64-b16d-584d754d4ba3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "HqDjZsrdIDIYty73hC",
+   "gdzie": "hover ostateczny (auto) (komponent)",
+   "warstwa": "Title",
+   "wariant": "Active tablet",
+   "styl": "Serif S",
+   "probny": "rgb(130, 0, 210)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "j4dMI19VL",
+   "gdzie": "hover ostateczny (auto, nad wierszem) (komponent)",
+   "warstwa": "Title",
+   "wariant": "Rest",
+   "styl": "Serif S",
+   "probny": "rgb(130, 0, 210)",
+   "oryginal": "var(--token-ddd15e2b-5a19-4c64-b16d-584d754d4ba3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "nEc9giQDrj4dMI19VL",
+   "gdzie": "hover ostateczny (auto, nad wierszem) (komponent)",
+   "warstwa": "Title",
+   "wariant": "Active",
+   "styl": "Serif S",
+   "probny": "rgb(130, 0, 210)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "E6tPpCf2Nj4dMI19VL",
+   "gdzie": "hover ostateczny (auto, nad wierszem) (komponent)",
+   "warstwa": "Title",
+   "wariant": "Rest tablet",
+   "styl": "Serif S",
+   "probny": "rgb(130, 0, 210)",
+   "oryginal": "var(--token-ddd15e2b-5a19-4c64-b16d-584d754d4ba3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "liAmzakTIj4dMI19VL",
+   "gdzie": "hover ostateczny (auto, nad wierszem) (komponent)",
+   "warstwa": "Title",
+   "wariant": "Active tablet",
+   "styl": "Serif S",
+   "probny": "rgb(130, 0, 210)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": true
+  },
+  {
+   "id": "tQY4eYMKt",
+   "gdzie": "Robocza 4",
+   "warstwa": "tytuł EN (H1)",
+   "wariant": "Desktop",
+   "styl": "Serif XL",
+   "probny": "rgb(255, 122, 0)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "JtWn81hyrtQY4eYMKt",
+   "gdzie": "Robocza 4",
+   "warstwa": "tytuł EN (H1)",
+   "wariant": "Tablet",
+   "styl": "Serif XL",
+   "probny": "rgb(255, 122, 0)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "DLiWQQWz3tQY4eYMKt",
+   "gdzie": "Robocza 4",
+   "warstwa": "tytuł EN (H1)",
+   "wariant": "Phone",
+   "styl": "Serif XL",
+   "probny": "rgb(255, 122, 0)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "ndUCVYkpc",
+   "gdzie": "Robocza 4",
+   "warstwa": "nazwa pracy",
+   "wariant": "Desktop",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "JtWn81hyrndUCVYkpc",
+   "gdzie": "Robocza 4",
+   "warstwa": "nazwa pracy",
+   "wariant": "Tablet",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "DLiWQQWz3ndUCVYkpc",
+   "gdzie": "Robocza 4",
+   "warstwa": "nazwa pracy",
+   "wariant": "Phone",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "rbuJh9V3y",
+   "gdzie": "Robocza 4",
+   "warstwa": "opis pracy",
+   "wariant": "Desktop",
+   "styl": "Serif XS",
+   "probny": "rgb(255, 70, 175)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "JtWn81hyrrbuJh9V3y",
+   "gdzie": "Robocza 4",
+   "warstwa": "opis pracy",
+   "wariant": "Tablet",
+   "styl": "Serif XS",
+   "probny": "rgb(255, 70, 175)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "DLiWQQWz3rbuJh9V3y",
+   "gdzie": "Robocza 4",
+   "warstwa": "opis pracy",
+   "wariant": "Phone",
+   "styl": "Serif XS",
+   "probny": "rgb(255, 70, 175)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "JHTwsyo1K",
+   "gdzie": "Strona pracy /work/:slug",
+   "warstwa": "tytuł EN (H1)",
+   "wariant": "Desktop",
+   "styl": "Serif XL",
+   "probny": "rgb(255, 122, 0)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "qcYuQF3lfJHTwsyo1K",
+   "gdzie": "Strona pracy /work/:slug",
+   "warstwa": "tytuł EN (H1)",
+   "wariant": "Tablet",
+   "styl": "Serif XL",
+   "probny": "rgb(255, 122, 0)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "DODnGYGhzJHTwsyo1K",
+   "gdzie": "Strona pracy /work/:slug",
+   "warstwa": "tytuł EN (H1)",
+   "wariant": "Phone",
+   "styl": "Serif XL",
+   "probny": "rgb(255, 122, 0)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "gtjOA8qZZ",
+   "gdzie": "Strona pracy /work/:slug",
+   "warstwa": "nazwa pracy",
+   "wariant": "Desktop",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "qcYuQF3lfgtjOA8qZZ",
+   "gdzie": "Strona pracy /work/:slug",
+   "warstwa": "nazwa pracy",
+   "wariant": "Tablet",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  },
+  {
+   "id": "DODnGYGhzgtjOA8qZZ",
+   "gdzie": "Strona pracy /work/:slug",
+   "warstwa": "nazwa pracy",
+   "wariant": "Phone",
+   "styl": "Serif L",
+   "probny": "rgb(0, 80, 255)",
+   "oryginal": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)",
+   "wlasne_nadpisanie": false
+  }
+ ]
+}
