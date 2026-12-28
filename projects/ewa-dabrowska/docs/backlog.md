@@ -22,7 +22,7 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 
 ## Home, wiersze Practice (2026-12-28)
 - [x] ✅ 2026-12-28 Sculpture: wersja A na Home.
-- [ ] Piotr wybiera rysunek do Land Art (D-G), animację ślimaka (H-I); wysokość wierszy na komputerze i tablecie ustawił sam (ok. 109 px); potem wdrożyć i sprawdzić w Preview. Szczegóły: `decisions.md` 2026-12-28.
+- [ ] Piotr wybiera rysunek do Land Art (D-G); animacja ślimaka zrobiona 28.12 (H, rysowanie); wysokość wierszy na komputerze i tablecie ustawił sam (ok. 109 px); potem wdrożyć i sprawdzić w Preview. Szczegóły: `decisions.md` 2026-12-28.
 - [ ] Śpiewaczki z samym ruchem ust są na Home: Piotr ogląda w Preview i decyduje, czy zostają tak, czy z kręgami (J-L).
 
 ## Przed publikacją: adresy stron (2026-12-28)
