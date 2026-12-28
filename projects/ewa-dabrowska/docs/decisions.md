@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Home, Practice: świnka po obrocie głowy macha ogonkiem (Piotr)
+- Trzy machnięcia (2,1-3,7 s cyklu 6 s), gdy świnka patrzy na widza; potem głowa wraca do profilu. Do 38 stopni na zewnątrz i tylko 8 w stronę tułowia, żeby ogonek nie wchodził w kontur. Reszta ruchu bez zmian.
+- Ogonek jest osobną ścieżką w SVG (`TAIL`, `WAG` w `tools/ruch-home/generate.mjs`). Wgrane w `ylZjdNRp7` na 3 szerokościach i w kopii `GpyEXcoqz` na „grafiki”. Nieopublikowane.
+
 ## 2026-12-28 - Home, Practice: ślimak rysuje się raz przy scrollu i potem się kołysze, uszy głowy olmeckiej się obracają (Piotr)
 - **Ślimak:** nowy komponent „Practice Snail” `gssVUZztv` zamiast warstwy `mARQUQmlg` (usunięta). Warianty: Drawn `xAavMoiL7`, Hidden `a9ZFnsKG6`, Drawn phone `vm3wMcqqA` (grubsza kreska).
   Na Home instancja `CQOr8PBBg` w `qFg0hhhyh`, Scroll Variant onInView (próg 0, bez powtórki) Hidden -> Drawn; telefon: Hidden -> Drawn phone. Bez kodu.
