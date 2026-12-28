@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Jedna strzałka na całej stronie, dodana też przy „Read more” na Home - ✅ zasada Piotra (we Framerze, NIEOPUBLIKOWANE)
+- **Zasada Piotra:** wszędzie, gdzie pojawia się rysowana strzałka tego typu, ma być jednakowa. Wzór i kod SVG: `design-system.md` → „Rysowana strzałka”.
+- **„Read more” (Home, About):** nowa warstwa SVG `zVbjLx00C` „read-more-arrow” w `rjtIbkVxZ`, 33 × 12, biała jak tekst, left 65 / 65 / 60, top 16. Rysowane podkreślenie `uQzebqCsa` **ukryte, nie usunięte** (nachodziłoby na ogonek; decyzja Claude). Powrót: pokazać `uQzebqCsa`, ukryć `zVbjLx00C`. Link do `/about` nadal niepodpięty.
+- **Do zamiany, czeka na odpowiedź Piotra** (24.12 mówił, żeby na razie nie zmieniać): „View selected works” na Home, komponent Intro Subtext `vTPnZsDE8`, SVG `G2iXyB9XD` (46 × 15). Na stronie Design „Buttony” jest stara kopia Explore Works `iVEykJxOl` i stary przykład Read more `MBc0tVs2v`.
+- **Inny typ, bez zmian:** pionowa „Back to Top” w stopce, proste → w hoverach listy prac, „See the work”, Previous / Next, link zewnętrzny (Press, mapa), strzałka w dół w hero.
+- Sprawdzone na zrzutach canvasu D / T / P; Preview nie.
+
 ### 2026-12-28 · Strona pracy `/work/:slug` sprawdzona w Preview, 3 poprawki - ✅ (NIEOPUBLIKOWANE)
 - **Sprawdzone w Preview (okno 782 px):** Słoneczny Stwór 1200 i 390, Herd 820 i 390, Rzeźby kameralne 820. Działa: chowanie menu, galeria przesuwana scrollem, galeria w kolumnie na telefonie, Previous / Next, odsłanianie stopki, otwieranie zakładek (Partners, Specifications, Press, Location). Nowe angielskie opisy mieszczą się; Animal i Kłos sprawdzone tylko na canvasie. Nie sprawdzone: prawdziwy telefon, Safari.
 - **Schowane menu łapało kliknięcia (błąd na wszystkich stronach):** górne 60 px ekranu było niewidoczną, klikalną ramką, np. zakładka Partners pod nią się nie otwierała. Natywnie: szablon Navi-Footer, `top-bar` `k71iw8WZV` → Pointer events: none (widoczne menu włącza klikanie samo, w `withNaviReveal`). Nie przestawiać na auto.
