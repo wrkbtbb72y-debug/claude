@@ -38,6 +38,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Generator: `tools/ruch-home/generate.mjs`. Kopie na „grafiki”: `XdNpCODrt` (dzik), `kmPd3qxKY` (głowa).
 - Nieopublikowane. Do obejrzenia w podglądzie Framera i w Safari.
 
+### 2026-12-28 · Strona pracy z CMS: krótsza animacja nazwy przy ładowaniu - ✅ prośba Piotra („odrobinę krótsza”; NIEOPUBLIKOWANE)
+- „Work detail” `U0KYpEZeK`, 3 szerokości: polska nazwa `j9Iqb_Eux` 1,4 → 1,1 s, nagłówek H1 `JHTwsyo1K` 1,2 → 0,95 s (ok. 20 %, wartość dobrał Claude). Opóźnienie startu (0,4 i 0,48 s), kierunek i krzywa bez zmian. Robocza 4 bez zmian. Nie oglądane w Preview.
+
 ### 2026-12-28 · „Chamber Sculptures” → „Small-Scale Sculptures” - ✅ decyzja Piotra (rozmowa głosowa; w CMS ED Official, NIEOPUBLIKOWANE)
 - Praca „Rzeźby kameralne” `SMqnlHaFC`: Title (EN) i 12 tekstów alternatywnych (zdjęcia, rysunki, galeria strony pracy). Polska nazwa i slug `rzezby-kameralne` bez zmian. Łącznik i wielkie litery dobrał Claude, jak w innych tytułach.
 - Tytuł w przeglądarce, okruszki, nagłówek i Previous / Next biorą nazwę z CMS. Sprawdzone na canvasie: kafelki, lista na Work, strona pracy, Previous / Next (3 szerokości); wszędzie jedna linia, tylko Next na telefonie w dwóch, jak wcześniej.
