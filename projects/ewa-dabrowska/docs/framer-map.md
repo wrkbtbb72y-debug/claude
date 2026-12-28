@@ -66,7 +66,17 @@ Zmiany tylko na Phone `oDR5W1m24` (ID w replice = `oDR5W1m24<węzeł>`). Szkice 
 - Brzozy, krzew i trawa: wektor `jDlbP1HIm` w tej samej ramce, za Stworem (krycie 55 %, 288 × 275, left −48,99, top −52). Kopia rysunków z wariantu „Variant 10” `VxbW3NPY5` komponentu About, więc zmiana na About nie przenosi się sama. Oryginał na stronie „grafiki”: `lv932oi3_` (wektor `HJQGReFMx`). Od 2026-12-27 lewa brzoza z kępką +8 px w prawo w obu miejscach.
 - Hero: padding dolny 198. Pasek `p9JAqmb4w`: kreska `WFixoUnFc` przed `switch` `zJWrx6eck`, gap 20, wysokość 23. Lista prac `Ka5q2LxFK`: padding górny 47. Sekcja `S26bLNKJM`: zIndex 1.
 
-### ED Official: strona projektu (CMS) `/projects/:FFbJUpHDa` `oVFwZQrX5` (2026-12-19)
+### ED Official: strona projektu z CMS „Work detail” `/work/:FFbJUpHDa` `U0KYpEZeK` (2026-12-28, kopia roboczej 4)
+Desktop `KIhFrM5WH`, Tablet `qcYuQF3lf`, Phone `DODnGYGhz`; main `TWN1HTWJ4`:
+- Intro `r1aSd6nG1`: tytuł PL `j9Iqb_Eux`, H1 `JHTwsyo1K`, okruszek `XktDimSJ1`
+- Photo 1 `hVlrURCLM` → `Et3tfBPC8`; Statement `pX0dicp1E`: tekst `uz0uHBhO4`, grafika `ItNE1Ahwt`; Photo 2 `SUDQMp8ga` → `wbIWmbn_h`
+- Details `qxC3OLUpN`: nazwa `gtjOA8qZZ`, miejsce `FNfikV01i`, rok `RLCV1w6Xy`, opis `oj_RvS8MK`, zdjęcie pionowe `psCqPlqDm`
+- Tabs `uBq4RiHcs` → instancja `ReMN2ngNj`; galeria przesuwana `O0sT1rw3z` (Gallery > 3), rząd 1-3 zdjęć `kobXYFhuE`
+- Project nav `MJzU5rcIv`: `ffsZGDT8p` / `TvAdgjlGz`; Lenis `AJr8ftj97`; anchor contact `txldDjhxz`
+
+**Nowe pola kolekcji Works `FFbJUpHDa`:** Photo 1 `zi0ZrPu1i`, Photo 2 `Tv8ln7Dgq`; Statement graphic `mrBOKZsDQ` / tablet `XmcRSkPCC` / phone `bEnwfbQAj`; Artists `MiU5QQD22`; Material (project page) `D2xbNH4Jq`; Status `dtFe0ItLP`; Partner 1 `WJRVbwFzW` / `D3uPaFLDx`, 2 `CI0npfeuQ` / `giCnzt3XZ`, 3 `XOeT80sxB` / `AFpEMQGaD`, dopisek `bhG8TkaVM` / `cCNQhOYUf`; Location place `LJyjw28Cp`, description `SM_3U0RsT`, map `bp6xPWjnD`; Press (tytuł, dwie linie, link, rodzaj, źródło, data): 1 `IdmqaTfjH` `fTR_TDTgC` `FS7raNaXz` `EBmGk2oRL` `fnsMS5Vcz` `w_6U7zHfo`; 2 `yxgOhuCKh` `swGTVRrja` `rKMLgh1Ir` `hE8JXFZLI` `iQHXxRwpt` `XrMTBOulz`; 3 `EolMhpiD1` `cLabhaaKb` `nkV3qCnzX` `MiudV48kF` `we3FkMuJj` `HcNmLnKPu`; 4 `AJkKDcDgX` `wov2Jhwle` `KjaeRfErA` `y2ZvsVy5N` `yWeoUwgzB` `UatO3FtuH`.
+
+### ED Official: STARY szablon, od 28.12 archiwum `/work-archive` (draft) `/projects/:FFbJUpHDa` `oVFwZQrX5` (2026-12-19)
 
 Szablon Navi-Footer (zmienne strony od 2026-12-20 jak na About: Navi variant `X9aezXAzQ` „Navi black” (jak About i Projects od 2026-12-20; wcześniej `WyPiokuKx` „logo odręczne”) - widoczny górny pasek, tło strony Paper; Back to top link jeszcze pusty); breakpointy Desktop `xlxcDBEOM`, Tablet `pMXHuYRoD`, Phone `R8PTYx1SJ`; Lenis `D7jieyo_r`. Struktura Klika: **main** `trElzeY57` (Paper, z 8, gap 0, bez paddingu) →
 - **Intro section** `U9LcI5qSU` (do 2026-12-20 „hero”; od 2026-12-20 `<section>`, wcześniej `<header>`; od 2026-12-20 ustawiony jak intro About: 88vh / Phone 85vh, padding 0/40/81/40, T 24, P 16, treść wyśrodkowana) → wrapper `fszUDL4p9` (max 1600, padding-top 40, Phone padding-bottom 140) →
