@@ -6,8 +6,8 @@ const out = process.argv[2]
 const FPS = 10
 // Spiewaczki: na 404 ROT = 0.36, drzenie 0.6 * 0.18, luk 2.2, cykl 4 s. Na Home odrobine mniej.
 const ROT = 0.24, TREMBLE = 0.6 * 0.18 * 0.75, BEND = 2.2 * (ROT / 0.36), PHI = 0.36, PERIOD = 4
-// Dzik: jak na 404 (5 j. w gore, cykl 6 s: 0,5-1,1 s w gore, 3,0-3,6 s w dol)
-const LIFT = 5, LEG_TOP = 60.5, FEET = 69
+// Dzik: rytm jak na 404, ale 3 j. w gore zamiast 5, cykl 6 s: 0,5-1,1 s w gore, 3,0-3,6 s w dol)
+const LIFT = 3, FEET = 69
 const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2)
 const rnd = (a, b) => { const s = Math.sin(a * 127.1 + b * 311.7) * 43758.5453; return s - Math.floor(s) }
 const f = (n) => String(+n.toFixed(2))
@@ -57,9 +57,10 @@ const frames = (ls) => Array.from({ length: PERIOD * FPS }, (_, n) => ls.map((l,
 const anim = (vals, dur, extra = "") => `<animate attributeName="d" dur="${dur}s" repeatCount="indefinite" calcMode="discrete"${extra} values="${vals.join(";")}"/>`
 const svg = (vb, w, h, body) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="${vb}" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`
 // ramka 95 x 65.5 powiekszona symetrycznie o 24/95, zeby rozchylone boki sie miescily; skala bez zmian
-const singers = (a, b) => {
+// c = kreski wewnatrz cial, 15% ciensze od b (Piotr 28.12)
+const singers = (a, b, c) => {
   const o = frames(outer), n = frames(inner)
-  return svg("-4.5 2.227 119 82.047", 119, 82.047, `<path stroke-width="${a}" d="${HEADS}"/><path stroke-width="${b}" d="${EYES}"/><path stroke-width="${a}" d="${o[0]}">${anim(o, PERIOD)}</path><path stroke-width="${b}" d="${n[0]}">${anim(n, PERIOD)}</path>`)
+  return svg("-4.5 2.227 119 82.047", 119, 82.047, `<path stroke-width="${a}" d="${HEADS}"/><path stroke-width="${b}" d="${EYES}"/><path stroke-width="${a}" d="${o[0]}">${anim(o, PERIOD)}</path><path stroke-width="${c}" d="${n[0]}">${anim(n, PERIOD)}</path>`)
 }
 // ---- dzik ----
 const BODY = "M9 37C12 29 19 25 29 21C41 15 61 13 77 17C91 20 101 29 101 41C101 49 97 54 93 57L93 70C93 73.5 87 73.5 87 70L86 60L79 60L78 70C78 73.5 72 73.5 72 70L71 59C61 60 53 60 47 59L46 70C46 73.5 40 73.5 40 70L39 58L34 57L33 69C33 72.5 27 72.5 27 69L27 54C21 50 15 48 11 46C6.5 44 6.5 40 9 37"
@@ -78,9 +79,11 @@ const HEAD = [
   [1, "M8.4 41V42M9.6 41V42", "M13.7 42V43.5M16.2 41.8V43.3", 1],
 ]
 const mix = (a, b, h) => { const n = b.match(/-?[\d.]+/g); let i = 0; return a.replace(/-?[\d.]+/g, (v) => f(+v + (+n[i++] - +v) * h)) }
-const wt = (y) => (y <= LEG_TOP ? 1 : y >= FEET ? 0 : (FEET - y) / (FEET - LEG_TOP))
-const body = (h, turn = 0) => mix(BODY, BODY_TURN, turn).replace(/([\d.]+) ([\d.]+)/g, (_, x, y) => `${x} ${f(+y - LIFT * h * wt(+y))}`)
-const legs = (h) => [[28, 64, 5], [40, 65.5, 6], [72, 65.5, 6], [87, 65, 6]].map(([x, y, w]) => `M${x} ${f(y - LIFT * h * wt(y))}h${w}`).join("")
+// Nogi stoja nieruchomo (Piotr 28.12): kopytka, boki i kreski na nogach sie nie ruszaja. Unosi sie tylko tulow,
+// a gorny koniec kazdego boku nogi przesuwa sie wzdluz tej samej linii (SLIDE = zmiana x na 1 j. w gore), wiec noga nie ma przerwy ani przechylu.
+const SLIDE = { "86 60": -1 / 10, "79 60": 1 / 10, "71 59": -1 / 11, "47 59": 1 / 11, "39 58": -1 / 12, "34 57": 1 / 12 }
+const body = (h, turn = 0) => mix(BODY, BODY_TURN, turn).replace(/([\d.]+) ([\d.]+)/g, (m, x, y) => (+y >= FEET ? m : `${f(+x + (SLIDE[m] || 0) * LIFT * h)} ${f(+y - LIFT * h)}`))
+const LEGS = "M28 64h5M40 65.5h6M72 65.5h6M87 65h6"
 const CYC = 6, times = [0], hs = [0]
 for (let n = 1; n <= 6; n++) { times.push(0.5 + n / 10); hs.push(ease(n / 6)) }
 for (let n = 1; n <= 6; n++) { times.push(3 + n / 10); hs.push(1 - ease(n / 6)) }
@@ -96,23 +99,25 @@ const keys = (ts) => ` keyTimes="${ts.map((t) => +(t / LONG).toFixed(5)).join(";
 const head = (a, b) => HEAD.map(([thin, p, q, late]) => `<path stroke-width="${thin ? b : a}" d="${p}"${late ? ' opacity="0"' : ""}>${anim(u2.map((u) => mix(p, q, u)), LONG, keys(t2))}${late ? `<animate attributeName="opacity" dur="${LONG}s" repeatCount="indefinite" calcMode="discrete"${keys(t2)} values="${u2.map((u) => (u < 0.1 ? 0 : 1)).join(";")}"/>` : ""}</path>`).join("")
 // ramka wyzsza o 6 px u gory (przy 106 x 68), dol bez zmian; skala bez zmian (0.9907)
 const EXTRA = 6 * (107 / 106)
-const boar = (a, b) => svg(`2.5 ${f(6.5 - EXTRA)} 107 ${f(68.5 + EXTRA)}`, 106, 74, `<path stroke-width="${a}" d="${BODY}">${anim(all.map((t) => body(at(times, hs, t % CYC), at(t2, u2, t))), LONG, keys(all))}</path><path stroke-width="${b}" d="${legs(0)}">${anim(hs.map(legs), CYC, kt)}</path><g>${move}<path stroke-width="${b}" d="${UPPER_THIN}"/>${head(a, b)}</g>`)
+const boar = (a, b) => svg(`2.5 ${f(6.5 - EXTRA)} 107 ${f(68.5 + EXTRA)}`, 106, 74, `<path stroke-width="${a}" d="${BODY}">${anim(all.map((t) => body(at(times, hs, t % CYC), at(t2, u2, t))), LONG, keys(all))}</path><path stroke-width="${b}" d="${LEGS}"/><g>${move}<path stroke-width="${b}" d="${UPPER_THIN}"/>${head(a, b)}</g>`)
 
 // ---- glowa olmecka (Piotr 28.12): lekkie uchylenie oczu i powrot do rysunku wyjsciowego ----
-// Cykl 12 s jak u dzika; oczy otwieraja sie 7,2-8,1 s i zamykaja 9,6-10,5 s, czyli nie w chwili zwrotu glowy dzika.
+// Co 6 s, pierwszy raz 4,6 s po starcie: 0,7 s otwieranie, 1,3 s otwarte, 0,7 s zamykanie. Dzik zwraca glowe w 1,4-4,5 s
+// swojego cyklu 12 s, wiec oba ruchy sie nie nakladaja. (Pierwsza wersja, co 12 s, byla dla Piotra niezauwazalna.)
 const OLMEC_THICK = "M 5.86 61.22 C 4.51 52.66 4.96 38.23 6.76 29.21 C 8.57 15.69 14.43 1.26 32.91 1.08 C 51.39 1.26 55.9 13.89 58.16 28.31 C 60.59 38.23 60.86 52.66 59.51 61.22 C 55.9 62.75 9.92 62.93 5.86 61.22 ZM 7.75 22.45 C 6.76 19.3 4.06 18.84 3.97 22.45 C 4.33 29.21 1.8 37.33 1.08 44.54 C 1.62 46.34 4.06 46.16 5.41 45.26M 57.52 22.45 C 58.16 18.84 60.86 18.84 60.86 22.45 C 60.23 29.21 63.57 37.33 64.92 45.44 C 64.02 46.8 61.76 46.16 60.41 44.54"
 const OLMEC_THIN = "M 13.07 25.79 C 16.23 28.49 21.64 28.67 25.7 26.69M 37.87 27.23 C 41.48 29.03 47.79 28.85 50.94 26.69M 13.52 19.3 C 17.13 16.59 23.44 16.59 27.05 19.75M 37.42 19.75 C 41.48 16.14 47.79 16.59 51.39 19.3M 27.05 28.31 C 26.6 31.92 22.09 34.17 22.09 37.33 C 22.54 40.03 26.15 39.85 27.95 38.68 C 30.66 40.48 33.36 40.48 35.61 38.68 C 37.87 39.85 40.75 39.31 40.75 36.43 C 40.57 34.17 37.42 32.37 36.97 28.76M 21.64 49.23 C 25.25 42.74 28.85 42.74 31.74 43.82 C 34.71 42.74 39.22 43.19 41.93 49.23 C 36.07 47.7 27.05 47.7 21.64 49.23 C 25.25 53.56 37.87 53.11 41.93 49.23M 28.4 57.16 C 30.66 56.08 33.81 56.08 35.61 57.16"
 // [zamkniete = na linii powieki, uchylone]: gorna powieka i teczowka wystajaca spod niej
 const LIDS = [
-  ["M13.07 25.79C16.23 28.49 21.64 28.67 25.7 26.69", "M13.07 25.79C16.23 22.3 21.64 22.4 25.7 26.69"],
-  ["M37.87 27.23C41.48 29.03 47.79 28.85 50.94 26.69", "M37.87 27.23C41.48 22.8 47.79 22.6 50.94 26.69"],
-  ["M17.1 27.6C17.3 27.7 21.5 27.8 21.7 27.7", "M17 23.6C17 27.3 21.6 27.3 21.6 23.8", 1],
-  ["M42.2 28.4C42.4 28.5 46.6 28.5 46.8 28.2", "M42.1 24.2C42.1 27.8 46.7 27.8 46.7 24", 1],
+  ["M13.07 25.79C16.23 28.49 21.64 28.67 25.7 26.69", "M13.07 25.79C16.23 20.6 21.64 20.7 25.7 26.69"],
+  ["M37.87 27.23C41.48 29.03 47.79 28.85 50.94 26.69", "M37.87 27.23C41.48 21.2 47.79 21 50.94 26.69"],
+  ["M17.1 27.6C17.3 27.7 21.5 27.8 21.7 27.7", "M16.7 22.6C16.5 27.6 22.1 27.6 21.9 22.8", 1],
+  ["M42.2 28.4C42.4 28.5 46.6 28.5 46.8 28.2", "M41.7 23.4C41.5 28.2 47.1 28.2 46.9 23.1", 1],
 ]
-const t3 = [0], u3 = [0]
-for (let n = 1; n <= 9; n++) { t3.push(7.2 + n / 10); u3.push(ease(n / 9)) }
-for (let n = 1; n <= 9; n++) { t3.push(9.6 + n / 10); u3.push(1 - ease(n / 9)) }
-const show = (min) => `<animate attributeName="opacity" dur="${LONG}s" repeatCount="indefinite" calcMode="discrete"${keys(t3)} values="${u3.map((u) => (u < min ? 0 : 1)).join(";")}"/>`
-const olmec = (a, b) => svg("0 0 66 64", 66, 64, `<path stroke-width="${a}" d="${OLMEC_THICK}"/><path stroke-width="${b}" d="${OLMEC_THIN}"/><g stroke-width="${b}" opacity="0">${show(0.01)}${LIDS.map(([p, q, iris]) => `<path d="${p}">${anim(u3.map((u) => mix(p, q, u)), LONG, keys(t3))}${iris ? show(0.6) : ""}</path>`).join("")}</g>`)
-const files = { "singers-desktop": singers(1.051, 0.968), "singers-phone": singers(1.274, 1.174), "boar-desktop": boar(1.262, 1.163), "boar-phone": boar(1.383, 1.275), "olmec-desktop": olmec(1.25, 1.152), "olmec-phone": olmec(1.371, 1.264) }
+const BLINK = 6, START = 4.6, t3 = [], u3 = []
+for (let n = 1; n <= 7; n++) { t3.push((n - 1) / 10); u3.push(ease(n / 7)) }
+for (let n = 1; n <= 7; n++) { t3.push(1.9 + n / 10); u3.push(1 - ease(n / 7)) }
+const kt3 = ` begin="${START}s" keyTimes="${t3.map((t) => +(t / BLINK).toFixed(5)).join(";")}"`
+const show = (min) => `<animate attributeName="opacity" dur="${BLINK}s" repeatCount="indefinite" calcMode="discrete"${kt3} values="${u3.map((u) => (u < min ? 0 : 1)).join(";")}"/>`
+const olmec = (a, b) => svg("0 0 66 64", 66, 64, `<path stroke-width="${a}" d="${OLMEC_THICK}"/><path stroke-width="${b}" d="${OLMEC_THIN}"/><g stroke-width="${b}" opacity="0">${show(0.01)}${LIDS.map(([p, q, iris]) => `<path d="${p}">${anim(u3.map((u) => mix(p, q, u)), BLINK, kt3)}${iris ? show(0.6) : ""}</path>`).join("")}</g>`)
+const files = { "singers-desktop": singers(1.051, 0.968, 0.823), "singers-phone": singers(1.274, 1.174, 0.998), "boar-desktop": boar(1.262, 1.163), "boar-phone": boar(1.383, 1.275), "olmec-desktop": olmec(1.25, 1.152), "olmec-phone": olmec(1.371, 1.264) }
 for (const [n, s] of Object.entries(files)) { fs.writeFileSync(`${out}/${n}.svg`, s); console.log(n, s.length) }
