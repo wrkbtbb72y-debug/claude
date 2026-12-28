@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Home, Sound: głowy śpiewaków 10% większe (Piotr)
+- Głowy, oczy i usta, skalowane od dołu głowy, więc szyja dalej łączy się z ciałem. Ciała, grubość linii i ruch bez zmian.
+- Usta to osobne warstwy: ramki 6,6% x 12,1% (było 6 x 11), wyżej o ok. 0,75 p.p.; kreska ust 0,704, telefon 0,806 (na ekranie ta sama grubość).
+- Kopia na „grafiki” (`CUKZVg3na`) zaktualizowana. „Singers from Cered” na Work bez zmian. Nieopublikowane.
+
 ## 2026-12-28 - Home, Practice: kontur rysunków 1 px (komputer, tablet) i 0,8 px (telefon) (Piotr)
 - Było 1,25 / 1,25 / ok. 1,06 px faktycznej grubości na ekranie. Linie wewnętrzne pocienione w tej samej proporcji.
   Najcieńsze są kreski w ciałach śpiewaczek: ok. 0,78 px, telefon 0,63 px.
