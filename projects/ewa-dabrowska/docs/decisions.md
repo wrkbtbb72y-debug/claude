@@ -5656,3 +5656,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   - Podkreślony `n2Rw9aHSJ` (aktywna strona): bez interakcji, stała kreska, jak dotąd.
 - Styl tekstu linków: „Sans Buttons” `hlV5_YYPM` (dawny „Sans”, przemianowany przez Piotra) - już był używany, bez zmian.
 - Nieopublikowane.
+- Poprawka (28.12, wieczorem): szybkie ponowne najechanie w trakcie znikania rysowało kreskę od prawej. Dodany przejściowy wariant „Start (kreska od lewej, przejściowy)” `OUQ3_yRSh` (kreska z lewej, szerokość 0, przejście Instant, Appear → Hover po 0,05 s); „Po hover” na Mouse Enter przełącza na „Start”. Opóźnienie w akcji Mouse Enter (Zwykły, potem Hover po 0,03 s) nie działa we Framerze: opóźniona akcja przepada przy zmianie wariantu. Sprawdzone w Preview (1200, Home i /work): wejście od lewej, wyjście w prawo, szybki powrót od lewej, aktywna strona ze stałą kreską, kolory bez zmian.
