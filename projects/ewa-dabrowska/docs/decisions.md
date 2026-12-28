@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Opisy prac po angielsku z portfolio, z limitem długości - 🟡 propozycja, czeka na Piotra i zgodę Ewy (w CMS ED Official, NIEOPUBLIKOWANE)
+- **Prośba Piotra:** wziąć teksty z portfolio, przetłumaczyć i zaproponować na liście CMS i podstronach prac; narzucić im maksymalną wielkość, żeby pasowały do układu strony.
+- **Limit (przyjęty przez Claude):** Description do ok. 420 znaków i 2 akapitów (wzór: Solar Creature, 422), Short text do ok. 115 znaków. Minimum nie ma. Style tekstu bez zmian.
+- **Wpisane:** Description w 20 pracach (w tym ukryta Micro voyagers); Short text nowy w Wszechkarmicielce i Micro voyagers, skrócony w Billboardzie. Polski obok angielskiego: https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD
+- **Skrócone względem portfolio:** herd, liscie, karmiaca, do-siebie, slad, billboard, micro-voyagers, wirowanie, kroppemann.
+- **Bez opisu (portfolio nic nie ma):** klos, rzezby-kameralne i ukryte: panna-z-kokiem, plaskorzezba, glowa-olmecka, glowy-i-popiersia. Panstwo-gabczakowie: tylko materiał, bez Short text.
+- **Do potwierdzenia u Ewy:** Wszechkarmicielka ma tekst wystawy „Żywiciało”; portfolio nie wymienia tam tytułu Wszechkarmicielka.
+- **Cofnięcie:** stare wartości w `content/cms-kopia-2026-12-28.md`.
+- Sprawdzone na zrzutach z canvasu: Karmiąca, Liście i Pełzacze w 3 szerokościach, inne wyrywkowo. **Preview niesprawdzone.**
+
 ### 2026-12-28 · Home, rysunki przy wierszach Practice: grubość linii jak w intro Work i About - ✅ prośba Piotra (rozmowa głosowa; we Framerze, NIEOPUBLIKOWANE)
 - Było na ekranie: kontur ok. 1,60 px (oczy dzika i twarze śpiewaczek 1,83), detale od 1,02 do 1,37. Jest: **kontur 1,53, detale 1,41** (komputer i tablet), jak Stwór, Stado i brzozy.
 - Telefon: SVG skaluje się z ramką, wychodzi ok. 1,17 / 1,08, czyli jak brzozy z About na telefonie (1,15 / 1,06). Stwór na Work na telefonie ma trochę cieńsze: 1,01 / 0,92.

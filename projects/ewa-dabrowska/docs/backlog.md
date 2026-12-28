@@ -584,7 +584,8 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] Preview nowej strony `/work/:slug` na 3 szerokościach (animacje, galeria, zakładki), gdy komputer Piotra jest online.
 - [x] Rysunki wszystkich prac i zdjęcia, które były w projekcie (28.12). Wybór czeka na ocenę Piotra.
 - [ ] Większe zdjęcia od Ewy (poziome min. ok. 2400 px): Planetnik, Little Flames, Animal, Leaves, Reconstruction of a Tree, Whirling, Singers from Cered, Trace, Billboard, New Species; drugie poziome: Owl Spirit, Kroppemaan; poziome: To Myself, Mr and Mrs Sponge.
-- [ ] Od Ewy: opisy (Description) wszystkich prac poza Słonecznym Stworem; Short text: rzezby-kameralne, wszechkarmicielka, klos, panstwo-gabczakowie; rok Kłosa; status i partnerzy prac.
+- [ ] Piotr: przejrzeć 20 opisów po angielsku (https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD), potem zgoda Ewy na treść. Ewa: czy Wszechkarmicielka to praca z wystawy „Żywiciało”.
+- [ ] Od Ewy: opisy (Description): klos, rzezby-kameralne, szerszy dla panstwo-gabczakowie; Short text: rzezby-kameralne, klos, panstwo-gabczakowie; rok Kłosa; status i partnerzy prac.
 - [ ] Sprzeczność: Kłos ma w CMS Location „Zawoja, Poland”, a na kafelku i mapie „Bug Meadow”. Do potwierdzenia u Ewy.
 - [ ] Po akceptacji Piotra: usunąć roboczą 4 i stary szablon `/work-archive`.
 - [ ] Partners przy 2 oraz 4 i więcej partnerach: układ do ustalenia.

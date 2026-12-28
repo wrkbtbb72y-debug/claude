@@ -19,6 +19,12 @@
 - Głos artystki w 1. osobie w sekcji About („My Journey”); opisy prac — rzeczowo, w 3. osobie
   lub bezosobowo. _Potwierdzić z artystką._
 
+## Długość tekstów na stronie pracy (2026-12-28, 🟡 propozycja)
+
+- **Description:** do ok. 420 znaków ze spacjami, najwyżej 2 akapity (wzór: Solar Creature). Bez minimum.
+- **Short text:** jedno lub dwa krótkie zdania, do ok. 115 znaków.
+- Opis nie powtarza tego, co mówi Short text na tej samej stronie.
+
 ## Typografia w tekstach
 
 - Cudzysłowy: EN “…” ‘…’, PL „…” ‚…’. Apostrof: ’ (nie ').
