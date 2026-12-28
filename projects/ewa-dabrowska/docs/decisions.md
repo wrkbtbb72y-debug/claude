@@ -45,18 +45,19 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 | Styl (nazwa z 28.12) | ID | Oryginalny `textColor` | Tymczasowy |
 |---|---|---|---|
-| Serif XXL (132 px, hero) | `M58DMX1xc` | `rgb(255, 255, 255)` | czerwony `rgb(229, 52, 43)` |
-| Serif XL (48 px) | `SMF_u1Uak` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | różowy `rgb(224, 51, 154)` |
-| Serif L | `XPPeAIioJ` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | niebieski `rgb(47, 111, 234)` |
-| Serif M (nowy) | `z2K7O_qxH` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | zielony `rgb(30, 148, 64)` |
-| Serif S | `Q3bQosXBo` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | fioletowy `rgb(155, 77, 224)` |
+| Serif XXL (132 px, hero) | `M58DMX1xc` | `rgb(255, 255, 255)` | czerwony `rgb(230, 0, 0)` |
+| Serif XL (48 px) | `SMF_u1Uak` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | pomarańczowy `rgb(255, 122, 0)` |
+| Serif L | `XPPeAIioJ` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | niebieski `rgb(0, 80, 255)` |
+| Serif M (nowy) | `z2K7O_qxH` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | zielony `rgb(0, 150, 50)` |
+| Serif S | `Q3bQosXBo` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | fioletowy `rgb(130, 0, 210)` |
 | Serif Statement (USUNIĘTY 28.12, nie przywracać) | `rUQ4NsN7M` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | złoty `rgb(166, 124, 0)` |
-| Serif XS robocze | `dF0AvVlI9` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | turkusowy `rgb(0, 143, 156)` |
+| Serif XS robocze | `dF0AvVlI9` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | różowy `rgb(255, 70, 175)` |
 
 - Wdrożone; sprawdzone na zrzutach canvasu Desktop: Home, Work, About, `/work/:slug`, robocza 4.
+- **Zmiana kolorów próbnych (28.12, prośba Piotra: proste, łatwe do nazwania):** kolory w tabeli to już nowa wersja, ta sama na 93 warstwach. Oryginały bez zmian. Zrzuty Desktop: Home, Work, `/work/:slug`.
 - **Nie zmieniają koloru (własny kolor na warstwie):** 48 px: tytuły Work i About, tytuł pracy u góry strony. Serif L: zdanie pod hero i cytat na Home, Media / Themes / Materials, mail w stopce, „Discover the art on site” i nazwy na kafelkach miejsc, nazwa pracy w Details. Serif M: 4 tytuły Practice (jedyne użycie). Serif S: nazwy w widoku List i dymkach. Statement: lead na About. XS: opis na roboczej 4.
 - **Te warstwy też pokolorowane na próbę** (decyzja koordynatora, 28.12). Oryginalne kolory każdej warstwy, breakpointu i wariantu: `docs/kolory-serif-oryginaly.json`. Przywracanie: najpierw wiersz z samym ID warstwy, potem jej wersje breakpointów / wariantów, na końcu porównać wszystkie z plikiem.
-- Wyjątek: zdanie pod hero (`uhIbD45Iz`, tryb Difference) dostało kolor odwrócony `rgb(208, 144, 21)`, żeby na białym tle wyglądało na niebieskie.
+- Wyjątek: zdanie pod hero (`uhIbD45Iz`, tryb Difference) dostało kolor odwrócony `rgb(255, 175, 0)`, żeby na białym tle wyglądało na niebieskie.
 - Wdrożone i sprawdzone: 93 pozycje mają kolor próbny; zrzuty Home, Work, About, `/work/:slug` (Desktop) oraz Home i About (Phone). `wlasne_nadpisanie: true` = wersja miała własny kolor i trzeba ją przywrócić osobno; pozostałe wracają razem z warstwą główną.
 - Opis pracy z CMS (`oj_RvS8MK`) bierze kolor ze stylu XS, więc warstwy nie ruszano.
 - Bez zmian: strona Design „Buttony” (tylko warstwy z własnym kolorem).
