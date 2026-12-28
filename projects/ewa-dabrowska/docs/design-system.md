@@ -49,13 +49,13 @@ Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekc
 |---|---|---|---|---|---|---|
 | Serif XL | `M58DMX1xc` | Instrument Serif 400 | 132 / 100 / 56 | 80% | h1 | hero na Home (biały) |
 | Serif L | `SMF_u1Uak` | Instrument Serif 400 | 48 / 40 / 36 | 120% | h1 | tytuł strony (Work, About), nazwa pracy na jej stronie |
-| Serif M | `XPPeAIioJ` | Instrument Serif 400 | 36 / 32 / 24 | 120% (T 140%) | h2 | cytaty, nagłówki sekcji, Media / Themes / Materials, e-mail |
+| Serif M | `XPPeAIioJ` | Instrument Serif 400 | 36 / 32 / 30 | 120% (T 140%) | h2 | cytaty, nagłówki sekcji, Media / Themes / Materials, e-mail |
 | Serif S | `Q3bQosXBo` | Instrument Serif 400 | 24 / 24 / 22 | 120% | h3 | lista Practice, nazwy prac na `/work` (List i Grid) i Home, tytuły na kafelkach miejsc, wartości w Specifications na robocza 4 (tam tag p) |
 | Sans | `hlV5_YYPM` | Instrument Sans 400 | 16 / 16 / 14 | 140% | p | opisy, rok i miejsce, przyciski, linki w stopce, PL i „/” |
 | Sans Medium | `LJseoCv22` | Instrument Sans 500 | 16 / 16 / 15 | 140% | p | numery prac, aktywne Grid / List |
 | Sans Link | `DqNWHRW9F` | Instrument Sans 400 | 16 / 16 / 15 | 140% | p | linki podkreślone (kreska 80%: rgba(27,27,27,0.8); rysowane kreski opacity 0.8), miejsce na mapie i kafelku, aktywny język |
 | Sans S | `NPt4njGbH` | Instrument Sans 400 | 14 / 14 / 13 | 140% | p | etykiety nad nagłówkami, numery, licznik i materiał, „Get in touch”, Site credits, © |
-| Serif Statement (roboczy) | `rUQ4NsN7M` | Instrument Serif 400 | 32 / 28 / 22 | 130% | p | zdanie pod pierwszym zdjęciem (wyśrodkowane) na robocza 4; folder „fonty robocze” `cMbWcaX_C`, dodany 2026-12-24 |
+| Serif Statement (roboczy) | `rUQ4NsN7M` | Instrument Serif 400 | 32 / 28 / 22 | 140% | p | zdanie pod pierwszym zdjęciem (wyśrodkowane) na robocza 4; folder „fonty robocze” `cMbWcaX_C`, dodany 2026-12-24 |
 | Serif L 2 | `N0e6F5vrK` | Instrument Serif 400 | 42 / 36 / 32 | 120% | h2 | nazwa pracy w Details na robocza 4 |
 | Serif XS robocze | `dF0AvVlI9` | Instrument Serif 400 | 22 / 20 / 18 | 150% | p | opis w Details na robocza 4; odstęp akapitów 12 / 12 / 12 |
 

@@ -15,6 +15,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Sprawdzone w Preview: robocza 4 na 1200 / 820 / 390 (też powrót w górę i stopka na 820), Home na 1200 / 820 / 390, Work, About i strona pracy z CMS na 1200. Work i About na tablecie i telefonie tylko na canvasie.
 - Pytanie o białe napisy nad ciemnym zdjęciem na roboczej 4 dalej czeka na decyzję Piotra.
 
+### 2026-12-28 · Robocza 4: audyt warstw, Assets, typografii i odstępów - 🟡 propozycje, czekają na wybór Piotra
+- Pełna lista: `audyt-robocza-4.md`. We Framerze nic nie zmienione (tylko odczyt).
+
 ### 2026-12-28 · Robocza 4: materiał, pinezka i artykuły - ✅ decyzje Piotra (we Framerze, NIEOPUBLIKOWANE)
 - **Materiał:** „Reed” → „Metal, straw, reed” w Specifications (pole Material instancji `sejZ8ScYX`, wpisane na stronie, nie z CMS). Mieści się w jednej linii na 3 szerokościach. W CMS Works (pole Materials, m.in. strona Work) nic nie zmieniane; do uzgodnienia przy przepinaniu szablonu na CMS.
 - **Pinezka w Location** ma wskazywać ten sam punkt ryciny co na Work. Sprawdzone: ta sama rycina i 21,51 % / 44,76 % na komputerze, tablecie i telefonie, tak samo we wszystkich wariantach map frame `R9mXNEqJ8`. Nic nie trzeba było zmieniać; położenie nie jest już otwartym pytaniem.
