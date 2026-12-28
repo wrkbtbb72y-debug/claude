@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Stopka: hover „Back to Top” - 🟡 3 propozycje, czeka na wybór Piotra
+- Podgląd do najechania: https://claude.ai/artifact/HnXcdXwRM797fnaLKTsFHu. We Framerze nic nie zmienione.
+- A „Strzałka rusza w górę” (polecana): ruch jak w Explore Works, grot 4 px w górę, ogonek skraca się o tyle samo, 0,35 s, krzywa 0.22, 1, 0.36, 1.
+- B „Kreska pod napisem”: jak w `Nav link` (0,5 s od lewej, po zjechaniu 0,6 s w prawo), strzałka stoi.
+- C „Strzałka przelatuje”: wylatuje górą, druga wjeżdża z dołu, 0,45 s.
+- Przycisk to `axbVNZODY` w szablonie Navi-Footer (strzałka `gzOj4AB0d`, 9 × 19 px, SVG jako tło ramki; napis `A32axekef`). Nie jest komponentem; do hovera trzeba zrobić komponent z grotem i linią jako osobnymi SVG (wzór: `E6xhKWwGt`).
+
 ## 2026-12-28 - Home, Practice: głowa olmecka patrzy w lewo i krócej ma zamknięte oczy (Piotr)
 - Oczy zamknięte 2,2 s (było 3,4 s), otwarte razem z ruchem powiek 3,8 s (było 2,6 s). Cały cykl dalej 6 s, pierwsze otwarcie dalej 4,6 s po starcie.
 - Po otwarciu 0,5 s patrzy prosto, potem źrenice idą w lewo (lewa strona ekranu) i zostają tam 1 s, wracają na środek i oczy się zamykają. Głowa się nie rusza.
