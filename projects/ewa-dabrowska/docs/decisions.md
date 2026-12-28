@@ -19,6 +19,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 | Serif Statement (roboczy) | `rUQ4NsN7M` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | złoty `rgb(166, 124, 0)` |
 | Serif XS robocze | `dF0AvVlI9` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | turkusowy `rgb(0, 143, 156)` |
 
+- Wdrożone; sprawdzone na zrzutach canvasu Desktop: Home, Work, About, `/work/:slug`, robocza 4.
+- **Nie zmieniają koloru (własny kolor na warstwie):** 48 px: tytuły Work i About, tytuł pracy u góry strony. Serif L: zdanie pod hero i cytat na Home, Media / Themes / Materials, mail w stopce, „Discover the art on site” i nazwy na kafelkach miejsc, nazwa pracy w Details. Serif M: 4 tytuły Practice (jedyne użycie). Serif S: nazwy w widoku List i dymkach. Statement: lead na About. XS: opis na roboczej 4.
+- Na About nie zmienia się więc nic. Przekolorowanie tych warstw na próbę: zaproponowane Piotrowi; najpierw zapisać ich kolory.
+
 ### 2026-12-28 · Practice na Home: tytuły w nowym Serif M - 🟡 próba, ocenia Piotr (we Framerze, NIEOPUBLIKOWANE)
 - **Prośba Piotra:** tytuły są za małe; dodał pośredni styl Serif M (`z2K7O_qxH`, 28 / 24 / 20, 120%, h3) i przemianował pozostałe (aktualne nazwy: `design-system.md`).
 - Tytuły `eQnp7iU3E`, `L4WzE34CX`, `Iq9fCk4PE`, `zmFpg1F1q`: Serif S → Serif M, kolor na warstwie bez zmian. Szerokość `text row`: 280 / 246 / 214 px (było 246 / 246 / 230). Wiersze 113-114 / 109 / 76 (było 109 / 109 / 79). Cofnięcie: Serif S `Q3bQosXBo` i dawne szerokości.
