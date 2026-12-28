@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Work: dwa breakpointy na telefon, Mobile large i Mobile small (prośba Piotra) - ✅
+- **Prośba:** strona ma wyglądać tak samo na obu, poza sekcją Locations, która na Mobile large ma być zbudowana jak na tablecie. Powód: przy ok. 804 px kafelki były za długie, a rysunek wychodził za krawędź.
+- **Granica 500 px** (wybór Claude): układ telefonowy jest dobry do ok. 480 px, przy 520 lew dochodzi do górnej krawędzi. Mobile small = dawny Phone `oDR5W1m24` (do 499), Mobile large = nowy `iAPKsH3K5` (500-809), kopia ustawień telefonu.
+- **Odstępstwa od tabletu w Locations:** kafelki stałe 368 px zamiast 76 % kolumny (przy wąskich ekranach przycisk wchodził na rysunek); nagłówek na warstwie nad kafelkami jak na telefonie (przy 500-650 px kafelek przejeżdżał po tytule). Kafelek znika więc miękko pod nagłówkiem na całym Mobile large.
+- Sprawdzone w Preview: 438, 500, 520, 650, 804 px i telefon poziomo 740 × 390 (cały kafelek nie mieści się tam naraz, tytuł nie wchodzi pod nawigację). Tabletu nie zmieniano.
+- Nieopublikowane.
+
 ## 2026-12-28 - Assets: nieużywane style tekstu (prośba Piotra) - ✅ wszystkie 10 używane, usunięte tylko resztki
 - Sprawdzone użycie wszystkich 10 stylów tekstu w całym ED Official (strony, szablon, komponenty z wariantami, 3 szerokości, CMS, kod): każdy jest w widocznym tekście na stronach docelowych, a nie tylko na roboczej 4, w archiwum czy na „Buttony”. Żaden styl nie został usunięty.
 - Najrzadsze: Serif XS (tylko opis na stronie pracy, `/work/:slug` i robocza 4), Serif XXL (tylko hasło na Home), Sans Medium (tylko Work).

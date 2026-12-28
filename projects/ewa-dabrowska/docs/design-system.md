@@ -22,6 +22,8 @@
 | Tablet | 810px | 810–1199.98px |
 | Phone | 390px | ≤ 809.98px |
 
+**Wyjątek - Work w ED Official (od 2026-12-28):** zamiast Phone są dwa: **Mobile large** (500-809.98 px) i **Mobile small** (≤ 499.98 px). Różnią się tylko sekcją Locations; zmiany telefonowe rób w obu.
+
 Kontener nawigacji: 1168px (16px marginesu na 1200). Hero: padding `60px 40px 0 40px`.
 Pasek „Explore projects”: wysokość 59px, padding poziomy 100px.
 **Pasek nawigacji (navi-top, ED Official): 60 px na wszystkich breakpointach** (od 2026-12-21, Piotr: niższe tło po zmniejszeniu logo; wcześniej 68 px) (Phone od 2026-12-16, Desktop / Tablet od 2026-12-17; prośby Piotra; wysokość ustawiona na instancji `top-bar` w szablonie Navi-Footer, wszystkie breakpointy). Logo w pasku: 151 × 27 px przy skali 1; od 2026-12-21 zmienna Logo scale na `top-bar` = 0,9 (Desktop, oba Tablety) i 0,86 (Phone), czyli ok. 136 / 130 px (Piotr: mniejsze o ok. 10 %).
