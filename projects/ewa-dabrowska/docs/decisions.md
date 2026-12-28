@@ -5,6 +5,41 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Home, Sound: kreski korpusu śpiewaków ok. 10% dłuższe w dół (Piotr)
+- Końce wszystkich kresek 3,5 j. niżej (ok. 4 px na komputerze i tablecie, 3 px na telefonie). Głowy, usta, szerokość ciał i grubość linii bez zmian.
+- Obrót 0,24 -> 0,217 (`ROT`), żeby przy dłuższych kreskach końce rozchylały się tak samo szeroko jak przedtem.
+- Telefon: cały rysunek 3 px wyżej (dolny padding `sDQSi1P2m` 6 -> 9), bo przy pełnym rozchyleniu kreski prawie dotykały linii wiersza.
+- Tablet ma własny SVG śpiewaków (`pQ60RKsXodGTycSu2L`), nie dziedziczy z Desktopu: zmieniać osobno. Kopia na „grafiki” (`tEBWecwoh`) zaktualizowana. Nieopublikowane.
+
+## 2026-12-28 - Home, Practice: poprawiona świnka - ✅ Piotr wybrał B (3 rzędy równych, szerszych falek)
+- **Wdrożone** na 3 szerokościach (`ylZjdNRp7`, telefon ma własny SVG `lMfzssFrBylZjdNRp7`) i w kopii na „grafiki” (`GpyEXcoqz`). Ruch, grubość linii i krycie 50% bez zmian. Nieopublikowane.
+- **Wzór:** mała świnka w intro na Work (`kp_KWRP8Q`, grupa „Dzik mały” `aw61uUq3Y`, 91 px): ucho kończy się na konturze, 7 kresek szczeciny,
+  3 rzędy fal (6 + 10 + 7). Duża (150 px): 9 kresek, 4 rzędy (9 + 11 + 10 + 10). 14.12 obie miały po 24 ścieżki, dziś mała ma 20, duża 23.
+- Świnka na Home (100 px) ma gęstość dużej, 10 kresek (pierwsza wchodzi w ucho), a ucho wchodzi w ciało.
+- **Propozycje:** A = układ małej świnki 1:1; B = 3 rzędy z równymi, szerszymi falkami (6 + 8 + 7), polecana. W obu szczecina zaczyna się na konturze,
+  a kreski na nogach dochodzą do boków. Uszy w ruchu: we wszystkich 120 klatkach na konturze (odstęp do 0,01 j.; obecnie do 1,95 j.).
+- Pliki: `tools/ruch-home/generate.mjs` tworzy `boar-*` (B, na stronie), `propozycja-boar-wzor-*` (A, odrzucona) i `stary-boar-*` (poprzednia).
+
+## 2026-12-28 - Home, Sound: głowy śpiewaków 10% większe (Piotr)
+- Głowy, oczy i usta, skalowane od dołu głowy, więc szyja dalej łączy się z ciałem. Ciała, grubość linii i ruch bez zmian.
+- Usta to osobne warstwy: ramki 6,6% x 12,1% (było 6 x 11), wyżej o ok. 0,75 p.p.; kreska ust 0,704, telefon 0,806 (na ekranie ta sama grubość).
+- Kopia na „grafiki” (`CUKZVg3na`) zaktualizowana. „Singers from Cered” na Work bez zmian. Nieopublikowane.
+
+## 2026-12-28 - Home, Practice: kontur rysunków 1 px (komputer, tablet) i 0,8 px (telefon) (Piotr)
+- Było 1,25 / 1,25 / ok. 1,06 px faktycznej grubości na ekranie. Linie wewnętrzne pocienione w tej samej proporcji.
+  Najcieńsze są kreski w ciałach śpiewaczek: ok. 0,78 px, telefon 0,63 px.
+- Wartości `stroke-width` w SVG różnią się, bo każdy rysunek ma inną skalę (są w `tools/ruch-home/generate.mjs`; ślimak `mARQUQmlg`
+  0,946 / 0,871, telefon 0,976 / 0,9; usta śpiewaczek 0,774, telefon 0,887).
+- Kopie ruchu na „grafiki” (śpiewaczki, dzik, głowa) też pocienione. Oryginały bez zmian. Opacity 50% i animacje bez zmian. Nieopublikowane.
+
+## 2026-12-28 - Home, Practice: rysunki opacity 50% zamiast 70% (Piotr)
+- Wszystkie cztery rysunki na 3 szerokościach. Nieopublikowane.
+
+## 2026-12-28 - Home, About: odstęp między zdjęciem a „Practice” 160 / 160 / 120 px (Piotr)
+- `photo-block` (`c6JZzpI9i`): gap 160 na komputerze i tablecie, 120 na telefonie (było 140 / 80 / 80).
+- Telefon: ramka zdjęcia miała stałe 300 px, więc nad i pod zdjęciem było po ok. 31 px pustego miejsca. Teraz wysokość „fit image”,
+  a gap w `About-wrapper` 47 zamiast 16, żeby odległość cytatu od zdjęcia się nie zmieniła. Nieopublikowane.
+
 ## 2026-12-28 - Work: dwa breakpointy na telefon, Mobile large i Mobile small (prośba Piotra) - ✅
 - **Prośba:** strona ma wyglądać tak samo na obu, poza sekcją Locations, która na Mobile large ma być zbudowana jak na tablecie. Powód: przy ok. 804 px kafelki były za długie, a rysunek wychodził za krawędź.
 - **Granica 500 px** (wybór Claude): układ telefonowy jest dobry do ok. 480 px, przy 520 lew dochodzi do górnej krawędzi. Mobile small = dawny Phone `oDR5W1m24` (do 499), Mobile large = nowy `iAPKsH3K5` (500-809), kopia ustawień telefonu.
@@ -5066,6 +5101,16 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   Obie krawędzie zdjęcia mijają cyfry o co najmniej 4 px (tablet 3 px), pod i nad wierszem; test lokalny: 810, 1100, 1200, 1440, 1920 px.
   Uwaga: przy zmianie wysokości wiersza (Serif S, padding), zdjęcia albo odstępu policzyć to od nowa. W dopuszczalnym zakresie jest ok. 22-32 px.
   Przy najszerszym tablecie (ok. 1190-1199 px) prawa krawędź zdjęcia wypada równo z końcem roku. **NIEOPUBLIKOWANE**, w Preview niesprawdzone.
+- 2026-12-28 (Piotr, rozmowa głosowa: „trochę w prawo”): **hover listy Work - wszystkie grafiki liniowe 32 px w prawo, tylko komputer.**
+  Left warstwy „line graphic”: `cAdTYz5rJ` `Cneiz70M8` 20152 → **20184**, `lR3o7bmaK` `y0deUq831` 26869,3 → **26912** (32 / 0,75).
+  Uwaga: warianty Active (`mz310D2zu…`, `nEc9giQDr…`) mają własną wartość, zmieniać oba. Wartość dobrał Claude: przy 40 px rysunki dotykałyby
+  kolumny z miejscem w oknie 1200 px. Wyjątek: Herd (najszerszy) w oknach węższych niż ok. 1280 px lekko dotyka tej kolumny nogami ostatniego prosiaka.
+  Zdjęcia i odstęp 28 px bez zmian. Test lokalny na komponentach (1200-1920 px). **NIEOPUBLIKOWANE**, w Preview niesprawdzone.
+- 2026-12-28 (Piotr: „jeszcze 40 px w prawo”): **hover listy Work - grafiki liniowe kolejne 40 px w prawo, tylko komputer** (razem 72 px tego dnia).
+  Left „line graphic” (Rest i Active): `cAdTYz5rJ` **20224**, `lR3o7bmaK` **26965,3**. Tablet i zdjęcia bez zmian.
+  Skutek w wąskich oknach: Herd zachodzi na nazwy miejsc do ok. 1340-1355 px szerokości, a do ok. 1280 px także m.in. Crawlers, Little Flames,
+  Billboard, Singers from Cered. Szerzej nic nie zachodzi. Propozycja (niewdrożona, decyzja Piotra): mniejsze przesunięcie tylko
+  w oknach 1200-1360 px, przez dodatkowy breakpoint i wariant. **NIEOPUBLIKOWANE**, w Preview niesprawdzone.
 - Stan szkicu przed wdrożeniem: `/work` i strony `/test-hover-1` … `8` bez zmian. Sprawdzone na canvasie D/T/P; Preview niesprawdzony (przeglądarka Claude nie jest zalogowana do Framera).
 
 ## 2026-12-22 - Home, „Discover the art on site”: ostatnia pineska znika, gdy sekcja wyjeżdża
