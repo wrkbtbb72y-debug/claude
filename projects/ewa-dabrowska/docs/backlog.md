@@ -20,7 +20,7 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 
 ## Jedna rysowana strzałka (2026-12-28)
 - [x] „Explore Works” i „Read more” na Home.
-- [ ] „View selected works”: czeka na odpowiedź Piotra. Potem odświeżyć przykłady na stronie Design „Buttony”.
+- [x] „View selected works” i przykłady na stronie Design „Buttony”.
 - [ ] Po akceptacji strzałki usunąć ukryte: `FkWyMEgp5` (stara strzałka), `uQzebqCsa` (podkreślenie Read more). Sprawdzić w Preview.
 
 ## PRZEGLĄD TEMATÓW - ED Official (2026-12-19, lista Piotra)

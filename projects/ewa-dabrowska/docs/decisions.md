@@ -15,7 +15,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ### 2026-12-28 · Jedna strzałka na całej stronie, dodana też przy „Read more” na Home - ✅ zasada Piotra (we Framerze, NIEOPUBLIKOWANE)
 - **Zasada Piotra:** wszędzie, gdzie pojawia się rysowana strzałka tego typu, ma być jednakowa. Wzór i kod SVG: `design-system.md` → „Rysowana strzałka”.
 - **„Read more” (Home, About):** nowa warstwa SVG `zVbjLx00C` „read-more-arrow” w `rjtIbkVxZ`, 33 × 12, biała jak tekst, left 65 / 65 / 60, top 16. Rysowane podkreślenie `uQzebqCsa` **ukryte, nie usunięte** (nachodziłoby na ogonek; decyzja Claude). Powrót: pokazać `uQzebqCsa`, ukryć `zVbjLx00C`. Link do `/about` nadal niepodpięty.
-- **Do zamiany, czeka na odpowiedź Piotra** (24.12 mówił, żeby na razie nie zmieniać): „View selected works” na Home, komponent Intro Subtext `vTPnZsDE8`, SVG `G2iXyB9XD` (46 × 15). Na stronie Design „Buttony” jest stara kopia Explore Works `iVEykJxOl` i stary przykład Read more `MBc0tVs2v`.
+- **„View selected works” (Home) - ✅ zamienione, wybór Piotra 28.12** (zmienia ustalenie z 24.12): komponent Intro Subtext `vTPnZsDE8`, SVG `G2iXyB9XD` 33 × 12, wariant 2: right −19, bottom −2, krycie 1. Było: 46 × 15, right −21, bottom −4,5, krycie 0,8. Na telefonie zakładka na tekst 14 px, nie 9 (pozycja jest w komponencie).
+- Strona Design „Buttony”: przykłady Explore Works, View selected works i Read more mają nową strzałkę.
 - **Inny typ, bez zmian:** pionowa „Back to Top” w stopce, proste → w hoverach listy prac, „See the work”, Previous / Next, link zewnętrzny (Press, mapa), strzałka w dół w hero.
 - Sprawdzone na zrzutach canvasu D / T / P; Preview nie.
 
