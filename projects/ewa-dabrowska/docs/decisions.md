@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Śpiewaczki na Home: mniejsze rozchylenie, bez dodatkowych linii - 🟡 prośba Piotra, do obejrzenia w Preview (we Framerze, NIEOPUBLIKOWANE)
+- Zmienia wpis niżej: wychylenie boków 0,30 → 0,24 rad (ok. 17° → 14°), łuk w tej samej proporcji. Usunięte cienkie kopie boków, które na 404 wysuwają się z zewnętrznej linii i wypełniają lukę. Drżenie, tempo, usta i dzik bez zmian. Kopia na „grafiki” `CUKZVg3na` też zmieniona.
+
 ### 2026-12-28 · Rysunki w Practice: opacity 70% - ✅ prośba Piotra, wartość wybrał koordynator (we Framerze, NIEOPUBLIKOWANE)
 - `ylZjdNRp7`, `nqnrtfiS9`, `mARQUQmlg`, `sjsE845Xr`: 1 → 0,7 na 3 szerokościach. Ustawione na całej warstwie rysunku (u śpiewaczek na ramce z ustami), więc przecięcia linii nie są jaśniejsze ani ciemniejsze.
 

@@ -5,7 +5,7 @@ import fs from "node:fs"
 const out = process.argv[2]
 const FPS = 10
 // Spiewaczki: na 404 ROT = 0.36, drzenie 0.6 * 0.18, luk 2.2, cykl 4 s. Na Home odrobine mniej.
-const ROT = 0.3, TREMBLE = 0.6 * 0.18 * 0.75, BEND = 2.2 * (0.3 / 0.36), PHI = 0.36, PERIOD = 4
+const ROT = 0.24, TREMBLE = 0.6 * 0.18 * 0.75, BEND = 2.2 * (ROT / 0.36), PHI = 0.36, PERIOD = 4
 // Dzik: jak na 404 (5 j. w gore, cykl 6 s: 0,5-1,1 s w gore, 3,0-3,6 s w dol)
 const LIFT = 5, LEG_TOP = 60.5, FEET = 69
 const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2)
@@ -41,7 +41,8 @@ const curve = (l, br, fr, i) => {
   return `M${f(p0[0])} ${f(p0[1])}C${f(c1[0])} ${f(c1[1])} ${f(c2[0])} ${f(c2[1])} ${f(p3[0])} ${f(p3[1])}`
 }
 const breath = (t) => (1 - Math.cos((2 * Math.PI * t) / PERIOD)) / 2
-const inner = [...parse(INNER, 0), ...parse(OUTER, 2)], outer = parse(OUTER, 1)
+// cienkie kopie bokow (kind 2, na 404 wypelniaja luke) wylaczone na prosbe Piotra 28.12
+const inner = parse(INNER, 0), outer = parse(OUTER, 1)
 const frames = (ls) => Array.from({ length: PERIOD * FPS }, (_, n) => ls.map((l, i) => curve(l, breath(n / FPS), n, i)).join(""))
 const anim = (vals, dur, extra = "") => `<animate attributeName="d" dur="${dur}s" repeatCount="indefinite" calcMode="discrete"${extra} values="${vals.join(";")}"/>`
 const svg = (vb, w, h, body) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="${vb}" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`
