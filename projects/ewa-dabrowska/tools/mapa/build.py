@@ -13,7 +13,7 @@ WHO = {P: 'Ty', C: 'Claude', E: 'Ewa'}
 AREAS = [
  ('Home', 'nowy-gatunek',
   ['Pierwszy ekran z przyciskiem Explore Works', 'Rozsypane zdjęcia prac ruszające się przy scrollu',
-   'Cytat, który się zatrzymuje, a słowa rozjaśniają się po kolei', 'Układ na komputer, tablet i telefon', 'Rysunki przy wierszach Practice'],
+   'Cytat, który się zatrzymuje obok zdjęcia', 'Układ na komputer, tablet i telefon', 'Rysunki przy wierszach Practice'],
   [('Obejrzeć cytat w Preview', P),
    ('Przegląd „latających kafelków” i uwag mentorki', C), ('Podpiąć „Read more” do strony About', C),
    ('Tablet: „& Sculpture” wchodzi na rzeźbę', C)],
