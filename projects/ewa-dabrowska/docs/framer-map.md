@@ -20,7 +20,7 @@ Kopia Home (2026-12-06) w osobnym projekcie **Heavy Professionals** (`1pgu05VffC
 
 Breakpointy Desktop `ZjEaaStc1`, Tablet `eVsIWaTfQ`, Phone `oDR5W1m24`; szablon Navi-Footer `eXZyJj6ik`. Zmienna strony **View** `yCNS6gv4T`
 (string, `gallery` / `list`, query param `view`).
-**Stopka szablonu Navi-Footer** `Ov5Codofq` (sticky dół, 100vh, z-index 4) od 2026-12-16 **bez własnego tła** - szare tło Line daje ramka **footer-bg** `GkfSMSAFU` w środku (absolute, z-index 0). Powód: kolor pasków Safari na iPhonie (decisions.md, 2026-12-16). Nie przywracać fill na `Ov5Codofq`.
+**Stopka szablonu Navi-Footer** `Ov5Codofq` (od 2026-12-28 relative, 100vh, min 670, z-index 4; treść w `tOo7MRerk` „footer-content (paralaksa)” z efektem scrolla) od 2026-12-16 **bez własnego tła** - szare tło Line daje ramka **footer-bg** `GkfSMSAFU` w środku (absolute, z-index 0). Powód: kolor pasków Safari na iPhonie (decisions.md, 2026-12-16). Nie przywracać fill na `Ov5Codofq`.
 **Paski Safari:** od 2026-12-16 zawsze białe - zmienna szablonu „tło strony” = Paper na Home i Projects; bez ramek Safari.
 **Układ górnej części stopki na Desktop (2026-12-16, prośba Piotra):** footer top `HUZXPjT5m` i kolumna wideo `Q0Moqf32B` mają wys. auto (= wys. zdjęcia), lewa kolumna `lXZEmJOCT` wys. 100 % bez paddingu, więc ma wysokość zdjęcia: przełącznik PL / EN `thkIGN7KD` stoi na dole kolumny, równo z dolną krawędzią zdjęcia, a stack z mailem (info-center `LHJP0gpAl`, padding górny 32 px = wys. przełącznika + gap 12) jest wyśrodkowany pionowo względem zdjęcia. Pozostałe breakpointy mają nadpisane stare wartości (Tablet landscape: kolumny na pełną wysokość, PL / EN na dole stopki; tam mail wyśrodkowany względem zdjęcia paddingiem górnym `LHJP0gpAl` 56 px = padding dolny kolumny 24 + przełącznik 20 + gap 12, prośba Piotra 2026-12-16). Zmiana wysokości przełącznika = zmienić padding górny `LHJP0gpAl`.
 **Dolny pas stopki na Phone S (2026-12-16, wg makiety Figma E.D. Web, node 826:79):** w bottom-wrap `OskdUEqA5` dwa nowe wiersze widoczne tylko na Phone S (w Desktop i tabletach ukryte): **mobile-links** `jeUm22ALF` (EN / PL `x8KD5hdTw` po lewej + ikony social `XfZKHVaOd` po prawej, space-between; od 2026-12-16 kopia Back to top `luGec0hKl` ukryta) → hand-rule-2 → **mobile-meta** `u_V3Ao59G` (©2026 `hMh3E6UUh` po lewej · Site credits `x77lVkD0y` po prawej, preset Caption small; ikony przeniesione 2026-12-16 do mobile-links: Instagram `Ql98d2pri` / Facebook `vLnP2vZwM` 20×20, gap 16 - od 2026-12-16 w stylu outlined (obrys: zaokrąglony kwadrat + wzór kreską, nie pełne wypełnienie); to ramki z wypełnieniem = token Text Black i maską z kształtem ikony (mask mode alpha), więc kolor zmienia się w panelu w polu Fill; zwykłe węzły SVG nie dawały zmienić koloru). Na Phone S ukryte: bottom-links `GMJK6Polv`, meta `eyHgapk5I`, footer-language `thkIGN7KD`. Ikony bez linków - TODO, gdy będą adresy profili. Zmiany w Back to top / EN-PL trzeba powtarzać w kopiach. Breakpoint Phone L usunięty (Phone S = ≤ 809 px).
@@ -1059,11 +1059,11 @@ Efekty na Desktop: 14 × appearEffect, 14 × styleTransformEffect.
 
 ## ED Official: Solar Creature robocza 4 (`l1K1vu7_z`, 2026-12-24)
 
-Adres `/sun-creature-robocza-4`, własny szablon `gPOasLPSY` „Navi-Footer (robocza 4 - niższa stopka)”: na górze stopki pusty pasek `cuSkggBP_` 127 / 144 px na napisy Previous / Next ze strony.
+Adres `/sun-creature-robocza-4`, od 2026-12-28 wspólny szablon `eXZyJj6ik` „Navi-Footer” (wcześniej własny `gPOasLPSY`, teraz nieużywany).
 
 ```
 main x6eNt3Oet
-├─ Intro section AQnHdzQc2 (#intro, Fit: 407 / 401 / 341 px z paddingu wrappera = strefa navi w szablonie; cel paralaksy zdjęcia 1)
+├─ Intro section AQnHdzQc2 (#intro, Fit: 407 / 401 / 341 px z paddingu wrappera; cel paralaksy zdjęcia 1)
 │  └─ wrapper qWMig0Oqw (padding góra / dół 240 / 80, 216 / 72, 192 / 64; gap 0): okruszki · stack „tytuły (PL + EN)” AyqgTYSqP (Fill, gap 8; maski bez paddingu): maska + tytuł PL · maska + tytuł EN (H1)
 ├─ Photo 1 section keC9I_Bji → wrapper „kadr zdjęcia” (przycina) → zdjęcie E3NTm2lhV (paralaksa)
 ├─ Statement section z1TtDPScI (Fit, Min Height 76 / 60 / 56 vh, End, padding górny 120 / 96 / 72, dolny 5 / 5 / 4) → wrapper AQBBTY9DQ (Max Width 502 / 427 / 320, gap 69 / 60 / 48) → zdanie sHMbGknbc (linia po linii) · grafika pracy (rysunek liniowy) XbMTjqeDm (wys. 215 / 188 / 160)
@@ -1075,8 +1075,8 @@ main x6eNt3Oet
 ├─ Gallery section Wm397mmk2 (ramki zdjęć → obrazy z paralaksą, decisions 27.12; 350vh; Phone auto, zdjęcia jedno pod drugim, bez sticky i przesuwu)
 │  ├─ ekran vEUzTciNw (sticky 100vh) → wrapper kPsfn4kyS → zdjęcia Pw23bivpv · pasek postępu oCkq4rjOr
 │  └─ kotwice: start voN8_Vboh, zakres kc0g2vWhg (= wysokość sekcji - 100vh)
-├─ Project navigation section RoGdgo7Lo (stała wysokość 335 / 295 px, Phone auto)
-│  └─ tor ZnD2LbTpL (wystaje na pusty pasek stopki; musi go zakryć w całości, inaczej widać białą kreskę) → wrapper FFhiuqHjS (nav, sticky; w środku dwie kreski V2toqUVrd i poprzednia / następna ecFXZnBlZ) · odstęp 160 px C16vigL5O
+├─ Project navigation section RoGdgo7Lo (Fit)
+│  └─ tor ZnD2LbTpL (padding góra / dół 160 / 160, 120 / 120, 80 / 96) → wrapper FFhiuqHjS (nav; w środku dwie kreski V2toqUVrd i poprzednia / następna ecFXZnBlZ)
 └─ kotwica contact y_gQ_TwQZ (link Contact)
 ```
 

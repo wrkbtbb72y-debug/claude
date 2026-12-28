@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Nowy ruch stopki na wszystkich stronach, robocza 4 na wspólnym szablonie - ✅ prośby Piotra (we Framerze, NIEOPUBLIKOWANE)
+- Piotr o próbie 2: „super to wygląda z tą paralaksą i odkryciem stopki. Chciałbym taki efekt zastosować na wszystkich stronach”. Ostatnia sekcja odjeżdża do góry, stopka jedzie za nią, jej treść z paralaksą i rozjaśnianiem.
+- **Wspólny szablon `eXZyJj6ik`** (Home, Work, About, `/work/:slug`): stopka `Ov5Codofq` sticky → **relative**; nowa warstwa `tOo7MRerk` „footer-content (paralaksa)” wokół footer-top i footer-bottom. Efekt natywny Scroll Transform (onInView, koniec ekranu): krycie 0,3 → 1, Y -140 → 0 (Desktop, Tablet landscape), -80 → 0 (Tablet, Phone). Tło i pasek stopki poza tą warstwą.
+- **Robocza 4** („stopka taka jak na pozostałych stronach, bez previous/next która zostaje na górze ekranu” i „usuń efekt, w którym pasek nawigacji na początku scrolla jest przez chwilę przypięty”): przepięta z `gPOasLPSY` na wspólny `eXZyJj6ik`. Pasek chowa się od razu przy scrollu w dół i wraca przy scrollu w górę. Previous / Next odjeżdża z treścią: wrapper `FFhiuqHjS` relative, sekcja `RoGdgo7Lo` Fit, odstęp `C16vigL5O` usunięty, dolny padding toru `ZnD2LbTpL` 160 / 120 / 96 px (jak górny na Desktop i Tablet).
+- Przy okazji: „Back to Top” na roboczej 4 nie działał (pusty link), ustawiony na `#intro`.
+- Usunięte: strony `/work-proba-stopka` i `/work-proba-stopka-paralaksa` z szablonami `N8_0UP9CT` i `mpHE4oUxu`. Szablon `gPOasLPSY` nieużywany, zostaje.
+- Sprawdzone w Preview (okno 782 px): Work i Home 1200 / 820 / 390 (na Home przy 820 i 390 sam ruch, nie koniec strony), About i robocza 4 1200 / 1024 / 820 / 390. Niesprawdzone: prawdziwy telefon, Safari, `/work/:slug`.
+- ⚠ Pasek bez tła na roboczej 4 przy scrollu w górę nad ciemnym zdjęciem: czarne „Work / About / Contact” prawie niewidoczne. Czeka na decyzję Piotra.
+- Zastępuje: „nie używać wspólnego szablonu na stronie pracy, tylko `gPOasLPSY`” (starsze wpisy).
+
 ### 2026-12-28 · Robocza 4: zakładka Location z mapą (wariant 3) - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
 - „sekcja location - wdróż opcje 3”: tekst z lewej, mapa z prawej, link „See on map”. Na telefonie: tekst, mapa, link pod spodem.
 - **Budowa:** nowy komponent „Location - miejsce i mapa” `WpO_XwqYO` (warianty Komputer `E4NioL1gD`, Tablet `LRoSKMfSy`, Telefon `LxOvHPZ3L`). Siatka 3 kolumn z tym samym odstępem co ramki Partners, mapa zajmuje dwie. W „Zakładka (akordeon)” nowe opcje „Układ treści”: Location (komputer) / (tablet) / (telefon), instancja `iZ5zwG0eE`. Link to ten sam komponent co tytuły w Press (`qlfkiMeCo`).
