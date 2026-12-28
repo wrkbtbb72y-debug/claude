@@ -18,6 +18,7 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 - [ ] Brak 2 poziomych, pion z małego pliku: Płanetnik, Liście.
 - [ ] Brak 2 poziomych: Do siebie (jedno jest na Dysku), Państwo Gąbczakowie (na Dysku tylko pionowe).
 - [ ] Brak drugiego poziomego: Duch sowy, Kroppemaan.
+- [ ] Folder wetransfer/images: Piotr decyduje o 5 zdjęciach zdjętych 09.12, 2 podobnych „Do siebie”, 5 z Obsesji oraz o powtórkach w CMS (`decisions.md` 28.12).
 - [ ] Zdjęcia Kai Tarłowskiej (Wszechkarmicielka, Homo empathicus): potwierdzić u Ewy zgodę i podpis.
 
 ## Home, wiersze Practice (2026-12-28)
