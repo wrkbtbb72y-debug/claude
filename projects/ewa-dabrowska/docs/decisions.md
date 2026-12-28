@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Robocza 4: materiał, pinezka i artykuły - ✅ decyzje Piotra (we Framerze, NIEOPUBLIKOWANE)
+- **Materiał:** „Reed” → „Metal, straw, reed” w Specifications (pole Material instancji `sejZ8ScYX`, wpisane na stronie, nie z CMS). Mieści się w jednej linii na 3 szerokościach. W CMS Works (pole Materials, m.in. strona Work) nic nie zmieniane; do uzgodnienia przy przepinaniu szablonu na CMS.
+- **Pinezka w Location** ma wskazywać ten sam punkt ryciny co na Work. Sprawdzone: ta sama rycina i 21,51 % / 44,76 % na komputerze, tablecie i telefonie, tak samo we wszystkich wariantach map frame `R9mXNEqJ8`. Nic nie trzeba było zmieniać; położenie nie jest już otwartym pytaniem.
+- **Press:** cztery artykuły zostają.
+
 ### 2026-12-28 · Robocza 4, telefon: niższe zdjęcie pionowe - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
 - „na mobile chcę, żeby to zdjęcie nie było takie wysokie”. Ramka `eWAghR3bO` tylko na Phone: proporcja 0.57 → 0.71 (ok. 5:7). Przy szerokości 342 px wysokość ok. 600 → 482 px. Komputer i tablet bez zmian. Wysokość zaproponował Claude, Piotr jej nie podał.
 - Obraz `ZV7cdXhVS` na Phone: boki -10 → 0 (mniejsze przybliżenie), kadr w pionie 58 %. Głowa Stwora i stopy Ewy mają po ok. 22 px zapasu, paralaksa ±13 px bez zmian. Niższej ramki nie da się zrobić bez ucinania głowy lub stóp przy tej paralaksie.
@@ -138,7 +143,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Wiersz Dimensions usunięty (Piotr: niektóre rzeźby ciężko zmierzyć). W jego miejsce „Status: Permanent installation” (Piotr: „Na stałe”, „dawaj permanent installation”). Kolejność: Artists, Material, Year, Status. Dotyczy też innych prac: bez Dimensions, ze Statusem.
 - Czeka na publikację razem z ramkami Partners (limit transferu w ED Official). Po publikacji sprawdzić zakładkę.
 - Katalog wystawy i strona Centrum nie podają, jak długo praca stoi. Wstęp katalogu mówi jednak o „założonej zmienności i efemeryczności prac” - zgłoszone Piotrowi.
-- Materiał w katalogu: konstrukcja spawana z prętów i profili metalowych, wiązki słomy i trzciny, maska. Na stronie jest tylko „Reed” - do decyzji Piotra.
+- Materiał w katalogu: konstrukcja spawana z prętów i profili metalowych, wiązki słomy i trzciny, maska. Na stronie było tylko „Reed”; Piotr 28.12: „Metal, straw, reed”.
 - Zakładka Location (Piotr, 27.12, na rozmowie): na razie tylko dla 4 prac, które mają lokalizację w terenie.
 
 ### 2026-12-27 · Figma: aktualne makiety strony projektu osobno na górze i 4 propozycje Specifications - ✅ Piotr wybrał układ 2 (cztery kolumny z pionowymi kreskami)
