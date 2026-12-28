@@ -14,7 +14,8 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 - [ ] Zdjęcia Kai Tarłowskiej (Wszechkarmicielka, Homo empathicus): potwierdzić u Ewy zgodę i podpis.
 
 ## Home, wiersze Practice (2026-12-28)
-- [ ] Piotr wybiera rysunki i animacje (warianty A-L) oraz wysokość wierszy; potem wdrożyć i sprawdzić w Preview. Szczegóły: `decisions.md` 2026-12-28.
+- [x] ✅ 2026-12-28 Sculpture: wersja A na Home.
+- [ ] Piotr wybiera rysunek do Land Art (D-G), animację ślimaka (H-I) i śpiewaczek (J-L); wysokość wierszy na komputerze i tablecie ustawił sam (ok. 109 px); potem wdrożyć i sprawdzić w Preview. Szczegóły: `decisions.md` 2026-12-28.
 
 ## Jedna rysowana strzałka (2026-12-28)
 - [x] „Explore Works” i „Read more” na Home.
