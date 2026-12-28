@@ -38,6 +38,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Generator: `tools/ruch-home/generate.mjs`. Kopie na „grafiki”: `XdNpCODrt` (dzik), `kmPd3qxKY` (głowa).
 - Nieopublikowane. Do obejrzenia w podglądzie Framera i w Safari.
 
+### 2026-12-28 · „Chamber Sculptures” → „Small-Scale Sculptures” - ✅ decyzja Piotra (rozmowa głosowa; w CMS ED Official, NIEOPUBLIKOWANE)
+- Praca „Rzeźby kameralne” `SMqnlHaFC`: Title (EN) i 12 tekstów alternatywnych (zdjęcia, rysunki, galeria strony pracy). Polska nazwa i slug `rzezby-kameralne` bez zmian. Łącznik i wielkie litery dobrał Claude, jak w innych tytułach.
+- Tytuł w przeglądarce, okruszki, nagłówek i Previous / Next biorą nazwę z CMS. Sprawdzone na canvasie: kafelki, lista na Work, strona pracy, Previous / Next (3 szerokości); wszędzie jedna linia, tylko Next na telefonie w dwóch, jak wcześniej.
+
 ### 2026-12-28 · Śpiewaczki na Home: linie w ciele równo rozstawione przy pełnym rozchyleniu - 🟡 prośba Piotra, do obejrzenia w Preview (we Framerze, NIEOPUBLIKOWANE)
 - Linie wewnętrzne obracają się mocniej (inaczej niż na 404): przy maksymalnym rozchyleniu ich końce stoją w równych odstępach między zewnętrznymi bokami (`TURN` w `tools/ruch-home/generate.mjs`). Boki dalej ok. 14°, reszta ruchu i pozycja spoczynkowa bez zmian. Kopia `CUKZVg3na` też zmieniona.
 
@@ -4920,7 +4924,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ## 2026-12-21 - „Leżąca bogini” → „Rzeźby kameralne”
 
-- **Decyzja (Piotr):** praca zmienia nazwę. W CMS: Title i Original title „Rzeźby kameralne”, Title (EN) „Chamber Sculptures”, alt-teksty (Cover, Gallery, rysunek) poprawione. Slug i Key zmienione na `rzezby-kameralne` (adres /projects/rzezby-kameralne; decyzja Piotra na karcie).
+- **Decyzja (Piotr):** praca zmienia nazwę. W CMS: Title i Original title „Rzeźby kameralne”, Title (EN) „Chamber Sculptures” (od 2026-12-28 „Small-Scale Sculptures”), alt-teksty (Cover, Gallery, rysunek) poprawione. Slug i Key zmienione na `rzezby-kameralne` (adres /projects/rzezby-kameralne; decyzja Piotra na karcie).
 
 ## 2026-12-21 - Rzeźby kameralne: galeria z 10 zdjęciami małych rzeźb
 
