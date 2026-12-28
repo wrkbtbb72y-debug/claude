@@ -6,7 +6,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ---
 
 ### 2026-12-28 · Nowa skala Serif i Statement połączony z Serif M - 🟡 próba, Piotr ogląda (we Framerze, NIEOPUBLIKOWANE)
-- **Pomysł Piotra:** teksty z Serif Statement przechodzą na Serif M, Statement zostanie usunięty. Zgoda na próbę („ok”). **Statement `rUQ4NsN7M` usunąć dopiero po zatwierdzeniu efektu.**
+- **Pomysł Piotra:** teksty z Serif Statement przechodzą na Serif M, Statement zostanie usunięty. Zgoda na próbę („ok”), potem „usun statement”: **styl Statement `rUQ4NsN7M` usunięty 28.12**, po sprawdzeniu, że żaden tekst go nie używa. Jego wartości: Instrument Serif 400, 32 / 28 / 22 px, 140%, tag p, wyśrodkowany, kolor `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)`.
 - Zastępuje rozmiary Statement z propozycji niżej.
 
 | Styl | Było D / T / P | Jest |
@@ -17,6 +17,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 - **Przepięte ze Statement na Serif M** (wszystkie breakpointy / warianty): lead na About `N6gdawDie` i słowa `fcweGxiW8`; zdanie na stronie pracy `uz0uHBhO4` i roboczej 4 `sHMbGknbc`; nazwa miejsca w Location `uELETuAPQ`. Tagi (p, p, p, p, h3) i wyrównanie zostają jak były; Statement był wyśrodkowany w samym stylu, więc na `uz0uHBhO4` i `sHMbGknbc` wyśrodkowanie trafia na warstwę.
 - **Miejsca zależne od wysokości tekstu, poprzednie wartości:** `text row` Practice 280 / 246 / 230 px (telefon ustawiony na 214); `scrollMarginTop` nazwy pracy `ndUCVYkpc` i `gtjOA8qZZ` -83 / -85 / -76; padding-bottom wiersza About `Zl7x1yq0C` 11 / 12 / 0 px.
+- **Nowe wartości:** `text row` 280 / 264 / 246; `scrollMarginTop` na tablecie -78 (reszta bez zmian); padding `Zl7x1yq0C` 10 / 9 / 0; odstęp słów leadu `t9yR2kN9M` „0px 6px” (było 8 px na komputerze, 6 px na tablecie, także między wierszami, przez co interlinia była większa niż w stylu). Wysokość wierszy Practice: 116 / 114 / 83.
+- Sprawdzone na zrzutach canvasu: Practice, About, Location i strona pracy w 3 szerokościach, Work na tablecie i telefonie, robocza 4 na telefonie. Ruch przy scrollu niesprawdzony w Preview.
+- Podpisy na Home mają dalej stałą wysokość (22,4 / 21 px), więc zdjęcia się nie przesunęły.
 - **Kolory próbne:** przepięte teksty zielone jak Serif M. Przy przywracaniu kolorów `N6gdawDie` i `fcweGxiW8` wracają do wartości z `kolory-serif-oryginaly.json`, pozostałe biorą kolor ze stylu Serif M.
 
 ### 2026-12-28 · Skala stylów Serif na trzech szerokościach - 🟡 propozycja, czeka na Piotra (nic nie zmienione)
@@ -47,7 +50,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 | Serif L | `XPPeAIioJ` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | niebieski `rgb(47, 111, 234)` |
 | Serif M (nowy) | `z2K7O_qxH` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | zielony `rgb(30, 148, 64)` |
 | Serif S | `Q3bQosXBo` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | fioletowy `rgb(155, 77, 224)` |
-| Serif Statement (roboczy) | `rUQ4NsN7M` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | złoty `rgb(166, 124, 0)` |
+| Serif Statement (USUNIĘTY 28.12, nie przywracać) | `rUQ4NsN7M` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | złoty `rgb(166, 124, 0)` |
 | Serif XS robocze | `dF0AvVlI9` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | turkusowy `rgb(0, 143, 156)` |
 
 - Wdrożone; sprawdzone na zrzutach canvasu Desktop: Home, Work, About, `/work/:slug`, robocza 4.
