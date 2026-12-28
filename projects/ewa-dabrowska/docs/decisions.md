@@ -14,13 +14,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 | Styl | Było D / T / P | Jest |
 |---|---|---|
-| Serif M `z2K7O_qxH` | 28 / 24 / 20, 120% | 28 / 26 / 24, 130% |
+| Serif M `z2K7O_qxH` | 28 / 24 / 20, 120% | 28 / 26 / 22, 130% (telefon 24 → 22 po uwadze Piotra 28.12: „trochę za duży”; 22 wybrał Claude) |
 | Serif S `Q3bQosXBo` | 24 / 24 / 22, 120% (dwa progi: 810 i 0) | 24 / 22 / 20, 120% (trzy progi) |
 | Serif L `XPPeAIioJ` | 36 / 32 / 30, 120 / 140 / 120% | te same rozmiary, 120% wszędzie |
 
 - **Przepięte ze Statement na Serif M** (wszystkie breakpointy / warianty): lead na About `N6gdawDie` i słowa `fcweGxiW8`; zdanie na stronie pracy `uz0uHBhO4` i roboczej 4 `sHMbGknbc`; nazwa miejsca w Location `uELETuAPQ`. Tagi (p, p, p, p, h3) i wyrównanie zostają jak były; Statement był wyśrodkowany w samym stylu, więc na `uz0uHBhO4` i `sHMbGknbc` wyśrodkowanie trafia na warstwę.
 - **Miejsca zależne od wysokości tekstu, poprzednie wartości:** `text row` Practice 280 / 246 / 230 px (telefon ustawiony na 214); `scrollMarginTop` nazwy pracy `ndUCVYkpc` i `gtjOA8qZZ` -83 / -85 / -76; padding-bottom wiersza About `Zl7x1yq0C` 11 / 12 / 0 px.
-- **Nowe wartości:** `text row` 280 / 264 / 246; `scrollMarginTop` na tablecie -78 (reszta bez zmian); padding `Zl7x1yq0C` 10 / 9 / 0; odstęp słów leadu `t9yR2kN9M` „0px 6px” (było 8 px na komputerze, 6 px na tablecie, także między wierszami, przez co interlinia była większa niż w stylu). Wysokość wierszy Practice: 116 / 114 / 83.
+- **Nowe wartości:** `text row` 280 / 264 / 222 (telefon 246 przy 24 px); `scrollMarginTop` na tablecie -78 (reszta bez zmian); padding `Zl7x1yq0C` 10 / 9 / 0; odstęp słów leadu `t9yR2kN9M` „0px 6px” (było 8 px na komputerze, 6 px na tablecie, także między wierszami, przez co interlinia była większa niż w stylu). Wysokość wierszy Practice: 116 / 114 / 81.
 - Sprawdzone na zrzutach canvasu: Practice, About, Location i strona pracy w 3 szerokościach, Work na tablecie i telefonie, robocza 4 na telefonie. Ruch przy scrollu niesprawdzony w Preview.
 - Podpisy na Home mają dalej stałą wysokość (22,4 / 21 px), więc zdjęcia się nie przesunęły.
 - **Kolory próbne:** przepięte teksty zielone jak Serif M. Przy przywracaniu kolorów `N6gdawDie` i `fcweGxiW8` wracają do wartości z `kolory-serif-oryginaly.json`, pozostałe biorą kolor ze stylu Serif M.
