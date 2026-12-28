@@ -23,6 +23,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Nie zmieniają koloru (własny kolor na warstwie):** 48 px: tytuły Work i About, tytuł pracy u góry strony. Serif L: zdanie pod hero i cytat na Home, Media / Themes / Materials, mail w stopce, „Discover the art on site” i nazwy na kafelkach miejsc, nazwa pracy w Details. Serif M: 4 tytuły Practice (jedyne użycie). Serif S: nazwy w widoku List i dymkach. Statement: lead na About. XS: opis na roboczej 4.
 - **Te warstwy też pokolorowane na próbę** (decyzja koordynatora, 28.12). Oryginalne kolory każdej warstwy, breakpointu i wariantu: `docs/kolory-serif-oryginaly.json`. Przywracanie: najpierw wiersz z samym ID warstwy, potem jej wersje breakpointów / wariantów, na końcu porównać wszystkie z plikiem.
 - Wyjątek: zdanie pod hero (`uhIbD45Iz`, tryb Difference) dostało kolor odwrócony `rgb(208, 144, 21)`, żeby na białym tle wyglądało na niebieskie.
+- Wdrożone i sprawdzone: 93 pozycje mają kolor próbny; zrzuty Home, Work, About, `/work/:slug` (Desktop) oraz Home i About (Phone). `wlasne_nadpisanie: true` = wersja miała własny kolor i trzeba ją przywrócić osobno; pozostałe wracają razem z warstwą główną.
+- Opis pracy z CMS (`oj_RvS8MK`) bierze kolor ze stylu XS, więc warstwy nie ruszano.
 - Bez zmian: strona Design „Buttony” (tylko warstwy z własnym kolorem).
 
 ### 2026-12-28 · Practice na Home: tytuły w nowym Serif M - 🟡 próba, ocenia Piotr (we Framerze, NIEOPUBLIKOWANE)
