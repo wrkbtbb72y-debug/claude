@@ -15,6 +15,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Sprostowanie:** stare miniatury z Gallery na liście Work są ukryte na wszystkich breakpointach, więc obecnie Gallery nie widać nigdzie na stronie.
 - **Niedodane:** dłoń „Do siebie” i „stwór 1” (grupa A), 2 podobne „Do siebie” (grupa B). Piotr o nich nie napisał.
 
+## 2026-12-28 - Work (Grid): Herd, próba z początkiem `dziki1.MP4` zamiast dziki3 (Piotr) - 🟡 we Framerze, czeka na wybór Piotra, NIEOPUBLIKOWANE
+- Teraz w kafelku: sekundy 0-10 z `dziki1.MP4`, kadr pionowy 720 × 968, bez dźwięku, 0,76 MB. Dzik z boku; koniec tułowia i mały dzik poza kadrem. Mechanizm i strona pracy Herd bez zmian.
+- **Powrót do dziki3** (wpis niżej): w CMS Herd wpisać z powrotem film `https://framerusercontent.com/assets/ZirpJXj9CC5vgEK57EP7YzcSMgs.mp4` (`i9vBMSApT`) i pierwszy kadr `https://framerusercontent.com/images/2PhRzGb20leRDuElKBoE2ZL7hk.jpg` (`OTMlk9dK7`, alt „Herd, close-up of the eye of a boar made of branches”).
+- Zdanie Claude: dziki1 lepszy (dzik czytelny od pierwszej klatki, patrzy w tę samą stronę i ma podobne kolory co zdjęcie po filmie); dziki3 ma więcej ruchu, ale zaczyna się nieczytelnym zbliżeniem.
+- Sprawdzone w Preview (Chrome) na 1200, 810, 600 i 390. Safari i prawdziwy telefon nie.
+
 ## 2026-12-28 - Work (Grid): Herd najpierw gra film, potem zostaje zdjęcie (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
 - Ten sam mechanizm co The All-Nourisher (wpis niżej); wypełnione tylko pola CMS `i9vBMSApT` i `OTMlk9dK7` w Herd. Komponent bez zmian.
 - Plik Piotra `dziki3 zbliżenie.MP4` (27,8 s, 269 MB) → fragment 6-17 s (**11 s**, od zbliżenia na oko do całej głowy dzika), pionowy kadr 720 × 968 jak zdjęcie okładki, 25 kl./s, bez dźwięku, **0,85 MB**. Kadr przesuwa się lekko za dzikiem. Wybór fragmentu przez Claude, do oceny Piotra.
