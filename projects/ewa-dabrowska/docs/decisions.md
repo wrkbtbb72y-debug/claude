@@ -5541,6 +5541,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Zasada: wysokość paska = wysokość toru minus wysokość sekcji `RoGdgo7Lo`. Zmiana paddingu toru = zmienić pasek o tyle samo.
 
 ## 2026-12-27 - Work, Locations: w dymkach przy pinezkach nazwa projektu zamiast lokalizacji
+- **NIEAKTUALNE od 2026-12-28** (zob. wpis „w dymkach znów lokalizacja, kafelki bez pineski”).
 - Prośba Piotra: przy pinezkach nie lokalizacja, tylko nazwa projektu (jak tytuł na kafelku): Herd, Słoneczny Stwór, Pełzacze, Kłos. Lokalizacja zostaje na kafelkach.
 - Teksty dymków (`z9hJ2FSrF`, `UuUUIrjkt`, `lTEW9UfPM`, `uOSOnCsP8`, warstwy „project name”) zmienione we wszystkich wariantach map frame `R9mXNEqJ8` (też Phone i „koniec (bez pinezki)”). Link do Google Maps i ikona bez zmian; aria-label np. „Herd - Rouen, France, open in Google Maps”. Dymek ma szerokość auto, więc dopasował się do nazwy.
 - Opublikowane (stała zgoda Piotra z 25.12 na publikowanie ED Official po zmianach).
@@ -5625,6 +5626,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ## 2026-12-28 - Locations: odstęp pinezka - dymek 12 px
 - Prośba Piotra: odstęp między pinezką a dymkiem 8 → **12 px** na wszystkich mapach i rozmiarach. Desktop/Tablet: dymek left 33 → **37 px** (pinezka 25 + 12). Phone (dymek nad pinezką): bottom 38 → **42 px** (pinezka 30 + 12). Wszystkie warianty map frame `R9mXNEqJ8`, też „koniec (bez pinezki)”. Odstęp tekst - ikona w dymku bez zmian (8 px). Bez publikacji (publikowanie zablokowane limitem transferu, Piotr nie chce teraz publikować).
+
+## 2026-12-28 - Locations: w dymkach znów lokalizacja, kafelki bez pineski
+- Piotr: niekonsekwencja - przy pinezce na mapie była nazwa pracy (link do Map), a przy pinezce na kafelku lokalizacja. Wybrał opcję 1: napis mówi, dokąd prowadzi link.
+- **Dymki** (map frame `R9mXNEqJ8`, wszystkie 12 wariantów, też Phone i „koniec”): tekst = lokalizacja, identyczna jak na kafelku: Rouen, France · Warsaw, Poland · Zawoja, Poland · Bug Meadow, Poland. Link do Google Maps, ikona i odstępy bez zmian. Warstwy tekstu nazwane „location”, dymki „dymek: <miejsce>”, aria-label np. „Rouen, France - location of Herd, open in Google Maps”.
+- **Kafelki** (komponent Locations tile `U5tFslXt5`, warianty Desktop/Tablet/Phone): ramka „place” `V91CqfOxK` bez linku i aria-label, pineska `SqbzrApU1` ukryta (nie usunięta), tekst `g_6SbkYc0` presetem Sans `hlV5_YYPM` zamiast Sans Link (bez podkreślenia). Nazwa pracy i „See the work” bez zmian. Kontrolka z adresem Map (`SyrjXMX0W`) została w komponencie, nieużywana.
+- Bez publikacji.
 
 ## 2026-12-28 - Locations: odstęp pinezka - dymek 16 px w rzędzie
 - Prośba Piotra: tam, gdzie dymek stoi obok pinezki (Desktop, Tablet i Mobile large 500-809 px, który korzysta z wariantów desktopowych), odstęp 12 → **16 px**: dymek left 37 → **41 px** (pinezka 25 + 16), 24 dymki we wszystkich 6 wariantach desktopowych map frame `R9mXNEqJ8`, też „koniec”. Pinezki bez zmian, więc czubek stoi w tym samym punkcie. Mobile small (dymek nad pinezką): zostaje 12 px (bottom 42). Ear of Grain mieści się też przy 500 px (prawa krawędź dymka ok. 220 px z 468 px widocznej mapy). Bez publikacji.
