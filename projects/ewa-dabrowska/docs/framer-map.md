@@ -1076,7 +1076,7 @@ main x6eNt3Oet
 │  ├─ ekran vEUzTciNw (sticky 100vh) → wrapper kPsfn4kyS → zdjęcia Pw23bivpv · pasek postępu oCkq4rjOr
 │  └─ kotwice: start voN8_Vboh, zakres kc0g2vWhg (= wysokość sekcji - 100vh)
 ├─ Project navigation section RoGdgo7Lo (Fit)
-│  └─ tor ZnD2LbTpL (padding góra / dół 160 / 160, 120 / 120, 80 / 96) → wrapper FFhiuqHjS (nav; w środku dwie kreski V2toqUVrd i poprzednia / następna ecFXZnBlZ)
+│  └─ tor ZnD2LbTpL (padding góra / dół 160 / 160, 120 / 120, 80 / 96) → wrapper FFhiuqHjS (nav; poziomy, gap 40; w środku dwa stacki 1fr: poprzednia praca k37misFZl = linia lewa + link, następna praca OTJ9j4Spj = linia prawa + link)
 └─ kotwica contact y_gQ_TwQZ (link Contact)
 ```
 
