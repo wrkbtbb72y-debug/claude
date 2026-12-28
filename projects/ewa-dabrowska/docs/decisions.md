@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Home, Practice: ślimak rysuje się raz przy scrollu i potem się kołysze, uszy głowy olmeckiej się obracają (Piotr)
+- **Ślimak:** nowy komponent „Practice Snail” `gssVUZztv` zamiast warstwy `mARQUQmlg` (usunięta). Warianty: Drawn `xAavMoiL7`, Hidden `a9ZFnsKG6`, Drawn phone `vm3wMcqqA` (grubsza kreska).
+  Na Home instancja `CQOr8PBBg` w `qFg0hhhyh`, Scroll Variant onInView (próg 0, bez powtórki) Hidden -> Drawn; telefon: Hidden -> Drawn phone. Bez kodu.
+  W wariancie Hidden rysunku nie ma, więc zegar animacji w SVG rusza dopiero przy wjeździe na ekran. Sprawdzone w kodzie Framera na opublikowanej stronie i na próbie w Chromium, nie w Preview.
+- Rysowanie raz: 0,4-4,2 s. Potem bez końca kołyszą się różki i ogon (6-8 stopni, cykl 5 s z krótką pauzą), muszla stoi. Ruch wybrał Claude. Wartości: `SNAIL`, `sway` w `tools/ruch-home/generate.mjs`.
+- **Uwaga:** zrzut z Framera łapie początek rysowania, więc ślimaka na nim nie widać. To nie błąd. Kopia na „grafiki”: `aBBoMrC_H`.
+- **Głowa olmecka:** przy obrocie lewe ucho zwęża się o połowę, prawe poszerza o ok. 1/3 (`earL`, `earR`). Czasy bez zmian. Zmieniać osobno na Desktop, Tablet, Phone i w kopii `SdPq97hFE`.
+- Nieopublikowane.
+
 ## 2026-12-28 - Home, Practice: ślimak rysuje się kreska po kresce, głowa olmecka lekko się obraca (Piotr)
 - **Ślimak** (`mARQUQmlg`, Drawing & Stop-Motion) nie miał wcześniej animacji. Piotr poprosił o ruch; Claude wybrał rysowanie, bo Piotr mówił wcześniej, że ślimak ma być czytelny jako coś rysowanego (wariant H).
   Cykl 8 s: cały rysunek, 0,5 s znika, 3,8 s rysuje się od nowa (muszla, łuki w środku, kolce, ogon), potem 3,6 s stoi cały. Kształt i grubość linii bez zmian.
