@@ -9,7 +9,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 - Sekcja `1114:2`, na prawo od aktualnych makiet (sekcję `1096:632` Piotr sam przeniósł wyżej, na y -26741). 1. panorama i trzy kolumny `1114:4`; 2. mapa w rysowanej ramce `1114:285` (polecana); 3. tekst z lewej, mapa z prawej `1114:561`; 4. mapa od krawędzi do krawędzi z kafelkiem `1114:837`.
 - **Mapa:** ta sama rycina i pinezka co w Locations na Work (makieta Work `1025:306`, `1025:307`). Położenie pinezki jest umowne, niepotwierdzone (framer-map.md).
-- **Brakuje:** link do mapy („See on map” i strzałka to na razie sam wygląd). Adresu ani współrzędnych nie zmyślono.
+- **Link „See on map” (od Piotra, 28.12):** https://maps.app.goo.gl/Db7wt9xoohFNDSPW6 - podpięty w trzech aktualnych makietach. Claude go nie otwierał (blokada sieci), cel do kliknięcia przez Piotra.
 - **Układ 3 w aktualnych makietach:** Desktop `1115:2`, Tablet `1115:15`, Mobile `1115:28`. Tekst z lewej, mapa w rysowanej ramce z prawej; na telefonie mapa pod tekstem, powiększona i ucięta z prawej, link pod mapą. Framer wdraża wątek „Zbuduj czystą wersję Sun Creature (robocza 4)”. Przed zmianą: historia wersji Figmy, „Przed wstawieniem układu 3 Location”.
 
 ### 2026-12-27 · Robocza 4: Stwór pod cytatem, Press w ramkach, bez „All works”, bez postoju Details - ✅ prośby Piotra (we Framerze, NIEOPUBLIKOWANE)
