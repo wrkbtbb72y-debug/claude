@@ -14,8 +14,16 @@ const f = (n) => String(+n.toFixed(2))
 
 const OUTER = "M24 39L11 74M24 39L33 74M56 43L44 74M56 43L66 74M86.5 33L77 74M86.5 33L99 74"
 const INNER = "M24 41L15 73.44M24 41L18.5 72.43M24 41L22 73.8M24 41L25.5 73.96M24 41L29 73.95M56 45L48 73.07M56 45L51.5 73.58M56 45L55 72.64M56 45L58.5 73.82M56 45L62 73.71M86.5 35L81 72.7M86.5 35L84.5 72.17M86.5 35L88 72.88M86.5 35L91.5 73.1M86.5 35L95 73.54"
-const HEADS = "M24 23.6C27.09 23.6 29.6 27 29.6 31.2C29.6 35.4 27.09 38.8 24 38.8C20.91 38.8 18.4 35.4 18.4 31.2C18.4 27 20.91 23.6 24 23.6ZM56 27.6C59.09 27.6 61.6 31 61.6 35.2C61.6 39.4 59.09 42.8 56 42.8C52.91 42.8 50.4 39.4 50.4 35.2C50.4 31 52.91 27.6 56 27.6ZM86.5 17.6C89.59 17.6 92.1 21 92.1 25.2C92.1 29.4 89.59 32.8 86.5 32.8C83.41 32.8 80.9 29.4 80.9 25.2C80.9 21 83.41 17.6 86.5 17.6Z"
-const EYES = "M21.8 28.2H23M25 28.2H26.2M53.8 32.2H55M57 32.2H58.2M84.3 22.2H85.5M87.5 22.2H88.7"
+const HEADS0 = "M24 23.6C27.09 23.6 29.6 27 29.6 31.2C29.6 35.4 27.09 38.8 24 38.8C20.91 38.8 18.4 35.4 18.4 31.2C18.4 27 20.91 23.6 24 23.6ZM56 27.6C59.09 27.6 61.6 31 61.6 35.2C61.6 39.4 59.09 42.8 56 42.8C52.91 42.8 50.4 39.4 50.4 35.2C50.4 31 52.91 27.6 56 27.6ZM86.5 17.6C89.59 17.6 92.1 21 92.1 25.2C92.1 29.4 89.59 32.8 86.5 32.8C83.41 32.8 80.9 29.4 80.9 25.2C80.9 21 83.41 17.6 86.5 17.6Z"
+const EYES0 = "M21.8 28.2H23M25 28.2H26.2M53.8 32.2H55M57 32.2H58.2M84.3 22.2H85.5M87.5 22.2H88.7"
+// Glowy, oczy i usta 10% wieksze (Piotr 28.12); skalowane od dolu glowy, zeby zostaly polaczone z cialem.
+// Usta sa osobnymi warstwami we Framerze (ramka 6,6% x 12,1%), nie w tym SVG.
+const HEAD_SCALE = 1.1, HEAD_AT = [[24, 38.8], [56, 42.8], [86.5, 32.8]]
+const grow = (d) => d.split("M").filter(Boolean).map((part) => {
+  const [cx, cy] = HEAD_AT.reduce((a, b) => (Math.abs(parseFloat(part) - b[0]) < Math.abs(parseFloat(part) - a[0]) ? b : a))
+  const x = (v) => f(cx + (v - cx) * HEAD_SCALE), y = (v) => f(cy + (v - cy) * HEAD_SCALE)
+  return "M" + part.replace(/H([\d.]+)|([\d.]+) ([\d.]+)/g, (_, h, a, b) => (h ? `H${x(+h)}` : `${x(+a)} ${y(+b)}`))
+}).join("")
 const parse = (d, kind) => d.split("M").filter(Boolean).map((s) => [...s.split("L").map((p) => p.split(" ").map(Number)), kind])
 // kind: 1 = bok, 0 = linia wewnetrzna, 2 = cienka kopia boku wypelniajaca luke
 // Linie wewnetrzne: przy pelnym rozchyleniu konce rowno rozstawione miedzy zewnetrznymi bokami (Piotr 28.12), nie jak na 404.
@@ -60,7 +68,7 @@ const svg = (vb, w, h, body) => `<svg xmlns="http://www.w3.org/2000/svg" width="
 // c = kreski wewnatrz cial, 15% ciensze od b (Piotr 28.12)
 const singers = (a, b, c) => {
   const o = frames(outer), n = frames(inner)
-  return svg("-4.5 2.227 119 82.047", 119, 82.047, `<path stroke-width="${a}" d="${HEADS}"/><path stroke-width="${b}" d="${EYES}"/><path stroke-width="${a}" d="${o[0]}">${anim(o, PERIOD)}</path><path stroke-width="${c}" d="${n[0]}">${anim(n, PERIOD)}</path>`)
+  return svg("-4.5 2.227 119 82.047", 119, 82.047, `<path stroke-width="${a}" d="${grow(HEADS0)}"/><path stroke-width="${b}" d="${grow(EYES0)}"/><path stroke-width="${a}" d="${o[0]}">${anim(o, PERIOD)}</path><path stroke-width="${c}" d="${n[0]}">${anim(n, PERIOD)}</path>`)
 }
 // ---- dzik ----
 const BODY = "M9 37C12 29 19 25 29 21C41 15 61 13 77 17C91 20 101 29 101 41C101 49 97 54 93 57L93 70C93 73.5 87 73.5 87 70L86 60L79 60L78 70C78 73.5 72 73.5 72 70L71 59C61 60 53 60 47 59L46 70C46 73.5 40 73.5 40 70L39 58L34 57L33 69C33 72.5 27 72.5 27 69L27 54C21 50 15 48 11 46C6.5 44 6.5 40 9 37"
