@@ -15,7 +15,7 @@ Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
 ## Home
 | Co | Kiedy |
 |---|---|
-| Sekcja About: obejrzeć w Preview sticky cytat ze słowami po kolei (zrobiony 22.12) | 31.12 |
+| Sekcja About: obejrzeć w Preview przypięty cytat (animacja słów usunięta 28.12) | 31.12 |
 | ✅ Grafiki liniowe na Home i wiersze Practice: wybrany wariant A, opublikowane 27.12 | 31.12 |
 | Przegląd całej strony i „latających kafelków”, korekta mentorki | 31.12 |
 | „Read more” bez linku → `/about` | 31.12 |
