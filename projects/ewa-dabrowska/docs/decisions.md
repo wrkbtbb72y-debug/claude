@@ -134,6 +134,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Generator: `tools/ruch-home/generate.mjs`. Kopie na „grafiki”: `XdNpCODrt` (dzik), `kmPd3qxKY` (głowa).
 - Nieopublikowane. Do obejrzenia w podglądzie Framera i w Safari.
 
+### 2026-12-28 - Solar Creature, Location: pinezka przesunięta w prawo (ED Official, nieopublikowane)
+- Prośba Piotra (zrzut z czerwoną kropką): czubek pinezki z 21,51 % / 44,76 % na **26,17 % / 44,43 %** ryciny. Komputer, tablet i telefon ten sam punkt mapy.
+- W komponencie „Location - miejsce i mapa” `WpO_XwqYO` są teraz dwie pinezki: `hAsfjG4Uq` (tylko Słoneczny Stwór) i `ouHDxOezx`
+  (pozostałe prace, bez zmian). Przełącza je warunek: Miejsce = „Łąki Golędzinowskie”. Działa na stronie z CMS i na roboczej 4.
+- ⚠ Po zmianie tego tekstu w CMS (Location place) lub na roboczej 4 trzeba poprawić warunek przy obu pinezkach, inaczej wróci stare miejsce.
+- Mapa Locations na Work bez zmian (tam nadal 21,51 % / 44,76 %), więc zastępuje to wpis „ten sam punkt co na Work”.
+
 ### 2026-12-28 - Krótsza droga napisów w górę (ED Official, nieopublikowane)
 - Decyzja Piotra: „skróć na początek zapas”, bez opacity. Czas, opóźnienie i krzywa bez zmian.
 - Przesunięcie startowe y (Desktop / Tablet / Phone): duży nagłówek (Work, About, strony projektów) 52 / 44 / 40 px (było 60);
