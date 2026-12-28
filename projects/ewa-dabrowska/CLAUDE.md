@@ -50,6 +50,7 @@ są względem tego folderu** (np. `docs/brief.md` = `projects/ewa-dabrowska/docs
 | `docs/mapa-do-zrobienia.md` | **Mapa tego, co zostało** (wersja graficzna: https://claude.ai/artifact/GpWN34QkuKtWvtEXSjPLKx, dane w `tools/mapa/build.py`): punkty według stron i tematów ogólnych, z terminem (31.12 / później / decyzja) | Gdy Piotr pyta, co zostało; po zamknięciu lub dodaniu punktu |
 | `content/works.csv` | Baza prac — źródło prawdy dla przyszłego CMS „Works” | Przy dodawaniu/edycji prac |
 | `content/bio.md`, `content/awards-press.md` | Biogram/CV; wystawy, nagrody, filmy, kandydaci na logotypy | Przy About / Exhibitions / Film / Press |
+| `content/press-prace.md` | Sprawdzone artykuły do sekcji Press dla każdej pracy + lista prac bez artykułów | Przy sekcji Press na stronach prac i w CMS |
 | `content/sources/` | Przepisane materiały źródłowe (portfolio) — słowa artystki, nie edytować | Gdy potrzebny opis pracy lub fakt |
 
 Skille projektu (`.claude/skills/` w tym folderze): **`/framer-audit`** — audyt przed
