@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Wiersze Practice na Home: stack tekstu + stack grafiki - ✅ układ Piotra (we Framerze, NIEOPUBLIKOWANE)
+- **Prośba Piotra:** tekst w stacku stałej szerokości (`text row 01-04`, zrobił sam), po prawej stack na resztę szerokości z grafiką na środku, żeby grafiki były równo pod sobą przy każdej szerokości.
+- Nowe `graphic row 01-04`: `DYf_JZBK6`, `jaPxe80yL`, `qFg0hhhyh`, `sDQSi1P2m` (szerokość i wysokość Fill, Distribute Center, Align End). Rysunki są w nich relative, już nie absolute. Odstęp od linii na dole = dolny padding tego stacka (3 / 3 / 3 / 6 px, telefon 0).
+- Szerokość tekstu: 246 px na komputerze i tablecie, **230 px na telefonie** (najdłuższy tytuł zajmuje 228).
+- ⚠ Pionowy padding (40, telefon 26) przeniesiony z `practice-row` na `text row`, bo inaczej grafika podniosłaby wiersz. Wysokości bez zmian: 109 / 109 / 79. Wysokość wiersza zmienia się teraz paddingiem `text row`.
+- Sprawdzone na zrzutach canvasu i w wymiarach w 3 szerokościach. Preview nie. Na ekranach węższych niż ok. 337 px bogini jest szersza niż jej stack i lekko z niego wystaje.
+
 ### 2026-12-28 · Śpiewaczki na Home: sam ruch ust, bez kręgów - 🟡 do obejrzenia przez Piotra (we Framerze, NIEOPUBLIKOWANE)
 - **Prośba Piotra:** pokazać na stronie śpiewaczki z samym ruchem ust.
 - Wiersz Sound: ramka `sjsE845Xr` „rysunek · Singers from Cered (usta w ruchu)” w miejscu i rozmiarze dawnego rysunku. W środku `dGTycSu2L` (postacie bez ust) i trzy małe ramki z ustami: `JtAjf1_vO` lewa, `cwv_j9ZBj` środkowa, `f_NbwbtQ8` prawa.
