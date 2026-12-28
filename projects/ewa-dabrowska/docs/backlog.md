@@ -6,8 +6,8 @@
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
 ## ⚠ NAJPIERW, PRZED PUBLIKACJĄ (2026-12-28)
-- [ ] **Przywrócić oryginalne kolory 7 stylów Serif i warstw z `docs/kolory-serif-oryginaly.json`** (tymczasowe kolory do podglądu). Wartości: `decisions.md` 28.12 „Style Serif: tymczasowe kolory”. Czekać na sygnał Piotra, ale nie publikować przed przywróceniem.
-- [ ] Skala stylów Serif: Piotr decyduje o propozycji (Serif M, S, Statement, interlinia L), tabela w `decisions.md` 28.12.
+- [ ] **Przywrócić oryginalne kolory 6 stylów Serif i warstw z `docs/kolory-serif-oryginaly.json`** (tymczasowe kolory do podglądu). Wartości: `decisions.md` 28.12 „Style Serif: tymczasowe kolory”. Czekać na sygnał Piotra, ale nie publikować przed przywróceniem.
+- [ ] Nowa skala Serif (M, S, L) wprowadzona na próbę: Piotr ogląda. Sprawdzić w Preview ciemniejący lead na About i start animacji nazwy pracy na tablecie.
 - [ ] Dwa style mają nazwę „Serif XL” (132 px i 48 px): nazwy ustala Piotr.
 
 ## Brakujące zdjęcia do stron prac (2026-12-28)
