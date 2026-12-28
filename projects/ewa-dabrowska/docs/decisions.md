@@ -73,6 +73,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Generator: `tools/ruch-home/generate.mjs`. Kopie na „grafiki”: `XdNpCODrt` (dzik), `kmPd3qxKY` (głowa).
 - Nieopublikowane. Do obejrzenia w podglądzie Framera i w Safari.
 
+### 2026-12-28 · Ta sama animacja napisów na Work, About i Home co na stronie pracy z CMS - ✅ prośba Piotra (NIEOPUBLIKOWANE)
+- Ruch: napis wysuwa się od dołu zza niewidocznej krawędzi (ramka „maska” z Clip), krzywa 0.22, 1, 0.36, 1. Mały napis 1,1 s (start po 0,4 s), nagłówek 0,95 s (start po 0,48 s). Zmiana tempa = zmienić na wszystkich stronach razem.
+- **Work** (4 breakpointy): „Selected Works” `pgBCekDg0` w nowej masce `ehQPJfg71`, H1 `kmO2Y0n7v` w masce `y8uJX8ltH`. **About** (3): „About” `QsYIyes8a` w dawnej ramce `JLrHYFpNf` (teraz Clip), H1 `ZGuGpUgzZ` w masce `RzUlS57VW`. Start przy ładowaniu. Nagłówki jadą 134 px (na stronie pracy 76), bo mają 2-3 wiersze i muszą się całe schować.
+- **Home**, start przy scrollu, raz, bez opóźnienia, 0,95 s (Section in View, próg 1, ujemny scrollMarginTop = wysokość napisu + 40, żeby ruszało, gdy cały napis jest na ekranie):
+  - „A multidisciplinary art…” `uhIbD45Iz`: maską jest ramka „Main text” `BecTYsL8P`. **Difference i Scroll Transform przeniesione z tekstu na tę ramkę** (wartości bez zmian). Cel: `NIDGqjSho` (#main-text).
+  - Cytat `qt9sZsl_v`: w `about-quote` `Gao9VgtXv` (#about-quote, cel) nowa ramka `quote-sticky` `JQKnxVS5y` (przejęła sticky top 84 i wysokość 76), w niej `maska: quote-text` `B5KRUyucm`. Dwie ramki, bo przy 76 px Clip uciąłby ogonki.
+- Nie zmniejszać wysokości masek: muszą być Fit, inaczej utną ogonki. Sprawdzone w Preview: Home desktop i telefon, Work i About desktop; reszta na canvasie.
+
 ### 2026-12-28 · Strona pracy z CMS: krótsza animacja nazwy przy ładowaniu - ✅ prośba Piotra („odrobinę krótsza”; NIEOPUBLIKOWANE)
 - „Work detail” `U0KYpEZeK`, 3 szerokości: polska nazwa `j9Iqb_Eux` 1,4 → 1,1 s, nagłówek H1 `JHTwsyo1K` 1,2 → 0,95 s (ok. 20 %, wartość dobrał Claude). Opóźnienie startu (0,4 i 0,48 s), kierunek i krzywa bez zmian. Robocza 4 bez zmian. Nie oglądane w Preview.
 
