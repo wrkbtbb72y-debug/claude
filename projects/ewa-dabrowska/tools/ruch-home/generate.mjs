@@ -169,9 +169,12 @@ const BRISTLES = [[45.2, -0.4, -4.9], [50.9, 0, -3.9], [57, 0.3, -5.4], [62.8, 1
   .map(([x, dx, dy]) => { const q = x > 77 ? bez(RUMP, onX(RUMP, x)) : back(x); return `M${pt(q)}l${dx} ${dy}` }).join("")
 const LEGS_NEW = "M27 64H33.4M39.6 65.5H46.4M71.6 65.5H78.4M86.5 65H93"
 const ROWS = { wzor: [[38.2, 27.7, 6.07, 6], [32, 37.2, 5.2, 10], [44.4, 46.6, 6.07, 7]], rzadsze: [[38.2, 27.7, 6.5, 6], [32, 37.2, 6.5, 8], [44.4, 46.6, 6.5, 7]] }
+// Ogonek (Piotr 28.12): po zwrocie glowy, gdy swinka patrzy na widza (2,1-3,7 s cyklu 6 s), trzy machniecia wokol nasady; w strone tulowia tylko 8 stopni, zeby nie wchodzil w kontur
+const TAIL = "M101 39.5c3.3-.6 5.2-3.4 4-5.8-.9-1.7-3-1.4-3.1.3", WAG = [[0, 0], [2.1, 0], [2.35, 38], [2.65, -8], [2.95, 36], [3.25, -6], [3.5, 18], [3.7, 0], [LONG, 0]]
+const tail = (b) => `<path stroke-width="${b}" d="${TAIL}"><animateTransform attributeName="transform" type="rotate" dur="${LONG}s" repeatCount="indefinite" calcMode="spline" keyTimes="${WAG.map(([t]) => +(t / LONG).toFixed(5)).join(";")}" keySplines="${WAG.slice(1).map(() => ".4 0 .6 1").join(";")}" values="${WAG.map(([, d]) => `${d} 101 39.5`).join(";")}"/></path>`
 const boarNew = (a, b, rows) => {
-  const upper = "M101 39.5c3.3-.6 5.2-3.4 4-5.8-.9-1.7-3-1.4-3.1.3" + BRISTLES + ROWS[rows].map(([x, y, w, n]) => `M${x} ${y}` + `q${f(w / 2)} 3.2 ${w} 0`.repeat(n)).join("")
-  return boar(a, b).replace(LEGS, LEGS_NEW).replace(UPPER_THIN, upper).replace(head(a, b), head(a, b, HEAD_NEW))
+  const upper = BRISTLES + ROWS[rows].map(([x, y, w, n]) => `M${x} ${y}` + `q${f(w / 2)} 3.2 ${w} 0`.repeat(n)).join("")
+  return boar(a, b).replace(LEGS, LEGS_NEW).replace(UPPER_THIN, upper).replace(head(a, b), tail(b) + head(a, b, HEAD_NEW))
 }
 // ---- slimak "Wirowanie" (Drawing & Stop-Motion): rysuje sie raz, potem kolysze rozkami i ogonem (Piotr 28.12) ----
 // We Framerze siedzi w komponencie "Practice Snail": wariant Hidden nie ma rysunku, Drawn ma; Scroll Variant przelacza je, gdy wiersz wjezdza na ekran.
