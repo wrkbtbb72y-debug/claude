@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Śpiewaczki na Home: linie w ciele równo rozstawione przy pełnym rozchyleniu - 🟡 prośba Piotra, do obejrzenia w Preview (we Framerze, NIEOPUBLIKOWANE)
+- Linie wewnętrzne obracają się mocniej (inaczej niż na 404): przy maksymalnym rozchyleniu ich końce stoją w równych odstępach między zewnętrznymi bokami (`TURN` w `tools/ruch-home/generate.mjs`). Boki dalej ok. 14°, reszta ruchu i pozycja spoczynkowa bez zmian. Kopia `CUKZVg3na` też zmieniona.
+
 ### 2026-12-28 · Śpiewaczki na Home: mniejsze rozchylenie, bez dodatkowych linii - 🟡 prośba Piotra, do obejrzenia w Preview (we Framerze, NIEOPUBLIKOWANE)
 - Zmienia wpis niżej: wychylenie boków 0,30 → 0,24 rad (ok. 17° → 14°), łuk w tej samej proporcji. Usunięte cienkie kopie boków, które na 404 wysuwają się z zewnętrznej linii i wypełniają lukę. Drżenie, tempo, usta i dzik bez zmian. Kopia na „grafiki” `CUKZVg3na` też zmieniona.
 
