@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Robocza 4, telefon: niższe zdjęcie pionowe - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- „na mobile chcę, żeby to zdjęcie nie było takie wysokie”. Ramka `eWAghR3bO` tylko na Phone: proporcja 0.57 → 0.71 (ok. 5:7). Przy szerokości 342 px wysokość ok. 600 → 482 px. Komputer i tablet bez zmian. Wysokość zaproponował Claude, Piotr jej nie podał.
+- Obraz `ZV7cdXhVS` na Phone: boki -10 → 0 (mniejsze przybliżenie), kadr w pionie 58 %. Głowa Stwora i stopy Ewy mają po ok. 22 px zapasu, paralaksa ±13 px bez zmian. Niższej ramki nie da się zrobić bez ucinania głowy lub stóp przy tej paralaksie.
+
 ### 2026-12-28 · Robocza 4: opis pracy bez zdania o organizatorach - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
 - Usunięty ostatni akapit „The project is organised by Centrum Myśli Jana Pawła II and Dzielnica Wisła.” w „opis pracy” `rbuJh9V3y` (tekst wpisany na stronie, nie w CMS). Pozostałe dwa akapity i zakładka Partners bez zmian.
 
