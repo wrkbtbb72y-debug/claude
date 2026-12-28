@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Home, Practice: poprawki ruchu po obejrzeniu w podglądzie (Piotr)
+- Dzik: nogi stoją nieruchomo (kopytka, boki, kreski na nogach), unosi się tylko tułów, 3 j. zamiast 5. Zwrot głowy bez zmian.
+- Głowa olmecka: oczy co 6 s (pierwszy raz 4,6 s po załadowaniu), otwarte szerzej, 2,7 s razem z ruchem. Poprzednio co 12 s,
+  pierwszy raz po 7 s, i Piotr tego nie zauważył. Pętla działa (sprawdzona w Chromium). Nie nakłada się na zwrot głowy dzika.
+- Śpiewaczki: usta ok. 40% wolniej (0,92 / 1,17 / 1,03 s w jedną stronę zamiast 0,55 / 0,7 / 0,62), ciała bez zmian.
+- Śpiewaczki: kreski wewnątrz ciał 15% cieńsze (0,823; telefon 0,998). Zewnętrzne linie i głowy bez zmian.
+- Nieopublikowane.
+
 ## 2026-12-28 - Home, Practice: dzik zwraca głowę do widza, głowa olmecka uchyla oczy (Piotr)
 - Dzik (`ylZjdNRp7`): cykl 12 s, przy co drugim uniesieniu głowa obraca się w 0,6 s w stronę widza (ryj okrągły z dziurkami,
   drugie oko, drugie ucho), zostaje ok. 2 s i wraca do profilu. Grubość linii i ruch góra-dół bez zmian.
