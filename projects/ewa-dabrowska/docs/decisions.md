@@ -5054,6 +5054,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   Overlay Offset Y w `cAdTYz5rJ` (`snoMHatzS`, `jDYZtxEAF`): 36, w `lR3o7bmaK` (`dxO9FE17P`, `fkxmHZDaW`): -36. Zasada z 25.12 działa dalej:
   gdy zdjęcie nad wierszem zaczynałoby się wyżej niż ok. 84 px od góry okna, pokazuje się pod wierszem, też 36 px od niego.
   Sprawdzone lokalnym testem na komponentach pobranych z Framera (1200, 1920, 810 px). **NIEOPUBLIKOWANE**, w Preview niesprawdzone.
+- 2026-12-28 (Piotr): **hover listy Work - odstęp zdjęć i grafik od wiersza 36 → 28 px**, żeby zdjęcie zasłaniało cały rok w sąsiednim wierszu
+  zamiast go przecinać. Overlay Offset Y: `cAdTYz5rJ` 28, `lR3o7bmaK` -28 (komputer i tablet). Zastępuje 36 px z tego samego dnia.
+  Obie krawędzie zdjęcia mijają cyfry o co najmniej 4 px (tablet 3 px), pod i nad wierszem; test lokalny: 810, 1100, 1200, 1440, 1920 px.
+  Uwaga: przy zmianie wysokości wiersza (Serif S, padding), zdjęcia albo odstępu policzyć to od nowa. W dopuszczalnym zakresie jest ok. 22-32 px.
+  Przy najszerszym tablecie (ok. 1190-1199 px) prawa krawędź zdjęcia wypada równo z końcem roku. **NIEOPUBLIKOWANE**, w Preview niesprawdzone.
 - Stan szkicu przed wdrożeniem: `/work` i strony `/test-hover-1` … `8` bez zmian. Sprawdzone na canvasie D/T/P; Preview niesprawdzony (przeglądarka Claude nie jest zalogowana do Framera).
 
 ## 2026-12-22 - Home, „Discover the art on site”: ostatnia pineska znika, gdy sekcja wyjeżdża
