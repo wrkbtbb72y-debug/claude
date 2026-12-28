@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Strona pracy Herd: wideo zamiast drugiego szerokiego zdjęcia (Piotr) - we Framerze, NIEOPUBLIKOWANE
+- Plik Piotra `dziki1.MP4` (1920 × 1080, 50 kl./s, 30 s, 269 MB) zmniejszony do 1600 × 900, 25 kl./s, bez dźwięku, **5,0 MB** (limit transferu). Oryginał na komputerze Piotra nieruszony.
+- **Natywnie, z CMS:** nowe pola Works „Photo 2 video”, „Photo 2 video first frame”, „Photo 2 video description”. Pole wideo wypełnione = wideo zamiast zdjęcia 2; puste = zdjęcie jak dotąd. Wypełnione tylko w Herd. Powrót do zdjęcia: wyczyścić pole wideo (Photo 2 w Herd zostało w CMS).
+- **Przyjęte przez Claude, do oceny Piotra:** gra samo, w pętli, bez dźwięku i przycisków; bez paralaksy (obcinałaby pysk dzika); tablet 16:9 zamiast 3:2, żeby było widać oba dziki. Telefon 5:4 jak zdjęcia, kadr przesunięty w lewo na dużego dzika, mały wychodzi poza kadr.
+- Pętla ma widoczny przeskok (kamera na końcu stoi inaczej niż na początku).
+- Obejrzane w Preview: gra na 1200, 810 (tylko górny pas wideo) i 390 px. Inna praca (zdjęcie 2) na canvasie w 3 szerokościach bez zmian. Prawdziwy telefon i Safari nie.
+
 ## 2026-12-28 - Work (Grid): The All-Nourisher najpierw gra film poklatkowy, potem zostaje zdjęcie (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
 - Film ze stopki (ten sam plik, 13 s, 1,26 MB) gra raz, bez dźwięku, gdy połowa kafelka jest na ekranie. Po prawdziwym końcu filmu (zdarzenie onEnd komponentu Video, nie ustawiony czas) zdjęcie wyłania się w 0,6 s. Powtórka dopiero po ponownym wejściu na stronę. Bez kodu.
 - **Komponent work-image-reveal `mgqTauKA6`:** warstwa `FXeLch8X3` (film `U4Fd5Xrt6`, Fit cover, pointer events none) w `zI81K29yG`; warianty Static `lGKF24aRz` → „Video 1: start” `KJi40TZx_` → „Video 2: gra” `zAEnZBKqX` (onPlay) → „Video 3: koniec, zdjęcie” `IVWTj1MoR` (onEnd). Zmienne Video `XlqdPVmz4` i pierwszy kadr `GIQ5HdH0L`.
