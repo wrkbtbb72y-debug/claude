@@ -87,8 +87,8 @@ Wprowadzone 12.12: 10 presetów (Heading 2, 3, 4, Caption big, Caption small, Fo
 ### Rysowana strzałka - jeden wzór (zasada Piotra, 2026-12-28)
 Wszędzie, gdzie pojawia się rysowana strzałka przy linku, ma być ta sama: 33 × 12 px, kreska 0,728, kolor taki jak tekst.
 Obrót jest wpisany w kształt, nie używać `rotation`. Zmiana wzoru = zmiana we wszystkich miejscach naraz (i w Figmie `1136:5`).
-- Miejsca: „Explore Works” `pQONyGL_3` (kolor 196), „Read more” na Home `zVbjLx00C` (biały), „View selected works” `G2iXyB9XD` w Intro Subtext (biały, blend difference), przykłady na stronie Design „Buttony”: `iVEykJxOl`, `FLONffZ12`.
-- Położenie: start ramki 14 px przed końcem tekstu (telefon 9 px), góra ramki 14 px pod górą tekstu.
+- Miejsca: „Explore Works” `lcxjbJWuf` w komponencie „Link ze strzałką (hover)” `wci2F3QUS` (biały, krycie 0,74), „Read more” na Home `zVbjLx00C` (biały), „View selected works” `G2iXyB9XD` w Intro Subtext (biały, blend difference), przykłady na stronie Design „Buttony”: `iVEykJxOl`, `FLONffZ12`.
+- Położenie: start ramki 14 px przed końcem tekstu („Read more” na telefonie 9 px), góra ramki 14 px pod górą tekstu.
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="33" height="12" viewBox="0 0 33 12" fill="none"><g stroke="rgb(196,196,196)" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.728"><path d="M 29.286 2.464 C 20.643 7.985 11.407 9.791 5.285 10.344 L 1.301 10.703"/><path d="M 22.833 0.587 C 26.21 2.007 29.569 2.261 31.708 0.868"/><path d="M 31.708 0.868 C 29.569 2.261 28.443 5.436 28.377 9.099"/></g></svg>
 ```
