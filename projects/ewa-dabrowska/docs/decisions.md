@@ -5063,6 +5063,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   Obie krawędzie zdjęcia mijają cyfry o co najmniej 4 px (tablet 3 px), pod i nad wierszem; test lokalny: 810, 1100, 1200, 1440, 1920 px.
   Uwaga: przy zmianie wysokości wiersza (Serif S, padding), zdjęcia albo odstępu policzyć to od nowa. W dopuszczalnym zakresie jest ok. 22-32 px.
   Przy najszerszym tablecie (ok. 1190-1199 px) prawa krawędź zdjęcia wypada równo z końcem roku. **NIEOPUBLIKOWANE**, w Preview niesprawdzone.
+- 2026-12-28 (Piotr, rozmowa głosowa: „trochę w prawo”): **hover listy Work - wszystkie grafiki liniowe 32 px w prawo, tylko komputer.**
+  Left warstwy „line graphic”: `cAdTYz5rJ` `Cneiz70M8` 20152 → **20184**, `lR3o7bmaK` `y0deUq831` 26869,3 → **26912** (32 / 0,75).
+  Uwaga: warianty Active (`mz310D2zu…`, `nEc9giQDr…`) mają własną wartość, zmieniać oba. Wartość dobrał Claude: przy 40 px rysunki dotykałyby
+  kolumny z miejscem w oknie 1200 px. Wyjątek: Herd (najszerszy) w oknach węższych niż ok. 1280 px lekko dotyka tej kolumny nogami ostatniego prosiaka.
+  Zdjęcia i odstęp 28 px bez zmian. Test lokalny na komponentach (1200-1920 px). **NIEOPUBLIKOWANE**, w Preview niesprawdzone.
 - Stan szkicu przed wdrożeniem: `/work` i strony `/test-hover-1` … `8` bez zmian. Sprawdzone na canvasie D/T/P; Preview niesprawdzony (przeglądarka Claude nie jest zalogowana do Framera).
 
 ## 2026-12-22 - Home, „Discover the art on site”: ostatnia pineska znika, gdy sekcja wyjeżdża
