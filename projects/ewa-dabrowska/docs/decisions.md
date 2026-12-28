@@ -5,6 +5,23 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Skala stylów Serif na trzech szerokościach - 🟡 propozycja, czeka na Piotra (nic nie zmienione)
+- **Pytanie Piotra:** czy rozmiary są dobre na każdym breakpoincie i proporcjonalne do siebie.
+- Obejrzane na zrzutach canvasu Home, Work, About, `/work/:slug` (Tablet: bez Work). Proponowane rozmiary policzone, nie wypróbowane.
+
+| Styl | Teraz D / T / P | Propozycja |
+|---|---|---|
+| Serif XL (hero) `M58DMX1xc` | 132 / 100 / 56 | bez zmian |
+| Serif XL `SMF_u1Uak` | 48 / 40 / 36 | bez zmian |
+| Serif L `XPPeAIioJ` | 36 / 32 / 30, tablet 140% | rozmiar bez zmian, tablet 120% (audyt C5) |
+| Serif Statement `rUQ4NsN7M` | 32 / 28 / 22 | 32 / 28 / **24** |
+| Serif M `z2K7O_qxH` | 28 / 24 / 20 | 28 / **26** / **24** |
+| Serif S `Q3bQosXBo` | 24 / 24 / 22 | 24 / **22** / **20** (dochodzi trzeci breakpoint) |
+| Serif XS `dF0AvVlI9` | 22 / 20 / 18 | bez zmian |
+
+- **Błąd w obecnej skali:** Serif M równy Serif S na tablecie i mniejszy od niego na telefonie. Po zmianie kroki S → M → L → XL: tablet 1,18 / 1,23 / 1,25, telefon 1,2 / 1,25 / 1,2 (kurs M1 7.08 proponuje skalę 1,25); komputer 1,17 / 1,29 / 1,33.
+- **Przy wdrożeniu:** `text row` w Practice ok. 262 px na tablecie i 246 px na telefonie; stałe wysokości podpisów na Home (Serif S, decyzja z 21.12) i `scrollMarginTop` nazwy pracy na tablecie (Serif L) przeliczyć.
+
 ### 2026-12-28 · Style Serif: tymczasowe kolory do podglądu - ⚠ DO PRZYWRÓCENIA na prośbę Piotra (NIEOPUBLIKOWANE)
 - **Prośba Piotra:** każdy styl Serif na próbę w innym kolorze, żeby było widać, który tekst z którego korzysta; potem powrót do poprzednich kolorów.
 - Zmieniony tylko `textColor` stylów (jeden kolor na wszystkie breakpointy), warstwy bez zmian. **Oryginały do przywrócenia, dosłownie:**
