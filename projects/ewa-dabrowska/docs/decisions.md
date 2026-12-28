@@ -5,10 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2026-12-28 - Assets: nieużywane style tekstu (prośba Piotra) - ✅ nic do usunięcia
+## 2026-12-28 - Assets: nieużywane style tekstu (prośba Piotra) - ✅ wszystkie 10 używane, usunięte tylko resztki
 - Sprawdzone użycie wszystkich 10 stylów tekstu w całym ED Official (strony, szablon, komponenty z wariantami, 3 szerokości, CMS, kod): każdy jest w widocznym tekście na stronach docelowych, a nie tylko na roboczej 4, w archiwum czy na „Buttony”. Żaden styl nie został usunięty.
 - Najrzadsze: Serif XS (tylko opis na stronie pracy, `/work/:slug` i robocza 4), Serif XXL (tylko hasło na Home), Sans Medium (tylko Work).
 - Usunięty pusty wpis po Serif Statement (`entity-ref-rUQ4NsN7M`) w folderze Assets „fonty robocze”. Puste wpisy po trzech usuniętych szablonach (`gPOasLPSY`, `N8_0UP9CT`, `mpHE4oUxu`) zostały.
+- Usunięte też 35 wpisów bez nazwy w Assets: resztki tabletowych i telefonowych rozmiarów po stylach usuniętych dawniej (style główne już nie istniały, nic ich nie używało). Same dane tych rozmiarów zostają ukryte w projekcie, Framer nie pozwala ich usunąć przez API („A text style breakpoint cannot be removed on its own”); nie próbować ponownie. Po zmianie: 1258 przypisań stylu w tekstach, wszystkie poprawne; 10 stylów bez zmian; Home i strona pracy obejrzane na 3 szerokościach. Nieopublikowane.
+  - Zapis (ID stylu głównego: rozmiary px): `IEICTtYkw` 92 / 56, 110% · `tLQzcbNsH` 16, 140% · `kcoxwaSwM` 16 / 16, 100%, 0.02em · `aeeNpzBDf` 40 / 32 · `XuT79LtD0` 12 / 11 · `B1A7GIm58` 28 / 24 · `LGS6bhelZ` 15 / 14 · `fl31KKH4U` 14 / 14 · `YBxvviJTj` 12 / 11 · `OKDL7wDij` 46 / 32 · `dLjCxsBfF` 15 / 15 · `U4oNHXQUs` 15 / 14 · `geEDsquVL` 15 / 14, 140% · `gkI_aML8x` 15 / 14, 140% · `ZqAUi0g_P` 20 / 18, 130% · `QpbxdT3t6` 14 / 14, 140% · `N0e6F5vrK` 36 / 32 · `Gb6x2WXFS` 28 / 28.
+- Folder „fonty robocze” w Assets jest teraz pusty, został.
 - Style linków, nic nie zmienione: „Sans Link Underline” `HRmu0PwHt` jest tylko na „Buttony”, „Back Link” `d0WMtOXWj` tylko na „Buttony” i w archiwum `/work-archive`.
 
 ## 2026-12-28 - Home, Practice: poprawki ruchu po obejrzeniu w podglądzie (Piotr)
