@@ -5348,4 +5348,5 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Prośba Piotra: wypróbować strzałkę, którą sam poprawił w Figmie (`1136:5` w ramce `1136:2`): krótszy ogonek, 27 × 9 px, lekko obrócona, trochę niżej.
 - Nowa ramka **hero-explore-arrow-v2** `W74JUWfVp` (SVG `pQONyGL_3`, 29 × 11, kolor 196/196/196, ten sam efekt pojawiania) w `SFF_NibSK`: left 92, top 15; Phone left 89, top 14 (ogonek zaczyna się tam, gdzie w starej strzałce).
 - Stara strzałka `FkWyMEgp5` **ukryta na wszystkich breakpointach, nie usunięta**. Powrót: pokazać `FkWyMEgp5`, ukryć `W74JUWfVp`. Po akceptacji: usunąć starą.
+- **Poprawka tego samego dnia:** Piotr sam przesunął strzałkę na Desktopie (left 97, top 14; Tablet dziedziczy). Na jego prośbę ogonek dłuższy o 2 px w lewo, grot bez ruchu: ramka i SVG 31 × 11, left Desktop / Tablet **95**, Phone **87**, top 14. Strzałka w Figmie ma nadal krótszy ogonek.
 - Hover i link bez zmian. Sprawdzone na zrzutach D / T / P; Preview nie (przeglądarka Claude niezalogowana do Framera). Nieopublikowane.
