@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Home, Sound: kreski korpusu śpiewaków ok. 10% dłuższe w dół (Piotr)
+- Końce wszystkich kresek 3,5 j. niżej (ok. 4 px na komputerze i tablecie, 3 px na telefonie). Głowy, usta, szerokość ciał i grubość linii bez zmian.
+- Obrót 0,24 -> 0,217 (`ROT`), żeby przy dłuższych kreskach końce rozchylały się tak samo szeroko jak przedtem.
+- Telefon: cały rysunek 3 px wyżej (dolny padding `sDQSi1P2m` 6 -> 9), bo przy pełnym rozchyleniu kreski prawie dotykały linii wiersza.
+- Tablet ma własny SVG śpiewaków (`pQ60RKsXodGTycSu2L`), nie dziedziczy z Desktopu: zmieniać osobno. Kopia na „grafiki” (`tEBWecwoh`) zaktualizowana. Nieopublikowane.
+
 ## 2026-12-28 - Home, Practice: poprawiona świnka - ✅ Piotr wybrał B (3 rzędy równych, szerszych falek)
 - **Wdrożone** na 3 szerokościach (`ylZjdNRp7`, telefon ma własny SVG `lMfzssFrBylZjdNRp7`) i w kopii na „grafiki” (`GpyEXcoqz`). Ruch, grubość linii i krycie 50% bez zmian. Nieopublikowane.
 - **Wzór:** mała świnka w intro na Work (`kp_KWRP8Q`, grupa „Dzik mały” `aw61uUq3Y`, 91 px): ucho kończy się na konturze, 7 kresek szczeciny,
