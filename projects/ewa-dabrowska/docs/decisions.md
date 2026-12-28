@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Białe logo i linki w pasku na roboczej 4 - ✅ naprawione (we Framerze, NIEOPUBLIKOWANE)
+- **Zgłoszenie Piotra:** na roboczej 4 pasek „ustawił się biały” (logo, linki, napisy). Na canvasie to samo było na Work i About, więc usterka była wspólna.
+- **Co się działo:** strony miały dobre ustawienie „Navi variant” (Navi black), ale pokazywała się wartość domyślna szablonu Navi-Footer `eXZyJj6ik`, czyli Navi white. Zaczęło się po dodaniu nowej zmiennej w szablonie; że to ona była przyczyną, to przypuszczenie.
+- **Poprawka natywna:** domyślny „Navi variant” `KHTnUqNBl` w szablonie to teraz **Navi black** `X9aezXAzQ` (wcześniej Navi white). Home ma jawnie Navi white `UM2pca82o`. Wartości stron ustawione na nowo, żeby się odświeżyły.
+- Zmienna szablonu „Navi linia na stopce (krycie)” `EEf_DqcWd` usunięta przy szukaniu przyczyny. Kreska nad stopką ma w `top-bar` na stałe 0,2, tyle co dotąd na każdej stronie. Zmienna komponentu `lekDJrRV0` zostaje.
+- ⚠ Po każdej zmianie zmiennych w tym szablonie sprawdzić pasek na wszystkich stronach. Zmiana wartości domyślnej potrafi przestawić stronę, która miała tę samą wartość (Home zmienił się wtedy na czarny i trzeba go było ustawić ponownie).
+- ⚠ Preview otwierać przyciskiem play z canvasu. Po wejściu linkiem z `view=preview` strony biorą wartości domyślne szablonu, więc teraz Home ma tam ciemny, niewidoczny pasek.
+- Sprawdzone w Preview: robocza 4 na 1200 / 820 / 390 (też powrót w górę i stopka na 820), Home na 1200 / 820 / 390, Work, About i strona pracy z CMS na 1200. Work i About na tablecie i telefonie tylko na canvasie.
+- Pytanie o białe napisy nad ciemnym zdjęciem na roboczej 4 dalej czeka na decyzję Piotra.
+
 ### 2026-12-28 · Robocza 4: audyt warstw, Assets, typografii i odstępów - 🟡 propozycje, czekają na wybór Piotra
 - Pełna lista: `audyt-robocza-4.md`. We Framerze nic nie zmienione (tylko odczyt).
 
@@ -3857,7 +3867,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** sekcja `Footer` (`Ov5Codofq`, z paskiem `footer-bar` `DzU_jFctR`) przeniesiona z Home do szablonu układu **Navi-Footer** (`eXZyJj6ik`), pod miejsce na treść strony. Efekt odsłaniania (stopka przyklejona do dołu, treść strony przesuwa się nad nią) działa na wszystkich stronach z tym szablonem.
 - **Wyzwalacz paska stopki - uniwersalny:** dwa niewidoczne znaczniki w szablonie: `footer-hide-marker` (`B46I6veIi`, na samej górze strony, absolutny) → wariant Hidden; `footer-reveal-marker` (`xfdIBTeRH`, 1 px tuż nad stopką) → wariant Visible. Na Phone warianty Phone Hidden/Visible. Stary znacznik w About (`joioBQhKQ`) usunięty. Opóźnione chowanie (0,8 s) bez zmian.
 - **Szablon dostał breakpointy** Tablet (`HP104kvZB`) i Phone (`t7lbln2xD`). Nadpisania stopki z Home (paddingi, układ, rozmiary wideo itd.) przeniesione ręcznie. Padding paska górnego: Tablet 18 20, Phone 12.
-- **Kolor paska górnego per strona:** zmienna szablonu **Navi variant** (`KHTnUqNBl`, domyślnie Navi white) podpięta pod `top-bar` w szablonie (`k71iw8WZV`). Na `/projects` ustawione Navi black; zdublowany pasek tej strony (`wKkClCKKJ`) usunięty.
+- **Kolor paska górnego per strona:** zmienna szablonu **Navi variant** (`KHTnUqNBl`, domyślnie Navi black od 2026-12-28, wcześniej Navi white) podpięta pod `top-bar` w szablonie (`k71iw8WZV`). Na `/projects` ustawione Navi black; zdublowany pasek tej strony (`wKkClCKKJ`) usunięty.
 - **Wymóg dla każdej strony z tym szablonem:** główny kontener treści musi mieć pełne tło, `position: relative` i `zIndex` 8 (wyżej niż stopka - 4), inaczej stopka prześwituje. Ustawione: Home `Main` (`s4sW0h3St`) tło Ink, `/projects` `main` (`xOk9Itpre`) tło Paper + zIndex 8. Szablon ma tło Ink, więc strona bez własnego tła treści będzie czarna.
 - **Do sprawdzenia w podglądzie:** na screenshotach stron z canvasu w miejscu stopki widać czarny obszar (canvas nie renderuje przyklejonej stopki z szablonu); sam szablon pokazuje stopkę poprawnie.
 - **Powód:** prośba Piotra - stopka uniwersalna dla wszystkich stron.
@@ -5239,6 +5249,6 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - **Piotr:** „Żeby na roboczo 4 kreska w pasku nawigacyjnym pojawiała się tylko na samej górze ekranu” + „i na stopce”.
 - **Natywnie:** na stronie /sun-creature-robocza-4 (`l1K1vu7_z`) zmienna szablonu „Navi linia (krycie)” = 0, więc kreska w pasku nie pokazuje się, gdy pasek wraca przy scrollu w górę. Zamiast niej w `main` (`x6eNt3Oet`) ta sama kreska jako warstwa strony: „Navi-line (góra strony, zamiast kreski w pasku)” `fDiMAKcJV` (absolute, top 57 px, left/right 40 / 24 / 16 px jak padding paska, 3 px, Night, krycie 0,2, ta sama maska SVG, z-index 9). Odjeżdża razem z treścią.
-- **Stopka:** kreska nad stopką zostaje (wariant Navi footer). Przy okazji jej krycie jest teraz zmienną: w navi-top „Line opacity (stopka)” `lekDJrRV0` (domyślnie 0,2), wystawioną w szablonie Navi-Footer jako „Navi linia na stopce (krycie)” `EEf_DqcWd` (domyślnie 0,2). Wszystkie strony mają 0,2 jak dotąd; da się ją wyłączyć na pojedynczej stronie.
+- **Stopka:** kreska nad stopką zostaje (wariant Navi footer). Przy okazji jej krycie jest teraz zmienną: w navi-top „Line opacity (stopka)” `lekDJrRV0` (domyślnie 0,2), wystawioną w szablonie Navi-Footer jako „Navi linia na stopce (krycie)” `EEf_DqcWd` (domyślnie 0,2). Wszystkie strony mają 0,2 jak dotąd. (Zmienna szablonu usunięta tego samego dnia, patrz „Białe logo i linki w pasku”.)
 - Home, Work i About bez zmian. Sprawdzone na canvasie (1200 / 810 / 390): kreska na górze strony na swoim miejscu. Bez publikacji.
 - **Poprawka (Piotr 28.12: „niech się pojawia po dojechaniu do góry ekranu. Po załadowaniu strony natomiast niech się pojawia razem z nawigacją”):** kreska nie jedzie już z treścią. Teraz jest to warstwa **fixed** na breakpoincie: „Navi-line na górze strony (pokazuje się tylko na samej górze)” `zTQKmaoIC` (top 57 px, left/right 40 / 24 / 16 px), z Appear „Scroll target” do kotwicy `LkB2eNS7J` („kotwica: góra strony”, absolute w main, top 0, 10 px, id `gora-strony`), replay, fade 0,3 s. W środku kreska `fDiMAKcJV` z Appear on mount jak pasek (y −60, opacity 0, 1 s, opóźnienie 1,6 s). Natywnie. Ruch do sprawdzenia w Preview.
