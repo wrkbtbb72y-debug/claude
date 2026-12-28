@@ -98,12 +98,12 @@ for (let n = 1; n <= 6; n++) { times.push(0.5 + n / 10); hs.push(ease(n / 6)) }
 for (let n = 1; n <= 6; n++) { times.push(3 + n / 10); hs.push(1 - ease(n / 6)) }
 const kt = ` keyTimes="${times.map((t) => +(t / CYC).toFixed(4)).join(";")}"`
 const move = `<animateTransform attributeName="transform" type="translate" dur="${CYC}s" repeatCount="indefinite" calcMode="discrete"${kt} values="${hs.map((h) => "0 " + f(-LIFT * h)).join(";")}"/>`
-// zwrot glowy co 12 s (co drugie uniesienie): 1,4-2,0 s w strone widza, 3,9-4,5 s z powrotem do profilu
-const LONG = 12, t2 = [0], u2 = [0]
+// zwrot glowy co 6 s, przy kazdym uniesieniu (Piotr 28.12: przerwa 8,9 s byla za dluga, teraz 2,9 s): 1,4-2,0 s w strone widza, 3,9-4,5 s z powrotem do profilu
+const LONG = 6, t2 = [0], u2 = [0]
 for (let n = 1; n <= 6; n++) { t2.push(1.4 + n / 10); u2.push(ease(n / 6)) }
 for (let n = 1; n <= 6; n++) { t2.push(3.9 + n / 10); u2.push(1 - ease(n / 6)) }
 const at = (ts, vs, t) => { let v = vs[0]; ts.forEach((x, i) => { if (x <= t + 1e-6) v = vs[i] }); return v }
-const all = [...new Set([...times, ...times.map((t) => t + CYC), ...t2].map((t) => +t.toFixed(2)))].sort((a, b) => a - b)
+const all = [...new Set([...times, ...t2].map((t) => +t.toFixed(2)))].sort((a, b) => a - b)
 const keys = (ts) => ` keyTimes="${ts.map((t) => +(t / LONG).toFixed(5)).join(";")}"`
 const head = (a, b, set = HEAD) => set.map(([thin, p, q, late]) => `<path stroke-width="${thin ? b : a}" d="${p}"${late ? ' opacity="0"' : ""}>${anim(u2.map((u) => mix(p, q, u)), LONG, keys(t2))}${late ? `<animate attributeName="opacity" dur="${LONG}s" repeatCount="indefinite" calcMode="discrete"${keys(t2)} values="${u2.map((u) => (u < 0.1 ? 0 : 1)).join(";")}"/>` : ""}</path>`).join("")
 // ramka wyzsza o 6 px u gory (przy 106 x 68), dol bez zmian; skala bez zmian (0.9907)
@@ -112,7 +112,7 @@ const boar = (a, b) => svg(`2.5 ${f(6.5 - EXTRA)} 107 ${f(68.5 + EXTRA)}`, 106, 
 
 // ---- glowa olmecka (Piotr 28.12): lekkie uchylenie oczu i powrot do rysunku wyjsciowego ----
 // Co 6 s, pierwszy raz 4,6 s po starcie: 0,7 s otwieranie, 1,3 s otwarte, 0,7 s zamykanie. Dzik zwraca glowe w 1,4-4,5 s
-// swojego cyklu 12 s, wiec oba ruchy sie nie nakladaja. (Pierwsza wersja, co 12 s, byla dla Piotra niezauwazalna.)
+// swojego cyklu 6 s, wiec oba ruchy sie nie nakladaja. (Pierwsza wersja, co 12 s, byla dla Piotra niezauwazalna.)
 const OLMEC_THICK = "M 5.86 61.22 C 4.51 52.66 4.96 38.23 6.76 29.21 C 8.57 15.69 14.43 1.26 32.91 1.08 C 51.39 1.26 55.9 13.89 58.16 28.31 C 60.59 38.23 60.86 52.66 59.51 61.22 C 55.9 62.75 9.92 62.93 5.86 61.22 ZM 7.75 22.45 C 6.76 19.3 4.06 18.84 3.97 22.45 C 4.33 29.21 1.8 37.33 1.08 44.54 C 1.62 46.34 4.06 46.16 5.41 45.26M 57.52 22.45 C 58.16 18.84 60.86 18.84 60.86 22.45 C 60.23 29.21 63.57 37.33 64.92 45.44 C 64.02 46.8 61.76 46.16 60.41 44.54"
 const OLMEC_THIN = "M 13.07 25.79 C 16.23 28.49 21.64 28.67 25.7 26.69M 37.87 27.23 C 41.48 29.03 47.79 28.85 50.94 26.69M 13.52 19.3 C 17.13 16.59 23.44 16.59 27.05 19.75M 37.42 19.75 C 41.48 16.14 47.79 16.59 51.39 19.3M 27.05 28.31 C 26.6 31.92 22.09 34.17 22.09 37.33 C 22.54 40.03 26.15 39.85 27.95 38.68 C 30.66 40.48 33.36 40.48 35.61 38.68 C 37.87 39.85 40.75 39.31 40.75 36.43 C 40.57 34.17 37.42 32.37 36.97 28.76M 21.64 49.23 C 25.25 42.74 28.85 42.74 31.74 43.82 C 34.71 42.74 39.22 43.19 41.93 49.23 C 36.07 47.7 27.05 47.7 21.64 49.23 C 25.25 53.56 37.87 53.11 41.93 49.23M 28.4 57.16 C 30.66 56.08 33.81 56.08 35.61 57.16"
 // [zamkniete = na linii powieki, uchylone]: gorna powieka i teczowka wystajaca spod niej
