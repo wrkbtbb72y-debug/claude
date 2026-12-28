@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Śpiewaczki na Home: sam ruch ust, bez kręgów - 🟡 do obejrzenia przez Piotra (we Framerze, NIEOPUBLIKOWANE)
+- **Prośba Piotra:** pokazać na stronie śpiewaczki z samym ruchem ust.
+- Wiersz Sound: ramka `sjsE845Xr` „rysunek · Singers from Cered (usta w ruchu)” w miejscu i rozmiarze dawnego rysunku. W środku `dGTycSu2L` (postacie bez ust) i trzy małe ramki z ustami: `JtAjf1_vO` lewa, `cwv_j9ZBj` środkowa, `f_NbwbtQ8` prawa.
+- Ruch natywny, bez kodu: efekt Loop, Mirror, Rotate X 70 (usta spłaszczają się i otwierają), czasy 0,55 / 0,7 / 0,62 s, opóźnienia 0 / 0,25 / 0,1 s, stop poza ekranem. Tempo zmienia się w Loop → Transition.
+- Cofnięcie do nieruchomych: usunąć Loop z trzech ramek ust.
+- Sprawdzone na zrzutach canvasu w 3 szerokościach (wygląd jak przed zmianą). **Ruch niesprawdzony w Preview** (przeglądarka niezalogowana do Framera).
+
 ### 2026-12-28 · Jedna strzałka na całej stronie, dodana też przy „Read more” na Home - ✅ zasada Piotra (we Framerze, NIEOPUBLIKOWANE)
 - **Zasada Piotra:** wszędzie, gdzie pojawia się rysowana strzałka tego typu, ma być jednakowa. Wzór i kod SVG: `design-system.md` → „Rysowana strzałka”.
 - **„Read more” (Home, About):** nowa warstwa SVG `zVbjLx00C` „read-more-arrow” w `rjtIbkVxZ`, 33 × 12, biała jak tekst, left 65 / 65 / 60, top 16. Rysowane podkreślenie `uQzebqCsa` **ukryte, nie usunięte** (nachodziłoby na ogonek; decyzja Claude). Powrót: pokazać `uQzebqCsa`, ukryć `zVbjLx00C`. Link do `/about` nadal niepodpięty.
