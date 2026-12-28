@@ -13,6 +13,9 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 - [ ] Brak drugiego poziomego: Duch sowy, Kroppemaan.
 - [ ] Zdjęcia Kai Tarłowskiej (Wszechkarmicielka, Homo empathicus): potwierdzić u Ewy zgodę i podpis.
 
+## Home, wiersze Practice (2026-12-28)
+- [ ] Piotr wybiera rysunki i animacje (warianty A-L) oraz wysokość wierszy; potem wdrożyć i sprawdzić w Preview. Szczegóły: `decisions.md` 2026-12-28.
+
 ## PRZEGLĄD TEMATÓW - ED Official (2026-12-19, lista Piotra)
 
 > **Skrót według stron i terminów: `mapa-do-zrobienia.md`, [mapa graficzna](https://claude.ai/artifact/GpWN34QkuKtWvtEXSjPLKx) (2026-12-23).** Nowe punkty dopisuj w obu miejscach.
@@ -29,6 +32,7 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 - [ ] Najmniejsze telefony (320 px): „Contact” w menu ucięte; na Work brzoza tuż pod nagłówkiem, krzew lekko za kreską.
 
 **2. Nawigacja (menu)**
+- [ ] **Dopracować logo Ewy Dąbrowskiej w pasku nawigacji** (Piotr, 2026-12-28, rozmowa głosowa). Pracuje nad tym Piotr. Powiązane: nieużywany wariant paska „Navi black - logo odręczne” `WyPiokuKx`, zostawiony do jego decyzji; nie usuwać przed zamknięciem tematu.
 - Ekran menu po kliknięciu w hamburgera - 3 pozycje: Projects (lub Work) · About · Contact (→ stopka bieżącej strony).
 - Przy menu: blokada przewijania strony, gdy menu jest otwarte.
 - Uwagi mentorki KLIKA: nawigacja dostępna przez cały scroll; pasek „Explore projects” nie może wyglądać jak nieklikalny przycisk.
@@ -67,7 +71,7 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 - **Oznaczenia sekcji na Home - ważne, nie na teraz** (Piotr, 2026-12-22): czy użytkownik widzi, na jaką sekcję wjeżdża. Stan (sprawdzony tylko do odczytu 22.12): „Explore bar” i „About bar” („My Journey”) ukryte na wszystkich breakpointach, sekcja About bez widocznej etykiety (tylko małe „Practice” nad listą). Do decyzji: przywrócić oznaczenia (u góry albo z boku) czy usunąć ukryte paski. Do tej decyzji pasków nie usuwać.
 
 **3aab. Strona pojedynczej pracy `/work/:slug` - do dopracowania (Piotr, 2026-12-22, rozmowa głosowa)**
-- [ ] **Dopracować listę podpunktów na robocza 4** (Piotr, 2026-12-27, rozmowa głosowa). Przyjęte: chodzi o rozwijane Client / Specifications / Press / Location. Pracuje nad tym Piotr. **Stan 2026-12-28:** Location z mapą zrobione we Framerze (decisions.md), nieopublikowane.
+- [x] ✅ 28.12: wszystkie cztery zakładki w układach wybranych przez Piotra (decisions.md). **Dopracować listę podpunktów na robocza 4** (Piotr, 2026-12-27, rozmowa głosowa). Przyjęte: chodzi o rozwijane Client / Specifications / Press / Location. Pracuje nad tym Piotr. **Stan 2026-12-28:** Location z mapą zrobione we Framerze (decisions.md), nieopublikowane.
 - [x] ✅ 28.12 (decisions.md) **Robocza 4 będzie szablonem stron wszystkich prac** (Piotr, 2026-12-27). Gdy Piotr ją dopracuje do końca: przepiąć ją jako wzór podstron CMS `/work/:slug`. Nie wcześniej.
 - Osobny temat, strona ogólnie jeszcze niedopracowana. Galeria: komponenty z wariantami, gdzie każdy wariant to jeden układ wiersza (ustalenie z 21.12).
 - Pomysł do przemyślenia: czasem wyśrodkowany tekst, sam w wierszu, między zdjęciami albo na początku. Wypowiedź urwana, Piotr może dopowiedzieć. Punkt odniesienia: w ED robocze pod pierwszym zdjęciem był duży tekst z pola Short text (`Sdb9H9ANT`, decisions.md 2026-12-09).
@@ -175,7 +179,7 @@ Sekcja `sB2PiVwIF` miała 27 warstw, da się zejść do ok. 22 bez zmiany dział
   - Sprawdzone przy 1920, 1280, 820 i 393: mapa stoi, stopka ją nakrywa, link Contact, linki w stopce (komputer).
 - [x] **PRZYJĘTA 28.12 i przeniesiona na wszystkie strony, obie próby usunięte (decisions.md, 2026-12-28).** Próba 2: Locations odjeżdża do góry, stopka jedzie za nią, treść stopki z paralaksą. Samo nakrycie Piotr odrzucił. Strona `OACWuIbBf` `/work-proba-stopka-paralaksa` (Draft), szablon `mpHE4oUxu`, warstwa z efektem `aeEc2ioXh`. Szczegóły: decisions.md, 2026-12-28.
   - **Przyjęta:** na /work podpiąć szablon próby 2 (spacer 100vh bez zmian), potem usunąć obie strony próbne i szablon próby 1. **Odrzucona:** usunąć też szablon próby 2.
-- [ ] Robocza 4: pasek nawigacji bez tła jest nieczytelny nad ciemnymi zdjęciami przy scrollu w górę - decyzja Piotra.
+- [ ] ⏸ Robocza 4: pasek nawigacji bez tła jest nieczytelny nad ciemnymi zdjęciami przy scrollu w górę. Odłożone: białych napisów na razie nie robimy (Piotr 2026-12-28), nie pytać ponownie.
 - [x] ✅ 28.12 `/work/:slug`: „Back to Top” ma pusty link; ustawić przy przepinaniu roboczej 4 na wzór prac.
 - Ocena przed próbą: da się natywnie. Symulacja w przeglądarce na /work (1280, 820, 393, 375 × 600) działa: mapa stoi, stopka wjeżdża od dołu, długość strony, nawigacja nad stopką i link Contact bez zmian.
   - Szablon: „Footer” `Ov5Codofq` ze sticky bottom na **absolute, dół 0, z-index 9** (main ma 8). Tylko w kopii szablonu Navi-Footer, bo oryginał mają Home, About i strony prac.
@@ -584,7 +588,8 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] Po publikacji: czy Contact w menu i „Back to Top” przewijają stronę (w Preview nie działają na żadnej sprawdzonej stronie).
 - [x] Rysunki wszystkich prac i zdjęcia, które były w projekcie (28.12). Wybór czeka na ocenę Piotra.
 - [ ] Większe zdjęcia od Ewy (poziome min. ok. 2400 px): Planetnik, Little Flames, Animal, Leaves, Reconstruction of a Tree, Whirling, Singers from Cered, Trace, Billboard, New Species; drugie poziome: Owl Spirit, Kroppemaan; poziome: To Myself, Mr and Mrs Sponge.
-- [ ] Od Ewy: opisy (Description) wszystkich prac poza Słonecznym Stworem; Short text: rzezby-kameralne, wszechkarmicielka, klos, panstwo-gabczakowie; rok Kłosa; status i partnerzy prac.
+- [ ] Piotr: przejrzeć 20 opisów po angielsku (https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD), potem zgoda Ewy na treść. Ewa: czy Wszechkarmicielka to praca z wystawy „Żywiciało”.
+- [ ] Od Ewy: opisy (Description): klos, rzezby-kameralne, szerszy dla panstwo-gabczakowie; Short text: rzezby-kameralne, klos, panstwo-gabczakowie; rok Kłosa; status i partnerzy prac.
 - [ ] Sprzeczność: Kłos ma w CMS Location „Zawoja, Poland”, a na kafelku i mapie „Bug Meadow”. Do potwierdzenia u Ewy.
 - [ ] Po akceptacji Piotra: usunąć roboczą 4 i stary szablon `/work-archive`.
 - [ ] Partners przy 2 oraz 4 i więcej partnerach: układ do ustalenia.

@@ -13,6 +13,36 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - ⚠ **Linki przewijające (Contact, Back to Top) nie ruszają strony w Preview**, także na About i roboczej 4 (Back to Top sprawdzony tylko na stronie pracy). Nie wiadomo, czy to Preview, czy błąd: sprawdzić po publikacji.
 - ⚠ Po zmianie w szablonie lub komponencie odświeżyć całą kartę Framera; samo wyjście i wejście do Preview pokazuje starą wersję.
 
+### 2026-12-28 · Opisy prac po angielsku z portfolio, z limitem długości - 🟡 propozycja, czeka na Piotra i zgodę Ewy (w CMS ED Official, NIEOPUBLIKOWANE)
+- **Prośba Piotra:** wziąć teksty z portfolio, przetłumaczyć i zaproponować na liście CMS i podstronach prac; narzucić im maksymalną wielkość, żeby pasowały do układu strony.
+- **Limit (przyjęty przez Claude):** Description do ok. 420 znaków i 2 akapitów (wzór: Solar Creature, 422), Short text do ok. 115 znaków. Minimum nie ma. Style tekstu bez zmian.
+- **Wpisane:** Description w 20 pracach (w tym ukryta Micro voyagers); Short text nowy w Wszechkarmicielce i Micro voyagers, skrócony w Billboardzie. Polski obok angielskiego: https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD
+- **Skrócone względem portfolio:** herd, liscie, karmiaca, do-siebie, slad, billboard, micro-voyagers, wirowanie, kroppemann.
+- **Bez opisu (portfolio nic nie ma):** klos, rzezby-kameralne i ukryte: panna-z-kokiem, plaskorzezba, glowa-olmecka, glowy-i-popiersia. Panstwo-gabczakowie: tylko materiał, bez Short text.
+- **Do potwierdzenia u Ewy:** Wszechkarmicielka ma tekst wystawy „Żywiciało”; portfolio nie wymienia tam tytułu Wszechkarmicielka.
+- **Cofnięcie:** stare wartości w `content/cms-kopia-2026-12-28.md`.
+- Sprawdzone na zrzutach z canvasu: Karmiąca, Liście i Pełzacze w 3 szerokościach, inne wyrywkowo. **Preview niesprawdzone.**
+
+### 2026-12-28 · Home, wiersze Practice: rysunki pasujące do znaczenia wierszy - 🟡 propozycje, czeka na wybór Piotra (NIEOPUBLIKOWANE)
+- **Prośby Piotra (rozmowa głosowa):** Sculpture dopracować; Sound z otwartymi ustami, a docelowo animacja śpiewu z kręgami dźwięku wokół głów; do Land Art kilka niskich wersji obok dzika („te grafiki nie mogą być za wysokie”), dzik na razie zostaje; ślimak ma być czytelny jako coś rysowanego (rysuje się kreska po kresce); sprawdzić, czy wiersze nie powinny być wyższe.
+- **Zrobione na Home (3 szerokości):** Sound `dGTycSu2L` = kopia śpiewaczek z otwartymi ustami (głowy trochę większe, żeby usta były czytelne na telefonie). Oryginał bez zmian: komponent `OxMDWX57A` na stronie „grafiki”. Pozostałe trzy rysunki na Home bez zmian.
+- **Strona do wyboru:** „Rysunki przy Practice”, link w wątku „Dodaj grafiki liniowe na Home”; pliki na dysku projektu: `ewa-dabrowska/home-grafiki-liniowe/practice-2026-12-28/`.
+- **Warianty:** Sculpture A leżąca bogini wg zdjęcia rzeźby, B ta sama na stoliku, C głowa olmecka. Land Art D Pełzacze (praca Ewy), E spirala z kamieni, F gniazdo, G rząd patyków (E-G to nie prace Ewy). Drawing H rysowanie, I z ołówkiem. Sound J chór, K po kolei, L spokojne fale.
+- **Rekomendacja Claude:** A, D, H, K i wyższe wiersze.
+- **Strona „grafiki” `qrXREeJez`, nowe wektory obok starszych wersji:** A `V41qJPhtQ`, B `zLGwUjwKu`, C `KznGilOBN`, D `CU2UMIHDJ`, E `li9NLqd10`, F `HGL5HSXVd`, G `qpY7tKdn5`, ślimak z ołówkiem `npzJNtlGH`, śpiewaczki z otwartymi ustami `q1yub43De`. Reszta rzędów y 0 i y 320 przesunięta w prawo (także rysunek maski Piotra 1440 → 2560).
+- **Bez kodu:** kręgi i usta efektem Loop (skala, krycie, opóźnienie), rysowanie linii efektem Stroke w Vector Set (M2 7.14-7.15). To z dokumentacji i kursu, nie sprawdzone jeszcze próbą. Ołówek idący dokładnie za linią (I) prawdopodobnie wymaga kodu, a zgoda na kod z 19.12 dotyczy tylko intro About i Work.
+- **Wysokość wierszy (komputer / tablet / telefon):** Practice 97 / 97 / 79; lista na Work 77 / 77 / telefon niezmierzony; zakładki na stronie pracy 126 / 128 / 119; wiersze na About 183 / 228 / 185. Propozycja 120 / 120 / 100. Nic nie zmienione.
+
+### 2026-12-28 · Home, rysunki przy wierszach Practice: grubość linii jak w intro Work i About - ✅ prośba Piotra (rozmowa głosowa; we Framerze, NIEOPUBLIKOWANE)
+- Było na ekranie: kontur ok. 1,60 px (oczy dzika i twarze śpiewaczek 1,83), detale od 1,02 do 1,37. Jest: **kontur 1,53, detale 1,41** (komputer i tablet), jak Stwór, Stado i brzozy.
+- Telefon: SVG skaluje się z ramką, wychodzi ok. 1,17 / 1,08, czyli jak brzozy z About na telefonie (1,15 / 1,06). Stwór na Work na telefonie ma trochę cieńsze: 1,01 / 0,92.
+- Zmienione tylko `stroke-width` w SVG `ylZjdNRp7`, `nqnrtfiS9`, `mARQUQmlg`, `dGTycSu2L`; kształt, rozmiar i położenie bez zmian. Zmiana rozmiaru ramki zmieni też grubość.
+- **Wyrównane potem też krycie i śpiewaczki przy Sound** (decyzja koordynatora, nie Piotra; NIEOPUBLIKOWANE, można cofnąć): wszystkie kreski mają krycie 100 %, a trzy śpiewaczki stoją na kresce wiersza (dół figur na y 74 w SVG).
+- **Cofnięcie, krycie** (`opacity` ścieżek w SVG; reszta miała 1): dzik `ylZjdNRp7` szczecina (ścieżka 6) 0,7, fale i paski na nogach (ścieżka 7) 0,8; bogini `nqnrtfiS9` ścieżka 2: 0,7, ścieżka 3: 0,55; ślimak `mARQUQmlg` ścieżka 2: 0,7; śpiewaczki `dGTycSu2L` linie sukien (ścieżka 3): 0,7.
+- **Cofnięcie, śpiewaczki** `dGTycSu2L`: lewa figura (x < 40) wszystkie y o 4 mniej (głowa wraca z `M24 26` na `M24 22`), prawa (x > 75) o 6 mniej (z `M86.5 20` na `M86.5 14`); środkowa bez zmian.
+- Kolor biały wpisany w SVG, nie z tokenu „Grafiki liniowe” (ten jest ciemny).
+- Obejrzane na canvasie na trzech szerokościach.
+
 ### 2026-12-28 · Zdjęcia i rysunki do stron wszystkich prac - 🟡 wybór Claude, czeka na obejrzenie przez Piotra (NIEOPUBLIKOWANE)
 - **Prośba Piotra:** do każdej pracy 2 zdjęcia poziome (początek strony), 1 pionowe (Details) i rysunek liniowy (Statement).
 - **Pełna lista:** `content/wybor-zdjec-i-grafik.json` (plik Framera, alt po angielsku, rysunki na 3 szerokości). Do CMS wpisuje ją wątek „Podepnij stronę projektu pod CMS”. Focal wszędzie 50% 50%.
@@ -49,7 +79,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - ⚠ Po każdej zmianie zmiennych w tym szablonie sprawdzić pasek na wszystkich stronach. Zmiana wartości domyślnej potrafi przestawić stronę, która miała tę samą wartość (Home zmienił się wtedy na czarny i trzeba go było ustawić ponownie).
 - ⚠ Preview otwierać przyciskiem play z canvasu. Po wejściu linkiem z `view=preview` strony biorą wartości domyślne szablonu, więc teraz Home ma tam ciemny, niewidoczny pasek.
 - Sprawdzone w Preview: robocza 4 na 1200 / 820 / 390 (też powrót w górę i stopka na 820), Home na 1200 / 820 / 390, Work, About i strona pracy z CMS na 1200. Work i About na tablecie i telefonie tylko na canvasie.
-- Pytanie o białe napisy nad ciemnym zdjęciem na roboczej 4 dalej czeka na decyzję Piotra.
+- **Białe napisy w pasku nad ciemnym zdjęciem: na razie nie robimy** (Piotr, 2026-12-28). Pasek zostaje ciemny; wracamy do tego tylko, gdy Piotr sam o to poprosi.
 
 ### 2026-12-28 · Robocza 4: porządki i mniej stylów tekstu - ✅ wybór Piotra na karcie (we Framerze, NIEOPUBLIKOWANE)
 - Zakres z `audyt-robocza-4.md`: A1, A3-A7, C1-C4. Zrzuty z canvasu 3 szerokości porównane przed / po: wysokość strony ta sama na Desktop i Tablet, na Phone -4 px. **Preview niesprawdzone** (przeglądarka na komputerze Piotra niezalogowana do Framera).
@@ -87,7 +117,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Przy okazji: „Back to Top” na roboczej 4 nie działał (pusty link), ustawiony na `#intro`.
 - Usunięte: strony `/work-proba-stopka` i `/work-proba-stopka-paralaksa` z szablonami `N8_0UP9CT` i `mpHE4oUxu`. Szablon `gPOasLPSY` nieużywany, zostaje.
 - Sprawdzone w Preview (okno 782 px): Work i Home 1200 / 820 / 390 (na Home przy 820 i 390 sam ruch, nie koniec strony), About i robocza 4 1200 / 1024 / 820 / 390. Niesprawdzone: prawdziwy telefon, Safari, `/work/:slug`.
-- ⚠ Pasek bez tła na roboczej 4 przy scrollu w górę nad ciemnym zdjęciem: czarne „Work / About / Contact” prawie niewidoczne. Czeka na decyzję Piotra.
+- ⚠ Pasek bez tła na roboczej 4 przy scrollu w górę nad ciemnym zdjęciem: czarne „Work / About / Contact” prawie niewidoczne. Piotr 2026-12-28: białych napisów na razie nie robimy.
 - Zastępuje: „nie używać wspólnego szablonu na stronie pracy, tylko `gPOasLPSY`” (starsze wpisy).
 
 ### 2026-12-28 · Robocza 4: zakładka Location z mapą (wariant 3) - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
@@ -5309,3 +5339,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   - z `Overrides/FooterReveal.tsx` funkcja `withFooterReveal` i mapa `SHOW` (od dawna nieprzypięte do żadnej warstwy). `withNaviReveal` bez zmian.
   - Powrót: historia wersji Framera.
 - **Zostawione, do decyzji Piotra:** wariant „Navi black - logo odręczne” `WyPiokuKx` (nieużywany, ale to próba odręcznego logo); ukryta kreska „Navi-line” `nfJXqgJk7` (krycie 0 we wszystkich wariantach); zmienna szablonu „Navi linia (krycie)” (wszystkie strony mają teraz 0, więc kreska w pasku widać tylko nad stopką); dwa egzemplarze paska na stronie Design „Buttony”.
+
+### 2026-12-28 · Figma „E.D. Web”: przycisk „Explore Works” na stronie `buttons` - ✅
+- Prośba Piotra: przenieść przycisk z hero na Home (ED Official) do Figmy, strzałka jako edytowalny wektor.
+- Ramka `1136:2` (ciemne tło #1B1B1B, tylko podkład), w niej przycisk `1136:3`: tekst Instrument Sans Regular 16 px / 140 % i „Strzałka” `1136:5` (jeden wektor, 5 punktów, 34 × 9 px, kreska 0,73 px, left 86, top 14). Kolor obu: 196/196/196 (token Line). Wymiary jak we Framerze na Desktopie. We Framerze nic nie zmieniono.
