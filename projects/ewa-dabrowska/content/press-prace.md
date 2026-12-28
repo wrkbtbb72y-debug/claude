@@ -17,7 +17,7 @@
 | Stado | La Forêt Monumentale – Edition #2 | Article | Instytut Polski w Paryżu | 17 July 2024 | FR | https://instytutpolski.pl/paris/2024/07/17/la-foret-monumentale-edition-2/ |
 | Stado | Forêt Monumentale : découvrez les 13 œuvres installées en forêt | Article | Tendance Ouest | 28 June 2024 | FR | https://www.tendanceouest.com/actualite-420309-video-photos-canteleu-foret-monumentale-decouvrez-les-13-oeuvres-installees-en-foret |
 | Stado | Herd | Exhibition | La Forêt Monumentale | | EN | https://www.laforetmonumentale.fr/en/les-oeuvres/herd |
-| Wszechkarmicielka (`wszechkarmicielka`) | Żywiciało | Exhibition | Centrum Rzeźby Polskiej w Orońsku | 11 May 2024 (otwarcie wystawy) | PL | https://rzezba-oronsko.pl/wystawy/zywicialo/ |
+| Wszechkarmicielka (`wszechkarmicielka`) | Nourbody (w CMS po angielsku, decyzja Piotra 28.12; oryginał: Żywiciało) | Exhibition | Centrum Rzeźby Polskiej w Orońsku | 11 May 2024 (otwarcie wystawy) | PL | https://rzezba-oronsko.pl/wystawy/zywicialo/ |
 | Wszechkarmicielka | O ciele żywym i o żałobie po nim | Article | Radio UWM FM | 19 November 2024 | PL | https://uwmfm.pl/o-ciele-zywym-i-o-zalobie-po-nim-za-nami-druga-edycja-cialoshow/ |
 | Płomyki (`plomyki`) | Płomyki Jana Sajdaka i Ewy Dąbrowskiej | Article | Defabryka | 23 February 2022 | PL | https://defabryka.pl/plomyki-jana-sajdaka-i-ewy-dabrowskiej/ |
 | Zwierzę (`animal`) | Animal | Exhibition | Kunstroute Kyllburg | | DE | https://kunstroute-kyllburg.de/animal/ |
