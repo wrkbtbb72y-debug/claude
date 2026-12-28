@@ -5343,3 +5343,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ### 2026-12-28 · Figma „E.D. Web”: przycisk „Explore Works” na stronie `buttons` - ✅
 - Prośba Piotra: przenieść przycisk z hero na Home (ED Official) do Figmy, strzałka jako edytowalny wektor.
 - Ramka `1136:2` (ciemne tło #1B1B1B, tylko podkład), w niej przycisk `1136:3`: tekst Instrument Sans Regular 16 px / 140 % i „Strzałka” `1136:5` (jeden wektor, 5 punktów, 34 × 9 px, kreska 0,73 px, left 86, top 14). Kolor obu: 196/196/196 (token Line). Wymiary jak we Framerze na Desktopie. We Framerze nic nie zmieniono.
+
+### 2026-12-28 · ED Official Home: próba nowej strzałki w „Explore Works” - 🟡 czeka na ocenę Piotra
+- Prośba Piotra: wypróbować strzałkę, którą sam poprawił w Figmie (`1136:5` w ramce `1136:2`): krótszy ogonek, 27 × 9 px, lekko obrócona, trochę niżej.
+- Nowa ramka **hero-explore-arrow-v2** `W74JUWfVp` (SVG `pQONyGL_3`, 29 × 11, kolor 196/196/196, ten sam efekt pojawiania) w `SFF_NibSK`: left 92, top 15; Phone left 89, top 14 (ogonek zaczyna się tam, gdzie w starej strzałce).
+- Stara strzałka `FkWyMEgp5` **ukryta na wszystkich breakpointach, nie usunięta**. Powrót: pokazać `FkWyMEgp5`, ukryć `W74JUWfVp`. Po akceptacji: usunąć starą.
+- Hover i link bez zmian. Sprawdzone na zrzutach D / T / P; Preview nie (przeglądarka Claude niezalogowana do Framera). Nieopublikowane.
