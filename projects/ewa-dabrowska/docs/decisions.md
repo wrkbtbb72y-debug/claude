@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Robocza 4: zakładka Location z mapą (wariant 3) - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- „sekcja location - wdróż opcje 3”: tekst z lewej, mapa z prawej, link „See on map”. Na telefonie: tekst, mapa, link pod spodem.
+- **Budowa:** nowy komponent „Location - miejsce i mapa” `WpO_XwqYO` (warianty Komputer `E4NioL1gD`, Tablet `LRoSKMfSy`, Telefon `LxOvHPZ3L`). Siatka 3 kolumn z tym samym odstępem co ramki Partners, mapa zajmuje dwie. W „Zakładka (akordeon)” nowe opcje „Układ treści”: Location (komputer) / (tablet) / (telefon), instancja `iZ5zwG0eE`. Link to ten sam komponent co tytuły w Press (`qlfkiMeCo`).
+- **Treść** w panelu „Zakładki pracy” `sejZ8ScYX`: Location: miejsce / opis / link do mapy / rycina mapy. Puste miejsce chowa zakładkę, pusta rycina chowa ramkę, pusty link chowa „See on map”.
+- **Link od Piotra:** https://maps.app.goo.gl/Db7wt9xoohFNDSPW6 prowadzi do Łąk Golędzinowskich (52,2697625; 21,0106149; sprawdzone po adresie przekierowania). To punkt całych łąk, nie samej pracy.
+- **Pinezka** jest na sztywno w 21,51 % / 44,76 % ryciny, tak jak na Work (wszystkie 4 ryciny są tam zgrane do tego punktu). Położenie wobec pracy umowne.
+- Nowy styl tekstu „Serif Place (roboczy)” `Gb6x2WXFS` (32 / 28 / 28 px).
+- ⚠ Po dodaniu pól do „Zakładki pracy” Tablet i Phone miały wartości z Desktopu („Szerokość ekranu” i link telefonu). Przywrócone. Po każdej zmianie pól tego komponentu sprawdzić: Tablet = Tablet, Phone = Telefon + link `/sun-creature-robocza-4#zakladki`.
+- Sprawdzone: canvas w 3 szerokościach, lokalny test kodu komponentu 360-1600 px (otwieranie, zwijanie Press, hover, nowa karta). Cała strona w Preview niesprawdzona.
+
 ### 2026-12-28 · Zakładka Location: 4 układy z mapą na pełnych makietach Desktop w Figmie - ✅ Piotr wybrał układ 3 („wdróż opcje 3”)
 
 - Sekcja `1114:2`, na prawo od aktualnych makiet (sekcję `1096:632` Piotr sam przeniósł wyżej, na y -26741). 1. panorama i trzy kolumny `1114:4`; 2. mapa w rysowanej ramce `1114:285` (polecana); 3. tekst z lewej, mapa z prawej `1114:561`; 4. mapa od krawędzi do krawędzi z kafelkiem `1114:837`.
