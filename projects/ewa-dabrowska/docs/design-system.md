@@ -54,9 +54,9 @@ Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekc
 | **Serif L** (do 28.12 Serif M) | `XPPeAIioJ` | Instrument Serif 400 | 36 / 32 / 30 | 120% | h2 | cytaty, nagłówki sekcji, Media / Themes / Materials, e-mail, nazwa pracy w Details |
 | **Serif M** (nowy, Piotr 28.12) | `z2K7O_qxH` | Instrument Serif 400 | 28 / 26 / 22 | 130% | h3 | tytuły Practice na Home; lead na About, zdanie na stronie pracy (tag p, na stronie pracy wyśrodkowane na warstwie), nazwa miejsca w Location, nazwy na kafelkach miejsc (Work) |
 | Serif S | `Q3bQosXBo` | Instrument Serif 400 | 24 / 22 / 20 | 120% | h3 | nazwy prac na `/work` (List i Grid) i Home, tytuły na kafelkach miejsc, wartości w Specifications na robocza 4 (tam tag p) |
-| Sans | `hlV5_YYPM` | Instrument Sans 400 | 16 / 16 / 14 | 140% | p | opisy, okruszki, rok i miejsce, przyciski, linki w stopce, PL i „/” |
+| Sans | `hlV5_YYPM` | Instrument Sans 400 | 16 / 16 / 14 | 140% | p | opisy, okruszki, rok i miejsce (też miejsce na kafelku Locations, od 28.12), przyciski, linki w stopce, PL i „/” |
 | Sans Medium | `LJseoCv22` | Instrument Sans 500 | 16 / 16 / 15 | 140% | p | numery prac, aktywne Grid / List |
-| Sans Link | `DqNWHRW9F` | Instrument Sans 400 | 16 / 16 / 15 | 140% | p | linki podkreślone (kreska 80%: rgba(27,27,27,0.8); rysowane kreski opacity 0.8), miejsce na mapie i kafelku, aktywny język |
+| Sans Link | `DqNWHRW9F` | Instrument Sans 400 | 16 / 16 / 15 | 140% | p | linki podkreślone (kreska 80%: rgba(27,27,27,0.8); rysowane kreski opacity 0.8), miejsce w dymku na mapie, aktywny język |
 | Sans S | `NPt4njGbH` | Instrument Sans 400 | 14 / 14 / 13 | 140% | p | etykiety nad nagłówkami, numery, licznik i materiał, „Get in touch”, Site credits, © |
 | Serif XS | `dF0AvVlI9` | Instrument Serif 400 | 22 / 20 / 18 | 150% | p | opis w Details na robocza 4; odstęp akapitów 12 / 12 / 12 |
 
@@ -79,7 +79,7 @@ Wprowadzone 12.12: 10 presetów (Heading 2, 3, 4, Caption big, Caption small, Fo
 - Ramki (linie z wypełnieniem) - token Text Black: bar-line na Home `D23WtL5gY`, bar-line w Footer Bar `F52GXtHl6`, kreska przełącznika `zY2DMM6gd` (komponent bar-line (switch)).
 - SVG i ikony obrazkowe - **Framer nie pozwala podpiąć tokenu** (warstwa SVG nie ma wypełnienia, a `var(--token…)` wpisany w kod SVG nie działa - sprawdzone 12.12). Dlatego mają kolor
   rgb(27,27,27) (wartość Text Black) wpisany w plik i **bez filtra Invert**. Przy zmianie wartości Text Black trzeba je podmienić ręcznie. Lista: podkreślenia Grid/List
-  `KLzatwPsr` / `m7JJyr3cM` i strzałka ↗ `pdmLnSwik` (Projects, już były 27), w Navi-Footer: hand-underline „Get in touch” `gGN8_IW__`, Arrow-up „Back to top” `gzOj4AB0d`,
+  `KLzatwPsr` / `m7JJyr3cM` i strzałka ↗ `pdmLnSwik` (Projects, już były 27), w Navi-Footer: hand-underline „Get in touch” `gGN8_IW__`, Arrow-up „Back to top” (od 2026-12-28 w komponencie `ymgrea87s`, grot i linia osobno),
   ramka przycisku kopiowania `F94DteMKJ`, linie hand-rule `QY07Geo44` / `vqN5CMJLP`; ikona przy „Explore projects” `v7rRwP7Xs` (Home), koperta w Footer Bar `CiARBw6J_`.
   Wcześniej część z nich była białym SVG odwróconym filtrem Invert 100 %.
 - Bez zmian (białe, przy białym tekście): strzałka works-arrow w Intro Subtext, podkreślenie „Read more” (od 2026-12-28 ukryte), ikona w pasku About (`hOnyJt4X0`).
@@ -87,8 +87,10 @@ Wprowadzone 12.12: 10 presetów (Heading 2, 3, 4, Caption big, Caption small, Fo
 ### Rysowana strzałka - jeden wzór (zasada Piotra, 2026-12-28)
 Wszędzie, gdzie pojawia się rysowana strzałka przy linku, ma być ta sama: 33 × 12 px, kreska 0,728, kolor taki jak tekst.
 Obrót jest wpisany w kształt, nie używać `rotation`. Zmiana wzoru = zmiana we wszystkich miejscach naraz (i w Figmie `1136:5`).
-- Miejsca: „Explore Works” (grot `lcxjbJWuf` i linia `LORRsEgmV` osobno, żeby hover wydłużał strzałkę) w komponencie „Link ze strzałką (hover)” `wci2F3QUS` (biały, krycie 0,74), „Read more” na Home `zVbjLx00C` (biały), „View selected works” `G2iXyB9XD` w Intro Subtext (biały, blend difference), przykłady na stronie Design „Buttony”: `iVEykJxOl`, `FLONffZ12`.
-- Położenie: start ramki 14 px przed końcem tekstu („Read more” na telefonie 9 px), góra ramki 14 px pod górą tekstu.
+- **Od 2026-12-28 (wieczór) strzałka to jeden komponent „Strzałka rysowana (kreska)” `E6xhKWwGt`** (Assets → Components → Buttony): warianty Spoczynek `fgMfWanRJ` i Hover `Vc3ybBiw8`, ruch (0,35 s) jest w środku. Zmiana kształtu lub ruchu = zmiana tylko tam.
+- Miejsca na Home: „Explore Works” i „Read more” (oba przez komponent „Link ze strzałką (hover)” `wci2F3QUS`), „View selected works” (Intro Subtext `vTPnZsDE8`). Nowy przycisk z tą strzałką: instancja `wci2F3QUS` (zmienne Label, Link, Kolor napisu, Krycie strzałki).
+- Przykłady na stronie Design „Buttony” (`iVEykJxOl`, `FLONffZ12`) to nadal osobne, statyczne kopie.
+- Położenie, wszędzie takie samo: ramka strzałki 33 × 12, right −19 i bottom −4 względem napisu, czyli liczone od jego prawego dolnego rogu.
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="33" height="12" viewBox="0 0 33 12" fill="none"><g stroke="rgb(196,196,196)" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.728"><path d="M 29.286 2.464 C 20.643 7.985 11.407 9.791 5.285 10.344 L 1.301 10.703"/><path d="M 22.833 0.587 C 26.21 2.007 29.569 2.261 31.708 0.868"/><path d="M 31.708 0.868 C 29.569 2.261 28.443 5.436 28.377 9.099"/></g></svg>
 ```

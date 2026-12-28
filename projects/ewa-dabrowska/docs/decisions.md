@@ -5,6 +5,42 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Stopka na telefonie: nowa ikona Facebooka (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- Ikona z obrazka Piotra przerysowana do SVG (`content/ikony/facebook-stopka.svg`, siatka 24): kwadrat z obrysem, pełne „f” z prawej, sięga dolnej krawędzi.
+- Podmieniona tylko maska w `vLnP2vZwM` (szablon Navi-Footer, widoczne na telefonie, ≤ 809 px). Ramka 20 × 20 px, zewnętrzny wymiar kwadratu (20,6 / 24), kolor (Text Black) i aria-label bez zmian. Linku i hovera nie miała i nie ma.
+- „Mniejsza stopka” = stopka na telefonie: tylko tam jest ikona, na komputerze i tablecie jest napis „Facebook”.
+- Ikona Facebooka w hero na Home (`B3rx02Stn`) i jej kopia na stronie „Buttony” zostały stare. Instagram bez zmian (narożniki kwadratu ma trochę bardziej zaokrąglone).
+- Powrót: poprzednia maska `GMZG2EYOvIIlZFCARfTi6M0KJE.svg`.
+- Sprawdzone na zrzucie z Framera; Preview niesprawdzone.
+
+## 2026-12-28 - Stopka: hover „Back to Top”: strzałka rusza w górę - ✅ wybór Piotra, wdrożone, NIEOPUBLIKOWANE
+- Ruch jak w Explore Works: grot 4 px w górę, ogonek skraca się o tyle samo, 0,35 s, krzywa 0.22, 1, 0.36, 1. Kolor bez zmian (Text Black).
+- Komponent **„Back to Top (hover)” `ymgrea87s`** (Assets → Components → Buttony): Default `aEZqJ0_tR`, hover `UhxLv_1Nk`, zmienne Label i Link. W stopce Navi-Footer instancja `O6Jgony5u` zamiast ramki `axbVNZODY` (usunięta); link dalej ze zmiennej szablonu Back to top link. Płynne przewijanie jest w komponencie.
+- Strzałka to osobne SVG: grot `l2Yb9Fz1K` i linia `VWNgcFS3Y` w masce `aBgcKkF53`. Maska ma przycinać (nie wyłączać). Na telefonie przycisk nadal ukryty.
+- Tablica Design „Buttony”: żywa instancja zamiast kopii.
+- Sprawdzone w Preview (komputer, About): hover, powrót i kliknięcie, które przewija na górę. Tablet tylko na zrzutach.
+- Odrzucone: B kreska pod napisem, C strzałka przelatuje. Podgląd: https://claude.ai/artifact/HnXcdXwRM797fnaLKTsFHu.
+
+## 2026-12-28 - Home, Practice: głowa olmecka patrzy w lewo i krócej ma zamknięte oczy (Piotr)
+- Oczy zamknięte 2,2 s (było 3,4 s), otwarte razem z ruchem powiek 3,8 s (było 2,6 s). Cały cykl dalej 6 s, pierwsze otwarcie dalej 4,6 s po starcie.
+- Po otwarciu 0,5 s patrzy prosto, potem źrenice idą w lewo (lewa strona ekranu) i zostają tam 1 s, wracają na środek i oczy się zamykają. Głowa się nie rusza.
+- Wartości: `LIDS`, `BLINK`, `step(...)` w `tools/ruch-home/generate.mjs`. Wgrane w `nqnrtfiS9` na 3 szerokościach i w kopii `SdPq97hFE` na „grafiki”. Nieopublikowane.
+
+## 2026-12-28 - Home, Practice: świnka częściej rusza głową (Piotr)
+- Zwrot głowy co 6 s zamiast co 12 s, więc przerwa między ruchami to 2,9 s (było 8,9 s). Głowa rusza się teraz przy każdym uniesieniu tułowia (było co drugie).
+- Tempo i zakres ruchu bez zmian. Od wpisu wyżej (spojrzenie w lewo) zwrot częściowo nakłada się na otwarte oczy głowy olmeckiej (też co 6 s).
+- Wartość: `LONG` w `tools/ruch-home/generate.mjs`. Wgrane na 3 szerokościach i w kopii na „grafiki” (`GpyEXcoqz`). Nieopublikowane.
+
+## 2026-12-28 - Przejścia między stronami: najpierw znika stara strona, potem pojawiają się rysunki - ✅ decyzja Piotra („tak jest dobrze”), NIEOPUBLIKOWANE
+- **Prośba:** łagodniejsza zmiana stron; dotąd rysunki dwóch stron (Ewa i lew) przez chwilę nakładały się na siebie.
+- **Jest:** Page Effect na Home (Desktop `WQLkyLRf1`, All Pages): tylko Enter, opacity 0, **0,3 s**, delay 0, krzywa 0.27, 0, 0.51, 1.
+  Do tego nowy efekt Appear (on mount, opacity 0, **0,6 s, delay 0,3 s**, krzywa 0.44, 0, 0.56, 1) na ramkach rysunków: Work `DBzEnhWhR` (komputer, tablet) i `eC6DtYEe1` (telefony), About `tlQJg0rqY`. Linia ziemi bez efektu, więc stoi w miejscu.
+- **Powrót do poprzedniego:** Page Effect Enter opacity 0, **0,2 s**, delay 0, ta sama krzywa, bez Exit; usunąć Appear z trzech ramek powyżej (wcześniej go nie miały).
+- **Dlaczego bez Exit:** Page Effect obejmuje całą stronę razem z paskiem nawigacji. Exit + opóźniony Enter wygasiłby też pasek. Przy samym Enter stara strona leży pod spodem, a pasek jest na obu w tym samym miejscu, więc stoi (zmierzone klatka po klatce na nagraniu Piotra, ten sam mechanizm). Nie dodawać Exit.
+- **Skutek uboczny:** rysunki pojawiają się tak samo przy pierwszym wejściu i odświeżeniu strony.
+- Napisy w intro (delay 0,2 / 0,28 s) i Home bez zmian; strony prac mają tylko nowy czas Page Effect.
+- Sprawdzone w Preview (tablet, Chrome): kolejność na próbie zwolnionej 8 razy (Work, About), a w docelowym tempie stan końcowy Home → Work → About. Samej płynności w docelowym tempie, telefonu, komputera i Safari nie oglądano w ruchu.
+
 ## 2026-12-28 - Home, Hero: link „Explore Works” działa (prośba Piotra), hover: wydłuża się strzałka
 - **Link do Work był ustawiony, ale nie dało się w niego kliknąć:** przezroczysta ramka zdjęcia `pGkiHBdZx` „photo wrapper” leży nad napisem i łapała kliknięcia i hover. Ustawione na niej **Pointer events: none** (3 szerokości), wygląd bez zmian. Nie przywracać auto.
 - Sprawdzone na opublikowanej stronie w oknie 1024 px: przed zmianą kursor trafia w „photo wrapper”, po wyłączeniu w tej ramce trafia w link. We Framerze na canvasie; Preview nie. Strzałka sama nie jest klikalna. Nieopublikowane.
@@ -5538,6 +5574,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Zasada: wysokość paska = wysokość toru minus wysokość sekcji `RoGdgo7Lo`. Zmiana paddingu toru = zmienić pasek o tyle samo.
 
 ## 2026-12-27 - Work, Locations: w dymkach przy pinezkach nazwa projektu zamiast lokalizacji
+- **NIEAKTUALNE od 2026-12-28** (zob. wpis „w dymkach znów lokalizacja, kafelki bez pineski”).
 - Prośba Piotra: przy pinezkach nie lokalizacja, tylko nazwa projektu (jak tytuł na kafelku): Herd, Słoneczny Stwór, Pełzacze, Kłos. Lokalizacja zostaje na kafelkach.
 - Teksty dymków (`z9hJ2FSrF`, `UuUUIrjkt`, `lTEW9UfPM`, `uOSOnCsP8`, warstwy „project name”) zmienione we wszystkich wariantach map frame `R9mXNEqJ8` (też Phone i „koniec (bez pinezki)”). Link do Google Maps i ikona bez zmian; aria-label np. „Herd - Rouen, France, open in Google Maps”. Dymek ma szerokość auto, więc dopasował się do nazwy.
 - Opublikowane (stała zgoda Piotra z 25.12 na publikowanie ED Official po zmianach).
@@ -5623,6 +5660,15 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-28 - Locations: odstęp pinezka - dymek 12 px
 - Prośba Piotra: odstęp między pinezką a dymkiem 8 → **12 px** na wszystkich mapach i rozmiarach. Desktop/Tablet: dymek left 33 → **37 px** (pinezka 25 + 12). Phone (dymek nad pinezką): bottom 38 → **42 px** (pinezka 30 + 12). Wszystkie warianty map frame `R9mXNEqJ8`, też „koniec (bez pinezki)”. Odstęp tekst - ikona w dymku bez zmian (8 px). Bez publikacji (publikowanie zablokowane limitem transferu, Piotr nie chce teraz publikować).
 
+## 2026-12-28 - Locations: mniejszy odstęp nazwa pracy - lokalizacja na kafelkach
+- Piotr: zmniejszyć odstęp między nazwą pracy a lokalizacją (wartość dobrana przez Claude). Komponent Locations tile `U5tFslXt5`, ramka „heading” `HRl59oURh`: Desktop przez zmienną „Gap title-subtitle” `cklIUYLoy` 12 → **6 px** (ustawione na 16 instancjach kafelków, wszystkie breakpointy); Tablet i Phone (stała wartość w wariancie) 8 → **4 px**. Bez publikacji.
+
+## 2026-12-28 - Locations: w dymkach znów lokalizacja, kafelki bez pineski
+- Piotr: niekonsekwencja - przy pinezce na mapie była nazwa pracy (link do Map), a przy pinezce na kafelku lokalizacja. Wybrał opcję 1: napis mówi, dokąd prowadzi link.
+- **Dymki** (map frame `R9mXNEqJ8`, wszystkie 12 wariantów, też Phone i „koniec”): tekst = lokalizacja, identyczna jak na kafelku: Rouen, France · Warsaw, Poland · Zawoja, Poland · Bug Meadow, Poland. Link do Google Maps, ikona i odstępy bez zmian. Warstwy tekstu nazwane „location”, dymki „dymek: <miejsce>”, aria-label np. „Rouen, France - location of Herd, open in Google Maps”.
+- **Kafelki** (komponent Locations tile `U5tFslXt5`, warianty Desktop/Tablet/Phone): ramka „place” `V91CqfOxK` bez linku i aria-label, pineska `SqbzrApU1` ukryta (nie usunięta), tekst `g_6SbkYc0` presetem Sans `hlV5_YYPM` zamiast Sans Link (bez podkreślenia). Nazwa pracy i „See the work” bez zmian. Kontrolka z adresem Map (`SyrjXMX0W`) została w komponencie, nieużywana.
+- Bez publikacji.
+
 ## 2026-12-28 - Locations: odstęp pinezka - dymek 16 px w rzędzie
 - Prośba Piotra: tam, gdzie dymek stoi obok pinezki (Desktop, Tablet i Mobile large 500-809 px, który korzysta z wariantów desktopowych), odstęp 12 → **16 px**: dymek left 37 → **41 px** (pinezka 25 + 16), 24 dymki we wszystkich 6 wariantach desktopowych map frame `R9mXNEqJ8`, też „koniec”. Pinezki bez zmian, więc czubek stoi w tym samym punkcie. Mobile small (dymek nad pinezką): zostaje 12 px (bottom 42). Ear of Grain mieści się też przy 500 px (prawa krawędź dymka ok. 220 px z 468 px widocznej mapy). Bez publikacji.
 
@@ -5696,3 +5742,28 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Work (odczyt z canvasu, od dolnej krawędzi `bar-line` do góry kolumn):** Desktop i Tablet 40 px (dolny padding `view-switch-bar`), Mobile large i Mobile small 67 px (20 px odstępu w pasku + 47 px górnego paddingu `work list`; w tym odstępie stoi Grid / List). Oba mobile mają to samo.
 - **About:** zmieniony tylko górny padding „Section 2” `sO7OTbyM1`: Desktop 24 → 0, Tablet 32 → 0, Phone 40 → 47. Odstęp od kreski: Desktop 64 → 40, Tablet 72 → 40, Phone 60 → 67 px (na D/T dokładnie 40,3, bo kreska stoi 40,3 px nad dołem intro). Kreski, intro i napisów w intro nie ruszano.
 - Liczone z wartości warstw, bez Preview. **Nie opublikowano** (Piotr 28.12: nie publikować).
+- Poprawka 5 (28.12): Piotr - kreska 2 px wyżej, bliżej napisu. Tor `cWOR593Ul` ma bottom 2 px (było 0) we wszystkich wariantach.
+- Poprawka 6 (28.12): Piotr - kreska 1 px niżej. Tor `cWOR593Ul` ma bottom 1 px.
+
+## 2026-12-28 - Przełącznik Grid / List na Work: kreska jak w nawigacji
+
+- Prośba Piotra: taka sama odległość kreski od liter jak w linkach nawigacji i taka sama animacja na hover.
+- Nowy komponent „Zakładka widoku (Grid/List)” `FqrLWyQt0` (zmienna Label `HBWRSVFpk`). Warianty: Nieaktywna `jtF7clgtv` (Sans Buttons), Hover `ezqL3AUZj` (0,5 s), Po hover `H4aZSa2Rg` (0,6 s, po 0,65 s wraca do Nieaktywnej), Start `B9SK8kiGc` (przejściowy, po 0,05 s Hover), Aktywna `Q4SOH3Exo` (Sans Medium, stała kreska, bez interakcji). Mechanika jak w Nav link: rysowana kreska (SVG, opacity 0.8) przesuwana w przyciętym torze (tor bottom 5,5 px, wys. 4 px), piny -34 / 34 px, 0 / 0, 34 / -34 px. 34 px wystarcza dla „Grid” i „List”; dłuższy napis wymaga więcej.
+- Na Work w gallery-tab `w78pDJNZW` i list-tab `klgXCk_om` są po dwie instancje (aktywna i nieaktywna), widoczność ze zmiennej strony `yCNS6gv4T` jak wcześniej; kliknięcie dalej na ramce zakładki. Stare etykiety i SVG usunięte, padding zakładek 0. Kopia na stronie Design „Buttony” bez zmian.
+- Sprawdzone w Preview (1200 / 810 / 390): odległość od liter zgodna z nawigacją do ok. 0,5 px, animacja i przełączanie działają, nic nie przycięte. Nieopublikowane.
+- 28.12, później: kreska pod linkami nawigacji (Nav link) ma opacity 60% (było 50%), we wszystkich stanach (Piotr). Grid / List bez zmian (rysowana kreska, opacity 80%).
+
+## 2026-12-28 - Jedna strzałka-komponent w Explore Works, Read more i View selected works (NIEOPUBLIKOWANE)
+- **Prośba Piotra:** przyciski z „kreską” jak Explore Works mają mieć jednakową odległość kreski od prawego dolnego rogu napisu i to samo zachowanie na hover; najlepiej jeden komponent kreski z animacją w środku. „Kreska” zrozumiana jako rysowana strzałka (te przyciski nie mają podkreślenia).
+- Nowy komponent „Strzałka rysowana (kreska)” `E6xhKWwGt`: Spoczynek `fgMfWanRJ`, Hover `Vc3ybBiw8` (kształt, ruch po łuku i 0,35 s przeniesione bez zmian z `wci2F3QUS`; grot `FyrWjt0pO`, maska `ERrvU2Yaa`, linia `oRCqCBRLi`). ID `lcxjbJWuf`, `h0nT_Il5Z`, `LORRsEgmV`, `G2iXyB9XD` z wcześniejszych wpisów już nie istnieją.
+- **Odległość:** right −19, bottom −4 od napisu we wszystkich trzech i na każdej szerokości. Wcześniej pozycja była liczona od góry napisu, a w Read more od lewej, więc na mniejszych szerokościach odległości się różniły. Desktop: ok. 0,4 px niżej niż było, telefon: ok. 2 px bliżej napisu.
+- **Explore Works** `Fbcd_RtFK`: strzałka `aQYxlQUAo` w komponencie `wci2F3QUS`, nowe zmienne Kolor napisu `OjxjzvJUw` i Krycie strzałki `T3BdNdeFr`. Wygląd i jaśnienie bez zmian.
+- **Read more:** instancja `wci2F3QUS` = `GBFmPrYAV` w `rjtIbkVxZ` (biała także w spoczynku). Stare `dFlKp6nsT` i `zVbjLx00C` ukryte, nie usunięte.
+- **View selected works:** strzałka `ZVB3xz_sG` w Intro Subtext, nowy stan hover `uT3QZEeIO` dla wariantu 2, pole najechania `Z4uU6ZXyj` obejmuje strzałkę.
+- Sprawdzone w Preview: 1200 px hover i powrót we wszystkich trzech; 390 px tylko wygląd Read more. Tablet tylko na canvasie (Read more).
+- ⚠ Read more i View selected works nie mają podpiętego linku.
+
+## 2026-12-28 - About: lead w „The Artist” wyżej na Desktop i Tablet (nieopublikowane)
+- **Piotr:** „desktop i tablet, ten tekst trochę wyżej” (zrzut leadu „Sculptor and land artist…”).
+- **Wykonanie:** „Tekst (sticky)” `ORiib6YUZ`: górny padding Desktop 40 → 16 px, Tablet 32 → 12 px (tekst 24 / 20 px wyżej względem góry zdjęcia). Żeby tekst po przyklejeniu stał w tym samym miejscu ekranu co dotąd (84 px od góry, pod nawigacją), sticky top podniesiony o tyle samo: 44 → 68 i 52 → 72 px. Phone bez zmian. Zdjęcie, odstęp od kreski (40 px) i znaczniki słów nietknięte.
+- Nie sprawdzano w Preview, nie opublikowano.

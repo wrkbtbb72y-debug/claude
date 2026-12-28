@@ -127,6 +127,7 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
   Pomysł na własny ruch (niezależny od kursora): postać Ewy w pierwszej sekcji `/about` co jakiś czas delikatnie macha ręką.
   Szkic wariantów w `tools/ewa-machanie/`; wybrany kierunek C, poprawiony jako C2 według szkicu Piotra (2026-12-21). 2026-12-22 Piotr: zamiast machania mruganie oczami (szkic `mruganie.html`, do akceptacji); potem komponent kodowy.
   Oprócz własnego ruchu: interaktywność na kursor - postać podąża za kursorem wzrokiem albo ręką (do ustalenia później).
+- ✅ Łagodniejsze przejścia między stronami (28.12): Piotr zaakceptował, nieopublikowane (decisions.md). Rysowanie kreski (punkt niżej) to możliwy kolejny krok.
 - Animacja ładowania stron / podstron (Piotr, 2026-12-21): przy przejściu między stronami (np. z Projects na About) najpierw rysuje się kreska od lewej do prawej, a dopiero po niej pojawia się grafika. Na razie tylko zapisane - nic nie wdrażać; sposób (natywnie czy komponent) do ustalenia.
 - Własny kursor (custom cursor) na stronie (Piotr, 2026-12-19) - wygląd do ustalenia.
 - Pomysł do rozważenia (Piotr, 2026-12-19): po najechaniu na kafelek projektu (widok Grid na `/projects`) dymek rozwijający się na prawo od kursora; łączy się z custom cursorem.
@@ -605,7 +606,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 
 ## Strona projektu z CMS (2026-12-28)
 - [x] ✅ 28.12 Preview nowej strony `/work/:slug` na 3 szerokościach (decisions.md).
-- [ ] Po publikacji: czy Contact w menu i „Back to Top” przewijają stronę (w Preview nie działają na żadnej sprawdzonej stronie).
+- [ ] Po publikacji: czy Contact w menu i „Back to Top” przewijają stronę (28.12 wieczorem Back to Top działa w Preview na About; Contact niesprawdzony).
 - [x] Rysunki wszystkich prac i zdjęcia, które były w projekcie (28.12). Wybór czeka na ocenę Piotra.
 - [ ] Większe zdjęcia od Ewy (poziome min. ok. 2400 px): Planetnik, Little Flames, Animal, Leaves, Reconstruction of a Tree, Whirling, Singers from Cered, Trace, Billboard, New Species; drugie poziome: Owl Spirit, Kroppemaan; poziome: To Myself, Mr and Mrs Sponge.
 - [ ] Piotr: przejrzeć 20 opisów po angielsku (https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD), potem zgoda Ewy na treść. Ewa: czy Wszechkarmicielka to praca z wystawy „Żywiciało”.
