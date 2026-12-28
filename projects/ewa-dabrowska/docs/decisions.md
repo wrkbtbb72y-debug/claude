@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Sculpture w Practice: głowa olmecka zamiast leżącej bogini - 🟡 prośba Piotra („może”), do obejrzenia (we Framerze, NIEOPUBLIKOWANE)
+- Gotowy rysunek C ze strony „grafiki” (`KznGilOBN`), wg rzeźby Ewy (lipa, 2024). Podmieniony SVG w tej samej warstwie `nqnrtfiS9` (teraz „rysunek · Głowa olmecka”): 66 × 64 px, telefon 51 × 49. `stroke-width` 1.25 / 1.152, telefon 1.371 / 1.264 (na ekranie 1,25 i 1,05 jak reszta).
+- **Powrót do bogini:** kształt na „grafiki” `V41qJPhtQ` (wersja A), warstwa 118 × 40, telefon 91 × 31, `stroke-width` z tabeli niżej.
+- Dolny padding `graphic row` Piotr ustawia sam (28.12 było 8 / 8 / 16 / 16, telefon 6); nie nadpisywać.
+
 ### 2026-12-28 · Rysunki w Practice: cieńsze linie - 🟡 do obejrzenia przez Piotra (we Framerze, NIEOPUBLIKOWANE)
 - **Prośby Piotra:** „mają trochę za grube linie”. Wyśrodkowanie na wysokość wypróbowane i **cofnięte** na prośbę Piotra: rysunki stoją na kreskach.
 - **Grubość na ekranie:** kontur 1,25 px na komputerze i tablecie, 1,05 px na telefonie (wartości wybrał Claude), detale × 0,92. Było ok. 1,53 (śpiewaczki 1,70 po powiększeniu ramki do 113 × 78) i ok. 1,17 na telefonie.
@@ -18,7 +23,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 | Śpiewaczki `dGTycSu2L` | 1.432 / 1.319 | 1.051 / 0.968 | 1.274 / 1.174 |
 | Usta `iFqni9z7u`, `af_6UsazU`, `tTD5S6QlW` | 1.319 | 0.968 | 1.174 |
 
-- **Położenie:** `graphic row 01-04`: Distribute Center, Align End, padding 0 / 0 / 6 / 40 px (telefon lewy 0), czyli jak ustawił Piotr. ❌ Nie środkować w pionie. Wysokości wierszy i ruch ust bez zmian.
+- **Położenie:** `graphic row 01-04`: Distribute Center, Align End, dolny padding według Piotra (patrz wpis wyżej), lewy 40 px (telefon 0). ❌ Nie środkować w pionie. Wysokości wierszy i ruch ust bez zmian.
 - Zrzuty canvasu w 3 szerokościach; Preview nie.
 
 ### 2026-12-28 · Nazwy na kafelkach miejsc (Work): Serif M zamiast Serif L - ✅ Piotr (we Framerze, NIEOPUBLIKOWANE)
