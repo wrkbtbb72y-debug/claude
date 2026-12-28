@@ -39,7 +39,7 @@ Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
 | **Dopracować listę podpunktów** (Piotr 27.12): rozwijane Client, Specifications, Press, Location. Robi Piotr | 31.12 |
 | Dopracować do końca **robocza 4**: docelowo wzór (szablon) stron wszystkich prac (Piotr 27.12) (`/sun-creature-robocza-4`: nowy układ na 3 rozmiarach, galeria pozioma, zakładki, Previous / Next odjeżdża z treścią, pełna stopka) | 31.12, decyzja |
 | Szerokie zdjęcia: osobny kadr albo inne zdjęcie na telefon (Piotr: „później wrócimy”) | później |
-| Gdy robocza 4 będzie gotowa: przepiąć ją jako wzór podstron wszystkich prac w CMS, `/work/:slug` (Piotr 27.12; od 28.12 wspólny szablon `eXZyJj6ik`) | 31.12, po dopracowaniu |
+| ✅ 28.12, czeka na publikację: Gdy robocza 4 będzie gotowa: przepiąć ją jako wzór podstron wszystkich prac w CMS, `/work/:slug` (Piotr 27.12; od 28.12 wspólny szablon `eXZyJj6ik`) | 31.12, po dopracowaniu |
 | Zakładki Słonecznego Stwora: klient (potwierdzić Centrum Myśli Jana Pawła II), wymiary, artykuły | 31.12, od Ewy |
 | Zleceniodawca do każdej pracy (zakładka Partners, z logotypem) | od Ewy |
 | Sekcja o lokalizacji na 4 stronach (Herd, Słoneczny Stwór, Pełzacze, Kłos) | 31.12 |
