@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Robocza 4: każda kreska Previous / Next w stacku swojej pracy - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- „lepiej i logicznie byłoby, gdyby każda z tych dwóch kresek była w stacku przynależnym do siebie”. Wrapper `FFhiuqHjS` jest teraz poziomy i ma dwa stacki 1fr: „poprzednia praca (kreska + link)” `k37misFZl` (linia lewa + link `jhXdjN9KJ`) i „następna praca (kreska + link)” `OTJ9j4Spj` (linia prawa + link `Ai4GYPw6G`). W każdym odstęp 24 px między kreską a linkiem.
+- Przerwa między stackami 40 px: taka była na stronie w chwili zmiany (wcześniejszy wpis mówi 24), zostawiona bez zmian.
+- Usunięte puste stacki „dwie kreski” `V2toqUVrd` i „poprzednia / następna” `ecFXZnBlZ`. Wygląd na zrzutach z canvasu 3 szerokości bez zmian, linki na miejscu. Preview niesprawdzone.
+
 ### 2026-12-28 · Nowy ruch stopki na wszystkich stronach, robocza 4 na wspólnym szablonie - ✅ prośby Piotra (we Framerze, NIEOPUBLIKOWANE)
 - Piotr o próbie 2: „super to wygląda z tą paralaksą i odkryciem stopki. Chciałbym taki efekt zastosować na wszystkich stronach”. Ostatnia sekcja odjeżdża do góry, stopka jedzie za nią, jej treść z paralaksą i rozjaśnianiem.
 - **Wspólny szablon `eXZyJj6ik`** (Home, Work, About, `/work/:slug`): stopka `Ov5Codofq` sticky → **relative**; nowa warstwa `tOo7MRerk` „footer-content (paralaksa)” wokół footer-top i footer-bottom. Efekt natywny Scroll Transform (onInView, koniec ekranu): krycie 0,3 → 1, Y -140 → 0 (Desktop, Tablet landscape), -80 → 0 (Tablet, Phone). Tło i pasek stopki poza tą warstwą.
