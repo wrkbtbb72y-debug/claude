@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Figma: porównanie trzech sekcji z rzędami - 🟡 do obejrzenia przez Piotra (we Framerze nic nie zmienione)
+- **Prośba Piotra:** porównać w Figmie „about-text” (Home), „Zakładki pracy” (strona pracy) i „Kategorie (wiersze)” (About).
+- Nowa strona „Sekcje z rzędami - porównanie” (`1142:2`) w pliku E.D. Web, plansza `1142:3`: edytowalne makiety 1:1 na 1200 / 810 / 390 z wysokościami wierszy i tabela różnic `1142:457`. Zakładki pokazane zamknięte (treść z roboczej 4).
+- **Główne różnice:** tytuł Serif S (24 / 24 / 22) w about-text, Serif M (36 / 32 / 30) w dwóch pozostałych; wysokość wiersza 109 / 109 / 79, 126 / 128 / 119, 182-204 / 227 / 184-204; trzy różne kreski (prosta biała 20%, rysowana ok. 18%, prosta czarna 100%); Zakładki nie mają kreski nad pierwszym wierszem, Kategorie pod ostatnim.
+- Ujednolicenie: brak decyzji.
+
 ### 2026-12-28 · Wiersze Practice na Home: stack tekstu + stack grafiki - ✅ układ Piotra (we Framerze, NIEOPUBLIKOWANE)
 - **Prośba Piotra:** tekst w stacku stałej szerokości (`text row 01-04`, zrobił sam), po prawej stack na resztę szerokości z grafiką na środku, żeby grafiki były równo pod sobą przy każdej szerokości.
 - Nowe `graphic row 01-04`: `DYf_JZBK6`, `jaPxe80yL`, `qFg0hhhyh`, `sDQSi1P2m` (szerokość i wysokość Fill, Distribute Center, Align End). Rysunki są w nich relative, już nie absolute. Odstęp od linii na dole = dolny padding tego stacka (3 / 3 / 3 / 6 px, telefon 0).
