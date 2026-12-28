@@ -111,23 +111,27 @@ const EXTRA = 6 * (107 / 106)
 const boar = (a, b) => svg(`2.5 ${f(6.5 - EXTRA)} 107 ${f(68.5 + EXTRA)}`, 106, 74, `<path stroke-width="${a}" d="${BODY}">${anim(all.map((t) => body(at(times, hs, t % CYC), at(t2, u2, t))), LONG, keys(all))}</path><path stroke-width="${b}" d="${LEGS}"/><g>${move}<path stroke-width="${b}" d="${UPPER_THIN}"/>${head(a, b)}</g>`)
 
 // ---- glowa olmecka (Piotr 28.12): lekkie uchylenie oczu i powrot do rysunku wyjsciowego ----
-// Co 6 s, pierwszy raz 4,6 s po starcie: 0,7 s otwieranie, 1,3 s otwarte, 0,7 s zamykanie. Dzik zwraca glowe w 1,4-4,5 s
-// swojego cyklu 6 s, wiec oba ruchy sie nie nakladaja. (Pierwsza wersja, co 12 s, byla dla Piotra niezauwazalna.)
+// Co 6 s, pierwszy raz 4,6 s po starcie: 0,7 s otwieranie, 0,5 s patrzy prosto, 0,3 s w lewo (ekranu), 1 s patrzy w lewo,
+// 0,3 s z powrotem, 0,4 s prosto, 0,7 s zamykanie. Oczy zamkniete 2,2 s (Piotr 28.12; przedtem 3,4 s, bez spojrzenia).
+// Poczatek zwrotu glowy dzika (1,4 s cyklu 6 s) wypada teraz, gdy glowa jeszcze patrzy.
 const OLMEC_THICK = "M 5.86 61.22 C 4.51 52.66 4.96 38.23 6.76 29.21 C 8.57 15.69 14.43 1.26 32.91 1.08 C 51.39 1.26 55.9 13.89 58.16 28.31 C 60.59 38.23 60.86 52.66 59.51 61.22 C 55.9 62.75 9.92 62.93 5.86 61.22 ZM 7.75 22.45 C 6.76 19.3 4.06 18.84 3.97 22.45 C 4.33 29.21 1.8 37.33 1.08 44.54 C 1.62 46.34 4.06 46.16 5.41 45.26M 57.52 22.45 C 58.16 18.84 60.86 18.84 60.86 22.45 C 60.23 29.21 63.57 37.33 64.92 45.44 C 64.02 46.8 61.76 46.16 60.41 44.54"
 const OLMEC_THIN = "M 13.07 25.79 C 16.23 28.49 21.64 28.67 25.7 26.69M 37.87 27.23 C 41.48 29.03 47.79 28.85 50.94 26.69M 13.52 19.3 C 17.13 16.59 23.44 16.59 27.05 19.75M 37.42 19.75 C 41.48 16.14 47.79 16.59 51.39 19.3M 27.05 28.31 C 26.6 31.92 22.09 34.17 22.09 37.33 C 22.54 40.03 26.15 39.85 27.95 38.68 C 30.66 40.48 33.36 40.48 35.61 38.68 C 37.87 39.85 40.75 39.31 40.75 36.43 C 40.57 34.17 37.42 32.37 36.97 28.76M 21.64 49.23 C 25.25 42.74 28.85 42.74 31.74 43.82 C 34.71 42.74 39.22 43.19 41.93 49.23 C 36.07 47.7 27.05 47.7 21.64 49.23 C 25.25 53.56 37.87 53.11 41.93 49.23M 28.4 57.16 C 30.66 56.08 33.81 56.08 35.61 57.16"
-// [zamkniete = na linii powieki, uchylone]: gorna powieka i teczowka wystajaca spod niej
+// [zamkniete = na linii powieki, uchylone, teczowka w lewo]: gorna powieka i teczowka wystajaca spod niej; konce teczowki leza na powiece
 const LIDS = [
   ["M13.07 25.79C16.23 28.49 21.64 28.67 25.7 26.69", "M13.07 25.79C16.23 20.6 21.64 20.7 25.7 26.69"],
   ["M37.87 27.23C41.48 29.03 47.79 28.85 50.94 26.69", "M37.87 27.23C41.48 21.2 47.79 21 50.94 26.69"],
-  ["M17.1 27.6C17.3 27.7 21.5 27.8 21.7 27.7", "M16.7 22.6C16.5 27.6 22.1 27.6 21.9 22.8", 1],
-  ["M42.2 28.4C42.4 28.5 46.6 28.5 46.8 28.2", "M41.7 23.4C41.5 28.2 47.1 28.2 46.9 23.1", 1],
+  ["M17.1 27.6C17.3 27.7 21.5 27.8 21.7 27.7", "M16.7 22.6C16.5 27.6 22.1 27.6 21.9 22.8", "M14.1 24.26C14.3 27.5 19.3 27.9 19.2 22.06"],
+  ["M42.2 28.4C42.4 28.5 46.6 28.5 46.8 28.2", "M41.7 23.4C41.5 28.2 47.1 28.2 46.9 23.1", "M39.1 25.6C39.3 28.4 44.3 28.6 44.2 22.6"],
 ]
-const BLINK = 6, START = 4.6, t3 = [], u3 = []
-for (let n = 1; n <= 7; n++) { t3.push((n - 1) / 10); u3.push(ease(n / 7)) }
-for (let n = 1; n <= 7; n++) { t3.push(1.9 + n / 10); u3.push(1 - ease(n / 7)) }
+const BLINK = 6, START = 4.6, t3 = [], u3 = [], g3 = [] // u3 = uchylenie, g3 = spojrzenie w lewo
+const step = (t, u, g) => { t3.push(+t.toFixed(1)); u3.push(u); g3.push(g) }
+for (let n = 1; n <= 7; n++) step((n - 1) / 10, ease(n / 7), 0)
+for (let n = 1; n <= 3; n++) step(1.1 + n / 10, 1, ease(n / 3))
+for (let n = 1; n <= 3; n++) step(2.4 + n / 10, 1, 1 - ease(n / 3))
+for (let n = 1; n <= 7; n++) step(3.1 + n / 10, 1 - ease(n / 7), 0)
 const kt3 = ` begin="${START}s" keyTimes="${t3.map((t) => +(t / BLINK).toFixed(5)).join(";")}"`
 const show = (min) => `<animate attributeName="opacity" dur="${BLINK}s" repeatCount="indefinite" calcMode="discrete"${kt3} values="${u3.map((u) => (u < min ? 0 : 1)).join(";")}"/>`
-const olmec = (a, b) => svg("0 0 66 64", 66, 64, `<path stroke-width="${a}" d="${OLMEC_THICK}"/><path stroke-width="${b}" d="${OLMEC_THIN}"/><g stroke-width="${b}" opacity="0">${show(0.01)}${LIDS.map(([p, q, iris]) => `<path d="${p}">${anim(u3.map((u) => mix(p, q, u)), BLINK, kt3)}${iris ? show(0.6) : ""}</path>`).join("")}</g>`)
+const olmec = (a, b) => svg("0 0 66 64", 66, 64, `<path stroke-width="${a}" d="${OLMEC_THICK}"/><path stroke-width="${b}" d="${OLMEC_THIN}"/><g stroke-width="${b}" opacity="0">${show(0.01)}${LIDS.map(([p, q, left]) => `<path d="${p}">${anim(u3.map((u, i) => (left && g3[i] ? mix(q, left, g3[i]) : mix(p, q, u))), BLINK, kt3)}${left ? show(0.6) : ""}</path>`).join("")}</g>`)
 
 // ---- dzik, propozycja (Piotr 28.12): wzor recznie poprawionej malej swinki ze Stada na Work (wektor kp_KWRP8Q, "Dzik mały") ----
 // Ma ona prawie te sama wielkosc co dzik na Home (91 i 100 px): ucho konczy sie na konturze, 7 kresek szczeciny, 3 rzedy fal.
