@@ -5627,6 +5627,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-28 - Locations: odstęp pinezka - dymek 12 px
 - Prośba Piotra: odstęp między pinezką a dymkiem 8 → **12 px** na wszystkich mapach i rozmiarach. Desktop/Tablet: dymek left 33 → **37 px** (pinezka 25 + 12). Phone (dymek nad pinezką): bottom 38 → **42 px** (pinezka 30 + 12). Wszystkie warianty map frame `R9mXNEqJ8`, też „koniec (bez pinezki)”. Odstęp tekst - ikona w dymku bez zmian (8 px). Bez publikacji (publikowanie zablokowane limitem transferu, Piotr nie chce teraz publikować).
 
+## 2026-12-28 - Locations: mniejszy odstęp nazwa pracy - lokalizacja na kafelkach
+- Piotr: zmniejszyć odstęp między nazwą pracy a lokalizacją (wartość dobrana przez Claude). Komponent Locations tile `U5tFslXt5`, ramka „heading” `HRl59oURh`: Desktop przez zmienną „Gap title-subtitle” `cklIUYLoy` 12 → **6 px** (ustawione na 16 instancjach kafelków, wszystkie breakpointy); Tablet i Phone (stała wartość w wariancie) 8 → **4 px**. Bez publikacji.
+
 ## 2026-12-28 - Locations: w dymkach znów lokalizacja, kafelki bez pineski
 - Piotr: niekonsekwencja - przy pinezce na mapie była nazwa pracy (link do Map), a przy pinezce na kafelku lokalizacja. Wybrał opcję 1: napis mówi, dokąd prowadzi link.
 - **Dymki** (map frame `R9mXNEqJ8`, wszystkie 12 wariantów, też Phone i „koniec”): tekst = lokalizacja, identyczna jak na kafelku: Rouen, France · Warsaw, Poland · Zawoja, Poland · Bug Meadow, Poland. Link do Google Maps, ikona i odstępy bez zmian. Warstwy tekstu nazwane „location”, dymki „dymek: <miejsce>”, aria-label np. „Rouen, France - location of Herd, open in Google Maps”.
