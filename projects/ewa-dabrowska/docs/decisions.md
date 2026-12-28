@@ -5699,3 +5699,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Work (odczyt z canvasu, od dolnej krawędzi `bar-line` do góry kolumn):** Desktop i Tablet 40 px (dolny padding `view-switch-bar`), Mobile large i Mobile small 67 px (20 px odstępu w pasku + 47 px górnego paddingu `work list`; w tym odstępie stoi Grid / List). Oba mobile mają to samo.
 - **About:** zmieniony tylko górny padding „Section 2” `sO7OTbyM1`: Desktop 24 → 0, Tablet 32 → 0, Phone 40 → 47. Odstęp od kreski: Desktop 64 → 40, Tablet 72 → 40, Phone 60 → 67 px (na D/T dokładnie 40,3, bo kreska stoi 40,3 px nad dołem intro). Kreski, intro i napisów w intro nie ruszano.
 - Liczone z wartości warstw, bez Preview. **Nie opublikowano** (Piotr 28.12: nie publikować).
+- Poprawka 5 (28.12): Piotr - kreska 2 px wyżej, bliżej napisu. Tor `cWOR593Ul` ma bottom 2 px (było 0) we wszystkich wariantach.
