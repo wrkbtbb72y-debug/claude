@@ -4,6 +4,8 @@ Status: ✅ Piotr wybrał A (nigdzie wielkich liter); 21.12 wdrożone w ED Offic
 Strona dla Piotra (porównanie wersji, style, inspiracje): https://claude.ai/artifact/2BAiJN5K8YMpJvAhDxxKEf
 Pliki strony: `/mnt/project-files/ewa-dabrowska/typografia/`.
 
+> Stan z Framera 28.12: stylów jest 14. Serif M na telefonie ma 30 px (nie 24), Serif Statement interlinię 140% i jest też na About. Propozycje łączenia: `audyt-robocza-4.md`.
+
 ## Wdrożenie (21.12)
 
 | Było | Jest |

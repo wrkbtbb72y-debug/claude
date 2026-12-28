@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Robocza 4: audyt warstw, Assets, typografii i odstępów - 🟡 propozycje, czekają na wybór Piotra
+- Pełna lista: `audyt-robocza-4.md`. We Framerze nic nie zmienione (tylko odczyt).
+
 ### 2026-12-28 · Robocza 4: materiał, pinezka i artykuły - ✅ decyzje Piotra (we Framerze, NIEOPUBLIKOWANE)
 - **Materiał:** „Reed” → „Metal, straw, reed” w Specifications (pole Material instancji `sejZ8ScYX`, wpisane na stronie, nie z CMS). Mieści się w jednej linii na 3 szerokościach. W CMS Works (pole Materials, m.in. strona Work) nic nie zmieniane; do uzgodnienia przy przepinaniu szablonu na CMS.
 - **Pinezka w Location** ma wskazywać ten sam punkt ryciny co na Work. Sprawdzone: ta sama rycina i 21,51 % / 44,76 % na komputerze, tablecie i telefonie, tak samo we wszystkich wariantach map frame `R9mXNEqJ8`. Nic nie trzeba było zmieniać; położenie nie jest już otwartym pytaniem.

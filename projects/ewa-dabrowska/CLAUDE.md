@@ -29,6 +29,7 @@ są względem tego folderu** (np. `docs/brief.md` = `projects/ewa-dabrowska/docs
 
 | Plik | Po co | Kiedy czytać |
 |---|---|---|
+| `docs/audyt-robocza-4.md` | Audyt roboczej 4 (28.12): co uprościć w warstwach, pozostałości w Assets, łączenie stylów, odstępy | Przed porządkami na roboczej 4 lub w Assets |
 | `docs/brief.md` | Kim jest artystka, cel strony, odbiorcy, ton | Przed każdą zmianą treści lub nową sekcją |
 | `docs/design-system.md` | Kolory, typografia (ID presetów), komponenty, ruch | Przed każdą zmianą wizualną |
 | `docs/typografia.md` | System 8 stylów (bez wielkich liter), mapowanie starych, audyt, inspiracje | Przed zmianą stylów tekstu |
