@@ -5,6 +5,11 @@
 >
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
+## ⚠ NAJPIERW, PRZED PUBLIKACJĄ (2026-12-28)
+- [ ] **Przywrócić oryginalne kolory 7 stylów Serif** (tymczasowe kolory do podglądu). Wartości: `decisions.md` 28.12 „Style Serif: tymczasowe kolory”. Czekać na sygnał Piotra, ale nie publikować przed przywróceniem.
+- [ ] Serif M na tytułach Practice: Piotr ocenia próbę i rozmiary na tablecie i telefonie (propozycja 28 / 26 / 24).
+- [ ] Dwa style mają nazwę „Serif XL” (132 px i 48 px): nazwy ustala Piotr.
+
 ## Brakujące zdjęcia do stron prac (2026-12-28)
 Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, poziome najlepiej od 2000 px szerokości.
 - [ ] Jedno małe zdjęcie, brak wszystkich trzech: Płomyki, Animal, Rekonstrukcja drzewa, Wirowanie, Singers from Cered, Ślad, Billboard, Nowy gatunek, Micro voyagers (ukryta).

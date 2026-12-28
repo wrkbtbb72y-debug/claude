@@ -5,6 +5,27 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Style Serif: tymczasowe kolory do podglądu - ⚠ DO PRZYWRÓCENIA na prośbę Piotra (NIEOPUBLIKOWANE)
+- **Prośba Piotra:** każdy styl Serif na próbę w innym kolorze, żeby było widać, który tekst z którego korzysta; potem powrót do poprzednich kolorów.
+- Zmieniony tylko `textColor` stylów (jeden kolor na wszystkie breakpointy), warstwy bez zmian. **Oryginały do przywrócenia, dosłownie:**
+
+| Styl (nazwa z 28.12) | ID | Oryginalny `textColor` | Tymczasowy |
+|---|---|---|---|
+| Serif XL (132 px, hero) | `M58DMX1xc` | `rgb(255, 255, 255)` | czerwony `rgb(229, 52, 43)` |
+| Serif XL (48 px) | `SMF_u1Uak` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | różowy `rgb(224, 51, 154)` |
+| Serif L | `XPPeAIioJ` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | niebieski `rgb(47, 111, 234)` |
+| Serif M (nowy) | `z2K7O_qxH` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | zielony `rgb(30, 148, 64)` |
+| Serif S | `Q3bQosXBo` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | fioletowy `rgb(155, 77, 224)` |
+| Serif Statement (roboczy) | `rUQ4NsN7M` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | złoty `rgb(166, 124, 0)` |
+| Serif XS robocze | `dF0AvVlI9` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | turkusowy `rgb(0, 143, 156)` |
+
+### 2026-12-28 · Practice na Home: tytuły w nowym Serif M - 🟡 próba, ocenia Piotr (we Framerze, NIEOPUBLIKOWANE)
+- **Prośba Piotra:** tytuły są za małe; dodał pośredni styl Serif M (`z2K7O_qxH`, 28 / 24 / 20, 120%, h3) i przemianował pozostałe (aktualne nazwy: `design-system.md`).
+- Tytuły `eQnp7iU3E`, `L4WzE34CX`, `Iq9fCk4PE`, `zmFpg1F1q`: Serif S → Serif M, kolor na warstwie bez zmian. Szerokość `text row`: 280 / 246 / 214 px (było 246 / 246 / 230). Wiersze 113-114 / 109 / 76 (było 109 / 109 / 79). Cofnięcie: Serif S `Q3bQosXBo` i dawne szerokości.
+- **Ocena:** na komputerze lepiej, cytat obok (36 px) dalej wyraźnie większy. Na tablecie bez różnicy (24 = 24). Na telefonie tytuły **mniejsze** niż przedtem (20 zamiast 22).
+- **Propozycja, czeka na Piotra:** Serif M 28 / 26 / 24; potem `text row` ok. 262 / 246 na tablecie i telefonie. Stylu sam nie zmieniałem.
+- Zrzuty: `/mnt/project-files/ewa-dabrowska/practice-serif-m/`. Preview niesprawdzone.
+
 ### 2026-12-28 · Figma: porównanie trzech sekcji z rzędami - 🟡 do obejrzenia przez Piotra (we Framerze nic nie zmienione)
 - **Prośba Piotra:** porównać w Figmie „about-text” (Home), „Zakładki pracy” (strona pracy) i „Kategorie (wiersze)” (About).
 - Nowa strona „Sekcje z rzędami - porównanie” (`1142:2`) w pliku E.D. Web, plansza `1142:3`: edytowalne makiety 1:1 na 1200 / 810 / 390 z wysokościami wierszy i tabela różnic `1142:457`. Zakładki pokazane zamknięte (treść z roboczej 4).
