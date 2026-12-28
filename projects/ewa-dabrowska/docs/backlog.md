@@ -60,7 +60,7 @@
 
 **3aab. Strona pojedynczej pracy `/work/:slug` - do dopracowania (Piotr, 2026-12-22, rozmowa głosowa)**
 - [ ] **Dopracować listę podpunktów na robocza 4** (Piotr, 2026-12-27, rozmowa głosowa). Przyjęte: chodzi o rozwijane Client / Specifications / Press / Location. Pracuje nad tym Piotr. **Stan 2026-12-28:** Location z mapą zrobione we Framerze (decisions.md), nieopublikowane.
-- [ ] **Robocza 4 będzie szablonem stron wszystkich prac** (Piotr, 2026-12-27). Gdy Piotr ją dopracuje do końca: przepiąć ją jako wzór podstron CMS `/work/:slug`. Nie wcześniej.
+- [x] ✅ 28.12 (decisions.md) **Robocza 4 będzie szablonem stron wszystkich prac** (Piotr, 2026-12-27). Gdy Piotr ją dopracuje do końca: przepiąć ją jako wzór podstron CMS `/work/:slug`. Nie wcześniej.
 - Osobny temat, strona ogólnie jeszcze niedopracowana. Galeria: komponenty z wariantami, gdzie każdy wariant to jeden układ wiersza (ustalenie z 21.12).
 - Pomysł do przemyślenia: czasem wyśrodkowany tekst, sam w wierszu, między zdjęciami albo na początku. Wypowiedź urwana, Piotr może dopowiedzieć. Punkt odniesienia: w ED robocze pod pierwszym zdjęciem był duży tekst z pola Short text (`Sdb9H9ANT`, decisions.md 2026-12-09).
 - Na końcu strony: tabelka w 3 kolumnach. Część kolumn to suche fakty o pracy (rok, lokalizacja, materiał), pozostałe to dodatkowe teksty opisowe. Piotr powiedział „na końcu strony About”; założenie: chodzi o koniec strony pojedynczej pracy (do poprawienia, jeśli źle). Fakty brać z CMS Works, braków nie wymyślać (np. Kłos bez roku).
@@ -122,7 +122,7 @@
 - [x] Intro jak na About: materiał nad tytułem (styl „ABOUT”), to samo ustawienie (2026-12-20)
 - [x] Tytuł czcionką nagłówka About (Body 3, 48 px) (2026-12-20)
 - [ ] Rodzaj galerii - nieustalony (na razie: szerokie zdjęcie → napis → pary)
-- [ ] Zmienna szablonu „Back to top link” i metadata title dla strony projektu
+- [x] ✅ 28.12 Zmienna szablonu „Back to top link” i metadata title dla strony projektu
 - [ ] Treść: Short text Słonecznego Stwora to tekst Płanetnika; puste Description w Official
 - [ ] Ewentualnie: link do poprzedniej / następnej pracy
 - [ ] **Na później, do przemyślenia (Piotr, 2026-12-24):** jak zrobić, żeby podczas scrolla, przy dojściu do końca strony projektu, powoli i samoczynnie otwierał się kolejny projekt. Na razie nic nie projektować ani nie zmieniać we Framerze.
@@ -168,7 +168,7 @@ Sekcja `sB2PiVwIF` miała 27 warstw, da się zejść do ok. 22 bez zmiany dział
 - [x] **PRZYJĘTA 28.12 i przeniesiona na wszystkie strony, obie próby usunięte (decisions.md, 2026-12-28).** Próba 2: Locations odjeżdża do góry, stopka jedzie za nią, treść stopki z paralaksą. Samo nakrycie Piotr odrzucił. Strona `OACWuIbBf` `/work-proba-stopka-paralaksa` (Draft), szablon `mpHE4oUxu`, warstwa z efektem `aeEc2ioXh`. Szczegóły: decisions.md, 2026-12-28.
   - **Przyjęta:** na /work podpiąć szablon próby 2 (spacer 100vh bez zmian), potem usunąć obie strony próbne i szablon próby 1. **Odrzucona:** usunąć też szablon próby 2.
 - [ ] Robocza 4: pasek nawigacji bez tła jest nieczytelny nad ciemnymi zdjęciami przy scrollu w górę - decyzja Piotra.
-- [ ] `/work/:slug`: „Back to Top” ma pusty link; ustawić przy przepinaniu roboczej 4 na wzór prac.
+- [x] ✅ 28.12 `/work/:slug`: „Back to Top” ma pusty link; ustawić przy przepinaniu roboczej 4 na wzór prac.
 - Ocena przed próbą: da się natywnie. Symulacja w przeglądarce na /work (1280, 820, 393, 375 × 600) działa: mapa stoi, stopka wjeżdża od dołu, długość strony, nawigacja nad stopką i link Contact bez zmian.
   - Szablon: „Footer” `Ov5Codofq` ze sticky bottom na **absolute, dół 0, z-index 9** (main ma 8). Tylko w kopii szablonu Navi-Footer, bo oryginał mają Home, About i strony prac.
   - Strona: spacer `Z9WQGTWHJ` ze 100vh na **200vh** (najpierw odjeżdża ostatni kafelek, potem wjeżdża stopka). Nowych warstw 0.
@@ -570,3 +570,12 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] Robocza 4 jako szablon: sprawdzić wjazd tytułu EN, gdy łamie się na 2 linie (przesuw startowy 76 px jest mniejszy niż wysokość 2 linii, więc początek tytułu może być widoczny przed animacją).
 - [ ] **Wrócić (prośba Piotra, 2026-12-24):** robocza 4, te same dwa szerokie zdjęcia poziomo na komputerze i tablecie (16:9), a pionowo na telefonie (4:5). Drugie zdjęcie na telefonie: stwór za nisko, za dużo nieba. Pod stworem jest w pliku tylko wąski pas trawy, więc podnieść go można tylko przybliżeniem (próba 1,5×, cofnięta; ustawienia w decisions.md), innym zdjęciem albo osobnym pionowym kadrem. Piotr: prawdopodobnie trzeba będzie dać dwa różne zdjęcia, jedno na komputer i tablet, a na telefon być może inne. Pytanie do Piotra: czy jest oryginał większy niż 2000×1333 px? Od 2026-12-27 na próbę oba zdjęcia mają 3:2 na tablecie i telefonie; jeśli Piotr to przyjmie, sprawa pionowych kadrów może odpaść.
 - [x] Szablon `N_JvsmWJG` (robocza 3 i 4): tytuły w kopii Previous / Next w stopce (`fnYAYFpvZ`, `SWztzuryy`) zmienione z H1 na P (2026-12-24, zgoda Piotra).
+
+## Strona projektu z CMS (2026-12-28)
+- [ ] Preview nowej strony `/work/:slug` na 3 szerokościach (animacje, galeria, zakładki), gdy komputer Piotra jest online.
+- [ ] Zdjęcia poziome 1 i 2, pionowe i grafika liniowa dla pozostałych prac (wątek „Dobierz zdjęcia i grafiki do prac”).
+- [ ] Sekcja ze zdaniem i grafiką zostawia puste miejsce, gdy praca nie ma ani zdania, ani grafiki: ustawić ukrywanie po wpisaniu grafik.
+- [ ] Od Ewy: opisy (Description) wszystkich prac poza Słonecznym Stworem; Short text: rzezby-kameralne, wszechkarmicielka, klos, panstwo-gabczakowie; rok Kłosa; status i partnerzy prac.
+- [ ] Sprzeczność: Kłos ma w CMS Location „Zawoja, Poland”, a na kafelku i mapie „Bug Meadow”. Do potwierdzenia u Ewy.
+- [ ] Po akceptacji Piotra: usunąć roboczą 4 i stary szablon `/work-archive`.
+- [ ] Partners przy 2 oraz 4 i więcej partnerach: układ do ustalenia.
