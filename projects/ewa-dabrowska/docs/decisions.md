@@ -5,11 +5,22 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2026-12-28 - Home, Hero: link „Explore Works” działa (prośba Piotra), hover do wyboru
+## 2026-12-28 - Home, Hero: link „Explore Works” działa (prośba Piotra), hover: wydłuża się strzałka
 - **Link do Work był ustawiony, ale nie dało się w niego kliknąć:** przezroczysta ramka zdjęcia `pGkiHBdZx` „photo wrapper” leży nad napisem i łapała kliknięcia i hover. Ustawione na niej **Pointer events: none** (3 szerokości), wygląd bez zmian. Nie przywracać auto.
 - Sprawdzone na opublikowanej stronie w oknie 1024 px: przed zmianą kursor trafia w „photo wrapper”, po wyłączeniu w tej ramce trafia w link. We Framerze na canvasie; Preview nie. Strzałka sama nie jest klikalna. Nieopublikowane.
-- **Hover - 🟡 czeka na wybór Piotra:** A strzałka przesuwa się o 6 px, B strzałka rysuje się od nowa, C ogonek wydłuża się w podkreślenie (rekomendacja Claude). Każdy z rozjaśnieniem do bieli i tą samą strzałką w spoczynku. Podgląd: https://claude.ai/artifact/FDroyuk3hRBwukDTWqPYgB
-- Wdrożenie: komponent z wariantem Hover (tekst ze strzałką = komponent, `design-system.md`), klikalny razem ze strzałką.
+- **Hover, pierwszy wybór Piotra (zastąpiony tego samego dnia, niżej):** A „Strzałka rusza do przodu”, cała strzałka jechała 6 px w prawo i 2 px w górę (z trzech: https://claude.ai/artifact/FDroyuk3hRBwukDTWqPYgB).
+- **Wdrożone:** komponent „Link ze strzałką (hover)” `wci2F3QUS` (Default `oAi0P23FG`, hover `sHfP0nQS_`, zmienne Label i Link), na Home instancja `Fbcd_RtFK` w `SFF_NibSK`, z tą samą animacją wejścia. Cały przycisk ze strzałką jest klikalny (przezroczyste „pole klikania”).
+- Szary strzałki = biały SVG z kryciem 0,74 (daje 196 na tle Night), żeby rozjaśniał się płynnie. Na tablecie strzałka jest 7 px, a na telefonie 5 px bliżej napisu niż wcześniej, bo położenie jest teraz w komponencie (zakładka 14 px jak na komputerze).
+- **Hover - ✅ Piotr wybrał „Wydłuża się strzałka” (jego pomysł, 28.12), wdrożone:** koniec ogonka stoi, grot jedzie do przodu, linia wydłuża się za nim. Piotr: „Może skróć odrobinę wydłużenie”, więc z 8 px (jak w podglądzie https://claude.ai/artifact/7eFtDNkPbQuZHBVvFG9rJf) na ok. 6 px, potem ok. 5 (niżej, ruch po okręgu). Jaśnienie do bieli i 0,35 s bez zmian.
+- **Ogonek skraca się na hover (prośba Piotra, 28.12):** koniec ogonka cofa się w prawo o ok. 6 px (kolejne prośby: 3, +2, +1), równo z ruchem grotu. Strzałka na hover ma więc prawie tę samą długość co w spoczynku. Wcześniej stał w miejscu.
+- **Ruch po okręgu (prośba Piotra, 28.12: „jakby ogonek strzałki szedł po jakimś niewidocznym okręgu”):** linia strzałki to prawie idealny łuk (promień ok. 56 px, środek w układzie strzałki 0.32, −45.53, odchyłka do 0,12 px). Czubek grotu jedzie teraz po tym łuku o 5°: 3,9 px w prawo i 2,9 w górę (było 5 i 3, schodził z łuku o 0,6 px). Grot obraca się przy tym o −5°, a dorysowany odcinek linii jest łukiem, nie prostą.
+- **Budowa bez kodu:** `lcxjbJWuf` „grot” (24 × 17; right −19 → −23, top 7 → 5, rotation 0 → −5), `h0nT_Il5Z` „linia (maska)” z Overflow: Clip (szerokość 30, right −16 → −23; jej lewa krawędź ucina ogonek), w niej `LORRsEgmV` „linia” (left −8 → −15), z dorysowanym łukiem do (33.359, −0.243). Framer zaokrągla pozycje do całych px, dlatego ramka grotu ma taki rozmiar: przy obrocie wokół jej środka całe px trafiają w łuk. Nie zmieniać jej rozmiaru bez przeliczenia.
+- `rotation` jest tu tylko w stanie hover, bo to ruch. W spoczynku kształt bez obrotu, zgodnie z zasadą Piotra.
+- Skrócenie ogonka: maska na hover jedzie dalej w prawo (`right`), a `left` linii o tyle samo w lewo; węziej niż 30 px się nie da, bo utnie ogonek w spoczynku.
+- Sprawdzone: wygenerowany kod komponentu uruchomiony w Chromium (atrapa biblioteki Framera, prawdziwe framer-motion): linia się nie przesuwa, czubek grotu trzyma się łuku. Canvas D / T / P w spoczynku bez zmian. Preview Framera nie.
+- Do decyzji Piotra: na tablecie (810) zdjęcie zasłania „&” i „Explore” (na canvasie; „photo wrapper” leży nad napisami). Nieruszane.
+- Dawne warstwy `eBvZBRowr` i `W74JUWfVp` **ukryte, nie usunięte**. Powrót: pokazać je, ukryć `Fbcd_RtFK`.
+- Wariantu pressed nie ma.
 - ⚠ Adresy stron we Framerze to teraz `/2.-work`, `/2.-work/:slug` i `/3.-about` (było `/work`, `/about`). Nie wiadomo, kto zmienił. Nic nie ruszane; wyjaśnić z Piotrem przed publikacją.
 
 ## 2026-12-28 - Home, Hero: ikony social w jednej linii z „Contact” na każdej szerokości desktop (Piotr)
@@ -5646,3 +5657,25 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Druga poprawka (Piotr: „jeszcze 2px”, „uaktualnij w figmie”):** ogonek o kolejne 2 px dłuższy (razem 4), grot bez ruchu: ramka i SVG **33 × 11**, left Desktop / Tablet **93**, Phone **85**, top 14. Strzałka w Figmie `1136:5` ma teraz ten sam kształt i położenie co Desktop we Framerze.
 - **Trzecia poprawka:** Piotr obrócił strzałkę w Figmie (ok. 5°, grot wyżej) i chciał we Framerze nową grafikę, **bez efektu obrotu (rotation)**. SVG w `pQONyGL_3` podmienione na wersję z obrotem wpisanym w kształt; ramka i SVG **33 × 12**, left 93 / 93 / 85 i top 14 bez zmian. Zasada: obrót grafiki = nowy SVG, nie rotation.
 - Hover i link bez zmian. Sprawdzone na zrzutach D / T / P; Preview nie (przeglądarka Claude niezalogowana do Framera). Nieopublikowane.
+
+## 2026-12-28 - Linki w górnej nawigacji: kreska na hover rysuje się i znika w prawo
+
+- Prośba Piotra (nagranie z ekranu): kreska pod Work / About / Contact na hover rysuje się od lewej do prawej, po zjechaniu kursora znika w prawo (lewy koniec dogania prawy). Z klatek nagrania: wejście ok. 0,5 s, wyjście ok. 0,42 s, oba z wygaszeniem na końcu.
+- Zrobione natywnie w komponencie Nav link `NPrBuaq0c` (bez kodu):
+  - Usunięty wariant gestu hover `iHpoWf_4h` (kreska pojawiała się przez opacity).
+  - Zwykły `n4Ke_B5xJ`: kreska `q9oL4CWzb` przypięta do lewej, szerokość 0 px; przejście natychmiastowe; Mouse Enter → wariant „Hover (kreska rysuje się)” `fn0FjvUMJ`, Mouse Leave → „Po hover (kreska znika w prawo)” `y5b5qfElU`.
+  - Hover `fn0FjvUMJ`: kreska na całą szerokość, przejście 0,5 s, ease [0.22,1,0.36,1].
+  - Po hover `y5b5qfElU`: kreska przypięta do prawej, szerokość 0 px, przejście 0,45 s; po 0,5 s (Appear z opóźnieniem) wraca do Zwykły bez animacji, żeby kolejne najechanie znów rysowało od lewej.
+  - Podkreślony `n2Rw9aHSJ` (aktywna strona): bez interakcji, stała kreska, jak dotąd.
+- Styl tekstu linków: „Sans Buttons” `hlV5_YYPM` (dawny „Sans”, przemianowany przez Piotra) - już był używany, bez zmian.
+- Nieopublikowane.
+- Poprawka (28.12, wieczorem): szybkie ponowne najechanie w trakcie znikania rysowało kreskę od prawej. Dodany przejściowy wariant „Start (kreska od lewej, przejściowy)” `OUQ3_yRSh` (kreska z lewej, szerokość 0, przejście Instant, Appear → Hover po 0,05 s); „Po hover” na Mouse Enter przełącza na „Start”. Opóźnienie w akcji Mouse Enter (Zwykły, potem Hover po 0,03 s) nie działa we Framerze: opóźniona akcja przepada przy zmianie wariantu. Sprawdzone w Preview (1200, Home i /work): wejście od lewej, wyjście w prawo, szybki powrót od lewej, aktywna strona ze stałą kreską, kolory bez zmian.
+- Poprawka 2 (28.12, wieczorem): Piotr zauważył, że po zjechaniu kreska znikała nagle. Przyczyna: Framer nie animuje zmiany zaczepienia (lewy → prawy pin) ani zmiany rozmiaru do 0 (także 0,1%). Rozwiązanie: kreska `q9oL4CWzb` w torze „podkreślenie tor” `cWOR593Ul` (absolute, 1 px, Overflow Clip), zawsze pełnej szerokości; zmienia się tylko położenie przez piny: Zwykły i Start lewy -64 / prawy 64 px, Hover i Podkreślony 0 / 0, Po hover 64 / -64 px. Kreska wjeżdża od lewej i ucieka w prawo, a przycięcie daje wygląd rysowania i znikania. Uwaga: 64 px wystarcza dla Work / About / Contact przy obecnym stylu; dłuższy napis lub większy tekst wymaga większej wartości. Sprawdzone w Preview (1200, Home i /work).
+- Poprawka 3 (28.12): Piotr - znikanie za szybkie. „Po hover” ma teraz przejście 0,6 s (było 0,45 s), powrót do „Zwykły” po 0,65 s. Najechanie bez zmian (0,5 s). Sprawdzone w Preview, także szybki powrót kursora.
+- Poprawka 4 (28.12): Piotr - kreska ma odcinać się od koloru tekstu linku. Kreska `q9oL4CWzb` ma opacity 50% we wszystkich wariantach Nav link (także Podkreślony, czyli aktywna strona). Kolor dalej z tej samej zmiennej co tekst.
+
+## 2026-12-28 - About: odstęp kreska → „The Artist - tekst + zdjęcie” jak na Work (nieopublikowane)
+- **Piotr:** odległość sekcji „The Artist - tekst + zdjęcie” od kreski nad nią ma być taka sama jak sekcji „works-columns (parallax)” od kreski na Work. Wzorzec = Work, nie zmieniany.
+- **Work (odczyt z canvasu, od dolnej krawędzi `bar-line` do góry kolumn):** Desktop i Tablet 40 px (dolny padding `view-switch-bar`), Mobile large i Mobile small 67 px (20 px odstępu w pasku + 47 px górnego paddingu `work list`; w tym odstępie stoi Grid / List). Oba mobile mają to samo.
+- **About:** zmieniony tylko górny padding „Section 2” `sO7OTbyM1`: Desktop 24 → 0, Tablet 32 → 0, Phone 40 → 47. Odstęp od kreski: Desktop 64 → 40, Tablet 72 → 40, Phone 60 → 67 px (na D/T dokładnie 40,3, bo kreska stoi 40,3 px nad dołem intro). Kreski, intro i napisów w intro nie ruszano.
+- Liczone z wartości warstw, bez Preview. **Nie opublikowano** (Piotr 28.12: nie publikować).
