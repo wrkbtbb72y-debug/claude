@@ -5711,3 +5711,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Liczone z wartości warstw, bez Preview. **Nie opublikowano** (Piotr 28.12: nie publikować).
 - Poprawka 5 (28.12): Piotr - kreska 2 px wyżej, bliżej napisu. Tor `cWOR593Ul` ma bottom 2 px (było 0) we wszystkich wariantach.
 - Poprawka 6 (28.12): Piotr - kreska 1 px niżej. Tor `cWOR593Ul` ma bottom 1 px.
+
+## 2026-12-28 - Przełącznik Grid / List na Work: kreska jak w nawigacji
+
+- Prośba Piotra: taka sama odległość kreski od liter jak w linkach nawigacji i taka sama animacja na hover.
+- Nowy komponent „Zakładka widoku (Grid/List)” `FqrLWyQt0` (zmienna Label `HBWRSVFpk`). Warianty: Nieaktywna `jtF7clgtv` (Sans Buttons), Hover `ezqL3AUZj` (0,5 s), Po hover `H4aZSa2Rg` (0,6 s, po 0,65 s wraca do Nieaktywnej), Start `B9SK8kiGc` (przejściowy, po 0,05 s Hover), Aktywna `Q4SOH3Exo` (Sans Medium, stała kreska, bez interakcji). Mechanika jak w Nav link: rysowana kreska (SVG, opacity 0.8) przesuwana w przyciętym torze (tor bottom 5,5 px, wys. 4 px), piny -34 / 34 px, 0 / 0, 34 / -34 px. 34 px wystarcza dla „Grid” i „List”; dłuższy napis wymaga więcej.
+- Na Work w gallery-tab `w78pDJNZW` i list-tab `klgXCk_om` są po dwie instancje (aktywna i nieaktywna), widoczność ze zmiennej strony `yCNS6gv4T` jak wcześniej; kliknięcie dalej na ramce zakładki. Stare etykiety i SVG usunięte, padding zakładek 0. Kopia na stronie Design „Buttony” bez zmian.
+- Sprawdzone w Preview (1200 / 810 / 390): odległość od liter zgodna z nawigacją do ok. 0,5 px, animacja i przełączanie działają, nic nie przycięte. Nieopublikowane.
