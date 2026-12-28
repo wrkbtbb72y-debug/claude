@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Home, Practice: świnka częściej rusza głową (Piotr)
+- Zwrot głowy co 6 s zamiast co 12 s, więc przerwa między ruchami to 2,9 s (było 8,9 s). Głowa rusza się teraz przy każdym uniesieniu tułowia (było co drugie).
+- Tempo i zakres ruchu bez zmian. Zwrot nie nakłada się na mruganie głowy olmeckiej (też co 6 s).
+- Wartość: `LONG` w `tools/ruch-home/generate.mjs`. Wgrane na 3 szerokościach i w kopii na „grafiki” (`GpyEXcoqz`). Nieopublikowane.
+
 ## 2026-12-28 - Przejścia między stronami: najpierw znika stara strona, potem pojawiają się rysunki - ✅ decyzja Piotra („tak jest dobrze”), NIEOPUBLIKOWANE
 - **Prośba:** łagodniejsza zmiana stron; dotąd rysunki dwóch stron (Ewa i lew) przez chwilę nakładały się na siebie.
 - **Jest:** Page Effect na Home (Desktop `WQLkyLRf1`, All Pages): tylko Enter, opacity 0, **0,3 s**, delay 0, krzywa 0.27, 0, 0.51, 1.
