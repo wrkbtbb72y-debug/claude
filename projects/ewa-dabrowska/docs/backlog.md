@@ -29,6 +29,7 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 
 ## Jedna rysowana strzałka (2026-12-28)
 - [x] Hover „Explore Works”: wersja A, komponent `wci2F3QUS`.
+- [ ] Hover „Explore Works”: Piotr wybiera, czy przesuwa się cała strzałka (wdrożone), czy tylko grot.
 - [ ] Po obejrzeniu przez Piotra w Preview: usunąć ukryte `eBvZBRowr`, `W74JUWfVp`; podmienić przykład na „Buttony”. Ten sam hover dla „Read more” i „View selected works” - do pytania.
 - [x] „Explore Works” i „Read more” na Home.
 - [x] „View selected works” i przykłady na stronie Design „Buttony”.
