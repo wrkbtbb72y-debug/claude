@@ -175,7 +175,7 @@ Sekcja `sB2PiVwIF` miała 27 warstw, da się zejść do ok. 22 bez zmiany dział
   - Sprawdzone przy 1920, 1280, 820 i 393: mapa stoi, stopka ją nakrywa, link Contact, linki w stopce (komputer).
 - [x] **PRZYJĘTA 28.12 i przeniesiona na wszystkie strony, obie próby usunięte (decisions.md, 2026-12-28).** Próba 2: Locations odjeżdża do góry, stopka jedzie za nią, treść stopki z paralaksą. Samo nakrycie Piotr odrzucił. Strona `OACWuIbBf` `/work-proba-stopka-paralaksa` (Draft), szablon `mpHE4oUxu`, warstwa z efektem `aeEc2ioXh`. Szczegóły: decisions.md, 2026-12-28.
   - **Przyjęta:** na /work podpiąć szablon próby 2 (spacer 100vh bez zmian), potem usunąć obie strony próbne i szablon próby 1. **Odrzucona:** usunąć też szablon próby 2.
-- [ ] Robocza 4: pasek nawigacji bez tła jest nieczytelny nad ciemnymi zdjęciami przy scrollu w górę - decyzja Piotra.
+- [ ] ⏸ Robocza 4: pasek nawigacji bez tła jest nieczytelny nad ciemnymi zdjęciami przy scrollu w górę. Odłożone: białych napisów na razie nie robimy (Piotr 2026-12-28), nie pytać ponownie.
 - [x] ✅ 28.12 `/work/:slug`: „Back to Top” ma pusty link; ustawić przy przepinaniu roboczej 4 na wzór prac.
 - Ocena przed próbą: da się natywnie. Symulacja w przeglądarce na /work (1280, 820, 393, 375 × 600) działa: mapa stoi, stopka wjeżdża od dołu, długość strony, nawigacja nad stopką i link Contact bez zmian.
   - Szablon: „Footer” `Ov5Codofq` ze sticky bottom na **absolute, dół 0, z-index 9** (main ma 8). Tylko w kopii szablonu Navi-Footer, bo oryginał mają Home, About i strony prac.
