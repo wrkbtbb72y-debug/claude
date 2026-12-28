@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Przejścia między stronami: najpierw znika stara strona, potem pojawiają się rysunki - 🟡 próba, czeka na ocenę Piotra (NIEOPUBLIKOWANE)
+- **Prośba:** łagodniejsza zmiana stron; dotąd rysunki dwóch stron (Ewa i lew) przez chwilę nakładały się na siebie.
+- **Jest:** Page Effect na Home (Desktop `WQLkyLRf1`, All Pages): tylko Enter, opacity 0, **0,3 s**, delay 0, krzywa 0.27, 0, 0.51, 1.
+  Do tego nowy efekt Appear (on mount, opacity 0, **0,6 s, delay 0,3 s**, krzywa 0.44, 0, 0.56, 1) na ramkach rysunków: Work `DBzEnhWhR` (komputer, tablet) i `eC6DtYEe1` (telefony), About `tlQJg0rqY`. Linia ziemi bez efektu, więc stoi w miejscu.
+- **Powrót do poprzedniego:** Page Effect Enter opacity 0, **0,2 s**, delay 0, ta sama krzywa, bez Exit; usunąć Appear z trzech ramek powyżej (wcześniej go nie miały).
+- **Dlaczego bez Exit:** Page Effect obejmuje całą stronę razem z paskiem nawigacji. Exit + opóźniony Enter wygasiłby też pasek. Przy samym Enter stara strona leży pod spodem, a pasek jest na obu w tym samym miejscu, więc stoi (zmierzone klatka po klatce na nagraniu Piotra, ten sam mechanizm). Nie dodawać Exit.
+- **Skutek uboczny:** rysunki pojawiają się tak samo przy pierwszym wejściu i odświeżeniu strony.
+- Napisy w intro (delay 0,2 / 0,28 s) i Home bez zmian; strony prac mają tylko nowy czas Page Effect.
+- Sprawdzone w Preview (tablet, Chrome): kolejność na próbie zwolnionej 8 razy (Work, About), a w docelowym tempie stan końcowy Home → Work → About. Samej płynności w docelowym tempie, telefonu, komputera i Safari nie oglądano w ruchu.
+
 ## 2026-12-28 - Home, Hero: link „Explore Works” działa (prośba Piotra), hover: wydłuża się strzałka
 - **Link do Work był ustawiony, ale nie dało się w niego kliknąć:** przezroczysta ramka zdjęcia `pGkiHBdZx` „photo wrapper” leży nad napisem i łapała kliknięcia i hover. Ustawione na niej **Pointer events: none** (3 szerokości), wygląd bez zmian. Nie przywracać auto.
 - Sprawdzone na opublikowanej stronie w oknie 1024 px: przed zmianą kursor trafia w „photo wrapper”, po wyłączeniu w tej ramce trafia w link. We Framerze na canvasie; Preview nie. Strzałka sama nie jest klikalna. Nieopublikowane.
