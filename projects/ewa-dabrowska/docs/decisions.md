@@ -21,7 +21,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 - Wdrożone; sprawdzone na zrzutach canvasu Desktop: Home, Work, About, `/work/:slug`, robocza 4.
 - **Nie zmieniają koloru (własny kolor na warstwie):** 48 px: tytuły Work i About, tytuł pracy u góry strony. Serif L: zdanie pod hero i cytat na Home, Media / Themes / Materials, mail w stopce, „Discover the art on site” i nazwy na kafelkach miejsc, nazwa pracy w Details. Serif M: 4 tytuły Practice (jedyne użycie). Serif S: nazwy w widoku List i dymkach. Statement: lead na About. XS: opis na roboczej 4.
-- Na About nie zmienia się więc nic. Przekolorowanie tych warstw na próbę: zaproponowane Piotrowi; najpierw zapisać ich kolory.
+- **Te warstwy też pokolorowane na próbę** (decyzja koordynatora, 28.12). Oryginalne kolory każdej warstwy, breakpointu i wariantu: `docs/kolory-serif-oryginaly.json`. Przywracanie: najpierw wiersz z samym ID warstwy, potem jej wersje breakpointów / wariantów, na końcu porównać wszystkie z plikiem.
+- Wyjątek: zdanie pod hero (`uhIbD45Iz`, tryb Difference) dostało kolor odwrócony `rgb(208, 144, 21)`, żeby na białym tle wyglądało na niebieskie.
+- Bez zmian: strona Design „Buttony” (tylko warstwy z własnym kolorem).
 
 ### 2026-12-28 · Practice na Home: tytuły w nowym Serif M - 🟡 próba, ocenia Piotr (we Framerze, NIEOPUBLIKOWANE)
 - **Prośba Piotra:** tytuły są za małe; dodał pośredni styl Serif M (`z2K7O_qxH`, 28 / 24 / 20, 120%, h3) i przemianował pozostałe (aktualne nazwy: `design-system.md`).

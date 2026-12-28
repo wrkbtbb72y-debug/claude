@@ -6,7 +6,7 @@
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
 ## ⚠ NAJPIERW, PRZED PUBLIKACJĄ (2026-12-28)
-- [ ] **Przywrócić oryginalne kolory 7 stylów Serif** (tymczasowe kolory do podglądu). Wartości: `decisions.md` 28.12 „Style Serif: tymczasowe kolory”. Czekać na sygnał Piotra, ale nie publikować przed przywróceniem.
+- [ ] **Przywrócić oryginalne kolory 7 stylów Serif i warstw z `docs/kolory-serif-oryginaly.json`** (tymczasowe kolory do podglądu). Wartości: `decisions.md` 28.12 „Style Serif: tymczasowe kolory”. Czekać na sygnał Piotra, ale nie publikować przed przywróceniem.
 - [ ] Serif M na tytułach Practice: Piotr ocenia próbę i rozmiary na tablecie i telefonie (propozycja 28 / 26 / 24).
 - [ ] Dwa style mają nazwę „Serif XL” (132 px i 48 px): nazwy ustala Piotr.
 

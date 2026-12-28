@@ -1,0 +1,770 @@
+[
+{
+"id": "uhIbD45Iz",
+"gdzie": "Home",
+"warstwa": "Main text · difference",
+"wariant": "Desktop",
+"styl": "XPPeAIioJ",
+"kolor": "rgb(255, 255, 255)"
+},
+{
+"id": "pQ60RKsXouhIbD45Iz",
+"gdzie": "Home",
+"warstwa": "Main text · difference",
+"wariant": "Tablet",
+"styl": "XPPeAIioJ",
+"kolor": "rgb(255, 255, 255)"
+},
+{
+"id": "lMfzssFrBuhIbD45Iz",
+"gdzie": "Home",
+"warstwa": "Main text · difference",
+"wariant": "Phone",
+"styl": "XPPeAIioJ",
+"kolor": "rgb(255, 255, 255)"
+},
+{
+"id": "qt9sZsl_v",
+"gdzie": "Home",
+"warstwa": "quote-text",
+"wariant": "Desktop",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "pQ60RKsXoqt9sZsl_v",
+"gdzie": "Home",
+"warstwa": "quote-text",
+"wariant": "Tablet",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "lMfzssFrBqt9sZsl_v",
+"gdzie": "Home",
+"warstwa": "quote-text",
+"wariant": "Phone",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "eQnp7iU3E",
+"gdzie": "Home",
+"warstwa": "practice-title-01",
+"wariant": "Desktop",
+"styl": "z2K7O_qxH",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "pQ60RKsXoeQnp7iU3E",
+"gdzie": "Home",
+"warstwa": "practice-title-01",
+"wariant": "Tablet",
+"styl": "z2K7O_qxH",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "lMfzssFrBeQnp7iU3E",
+"gdzie": "Home",
+"warstwa": "practice-title-01",
+"wariant": "Phone",
+"styl": "z2K7O_qxH",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "L4WzE34CX",
+"gdzie": "Home",
+"warstwa": "practice-title-02",
+"wariant": "Desktop",
+"styl": "z2K7O_qxH",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "pQ60RKsXoL4WzE34CX",
+"gdzie": "Home",
+"warstwa": "practice-title-02",
+"wariant": "Tablet",
+"styl": "z2K7O_qxH",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "lMfzssFrBL4WzE34CX",
+"gdzie": "Home",
+"warstwa": "practice-title-02",
+"wariant": "Phone",
+"styl": "z2K7O_qxH",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "Iq9fCk4PE",
+"gdzie": "Home",
+"warstwa": "practice-title-03",
+"wariant": "Desktop",
+"styl": "z2K7O_qxH",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "pQ60RKsXoIq9fCk4PE",
+"gdzie": "Home",
+"warstwa": "practice-title-03",
+"wariant": "Tablet",
+"styl": "z2K7O_qxH",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "lMfzssFrBIq9fCk4PE",
+"gdzie": "Home",
+"warstwa": "practice-title-03",
+"wariant": "Phone",
+"styl": "z2K7O_qxH",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "zmFpg1F1q",
+"gdzie": "Home",
+"warstwa": "practice-title-04",
+"wariant": "Desktop",
+"styl": "z2K7O_qxH",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "pQ60RKsXozmFpg1F1q",
+"gdzie": "Home",
+"warstwa": "practice-title-04",
+"wariant": "Tablet",
+"styl": "z2K7O_qxH",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "lMfzssFrBzmFpg1F1q",
+"gdzie": "Home",
+"warstwa": "practice-title-04",
+"wariant": "Phone",
+"styl": "z2K7O_qxH",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "Pusf_SNpC",
+"gdzie": "Słowo cytatu Home (komponent)",
+"warstwa": "słowo",
+"wariant": "Jasne",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "Y1KOcY6PLPusf_SNpC",
+"gdzie": "Słowo cytatu Home (komponent)",
+"warstwa": "słowo",
+"wariant": "Białe",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-qchUt9AVM)"
+},
+{
+"id": "hpqjD0NJd",
+"gdzie": "Work",
+"warstwa": "Title (lista)",
+"wariant": "Desktop",
+"styl": "Q3bQosXBo",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "eVsIWaTfQhpqjD0NJd",
+"gdzie": "Work",
+"warstwa": "Title (lista)",
+"wariant": "Tablet",
+"styl": "Q3bQosXBo",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "oDR5W1m24hpqjD0NJd",
+"gdzie": "Work",
+"warstwa": "Title (lista)",
+"wariant": "Phone",
+"styl": "Q3bQosXBo",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "kmO2Y0n7v",
+"gdzie": "Work",
+"warstwa": "statement (H1)",
+"wariant": "Desktop",
+"styl": "SMF_u1Uak",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "eVsIWaTfQkmO2Y0n7v",
+"gdzie": "Work",
+"warstwa": "statement (H1)",
+"wariant": "Tablet",
+"styl": "SMF_u1Uak",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "oDR5W1m24kmO2Y0n7v",
+"gdzie": "Work",
+"warstwa": "statement (H1)",
+"wariant": "Phone",
+"styl": "SMF_u1Uak",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "MqTbS0Dhd",
+"gdzie": "Work",
+"warstwa": "Discover the art on site",
+"wariant": "Desktop",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-y6um7al0w, rgb(27, 27, 27))"
+},
+{
+"id": "eVsIWaTfQMqTbS0Dhd",
+"gdzie": "Work",
+"warstwa": "Discover the art on site",
+"wariant": "Tablet",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-y6um7al0w, rgb(27, 27, 27))"
+},
+{
+"id": "oDR5W1m24MqTbS0Dhd",
+"gdzie": "Work",
+"warstwa": "Discover the art on site",
+"wariant": "Phone",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-y6um7al0w, rgb(27, 27, 27))"
+},
+{
+"id": "tBi7njlhK",
+"gdzie": "Work",
+"warstwa": "Discover the art on site",
+"wariant": "Desktop",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-y6um7al0w, rgb(27, 27, 27))"
+},
+{
+"id": "eVsIWaTfQtBi7njlhK",
+"gdzie": "Work",
+"warstwa": "Discover the art on site",
+"wariant": "Tablet",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-y6um7al0w, rgb(27, 27, 27))"
+},
+{
+"id": "oDR5W1m24tBi7njlhK",
+"gdzie": "Work",
+"warstwa": "Discover the art on site",
+"wariant": "Phone",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-y6um7al0w, rgb(27, 27, 27))"
+},
+{
+"id": "Y27yp0ON4",
+"gdzie": "Locations tile (komponent)",
+"warstwa": "title",
+"wariant": "Desktop",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-y6um7al0w, rgb(27, 27, 27))"
+},
+{
+"id": "ZjpzlqB7oY27yp0ON4",
+"gdzie": "Locations tile (komponent)",
+"warstwa": "title",
+"wariant": "Tablet",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-y6um7al0w, rgb(27, 27, 27))"
+},
+{
+"id": "fLsQZm3moY27yp0ON4",
+"gdzie": "Locations tile (komponent)",
+"warstwa": "title",
+"wariant": "Phone",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-y6um7al0w, rgb(27, 27, 27))"
+},
+{
+"id": "ZGuGpUgzZ",
+"gdzie": "About",
+"warstwa": "statement (H1)",
+"wariant": "Desktop",
+"styl": "SMF_u1Uak",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "PF3Ja7o5PZGuGpUgzZ",
+"gdzie": "About",
+"warstwa": "statement (H1)",
+"wariant": "Tablet",
+"styl": "SMF_u1Uak",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "HQkBcs2hPZGuGpUgzZ",
+"gdzie": "About",
+"warstwa": "statement (H1)",
+"wariant": "Phone",
+"styl": "SMF_u1Uak",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "N6gdawDie",
+"gdzie": "About",
+"warstwa": "lead",
+"wariant": "Desktop",
+"styl": "rUQ4NsN7M",
+"kolor": "var(--token-y6um7al0w, rgb(27, 27, 27))"
+},
+{
+"id": "PF3Ja7o5PN6gdawDie",
+"gdzie": "About",
+"warstwa": "lead",
+"wariant": "Tablet",
+"styl": "rUQ4NsN7M",
+"kolor": "var(--token-y6um7al0w, rgb(27, 27, 27))"
+},
+{
+"id": "HQkBcs2hPN6gdawDie",
+"gdzie": "About",
+"warstwa": "lead",
+"wariant": "Phone",
+"styl": "rUQ4NsN7M",
+"kolor": "var(--token-y6um7al0w, rgb(27, 27, 27))"
+},
+{
+"id": "IeTaBB_Xd",
+"gdzie": "About",
+"warstwa": "tytuł Media / Themes / Materials",
+"wariant": "Desktop",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "PF3Ja7o5PIeTaBB_Xd",
+"gdzie": "About",
+"warstwa": "tytuł Media / Themes / Materials",
+"wariant": "Tablet",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "HQkBcs2hPIeTaBB_Xd",
+"gdzie": "About",
+"warstwa": "tytuł Media / Themes / Materials",
+"wariant": "Phone",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "CWWr3QrcC",
+"gdzie": "About",
+"warstwa": "tytuł Media / Themes / Materials",
+"wariant": "Desktop",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "PF3Ja7o5PCWWr3QrcC",
+"gdzie": "About",
+"warstwa": "tytuł Media / Themes / Materials",
+"wariant": "Tablet",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "HQkBcs2hPCWWr3QrcC",
+"gdzie": "About",
+"warstwa": "tytuł Media / Themes / Materials",
+"wariant": "Phone",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "jHh76mFF9",
+"gdzie": "About",
+"warstwa": "tytuł Media / Themes / Materials",
+"wariant": "Desktop",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "PF3Ja7o5PjHh76mFF9",
+"gdzie": "About",
+"warstwa": "tytuł Media / Themes / Materials",
+"wariant": "Tablet",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "HQkBcs2hPjHh76mFF9",
+"gdzie": "About",
+"warstwa": "tytuł Media / Themes / Materials",
+"wariant": "Phone",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "fcweGxiW8",
+"gdzie": "Słowo leadu (komponent)",
+"warstwa": "słowo",
+"wariant": "Jasne",
+"styl": "rUQ4NsN7M",
+"kolor": "var(--token-y6um7al0w, rgb(27, 27, 27))"
+},
+{
+"id": "u9xSzeUF_fcweGxiW8",
+"gdzie": "Słowo leadu (komponent)",
+"warstwa": "słowo",
+"wariant": "Czarne",
+"styl": "rUQ4NsN7M",
+"kolor": "var(--token-y6um7al0w, rgb(27, 27, 27))"
+},
+{
+"id": "cytPwhT64",
+"gdzie": "Archiwum strony pracy",
+"warstwa": "Title (EN)",
+"wariant": "Desktop",
+"styl": "SMF_u1Uak",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "pMXHuYRoDcytPwhT64",
+"gdzie": "Archiwum strony pracy",
+"warstwa": "Title (EN)",
+"wariant": "Tablet",
+"styl": "SMF_u1Uak",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "R8PTYx1SJcytPwhT64",
+"gdzie": "Archiwum strony pracy",
+"warstwa": "Title (EN)",
+"wariant": "Phone",
+"styl": "SMF_u1Uak",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "wVjEKuoYh",
+"gdzie": "Archiwum strony pracy",
+"warstwa": "Short text (gdy brak opisu)",
+"wariant": "Desktop",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-y6um7al0w)"
+},
+{
+"id": "pMXHuYRoDwVjEKuoYh",
+"gdzie": "Archiwum strony pracy",
+"warstwa": "Short text (gdy brak opisu)",
+"wariant": "Tablet",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-y6um7al0w)"
+},
+{
+"id": "R8PTYx1SJwVjEKuoYh",
+"gdzie": "Archiwum strony pracy",
+"warstwa": "Short text (gdy brak opisu)",
+"wariant": "Phone",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-y6um7al0w)"
+},
+{
+"id": "rC8yEJrH2",
+"gdzie": "Archiwum strony pracy",
+"warstwa": "Short text (duży)",
+"wariant": "Desktop",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "pMXHuYRoDrC8yEJrH2",
+"gdzie": "Archiwum strony pracy",
+"warstwa": "Short text (duży)",
+"wariant": "Tablet",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "R8PTYx1SJrC8yEJrH2",
+"gdzie": "Archiwum strony pracy",
+"warstwa": "Short text (duży)",
+"wariant": "Phone",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "Iw3Ibuid0",
+"gdzie": "Navi-Footer (szablon)",
+"warstwa": "email-text",
+"wariant": "email-row",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "hNXa7TrCj",
+"gdzie": "Navi-Footer (szablon)",
+"warstwa": "email-text",
+"wariant": "Desktop",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "HP104kvZBhNXa7TrCj",
+"gdzie": "Navi-Footer (szablon)",
+"warstwa": "email-text",
+"wariant": "Tablet",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "JtKXhT5kRhNXa7TrCj",
+"gdzie": "Navi-Footer (szablon)",
+"warstwa": "email-text",
+"wariant": "Tablet landscape",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "WqXfnilYrhNXa7TrCj",
+"gdzie": "Navi-Footer (szablon)",
+"warstwa": "email-text",
+"wariant": "Phone S",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3, rgb(27, 27, 27))"
+},
+{
+"id": "GDlXufqns",
+"gdzie": "hover ostateczny (komponent)",
+"warstwa": "Title",
+"wariant": "Rest",
+"styl": "Q3bQosXBo",
+"kolor": "var(--token-ddd15e2b-5a19-4c64-b16d-584d754d4ba3)"
+},
+{
+"id": "vEl0BTgpxGDlXufqns",
+"gdzie": "hover ostateczny (komponent)",
+"warstwa": "Title",
+"wariant": "Active",
+"styl": "Q3bQosXBo",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "yyOLI6glYGDlXufqns",
+"gdzie": "hover ostateczny (komponent)",
+"warstwa": "Title",
+"wariant": "Rest tablet",
+"styl": "Q3bQosXBo",
+"kolor": "var(--token-ddd15e2b-5a19-4c64-b16d-584d754d4ba3)"
+},
+{
+"id": "ngNGxoTqKGDlXufqns",
+"gdzie": "hover ostateczny (komponent)",
+"warstwa": "Title",
+"wariant": "Active tablet",
+"styl": "Q3bQosXBo",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "DIYty73hC",
+"gdzie": "hover ostateczny (auto) (komponent)",
+"warstwa": "Title",
+"wariant": "Rest",
+"styl": "Q3bQosXBo",
+"kolor": "var(--token-ddd15e2b-5a19-4c64-b16d-584d754d4ba3)"
+},
+{
+"id": "mz310D2zuDIYty73hC",
+"gdzie": "hover ostateczny (auto) (komponent)",
+"warstwa": "Title",
+"wariant": "Active",
+"styl": "Q3bQosXBo",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "Lp9qkVX1GDIYty73hC",
+"gdzie": "hover ostateczny (auto) (komponent)",
+"warstwa": "Title",
+"wariant": "Rest tablet",
+"styl": "Q3bQosXBo",
+"kolor": "var(--token-ddd15e2b-5a19-4c64-b16d-584d754d4ba3)"
+},
+{
+"id": "HqDjZsrdIDIYty73hC",
+"gdzie": "hover ostateczny (auto) (komponent)",
+"warstwa": "Title",
+"wariant": "Active tablet",
+"styl": "Q3bQosXBo",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "j4dMI19VL",
+"gdzie": "hover ostateczny (auto, nad wierszem) (komponent)",
+"warstwa": "Title",
+"wariant": "Rest",
+"styl": "Q3bQosXBo",
+"kolor": "var(--token-ddd15e2b-5a19-4c64-b16d-584d754d4ba3)"
+},
+{
+"id": "nEc9giQDrj4dMI19VL",
+"gdzie": "hover ostateczny (auto, nad wierszem) (komponent)",
+"warstwa": "Title",
+"wariant": "Active",
+"styl": "Q3bQosXBo",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "E6tPpCf2Nj4dMI19VL",
+"gdzie": "hover ostateczny (auto, nad wierszem) (komponent)",
+"warstwa": "Title",
+"wariant": "Rest tablet",
+"styl": "Q3bQosXBo",
+"kolor": "var(--token-ddd15e2b-5a19-4c64-b16d-584d754d4ba3)"
+},
+{
+"id": "liAmzakTIj4dMI19VL",
+"gdzie": "hover ostateczny (auto, nad wierszem) (komponent)",
+"warstwa": "Title",
+"wariant": "Active tablet",
+"styl": "Q3bQosXBo",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "tQY4eYMKt",
+"gdzie": "Robocza 4",
+"warstwa": "tytuł EN (H1)",
+"wariant": "Desktop",
+"styl": "SMF_u1Uak",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "JtWn81hyrtQY4eYMKt",
+"gdzie": "Robocza 4",
+"warstwa": "tytuł EN (H1)",
+"wariant": "Tablet",
+"styl": "SMF_u1Uak",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "DLiWQQWz3tQY4eYMKt",
+"gdzie": "Robocza 4",
+"warstwa": "tytuł EN (H1)",
+"wariant": "Phone",
+"styl": "SMF_u1Uak",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "ndUCVYkpc",
+"gdzie": "Robocza 4",
+"warstwa": "nazwa pracy",
+"wariant": "Desktop",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "JtWn81hyrndUCVYkpc",
+"gdzie": "Robocza 4",
+"warstwa": "nazwa pracy",
+"wariant": "Tablet",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "DLiWQQWz3ndUCVYkpc",
+"gdzie": "Robocza 4",
+"warstwa": "nazwa pracy",
+"wariant": "Phone",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "rbuJh9V3y",
+"gdzie": "Robocza 4",
+"warstwa": "opis pracy",
+"wariant": "Desktop",
+"styl": "dF0AvVlI9",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "JtWn81hyrrbuJh9V3y",
+"gdzie": "Robocza 4",
+"warstwa": "opis pracy",
+"wariant": "Tablet",
+"styl": "dF0AvVlI9",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "DLiWQQWz3rbuJh9V3y",
+"gdzie": "Robocza 4",
+"warstwa": "opis pracy",
+"wariant": "Phone",
+"styl": "dF0AvVlI9",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "JHTwsyo1K",
+"gdzie": "Strona pracy /work/:slug",
+"warstwa": "tytuł EN (H1)",
+"wariant": "Desktop",
+"styl": "SMF_u1Uak",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "qcYuQF3lfJHTwsyo1K",
+"gdzie": "Strona pracy /work/:slug",
+"warstwa": "tytuł EN (H1)",
+"wariant": "Tablet",
+"styl": "SMF_u1Uak",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "DODnGYGhzJHTwsyo1K",
+"gdzie": "Strona pracy /work/:slug",
+"warstwa": "tytuł EN (H1)",
+"wariant": "Phone",
+"styl": "SMF_u1Uak",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "gtjOA8qZZ",
+"gdzie": "Strona pracy /work/:slug",
+"warstwa": "nazwa pracy",
+"wariant": "Desktop",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "qcYuQF3lfgtjOA8qZZ",
+"gdzie": "Strona pracy /work/:slug",
+"warstwa": "nazwa pracy",
+"wariant": "Tablet",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "DODnGYGhzgtjOA8qZZ",
+"gdzie": "Strona pracy /work/:slug",
+"warstwa": "nazwa pracy",
+"wariant": "Phone",
+"styl": "XPPeAIioJ",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "oj_RvS8MK",
+"gdzie": "Strona pracy /work/:slug",
+"warstwa": "opis pracy",
+"wariant": "Desktop",
+"styl": "dF0AvVlI9",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "qcYuQF3lfoj_RvS8MK",
+"gdzie": "Strona pracy /work/:slug",
+"warstwa": "opis pracy",
+"wariant": "Tablet",
+"styl": "dF0AvVlI9",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+},
+{
+"id": "DODnGYGhzoj_RvS8MK",
+"gdzie": "Strona pracy /work/:slug",
+"warstwa": "opis pracy",
+"wariant": "Phone",
+"styl": "dF0AvVlI9",
+"kolor": "var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)"
+}
+]
