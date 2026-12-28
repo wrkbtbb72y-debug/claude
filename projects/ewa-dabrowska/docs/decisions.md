@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Zdjęcia z folderu wetransfer/images porównane z CMS, 12 dopisanych do starego pola Gallery (Piotr) - NIEOPUBLIKOWANE
+- **Prośba:** sprawdzić, czy wszystkie zdjęcia z folderu na komputerze Piotra (78) są w CMS Works przy swoich pracach, bez duplikatów pod inną nazwą lub w innym kadrze.
+- **Wynik:** 52 już są (także inny kadr, rozmiar lub kolor), 12 dodanych, 9 czeka na decyzję Piotra, 5 z pracy Obsesja, której w CMS nie ma.
+- **Dodane na koniec Gallery `FWmJ_rvoi`:** Do siebie 9 (warstwy 1, 2, 3 i profil twarzy), Państwo Gąbczakowie 1 (dłoń), Wszechkarmicielka 1 (cała maciora, pion), Rzeźby kameralne 1 (płaskorzeźba z przodu). Alty po angielsku. Okładki, kolejność i pozostałe pola bez zmian.
+- **Nie widać ich na stronie:** Gallery pokazuje tylko 2 pierwsze zdjęcia w hoverze listy na Work. Strona pracy bierze zdjęcia z Photo 1, Photo 2 i Project page gallery `LQu8DwI5z` (przy 4+ slajder pokazuje tylko 4 pierwsze, kadr 3:2).
+- **Niedodane, zdjęte 09.12 na prośbę Piotra:** Do siebie dłoń, Pełzacze 6, Herd fot. A. Aubry, Kłos DSC03288, Słoneczny Stwór „stwór 1”. Pliki są w zasobach Framera (nazwy: wpis z 09.12).
+- **Niedodane, bardzo podobne do dodanych:** Do siebie „2warstwa…rzeźba” i „3warstwa…całość” (to osobne ujęcia, nie kadry tego samego zdjęcia).
+- **Niedodane, zgoda:** Wszechkarmicielka, fot. Kaja Tarłowska 2 i 6.
+- **Powtórki, które już były w CMS (nieusuwane):** Rzeźby kameralne, bogini od strony głowy dwa razy (`kO6QeKt4`, `UaR431MJ`); Słoneczny Stwór, to samo ujęcie w dwóch kadrach (`32Ajszwd` w Gallery, `phAlVVob` w Photo 1) oraz `upB90nOT` jako Photo 2 i w galerii strony pracy. Państwo Gąbczakowie: `I85fr5xi` w Gallery leży na boku. Bogini od tyłu jest tylko jako mały plik 598 × 413 (w folderze jest 2400 × 1600).
+- **Sprawdzone:** porównanie punktów obrazu (SIFT, też odbicia) i obejrzenie wszystkich zdjęć; po zapisie liczby zdjęć, brak powtórzeń, stare wpisy bez zmian. Podgląd: pliki projektu, `ewa-dabrowska/zdjecia-cms/zdjecia-do-decyzji.jpg`.
+
 ## 2026-12-28 - Strona pracy Herd: wideo zamiast drugiego szerokiego zdjęcia (Piotr) - we Framerze, NIEOPUBLIKOWANE
 - Plik Piotra `dziki1.MP4` (1920 × 1080, 50 kl./s, 30 s, 269 MB) zmniejszony do 1600 × 900, 25 kl./s, bez dźwięku, **5,0 MB** (limit transferu). Oryginał na komputerze Piotra nieruszony.
 - **Natywnie, z CMS:** nowe pola Works „Photo 2 video”, „Photo 2 video first frame”, „Photo 2 video description”. Pole wideo wypełnione = wideo zamiast zdjęcia 2; puste = zdjęcie jak dotąd. Wypełnione tylko w Herd. Powrót do zdjęcia: wyczyścić pole wideo (Photo 2 w Herd zostało w CMS).
