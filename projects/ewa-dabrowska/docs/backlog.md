@@ -28,7 +28,7 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 - [ ] `/2.-work` i `/3.-about`: przywrócić `/work` i `/about` (za zgodą Piotra).
 
 ## Jedna rysowana strzałka (2026-12-28)
-- [x] Hover „Explore Works”: wydłuża się strzałka, ogonek stoi (komponent `wci2F3QUS`).
+- [x] Hover „Explore Works”: grot jedzie do przodu, ogonek lekko się skraca (komponent `wci2F3QUS`).
 - [ ] Home, tablet: zdjęcie w Hero zasłania „&” i „Explore” (zapytać Piotra, czy tak ma być).
 - [ ] Po obejrzeniu przez Piotra w Preview: usunąć ukryte `eBvZBRowr`, `W74JUWfVp`; podmienić przykład na „Buttony”. Ten sam hover dla „Read more” i „View selected works” - do pytania.
 - [x] „Explore Works” i „Read more” na Home.
