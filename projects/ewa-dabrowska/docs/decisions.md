@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Home, Practice: poprawiona świnka - 🟡 propozycja, czeka na wybór Piotra (na Home nic nie zmienione)
+- **Wzór:** mała świnka w intro na Work (`kp_KWRP8Q`, grupa „Dzik mały” `aw61uUq3Y`, 91 px): ucho kończy się na konturze, 7 kresek szczeciny,
+  3 rzędy fal (6 + 10 + 7). Duża (150 px): 9 kresek, 4 rzędy (9 + 11 + 10 + 10). 14.12 obie miały po 24 ścieżki, dziś mała ma 20, duża 23.
+- Świnka na Home (100 px) ma gęstość dużej, 10 kresek (pierwsza wchodzi w ucho), a ucho wchodzi w ciało.
+- **Propozycje:** A = układ małej świnki 1:1; B = 3 rzędy z równymi, szerszymi falkami (6 + 8 + 7), polecana. W obu szczecina zaczyna się na konturze,
+  a kreski na nogach dochodzą do boków. Uszy w ruchu: we wszystkich 120 klatkach na konturze (odstęp do 0,01 j.; obecnie do 1,95 j.).
+- Pliki: `tools/ruch-home/generate.mjs` tworzy `propozycja-boar-wzor-*` (A) i `propozycja-boar-rzadsze-*` (B). Po wyborze wkleić do `ylZjdNRp7`,
+  `lMfzssFrBylZjdNRp7` i kopii `GpyEXcoqz`.
+
 ## 2026-12-28 - Home, Sound: głowy śpiewaków 10% większe (Piotr)
 - Głowy, oczy i usta, skalowane od dołu głowy, więc szyja dalej łączy się z ciałem. Ciała, grubość linii i ruch bez zmian.
 - Usta to osobne warstwy: ramki 6,6% x 12,1% (było 6 x 11), wyżej o ok. 0,75 p.p.; kreska ust 0,704, telefon 0,806 (na ekranie ta sama grubość).

@@ -104,7 +104,7 @@ for (let n = 1; n <= 6; n++) { t2.push(3.9 + n / 10); u2.push(1 - ease(n / 6)) }
 const at = (ts, vs, t) => { let v = vs[0]; ts.forEach((x, i) => { if (x <= t + 1e-6) v = vs[i] }); return v }
 const all = [...new Set([...times, ...times.map((t) => t + CYC), ...t2].map((t) => +t.toFixed(2)))].sort((a, b) => a - b)
 const keys = (ts) => ` keyTimes="${ts.map((t) => +(t / LONG).toFixed(5)).join(";")}"`
-const head = (a, b) => HEAD.map(([thin, p, q, late]) => `<path stroke-width="${thin ? b : a}" d="${p}"${late ? ' opacity="0"' : ""}>${anim(u2.map((u) => mix(p, q, u)), LONG, keys(t2))}${late ? `<animate attributeName="opacity" dur="${LONG}s" repeatCount="indefinite" calcMode="discrete"${keys(t2)} values="${u2.map((u) => (u < 0.1 ? 0 : 1)).join(";")}"/>` : ""}</path>`).join("")
+const head = (a, b, set = HEAD) => set.map(([thin, p, q, late]) => `<path stroke-width="${thin ? b : a}" d="${p}"${late ? ' opacity="0"' : ""}>${anim(u2.map((u) => mix(p, q, u)), LONG, keys(t2))}${late ? `<animate attributeName="opacity" dur="${LONG}s" repeatCount="indefinite" calcMode="discrete"${keys(t2)} values="${u2.map((u) => (u < 0.1 ? 0 : 1)).join(";")}"/>` : ""}</path>`).join("")
 // ramka wyzsza o 6 px u gory (przy 106 x 68), dol bez zmian; skala bez zmian (0.9907)
 const EXTRA = 6 * (107 / 106)
 const boar = (a, b) => svg(`2.5 ${f(6.5 - EXTRA)} 107 ${f(68.5 + EXTRA)}`, 106, 74, `<path stroke-width="${a}" d="${BODY}">${anim(all.map((t) => body(at(times, hs, t % CYC), at(t2, u2, t))), LONG, keys(all))}</path><path stroke-width="${b}" d="${LEGS}"/><g>${move}<path stroke-width="${b}" d="${UPPER_THIN}"/>${head(a, b)}</g>`)
@@ -127,5 +127,32 @@ for (let n = 1; n <= 7; n++) { t3.push(1.9 + n / 10); u3.push(1 - ease(n / 7)) }
 const kt3 = ` begin="${START}s" keyTimes="${t3.map((t) => +(t / BLINK).toFixed(5)).join(";")}"`
 const show = (min) => `<animate attributeName="opacity" dur="${BLINK}s" repeatCount="indefinite" calcMode="discrete"${kt3} values="${u3.map((u) => (u < min ? 0 : 1)).join(";")}"/>`
 const olmec = (a, b) => svg("0 0 66 64", 66, 64, `<path stroke-width="${a}" d="${OLMEC_THICK}"/><path stroke-width="${b}" d="${OLMEC_THIN}"/><g stroke-width="${b}" opacity="0">${show(0.01)}${LIDS.map(([p, q, iris]) => `<path d="${p}">${anim(u3.map((u) => mix(p, q, u)), BLINK, kt3)}${iris ? show(0.6) : ""}</path>`).join("")}</g>`)
-const files = { "singers-desktop": singers(0.841, 0.774, 0.658), "singers-phone": singers(0.962, 0.887, 0.754), "boar-desktop": boar(1.01, 0.93), "boar-phone": boar(1.044, 0.962), "olmec-desktop": olmec(1, 0.922), "olmec-phone": olmec(1.035, 0.954) }
+
+// ---- dzik, propozycja (Piotr 28.12): wzor recznie poprawionej malej swinki ze Stada na Work (wektor kp_KWRP8Q, "Dzik mały") ----
+// Ma ona prawie te sama wielkosc co dzik na Home (91 i 100 px): ucho konczy sie na konturze, 7 kresek szczeciny, 3 rzedy fal.
+// Na Home byl do tej pory wzor duzej swinki (150 px): 10 kresek i 4 rzedy, stad zageszczenie.
+const bez = (p, t) => [0, 1].map((k) => (1 - t) ** 3 * p[0][k] + 3 * (1 - t) ** 2 * t * p[1][k] + 3 * (1 - t) * t * t * p[2][k] + t ** 3 * p[3][k])
+const onX = (p, x) => { let a = 0, b = 1; for (let n = 0; n < 40; n++) { const m = (a + b) / 2; if (bez(p, m)[0] < x) a = m; else b = m } return a }
+const pt = (q) => `${f(q[0])} ${f(q[1])}`
+const BROW = [[9, 37], [12, 29], [19, 25], [29, 21]], BROW_TURN = [[11.5, 35.5], [13, 28.5], [20, 24.5], [29, 21]], BACK = [[29, 21], [41, 15], [61, 13], [77, 17]]
+const back = (x) => bez(BACK, onX(BACK, x))
+// podstawa drugiego ucha lezy na konturze w tym samym punkcie krzywej w profilu i po zwrocie, wiec trzyma sie go w kazdej klatce
+const eT = [20.8, 27.8].map((x) => onX(BROW_TURN, x)), [e0, e1] = eT.map((t) => bez(BROW, t)), [f0, f1] = eT.map((t) => bez(BROW_TURN, t))
+const mid = (k) => [e0[0] + (e1[0] - e0[0]) * k, e0[1] + (e1[1] - e0[1]) * k]
+const EARS = [
+  `M${pt(back(30))}L32.6 11.9C33 10.4 34.1 10.2 35.1 11.3L${pt(back(39))}`, `M${pt(back(31.5))}L34.6 11.3C35.1 9.9 36.2 9.8 37.1 11L${pt(back(40.5))}`,
+  `M${pt(e0)}L${pt(mid(0.2))}C${pt(mid(0.35))} ${pt(mid(0.5))} ${pt(mid(0.65))}L${pt(e1)}`, `M${pt(f0)}L21.3 15.6C21.5 14.2 22.6 13.9 23.5 14.9L${pt(f1)}`,
+]
+const HEAD_NEW = HEAD.map((h, i) => (i === 1 ? [1, EARS[0], EARS[1], 0] : i === 2 ? [1, EARS[2], EARS[3], 1] : h))
+// kresek szczeciny jest 7 i kazda zaczyna sie dokladnie na konturze grzbietu
+const RUMP = [[77, 17], [91, 20], [101, 29], [101, 41]]
+const BRISTLES = [[45.2, -0.4, -4.9], [50.9, 0, -3.9], [57, 0.3, -5.4], [62.8, 1.1, -4.4], [68.9, 0.7, -5.2], [75, 0.7, -3.7], [80.4, 1.1, -2.9]]
+  .map(([x, dx, dy]) => { const q = x > 77 ? bez(RUMP, onX(RUMP, x)) : back(x); return `M${pt(q)}l${dx} ${dy}` }).join("")
+const LEGS_NEW = "M27 64H33.4M39.6 65.5H46.4M71.6 65.5H78.4M86.5 65H93"
+const ROWS = { wzor: [[38.2, 27.7, 6.07, 6], [32, 37.2, 5.2, 10], [44.4, 46.6, 6.07, 7]], rzadsze: [[38.2, 27.7, 6.5, 6], [32, 37.2, 6.5, 8], [44.4, 46.6, 6.5, 7]] }
+const boarNew = (a, b, rows) => {
+  const upper = "M101 39.5c3.3-.6 5.2-3.4 4-5.8-.9-1.7-3-1.4-3.1.3" + BRISTLES + ROWS[rows].map(([x, y, w, n]) => `M${x} ${y}` + `q${f(w / 2)} 3.2 ${w} 0`.repeat(n)).join("")
+  return boar(a, b).replace(LEGS, LEGS_NEW).replace(UPPER_THIN, upper).replace(head(a, b), head(a, b, HEAD_NEW))
+}
+const files = { "singers-desktop": singers(0.841, 0.774, 0.658), "singers-phone": singers(0.962, 0.887, 0.754), "boar-desktop": boar(1.01, 0.93), "boar-phone": boar(1.044, 0.962), "olmec-desktop": olmec(1, 0.922), "olmec-phone": olmec(1.035, 0.954), "propozycja-boar-wzor-desktop": boarNew(1.01, 0.93, "wzor"), "propozycja-boar-wzor-phone": boarNew(1.044, 0.962, "wzor"), "propozycja-boar-rzadsze-desktop": boarNew(1.01, 0.93, "rzadsze"), "propozycja-boar-rzadsze-phone": boarNew(1.044, 0.962, "rzadsze") }
 for (const [n, s] of Object.entries(files)) { fs.writeFileSync(`${out}/${n}.svg`, s); console.log(n, s.length) }
