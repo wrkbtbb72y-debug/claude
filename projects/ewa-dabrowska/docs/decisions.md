@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Home, rysunki przy wierszach Practice: grubość linii jak w intro Work i About - ✅ prośba Piotra (rozmowa głosowa; we Framerze, NIEOPUBLIKOWANE)
+- Było na ekranie: kontur ok. 1,60 px (oczy dzika i twarze śpiewaczek 1,83), detale od 1,02 do 1,37. Jest: **kontur 1,53, detale 1,41** (komputer i tablet), jak Stwór, Stado i brzozy.
+- Telefon: SVG skaluje się z ramką, wychodzi ok. 1,17 / 1,08, czyli jak brzozy z About na telefonie (1,15 / 1,06). Stwór na Work na telefonie ma trochę cieńsze: 1,01 / 0,92.
+- Zmienione tylko `stroke-width` w SVG `ylZjdNRp7`, `nqnrtfiS9`, `mARQUQmlg`, `dGTycSu2L`; kształt, rozmiar i położenie bez zmian. Zmiana rozmiaru ramki zmieni też grubość.
+- Zostały dwie różnice: detale są półprzezroczyste (krycie 55-80 %; w intro kreski mają 100 %, poza szarymi brzozami), a dwie boczne śpiewaczki stoją trochę nad kreską. Kolor biały wpisany w SVG, nie z tokenu „Grafiki liniowe” (ten jest ciemny).
+- Obejrzane na canvasie na trzech szerokościach.
+
 ### 2026-12-28 · Zdjęcia i rysunki do stron wszystkich prac - 🟡 wybór Claude, czeka na obejrzenie przez Piotra (NIEOPUBLIKOWANE)
 - **Prośba Piotra:** do każdej pracy 2 zdjęcia poziome (początek strony), 1 pionowe (Details) i rysunek liniowy (Statement).
 - **Pełna lista:** `content/wybor-zdjec-i-grafik.json` (plik Framera, alt po angielsku, rysunki na 3 szerokości). Do CMS wpisuje ją wątek „Podepnij stronę projektu pod CMS”. Focal wszędzie 50% 50%.
