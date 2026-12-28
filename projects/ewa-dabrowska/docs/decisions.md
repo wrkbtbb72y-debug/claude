@@ -5,15 +5,18 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2026-12-28 - Home, Hero: link „Explore Works” działa (prośba Piotra), hover do wyboru
+## 2026-12-28 - Home, Hero: link „Explore Works” działa (prośba Piotra), hover: wydłuża się strzałka
 - **Link do Work był ustawiony, ale nie dało się w niego kliknąć:** przezroczysta ramka zdjęcia `pGkiHBdZx` „photo wrapper” leży nad napisem i łapała kliknięcia i hover. Ustawione na niej **Pointer events: none** (3 szerokości), wygląd bez zmian. Nie przywracać auto.
 - Sprawdzone na opublikowanej stronie w oknie 1024 px: przed zmianą kursor trafia w „photo wrapper”, po wyłączeniu w tej ramce trafia w link. We Framerze na canvasie; Preview nie. Strzałka sama nie jest klikalna. Nieopublikowane.
-- **Hover - ✅ Piotr wybrał A „Strzałka rusza do przodu”** (z trzech, podgląd: https://claude.ai/artifact/FDroyuk3hRBwukDTWqPYgB). Napis i strzałka jaśnieją do bieli, strzałka jedzie 6 px w prawo i 2 px w górę, 0,35 s.
+- **Hover, pierwszy wybór Piotra (zastąpiony tego samego dnia, niżej):** A „Strzałka rusza do przodu”, cała strzałka jechała 6 px w prawo i 2 px w górę (z trzech: https://claude.ai/artifact/FDroyuk3hRBwukDTWqPYgB).
 - **Wdrożone:** komponent „Link ze strzałką (hover)” `wci2F3QUS` (Default `oAi0P23FG`, hover `sHfP0nQS_`, zmienne Label i Link), na Home instancja `Fbcd_RtFK` w `SFF_NibSK`, z tą samą animacją wejścia. Cały przycisk ze strzałką jest klikalny (przezroczyste „pole klikania”).
 - Szary strzałki = biały SVG z kryciem 0,74 (daje 196 na tle Night), żeby rozjaśniał się płynnie. Na tablecie strzałka jest 7 px, a na telefonie 5 px bliżej napisu niż wcześniej, bo położenie jest teraz w komponencie (zakładka 14 px jak na komputerze).
-- **Drugi wariant hovera - 🟡 czeka na wybór Piotra (jego pomysł, 28.12):** koniec ogonka stoi, grot jedzie 8 px wzdłuż kierunku strzałki (+6,7 / −4,3 px), linia wydłuża się za nim. Porównanie: https://claude.ai/artifact/7eFtDNkPbQuZHBVvFG9rJf. We Framerze bez zmian. Plan bez kodu (niewypróbowany): grot jako osobny SVG, linia dłuższa o prosty odcinek `L 36.028 -1.843`, odsłaniana ramką z Clip.
+- **Hover - ✅ Piotr wybrał „Wydłuża się strzałka” (jego pomysł, 28.12), wdrożone:** koniec ogonka stoi, grot jedzie do przodu, linia wydłuża się za nim. Piotr: „Może skróć odrobinę wydłużenie”, więc z 8 px (jak w podglądzie https://claude.ai/artifact/7eFtDNkPbQuZHBVvFG9rJf) na ok. 6 px: 5 w prawo, 3 w górę. Jaśnienie do bieli i 0,35 s bez zmian.
+- **Budowa bez kodu:** `lcxjbJWuf` „grot” (hover right −24, top 11), `h0nT_Il5Z` „linia (maska)” z Overflow: Clip (right −16 → −21), w niej `LORRsEgmV` „linia” (left 0 → −5), z dorysowanym prostym odcinkiem do (34.286, −0.536). Zmiana długości = te same px w `right` grota, masce i `left` linii oraz koniec odcinka w SVG.
+- Sprawdzone: wygenerowany kod komponentu uruchomiony w Chromium (atrapa biblioteki Framera, prawdziwe framer-motion): ogonek stoi przez cały ruch, maska jedzie równo z grotem. Canvas D / T / P w spoczynku bez zmian. Preview Framera nie.
+- Do decyzji Piotra: na tablecie (810) zdjęcie zasłania „&” i „Explore” (na canvasie; „photo wrapper” leży nad napisami). Nieruszane.
 - Dawne warstwy `eBvZBRowr` i `W74JUWfVp` **ukryte, nie usunięte**. Powrót: pokazać je, ukryć `Fbcd_RtFK`.
-- Sprawdzone na canvasie D / T / P; sam ruch hovera w Preview nie. Wariantu pressed nie ma.
+- Wariantu pressed nie ma.
 - ⚠ Adresy stron we Framerze to teraz `/2.-work`, `/2.-work/:slug` i `/3.-about` (było `/work`, `/about`). Nie wiadomo, kto zmienił. Nic nie ruszane; wyjaśnić z Piotrem przed publikacją.
 
 ## 2026-12-28 - Home, Hero: ikony social w jednej linii z „Contact” na każdej szerokości desktop (Piotr)
