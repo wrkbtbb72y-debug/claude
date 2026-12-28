@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Home, Practice: rysunki opacity 50% zamiast 70% (Piotr)
+- Wszystkie cztery rysunki na 3 szerokościach. Nieopublikowane.
+
 ## 2026-12-28 - Home, About: odstęp między zdjęciem a „Practice” 160 / 160 / 120 px (Piotr)
 - `photo-block` (`c6JZzpI9i`): gap 160 na komputerze i tablecie, 120 na telefonie (było 140 / 80 / 80).
 - Telefon: ramka zdjęcia miała stałe 300 px, więc nad i pod zdjęciem było po ok. 31 px pustego miejsca. Teraz wysokość „fit image”,
