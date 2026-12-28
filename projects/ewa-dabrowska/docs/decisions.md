@@ -9,7 +9,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Było na ekranie: kontur ok. 1,60 px (oczy dzika i twarze śpiewaczek 1,83), detale od 1,02 do 1,37. Jest: **kontur 1,53, detale 1,41** (komputer i tablet), jak Stwór, Stado i brzozy.
 - Telefon: SVG skaluje się z ramką, wychodzi ok. 1,17 / 1,08, czyli jak brzozy z About na telefonie (1,15 / 1,06). Stwór na Work na telefonie ma trochę cieńsze: 1,01 / 0,92.
 - Zmienione tylko `stroke-width` w SVG `ylZjdNRp7`, `nqnrtfiS9`, `mARQUQmlg`, `dGTycSu2L`; kształt, rozmiar i położenie bez zmian. Zmiana rozmiaru ramki zmieni też grubość.
-- Zostały dwie różnice: detale są półprzezroczyste (krycie 55-80 %; w intro kreski mają 100 %, poza szarymi brzozami), a dwie boczne śpiewaczki stoją trochę nad kreską. Kolor biały wpisany w SVG, nie z tokenu „Grafiki liniowe” (ten jest ciemny).
+- **Wyrównane potem też krycie i śpiewaczki przy Sound** (decyzja koordynatora, nie Piotra; NIEOPUBLIKOWANE, można cofnąć): wszystkie kreski mają krycie 100 %, a trzy śpiewaczki stoją na kresce wiersza (dół figur na y 74 w SVG).
+- **Cofnięcie, krycie** (`opacity` ścieżek w SVG; reszta miała 1): dzik `ylZjdNRp7` szczecina (ścieżka 6) 0,7, fale i paski na nogach (ścieżka 7) 0,8; bogini `nqnrtfiS9` ścieżka 2: 0,7, ścieżka 3: 0,55; ślimak `mARQUQmlg` ścieżka 2: 0,7; śpiewaczki `dGTycSu2L` linie sukien (ścieżka 3): 0,7.
+- **Cofnięcie, śpiewaczki** `dGTycSu2L`: lewa figura (x < 40) wszystkie y o 4 mniej (głowa wraca z `M24 26` na `M24 22`), prawa (x > 75) o 6 mniej (z `M86.5 20` na `M86.5 14`); środkowa bez zmian.
+- Kolor biały wpisany w SVG, nie z tokenu „Grafiki liniowe” (ten jest ciemny).
 - Obejrzane na canvasie na trzech szerokościach.
 
 ### 2026-12-28 · Zdjęcia i rysunki do stron wszystkich prac - 🟡 wybór Claude, czeka na obejrzenie przez Piotra (NIEOPUBLIKOWANE)
