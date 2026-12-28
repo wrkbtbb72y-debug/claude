@@ -4,7 +4,7 @@
 > Po zmianie punktu popraw listę niżej oraz dane w `tools/mapa/build.py` (`AREAS`, `STAGES`, `TERAZ`, `KURS`, `STAN`), uruchom `python3 build.py plik.html` (obrazek na telefon: `node obrazek.js plik.html obraz.png`)
 > i zaktualizuj ten sam artefakt (slug `801b21ea-881b-456f-93b8-680f47db03a7`).
 >
-> Stan 2026-12-27. Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
+> Stan 2026-12-28. Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
 > Rzeczy zrobione pominięte. Szczegóły punktów są w `backlog.md`. To materiał do wykresu / tabeli, o którą prosił Piotr.
 > Podział na „31.12” i „później” to propozycja Claude tam, gdzie Piotr nie podał terminu.
 > **[K nr]** = warunek zaliczenia KLIKA (`zaliczenie-klika.md`). **(st.)** = temat ze starszej listy, przypomniany 22.12.
@@ -36,7 +36,7 @@ Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
 ## Strona pojedynczej pracy
 | Co | Kiedy |
 |---|---|
-| **Dopracować listę podpunktów** (Piotr 27.12): rozwijane Client, Specifications, Press, Location. Robi Piotr | 31.12 |
+| ✅ Podpunkty: zakładki Partners, Specifications, Press, Location w układach wybranych przez Piotra (28.12), czeka na publikację | 31.12 |
 | Dopracować do końca **robocza 4**: docelowo wzór (szablon) stron wszystkich prac (Piotr 27.12) (`/sun-creature-robocza-4`: nowy układ na 3 rozmiarach, galeria pozioma, zakładki, Previous / Next odjeżdża z treścią, pełna stopka) | 31.12, decyzja |
 | Szerokie zdjęcia: osobny kadr albo inne zdjęcie na telefon (Piotr: „później wrócimy”) | później |
 | ✅ 28.12, czeka na publikację: Gdy robocza 4 będzie gotowa: przepiąć ją jako wzór podstron wszystkich prac w CMS, `/work/:slug` (Piotr 27.12; od 28.12 wspólny szablon `eXZyJj6ik`) | 31.12, po dopracowaniu |
@@ -59,7 +59,7 @@ Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
 | Przegląd wg zasad kursu | 31.12 |
 | (st.) Ostateczny tekst bio i autor zdjęcia Ewy **[K 3]** | 31.12, od Ewy |
 | (st.) Telefon: duży tekst wyśrodkowany, reszta do lewej | 31.12 |
-| (st.) Zamknąć próby: trawa, ikonki, układ drzew, odręczne logo w pasku | decyzja |
+| (st.) Zamknąć próby: trawa, ikonki, układ drzew (logo: zob. Nawigacja) | decyzja |
 | Sekcja Publications (układ do wyboru, potrzebne linki) | termin otwarty |
 | (st.) Oś czasu bio (propozycja w Figmie) | decyzja |
 | Mruganie Ewy zamiast machania (szkic do oceny) i animacja grafik w intro | później |
@@ -74,6 +74,7 @@ Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
 ## Nawigacja
 | Co | Kiedy |
 |---|---|
+| **Dopracować logo Ewy Dąbrowskiej w pasku nawigacji** (Piotr 28.12). Robi Piotr | 31.12 |
 | ✅ Hover na linkach Work / About / Contact (komponent `Nav link`, 25.12) **[K 12]** | 31.12 |
 | Najwęższe telefony (320 px): „Contact” ucięte w menu | 31.12 |
 | Układ linków: po prawej, panel czy „talerzyk” na dole; telefon | ważne, nie na teraz |
@@ -94,6 +95,7 @@ Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
 ## Tematy ogólne
 | Co | Kiedy |
 |---|---|
+| Publikacja: transfer darmowego planu wyczerpany, plan Basic albo od 1 stycznia (Piotr decyduje) | decyzja, przed 31.12 |
 | **Przed publikacją:** usunąć strony testowe. Robocze 1-3 Solar Creature zniknęły z projektu 27.12. Kopii Home też już nie ma. Została `/sun-creature-robocza-4` (nie draft) | 31.12 |
 | Obraz do udostępniania **[K 17]** (favicon ✅ 25.12, 6b-12) | 31.12 |
 | Tytuły i opisy podstron **[K 16]** | 31.12 |
