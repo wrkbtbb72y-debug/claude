@@ -5,8 +5,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-### 2026-12-28 · Rysunki w Practice: cieńsze linie i środek w pionie - 🟡 do obejrzenia przez Piotra (we Framerze, NIEOPUBLIKOWANE)
-- **Prośby Piotra:** „mają trochę za grube linie”; grafiki wyśrodkowane w stackach także na wysokości. Zastępuje stawianie rysunków na linii.
+### 2026-12-28 · Rysunki w Practice: cieńsze linie - 🟡 do obejrzenia przez Piotra (we Framerze, NIEOPUBLIKOWANE)
+- **Prośby Piotra:** „mają trochę za grube linie”. Wyśrodkowanie na wysokość wypróbowane i **cofnięte** na prośbę Piotra: rysunki stoją na kreskach.
 - **Grubość na ekranie:** kontur 1,25 px na komputerze i tablecie, 1,05 px na telefonie (wartości wybrał Claude), detale × 0,92. Było ok. 1,53 (śpiewaczki 1,70 po powiększeniu ramki do 113 × 78) i ok. 1,17 na telefonie.
 - Telefon ma **własny SVG** (nadpisanie), bo rysunek jest tam mniejszy. Przy zmianie rysunku podmienić go w obu miejscach, a po zmianie rozmiaru przeliczyć `stroke-width` (px na ekranie : skala).
 
@@ -18,7 +18,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 | Śpiewaczki `dGTycSu2L` | 1.432 / 1.319 | 1.051 / 0.968 | 1.274 / 1.174 |
 | Usta `iFqni9z7u`, `af_6UsazU`, `tTD5S6QlW` | 1.319 | 0.968 | 1.174 |
 
-- **Położenie:** `graphic row 01-04` Align End → Center, dolny padding 6 → 0. Śpiewaczki 6 px (telefon 4), bo plik ma u góry więcej pustego miejsca. Lewy padding 40 (telefon 0) i wysokości wierszy bez zmian. Ruch ust bez zmian.
+- **Położenie:** `graphic row 01-04`: Distribute Center, Align End, padding 0 / 0 / 6 / 40 px (telefon lewy 0), czyli jak ustawił Piotr. ❌ Nie środkować w pionie. Wysokości wierszy i ruch ust bez zmian.
 - Zrzuty canvasu w 3 szerokościach; Preview nie.
 
 ### 2026-12-28 · Nazwy na kafelkach miejsc (Work): Serif M zamiast Serif L - ✅ Piotr (we Framerze, NIEOPUBLIKOWANE)
