@@ -123,14 +123,17 @@ const LIDS = [
   ["M42.2 28.4C42.4 28.5 46.6 28.5 46.8 28.2", "M41.7 23.4C41.5 28.2 47.1 28.2 46.9 23.1", "M39.1 25.6C39.3 28.4 44.3 28.6 44.2 22.6"],
 ]
 const BLINK = 6.5, START = 4.6
-// Obrot glowy: rysy twarzy leza na walcu o promieniu 29 i obracaja sie o ANGLE (nos i usta wystaja); kontur przesuwa sie u gory o 0,8 j., podstawa stoi,
-// lewe ucho sie zweza, prawe rozszerza do srodka.
+// Obrot glowy: rysy twarzy leza na walcu o promieniu 29 i obracaja sie o ANGLE (nos i usta wystaja); podstawa stoi.
+// Uszy obracaja sie razem z glowa (Piotr 28.12): lewe odwraca sie od widza i zweza o polowe, prawe wychodzi do przodu i poszerza sie o ok. 1/3.
+// Kontur przesuwa sie w lewo: z lewej o 0,6 j., z prawej o 1,8 j., dzieki temu prawe ucho ma miejsce i nie wychodzi poza ramke rysunku.
 const ANGLE = (8 * Math.PI) / 180
 const pts = (d, fn) => d.replace(/(-?[\d.]+) (-?[\d.]+)/g, (_, x, y) => `${f(fn(+x, +y))} ${y}`)
 const face = (out) => (x) => { const dx = x - 33, z = Math.sqrt(Math.max(0, 29 * 29 - dx * dx)) + out; return 33 + dx * Math.cos(ANGLE) - z * Math.sin(ANGLE) }
-const skull = (x, y) => x - 0.8 * Math.min(1, Math.max(0, (61 - y) / 16))
+const skull = (x, y) => x - (0.6 + (1.2 * Math.min(1, Math.max(0, x - 6) / 53))) * Math.min(1, Math.max(0, (61 - y) / 16))
+const earL = (x, y) => { const c = 7.9 - (y - 20) * 0.11; return skull(c + (x - c) * 0.5, y) }
+const earR = (x, y) => { const c = 57.6 + (y - 20) * 0.115; return skull(c + (x - c) * 1.35, y) }
 const subs = (d, fns) => d.split("M").filter(Boolean).map((p, i) => pts("M" + p, fns[i])).join("")
-const THICK_TURN = subs(OLMEC_THICK, [skull, (x, y) => skull(x, y) + Math.max(0, 6.5 - x) * 0.25, (x, y) => skull(x, y) + Math.min(0.8, Math.max(0, x - 59) * 0.2)])
+const THICK_TURN = subs(OLMEC_THICK, [skull, earL, earR])
 const THIN_TURN = subs(OLMEC_THIN, [face(0), face(0), face(0), face(0), face(5), face(2), face(1)])
 const frames3 = [] // [czas, uchylenie, spojrzenie, obrot]
 for (let n = 1; n <= 7; n++) frames3.push([(n - 1) / 10, ease(n / 7), 0, 0])
@@ -170,21 +173,24 @@ const boarNew = (a, b, rows) => {
   const upper = "M101 39.5c3.3-.6 5.2-3.4 4-5.8-.9-1.7-3-1.4-3.1.3" + BRISTLES + ROWS[rows].map(([x, y, w, n]) => `M${x} ${y}` + `q${f(w / 2)} 3.2 ${w} 0`.repeat(n)).join("")
   return boar(a, b).replace(LEGS, LEGS_NEW).replace(UPPER_THIN, upper).replace(head(a, b), head(a, b, HEAD_NEW))
 }
-// ---- slimak "Wirowanie" (Drawing & Stop-Motion): rysuje sie kreska po kresce (Piotr 28.12) ----
-// Cykl 8 s: caly rysunek, 1,5-2 s znika, 2,1-5,9 s rysuje sie od nowa, potem stoi (caly widoczny 3,6 s miedzy koncem rysowania a zniknieciem).
-// [czy cienka, sciezka, poczatek, koniec rysowania]; pathLength 1, zeby kazda kreska miala te sama skale
+// ---- slimak "Wirowanie" (Drawing & Stop-Motion): rysuje sie raz, potem kolysze rozkami i ogonem (Piotr 28.12) ----
+// We Framerze siedzi w komponencie "Practice Snail": wariant Hidden nie ma rysunku, Drawn ma; Scroll Variant przelacza je, gdy wiersz wjezdza na ekran.
+// Rysunek trafia wtedy na strone od nowa, wiec jego zegar (SMIL) startuje dokladnie w tej chwili.
+// [czy cienka, sciezka, poczatek, koniec rysowania, obrot: [x, y nasady, kat, opoznienie]]; pathLength 1, zeby kazda kreska miala te sama skale
 const SNAIL = [
-  [0, "M30 66C20 50 30 34 46 34 62 34 70 48 62 62 56 70 44 70 40 62 36 54 44 46 52 50", 2.1, 3.7],
-  [1, "M36 60C30 50 36 40 46 39", 3.6, 3.9],
-  [1, "M50 62C56 58 58 50 54 44", 3.8, 4.1],
-  [0, "M32 52C24 42 16 30 9 13 15 26 24 38 34 46", 4.1, 4.7],
-  [0, "M44 35C42 28 44 20 47 15 48 22 48 29 49 35", 4.6, 5],
-  [0, "M56 39C60 31 61 25 58 19 63 24 64 32 61 41", 4.95, 5.35],
-  [0, "M62 60C70 64 78 66 86 63 79 68 70 68 60 64", 5.3, 5.9],
+  [0, "M30 66C20 50 30 34 46 34 62 34 70 48 62 62 56 70 44 70 40 62 36 54 44 46 52 50", 0.4, 2],
+  [1, "M36 60C30 50 36 40 46 39", 1.9, 2.2],
+  [1, "M50 62C56 58 58 50 54 44", 2.1, 2.4],
+  [0, "M32 52C24 42 16 30 9 13 15 26 24 38 34 46", 2.4, 3, [33, 49, 6, 0]],
+  [0, "M44 35C42 28 44 20 47 15 48 22 48 29 49 35", 2.9, 3.3, [46.5, 35, 8, 0.2]],
+  [0, "M56 39C60 31 61 25 58 19 63 24 64 32 61 41", 3.25, 3.65, [58.5, 40, 8, 0.35]],
+  [0, "M62 60C70 64 78 66 86 63 79 68 70 68 60 64", 3.6, 4.2, [61, 62, -7, 0.5]],
 ]
-const DRAW = 8, GONE = [1.5, 2]
-const k8 = (...ts) => ts.map((t) => +(t / DRAW).toFixed(5)).join(";")
-const snail = (a, b) => svg("5.5 9.5 83 60.5", 88, 64, `<g><animate attributeName="opacity" dur="${DRAW}s" repeatCount="indefinite" keyTimes="${k8(0, ...GONE, 2.05, 2.06, DRAW)}" values="1;1;0;0;1;1"/>${SNAIL.map(([thin, d, t0, t1]) => `<path stroke-width="${thin ? b : a}" pathLength="1" stroke-dasharray="1.02 2" d="${d}"><animate attributeName="stroke-dashoffset" dur="${DRAW}s" repeatCount="indefinite" calcMode="spline" keyTimes="${k8(0, 2, 2.01, t0, t1, DRAW)}" keySplines="0 0 1 1;0 0 1 1;0 0 1 1;.4 0 .4 1;0 0 1 1" values="0;0;1.02;1.02;0;0"/><animate attributeName="opacity" dur="${DRAW}s" repeatCount="indefinite" calcMode="discrete" keyTimes="${k8(0, 2, t0)}" values="1;0;1"/></path>`).join("")}</g>`)
+// kolysanie: 5 s cyklu, z czego ostatnie 1,2 s bez ruchu
+const SWAY = 5, SWAY_AT = 4.6
+const sway = ([x, y, deg, wait]) => `<animateTransform attributeName="transform" type="rotate" begin="${f(SWAY_AT + wait)}s" dur="${SWAY}s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.24;0.54;0.76;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;0 0 1 1" values="${[0, deg, -0.6 * deg, 0, 0].map((v) => `${f(v)} ${x} ${y}`).join(";")}"/>`
+// viewBox wiekszy o 8 px z kazdej strony niz ramka 88 x 64, zeby rozki sie nie obcinaly; skala rysunku bez zmian
+const snail = (a, b) => svg("-2.155 1.94 98.31 75.62", 104, 80, SNAIL.map(([thin, d, t0, t1, move]) => `<path stroke-width="${thin ? b : a}" pathLength="1" stroke-dasharray="1.02 2" d="${d}"><animate attributeName="opacity" dur="${t0}s" values="0;0" /><animate attributeName="stroke-dashoffset" begin="${t0}s" dur="${f(t1 - t0)}s" calcMode="spline" keyTimes="0;1" keySplines=".4 0 .4 1" values="1.02;0"/>${move ? sway(move) : ""}</path>`).join(""))
 
 const files = { "snail-desktop": snail(0.946, 0.871), "snail-phone": snail(0.976, 0.9), "singers-desktop": singers(0.841, 0.774, 0.658), "singers-phone": singers(0.962, 0.887, 0.754), "boar-desktop": boarNew(1.01, 0.93, "rzadsze"), "boar-phone": boarNew(1.044, 0.962, "rzadsze"), "stary-boar-desktop": boar(1.01, 0.93), "stary-boar-phone": boar(1.044, 0.962), "olmec-desktop": olmec(1, 0.922), "olmec-phone": olmec(1.035, 0.954), "propozycja-boar-wzor-desktop": boarNew(1.01, 0.93, "wzor"), "propozycja-boar-wzor-phone": boarNew(1.044, 0.962, "wzor") }
 for (const [n, s] of Object.entries(files)) { fs.writeFileSync(`${out}/${n}.svg`, s); console.log(n, s.length) }
