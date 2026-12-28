@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Home, Practice: głowa olmecka patrzy w lewo i krócej ma zamknięte oczy (Piotr)
+- Oczy zamknięte 2,2 s (było 3,4 s), otwarte razem z ruchem powiek 3,8 s (było 2,6 s). Cały cykl dalej 6 s, pierwsze otwarcie dalej 4,6 s po starcie.
+- Po otwarciu 0,5 s patrzy prosto, potem źrenice idą w lewo (lewa strona ekranu) i zostają tam 1 s, wracają na środek i oczy się zamykają. Głowa się nie rusza.
+- Wartości: `LIDS`, `BLINK`, `step(...)` w `tools/ruch-home/generate.mjs`. Wgrane w `nqnrtfiS9` na 3 szerokościach i w kopii `SdPq97hFE` na „grafiki”. Nieopublikowane.
+
+## 2026-12-28 - Home, Practice: świnka częściej rusza głową (Piotr)
+- Zwrot głowy co 6 s zamiast co 12 s, więc przerwa między ruchami to 2,9 s (było 8,9 s). Głowa rusza się teraz przy każdym uniesieniu tułowia (było co drugie).
+- Tempo i zakres ruchu bez zmian. Od wpisu wyżej (spojrzenie w lewo) zwrot częściowo nakłada się na otwarte oczy głowy olmeckiej (też co 6 s).
+- Wartość: `LONG` w `tools/ruch-home/generate.mjs`. Wgrane na 3 szerokościach i w kopii na „grafiki” (`GpyEXcoqz`). Nieopublikowane.
+
 ## 2026-12-28 - Przejścia między stronami: najpierw znika stara strona, potem pojawiają się rysunki - ✅ decyzja Piotra („tak jest dobrze”), NIEOPUBLIKOWANE
 - **Prośba:** łagodniejsza zmiana stron; dotąd rysunki dwóch stron (Ewa i lew) przez chwilę nakładały się na siebie.
 - **Jest:** Page Effect na Home (Desktop `WQLkyLRf1`, All Pages): tylko Enter, opacity 0, **0,3 s**, delay 0, krzywa 0.27, 0, 0.51, 1.
