@@ -28,6 +28,16 @@ Desktop (breakpoint, stack pionowy)
 - Warstwy i sekcje nazywać opisowo (np. „hero”, „details”, „gallery”, „wrapper”).
 - Nagłówki: jeden H1 na stronę, bez przeskoków poziomów; ozdobne teksty jako P.
 
+## Nazwy triggerów i anchorów (Piotr, 2026-12-28: „ujednolić teraz”)
+
+Zawsze po angielsku i małymi literami, na każdej stronie ED Official.
+
+- **`trigger …`**: niewidoczny frame, którego położenie i wysokość sterują animacją innej warstwy (kurs: moduł 2, lekcja 7.08; moduł 3, lekcja 3.03). Np. „trigger gallery start”. Scroll Section tak samo z łącznikami: `trigger-gallery-start`.
+- **`trigger group …`**: stack lub frame z kilkoma triggerami. **`trigger holder …`**: pomocniczy frame, który tylko trzyma trigger w miejscu.
+- **`anchor …`**: cel linku. Np. „anchor contact”. Jego Scroll Section to adres (`contact`), więc nie zmieniać go bez poprawienia linków.
+- Prawdziwe sekcje zachowują swoje nazwy i Scroll Section, nawet jeśli sterują animacją.
+- Nie używać: „kotwica”, „znacznik”, „marker”, „range”, „zaczep”.
+
 ## Strona CMS (Detail Page)
 
 - Tworzenie: Pages → + → New CMS Page → kolekcja → Detail. Adres = slug.

@@ -24,7 +24,7 @@ Breakpointy Desktop `ZjEaaStc1`, Tablet `eVsIWaTfQ`, Phone `oDR5W1m24`; szablon 
 **Paski Safari:** od 2026-12-16 zawsze białe - zmienna szablonu „tło strony” = Paper na Home i Projects; bez ramek Safari.
 **Układ górnej części stopki na Desktop (2026-12-16, prośba Piotra):** footer top `HUZXPjT5m` i kolumna wideo `Q0Moqf32B` mają wys. auto (= wys. zdjęcia), lewa kolumna `lXZEmJOCT` wys. 100 % bez paddingu, więc ma wysokość zdjęcia: przełącznik PL / EN `thkIGN7KD` stoi na dole kolumny, równo z dolną krawędzią zdjęcia, a stack z mailem (info-center `LHJP0gpAl`, padding górny 32 px = wys. przełącznika + gap 12) jest wyśrodkowany pionowo względem zdjęcia. Pozostałe breakpointy mają nadpisane stare wartości (Tablet landscape: kolumny na pełną wysokość, PL / EN na dole stopki; tam mail wyśrodkowany względem zdjęcia paddingiem górnym `LHJP0gpAl` 56 px = padding dolny kolumny 24 + przełącznik 20 + gap 12, prośba Piotra 2026-12-16). Zmiana wysokości przełącznika = zmienić padding górny `LHJP0gpAl`.
 **Dolny pas stopki na Phone S (2026-12-16, wg makiety Figma E.D. Web, node 826:79):** w bottom-wrap `OskdUEqA5` dwa nowe wiersze widoczne tylko na Phone S (w Desktop i tabletach ukryte): **mobile-links** `jeUm22ALF` (EN / PL `x8KD5hdTw` po lewej + ikony social `XfZKHVaOd` po prawej, space-between; od 2026-12-16 kopia Back to top `luGec0hKl` ukryta) → hand-rule-2 → **mobile-meta** `u_V3Ao59G` (©2026 `hMh3E6UUh` po lewej · Site credits `x77lVkD0y` po prawej, preset Caption small; ikony przeniesione 2026-12-16 do mobile-links: Instagram `Ql98d2pri` / Facebook `vLnP2vZwM` 20×20, gap 16 - od 2026-12-16 w stylu outlined (obrys: zaokrąglony kwadrat + wzór kreską, nie pełne wypełnienie); to ramki z wypełnieniem = token Text Black i maską z kształtem ikony (mask mode alpha), więc kolor zmienia się w panelu w polu Fill; zwykłe węzły SVG nie dawały zmienić koloru). Na Phone S ukryte: bottom-links `GMJK6Polv`, meta `eyHgapk5I`, footer-language `thkIGN7KD`. Ikony bez linków - TODO, gdy będą adresy profili. Zmiany w Back to top / EN-PL trzeba powtarzać w kopiach. Breakpoint Phone L usunięty (Phone S = ≤ 809 px).
-**Home, cytat w sekcji About (ED Official, 2026-12-22):** `about-quote` `Gao9VgtXv` (Desktop: proporcje 1,5 = wysokość zdjęcia) → tekst `qt9sZsl_v` (Tablet, Phone), słowa `ag6D4yGhE` (Desktop, sticky top 84, komponent `P64NhqemE`), znaczniki scrolla `jm6NZqkg5` i `eaTdblo8K`, elementId `quote-word-1…11`, `quote-word-end` (nie usuwać). Szczegóły: decisions.md, 2026-12-22.
+**Home, cytat w sekcji About (ED Official, 2026-12-22):** `about-quote` `Gao9VgtXv` (Desktop: proporcje 1,5 = wysokość zdjęcia) → tekst `qt9sZsl_v` (Tablet, Phone), słowa `ag6D4yGhE` (Desktop, sticky top 84, komponent `P64NhqemE`), triggery `jm6NZqkg5` („trigger group quote words”) i `eaTdblo8K`, elementId `trigger-quote-word-1…11`, `trigger-quote-end` (nie usuwać). Szczegóły: decisions.md, 2026-12-22.
 
 **Kopiowanie maila w stopce szablonu Navi-Footer (2026-12-19, ED Official):** email-row `BAsCk4u5H` = tekst `hNXa7TrCj` + Email-button-wrapper `YmsLyo1Gg` → Email-button `F94DteMKJ` (tło SVG, ikona Copy `xvRPmKEgi`). W Email-button niewidoczna instancja gotowego komponentu Framera **Copy Clipboard** `cHDd3U0I3` (absolute 0/0, 100 % × 100 %, z 1, fill i tekst przezroczyste, label i success puste, content = adres e-mail, aria-label „Kopiuj adres e-mail”). Wygląd przycisku bez zmian na wszystkich breakpointach. **Zmiana maila = zmień też pole content w `cHDd3U0I3`.** **Komunikat „Copied to clipboard” (2026-12-19):** klik w Email-button `F94DteMKJ` (interakcja Click → Show Overlay) otwiera Relative Overlay **copied-popup (overlay)** `Wcm0kV8P4` (nad przyciskiem, odstęp 8 px, animacja wejścia/wyjścia 0,2 s w ustawieniach overlaya) → **copied-toast** `KseiRouqp` (tło Text Black, padding 6/10, aria-live polite, interakcja Appear → Close Overlay z opóźnieniem 1,5 s = czas widoczności) → tekst `UasLOAX0G` „Copied to clipboard” (preset Caption small, kolor Paper). Natywne, bez kodu. Overlaye nie wychodzą na screenshotach - sprawdzać w Preview. **Hover przycisku + odstęp (2026-12-22):** email-row `BAsCk4u5H` ma odstęp 16 px (było 24). Ikona i Copy Clipboard przeniesione do nowego komponentu **Copy email button** `pbBiJejav` (instancja `cPAjeg8TX` w Email-button, absolute 100 % × 100 %; Email-button nie ma już własnego tła, także w replikach Tablet / Tablet landscape / Phone S - zostało tam stare tło SVG i dawało podwójną ramkę, usunięte 2026-12-25). Warianty: Default `xa5cHxTLK` (tło = ta sama ramka SVG, ikona Copy kolor Text Black, Copy Clipboard `H7EsC__ow` na wierzchu - **zmiana maila = pole content w `H7EsC__ow`**), Hover `RpXqErAkx` i Pressed `sPdyNEfXb` (warstwa **hover-bg** `dQ9eslrJn` w kolorze Night - jak tło sekcji About na Home - przycięta maską do kształtu ramki, opacity 0 → 1; ikona kolor Paper). Przejście 0,2 s ustawione na wariancie Default. Ramka SVG (tło Default) i maska hover-bg mają przycięty viewBox, więc odręczna linia przylega do krawędzi warstwy (bez pustego marginesu). Żeby przycisk wizualnie się nie zmienił, Email-button `F94DteMKJ` zmniejszony do rozmiaru dawnej ramki: Desktop i Tablet landscape 40×40, Tablet 35×35, Phone S 35×34 (wrapper `YmsLyo1Gg` bez zmian); ikona w komponencie 45 % × 47,5 % (ten sam rozmiar co wcześniej). **Potwierdzenie kopiowania (2026-12-22):** dymek „Copied to clipboard” (overlay `Wcm0kV8P4`) i interakcja Click na `F94DteMKJ` **usunięte** (prośba Piotra). Zamiast nich wariant **Copied** `sbQzu4ILz`: ciemne tło, ikona Copy wysuwa się górą, ptaszek `nQhqhRBd5` (ikona Check, kolor Paper) wsuwa się od dołu; przy powrocie odwrotnie (jak na nagraniu Piotra). Budowa: **icon-window** `DcHNddee2` (100 % × 100 %, przycina) → **icon-slider** `TJNsi2ols` (200 % wysokości, stack pionowy: cell-copy `U2yl3gyeB` z ikoną Copy, cell-check `D6nyz8c_H` z ptaszkiem). Default: slider przypięty do góry (top 0), Copied: do dołu (bottom 0) - Framer animuje przesunięcie. Click na wariancie Default: Set Variant → Copied. Powrót: na wariancie Copied interakcja Appear → Set Variant → Default z opóźnieniem 1,2 s (opóźniona akcja w Click nie działała). Przejście: tween 0,18 s na wariancie Default (poprawki 2026-12-22 wg nagrania Piotra).
 **„Back to top” w stopce szablonu Navi-Footer** (przycisk `axbVNZODY`) od 2026-12-15 bierze link ze zmiennej szablonu **Back to top link** `FBzsbSnLS`:
@@ -49,8 +49,8 @@ Home = `/`, Projects = `/projects#projects-intro` (Intro section `S26bLNKJM` (do
   (od 2026-12-15 każda ramka tile 1–3 ma 100vh, padding 0, kafelek przy górnej krawędzi, pusta przestrzeń pod nim; wcześniej padding górny 600/1000), tile 4 `QMnQqNo52` (`tile4`, stos pionowy, wyrównanie do prawej, padding 0: kafelek u góry + spacer `Z9WQGTWHJ` 100vh, żeby mapa trzymała się, aż kafelek zniknie za górną krawędzią); w środku instancje Locations tile. Ramki stykają się bez przerw. **Od 2026-12-16 kolejność kafelków: Herd · Słoneczny Stwór · Pełzacze (tile 3, instancja `dU6cgQFwd`) · Kłos (tile 4, `WBzJCjg2z`); w Scroll variant tile2 → V4 Pełzacze, tile3/tile4 → V3 Kłos (Phone: `HY6a_7d30` / `aqMSMwmKQ`).**
   Mapa: Scroll Variant onScrollTarget, **próg 0**, replay: tile1 → Variant 1, tile2 → 2, tile3 → 3, tile4 → 4 (te same wartości na Tablet / Phone).
   Od 2026-12-15 (kafelki 100vh) lista Scroll variant jest przesunięta o jeden: tile1→V2, tile2→V3, tile3→V4 (Intro→Start, Locations→V1, tile4→V4 ×2 bez zmian). Cel aktywuje się, gdy jego góra minie górę ekranu; ramki mają 100vh, więc obrazek N zmienia się, gdy kafelek N wjeżdża od dołu ekranu.
-→ **scroll-markers** `OiIJwYL_Y` (2026-12-13, absolutny w `main`, góra/dół 0, szer. 1 px, ukryty) - grupa znaczników scrolla dla kreski `bar-line` `WFixoUnFc` pod przełącznikiem widoku: `switch-line-show` `y8qrb77MH` (0-30 px, kreska widoczna) i `switch-line-hide` `hZT1YmLMo` (od 30 px do końca, kreska znika). Nie usuwać - to cele efektu zmiany wariantu.
-→ znaczniki scrolla `y8qrb77MH` (`switch-line-show`, 0-30 px) i `hZT1YmLMo` (`switch-line-hide`) dla kreski pod przełącznikiem.
+→ **trigger group switch-line** `OiIJwYL_Y` (2026-12-13, absolutny w `main`, góra/dół 0, szer. 1 px, ukryty) - grupa znaczników scrolla dla kreski `bar-line` `WFixoUnFc` pod przełącznikiem widoku: `trigger-switch-line-show` `y8qrb77MH` (0-30 px, kreska widoczna) i `trigger-switch-line-hide` `hZT1YmLMo` (od 30 px do końca, kreska znika). Nie usuwać - to cele efektu zmiany wariantu.
+→ triggery `y8qrb77MH` (`trigger-switch-line-show`, 0-30 px) i `hZT1YmLMo` (`trigger-switch-line-hide`) dla kreski pod przełącznikiem.
 - przełącznik `zJWrx6eck` (w view-switch-bar `p9JAqmb4w`, od 2026-12-18 w Intro-section, nie w sekcji Projects): Grid `w78pDJNZW` / List `klgXCk_om` (Set Variable View), preset Heading 2 `XuT79LtD0`; bar-line `WFixoUnFc` (od 2026-12-22 widoczna w Grid i List, znika przy scrollu na Desktop i Tablet; na Phone od 2026-12-27 bez efektu, zawsze widoczna); **bar-line (list, static)** `om5ycbTjT` ukryta, nieużywana.
 - **works-columns** `c71iNjLDr` (widok Grid): 4 listy CMS z paralaksą 88/92/96/100 - `F3hhrDhwL`, `Akx3aOsV0`, `QWE0OrqFt`, `M_65dwicC`
   (filtr Show on Works = On i Works column = 1/2/3/4), w każdej instancja work-image-reveal. Phone: siatka 2 kolumny, paralaksa 92 / 98 (od 2026-12-25), kolumny width 100%. **Od 2026-12-15 na Phone:** kolumny 3-4 ukryte, kolumna 1 pokazuje prace z kolumn 1+3, kolumna 2 z 2+4 (filtr + sortowanie po Works column: kol. 1 malejąco, kol. 2 rosnąco) - szczegóły w decisions.md.
@@ -1032,14 +1032,37 @@ ekranu, `pointerEvents: none`) > `GI46d7Pmp` Main **8** (relative).
 przykrywa pasek i ten „nie wysuwa się” (zob. decisions.md 2026-11-20).
 Z-indeksy wewnątrz Main (np. sticky pasek About `sHRNN4Tvd` = 11) działają tylko w obrębie Main.
 
-## Kotwice i triggery scrolla (nie usuwać / nie zmieniać `elementId` bez potrzeby!)
+## Triggery i anchory w ED Official (nazwy ujednolicone 2026-12-28)
+
+Zasada nazw: `zasady-klika-struktura.md`. Scroll Section triggera = nazwa warstwy z łącznikami (np. „trigger gallery start” → `trigger-gallery-start`). Nie usuwać. Efekty wskazują warstwę, nie tekst nazwy, więc zmiana nazwy ich nie psuje. Starsze wpisy w `decisions.md` mają dawne nazwy; ID się nie zmieniły.
+
+| Strona | Warstwa (ID) | Dawny Scroll Section |
+|---|---|---|
+| Home | trigger main-text drift start `nrVv4bzW4` | `intro-drift-start` |
+| Home | trigger main-text drift `AEFttPwao` | `intro-drift-range` |
+| Home | trigger main-text drift start (phone) `EPV5gjzSB` (w Scroll runway, nie w sticky scenie) | `intro-drift-start-phone` |
+| Home | trigger subtext start `dVDQYPoId` / switch `Ll1pKa3l5` / slide `fCvZbz_QZ` | `outro-text-start` / `subtext-switch-2` / `outro-text-range` |
+| Home | trigger bar hide `ZUgX9K6iw` | `work-bar-hide` |
+| Home | trigger photos entry `pjIeaPDbK` / pinned `Gzw5d78js` / exit `v2ApLIm7d` | `depth-entry-range` / `depth-pin-range` / `depth-exit-range` |
+| Home | trigger group quote words `jm6NZqkg5` → trigger quote word 1…11; trigger quote end `eaTdblo8K` (wszystkie słowa białe) | `quote-word-1…11`, `quote-word-end` |
+| Work | trigger group switch-line `OiIJwYL_Y` → show `y8qrb77MH` (0-30 px) / hide `hZT1YmLMo` (30 px - koniec) | `switch-line-show` / `switch-line-hide` |
+| About | trigger group lead words `hqKBeMT4B` (od góry zdjęcia do: dół zdjęcia minus wysokość tekstu) → trigger lead word 1…19; trigger lead end `hE8iPE1wl` (wszystkie słowa czarne) | `lead-word-1…19`, `lead-word-end` |
+| About | trigger group intro-line `VIImChjV9` → show `s_y0n2sHS` (0-30 px) / hide `RVD9GwAb5` (30 px - koniec) | `about-line-show` / `about-line-hide` |
+| Robocza 4 | trigger photo-2 end `ae0SNuxhl` (100vh) | `znacznik-sekcji-4` |
+| Robocza 4 | trigger photo-vertical end `eFfjcQDEM` (100vh), w trigger holder (section bottom) `Z59CACf92` | `zdjecie-pionowe-koniec` |
+| Robocza 4 | trigger gallery start `voN8_Vboh` / scroll `kc0g2vWhg` (sekcja - 100vh) | `galeria-start` / `galeria-koniec` |
+| Robocza 4 | trigger page-top `LkB2eNS7J` (dla kreski navi) | `gora-strony` |
+| wszystkie poza szablonem | anchor contact (link Contact): Home `tFoOI9hw4`, Work `PjL7zTIxE`, About `cS0CZh2Kp`, `/work/:slug` `kPkqzIkCu`, robocza 4 `y_gQ_TwQZ` | `contact` (bez zmian) |
+
+Bez zmian, choć też sterują animacją: prawdziwe sekcje i elementy (np. `hero`, `work`, `intro`, `zdjecie-pelne`, `nazwa-pracy`, `tile1…4`) oraz odstęp w Locations na Work `Z9WQGTWHJ` (`locations-koniec`).
+
+## Kotwice i triggery scrolla, starsza tabela (głównie ED robocze; nie usuwać / nie zmieniać `elementId` bez potrzeby!)
 
 | elementId | Węzeł | Rola |
 |---|---|---|
 | `hero` | `tkpbRnmVq` (dawniej `MbHe0i_sG`) | sekcja Hero (sticky, 100vh) |
 | `work` | `RPSCNyuOK` | Scroll runway sekcji Projects |
 | `intro-drift-start`, `intro-drift-range` | `T6L4lW1Dn`, `V5E8g6o5q` | dryf tekstu intro |
-| `intro-drift-start-phone` (ED Official) | `EPV5gjzSB` | start dryfu tekstu intro na Phone - w Scroll runway, nie w sticky scenie (2026-12-18) |
 | `outro-text-start`, `subtext-switch-2`, `outro-text-range` | `ic_jEqNBV`, `inbImJfKA`, `g0NW1oRvX` | podmiana/wysuw subtextu |
 | `projects-bar-hide` | `OuREZSX6m` | chowanie sticky paska |
 | `depth-entry-range`, `depth-pin-range`, `depth-exit-range` | `c5UF32hjk`, `NTao4VVko`, `hQgWpsbXb` | wejście / przypięcie / wyjście zdjęć |
@@ -1070,14 +1093,16 @@ main x6eNt3Oet
 ├─ Photo 2 section RryXurhKK → wrapper „kadr zdjęcia” (przycina) → zdjęcie KtEwCtgEr (paralaksa)
 ├─ Details section r1aEWvhdK
 │  ├─ wrapper: kolumna opisu qRa0o9ZDE (musi zostać, decisions 28.12) → opis pracy adZLA93va (sticky 100) · zdjęcie pionowe (ramka) eWAghR3bO → obraz (paralaksa) ZV7cdXhVS
-│  └─ kotwica ae0SNuxhl (100vh, koniec paralaksy zdjęcia 2)
+│  ├─ trigger photo-2 end ae0SNuxhl (100vh, koniec paralaksy zdjęcia 2)
+│  └─ trigger holder (section bottom) Z59CACf92 → trigger photo-vertical end eFfjcQDEM (100vh, koniec paralaksy zdjęcia pionowego)
 ├─ Tabs section xUq0l0Ony → wrapper → 4 × zakładka + linia
 ├─ Gallery section Wm397mmk2 (ramki zdjęć → obrazy z paralaksą, decisions 27.12; 350vh; Phone auto, zdjęcia jedno pod drugim, bez sticky i przesuwu)
 │  ├─ ekran vEUzTciNw (sticky 100vh) → wrapper kPsfn4kyS → zdjęcia Pw23bivpv · pasek postępu oCkq4rjOr
-│  └─ kotwice: start voN8_Vboh, zakres kc0g2vWhg (= wysokość sekcji - 100vh)
+│  └─ trigger gallery start voN8_Vboh, trigger gallery scroll kc0g2vWhg (= wysokość sekcji - 100vh)
 ├─ Project navigation section RoGdgo7Lo (Fit, padding góra / dół 160 / 80, 120 / 120, 80 / 96)
 │  └─ wrapper FFhiuqHjS (nav; poziomy, gap 40; w środku dwa stacki 1fr: poprzednia praca k37misFZl = linia lewa + link, następna praca OTJ9j4Spj = linia prawa + link)
-└─ kotwica contact y_gQ_TwQZ (link Contact)
+├─ trigger page-top LkB2eNS7J (góra strony, dla kreski navi)
+└─ anchor contact y_gQ_TwQZ (link Contact)
 ```
 
 - Szerokie zdjęcia (od 2026-12-27): wrappery `IxbJJnMId` / `VwVocFS5J` Desktop 16:9, Tablet 3:2, Phone 5:4; obrazy `E3NTm2lhV` / `KtEwCtgEr` Desktop 1,5, Tablet 1,4, Phone 1,18, ostrość 50 %. Paralaksa Y: Tablet ±17, Phone ±6.
