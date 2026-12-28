@@ -13,6 +13,9 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 - [ ] Brak drugiego poziomego: Duch sowy, Kroppemaan.
 - [ ] Zdjęcia Kai Tarłowskiej (Wszechkarmicielka, Homo empathicus): potwierdzić u Ewy zgodę i podpis.
 
+## Home, wiersze Practice (2026-12-28)
+- [ ] Piotr wybiera rysunki i animacje (warianty A-L) oraz wysokość wierszy; potem wdrożyć i sprawdzić w Preview. Szczegóły: `decisions.md` 2026-12-28.
+
 ## PRZEGLĄD TEMATÓW - ED Official (2026-12-19, lista Piotra)
 
 > **Skrót według stron i terminów: `mapa-do-zrobienia.md`, [mapa graficzna](https://claude.ai/artifact/GpWN34QkuKtWvtEXSjPLKx) (2026-12-23).** Nowe punkty dopisuj w obu miejscach.

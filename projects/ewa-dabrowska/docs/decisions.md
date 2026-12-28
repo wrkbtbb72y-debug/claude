@@ -15,6 +15,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Cofnięcie:** stare wartości w `content/cms-kopia-2026-12-28.md`.
 - Sprawdzone na zrzutach z canvasu: Karmiąca, Liście i Pełzacze w 3 szerokościach, inne wyrywkowo. **Preview niesprawdzone.**
 
+### 2026-12-28 · Home, wiersze Practice: rysunki pasujące do znaczenia wierszy - 🟡 propozycje, czeka na wybór Piotra (NIEOPUBLIKOWANE)
+- **Prośby Piotra (rozmowa głosowa):** Sculpture dopracować; Sound z otwartymi ustami, a docelowo animacja śpiewu z kręgami dźwięku wokół głów; do Land Art kilka niskich wersji obok dzika („te grafiki nie mogą być za wysokie”), dzik na razie zostaje; ślimak ma być czytelny jako coś rysowanego (rysuje się kreska po kresce); sprawdzić, czy wiersze nie powinny być wyższe.
+- **Zrobione na Home (3 szerokości):** Sound `dGTycSu2L` = kopia śpiewaczek z otwartymi ustami (głowy trochę większe, żeby usta były czytelne na telefonie). Oryginał bez zmian: komponent `OxMDWX57A` na stronie „grafiki”. Pozostałe trzy rysunki na Home bez zmian.
+- **Strona do wyboru:** „Rysunki przy Practice”, link w wątku „Dodaj grafiki liniowe na Home”; pliki na dysku projektu: `ewa-dabrowska/home-grafiki-liniowe/practice-2026-12-28/`.
+- **Warianty:** Sculpture A leżąca bogini wg zdjęcia rzeźby, B ta sama na stoliku, C głowa olmecka. Land Art D Pełzacze (praca Ewy), E spirala z kamieni, F gniazdo, G rząd patyków (E-G to nie prace Ewy). Drawing H rysowanie, I z ołówkiem. Sound J chór, K po kolei, L spokojne fale.
+- **Rekomendacja Claude:** A, D, H, K i wyższe wiersze.
+- **Strona „grafiki” `qrXREeJez`, nowe wektory obok starszych wersji:** A `V41qJPhtQ`, B `zLGwUjwKu`, C `KznGilOBN`, D `CU2UMIHDJ`, E `li9NLqd10`, F `HGL5HSXVd`, G `qpY7tKdn5`, ślimak z ołówkiem `npzJNtlGH`, śpiewaczki z otwartymi ustami `q1yub43De`. Reszta rzędów y 0 i y 320 przesunięta w prawo (także rysunek maski Piotra 1440 → 2560).
+- **Bez kodu:** kręgi i usta efektem Loop (skala, krycie, opóźnienie), rysowanie linii efektem Stroke w Vector Set (M2 7.14-7.15). To z dokumentacji i kursu, nie sprawdzone jeszcze próbą. Ołówek idący dokładnie za linią (I) prawdopodobnie wymaga kodu, a zgoda na kod z 19.12 dotyczy tylko intro About i Work.
+- **Wysokość wierszy (komputer / tablet / telefon):** Practice 97 / 97 / 79; lista na Work 77 / 77 / telefon niezmierzony; zakładki na stronie pracy 126 / 128 / 119; wiersze na About 183 / 228 / 185. Propozycja 120 / 120 / 100. Nic nie zmienione.
+
 ### 2026-12-28 · Home, rysunki przy wierszach Practice: grubość linii jak w intro Work i About - ✅ prośba Piotra (rozmowa głosowa; we Framerze, NIEOPUBLIKOWANE)
 - Było na ekranie: kontur ok. 1,60 px (oczy dzika i twarze śpiewaczek 1,83), detale od 1,02 do 1,37. Jest: **kontur 1,53, detale 1,41** (komputer i tablet), jak Stwór, Stado i brzozy.
 - Telefon: SVG skaluje się z ramką, wychodzi ok. 1,17 / 1,08, czyli jak brzozy z About na telefonie (1,15 / 1,06). Stwór na Work na telefonie ma trochę cieńsze: 1,01 / 0,92.
