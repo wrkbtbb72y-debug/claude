@@ -75,6 +75,7 @@ Zmiany tylko na Phone `oDR5W1m24` (ID w replice = `oDR5W1m24<węzeł>`). Szkice 
 Desktop `KIhFrM5WH`, Tablet `qcYuQF3lf`, Phone `DODnGYGhz`; main `TWN1HTWJ4`:
 - Intro `r1aSd6nG1`: tytuł PL `j9Iqb_Eux`, H1 `JHTwsyo1K`, okruszek `XktDimSJ1`
 - Photo 1 `hVlrURCLM` → `Et3tfBPC8`; Statement `pX0dicp1E`: tekst `uz0uHBhO4`, grafika „line drawing” `ZDUCmaNur` (wysoka `ItNE1Ahwt`, szeroka `QDOddpHn6`); Photo 2 `SUDQMp8ga` → `wbIWmbn_h`
+  - wideo zamiast zdjęcia 2 (28.12, na razie tylko Herd): „wrapper wideo (kadr)” `G5hJMhtbc` → komponent Video `VpwICvg4r`; widoczny, gdy pole „Photo 2 video” `sqsmKJ1Wm` jest ustawione, wtedy znika „wrapper (kadr zdjęcia)” `dSj3dUK7Z`. Pierwszy kadr `CPmFZ_cN7`, opis (aria-label) `HLRxnAMeC`. Pole Photo 2 musi zostać wypełnione, bo od niego zależy widoczność całej sekcji.
 - Details `qxC3OLUpN`: nazwa `gtjOA8qZZ`, miejsce `FNfikV01i`, rok `RLCV1w6Xy`, opis `oj_RvS8MK`, zdjęcie pionowe `psCqPlqDm`
 - Tabs `uBq4RiHcs` → instancja `ReMN2ngNj`; galeria przesuwana `O0sT1rw3z` (Project page gallery > 3), rząd 1-3 zdjęć `kobXYFhuE`
 - Project nav `MJzU5rcIv`: `ffsZGDT8p` / `TvAdgjlGz`; Lenis `AJr8ftj97`; anchor contact `txldDjhxz`
