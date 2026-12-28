@@ -5,7 +5,8 @@ import fs from "node:fs"
 const out = process.argv[2]
 const FPS = 10
 // Spiewaczki: na 404 ROT = 0.36, drzenie 0.6 * 0.18, luk 2.2, cykl 4 s. Na Home odrobine mniej.
-const ROT = 0.24, TREMBLE = 0.6 * 0.18 * 0.75, BEND = 2.2 * (ROT / 0.36), PHI = 0.36, PERIOD = 4
+// Kreski ciala o 3,5 j. (ok. 10%) dluzsze w dol (Piotr 28.12); ROT 0,24 -> 0,217, zeby konce rozchylaly sie tak samo szeroko jak przedtem
+const DOWN = 3.5, ROT = 0.217, TREMBLE = 0.6 * 0.18 * 0.75, BEND = 2.2 * (0.24 / 0.36), PHI = 0.36, PERIOD = 4
 // Dzik: rytm jak na 404, ale 3 j. w gore zamiast 5, cykl 6 s: 0,5-1,1 s w gore, 3,0-3,6 s w dol)
 const LIFT = 3, FEET = 69
 const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2)
@@ -24,7 +25,7 @@ const grow = (d) => d.split("M").filter(Boolean).map((part) => {
   const x = (v) => f(cx + (v - cx) * HEAD_SCALE), y = (v) => f(cy + (v - cy) * HEAD_SCALE)
   return "M" + part.replace(/H([\d.]+)|([\d.]+) ([\d.]+)/g, (_, h, a, b) => (h ? `H${x(+h)}` : `${x(+a)} ${y(+b)}`))
 }).join("")
-const parse = (d, kind) => d.split("M").filter(Boolean).map((s) => [...s.split("L").map((p) => p.split(" ").map(Number)), kind])
+const parse = (d, kind) => d.split("M").filter(Boolean).map((s) => { const [a, b] = s.split("L").map((p) => p.split(" ").map(Number)); return [a, [b[0], b[1] + DOWN], kind] })
 // kind: 1 = bok, 0 = linia wewnetrzna, 2 = cienka kopia boku wypelniajaca luke
 // Linie wewnetrzne: przy pelnym rozchyleniu konce rowno rozstawione miedzy zewnetrznymi bokami (Piotr 28.12), nie jak na 404.
 const TURN = (() => {
