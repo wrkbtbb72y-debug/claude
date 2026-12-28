@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Zdjęcia i rysunki do stron wszystkich prac - 🟡 wybór Claude, czeka na obejrzenie przez Piotra (NIEOPUBLIKOWANE)
+- **Prośba Piotra:** do każdej pracy 2 zdjęcia poziome (początek strony), 1 pionowe (Details) i rysunek liniowy (Statement).
+- **Pełna lista:** `content/wybor-zdjec-i-grafik.json` (plik Framera, alt po angielsku, rysunki na 3 szerokości). Do CMS wpisuje ją wątek „Podepnij stronę projektu pod CMS”. Focal wszędzie 50% 50%.
+- **Komplet:** Słoneczny Stwór, Taniec deszczu, Herd, Rzeźby kameralne, Wszechkarmicielka, Pełzacze, Homo empathicus (karmiaca), Kłos, ukryta Panna z kokiem. Część ujęć to wycinki większych zdjęć z CMS (np. drugie poziome Herd, Homo empathicus i Kłosa z okładek).
+- **Zasada:** zdjęcia za małe na całą szerokość (711-904 px) nie są wstawiane, pole zostaje puste. Braki: `backlog.md`.
+- **Rysunki:** 22 istniejące z CMS przycięte ciasno, kreska 1,4 / 1,4 / 1,3 px jak u Stwora, mieszczą się w 300×215 / 260×188 / 220×160 px; pliki `content/grafiki/statement/<slug>-{desktop,tablet,phone}.svg`. Rzeźby kameralne: rysunek maski (rysunek Piotra).
+- **Nowe rysunki** Micro voyagers `IKmyNbPS3` i Panna z kokiem `wieP4vBDr`, narysowane ze zdjęć prac, są też na stronie „grafiki” `qrXREeJez`.
+- **Dysk Ewy:** 15 zdjęć „Do siebie” wgranych do plików ED Official, nigdzie niewstawione. O użycie 5 zdjęć z Dysku Piotr jest pytany na karcie.
+
 ### 2026-12-28 · Jednolite nazwy triggerów i anchorów w ED Official - ✅ prośba Piotra („ujednolić teraz”) (we Framerze, NIEOPUBLIKOWANE)
 - Home, Work, About, `/work/:slug`, robocza 4: „Trigger · …”, „znacznik …”, „…-marker”, „… range”, „kotwica: …” → „trigger …” (animacja) albo „anchor …” (cel linku). Zasada: `zasady-klika-struktura.md`, lista ze starymi i nowymi nazwami: `framer-map.md`.
 - Zmienione tylko nazwy warstw i Scroll Section triggerów. `contact` i Scroll Section sekcji bez zmian.

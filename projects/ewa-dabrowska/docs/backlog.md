@@ -5,6 +5,14 @@
 >
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
+## Brakujące zdjęcia do stron prac (2026-12-28)
+Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, poziome najlepiej od 2000 px szerokości.
+- [ ] Jedno małe zdjęcie, brak wszystkich trzech: Płomyki, Animal, Rekonstrukcja drzewa, Wirowanie, Singers from Cered, Ślad, Billboard, Nowy gatunek, Micro voyagers (ukryta).
+- [ ] Brak 2 poziomych, pion z małego pliku: Płanetnik, Liście.
+- [ ] Brak 2 poziomych: Do siebie (jedno jest na Dysku), Państwo Gąbczakowie (na Dysku tylko pionowe).
+- [ ] Brak drugiego poziomego: Duch sowy, Kroppemaan.
+- [ ] Zdjęcia Kai Tarłowskiej (Wszechkarmicielka, Homo empathicus): potwierdzić u Ewy zgodę i podpis.
+
 ## PRZEGLĄD TEMATÓW - ED Official (2026-12-19, lista Piotra)
 
 > **Skrót według stron i terminów: `mapa-do-zrobienia.md`, [mapa graficzna](https://claude.ai/artifact/GpWN34QkuKtWvtEXSjPLKx) (2026-12-23).** Nowe punkty dopisuj w obu miejscach.
