@@ -69,12 +69,12 @@ Zmiany tylko na Phone `oDR5W1m24` (ID w replice = `oDR5W1m24<węzeł>`). Szkice 
 ### ED Official: strona projektu z CMS „Work detail” `/work/:FFbJUpHDa` `U0KYpEZeK` (2026-12-28, kopia roboczej 4)
 Desktop `KIhFrM5WH`, Tablet `qcYuQF3lf`, Phone `DODnGYGhz`; main `TWN1HTWJ4`:
 - Intro `r1aSd6nG1`: tytuł PL `j9Iqb_Eux`, H1 `JHTwsyo1K`, okruszek `XktDimSJ1`
-- Photo 1 `hVlrURCLM` → `Et3tfBPC8`; Statement `pX0dicp1E`: tekst `uz0uHBhO4`, grafika `ItNE1Ahwt`; Photo 2 `SUDQMp8ga` → `wbIWmbn_h`
+- Photo 1 `hVlrURCLM` → `Et3tfBPC8`; Statement `pX0dicp1E`: tekst `uz0uHBhO4`, grafika „line drawing” `ZDUCmaNur` (wysoka `ItNE1Ahwt`, szeroka `QDOddpHn6`); Photo 2 `SUDQMp8ga` → `wbIWmbn_h`
 - Details `qxC3OLUpN`: nazwa `gtjOA8qZZ`, miejsce `FNfikV01i`, rok `RLCV1w6Xy`, opis `oj_RvS8MK`, zdjęcie pionowe `psCqPlqDm`
-- Tabs `uBq4RiHcs` → instancja `ReMN2ngNj`; galeria przesuwana `O0sT1rw3z` (Gallery > 3), rząd 1-3 zdjęć `kobXYFhuE`
+- Tabs `uBq4RiHcs` → instancja `ReMN2ngNj`; galeria przesuwana `O0sT1rw3z` (Project page gallery > 3), rząd 1-3 zdjęć `kobXYFhuE`
 - Project nav `MJzU5rcIv`: `ffsZGDT8p` / `TvAdgjlGz`; Lenis `AJr8ftj97`; anchor contact `txldDjhxz`
 
-**Nowe pola kolekcji Works `FFbJUpHDa`:** Photo 1 `zi0ZrPu1i`, Photo 2 `Tv8ln7Dgq`; Statement graphic `mrBOKZsDQ` / tablet `XmcRSkPCC` / phone `bEnwfbQAj`; Artists `MiU5QQD22`; Material (project page) `D2xbNH4Jq`; Status `dtFe0ItLP`; Partner 1 `WJRVbwFzW` / `D3uPaFLDx`, 2 `CI0npfeuQ` / `giCnzt3XZ`, 3 `XOeT80sxB` / `AFpEMQGaD`, dopisek `bhG8TkaVM` / `cCNQhOYUf`; Location place `LJyjw28Cp`, description `SM_3U0RsT`, map `bp6xPWjnD`; Press (tytuł, dwie linie, link, rodzaj, źródło, data): 1 `IdmqaTfjH` `fTR_TDTgC` `FS7raNaXz` `EBmGk2oRL` `fnsMS5Vcz` `w_6U7zHfo`; 2 `yxgOhuCKh` `swGTVRrja` `rKMLgh1Ir` `hE8JXFZLI` `iQHXxRwpt` `XrMTBOulz`; 3 `EolMhpiD1` `cLabhaaKb` `nkV3qCnzX` `MiudV48kF` `we3FkMuJj` `HcNmLnKPu`; 4 `AJkKDcDgX` `wov2Jhwle` `KjaeRfErA` `y2ZvsVy5N` `yWeoUwgzB` `UatO3FtuH`.
+**Nowe pola kolekcji Works `FFbJUpHDa`:** Photo 1 `zi0ZrPu1i`, Photo 2 `Tv8ln7Dgq`; Statement graphic `mrBOKZsDQ` / tablet `XmcRSkPCC` / phone `bEnwfbQAj`; graphic is wide `W5S7QWtSQ`; Project page gallery `LQu8DwI5z`; Artists `MiU5QQD22`; Material (project page) `D2xbNH4Jq`; Status `dtFe0ItLP`; Partner 1 `WJRVbwFzW` / `D3uPaFLDx`, 2 `CI0npfeuQ` / `giCnzt3XZ`, 3 `XOeT80sxB` / `AFpEMQGaD`, dopisek `bhG8TkaVM` / `cCNQhOYUf`; Location place `LJyjw28Cp`, description `SM_3U0RsT`, map `bp6xPWjnD`; Press (tytuł, dwie linie, link, rodzaj, źródło, data): 1 `IdmqaTfjH` `fTR_TDTgC` `FS7raNaXz` `EBmGk2oRL` `fnsMS5Vcz` `w_6U7zHfo`; 2 `yxgOhuCKh` `swGTVRrja` `rKMLgh1Ir` `hE8JXFZLI` `iQHXxRwpt` `XrMTBOulz`; 3 `EolMhpiD1` `cLabhaaKb` `nkV3qCnzX` `MiudV48kF` `we3FkMuJj` `HcNmLnKPu`; 4 `AJkKDcDgX` `wov2Jhwle` `KjaeRfErA` `y2ZvsVy5N` `yWeoUwgzB` `UatO3FtuH`.
 
 ### ED Official: STARY szablon, od 28.12 archiwum `/work-archive` (draft) `/projects/:FFbJUpHDa` `oVFwZQrX5` (2026-12-19)
 

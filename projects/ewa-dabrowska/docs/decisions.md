@@ -18,11 +18,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Nowa strona „Work detail” `U0KYpEZeK`, `/work/:slug`**: kopia roboczej 4 z treścią z kolekcji Works. **Robocza 4 zostaje** (prośba Piotra), stary szablon też: `oVFwZQrX5` „Work detail (archive, old template)”, `/work-archive/:slug`, draft. Powrót: zamienić ścieżki. Wszystkie linki do prac w projekcie prowadzą na nową stronę.
 - **Kolekcja Works, nowe pola** (bez nowej kolekcji, bo plan Basic ma dwie): Photo 1 i 2 (horizontal), Statement graphic (komputer / tablet / telefon), Artists, Material (project page), Status, Partner 1-3 (logo, rola) + dopisek, Location (place, description, map), Press 1-4 (tytuł, tytuł w dwóch liniach, link, rodzaj, źródło, data). ID: `framer-map.md`.
 - **Materiał w dwóch polach:** strona pracy bierze „Material (project page)” (Solar Creature: Metal, straw, reed), kafelek na Work dalej „Materials” (Reed).
-- **Puste = ukryte:** Partners, Press, Location, zdjęcia 1 i 2, pionowe, grafika. Location mają tylko Herd, Słoneczny Stwór, Pełzacze, Kłos (decyduje pole Location place). Galeria: od 4 zdjęć przesuwana, przy 1-3 zwykły rząd, przy 0 znika.
+- **Puste = ukryte:** Partners, Press, Location, zdjęcia 1 i 2, pionowe, grafika. Location mają tylko Herd, Słoneczny Stwór, Pełzacze, Kłos (decyduje pole Location place). Galeria (nowe pole **Project page gallery** `LQu8DwI5z`): od 4 zdjęć przesuwana, przy 1-3 zwykły rząd (zdjęcie max 800 px), przy 0 znika. **Starego pola Gallery nie ruszać:** pierwsze 2 zdjęcia pokazuje hover listy na Work.
+- **Zdjęcia i rysunki** wpisane według wyboru z wątku „Dobierz zdjęcia i grafiki do prac” (lista: `content/zdjecia-do-prac.json`). Komplet zdjęć: 8 widocznych prac i ukryta Panna z kokiem. Prace z jednym małym zdjęciem mają je w galerii pod zakładkami. Rysunek ma każda praca.
+- **Szerokie rysunki** (niższe niż 213 px przy szerokości 300) mają w CMS włączone „Statement graphic is wide” `W5S7QWtSQ`; bez tego byłyby za duże.
 - **Specifications bez Status:** trzy równe kolumny (zmiana we wspólnym komponencie `JXG_7P92N`; wersja z 4 wartościami bez zmian).
 - **Previous / Next:** pełna pętla 22 widocznych prac według Works no.
 - **Długie tytuły Press** łamane ręcznie w polach CMS (karta nie zawija sama i tytuł wychodził poza ramkę): do 46 znaków w linii na komputerze, do 33 w polu „two-line title” (tablet, telefon). Nowe długie tytuły wpisywać tak samo.
-- **Słoneczny Stwór:** zdjęcia, alty, opis i artykuły w CMS takie jak na roboczej 4. Stare wartości: `content/cms-kopia-2026-12-28.md`.
+- **Słoneczny Stwór:** zdjęcia na stronie pracy, alty, opis i artykuły w CMS takie jak na roboczej 4. Stare wartości: `content/cms-kopia-2026-12-28.md`.
 - Dwa szerokie zdjęcia mają na nowej stronie max 1600 px (D4 z audytu), robocza 4 bez zmian. Zdanie pod zdjęciem: łamanie „balance”. Tytuł strony w przeglądarce: „Title (EN) | Ewa Dąbrowska”, opis = Short text.
 - Sprawdzone na zrzutach z canvasu w 3 szerokościach (Słoneczny Stwór, Herd, Pełzacze, Kłos i inne, otwarte zakładki). **Preview niesprawdzone** (komputer Piotra offline).
 
