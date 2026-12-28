@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Numerki 01-04 w Practice: szerokość 20 px - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- `o_S4co8OV`, `lcB6cSSaF`, `x6UmL5DiC`, `M3VqiU8j9`: 32 → 20 px na 3 szerokościach. Tytuły 12 px bliżej numerka; `text row` 280 / 264 / 246 i rysunki bez zmian. Stała szerokość zostaje, bo cyfry mają różną szerokość, a tytuły mają stać w jednej linii.
+
 ### 2026-12-28 · Nowa skala Serif i Statement połączony z Serif M - 🟡 próba, Piotr ogląda (we Framerze, NIEOPUBLIKOWANE)
 - **Pomysł Piotra:** teksty z Serif Statement przechodzą na Serif M, Statement zostanie usunięty. Zgoda na próbę („ok”), potem „usun statement”: **styl Statement `rUQ4NsN7M` usunięty 28.12**, po sprawdzeniu, że żaden tekst go nie używa. Jego wartości: Instrument Serif 400, 32 / 28 / 22 px, 140%, tag p, wyśrodkowany, kolor `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)`.
 - Zastępuje rozmiary Statement z propozycji niżej.
