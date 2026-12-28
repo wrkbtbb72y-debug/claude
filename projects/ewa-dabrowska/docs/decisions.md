@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Śpiewaczki na Home: linie w ciele równo rozstawione przy pełnym rozchyleniu - 🟡 prośba Piotra, do obejrzenia w Preview (we Framerze, NIEOPUBLIKOWANE)
+- Linie wewnętrzne obracają się mocniej (inaczej niż na 404): przy maksymalnym rozchyleniu ich końce stoją w równych odstępach między zewnętrznymi bokami (`TURN` w `tools/ruch-home/generate.mjs`). Boki dalej ok. 14°, reszta ruchu i pozycja spoczynkowa bez zmian. Kopia `CUKZVg3na` też zmieniona.
+
 ### 2026-12-28 · Home, cytat: animacja słów usunięta - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
 - „Every blade of grass…” jest od razu biały na 3 szerokościach. Jeden zwykły tekst `qt9sZsl_v` w `about-quote` `Gao9VgtXv`; zmiana treści cytatu = tylko ten tekst.
 - **Zostaje (Piotr o tym nie mówił):** na komputerze cytat dalej jest przypięty i jedzie obok zdjęcia. Sticky top 84 i wysokość 76 px (do linii bazowej 2. wiersza, ogonki wystają, nic nie przycina) są teraz na `qt9sZsl_v`, proporcje 1,5 na `about-quote`. Tablet i telefon: relative, wysokość auto.

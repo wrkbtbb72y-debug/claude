@@ -18,10 +18,20 @@ const HEADS = "M24 23.6C27.09 23.6 29.6 27 29.6 31.2C29.6 35.4 27.09 38.8 24 38.
 const EYES = "M21.8 28.2H23M25 28.2H26.2M53.8 32.2H55M57 32.2H58.2M84.3 22.2H85.5M87.5 22.2H88.7"
 const parse = (d, kind) => d.split("M").filter(Boolean).map((s) => [...s.split("L").map((p) => p.split(" ").map(Number)), kind])
 // kind: 1 = bok, 0 = linia wewnetrzna, 2 = cienka kopia boku wypelniajaca luke
+// Linie wewnetrzne: przy pelnym rozchyleniu konce rowno rozstawione miedzy zewnetrznymi bokami (Piotr 28.12), nie jak na 404.
+const TURN = (() => {
+  const o = parse(OUTER, 1), n = parse(INNER, 0)
+  const end = ([a, b], s) => { const dx = b[0] - a[0], dy = b[1] - a[1], an = -ROT * s; return [a[0] + dx * Math.cos(an) - dy * Math.sin(an), a[1] + dx * Math.sin(an) + dy * Math.cos(an)] }
+  return n.map(([a, b], i) => {
+    const g = Math.floor(i / 5), L = end(o[2 * g], -1), R = end(o[2 * g + 1], 1), t = ((i % 5) + 1) / 6
+    const x = L[0] + t * (R[0] - L[0]), y = L[1] + t * (R[1] - L[1])
+    return Math.atan2(x - a[0], y - a[1]) - Math.atan2(b[0] - a[0], b[1] - a[1])
+  })
+})()
 const point = ([a, b, kind], u, br, frame, idx) => {
   const dx = (b[0] - a[0]) * u, dy = (b[1] - a[1]) * u
   const k = kind === 1 ? Math.sign(b[0] - a[0]) : kind === 2 ? 0.75 * Math.sign(b[0] - a[0]) : Math.max(-0.9, Math.min(0.9, Math.atan2(b[0] - a[0], b[1] - a[1]) / PHI))
-  const an = -ROT * br * k
+  const an = kind === 0 ? -TURN[idx] * br : -ROT * br * k
   const e = kind === 1 ? 1 : kind === 2 ? 0.98 + 0.06 * br : 1 + 0.1 * br * (1 - 0.6 * Math.min(1, Math.abs(k) / 0.9))
   let x = a[0] + e * (dx * Math.cos(an) - dy * Math.sin(an))
   let y = a[1] + e * (dx * Math.sin(an) + dy * Math.cos(an))

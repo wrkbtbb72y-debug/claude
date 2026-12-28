@@ -226,26 +226,6 @@
    "wlasne_nadpisanie": false
   },
   {
-   "id": "Pusf_SNpC",
-   "gdzie": "Słowo cytatu Home (komponent)",
-   "warstwa": "słowo",
-   "wariant": "Jasne",
-   "styl": "Serif L",
-   "probny": "rgb(0, 80, 255)",
-   "oryginal": "var(--token-qchUt9AVM)",
-   "wlasne_nadpisanie": false
-  },
-  {
-   "id": "Y1KOcY6PLPusf_SNpC",
-   "gdzie": "Słowo cytatu Home (komponent)",
-   "warstwa": "słowo",
-   "wariant": "Białe",
-   "styl": "Serif L",
-   "probny": "rgb(0, 80, 255)",
-   "oryginal": "var(--token-qchUt9AVM)",
-   "wlasne_nadpisanie": false
-  },
-  {
    "id": "hpqjD0NJd",
    "gdzie": "Work",
    "warstwa": "Title (lista)",
