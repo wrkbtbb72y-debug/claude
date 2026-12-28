@@ -87,6 +87,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Generator: `tools/ruch-home/generate.mjs`. Kopie na „grafiki”: `XdNpCODrt` (dzik), `kmPd3qxKY` (głowa).
 - Nieopublikowane. Do obejrzenia w podglądzie Framera i w Safari.
 
+### 2026-12-28 · Duże napisy: każda linijka wyjeżdża osobno, wszystkie naraz - ✅ prośba Piotra (NIEOPUBLIKOWANE)
+- Dotyczy: Work, About, nazwy prac (strona z CMS), Home (Work text i cytat). Czas bez zmian (0,95 s), bez opóźnień między linijkami, bez kodu.
+- Framer nie ma natywnej maski na linijkę, więc zrobione dwoma wspólnymi komponentami: niewidoczny prawdziwy tekst (trzyma wysokość, nagłówek dla czytników) + 4 maski po jednej linijce, w każdej kopia tekstu przesunięta o swoją linijkę.
+  - **Nagłówek po linijkach (przy ładowaniu)** `zZDztY6c6` (Serif XL, H1): Work `OCc_sbdHV`, About `VT5erw5uo`, CMS `s8hbRkuPq` (Text = Title (EN)).
+  - **Napis po linijkach (przy scrollu)** `v_7vbcR4R` (Serif L, p; warianty wyśrodkowane i „do lewej”): Home `gZC7g15ZV` i cytat `F0xroavgI`.
+- **Tekst zmienia się w polu Text instancji.** Wariant Desktop / Tablet / Phone ustawiony na każdym breakpoincie.
+- **Limity:** najwyżej 4 linijki; zmiana rozmiaru lub interlinii Serif XL / L wymaga poprawy wysokości masek w komponencie (XL 57,6 / 48 / 43,2 px; L 43,2 / 38,4 / 36 px).
+- Start na Home: osobne znaczniki, bo scrollMarginTop nie działa, gdy cel idzie przez zmienną komponentu: „trigger main text slide” `va0i3twlJ` (top 0 / 0 / 148), „trigger quote slide” `WX5uCNX1C` (126 / 117 / 148). Cel ustawia pole Start target; przez API wartość `{target: "<id>"}`.
+- Komponenty nie mogą mieć tła (na Home tryb difference zrobiłby czarny prostokąt).
+- Preview obejrzane: Home (komputer, telefon; tablet tylko pierwszy napis), Work (komputer), About (telefon), strona pracy (320 px, dwie linijki). Po zmianie na canvasie Preview potrafi pokazać poprzednią wersję: przeładować kartę dwa razy.
+
 ### 2026-12-28 · Ta sama animacja napisów na Work, About i Home co na stronie pracy z CMS - ✅ prośba Piotra (NIEOPUBLIKOWANE)
 - Ruch: napis wysuwa się od dołu zza niewidocznej krawędzi (ramka „maska” z Clip), krzywa 0.22, 1, 0.36, 1. Mały napis 1,1 s (start po 0,4 s), nagłówek 0,95 s (start po 0,48 s). Zmiana tempa = zmienić na wszystkich stronach razem.
 - **Work** (4 breakpointy): „Selected Works” `pgBCekDg0` w nowej masce `ehQPJfg71`, H1 `kmO2Y0n7v` w masce `y8uJX8ltH`. **About** (3): „About” `QsYIyes8a` w dawnej ramce `JLrHYFpNf` (teraz Clip), H1 `ZGuGpUgzZ` w masce `RzUlS57VW`. Start przy ładowaniu. Nagłówki jadą 134 px (na stronie pracy 76), bo mają 2-3 wiersze i muszą się całe schować.
