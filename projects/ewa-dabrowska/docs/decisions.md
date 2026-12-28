@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Work (Grid): Herd najpierw gra film, potem zostaje zdjęcie (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- Ten sam mechanizm co The All-Nourisher (wpis niżej); wypełnione tylko pola CMS `i9vBMSApT` i `OTMlk9dK7` w Herd. Komponent bez zmian.
+- Plik Piotra `dziki3 zbliżenie.MP4` (27,8 s, 269 MB) → fragment 6-17 s (**11 s**, od zbliżenia na oko do całej głowy dzika), pionowy kadr 720 × 968 jak zdjęcie okładki, 25 kl./s, bez dźwięku, **0,85 MB**. Kadr przesuwa się lekko za dzikiem. Wybór fragmentu przez Claude, do oceny Piotra.
+- Zmiana okładki Herd na inne proporcje = film będzie przycięty, wtedy przygotować nowy kadr.
+- Jasne niebo filmu zlewa się z białym tłem strony; na brzegu kafelka widać wtedy cienką, jasnoszarą linię.
+- Sprawdzone w Preview (Chrome) na 1200, 810, 600 i 390: film, potem zdjęcie. All-Nourisher dalej działa. Safari i prawdziwy telefon nie.
+
 ## 2026-12-28 - Zdjęcia z folderu wetransfer/images porównane z CMS, 12 dopisanych do starego pola Gallery (Piotr) - NIEOPUBLIKOWANE
 - **Prośba:** sprawdzić, czy wszystkie zdjęcia z folderu na komputerze Piotra (78) są w CMS Works przy swoich pracach, bez duplikatów pod inną nazwą lub w innym kadrze.
 - **Wynik:** 52 już są (także inny kadr, rozmiar lub kolor), 12 dodanych, 9 czeka na decyzję Piotra, 5 z pracy Obsesja, której w CMS nie ma.
