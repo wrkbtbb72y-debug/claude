@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-28 - Home, About: odstęp między zdjęciem a „Practice” 160 / 160 / 120 px (Piotr)
+- `photo-block` (`c6JZzpI9i`): gap 160 na komputerze i tablecie, 120 na telefonie (było 140 / 80 / 80).
+- Telefon: ramka zdjęcia miała stałe 300 px, więc nad i pod zdjęciem było po ok. 31 px pustego miejsca. Teraz wysokość „fit image”,
+  a gap w `About-wrapper` 47 zamiast 16, żeby odległość cytatu od zdjęcia się nie zmieniła. Nieopublikowane.
+
 ## 2026-12-28 - Work: dwa breakpointy na telefon, Mobile large i Mobile small (prośba Piotra) - ✅
 - **Prośba:** strona ma wyglądać tak samo na obu, poza sekcją Locations, która na Mobile large ma być zbudowana jak na tablecie. Powód: przy ok. 804 px kafelki były za długie, a rysunek wychodził za krawędź.
 - **Granica 500 px** (wybór Claude): układ telefonowy jest dobry do ok. 480 px, przy 520 lew dochodzi do górnej krawędzi. Mobile small = dawny Phone `oDR5W1m24` (do 499), Mobile large = nowy `iAPKsH3K5` (500-809), kopia ustawień telefonu.
