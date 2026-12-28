@@ -5761,7 +5761,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Read more:** instancja `wci2F3QUS` = `GBFmPrYAV` w `rjtIbkVxZ` (początkowo biała także w spoczynku, tego samego dnia zmienione, patrz wpis „Read more: krycie jak Explore Works”). Stare `dFlKp6nsT` i `zVbjLx00C` ukryte, nie usunięte.
 - **View selected works:** strzałka `ZVB3xz_sG` w Intro Subtext, nowy stan hover `uT3QZEeIO` dla wariantu 2, pole najechania `Z4uU6ZXyj` obejmuje strzałkę.
 - Sprawdzone w Preview: 1200 px hover we wszystkich trzech, powrót w View selected works i Read more (w Explore Works nie uchwycony); 390 px tylko wygląd Read more. Tablet tylko na canvasie (Read more).
-- ⚠ Read more i View selected works nie mają podpiętego linku.
+- Linki Read more i View selected works: patrz wpis „Linki Read more i View selected works”.
 
 ## 2026-12-28 - About: lead w „The Artist” wyżej na Desktop i Tablet (nieopublikowane)
 - **Piotr:** „desktop i tablet, ten tekst trochę wyżej” (zrzut leadu „Sculptor and land artist…”).
@@ -5775,3 +5775,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Styl tekstu** był już wspólny: „Sans Buttons” `hlV5_YYPM` (16 / 15 / 14 px).
 - **View selected works** (bez zmian): ten sam styl, ale pełny kolor i strzałka 1 także w spoczynku, więc na hover rusza się tylko strzałka.
 - Sprawdzone: wartości na Desktop / Tablet / Phone; Preview 1200 px spoczynek, hover i powrót. Tablet i telefon tylko na canvasie.
+
+## 2026-12-28 - Linki Read more i View selected works na Home (NIEOPUBLIKOWANE)
+- **Piotr:** „tak” na pytanie, czy podpiąć Read more do About, a View selected works do Work.
+- Read more `GBFmPrYAV` → `/3.-about`, View selected works `FmsctfxQ7` → `/2.-work` (ten sam adres co Explore Works). Tablet i Phone dziedziczą linki. Otwierają się w tej samej karcie.
+- Sprawdzone kliknięciem w Preview na 1200 px; Tablet i Phone tylko wartości linków.
