@@ -15,8 +15,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Sprawdzone w Preview: robocza 4 na 1200 / 820 / 390 (też powrót w górę i stopka na 820), Home na 1200 / 820 / 390, Work, About i strona pracy z CMS na 1200. Work i About na tablecie i telefonie tylko na canvasie.
 - Pytanie o białe napisy nad ciemnym zdjęciem na roboczej 4 dalej czeka na decyzję Piotra.
 
-### 2026-12-28 · Robocza 4: audyt warstw, Assets, typografii i odstępów - 🟡 propozycje, czekają na wybór Piotra
-- Pełna lista: `audyt-robocza-4.md`. We Framerze nic nie zmienione (tylko odczyt).
+### 2026-12-28 · Robocza 4: porządki i mniej stylów tekstu - ✅ wybór Piotra na karcie (we Framerze, NIEOPUBLIKOWANE)
+- Zakres z `audyt-robocza-4.md`: A1, A3-A7, C1-C4. Zrzuty z canvasu 3 szerokości porównane przed / po: wysokość strony ta sama na Desktop i Tablet, na Phone -4 px. **Preview niesprawdzone** (przeglądarka na komputerze Piotra niezalogowana do Framera).
+- **Warstwy:** usunięty stack „tor napisów” `ZnD2LbTpL`; jego paddingi (160 / 40 / 80, 120 / 24 / 120, 80 / 16 / 96) są na sekcji `RoGdgo7Lo`, wrapper `FFhiuqHjS` leży prosto w sekcji.
+- **„kolumna opisu (tor dla sticky)” musi zostać.** Próba usunięcia zmieniała wygląd: prawy padding opisu liczył się do podziału szerokości i zdjęcie zwężało się z 438 do 398 px. Stack odtworzony z tymi samymi ustawieniami, nowe ID `qRa0o9ZDE` (było `fHQUCRMeU`). Nie usuwać go ponownie.
+- **Style tekstu 14 → 10.** Usunięte: Serif Place `Gb6x2WXFS`, Sans Breadcrumb `geEDsquVL`, Serif L 2 `N0e6F5vrK`, Sans Link 2 `QpbxdT3t6`.
+  - nazwa pracy `ndUCVYkpc`: Serif M (42 / 36 / 32 → 36 / 32 / 30); `scrollMarginTop` -91 / -84 / -79 → -83 / -85 / -76 (wysokość nazwy + 40). Zastępuje zasadę z 27.12, żeby rozmiarów nie ruszać.
+  - nazwa miejsca w Location `uELETuAPQ`: Serif Statement (telefon 28 → 22, interlinia 120 → 140 %). Styl jest wyśrodkowany, więc na warstwie jest ręczne wyrównanie do lewej; tag h3 bez zmian.
+  - okruszki: Sans (15 → 16 px na Desktop i Tablet), także na tablicy Buttony. Rok „2026”: Sans zamiast Sans Medium.
+- „Warsaw, Poland” i „2026” mają token Text Black. Tytuły Previous / Next mają tag p (zostaje jeden H1 i jeden H2 na stronie, bez nagłówków zakładek).
+- **Assets:** usunięte szablony robocza 2 `ZHcRxIssE` i robocza 3 `N_JvsmWJG` oraz pole „Maks. szerokość tytułu” w `qlfkiMeCo`. Przed usunięciem sprawdzone: zero użyć.
+- Niezrobione: C5 (interlinia Serif M na tablecie), bo zmienia też Home, Work i About, a karta tego nie mówiła; B i D czekają.
 
 ### 2026-12-28 · Robocza 4: materiał, pinezka i artykuły - ✅ decyzje Piotra (we Framerze, NIEOPUBLIKOWANE)
 - **Materiał:** „Reed” → „Metal, straw, reed” w Specifications (pole Material instancji `sejZ8ScYX`, wpisane na stronie, nie z CMS). Mieści się w jednej linii na 3 szerokościach. W CMS Works (pole Materials, m.in. strona Work) nic nie zmieniane; do uzgodnienia przy przepinaniu szablonu na CMS.
