@@ -30,6 +30,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Cofnięcie:** stare wartości w `content/cms-kopia-2026-12-28.md`.
 - Sprawdzone na zrzutach z canvasu: Karmiąca, Liście i Pełzacze w 3 szerokościach, inne wyrywkowo. **Preview niesprawdzone.**
 
+### 2026-12-28 · Home, Sculpture: nowa leżąca bogini (wersja A, bez stolika) - ✅ decyzja Piotra (we Framerze, NIEOPUBLIKOWANE)
+- `nqnrtfiS9` ma nowy SVG 118 × 40 (telefon 91 × 31), linie 1,53 / 1,41 px. Środek rysunku tam, gdzie był środek starej: left 393 → 383. Stara bogini zostaje na stronie „grafiki” (`pja6E5oR3`).
+- **Piotr sam zmienił układ na Home (komputer i tablet), nie cofać:** rysunki stoją bliżej tytułów (left ok. 387-401 zamiast right 16), trochę nad kreską, śpiewaczki większe (113 × 78), padding wierszy 34 → 40 (wiersz ok. 109 px).
+- **Telefon:** po tym przesunięciu wszystkie cztery rysunki wypadły poza ekran (odziedziczone left). Naprawione: na telefonie left puste, right 4, bottom -1, jak wcześniej.
+- Pozostałe warianty (Land Art, ślimak, animacje) nadal czekają na wybór Piotra.
+
 ### 2026-12-28 · Home, wiersze Practice: rysunki pasujące do znaczenia wierszy - 🟡 propozycje, czeka na wybór Piotra (NIEOPUBLIKOWANE)
 - **Prośby Piotra (rozmowa głosowa):** Sculpture dopracować; Sound z otwartymi ustami, a docelowo animacja śpiewu z kręgami dźwięku wokół głów; do Land Art kilka niskich wersji obok dzika („te grafiki nie mogą być za wysokie”), dzik na razie zostaje; ślimak ma być czytelny jako coś rysowanego (rysuje się kreska po kresce); sprawdzić, czy wiersze nie powinny być wyższe.
 - **Zrobione na Home (3 szerokości):** Sound `dGTycSu2L` = kopia śpiewaczek z otwartymi ustami (głowy trochę większe, żeby usta były czytelne na telefonie). Oryginał bez zmian: komponent `OxMDWX57A` na stronie „grafiki”. Pozostałe trzy rysunki na Home bez zmian.
