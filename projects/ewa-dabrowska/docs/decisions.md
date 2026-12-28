@@ -5,6 +5,22 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+### 2026-12-28 · Rysunki w Practice: cieńsze linie i środek w pionie - 🟡 do obejrzenia przez Piotra (we Framerze, NIEOPUBLIKOWANE)
+- **Prośby Piotra:** „mają trochę za grube linie”; grafiki wyśrodkowane w stackach także na wysokości. Zastępuje stawianie rysunków na linii.
+- **Grubość na ekranie:** kontur 1,25 px na komputerze i tablecie, 1,05 px na telefonie (wartości wybrał Claude), detale × 0,92. Było ok. 1,53 (śpiewaczki 1,70 po powiększeniu ramki do 113 × 78) i ok. 1,17 na telefonie.
+- Telefon ma **własny SVG** (nadpisanie), bo rysunek jest tam mniejszy. Przy zmianie rysunku podmienić go w obu miejscach, a po zmianie rozmiaru przeliczyć `stroke-width` (px na ekranie : skala).
+
+| `stroke-width` w SVG (kontur / detal) | Było wszędzie | Komputer, tablet | Telefon |
+|---|---|---|---|
+| Dzik `ylZjdNRp7` | 1.544 / 1.423 | 1.262 / 1.163 | 1.383 / 1.275 |
+| Bogini `nqnrtfiS9` | 12.19 / 11.23 | 9.958 / 9.177 | 10.846 / 9.996 |
+| Ślimak `mARQUQmlg` | 1.446 / 1.333 | 1.182 / 1.089 | 1.296 / 1.195 |
+| Śpiewaczki `dGTycSu2L` | 1.432 / 1.319 | 1.051 / 0.968 | 1.274 / 1.174 |
+| Usta `iFqni9z7u`, `af_6UsazU`, `tTD5S6QlW` | 1.319 | 0.968 | 1.174 |
+
+- **Położenie:** `graphic row 01-04` Align End → Center, dolny padding 6 → 0. Śpiewaczki 6 px (telefon 4), bo plik ma u góry więcej pustego miejsca. Lewy padding 40 (telefon 0) i wysokości wierszy bez zmian. Ruch ust bez zmian.
+- Zrzuty canvasu w 3 szerokościach; Preview nie.
+
 ### 2026-12-28 · Nazwy na kafelkach miejsc (Work): Serif M zamiast Serif L - ✅ Piotr (we Framerze, NIEOPUBLIKOWANE)
 - **Powód:** kafelki miały ten sam styl co nagłówek sekcji „Discover the art on site”. Komponent Locations tile, warstwa `Y27yp0ON4` (3 warianty): 36 / 32 / 30 → 28 / 26 / 22 px, tag p bez zmian. Wysokość kafelków stała, bez zmian. Kolor próbny zielony; oryginalny kolor w `kolory-serif-oryginaly.json` bez zmian.
 
