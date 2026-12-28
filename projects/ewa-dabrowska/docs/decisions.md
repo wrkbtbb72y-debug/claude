@@ -5644,3 +5644,15 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Druga poprawka (Piotr: „jeszcze 2px”, „uaktualnij w figmie”):** ogonek o kolejne 2 px dłuższy (razem 4), grot bez ruchu: ramka i SVG **33 × 11**, left Desktop / Tablet **93**, Phone **85**, top 14. Strzałka w Figmie `1136:5` ma teraz ten sam kształt i położenie co Desktop we Framerze.
 - **Trzecia poprawka:** Piotr obrócił strzałkę w Figmie (ok. 5°, grot wyżej) i chciał we Framerze nową grafikę, **bez efektu obrotu (rotation)**. SVG w `pQONyGL_3` podmienione na wersję z obrotem wpisanym w kształt; ramka i SVG **33 × 12**, left 93 / 93 / 85 i top 14 bez zmian. Zasada: obrót grafiki = nowy SVG, nie rotation.
 - Hover i link bez zmian. Sprawdzone na zrzutach D / T / P; Preview nie (przeglądarka Claude niezalogowana do Framera). Nieopublikowane.
+
+## 2026-12-28 - Linki w górnej nawigacji: kreska na hover rysuje się i znika w prawo
+
+- Prośba Piotra (nagranie z ekranu): kreska pod Work / About / Contact na hover rysuje się od lewej do prawej, po zjechaniu kursora znika w prawo (lewy koniec dogania prawy). Z klatek nagrania: wejście ok. 0,5 s, wyjście ok. 0,42 s, oba z wygaszeniem na końcu.
+- Zrobione natywnie w komponencie Nav link `NPrBuaq0c` (bez kodu):
+  - Usunięty wariant gestu hover `iHpoWf_4h` (kreska pojawiała się przez opacity).
+  - Zwykły `n4Ke_B5xJ`: kreska `q9oL4CWzb` przypięta do lewej, szerokość 0 px; przejście natychmiastowe; Mouse Enter → wariant „Hover (kreska rysuje się)” `fn0FjvUMJ`, Mouse Leave → „Po hover (kreska znika w prawo)” `y5b5qfElU`.
+  - Hover `fn0FjvUMJ`: kreska na całą szerokość, przejście 0,5 s, ease [0.22,1,0.36,1].
+  - Po hover `y5b5qfElU`: kreska przypięta do prawej, szerokość 0 px, przejście 0,45 s; po 0,5 s (Appear z opóźnieniem) wraca do Zwykły bez animacji, żeby kolejne najechanie znów rysowało od lewej.
+  - Podkreślony `n2Rw9aHSJ` (aktywna strona): bez interakcji, stała kreska, jak dotąd.
+- Styl tekstu linków: „Sans Buttons” `hlV5_YYPM` (dawny „Sans”, przemianowany przez Piotra) - już był używany, bez zmian.
+- Nieopublikowane.
