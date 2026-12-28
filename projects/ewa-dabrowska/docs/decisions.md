@@ -5195,3 +5195,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Budowa:** w stopce `v6UrP3oJK` (Clip) nowa warstwa `aeEc2ioXh` „footer-content (paralaksa)” (1fr × 1fr, z-index 3) obejmuje footer-top i footer-bottom. Tło stopki i footer-bar są poza nią, więc się nie przesuwają. Końcowy układ stopki taki sam jak w próbie 1.
 - **Efekt:** natywny Scroll Transform, trigger `onInView` (Layer in View), viewport end: krycie 0,3 → 1 i y -140 → 0 px (Desktop, Tablet landscape), -80 → 0 px (Tablet, Phone S). Przy -140 na pionowym tablecie górna krawędź stopki ucinała na początku „Get in touch”, stąd -80.
 - **Sprawdzone w Preview** (okno 782 px wysokości; 1200, 1024, 820, 390): ruch działa, na końcu strony treść jest na swoim miejscu i ma pełne krycie. Niesprawdzone: prawdziwy telefon, Safari. Uwaga: po zmianie efektu Preview trzeba odświeżyć, bo pokazuje starą wartość.
+
+## 2026-12-28 - Work: nakrycie odrzucone, próba 2 przerobiona (Locations odjeżdża do góry + paralaksa stopki)
+- **Piotr:** „Chcę nie nakrycie, tylko to, żeby jednak ta sekcja locations odjeżdżała też do góry.” Przyjęte odczytanie: Locations i stopka jadą razem do góry, a treść stopki jedzie wolniej i nabiera krycia (paralaksa zostaje).
+- **Zmiana na próbie 2** (`OACWuIbBf`, `/work-proba-stopka-paralaksa`, Draft; szablon `mpHE4oUxu`): stopka `v6UrP3oJK` z absolute (z 9) na **relative, z 4**, czyli zwykła kolejność za stroną; spacer `uVVtuE6AX` 200vh → **100vh** (jak na /work). Replikom trzeba było ustawić to osobno. Efekt paralaksy `aeEc2ioXh` bez zmian.
+- Różnica od obecnego /work: tam stopka jest sticky i stoi pod stroną (odsłonięcie), tu wjeżdża od dołu razem z ruchem strony.
+- Sprawdzone w Preview: 1200, 1024, 820, 390 (okno 782 px). /work, wspólny szablon i próba 1 bez zmian, nic nie opublikowane. Czeka na ocenę Piotra.
+- **Pułapka Preview:** otwarte bezpośrednio linkiem z `view=preview` pokazuje pasek z domyślnym (ciemnym) wariantem szablonu. Otwierać przyciskiem play z canvasu.
