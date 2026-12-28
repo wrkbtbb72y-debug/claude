@@ -8,8 +8,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 ## 2026-12-28 - Home, Hero: link „Explore Works” działa (prośba Piotra), hover do wyboru
 - **Link do Work był ustawiony, ale nie dało się w niego kliknąć:** przezroczysta ramka zdjęcia `pGkiHBdZx` „photo wrapper” leży nad napisem i łapała kliknięcia i hover. Ustawione na niej **Pointer events: none** (3 szerokości), wygląd bez zmian. Nie przywracać auto.
 - Sprawdzone na opublikowanej stronie w oknie 1024 px: przed zmianą kursor trafia w „photo wrapper”, po wyłączeniu w tej ramce trafia w link. We Framerze na canvasie; Preview nie. Strzałka sama nie jest klikalna. Nieopublikowane.
-- **Hover - 🟡 czeka na wybór Piotra:** A strzałka przesuwa się o 6 px, B strzałka rysuje się od nowa, C ogonek wydłuża się w podkreślenie (rekomendacja Claude). Każdy z rozjaśnieniem do bieli i tą samą strzałką w spoczynku. Podgląd: https://claude.ai/artifact/FDroyuk3hRBwukDTWqPYgB
-- Wdrożenie: komponent z wariantem Hover (tekst ze strzałką = komponent, `design-system.md`), klikalny razem ze strzałką.
+- **Hover - ✅ Piotr wybrał A „Strzałka rusza do przodu”** (z trzech, podgląd: https://claude.ai/artifact/FDroyuk3hRBwukDTWqPYgB). Napis i strzałka jaśnieją do bieli, strzałka jedzie 6 px w prawo i 2 px w górę, 0,35 s.
+- **Wdrożone:** komponent „Link ze strzałką (hover)” `wci2F3QUS` (Default `oAi0P23FG`, hover `sHfP0nQS_`, zmienne Label i Link), na Home instancja `Fbcd_RtFK` w `SFF_NibSK`, z tą samą animacją wejścia. Cały przycisk ze strzałką jest klikalny (przezroczyste „pole klikania”).
+- Szary strzałki = biały SVG z kryciem 0,74 (daje 196 na tle Night), żeby rozjaśniał się płynnie. Na tablecie strzałka jest 7 px, a na telefonie 5 px bliżej napisu niż wcześniej, bo położenie jest teraz w komponencie (zakładka 14 px jak na komputerze).
+- Dawne warstwy `eBvZBRowr` i `W74JUWfVp` **ukryte, nie usunięte**. Powrót: pokazać je, ukryć `Fbcd_RtFK`.
+- Sprawdzone na canvasie D / T / P; sam ruch hovera w Preview nie. Wariantu pressed nie ma.
 - ⚠ Adresy stron we Framerze to teraz `/2.-work`, `/2.-work/:slug` i `/3.-about` (było `/work`, `/about`). Nie wiadomo, kto zmienił. Nic nie ruszane; wyjaśnić z Piotrem przed publikacją.
 
 ## 2026-12-28 - Home, Hero: ikony social w jednej linii z „Contact” na każdej szerokości desktop (Piotr)
