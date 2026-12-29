@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - Trace (Ślad): 3 zdjęcia w galerii - ✅ zrobione, nieopublikowane
+- **Piotr:** z czterech zdjęć dodać te, które się nie powtarzają; są do podmiany. Project page gallery `LQu8DwI5z` w `WcE7DIeyp`: dotychczasowe + obie postaci z bliska, ścieżka popiołu, widok pod słońce = 4, więc działa slajder i widać wszystkie.
+- **Pominięte:** „Ślad_02” (1067 × 575), prawie identyczne z dotychczasowym. Widok pod słońce ma podobny układ, ale inne światło i niebo, więc stoi na końcu, z dala od pierwszego.
+- **Obie postaci z bliska** nie mieszczą się w kadrze 3:2 bez ucięcia nóg, więc plik ma białe boki (1716 × 1144). W slajderze wygląda jak zdjęcie pionowe. Sprawdzone w Preview 1192 i 390 px.
+
 ## 2026-12-29 - Kropemann: 3 zdjęcia w galerii; New Species: nowe zdjęcie w widoku List - ✅ zrobione, nieopublikowane
 - **Kropemann (Piotr):** dodać trzy zdjęcia i zapamiętać, że są do podmiany. Project page gallery `LQu8DwI5z` w `PC9Kixkxd` było puste; teraz 3 zdjęcia, więc na stronie pracy jest rząd 3:2 (na telefonie jedno pod drugim), nie slajder (ten działa od 4). Kwadratowe przycięte przed wgraniem do 3:2: rzeźba cała, ucięte tylko końcówki najcieńszych gałązek na górze.
 - **New Species (Piotr):** „Cover for list hover” `owi2IsC9a` = kadr 1338 × 900 z szerokiego zdjęcia, proporcje okienka 1,486, oba ptaki w całości. Sprawdzone w Preview 1192 px; komputer ma te same proporcje okienka.
