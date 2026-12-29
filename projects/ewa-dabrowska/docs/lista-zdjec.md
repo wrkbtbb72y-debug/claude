@@ -66,7 +66,7 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 - **Trace (Ślad):** dodać 2 poziome i 1 pionowe. Podmienić główne 783 × 575. W galerii od 29.12 trzy zdjęcia od Piotra, **wszystkie do podmiany**: obie postaci z bliska (1080 × 1144, w CMS całe, z białymi bokami do 3:2), ścieżka popiołu (1067 × 1334, kadr 1067 × 711), widok pod słońce (1080 × 1080, kadr 1080 × 720). Pominięte „Ślad_02” 1067 × 575: prawie to samo co główne.
 - **To Myself (Do siebie):** dodać 2 poziome (mamy jedno: profil 1920 × 1080, w polu Gallery). Podmienić małe: 593 × 1053 i 508 × 903.
 - **Mr and Mrs Sponge (Państwo Gąbczakowie):** dodać 2 poziome (są tylko pionowe). Podmienić: 666 × 801 oraz 801 × 534, które leży na boku.
-- **Owl Spirit (Duch sowy):** dodać drugie poziome.
+- **Owl Spirit (Duch Sowy):** dodać drugie poziome. W galerii trzy zdjęcia, **wszystkie do podmiany**: całe drzewo z rzeźbą (1080 × 720, było wcześniej; Piotr przysłał 29.12 to samo ujęcie 1080 × 1350, pominięte) oraz dwa dodane 29.12: sowa i osoba na gałęzi (1080 × 1085, w CMS kadr 1080 × 720), sowa z bliska i nieostra osoba w czapce (1080 × 1350, kadr 1080 × 720).
 - **Kropemann:** dodać drugie poziome; obecne 1440 × 950 podmienić na większe. W galerii od 29.12 trzy zdjęcia od Piotra, **wszystkie do podmiany**: czarno-białe z daleka (1080 × 720), osoba na czworakach w lesie (1080 × 738), rzeźba z boku (1080 × 1080, w CMS kadr 1080 × 720).
 - **Crawlers (Pełzacze):** podmienić pionowe 767 × 1080 i poziome 1471 × 1080. Galeria na stronie pracy pusta.
 - **The All-Nourisher (Wszechkarmicielka):** pionowe to kadr 740 × 1080; mamy lepsze pionowe z całą maciorą (1080 × 1440, w polu Gallery), do decyzji Piotra. Poziome 1471 × 1080 i 1617 × 1080 podmienić na większe. Podpis: Kaja Tarłowska (2 zdjęcia).

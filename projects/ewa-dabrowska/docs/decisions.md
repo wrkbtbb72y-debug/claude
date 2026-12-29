@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - Owl Spirit: polska nazwa „Duch Sowy” i 2 zdjęcia w galerii - ✅ zrobione, nieopublikowane
+- **Nazwa (Piotr):** „Nazwę polską tego projektu ustaw na Duch Sowy”. Praca `LoOLLOTyE`: pole Title `W9dTpoMPQ` „Owl Spirit” → „Duch Sowy” (to ono stoi nad angielskim nagłówkiem na stronie pracy), pole Original title `MAbF_B5jn` „Duch sowy” → „Duch Sowy”; tak samo alt okładki, alt zdjęcia w widoku List i alt „Back 6” (`r0up37TxB`). Angielska nazwa „Owl Spirit” i adres `duch-sowy` bez zmian. W plikach źródłowych (`content/sources/`) zostaje stara pisownia, bo to zapis portfolio.
+- **Zdjęcia (Piotr):** z trzech przysłanych dodane dwa do Project page gallery `LQu8DwI5z`: sowa i osoba na gałęzi, sowa z bliska i nieostra osoba w czapce. Oba przycięte przed wgraniem do 3:2 (1080 × 720). Są do podmiany.
+- **Pominięte:** całe drzewo z rzeźbą (1080 × 1350) to to samo ujęcie, które już jest pierwsze w galerii. Zdjęć jest więc 3, czyli rząd, nie slajder (ten działa od 4).
+
 ## 2026-12-29 - Trace (Ślad): 3 zdjęcia w galerii - ✅ zrobione, nieopublikowane
 - **Piotr:** z czterech zdjęć dodać te, które się nie powtarzają; są do podmiany. Project page gallery `LQu8DwI5z` w `WcE7DIeyp`: dotychczasowe + obie postaci z bliska, ścieżka popiołu, widok pod słońce = 4, więc działa slajder i widać wszystkie.
 - **Pominięte:** „Ślad_02” (1067 × 575), prawie identyczne z dotychczasowym. Widok pod słońce ma podobny układ, ale inne światło i niebo, więc stoi na końcu, z dala od pierwszego.
@@ -5870,7 +5875,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-27 - Work: nazwy prac z pola Title (EN)
 - Wybór Piotra (karta): lista, siatka i hover na /work pokazują **Title (EN)** zamiast polskiego Title, dla wszystkich prac. Przełączone powiązania: siatka work-image-reveal (4 kolumny, kontrolka `MFsmkcAJT`), tytuł wiersza listy `hpqjD0NJd`, trzy komponenty hover wiersza (`qwpSe323q`), na Desktop, Tablet i Phone. CMS bez zmian. Opublikowane.
 - **Pole Title (polskie nazwy) zostaje w CMS** (Piotr): na docelowej stronie projektu polska nazwa (Title, mała bezszeryfowa) stoi **nad nagłówkiem**, a nagłówkiem jest Title (EN) szeryfem, np. „Słoneczny Stwór” nad „Sun Creature”. Strona projektu jeszcze nie przebudowana.
-- Braki polskich nazw w Title (stan 27.12): Title = angielska nazwa przy **Singers from Cered** (Original title: „Śpiewacze z Cered”), **Owl Spirit** („Duch sowy”), **Billboard** („Bilbord”), **Micro Voyagers** („Micro voyagers (Palukańczycy)”); „Homo Empathicus” i „Kroppemann” takie same w obu językach. Do decyzji Piotra/Ewy, nic nie zmienione. W Title (EN): „Kroppemaan” (w Title „Kroppemann”) i „Micro voyagers” małą literą - do sprawdzenia.
+- Braki polskich nazw w Title (stan 27.12): Title = angielska nazwa przy **Singers from Cered** (Original title: „Śpiewacze z Cered”), **Owl Spirit** (od 2026-12-29 w CMS: „Duch Sowy”), **Billboard** („Bilbord”), **Micro Voyagers** („Micro voyagers (Palukańczycy)”); „Homo Empathicus” i „Kroppemann” takie same w obu językach. Do decyzji Piotra/Ewy, nic nie zmienione. W Title (EN): „Kroppemaan” (w Title „Kroppemann”) i „Micro voyagers” małą literą - do sprawdzenia.
 
 ## 2026-12-27 - ED Official: próba „stopka nakrywa mapę” na kopii strony Work
 - Pytanie Piotra („na próbę”). Kopia strony `/work-proba-stopka` (`F20MaSfns`) z kopią szablonu (`N8_0UP9CT`): stopka absolute, dół 0, z-index 9 (było sticky, 4); spacer po ostatnim kafelku 200vh (było 100vh). Bez nowych warstw i bez nowego kodu. Decyzja, czy przenieść na /work - Piotr.

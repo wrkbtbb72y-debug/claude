@@ -38,7 +38,7 @@ Szkic w CMS, na razie niewidoczny: **Głowy i Popiersia** (`glowy-i-popiersia`):
 
 ## Prace bez artykułów: sekcja Press ukryta
 
-- **Widoczne w CMS (9):** Panna z Kokiem, Rzeźby Kameralne, Płanetnik, Pełzacze, Singers from Cered, Owl Spirit (Duch sowy), Kłos, Billboard, Nowy Gatunek.
+- **Widoczne w CMS (9):** Panna z Kokiem, Rzeźby Kameralne, Płanetnik, Pełzacze, Singers from Cered, Owl Spirit (Duch Sowy), Kłos, Billboard, Nowy Gatunek.
 - **Szkice (2):** Płaskorzeźba, Głowa Olmecka.
 
 Nie znaleziono to nie dowód, że tekstów nie ma. Ewa może mieć wycinki albo linki.
