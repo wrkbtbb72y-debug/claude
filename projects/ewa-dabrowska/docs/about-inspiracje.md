@@ -107,7 +107,7 @@ Zrzuty: pliki projektu `ewa-dabrowska/about-warianty-6-2026-12-29/`.
 
 **Siatka wariantu 6 (`1146:1799`, 1200 px).** Kolumna 71,33 px; początki kolumn: 40, 135, 231, 326, 421, 517, 612, 707, 803, 898, 993, 1089.
 1. 12 kolumn, odstęp 24, boki 40. Każdy element zaczyna się od krawędzi kolumny.
-2. Teksty zaczynają się w kolumnie 1 albo 9 (lata nagród w 8). Nagłówek równo z górą zdjęcia lub listy obok.
+2. Teksty zaczynają się w kolumnie 1 albo z prawej: Materials w 9, Biography w 8 (decyzja Piotra 29.12), tak żeby od zdjęcia po lewej było zawsze 119 px. W makiecie `1182:2` lata nagród zaczynają się w kolumnie 6, nazwy w 7. Nagłówek równo z górą zdjęcia lub listy obok.
 3. Zdjęcia mają 3, 6 albo 7 kolumn i nie wychodzą poza boki.
 4. 140 px między sekcjami, 24 px od rysunku do zdjęcia i od nagłówka do tekstu.
 5. Rysunek stoi nad zdjęciem albo pod tekstem, wtedy równo z dołem zdjęcia lub listy obok.
