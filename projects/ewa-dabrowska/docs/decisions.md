@@ -5777,6 +5777,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-28 - Locations: odstęp pinezka - dymek 12 px
 - Prośba Piotra: odstęp między pinezką a dymkiem 8 → **12 px** na wszystkich mapach i rozmiarach. Desktop/Tablet: dymek left 33 → **37 px** (pinezka 25 + 12). Phone (dymek nad pinezką): bottom 38 → **42 px** (pinezka 30 + 12). Wszystkie warianty map frame `R9mXNEqJ8`, też „koniec (bez pinezki)”. Odstęp tekst - ikona w dymku bez zmian (8 px). Bez publikacji (publikowanie zablokowane limitem transferu, Piotr nie chce teraz publikować).
 
+## 2026-12-29 - Locations: „Solar Creature” w jednej linii na kafelku
+- Piotr: nazwa łamała się na dwie linie (na komputerze i tablecie, mimo wolnego miejsca). Przyczyna: tytuł i ramka „heading” miały szerokość auto w komponencie Locations tile `U5tFslXt5`, a Framer liczył ją za wąsko. Zmiana: „heading” `HRl59oURh` i „title” `Y27yp0ON4` szerokość **100%** (warianty Desktop/Tablet/Phone). Najwęższy kafelek (Mobile small) ma ok. 250 px treści, nazwa przy 22 px ok. 110 px, więc mieści się wszędzie. Bez publikacji.
+
 ## 2026-12-28 - Locations: mniejszy odstęp nazwa pracy - lokalizacja na kafelkach
 - Piotr: zmniejszyć odstęp między nazwą pracy a lokalizacją (wartość dobrana przez Claude). Komponent Locations tile `U5tFslXt5`, ramka „heading” `HRl59oURh`: Desktop przez zmienną „Gap title-subtitle” `cklIUYLoy` 12 → **6 px** (ustawione na 16 instancjach kafelków, wszystkie breakpointy); Tablet i Phone (stała wartość w wariancie) 8 → **4 px**. Bez publikacji.
 
