@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - Przejście Work i About: warianty „najpierw tekst” - 🟡 tylko podgląd, czeka na wybór Piotra (Framer bez zmian)
+- **Piotr:** kolejność mu nie pasuje; na Home pierwszy jest napis, a na Work i About odwrotnie. Chce zobaczyć wariant: najpierw podpis i nagłówek, potem cała reszta. To odwraca wcześniejszą zgodę z 29.12 (napisy po rysunkach), ale wdrożenie dopiero po wyborze.
+- **Przyczyna:** nie tylko intro. Druga sekcja (Work `c71iNjLDr` / `uUEzf1run`, About `Zl7x1yq0C`) ma Appear bez opóźnienia, więc rusza jako pierwsza; potem rysunki 0,3 s, podpis 0,6 s, nagłówek 0,75 s.
+- **Podgląd:** https://claude.ai/artifact/6yDwbeg4DRWFDW8VvgZCMv, film i pliki strony: project-files `ewa-dabrowska/przejscie-work-about/`.
+- **Warianty (start, w sekundach):** wspólnie podpis 0,3 i nagłówek 0,4. **A (rekomendacja):** rysunki 0,9, druga sekcja 1,15. **B:** rysunki i druga sekcja 1,1. **C (czasy z Home):** nagłówek 0,4 / 0,52 (trwa 1,4), reszta 1,6 (rysunki trwają 1,5). Page Effect 0,3 s i linia ziemi bez zmian; Grid / List na Work wchodzi z rysunkami.
+- **Przy wdrożeniu (natywnie, efekt Appear):** na Work nie opóźniać `c71iNjLDr` i `uUEzf1run`, bo ten sam efekt działa pewnie przy przełączaniu Grid / List i przełącznik by się opóźnił; opóźnienie dać na ramkę nad nimi, `Ka5q2LxFK` „work list” (sprawdzić w Preview). Nagłówek: warianty „(po rysunkach)” w `zZDztY6c6`. Dotyczy Work, About i roboczej About (tę równolegle zmienia inny wątek).
+
 ## 2026-12-29 - Intro na Work i About: te same nazwy warstw, napisy po rysunkach - ✅ prośba Piotra, nieopublikowane
 - **Nazwy (Work, About `/3.-about`, robocza About), wszystkie breakpointy, sam układ bez zmian:** Intro section → Intro hero → Intro text (maska: label → label, statement) oraz Images Absolute (1 - Image Left, 2 - Space Middle, 3 - Image Right); linia ziemi = bar-line. Co jest na rysunku, mówi warstwa w środku kolumny.
   Dawniej: Work „Intro wrapper”, „1 - Solar Creature”, „3 - Herd”; About „Intro kompozycja”, „Tekst (wrapper)”, „Tekst”, „Eyebrow (About)”, „1 - Ewa i brzoza”, „3 - Kłos”, „bar-line (ziemia)”.
