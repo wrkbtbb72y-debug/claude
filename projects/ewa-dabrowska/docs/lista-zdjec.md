@@ -3,15 +3,16 @@
 Jedna lista dla całej strony (prośba Piotra, 2026-12-29). Uzupełniana na bieżąco: nowe braki dopisywać tutaj, nie w `backlog.md`.
 Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania dla Piotra: https://claude.ai/artifact/29eED2hWcdszTovPqHqPyd (przed pracą nad listą sprawdzić, czy Piotr coś tam dopisał, i przenieść tutaj; nowe pozycje dopisywać w obu miejscach).
 
-**Czego potrzebuje strona pracy:** 2 zdjęcia poziome, 1 pionowe i galeria (4 zdjęcia albo więcej dają slajder, który pokazuje tylko 4 pierwsze, w kadrze 3:2).
+**Czego potrzebuje strona pracy:** 2 zdjęcia poziome, 1 pionowe i galeria (4 zdjęcia albo więcej dają slajder, który pokazuje tylko 4 pierwsze; od 29.12 zdjęcia w slajderze mają własną szerokość, więc nie przycinać ich i nie dodawać białych boków; 1-3 zdjęcia dają rząd kadrowany do 3:2).
 **Jakość:** najlepiej oryginały z aparatu, poziome od 2400 px szerokości (minimum 2000). Zdjęcia z Instagrama mają najwyżej 1440 px.
 **Oznaczenia:** „podmienić” = jest, ale za małe lub słabe; „dodać” = tego brakuje; „mamy” = plik jest, trzeba go tylko wstawić lub wybrać.
 
 ## Brak szerokich zdjęć na stronie pracy (pola Photo 1 i Photo 2, stan 2026-12-29, prace widoczne)
 Puste pole = sekcja się chowa (tak ma działać szablon).
-- **Brak obu (11):** Planetnik, Little Flames, Animal, Leaves, Reconstruction of a Tree, Whirling, Singers from Cered, Trace, To Myself, Mr and Mrs Sponge, Billboard.
+- **Brak obu (10):** Planetnik, Little Flames, Animal, Leaves, Reconstruction of a Tree, Whirling, Singers from Cered, To Myself, Mr and Mrs Sponge, Billboard.
 - **Brak drugiego (2):** Owl Spirit, Kropemann.
 - **Drugie próbne, do podmiany:** New Species (pierwsze od Piotra, rozmiar wystarczy).
+- **Oba próbne, do podmiany:** Trace (szerokość tylko 1067 px, nieostre na dużym ekranie).
 
 ## Najpilniejsze: na stronie jest tylko jedno małe zdjęcie
 | Praca | Podmienić na lepsze | Dodać |
@@ -19,7 +20,6 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 | Planetnik | jedyne zdjęcie, pionowe, 601 × 801 | 2 poziome, galeria |
 | Reconstruction of a Tree (Rekonstrukcja drzewa) | jedyne zdjęcie, 869 × 638 | 2 poziome, 1 pionowe, galeria |
 | Whirling (Wirowanie) | jedyne zdjęcie, 769 × 800 | 2 poziome, 1 pionowe, galeria |
-| Singers from Cered | jedyne zdjęcie, 857 × 566 | 2 poziome, 1 pionowe, galeria |
 | Billboard | jedyne zdjęcie, 738 × 487 | 2 poziome, 1 pionowe, galeria |
 
 ## Animal (Zwierzę)
@@ -63,7 +63,8 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 - **Dodać:** 1 pionowe.
 
 ## Częściowo uzupełnione
-- **Trace (Ślad):** dodać 2 poziome i 1 pionowe. Podmienić główne 783 × 575. W galerii od 29.12 trzy zdjęcia od Piotra, **wszystkie do podmiany**: obie postaci z bliska (1080 × 1144, w CMS całe, z białymi bokami do 3:2), ścieżka popiołu (1067 × 1334, kadr 1067 × 711), widok pod słońce (1080 × 1080, kadr 1080 × 720). Pominięte „Ślad_02” 1067 × 575: prawie to samo co główne.
+- **Trace (Ślad):** dodać 1 pionowe. Podmienić główne 783 × 575 oraz oba szerokie, próbne od 29.12: „Ślad_02” (1067 × 575) i kadr ścieżki popiołu (1067 × 711). W galerii trzy zdjęcia od Piotra, **wszystkie do podmiany**: obie postaci z bliska (1080 × 1144, całe, bez białych boków), ścieżka popiołu (1067 × 1334, kadr 1067 × 711), widok pod słońce (1080 × 1080, kadr 1080 × 720).
+- **Singers from Cered (Śpiewacy z Cered):** dodać 2 poziome i 1 pionowe. Podmienić główne 857 × 566. W galerii od 29.12 trzy zdjęcia od Piotra, **wszystkie do podmiany**: maska z bliska, ciemna drewniana głowa, ciemna postać nad stawem (każde 1080 × 1080, w CMS kadr 1080 × 720). Pominięte: trzy postaci na łące, prawie to samo co główne.
 - **To Myself (Do siebie):** dodać 2 poziome (mamy jedno: profil 1920 × 1080, w polu Gallery). Podmienić małe: 593 × 1053 i 508 × 903.
 - **Mr and Mrs Sponge (Państwo Gąbczakowie):** dodać 2 poziome (są tylko pionowe). Podmienić: 666 × 801 oraz 801 × 534, które leży na boku.
 - **Owl Spirit (Duch Sowy):** dodać drugie poziome. W galerii trzy zdjęcia, **wszystkie do podmiany**: całe drzewo z rzeźbą (1080 × 720, było wcześniej; Piotr przysłał 29.12 to samo ujęcie 1080 × 1350, pominięte) oraz dwa dodane 29.12: sowa i osoba na gałęzi (1080 × 1085, w CMS kadr 1080 × 720), sowa z bliska i nieostra osoba w czapce (1080 × 1350, kadr 1080 × 720).
@@ -72,6 +73,11 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 - **The All-Nourisher (Wszechkarmicielka):** pionowe to kadr 740 × 1080; mamy lepsze pionowe z całą maciorą (1080 × 1440, w polu Gallery), do decyzji Piotra. Poziome 1471 × 1080 i 1617 × 1080 podmienić na większe. Podpis: Kaja Tarłowska (2 zdjęcia).
 - **Herd:** poziome 1440 × 1080 podmienić na większe. Podpis zdjęcia 1481 × 1080: A. Aubry.
 - **Small-Scale Sculptures (Rzeźby kameralne):** dużo małych: 533 × 800, 598 × 413, 425 × 638, 558 × 800, 3 × 425 × 637, 558 × 801, 432 × 647. Dla 598 × 413 (bogini od tyłu) mamy 2400 × 1600 w folderze Piotra. Bogini od strony głowy jest w galerii dwa razy.
+
+## Przycięte wcześniej, w nowym slajderze warto wgrać w całości (do decyzji Piotra)
+- Trace: ścieżka popiołu, widok pod słońce. Singers from Cered: wszystkie trzy. New Species: cztery z galerii.
+- Kropemann i Owl Spirit mają 3 zdjęcia, czyli rząd 3:2; całe pliki pomogą dopiero od 4 zdjęć.
+- Animal ma 5 zdjęć, New Species 6; slajder pokazuje 4 pierwsze.
 
 ## Zdjęcia wystarczą, drobne sprawy
 - **Solar Creature (Słoneczny Stwór):** duże pliki. Jedno zdjęcie powtarza się (Photo 2 i galeria strony), dwa inne to prawie to samo ujęcie. Do decyzji Piotra.

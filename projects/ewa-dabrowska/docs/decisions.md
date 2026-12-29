@@ -5,6 +5,19 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - Slajder na stronie pracy: szerokość ramki ze zdjęcia - ✅ zrobione, nieopublikowane
+- **Piotr:** miejsce na zdjęcie ma się samo dopasować do jego szerokości, bez białych boków. Zrobione natywnie, bez kodu, w szablonie `U0KYpEZeK`: sekcja `dWVOC4Yms`. Wysokość wszystkich zdjęć i odstęp (24 px) są stałe, szerokość wynika ze zdjęcia (Width: Fit Image).
+- **Stary slider** `O0sT1rw3z` (stałe ramki 3:2 z paralaksą) zostaje ukryty jako zapas. Powrót: włączyć go warunkiem „Project page gallery > 3” i ukryć nowy. W nowym nie ma paralaksy wewnątrz zdjęć.
+- **Jak działa:** pasek `HIafirKWq` jest dosunięty do prawej, więc ostatnie zdjęcie zawsze kończy równo z marginesem. Niewidoczna miniatura 1:5 `TSskGp4Si` z tymi samymi zdjęciami ustala długość scrolla. Trigger `fq0bgiuqv` daje stałe tempo. Wysokość sekcji musi być Auto na każdym breakpoincie (sztywne 350vh na tablecie psuło start).
+- **Ograniczenia:** na starcie pierwsze zdjęcie może stać do ok. 35 px obok marginesu, zależnie od szerokości okna (Płomyki, same kwadraty: do ok. 100 px przy 1920). Suma proporcji czterech zdjęć do ok. 6,3; cztery panoramy wymagałyby dłuższego triggera.
+- **Więcej niż 4 zdjęcia:** da się, trzeba podnieść limit w `tDzBDF9OV` i `e3YDM24Qu` oraz wydłużyć trigger. Na razie niewdrożone.
+- **Sprawdzone w Preview:** Trace, Singers, New Species, Little Flames, Animal, Solar Creature, Small-Scale Sculptures przy 1192 px; Trace też w układzie komputerowym (ok. 1230 px) i na telefonie, Little Flames na tablecie 850 i telefonie 390. Szersze ekrany tylko policzone.
+- **Trace:** zdjęcie z białymi bokami zastąpione oryginałem 1080 × 1144.
+
+## 2026-12-29 - Trace: dwa szerokie zdjęcia; Singers from Cered: 3 zdjęcia w galerii - ✅ zrobione, nieopublikowane
+- **Trace (Piotr):** Photo 1 = „Ślad_02” z włączonym „show whole bottom”, Photo 2 = kadr ścieżki popiołu (to samo zdjęcie jest też trzecie w galerii). Oba mają 1067 px, więc są próbne.
+- **Singers from Cered (Piotr):** z czterech dodane trzy: maska z bliska, ciemna głowa, ciemna postać nad stawem; do podmiany. Pominięte trzy postaci na łące, prawie identyczne z dotychczasowym. Nie wiadomo na pewno, czy ciemna postać to ta praca: zapytać Ewę.
+
 ## 2026-12-29 - Owl Spirit: polska nazwa „Duch Sowy” i 2 zdjęcia w galerii - ✅ zrobione, nieopublikowane
 - **Nazwa (Piotr):** „Nazwę polską tego projektu ustaw na Duch Sowy”. Praca `LoOLLOTyE`: pole Title `W9dTpoMPQ` „Owl Spirit” → „Duch Sowy” (to ono stoi nad angielskim nagłówkiem na stronie pracy), pole Original title `MAbF_B5jn` „Duch sowy” → „Duch Sowy”; tak samo alt okładki, alt zdjęcia w widoku List i alt „Back 6” (`r0up37TxB`). Angielska nazwa „Owl Spirit” i adres `duch-sowy` bez zmian. W plikach źródłowych (`content/sources/`) zostaje stara pisownia, bo to zapis portfolio.
 - **Zdjęcia (Piotr):** z trzech przysłanych dodane dwa do Project page gallery `LQu8DwI5z`: sowa i osoba na gałęzi, sowa z bliska i nieostra osoba w czapce. Oba przycięte przed wgraniem do 3:2 (1080 × 720). Są do podmiany.
