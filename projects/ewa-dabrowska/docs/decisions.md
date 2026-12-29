@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - About: Piotr poszedł w wariant 6, 4 jego wersje 6A-6D (Figma) - 🟡 czeka na wybór Piotra
+- **Piotr:** elementy muszą trzymać boczne paddingi strony, sensowne odległości między sekcjami i wokół grafik liniowych, a rozmieszczenie ma organizować motyw layoutu. Druga sekcja nie musi być identyczna jak obecna, ale może.
+- Opis, siatka i ID: `about-inspiracje.md` → „Wariant 6: wersje 6A-6D”. Druga sekcja została bez zmian. We Framerze nic nie zmienione.
+- **Rekomendacja Claude:** 6B „Linia ziemi” (powtarza zasadę z intro).
+
 ## 2026-12-29 - About: 6 wariantów układu pod dwiema pierwszymi sekcjami (Figma) - 🟡 czeka na wybór Piotra
 - **Prośba Piotra:** intro i sekcja z tekstem i zdjęciem bez zmian, pod spodem coś nowego w charakterze strony wybranego projektu; treść z Media / Themes / Materials, nowe zdjęcia i nowy tekst.
 - Figma, strona About `822:2`, Desktop 1200. Opis, ID i zalety / wady: `about-inspiracje.md` → „6 wariantów 2026-12-29”. We Framerze nic nie zmienione.

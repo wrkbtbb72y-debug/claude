@@ -88,3 +88,16 @@ Nad starszymi makietami (x od -1415, y -20200). Intro i sekcja „The Artist” 
 - Zdjęcie z pracowni w Orońsku jest tymczasowe (po Gemini), podmienić na oryginał.
 - Uwaga do wariantu 3: Obsesja i Girl with a Bun są ukryte na Work; Obsesja bez zatwierdzonego tytułu angielskiego (Piotr 28.12: na razie nie pokazywać na widocznej stronie). Planetnik ma tylko małe zdjęcie (601 × 801).
 - Uwaga do wariantu 2: przypisanie Singers from Cered do „Music and singing” to pomysł Claude (w bazie to land art), do potwierdzenia u Ewy.
+
+### Wariant 6: wersje 6A-6D (2026-12-29) - czeka na wybór Piotra
+
+Na prawo od wariantu 6. Wspólne: siatka 12 kolumn (odstęp 24, boki 40, zapisana w ramkach, ukryta), 140 px między sekcjami, 24 px nagłówek - tekst. Zmierzone: nic nie wychodzi poza 40-1160 px.
+
+| Wersja | ID | Motyw | Siatka | Telefon |
+|---|---|---|---|---|
+| 6A Ścieżka | `1154:2` | zdjęcia zakosami; tekst równo z górą zdjęcia, rysunek równo z dołem | 7 + 4, kolumna przerwy | jedna kolumna: zdjęcie, nagłówek, tekst, rysunek |
+| 6B Linia ziemi | `1154:494` | zdjęcia i rysunki stoją na wspólnej linii, słowa pod nią | 7 + 4 na zmianę | na linii zdjęcie, rysunek na własnej krótkiej linii |
+| 6C Pień | `1154:1002` | pionowa kreska w środku, rysunek otwiera rozdział | 5 + 2 + 5, 48 px nad i pod rysunkiem | rysunek na środku, pod nim zdjęcie i tekst |
+| 6D Coraz bliżej | `1154:1488` | zdjęcia rosną od stada w lesie po twarz Ewy | zdjęcie 4 / 6 / 8 / 12, tekst od lewej | pełna szerokość, rośnie wysokość |
+
+Zrzuty: pliki projektu `ewa-dabrowska/about-warianty-6-2026-12-29/`.
