@@ -13,6 +13,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **W repo zostaje stara pisownia:** transkrypcja portfolio, stare wpisy w tym pliku i kopia CMS z 28.12. ED robocze bez zmian.
 - Obejrzane na canvasie: strona pracy i Work (Grid) na wszystkich szerokościach, Next project na Owl Spirit na komputerze. Preview niesprawdzone.
 
+## 2026-12-29 - New Species: nowa kolejność slajdera i nowy kafelek Grid - ✅ zrobione, nieopublikowane
+- **Slajder (Piotr):** usunięte pierwsze zdjęcie (dawna okładka), jako ostatnie mężczyzna z rzeźbą na ścieżce. Galeria `LQu8DwI5z` ma 6 zdjęć: obie rzeźby, grzebień, dziób, mężczyzna na ścieżce, dalej niewidoczne: gałęzie, mężczyzna z bliska. Zdjęcie mężczyzny to kadr 3:2 od dołu z pliku już wgranego (nie z nowego załącznika, prośba Piotra).
+- **Kafelek Grid na Work (Piotr):** kadr z pierwszego szerokiego zdjęcia, oba ptaki na środku w poziomie, proporcje jak dotąd (1240 × 1017). Pola Cover image `ENeVKrdEC` oraz Cover image (tablet, phone) `MlbTshKKU` (ten sam plik), bo zwykłe pole ucina 6 px z dołu i na telefonie zniknęłyby stopy.
+- Cover image działa tylko w Grid (i w archiwalnym szablonie). Hover listy prac ma osobne pole `owi2IsC9a` i zostaje ze starym zdjęciem.
+- **Uwaga techniczna:** `tree.patch` nie skraca tablicy w CMS; najpierw ustawić `[]`, potem nową listę.
+
 ## 2026-12-29 - New Species: pierwsze szerokie zdjęcie bez ucinania dołu, zgody na zdjęcia - ✅ zrobione, nieopublikowane
 - **Piotr:** nie ucinać tego zdjęcia od dołu; ma zgody na wszystkie zdjęcia. Dopiski o zgodach, autorach i AI usunięte z listy, nie wracać do tego.
 - Nowe pole CMS „Photo 1: show whole bottom (no parallax)” `bHN3myB4c` (domyślnie wyłączone, włączone tylko w New Species). Włączone pokazuje drugi wrapper `Nag6UegRV` ze zdjęciem `rJYAtVS1K` dosuniętym do dołu, bez paralaksy; zwykły wrapper `g4IWnZW93` jest wtedy ukryty. Inne prace bez zmian.
