@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - About: nagłówek zostaje „Recognition” - ✅ decyzja Piotra
+- Piotr rozważał „Awards”. Zostaje „Recognition”, bo lista obejmuje nagrody, stypendia i konkurs, a „Awards” znaczy tylko nagrody (nie wiadomo też jeszcze, czy ENTRY to nagroda, czy stypendium).
+
 ## 2026-12-29 - About: propozycja Biography i Recognition `1182:2` (Figma) - 🟡 czeka na wybór Piotra
 - **Piotr:** w kopii jego makiety zdjęcie w Biography do lewej krawędzi, Recognition dopasowane do layoutu. Kopia stoi na prawo od jego `1180:2` (bez zmian), elementy luzem.
 - Portret x 40 (był 135), 548 × 685 bez zmian. Biography (nagłówek i tekst) od kolumny 8, x 707, szerokość 453 (5 kolumn): decyzja Piotra 29.12, świadomie o kolumnę w lewo od Materials (803), żeby odstęp od zdjęcia był taki sam jak w Materials, 119 px. Recognition ma układ Media: nagłówek i rysunek z lewej (rysunek na 134, jak śpiewacy), lata od 517 (lewa krawędź Rain Dance), nagrody od 612, każda w jednym wierszu.
