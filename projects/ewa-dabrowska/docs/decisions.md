@@ -101,6 +101,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   - Nagłówek i opis Materials są sticky: stoją, aż zdjęcie obok zjedzie z ekranu. Dzik przeniesiony niżej, obok „Work that examines…”.
   - Opisy w Materials, Media i Biography mają jeden styl: Serif XS.
   - Dolny padding The Artist 220 na desktopie (najpierw 200, potem „nawet 220”), tablet 132, telefon 164 (×1,375).
+- **`/about-robocza`, Biography: na próbę odwrócone prędkości, tekst szybszy (1,08x), portret wolniejszy (0,90x) (Piotr 30.12, 00:17).** Oba spotykają się na środku ekranu. Pozostałe sekcje dalej: zdjęcie szybsze, tekst wolniejszy. Czeka na ocenę, nieopublikowane.
 - **`/about-robocza`, The Artist: tekst w Serif L zamiast Serif M (Piotr 30.12: „tak”, na próbę) i sticky top 80 zamiast 40 (Piotr: „40 pikseli to chyba trochę za mało”; 80 wybrał koordynator).** Obecna /about bez zmian. Nieopublikowane.
 - **Śpiewacy na roboczej About mają tę samą animację co na Home (Piotr 30.12).** Stoją w kolumnie zdjęcia Rain Dance, wyśrodkowani, bo Piotr nie chce ich przy prawej krawędzi. Ta pozycja to propozycja, czeka na ocenę. Nieopublikowane.
 - **Usta śpiewaków: 15% mniejsze i o stałej grubości linii, na Home i roboczej About (Piotr 30.12).** Ruch ust jest teraz w SVG, nie w efekcie Loop. Nieopublikowane.
