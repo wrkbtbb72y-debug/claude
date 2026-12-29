@@ -101,6 +101,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   - Nagłówek i opis Materials są sticky: stoją, aż zdjęcie obok zjedzie z ekranu. Dzik przeniesiony niżej, obok „Work that examines…”.
   - Opisy w Materials, Media i Biography mają jeden styl: Serif XS.
   - Dolny padding The Artist 220 na desktopie (najpierw 200, potem „nawet 220”), tablet 132, telefon 164 (×1,375).
+- **`/about-robocza`: portret Ewy w Biography mniejszy o 15 % na desktopie (Piotr 29.12: „trochę mniejsze?”),** czeka na ocenę. Tablet i telefon bez zmian.
 - **Zasada układu (Piotr 29.12, 22:42):** „sekcje znajdując się na środku ekranu były względem siebie w poziomie w miarę możliwości wyśrodkowane”. Rozumiemy: gdy sekcja jest na środku ekranu, tekst i obraz obok mają środki na jednej poziomej osi. Zastępuje „równo u góry”. Zrobione w Materials, Statement ze śpiewakami i Media (desktop, tablet), Media dostało ten sam ruch co Materials (Scroll Speed 120 zdjęty). Nie dotyczy The Artist i Biography, bo tam tekst jest na sticky. Sprawdzone w Preview: desktop 620 i 779 px wysokości, tablet; telefon bez zmian. Czeka na ocenę, nieopublikowane.
 - **Recognition na `/about-robocza` (Piotr 29.12, 22:40):** wiersze pojawiają się jeden po drugim, ustawienia skopiowane 1:1 z wierszy Media / Themes / Materials na obecnym `/about`.
 - **Śpiewacy zamiast dzika (Piotr 29.12, 22:38):** rysunek liniowy śpiewaków przeniesiony z Media obok „Work that examines…”; dzik ukryty, do ewentualnego powrotu. Na telefonie śpiewacy też są pod tym zdaniem.
