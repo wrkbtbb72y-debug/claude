@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - About: teksty na makietach zgodne ze stylami Framera (Figma)
+- Pytanie Piotra, czy makiety używają jego stylów. Wartości sprawdzone na `1187:2`, `1194:2`, `1194:361`: zgodne, poza trzema miejscami. W Figmie wpisane ręcznie (plik nie ma stylów tekstowych), style podpinamy przy budowie we Framerze. Nowy styl niepotrzebny.
+- **Przypisanie:** Serif XL - nagłówek intro, Statement; Serif L - nagłówki sekcji, mail; Serif M - tekst Artist; Serif XS - Biography, lista Recognition; Sans Buttons - opisy, menu, linki stopki, „/ PL”; Sans S - About, Get in touch, Site credits, copyright; Sans Link - EN.
+- **Poprawione (decyzja Claude, Piotr jeszcze nie potwierdził), w nawiasie poprzednie wartości do cofnięcia:** lista Recognition interlinia 150 % (130 %), odstęp wierszy 20 / 20 / 16 px (24 / 24 / 20); Biography odstęp akapitów 12 px (16); „/ PL” w stopce na tablecie 15 px (16).
+- Skutek: sekcja Recognition +4 px na desktopie i tablecie, +16 px na telefonie; sekcja Biography na telefonie -4 px; stopka przesunięta o tyle samo.
+
 ## 2026-12-29 - Slajder: całe zdjęcia zamiast kadrów 3:2 - 🟡 zrobione, nieopublikowane, Piotr jeszcze nie ocenił
 - Decyzja koordynatora (nie Piotra), łatwa do cofnięcia. Project page gallery `LQu8DwI5z`: Trace 3 i 4, Singers from Cered 2-4, New Species 1-4. Kolejność, alty, kafelki i duże zdjęcia bez zmian (Photo 2 w Trace dalej jest kadrem).
 - **Przycięte wersje:** pliki projektu, `/mnt/project-files/ewa-dabrowska/slajder-2026-12-29/przyciete-3x2/` (9 plików); są też nadal w zasobach Framera.
