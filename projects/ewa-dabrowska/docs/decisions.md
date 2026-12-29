@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - Slajder: całe zdjęcia zamiast kadrów 3:2 - 🟡 zrobione, nieopublikowane, Piotr jeszcze nie ocenił
+- Decyzja koordynatora (nie Piotra), łatwa do cofnięcia. Project page gallery `LQu8DwI5z`: Trace 3 i 4, Singers from Cered 2-4, New Species 1-4. Kolejność, alty, kafelki i duże zdjęcia bez zmian (Photo 2 w Trace dalej jest kadrem).
+- **Przycięte wersje:** pliki projektu, `/mnt/project-files/ewa-dabrowska/slajder-2026-12-29/przyciete-3x2/` (9 plików); są też nadal w zasobach Framera.
+- Sprawdzone w Preview 1440 i 390 px: nic nie jest ucięte, pionowe zdjęcie ścieżki w Trace wygląda dobrze, ostatnie zdjęcie kończy równo z marginesem (na 1440 obejrzane w Trace i New Species).
+
 ## 2026-12-29 - Slajder na stronie pracy: szerokość ramki ze zdjęcia - ✅ zrobione, nieopublikowane
 - **Piotr:** miejsce na zdjęcie ma się samo dopasować do jego szerokości, bez białych boków. Zrobione natywnie, bez kodu, w szablonie `U0KYpEZeK`: sekcja `dWVOC4Yms`. Wysokość wszystkich zdjęć i odstęp (24 px) są stałe, szerokość wynika ze zdjęcia (Width: Fit Image).
 - **Stary slider** `O0sT1rw3z` (stałe ramki 3:2 z paralaksą) zostaje ukryty jako zapas. Powrót: włączyć go warunkiem „Project page gallery > 3” i ukryć nowy. W nowym nie ma paralaksy wewnątrz zdjęć.
