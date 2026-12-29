@@ -12,7 +12,6 @@ Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania d
 |---|---|---|
 | Planetnik | jedyne zdjęcie, pionowe, 601 × 801 | 2 poziome, galeria |
 | Little Flames (Płomyki) | jedyne zdjęcie, 740 × 629 | 2 poziome, 1 pionowe, galeria |
-| Leaves (Liście) | jedyne zdjęcie, pionowe, 598 × 797 | 2 poziome, galeria |
 | Reconstruction of a Tree (Rekonstrukcja drzewa) | jedyne zdjęcie, 869 × 638 | 2 poziome, 1 pionowe, galeria |
 | Whirling (Wirowanie) | jedyne zdjęcie, 769 × 800 | 2 poziome, 1 pionowe, galeria |
 | Singers from Cered | jedyne zdjęcie, 857 × 566 | 2 poziome, 1 pionowe, galeria |
@@ -29,6 +28,15 @@ Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania d
 - **Podmienić:** zdjęcie główne, 904 × 664 (okładka, hover i pierwsze w galerii).
 - **Dodać:** 2 poziome i 1 pionowe do górnej części strony pracy.
 - **⚠ Przed publikacją:** ustalić zgodę czterech osób ze zdjęcia nr 4 oraz autora wszystkich czterech zdjęć i podpis. Bez zgody usunąć zdjęcie nr 4 z CMS.
+
+## Leaves (Liście)
+- **Podmienić, słaba jakość:** trzy zdjęcia dodane 2026-12-29 do Project page gallery (kwadraty, strona kadruje je do 3:2):
+  1. dwa liście, obok osoba w czerwonym (768 × 768)
+  2. osoba tyłem na ławce patrzy na liście (768 × 768)
+  3. strzałka z gałęzi w trawie (1440 × 1440)
+- **Podmienić:** zdjęcie główne, pionowe, 598 × 797 (okładka, hover i pionowe).
+- **Dodać:** 2 poziome do górnej części strony pracy.
+- **⚠ Przed publikacją:** zgoda osób ze zdjęć nr 1 i 2, autor zdjęć i podpis.
 
 ## Częściowo uzupełnione
 - **To Myself (Do siebie):** dodać 2 poziome (mamy jedno: profil 1920 × 1080, w polu Gallery). Podmienić małe: 593 × 1053 i 508 × 903.
@@ -54,6 +62,7 @@ Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania d
 
 ## Zgody i podpisy do zebrania przed publikacją
 - [ ] Animal: cztery osoby na zdjęciu, autor czterech zdjęć
+- [ ] Leaves: osoby na dwóch zdjęciach, autor trzech zdjęć
 - [ ] The All-Nourisher i The Nursing Mother: Kaja Tarłowska
 - [ ] Herd: A. Aubry
 - [ ] Obsesja: autor zdjęć (gdy praca będzie pokazywana)
