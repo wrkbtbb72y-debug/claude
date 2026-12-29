@@ -11,7 +11,6 @@ Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania d
 | Praca | Podmienić na lepsze | Dodać |
 |---|---|---|
 | Planetnik | jedyne zdjęcie, pionowe, 601 × 801 | 2 poziome, galeria |
-| Little Flames (Płomyki) | jedyne zdjęcie, 740 × 629 | 2 poziome, 1 pionowe, galeria |
 | Reconstruction of a Tree (Rekonstrukcja drzewa) | jedyne zdjęcie, 869 × 638 | 2 poziome, 1 pionowe, galeria |
 | Whirling (Wirowanie) | jedyne zdjęcie, 769 × 800 | 2 poziome, 1 pionowe, galeria |
 | Singers from Cered | jedyne zdjęcie, 857 × 566 | 2 poziome, 1 pionowe, galeria |
@@ -38,6 +37,15 @@ Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania d
 - **Dodać:** 2 poziome do górnej części strony pracy.
 - **⚠ Przed publikacją:** zgoda osób ze zdjęć nr 1 i 2, autor zdjęć i podpis.
 
+## Little Flames (Płomyki)
+- **Podmienić, słaba jakość:** trzy zdjęcia dodane 2026-12-29 do Project page gallery (kwadraty 1440 × 1440, strona kadruje je do 3:2):
+  1. trzy płomyki na śniegu, niebieskie niebo
+  2. trzy płomyki nad zaspą, osoba z aparatem
+  3. trzy płomyki z bliska, od dołu
+- **Podmienić:** zdjęcie główne, 740 × 629 (okładka, hover i pierwsze w galerii).
+- **Dodać:** 2 poziome i 1 pionowe do górnej części strony pracy.
+- **⚠ Przed publikacją:** zgoda osoby ze zdjęcia nr 2, autor zdjęć i podpis.
+
 ## Częściowo uzupełnione
 - **To Myself (Do siebie):** dodać 2 poziome (mamy jedno: profil 1920 × 1080, w polu Gallery). Podmienić małe: 593 × 1053 i 508 × 903.
 - **Mr and Mrs Sponge (Państwo Gąbczakowie):** dodać 2 poziome (są tylko pionowe). Podmienić: 666 × 801 oraz 801 × 534, które leży na boku.
@@ -63,6 +71,7 @@ Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania d
 ## Zgody i podpisy do zebrania przed publikacją
 - [ ] Animal: cztery osoby na zdjęciu, autor czterech zdjęć
 - [ ] Leaves: osoby na dwóch zdjęciach, autor trzech zdjęć
+- [ ] Little Flames: osoba z aparatem na jednym zdjęciu, autor trzech zdjęć
 - [ ] The All-Nourisher i The Nursing Mother: Kaja Tarłowska
 - [ ] Herd: A. Aubry
 - [ ] Obsesja: autor zdjęć (gdy praca będzie pokazywana)
