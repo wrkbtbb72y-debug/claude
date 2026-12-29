@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - About: 4 warianty sekcji Recognition (Figma) - 🟡 czeka na wybór Piotra
+- **Piotr:** Recognition nadal nie pasuje do sekcji nad nią. Warianty pokazane razem z Biography, na prawo od makiety `1182:2` (bez zmian).
+- **A `1185:2` (polecany):** układ jak Media, lista z lewej, z prawej zdjęcie Herd w lesie 548 × 411 (Herd to praca z La Forêt Monumentale z listy). **B `1185:21`:** układ jak Biography, z lewej duży rysunek Planetnika. **C `1185:44`:** Recognition pod tekstem Biography, obok portretu, koniec równo z dołem zdjęcia. **D `1185:62`:** lata 48 px w czterech kolumnach.
+- Siatka i odstępy bez zmian (140 między sekcjami, 119 od tekstu do zdjęcia). Zrzut: pliki projektu `about-warianty-6-2026-12-29/recognition-4-warianty.jpg`.
+
 ## 2026-12-29 - About: nagłówek zostaje „Recognition” - ✅ decyzja Piotra
 - Piotr rozważał „Awards”. Zostaje „Recognition”, bo lista obejmuje nagrody, stypendia i konkurs, a „Awards” znaczy tylko nagrody (nie wiadomo też jeszcze, czy ENTRY to nagroda, czy stypendium).
 
