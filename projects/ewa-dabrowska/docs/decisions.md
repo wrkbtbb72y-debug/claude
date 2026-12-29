@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - About: sekcja „The Artist” dopasowana do reszty w 6E i 6C2 (Figma) - 🟡 czeka na wybór Piotra
+- **Piotr:** druga sekcja nie pasuje do reszty strony pod nią, można ją zmienić.
+- **6E `1156:2`:** zdjęcie wisi na linii ziemi z intro (osobnej kreski nie ma), po lewej tytuł „The Artist” i lead. Kadr 643 × 643 bez butów. **6C2 `1160:2`:** od tej samej linii zaczyna się pień; tytuł i lead z lewej, zdjęcie 453 × 566 z prawej.
+- Intro skończone na linii ziemi: 704 → 663 px (znika 41 px pustego miejsca pod linią). Lead 28 px bez zmian treści, słowa ciemniejące przy scrollu da się zostawić. Dochodzi tytuł H2 „The Artist”.
+- Podgląd ruchu 6C2 zaktualizowany (ten sam link). We Framerze nic nie zmienione.
+
 ## 2026-12-29 - About: więcej oddechu w 6E, dopracowana 6C2 i podgląd ruchu (Figma) - 🟡 czeka na wybór Piotra
 - **Piotr o 6E:** rysunki liniowe za blisko linii, sekcje potrzebują oddechu i świadomej pustej przestrzeni (napisał „6N”, odczytane jako 6E). Zmienione w samej 6E `1156:2`: rysunek - linia 0 → 24 px, między sekcjami 140 → 200 px. Pod linią i pod tytułem 24 px bez zmian.
 - **Piotr o 6C:** poprosił o dopracowany wariant; Recognition nie pasowało do reszty. Nowa ramka 6C2 `1160:2`, stara 6C bez zmian. Te same odstępy 24 / 200.
