@@ -5,7 +5,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2026-12-29 - Druga sekcja na Work i About: krótszy, spokojniejszy wjazd - 🟡 zrobione, do oceny Piotra, nieopublikowane
+## 2026-12-29 - Druga sekcja na Work i About: krótszy, spokojniejszy wjazd - ✅ przyjęte przez Piotra, nieopublikowane
+- **Przyjęte wartości (Piotr 29.12: „ta prędkość pojawiania się tych drugich sekcji przy zmianie strony jest ok”):** start 1,1 s, droga 30 px, czas 0,9 s, krzywa [0.33,1,0.68,1]. Nie zmieniać bez prośby.
 - **Piotr:** druga sekcja po wczytaniu strony pokonuje za długą drogę i ruch jest za gwałtowny; skrócić, żeby był bardziej „szlachetny”.
 - **Appear na Work `Ka5q2LxFK`, About `Zl7x1yq0C`, roboczej About `gIyXaiMER` (wszystkie breakpointy):** droga 60 → 30 px, czas 1,6 → 1,8 → **0,9 s** (Piotr o 1,8 s: „strasznie wolny”), krzywa [0.16,1,0.3,1] → [0.33,1,0.68,1] (stara robiła prawie całą drogę w pierwszej chwili, stąd szarpnięcie). Start 1,1 s i kolejność z wariantu B bez zmian.
 - **Przełączanie Grid / List** (`c71iNjLDr`, `uUEzf1run`) ma dalej stary wjazd 60 px / 1,6 s, bo uwaga dotyczyła wczytania strony. Czy dać tam nowy, Piotr jeszcze nie zdecydował.
