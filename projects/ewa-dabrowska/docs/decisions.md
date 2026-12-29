@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - About: wariant 6 na siatce, kopia Piotra `1146:1799` (Figma) - 🟡 czeka na akceptację Piotra
+- **Piotr:** Materials i Biography zrównać do jednej lewej krawędzi, Recognition dopasować do górnej części strony i ustawić równo z Media, a całość oprzeć na siatce z regułami, z jak najmniejszymi zmianami układu.
+- Siatka jest ustawiona na ramce (12 kolumn, odstęp 24, boki 40). Reguły: `about-inspiracje.md` → „Siatka wariantu 6”. Stan sprzed poprawek: kopia obok.
+- Materials x 803 (było 803), Biography 803 (było 773), Recognition 40, tak samo jak Media (oba były na 40). Nazwy nagród zaczynają się na 803, pod Biography; lista 22 px zamiast 24; dodany rysunek Planetnika pod nagłówkiem, jak śpiewacy w Media.
+- Rain Dance wsunięty w margines (do 1160 zamiast 1200), pracownia 643 zamiast 696 px. We Framerze nic nie zmienione.
+
 ## 2026-12-29 - About: nowy wariant 6F „Spacer z marginesami” (Figma) - 🟡 czeka na wybór Piotra
 - **Piotr:** w wariancie 6 podobają mu się bardzo różne rozmiary i wymiary zdjęć. Chce to zachować, ale z paddingami bocznymi, dopracowanymi odstępami i tekstami po lewej i prawej; Materials, Media, Biography i Recognition razem z tekstem zawsze po lewej.
 - **Poprawka Piotra (ten sam dzień):** rozkład zdjęć ma być podobny jak w wariancie 6, bo ten mu się podobał.
