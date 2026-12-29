@@ -7,7 +7,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ## 2026-12-29 - About: wersja 6E, linia nad zdjęciem (prośba Piotra, Figma) - 🟡 czeka na wybór Piotra
 - **Piotr:** na bazie 6B: kreska równo z górną krawędzią zdjęcia, tekst obok zdjęcia pod kreską (z prawej lub z lewej), tytuły do uznania Claude.
-- **Zrobione:** `1156:2`, obok kopii 6B Piotra (`1146:900`, bez zmian). Jedna zasada: tytuł zawsze nad linią z lewej, rysunek zawsze stoi na linii z prawej. We Framerze nic nie zmienione.
+- **Zrobione:** `1156:2`, obok kopii 6B Piotra (`1146:900`, bez zmian). Jedna zasada: tytuł, tekst i rysunek trzymają się razem w kolumnie obok zdjęcia, na zmianę z prawej i z lewej; rysunek stoi na linii, tytuł i tekst są pod nią.
+- **Piotr o 6B:** „super”, ale nagłówki pod obrazkami są kontrintuicyjne, bo nie wiadomo, do której części należą; wszystkie nad obrazkami i z lewej strony byłyby ciężkie.
+- We Framerze nic nie zmienione.
 
 ## 2026-12-29 - About: Piotr poszedł w wariant 6, 4 jego wersje 6A-6D (Figma) - 🟡 czeka na wybór Piotra
 - **Piotr:** elementy muszą trzymać boczne paddingi strony, sensowne odległości między sekcjami i wokół grafik liniowych, a rozmieszczenie ma organizować motyw layoutu. Druga sekcja nie musi być identyczna jak obecna, ale może.
