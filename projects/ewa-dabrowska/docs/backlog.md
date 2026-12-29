@@ -66,7 +66,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - [ ] Najmniejsze telefony (320 px): „Contact” w menu ucięte; na Work brzoza tuż pod nagłówkiem, krzew lekko za kreską.
 
 **2. Nawigacja (menu)**
-- [ ] **Dopracować logo Ewy Dąbrowskiej w pasku nawigacji** (Piotr, 2026-12-28, rozmowa głosowa). Pracuje nad tym Piotr. Powiązane: nieużywany wariant paska „Navi black - logo odręczne” `WyPiokuKx`, zostawiony do jego decyzji; nie usuwać przed zamknięciem tematu.
+- [ ] **Dopracować logo Ewy Dąbrowskiej w pasku nawigacji** (Piotr, 2026-12-28, rozmowa głosowa). 29.12: nowe logo od Piotra wstawione do paska, nieopublikowane, czeka na jego ocenę. Powiązane: nieużywany wariant paska „Navi black - logo odręczne” `WyPiokuKx`, zostawiony do jego decyzji; nie usuwać przed zamknięciem tematu.
 - Ekran menu po kliknięciu w hamburgera - 3 pozycje: Projects (lub Work) · About · Contact (→ stopka bieżącej strony).
 - Przy menu: blokada przewijania strony, gdy menu jest otwarte.
 - Uwagi mentorki KLIKA: nawigacja dostępna przez cały scroll; pasek „Explore projects” nie może wyglądać jak nieklikalny przycisk.

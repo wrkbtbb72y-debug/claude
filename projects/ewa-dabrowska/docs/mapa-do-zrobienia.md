@@ -75,7 +75,7 @@ Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
 ## Nawigacja
 | Co | Kiedy |
 |---|---|
-| **Dopracować logo Ewy Dąbrowskiej w pasku nawigacji** (Piotr 28.12). Robi Piotr | 31.12 |
+| **Dopracować logo Ewy Dąbrowskiej w pasku nawigacji** (Piotr 28.12). Nowe logo wstawione 29.12, czeka na ocenę Piotra | 31.12 |
 | ✅ Hover na linkach Work / About / Contact (komponent `Nav link`, 25.12) **[K 12]** | 31.12 |
 | Najwęższe telefony (320 px): „Contact” ucięte w menu | 31.12 |
 | Układ linków: po prawej, panel czy „talerzyk” na dole; telefon | ważne, nie na teraz |
