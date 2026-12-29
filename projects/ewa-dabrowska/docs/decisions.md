@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - About: więcej oddechu w 6E, dopracowana 6C2 i podgląd ruchu (Figma) - 🟡 czeka na wybór Piotra
+- **Piotr o 6E:** rysunki liniowe za blisko linii, sekcje potrzebują oddechu i świadomej pustej przestrzeni (napisał „6N”, odczytane jako 6E). Zmienione w samej 6E `1156:2`: rysunek - linia 0 → 24 px, między sekcjami 140 → 200 px. Pod linią i pod tytułem 24 px bez zmian.
+- **Piotr o 6C:** poprosił o dopracowany wariant; Recognition nie pasowało do reszty. Nowa ramka 6C2 `1160:2`, stara 6C bez zmian. Te same odstępy 24 / 200.
+- **Animacje 6C2:** pomysły i lekcje kursu w `about-inspiracje.md`; podgląd: https://claude.ai/artifact/WgHyQUwGuhwX24qbjMMtp8. We Framerze nic nie zmienione.
+
 ## 2026-12-29 - About: wersja 6E, linia nad zdjęciem (prośba Piotra, Figma) - 🟡 czeka na wybór Piotra
 - **Piotr:** na bazie 6B: kreska równo z górną krawędzią zdjęcia, tekst obok zdjęcia pod kreską (z prawej lub z lewej), tytuły do uznania Claude.
 - **Zrobione:** `1156:2`, obok kopii 6B Piotra (`1146:900`, bez zmian). Jedna zasada: tytuł, tekst i rysunek trzymają się razem w kolumnie obok zdjęcia, na zmianę z prawej i z lewej; rysunek stoi na linii, tytuł i tekst są pod nią.
