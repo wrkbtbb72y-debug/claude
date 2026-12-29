@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - New Species: pierwsze szerokie zdjęcie od Piotra - ✅ zrobione, nieopublikowane
+- **Piotr:** wstawić załączony obrazek jako pierwszy duży. Photo 1 `zi0ZrPu1i` w `vsIgbPNUX` = `fhvUwTx1t12vWPgJdxyNbH9Zm8.jpg` (2688 × 1512, oryginalny plik bez zmniejszania); zastąpił próbne. Photo 2 i slajder bez zmian.
+- Preview 1200 / 1000 / 390: głowy i boki rzeźb w całości, końce nóg lekko ucięte przez paralaksę szablonu. Szablonu nie zmieniano (dotyczy wszystkich prac); wyjście: plik z ok. 200 px trawy więcej na dole.
+
 ## 2026-12-29 - Work (Grid): filmy w kafelkach grają w pętli, bez powrotu do zdjęcia (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
 - Dotyczy The All-Nourisher i Herd oraz każdej pracy, w której w CMS wypełni się film kafelka. Zastępuje „film raz, potem zdjęcie” z 28.12. Start (połowa kafelka na ekranie), brak dźwięku i kadr bez zmian.
 - **Komponent `mgqTauKA6`:** w Video `U4Fd5Xrt6` Loop włączony, akcja onEnd usunięta. Warianty nazywają się teraz „Video 2: gra w pętli” i „Video 3: zdjęcie, gdy film nie ruszy”; pole CMS `i9vBMSApT`: „Grid video (loops)”.
