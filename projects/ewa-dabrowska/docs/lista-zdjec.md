@@ -58,7 +58,7 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
   6. to samo z daleka, na ścieżce (w CMS kadr 1416 × 944); **ostatnie, czwarte w slajderze**
 - **Kolejność w galerii (29.12):** 1, 2, 3, 6, 4, 5. Dawne zdjęcie główne usunięte z galerii.
 - **Okładka (kafelek Grid):** kadr 1240 × 1017 z szerokiego zdjęcia Piotra, rozmiar wystarczy.
-- **Podmienić:** dawna okładka, 830 × 681, została tylko w podglądzie po najechaniu na liście prac.
+- Lista prac po najechaniu: kadr 1338 × 900 z tego samego szerokiego zdjęcia. Dawnej okładki 830 × 681 nie ma już na stronie.
 - **Photo 1 (pierwsze szerokie):** plik od Piotra z 2026-12-29, 2688 × 1512, rozmiar wystarczy.
 - **Photo 2 (drugie szerokie):** próbne, 1416 px, nieostre na dużym ekranie; potrzebny plik od 2400 px.
 - **Dodać:** 1 pionowe.
@@ -67,7 +67,7 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 - **To Myself (Do siebie):** dodać 2 poziome (mamy jedno: profil 1920 × 1080, w polu Gallery). Podmienić małe: 593 × 1053 i 508 × 903.
 - **Mr and Mrs Sponge (Państwo Gąbczakowie):** dodać 2 poziome (są tylko pionowe). Podmienić: 666 × 801 oraz 801 × 534, które leży na boku.
 - **Owl Spirit (Duch sowy):** dodać drugie poziome.
-- **Kropemann:** dodać drugie poziome; obecne 1440 × 950 podmienić na większe.
+- **Kropemann:** dodać drugie poziome; obecne 1440 × 950 podmienić na większe. W galerii od 29.12 trzy zdjęcia od Piotra, **wszystkie do podmiany**: czarno-białe z daleka (1080 × 720), osoba na czworakach w lesie (1080 × 738), rzeźba z boku (1080 × 1080, w CMS kadr 1080 × 720).
 - **Crawlers (Pełzacze):** podmienić pionowe 767 × 1080 i poziome 1471 × 1080. Galeria na stronie pracy pusta.
 - **The All-Nourisher (Wszechkarmicielka):** pionowe to kadr 740 × 1080; mamy lepsze pionowe z całą maciorą (1080 × 1440, w polu Gallery), do decyzji Piotra. Poziome 1471 × 1080 i 1617 × 1080 podmienić na większe. Podpis: Kaja Tarłowska (2 zdjęcia).
 - **Herd:** poziome 1440 × 1080 podmienić na większe. Podpis zdjęcia 1481 × 1080: A. Aubry.
