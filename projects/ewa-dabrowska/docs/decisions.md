@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - Little Flames (Płomyki): 3 zdjęcia w galerii - ✅ zrobione, nieopublikowane
+- **Piotr:** dodać trzy zdjęcia i zapamiętać, że są do podmiany. Project page gallery `LQu8DwI5z` w `hi63Mr6_q`: dotychczasowe zdjęcie + 3 nowe = 4, więc na stronie pracy jest slajder i widać wszystkie. Reszta pól bez zmian.
+- Zapisane w `lista-zdjec.md`; prac z jednym małym zdjęciem zostało 7 (bez ukrytych).
+
 ## 2026-12-29 - Leaves: 3 zdjęcia w galerii - ✅ zrobione, nieopublikowane
 - **Piotr:** dodać trzy zdjęcia do Leaves i zapamiętać, że są do podmiany. Pole Project page gallery `LQu8DwI5z` w `gGrYOV1x9` było puste; teraz 3 zdjęcia, więc na stronie pracy jest zwykły rząd 3:2 (na telefonie jedno pod drugim). Reszta pól bez zmian.
 - Zapisane w `lista-zdjec.md`; prac z jednym małym zdjęciem zostało 8 (bez ukrytych).
