@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - New Species (Nowy gatunek): 6 zdjęć w galerii - ✅ zrobione, nieopublikowane
+- **Piotr:** dodać sześć zdjęć i zapamiętać, że są do podmiany. Project page gallery `LQu8DwI5z` w `vsIgbPNUX`: dotychczasowe zdjęcie + 6 nowych = 7. Reszta pól bez zmian.
+- **Kolejność:** slajder pokazuje 4 pierwsze: dotychczasowe, obie rzeźby, głowa z grzebieniem, głowa z dziobem. Nie widać: zbliżenia na gałęzie i dwóch zdjęć z mężczyzną (brak zgody).
+- Trzy widoczne nowe zdjęcia przycięte przed wgraniem do 3:2 (1416 × 944), bo środkowy kadr strony uciąłby nogi, grzebień i dziób. Oryginały ma Piotr.
+- **Slajder na więcej niż 4 zdjęcia:** nie zmieniany. Każde zdjęcie to osobna ramka, a droga przesuwu jest stała, na 4. Natywnie do zrobienia jako osobny, dłuższy slajder dla prac z większą liczbą zdjęć (widoczność według liczby zdjęć); niesprawdzone. Czeka na decyzję Piotra.
+- Zapisane w `lista-zdjec.md`; prac z jednym małym zdjęciem zostało 6 (bez ukrytych).
+
 ## 2026-12-29 - Little Flames (Płomyki): 3 zdjęcia w galerii - ✅ zrobione, nieopublikowane
 - **Piotr:** dodać trzy zdjęcia i zapamiętać, że są do podmiany. Project page gallery `LQu8DwI5z` w `hi63Mr6_q`: dotychczasowe zdjęcie + 3 nowe = 4, więc na stronie pracy jest slajder i widać wszystkie. Reszta pól bez zmian.
 - Zapisane w `lista-zdjec.md`; prac z jednym małym zdjęciem zostało 7 (bez ukrytych).
