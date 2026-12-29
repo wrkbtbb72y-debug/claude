@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - About: propozycja Biography i Recognition `1182:2` (Figma) - 🟡 czeka na wybór Piotra
+- **Piotr:** w kopii jego makiety zdjęcie w Biography do lewej krawędzi, Recognition dopasowane do layoutu. Kopia stoi na prawo od jego `1180:2` (bez zmian), elementy luzem.
+- Portret x 40 (był 135), 548 × 685 bez zmian; tekst zostaje na 803, równo z Materials. Recognition ma układ Media: nagłówek i rysunek z lewej (rysunek na 134, jak śpiewacy), lata od 517 (lewa krawędź Rain Dance), nagrody od 612, każda w jednym wierszu.
+- Strony zmieniają się na przemian: zdjęcie z lewej (Materials, Biography), nagłówek z lewej (Media, Recognition).
+- Piotr w `1180:2` sam zmienił m.in. zdanie na „Work that examines the state of the biosphere and shared cohabitation.” i usunął rysunek tancerza.
+
 ## 2026-12-29 - About: kopia wariantu 6 z luźnymi elementami `1180:2` (Figma)
 - **Piotr:** chce sam dowolnie przestawiać elementy, bez ramek i auto layoutu. Kopia stoi na prawo od `1146:1799`; oryginał bez zmian.
 - Jedna ramka strony, w niej 64 luźne elementy z opisowymi nazwami. Każdy rysunek liniowy to jedna grupa. Piotr będzie ją zmieniał ręcznie, więc przed pracą nad About odczytać jej aktualny stan i zapytać, która makieta obowiązuje.
