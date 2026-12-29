@@ -14,7 +14,7 @@
 
 ## Po publikacji 29.12
 Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
-- [ ] Następna publikacja (po „tak” Piotra): poprawka uciętej litery w „Drawing & Stop-Motion” na telefonie i nowszy ruch Materials na roboczej About.
+- [x] ✅ 29.12 Druga publikacja: poprawka uciętej litery w „Drawing & Stop-Motion” na telefonie i nowszy ruch Materials na roboczej About.
 - [ ] Safari i iPhone Piotra: białe paski, przewijanie, filmy, płynność animacji.
 - [ ] Work, tablet ok. 814 px: mały dzik po prawej lekko wychodzi za margines.
 - [ ] Przy podpinaniu własnej domeny: sprawdzić widoczność w wyszukiwarkach (adres framer.app ma `noindex`).
@@ -40,7 +40,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - [ ] Śpiewaczki z samym ruchem ust są na Home: Piotr ogląda w Preview i decyduje, czy zostają tak, czy z kręgami (J-L).
 
 ## Przed publikacją: adresy stron (2026-12-28)
-- [ ] 29.12: `/work` i `/about` dają na żywo 404. `/2.-work` i `/3.-about`: przywrócić `/work` i `/about` (za zgodą Piotra).
+- [x] ✅ 29.12 `/work` i `/about` przywrócone i opublikowane (`decisions.md`).
 
 ## Jedna rysowana strzałka (2026-12-28)
 - [x] Hover „Explore Works”: grot jedzie do przodu, ogonek lekko się skraca (komponent `wci2F3QUS`).

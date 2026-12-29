@@ -1137,7 +1137,7 @@ Strona `udbQn9qUn`, szablon Navi-Footer `eXZyJj6ik`. Breakpointy: Desktop `LH5uL
 
 | Sekcja | Section | Wrapper | Ważne warstwy |
 |---|---|---|---|
-| Intro | `rfnYh_OGL` | `DDmSiT2Up` | jak na `/3.-about` |
+| Intro | `rfnYh_OGL` | `DDmSiT2Up` | jak na `/about` |
 | Artist | `TmhBGgVWt` | `WWy9s1khW` | rząd `gIyXaiMER`, All-Nourisher `PS1CJ6KKO` (D/T, Absolute) |
 | Materials | `GXOezIpH8` | `qIskABzWz` | lewa `D1FLDcjKU` (zdjęcie `HgzxSUhIL`, Statement `XsMoQjgNR`, All-Nourisher tylko telefon `lPtX8rpHc`), prawa `RrauSlQzk` (Herd `vzXZsQq96`, ukryty na telefonie) |
 | Media | `XsiNztoof` | `Bkr6o7sjy` | tekst `HVFnPLUhp`, zdjęcie `jG6nsee3D`, Singers D/T `UfzJxGwv7`, tylko telefon `b5STRFxDZ` |
@@ -1168,7 +1168,7 @@ Przeliczanie przy Scroll Speed: Top = (prędkość - 100) / 100 × scroll strony
 
 Na wszystkich trzech stronach te same nazwy; przy nowym intro użyć ich ponownie.
 
-| Warstwa | Work | About `/3.-about` | About robocza |
+| Warstwa | Work | About `/about` | About robocza |
 |---|---|---|---|
 | Intro section | `S26bLNKJM` | `fNRC4CKvW` | `rfnYh_OGL` |
 | Intro wrapper (max 1600) | brak | brak | `DDmSiT2Up` |

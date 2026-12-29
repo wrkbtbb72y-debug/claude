@@ -5,13 +5,18 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - Adresy `/work` i `/about` przywrócone, druga publikacja - ✅ wybór Piotra na karcie, opublikowane
+- **Zmiana:** `/2.-work` → `/work`, `/2.-work/:slug` → `/work/:slug`, `/3.-about` → `/about`. Starsze wpisy z adresami `/2.-work` i `/3.-about` dotyczą tych samych stron. Nazwy stron w panelu mogą mieć numer, ale **pola adresu (path) nie numerować**.
+- **Opublikowane ok. 21:42**, wersja `5517cc95d`, 5 zmienionych stron. Razem z tym na żywo: poprawka „Drawing & Stop-Motion” na telefonie i wolniejszy ruch Materials na roboczej About (Piotr go jeszcze nie ocenił).
+- **Sprawdzone na żywo:** `/work`, `/about` i 22 strony prac otwierają się, menu i kafelek pracy prowadzą pod nowe adresy, na telefonie 390 px napis jest cały. Adresy z numerami dają 404 (bez przekierowań, nikt ich nie używał).
+
 ## 2026-12-29 - Publikacja ED Official i sprawdzenie zaległości na żywo - ✅ opublikowane (zgoda Piotra na tę jedną publikację)
 - **Piotr:** „możesz spokojnie teraz opublikować i sobie posprawdzać”; „Wszystko możesz publikować, tak? Na tej stronie nikt na razie nie będzie widział.” Zgoda jest jednorazowa, każda następna publikacja wymaga jego „tak”.
 - **Opublikowane ok. 21:32**, wersja `b15d8a637`, 61 zmian, 0 błędów. Wpisy z 28-29.12 z dopiskiem „nieopublikowane” sprzed tej godziny są już na żywo, także `/about-robocza` i `/sun-creature-robocza-4`. Nie są publiczne szkice: archiwum `/work-archive` i prace w Draft (Obsesja, Relief, Olmec Head, Heads and Busts).
 - **Działa (Chromium, zrzuty; 1200 i 390, większość też 1920):** układ stron, brak poziomego przewijania 320-1920, zakładki na stronie pracy (1200 / 810 / 390, jedna otwarta naraz), Contact i Back to Top, slajder na Trace od pierwszego do ostatniego zdjęcia z paskiem postępu, kolejność przejść Work i About, na tablecie (814) drzewo nie zachodzi na nagłówek About.
 - **Slajder, zdjęcia w dwóch rozmiarach:** na Trace jedno zdjęcie pobrało się w dwóch rozmiarach, reszta w jednym. Przyczyna nieustalona.
-- **Poprawione po publikacji, NIEOPUBLIKOWANE:** Home na telefonie, Practice: „Drawing & Stop-Motion” (197 px) miało uciętą ostatnią literę w ramce 190 px. Cztery ramki „text row 01-04” na Phone: 190 → 200 px (rysunki przesunęły się o 5 px, dalej w jednej kolumnie). Komputer i tablet bez zmian. Obejrzane na zrzutach z canvasu, 3 szerokości.
-- **Do decyzji:** `/work` i `/about` dają na żywo 404, strony są pod `/2.-work` i `/3.-about`. Przy 320 px „Contact” wychodzi 27 px poza ekran; od 360 px się mieści.
+- **Poprawione po tej publikacji (na żywo od drugiej publikacji, wpis wyżej):** Home na telefonie, Practice: „Drawing & Stop-Motion” (197 px) miało uciętą ostatnią literę w ramce 190 px. Cztery ramki „text row 01-04” na Phone: 190 → 200 px (rysunki przesunęły się o 5 px, dalej w jednej kolumnie). Komputer i tablet bez zmian. Obejrzane na zrzutach z canvasu, 3 szerokości.
+- **Adresy:** `/work` i `/about` dawały 404, przywrócone (wpis wyżej). **Do zrobienia:** przy 320 px „Contact” wychodzi 27 px poza ekran; od 360 px się mieści.
 - **Wyszukiwarki:** adres framer.app wysyła nagłówek `noindex`, więc strona nie powinna się pokazywać w wyszukiwarce, ale każdy z linkiem ją otworzy. W ustawieniach projektu wyłączenia nie ma: przy własnej domenie sprawdzić ponownie. Niczego nie zmieniano.
 - **Transfer (limit 50 GB, plan Basic):** 29.12 przed publikacją 0,003 GB, po testach 0,013 GB; grudzień razem ok. 5,1 GB. Odczyt Framera może się jeszcze uzupełnić.
 - **Niesprawdzone:** Safari i prawdziwy iPhone, odtwarzanie filmów (zablokowane dla transferu), płynność ruchu, przewijanie stron na tablecie.
