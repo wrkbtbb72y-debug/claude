@@ -101,6 +101,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   - Nagłówek i opis Materials są sticky: stoją, aż zdjęcie obok zjedzie z ekranu. Dzik przeniesiony niżej, obok „Work that examines…”.
   - Opisy w Materials, Media i Biography mają jeden styl: Serif XS.
   - Dolny padding The Artist 220 na desktopie (najpierw 200, potem „nawet 220”), tablet 132, telefon 164 (×1,375).
+- **`/about-robocza`, Biography: tekst sięga prawej krawędzi treści (Piotr, 30.12).** Padding 32 px z prawej służył tylko temu,
+  żeby „Prof.” nie zostawało samo na końcu wiersza; zastąpiły go twarde spacje. Wielkości portretu nie zmieniał.
+  Na szerokich oknach kolumna tekstu (max 640 px) stoi przy prawej krawędzi, więc odstęp od portretu rośnie. Nieopublikowane.
 - **`/about-robocza`, intro, na próbę: pasek z gradientem w kolorze tła u góry ekranu, pod którym chowa się tylko grafika (pomysł Piotra 30.12, 00:47, wzór: Locations na Work).** Tekst intro i sekcja The Artist nie są przygaszane. Czeka na ocenę, nieopublikowane.
 - **`/about-robocza`, intro: szybszy ruch mają tylko grafiki z kreską, tekst jedzie ze stroną (Piotr 30.12, 00:37).** Powód: całe intro uciekało za szybko (na komputerze ok. 1,15x, nie 1,08x). Nieopublikowane.
 - **`/about-robocza`, The Artist: sticky top 120 zamiast 80 (Piotr 30.12, 00:39).** Nieopublikowane.
