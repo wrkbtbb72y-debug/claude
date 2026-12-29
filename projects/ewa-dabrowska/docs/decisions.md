@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - Work (Grid): filmy w kafelkach grają w pętli, bez powrotu do zdjęcia (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- Dotyczy The All-Nourisher i Herd oraz każdej pracy, w której w CMS wypełni się film kafelka. Zastępuje „film raz, potem zdjęcie” z 28.12. Start (połowa kafelka na ekranie), brak dźwięku i kadr bez zmian.
+- **Komponent `mgqTauKA6`:** w Video `U4Fd5Xrt6` Loop włączony, akcja onEnd usunięta. Warianty nazywają się teraz „Video 2: gra w pętli” i „Video 3: zdjęcie, gdy film nie ruszy”; pole CMS `i9vBMSApT`: „Grid video (loops)”.
+- **Zdjęcie zostaje tylko jako zabezpieczenie:** gdy film nie ruszy w 4 s (np. bardzo wolny internet, iPhone w trybie oszczędzania energii).
+- Raz rozpoczęty film gra dalej także poza ekranem.
+- Sprawdzone w Preview (Chrome) na 1242, 1192, 810, 600 i 390 px: pętla wraca do początku. Przy pierwszym otwarciu podglądu Herd raz przeszedł na zdjęcie; w kolejnych próbach, także po twardym odświeżeniu, już nie. Prawdopodobnie podgląd wczytał starą wersję, niepotwierdzone. Safari, prawdziwy telefon i zabezpieczenie 4 s niesprawdzone.
+
 ## 2026-12-29 - New Species: dwa szerokie zdjęcia na próbę - ✅ zrobione, nieopublikowane, czeka na ocenę Piotra
 - **Piotr:** na podglądzie nie widzi dwóch szerokich zdjęć. Powód: pola Photo 1 `zi0ZrPu1i` i Photo 2 `Tv8ln7Dgq` były puste, a szablon chowa wtedy sekcje. To nie błąd, szablon bez zmian.
 - Wstawione próbnie: Photo 1 = obie rzeźby w lesie, Photo 2 = zbliżenie na czerwone gałęzie (nie ma go w widocznej części slajdera). Pliki 1416 px, do podmiany. Sprawdzone w Preview 1192 i 390 px.
@@ -121,12 +128,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Niedodane:** dłoń „Do siebie” i „stwór 1” (grupa A), 2 podobne „Do siebie” (grupa B). Piotr o nich nie napisał.
 
 ## 2026-12-28 - Work (Grid): Herd, próba z początkiem `dziki1.MP4` zamiast dziki3 (Piotr) - 🟡 we Framerze, czeka na wybór Piotra, NIEOPUBLIKOWANE
+- **Od 2026-12-29 film gra w pętli i nie zamienia się w zdjęcie** (wpis z 29.12). Opis przejścia na zdjęcie po filmie jest nieaktualny.
 - Teraz w kafelku: sekundy 0-10 z `dziki1.MP4`, kadr pionowy 720 × 968, bez dźwięku, 0,76 MB. Dzik z boku; koniec tułowia i mały dzik poza kadrem. Mechanizm i strona pracy Herd bez zmian.
 - **Powrót do dziki3** (wpis niżej): w CMS Herd wpisać z powrotem film `https://framerusercontent.com/assets/ZirpJXj9CC5vgEK57EP7YzcSMgs.mp4` (`i9vBMSApT`) i pierwszy kadr `https://framerusercontent.com/images/2PhRzGb20leRDuElKBoE2ZL7hk.jpg` (`OTMlk9dK7`, alt „Herd, close-up of the eye of a boar made of branches”).
 - Zdanie Claude: dziki1 lepszy (dzik czytelny od pierwszej klatki, patrzy w tę samą stronę i ma podobne kolory co zdjęcie po filmie); dziki3 ma więcej ruchu, ale zaczyna się nieczytelnym zbliżeniem.
 - Sprawdzone w Preview (Chrome) na 1200, 810, 600 i 390. Safari i prawdziwy telefon nie.
 
 ## 2026-12-28 - Work (Grid): Herd najpierw gra film, potem zostaje zdjęcie (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- **Od 2026-12-29 film gra w pętli i nie zamienia się w zdjęcie** (wpis z 29.12). Opis przejścia na zdjęcie po filmie jest nieaktualny.
 - Ten sam mechanizm co The All-Nourisher (wpis niżej); wypełnione tylko pola CMS `i9vBMSApT` i `OTMlk9dK7` w Herd. Komponent bez zmian.
 - Plik Piotra `dziki3 zbliżenie.MP4` (27,8 s, 269 MB) → fragment 6-17 s (**11 s**, od zbliżenia na oko do całej głowy dzika), pionowy kadr 720 × 968 jak zdjęcie okładki, 25 kl./s, bez dźwięku, **0,85 MB**. Kadr przesuwa się lekko za dzikiem. Wybór fragmentu przez Claude, do oceny Piotra.
 - Zmiana okładki Herd na inne proporcje = film będzie przycięty, wtedy przygotować nowy kadr.
@@ -152,6 +161,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Obejrzane w Preview: gra na 1200, 810 (tylko górny pas wideo) i 390 px. Inna praca (zdjęcie 2) na canvasie w 3 szerokościach bez zmian. Prawdziwy telefon i Safari nie.
 
 ## 2026-12-28 - Work (Grid): The All-Nourisher najpierw gra film poklatkowy, potem zostaje zdjęcie (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- **Od 2026-12-29 film gra w pętli i nie zamienia się w zdjęcie** (wpis z 29.12). Opis przejścia na zdjęcie po filmie jest nieaktualny.
 - Film ze stopki (ten sam plik, 13 s, 1,26 MB) gra raz, bez dźwięku, gdy połowa kafelka jest na ekranie. Po prawdziwym końcu filmu (zdarzenie onEnd komponentu Video, nie ustawiony czas) zdjęcie wyłania się w 0,6 s. Powtórka dopiero po ponownym wejściu na stronę. Bez kodu.
 - **Komponent work-image-reveal `mgqTauKA6`:** warstwa `FXeLch8X3` (film `U4Fd5Xrt6`, Fit cover, pointer events none) w `zI81K29yG`; warianty Static `lGKF24aRz` → „Video 1: start” `KJi40TZx_` → „Video 2: gra” `zAEnZBKqX` (onPlay) → „Video 3: koniec, zdjęcie” `IVWTj1MoR` (onEnd). Zmienne Video `XlqdPVmz4` i pierwszy kadr `GIQ5HdH0L`.
 - **Zabezpieczenie:** jeśli film nie ruszy w 4 s (np. iPhone w trybie oszczędzania energii), kafelek sam przechodzi na zdjęcie.
