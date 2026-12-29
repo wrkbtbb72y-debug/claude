@@ -11,7 +11,7 @@ Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania d
 Puste pole = sekcja się chowa (tak ma działać szablon).
 - **Brak obu (11):** Planetnik, Little Flames, Animal, Leaves, Reconstruction of a Tree, Whirling, Singers from Cered, Trace, To Myself, Mr and Mrs Sponge, Billboard.
 - **Brak drugiego (2):** Owl Spirit, Kroppemaan.
-- **Próbne, do podmiany:** New Species.
+- **Drugie próbne, do podmiany:** New Species (pierwsze od Piotra, rozmiar wystarczy).
 
 ## Najpilniejsze: na stronie jest tylko jedno małe zdjęcie
 | Praca | Podmienić na lepsze | Dodać |
@@ -53,14 +53,15 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 
 ## New Species (Nowy gatunek)
 - **Podmienić, słaba jakość:** sześć zdjęć dodanych 2026-12-29 do Project page gallery (oryginały to kwadraty 1416 × 1416):
-  1. obie rzeźby w całości, jasny las (w CMS kadr 1416 × 944); **na próbę też Photo 1**, szerokie zdjęcie
+  1. obie rzeźby w całości, jasny las (w CMS kadr 1416 × 944)
   2. głowa z grzebieniem z bliska (w CMS kadr 1416 × 944)
   3. głowa z długim dziobem z bliska (w CMS kadr 1416 × 944)
   4. zbliżenie na czerwone gałęzie z niebieskimi i żółtymi plamami; slajder go nie pokazuje, ale **na próbę jest jako Photo 2**, szerokie zdjęcie
   5. mężczyzna w żółtej czapce niesie rzeźbę, z bliska; slajder go nie pokazuje
   6. to samo z daleka, na ścieżce; slajder go nie pokazuje
 - **Podmienić:** zdjęcie główne, 830 × 681 (okładka, hover i pierwsze w galerii); ujęcie podobne do nr 1, ale ciemniejsze i z bliska.
-- **Szerokie zdjęcia (Photo 1 i 2):** próbne, 1416 px, nieostre na dużym ekranie; potrzebne pliki od 2400 px.
+- **Photo 1 (pierwsze szerokie):** plik od Piotra z 2026-12-29, 2688 × 1512, rozmiar wystarczy. ⚠ Wygląda jak kwadrat nr 1 poszerzony na boki, być może przez AI: potwierdzić u Piotra. Strona lekko ucina końce nóg (są tuż przy dolnej krawędzi pliku); pomogłoby ok. 200 px trawy więcej na dole.
+- **Photo 2 (drugie szerokie):** próbne, 1416 px, nieostre na dużym ekranie; potrzebny plik od 2400 px.
 - **Dodać:** 1 pionowe.
 - **⚠ Przed publikacją:** zgoda mężczyzny ze zdjęć nr 5 i 6, autor zdjęć i podpis. Bez zgody usunąć nr 5 i 6 z CMS.
 
