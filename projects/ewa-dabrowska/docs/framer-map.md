@@ -1156,7 +1156,7 @@ Paralaksa zdjęć (29.12): ramka z przycinaniem i elementId `photo-<nazwa>`, w �
 | Portret | `voa1lqFli` | `t8WX41IOm` | `nbnHNnpzC` | -22, -14, -14 | -21/-2/21 | -13/-3/13 | -13/-2/13 |
 | Rain Dance (wyłączona, wartości 0) | `jG6nsee3D` | `k0TAt8zc8` | `o2g2Lgpwq` | 0 | 0 | 0 | 0 |
 
-Ruch całego zdjęcia Herd (29.12, w `RrauSlQzk`): ramka `vzXZsQq96` siedzi w slocie `dRg5eP5i6` „Herd - miejsce w układzie” (trzyma szerokość i efekt pojawiania). Scroll Transform y na `vzXZsQq96`: Desktop 220/220/0, Tablet 160/160/0. Start: `JTWwbRGZQ` (w slocie), koniec: `u6WhCNbOs` (100vh, w `Lv_St1jxy` absolute, top = góra akapitu Materials: 66 px Desktop, 62 px Tablet; po zmianie układu tekstu poprawić top). Wyłączenie: y = 0.
+Ruch całego zdjęcia Herd (29.12, w `RrauSlQzk`): ramka `vzXZsQq96` siedzi w slocie `dRg5eP5i6` „Herd - miejsce w układzie” (trzyma szerokość i efekt pojawiania). Scroll Transform y na `vzXZsQq96`, dwa kroki: Desktop 160 → -190, Tablet 115 → -120, cel drugiego kroku: `JTWwbRGZQ` „trigger herd move (150vh)” (absolute, top 0 w slocie). Ruch trwa, dopóki wyzwalacz wchodzi na ekran od dołu: od jego górnej do dolnej krawędzi, więc wysokość wyzwalacza = długość ruchu. Krok pośredni z celem 1 px nie działał jako start. Tempo: większa różnica y = szybciej. Wyłączenie: y = 0. W Preview po zmianie rozmiaru okna trzeba odświeżyć podgląd, inaczej zdjęcie stoi w złym miejscu.
 
 ## Nazwy warstw intro (ED Official, 2026-12-29)
 
