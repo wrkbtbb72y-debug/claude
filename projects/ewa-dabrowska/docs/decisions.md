@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - About: wysokości zdjęć w pełnych liczbach, wariant 6 na siatce `1146:1799` (Figma)
+- **Piotr:** wysokości zdjęć bez ułamków, szerokości bez zmian, zdjęcia można przycinać.
+- Ewa z dzikiem 716, pracownia 482, Herd 403, Rain Dance 428, portret 685, kadr wideo w stopce 373. Odstępy w pionie też całkowite. We Framerze nic nie zmienione.
+- Piotr sam zwiększył odstęp Rain Dance - portret do 160 px, a portret - Recognition ma teraz 172 px (reguła z siatki mówi 140). Zostawione tak, jak ustawił.
+
 ## 2026-12-29 - About: wariant 6 na siatce, kopia Piotra `1146:1799` (Figma) - 🟡 czeka na akceptację Piotra
 - **Piotr:** Materials i Biography zrównać do jednej lewej krawędzi, Recognition dopasować do górnej części strony i ustawić równo z Media, a całość oprzeć na siatce z regułami, z jak najmniejszymi zmianami układu.
 - Siatka jest ustawiona na ramce (12 kolumn, odstęp 24, boki 40). Reguły: `about-inspiracje.md` → „Siatka wariantu 6”. Stan sprzed poprawek: kopia obok.
