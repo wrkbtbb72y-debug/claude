@@ -251,6 +251,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Generator: `tools/ruch-home/generate.mjs`. Kopie na „grafiki”: `XdNpCODrt` (dzik), `kmPd3qxKY` (głowa).
 - Nieopublikowane. Do obejrzenia w podglądzie Framera i w Safari.
 
+### 2026-12-29 - Press: ikona na środku wysokości tytułu (ED Official, nieopublikowane)
+- Prośba Piotra: przy tytułach w kilku liniach strzałka ma stać na środku wysokości całego tytułu, nie przy ostatniej linii.
+- Komponent „Link z ikoną (Press)” `qlfkiMeCo`: wyrównanie stacka end → **center** (oba warianty). Wspólny dla `/work/:slug`, roboczej 4 i linku „See on map”.
+- Tytuły w jednej linii: przesunięcie najwyżej 2 px (telefon), na komputerze niewidoczne.
+- Sprawdzone w Preview na Herd: 1, 2 i 3 linie, 1200 / 810 / 390.
+
 ### 2026-12-28 - Solar Creature, Location: pinezka przesunięta w prawo (ED Official, nieopublikowane)
 - Prośba Piotra (zrzut z czerwoną kropką): czubek pinezki z 21,51 % / 44,76 % na **26,17 % / 44,43 %** ryciny. Komputer, tablet i telefon ten sam punkt mapy.
 - W komponencie „Location - miejsce i mapa” `WpO_XwqYO` są teraz dwie pinezki: `hAsfjG4Uq` (tylko Słoneczny Stwór) i `ouHDxOezx`
