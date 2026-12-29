@@ -5,7 +5,18 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2026-12-29 - About: podział makiet na sekcje + telefon Piotra (Figma) - ✅ podział przyjęty przez Piotra („TAK”), budowa we Framerze niezaczęta
+## 2026-12-29 - Nowe About zbudowane we Framerze na stronie roboczej - 🟡 nieopublikowane, Preview niesprawdzone, Piotr jeszcze nie ocenił
+- **Zgoda Piotra („ok”, 29.12):** trzy poprawki na makiecie telefonu i budowa na osobnej stronie. Strona `/about-robocza` (`udbQn9qUn`) w ED Official, kopia `/3.-about`. Obecne About `py5pHOe8e` bez zmian (porównane przed i po). Bez kodu.
+- **Poprawki makiety telefonu `1194:361`, w nawiasie poprzednie wartości:** wysokość 5393 (5497, biel pod stopką usunięta); prawa krawędź rysunków 374, czyli margines 16 px (All-Nourisher 351, Singers 358, Planetnik 345); odstęp tekst - zdjęcie w Media 32 px (29).
+- **Przeniesione z obecnego About:** intro z animacjami, tekst Artist zapalany przy scrollu (cele animacji wskazują na nowe triggery), wjazd zdjęcia, kotwice Back to Top i Contact (ustawione na nowy adres). Nowe bloki mają ten sam efekt pojawiania co dawne wiersze Media / Themes / Materials (od dołu 32 px, 1,1 s).
+- **Nie przeniesione, bo nie ma ich na makietach (Piotr decyduje):** Themes z tekstem, ikony i kreski przy wierszach Media / Themes / Materials.
+- **Struktura:** maksymalna szerokość 1600 px na wrapperach (wcześniej 1680 na sekcjach), „About” nad nagłówkiem jest teraz akapitem (było H2), jeden H1. Statement: styl Serif XL, akapit. Nagroda z 2018 to jeden wiersz z dwiema pozycjami, kreska i kropka Absolute w kolumnie roku.
+- **Różnica od ustaleń:** Singers na telefonie to osobna kopia (tak jak All-Nourisher), bo Framer nie zmienia Absolute na Relative w jednym breakpoincie.
+- **Pułapki:** SVG z Figmy (download_assets) ma w środku tło makiety, przed użyciem jako maska usunąć `<rect>`. Procentowe szerokości Framer zaokrągla do pełnych, dlatego kolumny są w fr (9:5, 23:19).
+- **Sprawdzone:** zrzuty z canvasu 1200 / 810 / 390 obok makiet. **Niesprawdzone:** Preview (przeglądarka w aplikacji Claude wylogowana z Framera), animacje, okna szersze niż 1200.
+- Do wymiany lub potwierdzenia przez Ewę: zdjęcie z pracowni (przerobione w Gemini), angielskie bio (szkic), ENTRY: nagroda czy stypendium, La Forêt Monumentale: udział w konkursie, nie nagroda.
+
+## 2026-12-29 - About: podział makiet na sekcje + telefon Piotra (Figma) - ✅ przyjęty przez Piotra („TAK”), budowa: wpis wyżej
 - **Podział (`1187:2`, `1194:2`, `1194:361`), wygląd identyczny co do piksela:** każda sekcja to teraz „X section” (pełna szerokość, bez tła) → „X wrapper” (dawna ramka Piotra 1120 / 762 / 358) → treść. Sekcje stykają się, odstęp do następnej sekcji to dolny padding. Intro i menu dalej luzem.
 - **Materials + Statement = jedna Materials section:** Materials left (zdjęcie z pracowni + zdanie Statement), Materials right (nagłówek z tekstem + Herd). Pusta ramka „Statement section” i ramka „Frame 8” na telefonie zniknęły, treść została. Na tablecie ramka Artist text skrócona z 716 do 482 px (niewidoczne).
 - **Telefon `1194:361` po zmianach Piotra (obowiązuje, nie cofać):** bez zdjęcia Herd; The All-Nourisher pod zdaniem Statement, z prawej (było pod zdjęciem w Artist); Singers z prawej pod zdjęciem Media; Planetnik z prawej obok nagłówka Recognition (był pod listą); zmienione odstępy między sekcjami.
