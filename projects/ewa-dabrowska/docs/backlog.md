@@ -8,6 +8,7 @@
 ## ⚠ NAJPIERW, PRZED PUBLIKACJĄ (2026-12-28)
 - [x] ✅ 29.12 na żywo nie zachodzi (obecne i robocze About). About na tablecie (ok. 814 px): pień drzewa po lewej zachodzi na nagłówek „A Sculptor Working…” (Preview 28.12).
 - [ ] Pasek nawigacji przy szerokości 320 px (najwęższe telefony): „Contact” wychodzi poza ekran (widać w Preview na stronie pracy, 28.12).
+- [ ] Kliknięcie logo na przewiniętej Home nie wraca na górę strony (Preview i żywa strona, 1200 px, 29.12; link `/#hero`). Czeka na zgodę Piotra na poprawkę.
 - [ ] Practice na Home: obejrzeć w Preview i w Safari ruch śpiewaczek i dzika (animacja w SVG, `decisions.md` 28.12).
 - [ ] Nowa skala Serif (M, S, L) wprowadzona na próbę: Piotr ogląda. Sprawdzić w Preview ciemniejący lead na About i start animacji nazwy pracy na tablecie.
 - [x] Dwa style miały nazwę „Serif XL”: styl hero (132 px) to od 28.12 Serif XXL.

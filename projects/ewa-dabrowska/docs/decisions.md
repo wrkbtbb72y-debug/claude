@@ -11,7 +11,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Rozmiar:** szerokość napisu identyczna jak poprzednio, wysokość niższa o ok. 1 % (nowy podpis ma minimalnie inne proporcje). Różnica w rysunku: „ą” ma wyraźny ogonek pod literą.
 - **Powrót:** poprzednia maska `EBdQgE6F20IGx6oXJRTSRTfgY.svg` (kopia `content/logo/logo-navi-poprzednie.svg`) w tych samych 4 wariantach.
 - **Pliki:** `content/logo/ewa-dabrowska-logo.svg` (samo logo, przycięte), `content/logo/logo-navi-2026-12-29.svg` (wersja do paska, viewBox 5,5 : 1).
-- **Sprawdzone na zrzutach z canvasu:** 1200 / 900 / 810 / telefon, jasne i ciemne tło. Preview i żywa strona nieoglądane.
+- **Sprawdzone na zrzutach z canvasu:** 1200 / 900 / 810 / telefon, jasne i ciemne tło. 
+- **Sprawdzone w Preview:** Home 1200 i 390 oraz Work 1200 i 390: logo białe na ciemnej górze Home, ciemne na jasnym, „ą” z ogonkiem, linki obok się mieszczą. Kliknięcie logo na Work prowadzi na Home. Menu na telefonie to te same trzy linki w pasku (osobnego ekranu menu nie ma).
+- **Starsze usterki, niezwiązane z podmianą:** kliknięcie logo na przewiniętej Home nie wraca na górę (tak samo na żywej stronie z poprzednim logo; link `/#hero`, sekcja hero jest prawdopodobnie przyklejona, więc nie ma dokąd przewinąć). Tuż po zjechaniu z ciemnej góry Home pasek jest jeszcze przez chwilę biały na białym tle.
 
 ## 2026-12-29 - Druga sekcja na Work i About: krótszy, spokojniejszy wjazd - ✅ przyjęte przez Piotra, nieopublikowane
 - **Przyjęte wartości (Piotr 29.12: „ta prędkość pojawiania się tych drugich sekcji przy zmianie strony jest ok”):** start 1,1 s, droga 30 px, czas 0,9 s, krzywa [0.33,1,0.68,1]. Nie zmieniać bez prośby.
