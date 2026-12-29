@@ -32,7 +32,7 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 - **Dodać:** 2 poziome i 1 pionowe do górnej części strony pracy.
 
 ## Leaves (Liście)
-- **Podmienić, słaba jakość:** trzy zdjęcia dodane 2026-12-29 do Project page gallery (kwadraty, strona kadruje je do 3:2):
+- **Podmienić, słaba jakość:** trzy zdjęcia dodane 2026-12-29 do Project page gallery (kwadraty, w rzędzie kadrowane do 3:2):
   1. dwa liście, obok osoba w czerwonym (768 × 768)
   2. osoba tyłem na ławce patrzy na liście (768 × 768)
   3. strzałka z gałęzi w trawie (1440 × 1440)
@@ -40,7 +40,7 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 - **Dodać:** 2 poziome do górnej części strony pracy.
 
 ## Little Flames (Płomyki)
-- **Podmienić, słaba jakość:** trzy zdjęcia dodane 2026-12-29 do Project page gallery (kwadraty 1440 × 1440, strona kadruje je do 3:2):
+- **Podmienić, słaba jakość:** trzy zdjęcia dodane 2026-12-29 do Project page gallery (kwadraty 1440 × 1440, w slajderze widać je w całości):
   1. trzy płomyki na śniegu, niebieskie niebo
   2. trzy płomyki nad zaspą, osoba z aparatem
   3. trzy płomyki z bliska, od dołu
@@ -49,12 +49,12 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 
 ## New Species (Nowy gatunek)
 - **Podmienić, słaba jakość:** sześć zdjęć dodanych 2026-12-29 do Project page gallery (oryginały to kwadraty 1416 × 1416):
-  1. obie rzeźby w całości, jasny las (w CMS kadr 1416 × 944)
-  2. głowa z grzebieniem z bliska (w CMS kadr 1416 × 944)
-  3. głowa z długim dziobem z bliska (w CMS kadr 1416 × 944)
+  1. obie rzeźby w całości, jasny las
+  2. głowa z grzebieniem z bliska
+  3. głowa z długim dziobem z bliska
   4. zbliżenie na czerwone gałęzie z niebieskimi i żółtymi plamami; slajder go nie pokazuje, ale **na próbę jest jako Photo 2**, szerokie zdjęcie
   5. mężczyzna w żółtej czapce niesie rzeźbę, z bliska; slajder go nie pokazuje
-  6. to samo z daleka, na ścieżce (w CMS kadr 1416 × 944); **ostatnie, czwarte w slajderze**
+  6. to samo z daleka, na ścieżce; **ostatnie, czwarte w slajderze**
 - **Kolejność w galerii (29.12):** 1, 2, 3, 6, 4, 5. Dawne zdjęcie główne usunięte z galerii.
 - **Okładka (kafelek Grid):** kadr 1240 × 1017 z szerokiego zdjęcia Piotra, rozmiar wystarczy.
 - Lista prac po najechaniu: kadr 1338 × 900 z tego samego szerokiego zdjęcia. Dawnej okładki 830 × 681 nie ma już na stronie.
@@ -63,8 +63,8 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 - **Dodać:** 1 pionowe.
 
 ## Częściowo uzupełnione
-- **Trace (Ślad):** dodać 1 pionowe. Podmienić główne 783 × 575 oraz oba szerokie, próbne od 29.12: „Ślad_02” (1067 × 575) i kadr ścieżki popiołu (1067 × 711). W galerii trzy zdjęcia od Piotra, **wszystkie do podmiany**: obie postaci z bliska (1080 × 1144, całe, bez białych boków), ścieżka popiołu (1067 × 1334, kadr 1067 × 711), widok pod słońce (1080 × 1080, kadr 1080 × 720).
-- **Singers from Cered (Śpiewacy z Cered):** dodać 2 poziome i 1 pionowe. Podmienić główne 857 × 566. W galerii od 29.12 trzy zdjęcia od Piotra, **wszystkie do podmiany**: maska z bliska, ciemna drewniana głowa, ciemna postać nad stawem (każde 1080 × 1080, w CMS kadr 1080 × 720). Pominięte: trzy postaci na łące, prawie to samo co główne.
+- **Trace (Ślad):** dodać 1 pionowe. Podmienić główne 783 × 575 oraz oba szerokie, próbne od 29.12: „Ślad_02” (1067 × 575) i kadr ścieżki popiołu (1067 × 711). W galerii trzy zdjęcia od Piotra, **wszystkie do podmiany**: obie postaci z bliska (1080 × 1144, całe, bez białych boków), ścieżka popiołu (1067 × 1334), widok pod słońce (1080 × 1080).
+- **Singers from Cered (Śpiewacy z Cered):** dodać 2 poziome i 1 pionowe. Podmienić główne 857 × 566. W galerii od 29.12 trzy zdjęcia od Piotra, **wszystkie do podmiany**: maska z bliska, ciemna drewniana głowa, ciemna postać nad stawem (każde 1080 × 1080). Pominięte: trzy postaci na łące, prawie to samo co główne.
 - **To Myself (Do siebie):** dodać 2 poziome (mamy jedno: profil 1920 × 1080, w polu Gallery). Podmienić małe: 593 × 1053 i 508 × 903.
 - **Mr and Mrs Sponge (Państwo Gąbczakowie):** dodać 2 poziome (są tylko pionowe). Podmienić: 666 × 801 oraz 801 × 534, które leży na boku.
 - **Owl Spirit (Duch Sowy):** dodać drugie poziome. W galerii trzy zdjęcia, **wszystkie do podmiany**: całe drzewo z rzeźbą (1080 × 720, było wcześniej; Piotr przysłał 29.12 to samo ujęcie 1080 × 1350, pominięte) oraz dwa dodane 29.12: sowa i osoba na gałęzi (1080 × 1085, w CMS kadr 1080 × 720), sowa z bliska i nieostra osoba w czapce (1080 × 1350, kadr 1080 × 720).
@@ -74,8 +74,8 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 - **Herd:** poziome 1440 × 1080 podmienić na większe. Podpis zdjęcia 1481 × 1080: A. Aubry.
 - **Small-Scale Sculptures (Rzeźby kameralne):** dużo małych: 533 × 800, 598 × 413, 425 × 638, 558 × 800, 3 × 425 × 637, 558 × 801, 432 × 647. Dla 598 × 413 (bogini od tyłu) mamy 2400 × 1600 w folderze Piotra. Bogini od strony głowy jest w galerii dwa razy.
 
-## Przycięte wcześniej, w nowym slajderze warto wgrać w całości (do decyzji Piotra)
-- Trace: ścieżka popiołu, widok pod słońce. Singers from Cered: wszystkie trzy. New Species: cztery z galerii.
+## Przycięte i całe wersje (stan po 29.12)
+- W slajderze są całe zdjęcia: Trace (ścieżka popiołu, widok pod słońce), Singers from Cered (trzy), New Species (cztery pierwsze). Przycięte wersje 3:2 leżą w plikach projektu: `ewa-dabrowska/slajder-2026-12-29/przyciete-3x2/`.
 - Kropemann i Owl Spirit mają 3 zdjęcia, czyli rząd 3:2; całe pliki pomogą dopiero od 4 zdjęć.
 - Animal ma 5 zdjęć, New Species 6; slajder pokazuje 4 pierwsze.
 
