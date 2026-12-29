@@ -251,6 +251,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Generator: `tools/ruch-home/generate.mjs`. Kopie na „grafiki”: `XdNpCODrt` (dzik), `kmPd3qxKY` (głowa).
 - Nieopublikowane. Do obejrzenia w podglądzie Framera i w Safari.
 
+### 2026-12-29 - Press: podkreślenie ze stylu tekstowego i ikona przy pierwszej linijce (ED Official, nieopublikowane)
+- **Piotr:** podkreślenie ma iść ze stylu tekstowego, pod każdą linijką i bliżej liter. Ikona ma stać na wysokości pierwszej linijki tytułu (zastępuje „na środku” z wpisu niżej).
+- Komponent „Link z ikoną (Press)” `qlfkiMeCo`, wspólny dla `/work/:slug`, roboczej 4 i „See on map”.
+- **Podkreślenie:** nowy styl **Serif S Link** `ekwNwRWgZ` (Serif S + underline 1 px, offset 4 px, kreska 80 %). Odległość od linii pisma: było ok. 7 px, jest 4 px. Stara ramka-kreska usunięta.
+- Budowa: warstwa „podkreślenie (styl Serif S Link)” `BRutVjnGo` to ten sam tytuł z tej samej zmiennej, z przezroczystymi literami, leży absolutnie na tytule i na hover ma opacity 0 → 1 (0,25 s). Powód: styl trzyma podkreślenie na sztywno, więc sama zamiana stylu pokazałaby je skokowo. Ukryta dla czytników (aria-hidden).
+- **Ikona:** stack poziomy, wyrównanie do góry, odstęp 8. Ramka ikony `puE1z948i` ma wysokość Fit: trzyma ją pusta linia tekstu w stylu Serif S `EZk93xF0a`, więc sama ma 28,8 / 26,4 / 24 px. Strzałka jest w niej wyśrodkowana; na hover przesuwa się przez transform 2 px w górę i w prawo.
+- Sprawdzone w Preview na Herd: 1, 2 i 3 linie, 1200 / 810 / 390, „See on map” na 810. Robocza 4 używa tego samego komponentu, osobno nieoglądana.
+- Inne przyciski bez zmian: Explore Works, Read more i View selected works mają rysowaną strzałkę zamiast podkreślenia.
+
 ### 2026-12-29 - Press: ikona na środku wysokości tytułu (ED Official, nieopublikowane)
 - Prośba Piotra: przy tytułach w kilku liniach strzałka ma stać na środku wysokości całego tytułu, nie przy ostatniej linii.
 - Komponent „Link z ikoną (Press)” `qlfkiMeCo`: wyrównanie stacka end → **center** (oba warianty). Wspólny dla `/work/:slug`, roboczej 4 i linku „See on map”.

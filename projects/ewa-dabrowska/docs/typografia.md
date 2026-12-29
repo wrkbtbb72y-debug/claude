@@ -69,6 +69,7 @@ Dwa kroje: Instrument Serif 400, Instrument Sans 400/500. To zostaje. Presetów:
 | Serif S | 24/24/22 | lista Practice |
 | Sans | 16/16/14 | opisy, przyciski, lokalizacja, rok, linki w stopce |
 | Sans Medium | 16/16/15 | nazwy prac, menu, aktywne Grid / List |
+| Serif S Link | 24/22/20 | podkreślenie na hover: tytuły w Press, „See on map” (od 29.12) |
 | Sans Link | 16/16/15 | linki w tekście, podkreślone |
 | Sans S | 14/14/13 | etykieta nad nagłówkiem, numery, materiał, prawa autorskie |
 
