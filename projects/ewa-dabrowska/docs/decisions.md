@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - Kropemann: 3 zdjęcia w galerii; New Species: nowe zdjęcie w widoku List - ✅ zrobione, nieopublikowane
+- **Kropemann (Piotr):** dodać trzy zdjęcia i zapamiętać, że są do podmiany. Project page gallery `LQu8DwI5z` w `PC9Kixkxd` było puste; teraz 3 zdjęcia, więc na stronie pracy jest rząd 3:2 (na telefonie jedno pod drugim), nie slajder (ten działa od 4). Kwadratowe przycięte przed wgraniem do 3:2: rzeźba cała, ucięte tylko końcówki najcieńszych gałązek na górze.
+- **New Species (Piotr):** „Cover for list hover” `owi2IsC9a` = kadr 1338 × 900 z szerokiego zdjęcia, proporcje okienka 1,486, oba ptaki w całości. Sprawdzone w Preview 1192 px; komputer ma te same proporcje okienka.
+
 ## 2026-12-29 - Praca nazywa się „Kropemann”, wszędzie tak samo (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
 - **Piotr:** „Kropemann - to jest oficjalna, poprawna nazwa tego projektu”, „upewnij się, że wszędzie na stronie”. Wcześniej było „Kroppemann” (Title) i „Kroppemaan” (Title EN, opis, alty).
 - **Zmienione w CMS Works `PC9Kixkxd`:** Title, Original title, Title (EN), Description, wszystkie alty (10), pole Key oraz slug `kroppemann` → **`kropemann`**. Zmienione też nazwy warstw `HuUzEpzlF` i `sRNpiAFws`.
