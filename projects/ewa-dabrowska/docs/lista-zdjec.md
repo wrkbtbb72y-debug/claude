@@ -31,7 +31,6 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
   4. cztery osoby przy rzeźbie (1440 × 1100), ostatnie w galerii, slajder go nie pokazuje
 - **Podmienić:** zdjęcie główne, 904 × 664 (okładka, hover i pierwsze w galerii).
 - **Dodać:** 2 poziome i 1 pionowe do górnej części strony pracy.
-- **⚠ Przed publikacją:** ustalić zgodę czterech osób ze zdjęcia nr 4 oraz autora wszystkich czterech zdjęć i podpis. Bez zgody usunąć zdjęcie nr 4 z CMS.
 
 ## Leaves (Liście)
 - **Podmienić, słaba jakość:** trzy zdjęcia dodane 2026-12-29 do Project page gallery (kwadraty, strona kadruje je do 3:2):
@@ -40,7 +39,6 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
   3. strzałka z gałęzi w trawie (1440 × 1440)
 - **Podmienić:** zdjęcie główne, pionowe, 598 × 797 (okładka, hover i pionowe).
 - **Dodać:** 2 poziome do górnej części strony pracy.
-- **⚠ Przed publikacją:** zgoda osób ze zdjęć nr 1 i 2, autor zdjęć i podpis.
 
 ## Little Flames (Płomyki)
 - **Podmienić, słaba jakość:** trzy zdjęcia dodane 2026-12-29 do Project page gallery (kwadraty 1440 × 1440, strona kadruje je do 3:2):
@@ -49,7 +47,6 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
   3. trzy płomyki z bliska, od dołu
 - **Podmienić:** zdjęcie główne, 740 × 629 (okładka, hover i pierwsze w galerii).
 - **Dodać:** 2 poziome i 1 pionowe do górnej części strony pracy.
-- **⚠ Przed publikacją:** zgoda osoby ze zdjęcia nr 2, autor zdjęć i podpis.
 
 ## New Species (Nowy gatunek)
 - **Podmienić, słaba jakość:** sześć zdjęć dodanych 2026-12-29 do Project page gallery (oryginały to kwadraty 1416 × 1416):
@@ -60,10 +57,9 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
   5. mężczyzna w żółtej czapce niesie rzeźbę, z bliska; slajder go nie pokazuje
   6. to samo z daleka, na ścieżce; slajder go nie pokazuje
 - **Podmienić:** zdjęcie główne, 830 × 681 (okładka, hover i pierwsze w galerii); ujęcie podobne do nr 1, ale ciemniejsze i z bliska.
-- **Photo 1 (pierwsze szerokie):** plik od Piotra z 2026-12-29, 2688 × 1512, rozmiar wystarczy. ⚠ Wygląda jak kwadrat nr 1 poszerzony na boki, być może przez AI: potwierdzić u Piotra. Strona lekko ucina końce nóg (są tuż przy dolnej krawędzi pliku); pomogłoby ok. 200 px trawy więcej na dole.
+- **Photo 1 (pierwsze szerokie):** plik od Piotra z 2026-12-29, 2688 × 1512, rozmiar wystarczy.
 - **Photo 2 (drugie szerokie):** próbne, 1416 px, nieostre na dużym ekranie; potrzebny plik od 2400 px.
 - **Dodać:** 1 pionowe.
-- **⚠ Przed publikacją:** zgoda mężczyzny ze zdjęć nr 5 i 6, autor zdjęć i podpis. Bez zgody usunąć nr 5 i 6 z CMS.
 
 ## Częściowo uzupełnione
 - **To Myself (Do siebie):** dodać 2 poziome (mamy jedno: profil 1920 × 1080, w polu Gallery). Podmienić małe: 593 × 1053 i 508 × 903.
@@ -71,27 +67,23 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 - **Owl Spirit (Duch sowy):** dodać drugie poziome.
 - **Kroppemaan:** dodać drugie poziome; obecne 1440 × 950 podmienić na większe.
 - **Crawlers (Pełzacze):** podmienić pionowe 767 × 1080 i poziome 1471 × 1080. Galeria na stronie pracy pusta.
-- **The All-Nourisher (Wszechkarmicielka):** pionowe to kadr 740 × 1080; mamy lepsze pionowe z całą maciorą (1080 × 1440, w polu Gallery), do decyzji Piotra. Poziome 1471 × 1080 i 1617 × 1080 podmienić na większe. ⚠ Zgoda i podpis Kai Tarłowskiej (2 zdjęcia).
-- **Herd:** poziome 1440 × 1080 podmienić na większe. ⚠ Zdjęcie A. Aubry (1481 × 1080): potwierdzić zgodę i podpis.
+- **The All-Nourisher (Wszechkarmicielka):** pionowe to kadr 740 × 1080; mamy lepsze pionowe z całą maciorą (1080 × 1440, w polu Gallery), do decyzji Piotra. Poziome 1471 × 1080 i 1617 × 1080 podmienić na większe. Podpis: Kaja Tarłowska (2 zdjęcia).
+- **Herd:** poziome 1440 × 1080 podmienić na większe. Podpis zdjęcia 1481 × 1080: A. Aubry.
 - **Small-Scale Sculptures (Rzeźby kameralne):** dużo małych: 533 × 800, 598 × 413, 425 × 638, 558 × 800, 3 × 425 × 637, 558 × 801, 432 × 647. Dla 598 × 413 (bogini od tyłu) mamy 2400 × 1600 w folderze Piotra. Bogini od strony głowy jest w galerii dwa razy.
 
 ## Zdjęcia wystarczą, drobne sprawy
 - **Solar Creature (Słoneczny Stwór):** duże pliki. Jedno zdjęcie powtarza się (Photo 2 i galeria strony), dwa inne to prawie to samo ujęcie. Do decyzji Piotra.
 - **Rain Dance (Taniec deszczu):** nic pilnego; zdjęcie w galerii strony 1526 × 987, można podmienić na większe.
 - **Ear of Grain (Kłos):** nic pilnego; jedno 1528 × 1025, można podmienić na większe.
-- **The Nursing Mother (Homo Empathicus):** duże pliki. ⚠ Zgoda i podpis Kai Tarłowskiej.
+- **The Nursing Mother (Homo Empathicus):** duże pliki. Podpis: Kaja Tarłowska.
 
 ## Prace ukryte (nie widać ich na stronie)
-- **Obsesja:** 5 pionowych 1080 × 1620; dodać 2 poziome. Autor zdjęć nieznany.
+- **Obsesja:** 5 pionowych 1080 × 1620; dodać 2 poziome.
 - **Micro voyagers:** jedyne zdjęcie, 711 × 400, do podmiany; brakuje reszty.
 - **Heads and Busts (Głowy i popiersia):** małe 558 × 801, 647 × 432, 558 × 800, do podmiany.
 - **Girl with a Bun, Relief, Olmec Head:** ukryte; uzupełniać dopiero, gdy Piotr zdecyduje je pokazać.
 
-## Zgody i podpisy do zebrania przed publikacją
-- [ ] Animal: cztery osoby na zdjęciu, autor czterech zdjęć
-- [ ] Leaves: osoby na dwóch zdjęciach, autor trzech zdjęć
-- [ ] Little Flames: osoba z aparatem na jednym zdjęciu, autor trzech zdjęć
-- [ ] New Species: mężczyzna na dwóch zdjęciach, autor sześciu zdjęć
-- [ ] The All-Nourisher i The Nursing Mother: Kaja Tarłowska
-- [ ] Herd: A. Aubry
-- [ ] Obsesja: autor zdjęć (gdy praca będzie pokazywana)
+## Podpisy zdjęć
+Piotr ma zgody na wszystkie zdjęcia (29.12). Nie pytać o zgody, autorów ani AI.
+- [ ] The All-Nourisher i The Nursing Mother: podpis Kaja Tarłowska
+- [ ] Herd: podpis A. Aubry

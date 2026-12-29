@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - New Species: pierwsze szerokie zdjęcie bez ucinania dołu, zgody na zdjęcia - ✅ zrobione, nieopublikowane
+- **Piotr:** nie ucinać tego zdjęcia od dołu; ma zgody na wszystkie zdjęcia. Dopiski o zgodach, autorach i AI usunięte z listy, nie wracać do tego.
+- Nowe pole CMS „Photo 1: show whole bottom (no parallax)” `bHN3myB4c` (domyślnie wyłączone, włączone tylko w New Species). Włączone pokazuje drugi wrapper `Nag6UegRV` ze zdjęciem `rJYAtVS1K` dosuniętym do dołu, bez paralaksy; zwykły wrapper `g4IWnZW93` jest wtedy ukryty. Inne prace bez zmian.
+- Komputer: całe zdjęcie. Tablet i telefon: ucięte tylko boki. Sprawdzone w Preview 1200 / 1000 / 390.
+
 ## 2026-12-29 - New Species: pierwsze szerokie zdjęcie od Piotra - ✅ zrobione, nieopublikowane
 - **Piotr:** wstawić załączony obrazek jako pierwszy duży. Photo 1 `zi0ZrPu1i` w `vsIgbPNUX` = `fhvUwTx1t12vWPgJdxyNbH9Zm8.jpg` (2688 × 1512, oryginalny plik bez zmniejszania); zastąpił próbne. Photo 2 i slajder bez zmian.
 - Preview 1200 / 1000 / 390: głowy i boki rzeźb w całości, końce nóg lekko ucięte przez paralaksę szablonu. Szablonu nie zmieniano (dotyczy wszystkich prac); wyjście: plik z ok. 200 px trawy więcej na dole.
