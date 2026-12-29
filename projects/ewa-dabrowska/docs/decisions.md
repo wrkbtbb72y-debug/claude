@@ -6103,3 +6103,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Brzozy w `cpFshhLvo`:** `bottom` +1 px (wysokie 0 → 1, małe 1 → 2), tak samo kopie na „grafiki” (17 / 18 → 18 / 19).
 - **Pozycja Kłosa:** ramka miała ręcznie `left: 74`, `top: -159` zamiast przypięcia do prawej (zmiana z 28.12, nie z tego wątku) - na komputerze wyglądało to tak samo, na tablecie Kłos lądował przy prawej krawędzi. Przywrócone `right: 119.5`, bez `left` / `top`. `bottom` na Desktop −17 → −19 (jak Tablet), bo przy −17 maszt kończył się 2 px nad kreską.
 - **Sprawdzone:** nową maskę i brzozy +1 px przymierzone w przeglądarce na opublikowanej stronie (tam układ z przypięciem do prawej) przy 810, 1000, 1200 i 1440 px w powiększeniu 4× - wszystko stoi na kresce; zrzuty canvasu Desktop i Tablet po zmianie. Kreska jest odręczna i jej kształt pod Kłosem zależy od szerokości okna, więc dopasowanie jest co do ok. 0,5 px. Bez Preview, nie opublikowano. Zrzut: `about-podglad/about-klos-podstawa-przed-po-2026-12-28.png`.
+
+## 2026-12-29 - ED Official, Work, Locations: gradienty przy górnej i dolnej krawędzi ekranu
+- Prośba Piotra: kafelki mają wyjeżdżać spod miękkiego paska w kolorze tła przy dole ekranu i chować się pod takim samym u góry.
+- Nowa warstwa „edge fades” `kh5kHNXRM` w sekcji `sB2PiVwIF` (absolute 0/0/0/0, z-index 3, pointer-events none, aria-hidden), w niej dwa paski: „fade top” `eLr10pzEb` (sticky, góra 0) i „fade bottom” `Kja2ZdJLe` (sticky, dół 0). Wysokość 12vh, gradient rgb(240, 240, 240) z krycia 100 % do 0. Natywnie, bez kodu. Paski nie wychodzą poza sekcję.
+- Górny pasek ma szerokość kolumny kafelków (Desktop 50 %, Tablet 66,67 %, przy prawej krawędzi), żeby na niskich ekranach nie rozjaśniał nagłówka. Tło ma ten sam kolor, więc różnicy nie widać. Dolny ma 100 %.
+- Mobile large i small: górny pasek ukryty, bo tam kafelki już znikają w gradiencie pod nagłówkiem (`Jkcy1xkZL`). Dolny działa.
+- Zmiana tła sekcji = zmiana koloru także w obu gradientach. **Cofnięcie:** usunąć `kh5kHNXRM`.
+- Sprawdzone: screenshoty 4 breakpointów z Framera oraz próba przewijania: te same paski dołożone tymczasowo do kopii żywej strony otwartej w przeglądarce (1280 × 800, 1280 × 680, 1024 × 768, 820, 600, 390). Preview we Framerze nieobejrzany. Nieopublikowane.

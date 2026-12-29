@@ -40,6 +40,7 @@ Home = `/`, Projects = `/projects#projects-intro` (Intro section `S26bLNKJM` (do
   2) **tiles** `sAbBP7wMc` (z 2, szer. 50 % / 66,67 % / 100 %, pointer events none) = tile 1-4 z kafelkami (auto), w tile 4 spacer `Z9WQGTWHJ`;
   3) **title layer (phone)** `lJJI6Vcxt` (z 3, tylko P) z h2 `MqTbS0Dhd` i gradientem. Tekst nagłówka zmieniaj w obu h2.
   **Locations na Mobile large (2026-12-28):** jak Tablet (te same warianty kafelków i mapy, wrapper padding górny 200, mapa 70vh), z wyjątkami: paddingi boczne 16; `tiles` szer. 100 %; kafelki stałe 368 px, proporcja 1,5 (na Tablecie 76 % kolumny); nagłówek z **title layer** (top 200, sticky 100vh) jak na telefonie, `tBi7njlhK` ukryty; `sticky` padding górny 178 (= 100 + nagłówek 36 + 42 odstępu), rozkład od góry.
+  **Gradienty przy krawędziach ekranu (2026-12-29):** poza wrapperem, w sekcji: „edge fades” `kh5kHNXRM` (z 3) = `eLr10pzEb` góra (tylko D/T) + `Kja2ZdJLe` dół (wszędzie), po 12vh. Szczegóły: decisions.md 2026-12-29.
   Usunięte: `aYLp96gD_`, `EmsiUsbHd`, `L8AIoLqmI`, `TaKRtC7tX`, `EiNm3UDQT`. **Klikanie:** wszystko nad mapą ma pointer events none oprócz kafelków; w map frame klikalny jest tylko dymek widocznego wariantu (nowy wariant = ustaw to samo).
   **Budowa (Piotr + Claude, stan 2026-12-13 wieczór):** Wrapper `pLJXWn4ta` (pion) → **sticky (title + image)** `xvrSBsd1Q` (pion, szer. 100 %,
   wys. 100vh, sticky top 0, z 1; od 2026-12-13 sama jest stosem pionowym wyśrodkowanym, wyrównanie do lewej, gap 40 - wewnętrzna ramka „image / title + image” `pH6v4NOXN` usunięta):

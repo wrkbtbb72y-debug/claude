@@ -173,6 +173,10 @@
   (też na nowej stronie projektu) i poprawić wg listy w `zasady-klika-struktura.md` → „Audyt ED Official”:
   tagi main/section/footer, jeden H1 na Home i Projects, kolejność nagłówków na About, max width na wrapperach, nazwy warstw.
 
+## ED Official, Work, Locations: gradienty przy krawędziach (2026-12-29)
+- [x] Paski dodane we Framerze (nieopublikowane, decisions.md 2026-12-29).
+- [ ] Piotr: obejrzeć w Preview i powiedzieć, czy wysokość pasków (12 % ekranu) pasuje.
+
 ## ED Official, Work, Locations: przegląd warstw (2026-12-27) - zrobione i opublikowane
 **Wykonane 2026-12-27 (zgoda Piotra „ok”), opis w decisions.md.** Niżej lista z przeglądu. Uwaga: zmienna Fill jednak coś zmieniała (białe tło kafelków na telefonie), przywrócone.
 
