@@ -99,5 +99,6 @@ Na prawo od wariantu 6. Wspólne: siatka 12 kolumn (odstęp 24, boki 40, zapisan
 | 6B Linia ziemi | `1154:494` | zdjęcia i rysunki stoją na wspólnej linii, słowa pod nią | 7 + 4 na zmianę | na linii zdjęcie, rysunek na własnej krótkiej linii |
 | 6C Pień | `1154:1002` | pionowa kreska w środku, rysunek otwiera rozdział | 5 + 2 + 5, 48 px nad i pod rysunkiem | rysunek na środku, pod nim zdjęcie i tekst |
 | 6D Coraz bliżej | `1154:1488` | zdjęcia rosną od stada w lesie po twarz Ewy | zdjęcie 4 / 6 / 8 / 12, tekst od lewej | pełna szerokość, rośnie wysokość |
+| 6E Linia nad zdjęciem | `1156:2` | zdjęcie wisi na linii, tekst obok; nad linią tytuł z lewej i rysunek z prawej | 7 + 4 na zmianę, 24 px nad i pod linią | tytuł i rysunek na linii, zdjęcie, tekst |
 
 Zrzuty: pliki projektu `ewa-dabrowska/about-warianty-6-2026-12-29/`.

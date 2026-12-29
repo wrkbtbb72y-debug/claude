@@ -70,7 +70,7 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 
 **3a. About**
 - [ ] **Dopracować listę podpunktów** (Piotr, 2026-12-27, rozmowa głosowa). Przyjęte: chodzi o wiersze Media / Themes / Materials. Pracuje nad tym Piotr.
-- [ ] **Wybrać wersję układu About: 6A, 6B, 6C lub 6D** (Figma `822:2`, 29.12; wcześniejsze warianty 1-6 zostają, `about-inspiracje.md`), potem tablet i telefon oraz Framer.
+- [ ] **Wybrać wersję układu About: 6A, 6B, 6C, 6D lub 6E** (Figma `822:2`, 29.12; wcześniejsze warianty 1-6 zostają, `about-inspiracje.md`), potem tablet i telefon oraz Framer.
 - [ ] About, do Ewy: akceptacja angielskiego szkicu bio (`content/bio.md`) i pytania o nazwy nagród; oryginał zdjęcia z pracowni w Orońsku (obecne jest przerobione w Gemini) i autorzy obu nowych zdjęć.
 - Oś czasu bio w Figmie - do akceptacji; przejrzeć przykłady stron About.
 - **Przed publikacją / 31.12** (Piotr, 2026-12-22; wcześniej „na później”): urozmaicić trzy wiersze z kreskami Media / Themes / Materials na `/about`. Pomysł do ustalenia, we Framerze nic nie zmieniać bez zgody.
