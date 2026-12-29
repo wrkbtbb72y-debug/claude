@@ -20,7 +20,6 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 | Reconstruction of a Tree (Rekonstrukcja drzewa) | jedyne zdjęcie, 869 × 638 | 2 poziome, 1 pionowe, galeria |
 | Whirling (Wirowanie) | jedyne zdjęcie, 769 × 800 | 2 poziome, 1 pionowe, galeria |
 | Singers from Cered | jedyne zdjęcie, 857 × 566 | 2 poziome, 1 pionowe, galeria |
-| Trace (Ślad) | jedyne zdjęcie, 783 × 575 | 2 poziome, 1 pionowe, galeria |
 | Billboard | jedyne zdjęcie, 738 × 487 | 2 poziome, 1 pionowe, galeria |
 
 ## Animal (Zwierzę)
@@ -64,6 +63,7 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 - **Dodać:** 1 pionowe.
 
 ## Częściowo uzupełnione
+- **Trace (Ślad):** dodać 2 poziome i 1 pionowe. Podmienić główne 783 × 575. W galerii od 29.12 trzy zdjęcia od Piotra, **wszystkie do podmiany**: obie postaci z bliska (1080 × 1144, w CMS całe, z białymi bokami do 3:2), ścieżka popiołu (1067 × 1334, kadr 1067 × 711), widok pod słońce (1080 × 1080, kadr 1080 × 720). Pominięte „Ślad_02” 1067 × 575: prawie to samo co główne.
 - **To Myself (Do siebie):** dodać 2 poziome (mamy jedno: profil 1920 × 1080, w polu Gallery). Podmienić małe: 593 × 1053 i 508 × 903.
 - **Mr and Mrs Sponge (Państwo Gąbczakowie):** dodać 2 poziome (są tylko pionowe). Podmienić: 666 × 801 oraz 801 × 534, które leży na boku.
 - **Owl Spirit (Duch sowy):** dodać drugie poziome.
