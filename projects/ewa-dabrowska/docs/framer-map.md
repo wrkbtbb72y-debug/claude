@@ -1156,9 +1156,9 @@ Paralaksa zdjęć (29.12): ramka z przycinaniem i elementId `photo-<nazwa>`, w �
 | Portret | `voa1lqFli` | `t8WX41IOm` | `nbnHNnpzC` | -22, -14, -14 | -21/-2/21 | -13/-3/13 | -13/-2/13 |
 | Rain Dance (wyłączona, wartości 0) | `jG6nsee3D` | `k0TAt8zc8` | `o2g2Lgpwq` | 0 | 0 | 0 | 0 |
 
-Ruch całego zdjęcia Herd (29.12, w `RrauSlQzk`): ramka `vzXZsQq96` siedzi w slocie `dRg5eP5i6` „Herd - miejsce w układzie” (trzyma szerokość i efekt pojawiania). Scroll Transform y na `vzXZsQq96`, dwa kroki: Desktop 160 → -190, Tablet 115 → -120, cel drugiego kroku: `JTWwbRGZQ` „trigger herd move (150vh)” (absolute, top 0 w slocie). Ruch trwa, dopóki wyzwalacz wchodzi na ekran od dołu: od jego górnej do dolnej krawędzi, więc wysokość wyzwalacza = długość ruchu. Krok pośredni z celem 1 px nie działał jako start. Tempo: większa różnica y = szybciej. Wyłączenie: y = 0. W Preview po zmianie rozmiaru okna trzeba odświeżyć podgląd, inaczej zdjęcie stoi w złym miejscu.
+Ruch zdjęć Herd i Rain Dance (29.12, `/about-robocza`): Scroll Speed 110 na slotach `dRg5eP5i6` „Herd - miejsce w układzie” i `jAZaYrdzh` „Rain Dance - miejsce w układzie” (Phone bez efektu). Slot trzyma miejsce w układzie (szerokość + proporcje 0,65 / 1,5), zdjęcie w środku jest absolute, 100%, z Top: Herd `vzXZsQq96` 178 Desktop / 167 Tablet, Rain Dance `jG6nsee3D` 267 / 226 / 0 Phone.
 
-Ruch całego zdjęcia Rain Dance (29.12, `/about-robocza`, wzór jak Herd): slot `jAZaYrdzh` „Rain Dance - miejsce w układzie” (trzyma szerokość 9fr / 42fr / 100% i efekt pojawiania) → zdjęcie `jG6nsee3D` (100%, Scroll Transform, 2 sekcje: Desktop y 160 → -237, Tablet 115 → -151, Phone 0 → 0) + trigger `aiB0ryz4k` „trigger rain dance move (170vh)” (absolute, 1 px × 170vh). Wysokość triggera = długość ruchu; przy zmianie wysokości trzeba przeliczyć y, inaczej zmieni się prędkość.
+Przeliczanie: Top = (prędkość - 100) / 100 × scroll strony w chwili, gdy zdjęcie ma stać na swoim miejscu. Zmiana prędkości albo wysokości sekcji powyżej wymaga przeliczenia Top. Dawne wyzwalacze `JTWwbRGZQ` i `aiB0ryz4k` usunięte. „Materials text + photo” `RrauSlQzk` musi mieć na Phone wysokość Fit (auto), przy 1fr zdjęcie zakrywa tekst Materials.
 
 ## Nazwy warstw intro (ED Official, 2026-12-29)
 
