@@ -1144,3 +1144,13 @@ Strona `udbQn9qUn`, szablon Navi-Footer `eXZyJj6ik`. Breakpointy: Desktop `LH5uL
 | Recognition | `uIxZap3sx` | `JIaeTRUsX` | lista `H3m5PKXNj`, kreska `UNtEZFZsG`, kropka `Kp2DUWdNh`, Planetnik `O6CS9WxgA` |
 
 Triggery intro `eht9duDrU` i kotwica contact `ysBip4qVg` są na końcu main.
+
+Paralaksa zdjęć (29.12): ramka z przycinaniem i elementId `photo-<nazwa>`, w środku obraz (fill i alt są na nim, nie na ramce) oraz „trigger holder” z wyzwalaczem 100vh. Efekt: Scroll Transform, viewport end, y: start / pełne wejście / wyjście. Insety to góra/dół w px.
+
+| Zdjęcie | Ramka | Obraz | Wyzwalacz końca | Insety D / T / P | y D | y T | y P |
+|---|---|---|---|---|---|---|---|
+| Artist | `sVOemVdl1` | `WAdpcFniF` | `aznXbVRpN` | 0/-22, 0/-14, 0/-14 | -21/-12/-4 | -13/-8/-3 | -13/-8/-3 |
+| Studio | `HgzxSUhIL` | `E5lbcwQlH` | `XucM1xfzo` | -22, -14, -7 | -21/-5/21 | -13/-7/13 | -6/-3/6 |
+| Herd | `vzXZsQq96` | `xeHDj9TKL` | `T5znmjpp1` | -15, -10, ukryte | -14/-5/14 | -9/-5/9 | - |
+| Portret | `voa1lqFli` | `t8WX41IOm` | `nbnHNnpzC` | -22, -14, -14 | -21/-2/21 | -13/-3/13 | -13/-2/13 |
+| Rain Dance (wyłączona, wartości 0) | `jG6nsee3D` | `k0TAt8zc8` | `o2g2Lgpwq` | 0 | 0 | 0 | 0 |
