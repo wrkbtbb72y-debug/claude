@@ -13,9 +13,9 @@
 - [x] Dwa style miały nazwę „Serif XL”: styl hero (132 px) to od 28.12 Serif XXL.
 
 ## Zdjęcia do wszystkich prac (2026-12-29)
-**Jedna lista: `lista-zdjec.md`** (podmienić, dodać, znaleźć, zgody). Nowe braki dopisywać tam. Wybór zdjęć i grafik: `content/wybor-zdjec-i-grafik.json`.
+**Jedna lista: `lista-zdjec.md`** (podmienić, dodać, znaleźć, podpisy). Nowe braki dopisywać tam. Wybór zdjęć i grafik: `content/wybor-zdjec-i-grafik.json`.
 - [ ] Poprosić Ewę o oryginały zdjęć z listy.
-- [ ] ⚠ Przed publikacją: zgody i podpisy z końca listy (Animal: cztery osoby na zdjęciu i autor; Leaves: osoby na dwóch zdjęciach i autor; Little Flames: osoba z aparatem i autor; New Species: mężczyzna na dwóch zdjęciach i autor; Kaja Tarłowska; A. Aubry).
+- [x] Zgody na zdjęcia: Piotr ma wszystkie (29.12). Zostają podpisy z końca listy: Kaja Tarłowska, A. Aubry.
 - [x] Folder wetransfer/images: dodane Kłos, Pełzacze, Herd, 2 zdjęcia Kai Tarłowskiej i ukryta Obsesja (`decisions.md` 28.12).
 - [ ] Powtórki i drobne błędy zdjęć w CMS (Rzeźby kameralne, Słoneczny Stwór, obrócone zdjęcie Państwa Gąbczaków): Piotr jeszcze nie zdecydował.
 - [ ] Obsesja (ukryta, Draft): rok 2014 czy 2015, tytuł angielski, opis, wymiary, miejsce, podpis zdjęć.
