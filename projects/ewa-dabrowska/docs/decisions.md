@@ -5,7 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2026-12-29 - About: Recognition bez zdjęć, warianty E-I (Figma) - 🟡 czeka na wybór Piotra
+## 2026-12-29 - About: Recognition w układzie Piotra + 4 poprawki (Figma) - 🟡 czeka na „tak” Piotra
+- **Piotr** sam ułożył Recognition w `1182:2`: nagłówek i lista z lewej (kolumny 1-7), Planetnik z prawej. To jest kierunek, warianty A-I odpadają.
+- **Kopia z poprawkami `1187:2`** (makieta `1182:2` bez zmian): Planetnik 308 px (było 148), od góry nagłówka do końca listy, na środku kolumny tekstu Biography, kreska 1,3 px bez zmian; lista 24 px pod nagłówkiem (było 49); rok 2018 raz; 140 px do stopki (było 575); pusta ramka pod stopką ucięta.
+- Zrzut: `about-warianty-6-2026-12-29/recognition-przed-i-po.jpg`.
+
+## 2026-12-29 - About: Recognition bez zdjęć, warianty E-I (Figma) - odrzucone, Piotr ułożył sekcję sam
 - **Piotr:** w Recognition żadnych zdjęć i bez łączenia z Biography (A i C odpadają). Do tego wariant, w którym obecna sekcja jest tylko lekko dopracowana.
 - **E `1186:2`** wiersze z rysowanymi kreskami, blok wielkości zdjęcia Rain Dance. **F `1186:43`** nazwy 28 px na całą szerokość. **G `1186:61`** brzozy na linii ziemi, im starsza pozycja, tym wyższe drzewo. **H `1186:178`** schodki co dwie kolumny + Herd. **I `1186:210` (polecany)** obecny układ: nazwy w kolumnie 8, równo z tekstem Biography, lata w 7, rok 2018 raz, rysunek 200 px równo z dołem listy.
 - Stoją pod wariantami A-D; makieta `1182:2` bez zmian. Zrzut: `about-warianty-6-2026-12-29/recognition-warianty-E-I.jpg`.
