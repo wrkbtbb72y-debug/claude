@@ -5,6 +5,123 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - About: wariant 6 na siatce, kopia Piotra `1146:1799` (Figma) - 🟡 czeka na akceptację Piotra
+- **Piotr:** Materials i Biography zrównać do jednej lewej krawędzi, Recognition dopasować do górnej części strony i ustawić równo z Media, a całość oprzeć na siatce z regułami, z jak najmniejszymi zmianami układu.
+- Siatka jest ustawiona na ramce (12 kolumn, odstęp 24, boki 40). Reguły: `about-inspiracje.md` → „Siatka wariantu 6”. Stan sprzed poprawek: kopia obok.
+- Materials x 803 (było 803), Biography 803 (było 773), Recognition 40, tak samo jak Media (oba były na 40). Nazwy nagród zaczynają się na 803, pod Biography; lista 22 px zamiast 24; dodany rysunek Planetnika pod nagłówkiem, jak śpiewacy w Media.
+- Rain Dance wsunięty w margines (do 1160 zamiast 1200), pracownia 643 zamiast 696 px. We Framerze nic nie zmienione.
+
+## 2026-12-29 - About: nowy wariant 6F „Spacer z marginesami” (Figma) - 🟡 czeka na wybór Piotra
+- **Piotr:** w wariancie 6 podobają mu się bardzo różne rozmiary i wymiary zdjęć. Chce to zachować, ale z paddingami bocznymi, dopracowanymi odstępami i tekstami po lewej i prawej; Materials, Media, Biography i Recognition razem z tekstem zawsze po lewej.
+- **Poprawka Piotra (ten sam dzień):** rozkład zdjęć ma być podobny jak w wariancie 6, bo ten mu się podobał.
+- **6F `1164:2`** (osobna ramka; 6, 6E, 6C2 bez zmian): te same 5 zdjęć co w 6, w tej samej kolejności i prawie tych samych rozmiarach. Pracownia i Rain Dance wsunięte w marginesy 40 px, zdjęcie w The Artist wisi na linii intro (548 × 660). Materials i Biography stoją z lewej nad zdjęciem, Media obok.
+- Po prawej teksty bez nagłówka: „Art that asks…” (36 px zamiast 48, nad Herd) i zdanie o muzyce i rzeźbie. Doszły podpisy Herd i Rain Dance. We Framerze nic nie zmienione.
+
+## 2026-12-29 - About: sekcja „The Artist” dopasowana do reszty w 6E i 6C2 (Figma) - 🟡 czeka na wybór Piotra
+- **Piotr:** druga sekcja nie pasuje do reszty strony pod nią, można ją zmienić.
+- **6E `1156:2`:** zdjęcie wisi na linii ziemi z intro (osobnej kreski nie ma), po lewej tytuł „The Artist” i lead. Kadr 643 × 643 bez butów. **6C2 `1160:2`:** od tej samej linii zaczyna się pień; tytuł i lead z lewej, zdjęcie 453 × 566 z prawej.
+- Intro skończone na linii ziemi: 704 → 663 px (znika 41 px pustego miejsca pod linią). Lead 28 px bez zmian treści, słowa ciemniejące przy scrollu da się zostawić. Dochodzi tytuł H2 „The Artist”.
+- Podgląd ruchu 6C2 zaktualizowany (ten sam link). We Framerze nic nie zmienione.
+
+## 2026-12-29 - About: więcej oddechu w 6E, dopracowana 6C2 i podgląd ruchu (Figma) - 🟡 czeka na wybór Piotra
+- **Piotr o 6E:** rysunki liniowe za blisko linii, sekcje potrzebują oddechu i świadomej pustej przestrzeni (napisał „6N”, odczytane jako 6E). Zmienione w samej 6E `1156:2`: rysunek - linia 0 → 24 px, między sekcjami 140 → 200 px. Pod linią i pod tytułem 24 px bez zmian.
+- **Piotr o 6C:** poprosił o dopracowany wariant; Recognition nie pasowało do reszty. Nowa ramka 6C2 `1160:2`, stara 6C bez zmian. Te same odstępy 24 / 200.
+- **Animacje 6C2:** pomysły i lekcje kursu w `about-inspiracje.md`; podgląd: https://claude.ai/artifact/WgHyQUwGuhwX24qbjMMtp8. We Framerze nic nie zmienione.
+
+## 2026-12-29 - About: wersja 6E, linia nad zdjęciem (prośba Piotra, Figma) - 🟡 czeka na wybór Piotra
+- **Piotr:** na bazie 6B: kreska równo z górną krawędzią zdjęcia, tekst obok zdjęcia pod kreską (z prawej lub z lewej), tytuły do uznania Claude.
+- **Zrobione:** `1156:2`, obok kopii 6B Piotra (`1146:900`, bez zmian). Jedna zasada: tytuł, tekst i rysunek trzymają się razem w kolumnie obok zdjęcia, na zmianę z prawej i z lewej; rysunek stoi na linii, tytuł i tekst są pod nią.
+- **Piotr o 6B:** „super”, ale nagłówki pod obrazkami są kontrintuicyjne, bo nie wiadomo, do której części należą; wszystkie nad obrazkami i z lewej strony byłyby ciężkie.
+- We Framerze nic nie zmienione.
+
+## 2026-12-29 - About: Piotr poszedł w wariant 6, 4 jego wersje 6A-6D (Figma) - 🟡 czeka na wybór Piotra
+- **Piotr:** elementy muszą trzymać boczne paddingi strony, sensowne odległości między sekcjami i wokół grafik liniowych, a rozmieszczenie ma organizować motyw layoutu. Druga sekcja nie musi być identyczna jak obecna, ale może.
+- Opis, siatka i ID: `about-inspiracje.md` → „Wariant 6: wersje 6A-6D”. Druga sekcja została bez zmian. We Framerze nic nie zmienione.
+- **Rekomendacja Claude:** 6B „Linia ziemi” (powtarza zasadę z intro).
+
+## 2026-12-29 - About: 6 wariantów układu pod dwiema pierwszymi sekcjami (Figma) - 🟡 czeka na wybór Piotra
+- **Prośba Piotra:** intro i sekcja z tekstem i zdjęciem bez zmian, pod spodem coś nowego w charakterze strony wybranego projektu; treść z Media / Themes / Materials, nowe zdjęcia i nowy tekst.
+- Figma, strona About `822:2`, Desktop 1200. Opis, ID i zalety / wady: `about-inspiracje.md` → „6 wariantów 2026-12-29”. We Framerze nic nie zmienione.
+- **Rekomendacja Claude:** wariant 1 (te same klocki co strona projektu, najmniej pracy przed 31.12). Ewentualnie z rzędem rysunków z wariantu 2.
+
+## 2026-12-28 - Wystawa „Żywiciało” po angielsku nazywa się „Nourbody” (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- **Piotr:** „Nazwa żywiciało po angielsku zamień wszędzie na Nourbody”.
+- **Zmienione w CMS Works, The All-Nourisher `HyQHTegat`:** opis (The exhibition “Nourbody” speaks about us…) i tytuł pierwszej pozycji Press `IdmqaTfjH`. Przeszukany cały ED Official (strony, komponenty, CMS, alty): więcej wystąpień nie ma.
+- **Bez zmian:** link `rzezba-oronsko.pl/wystawy/zywicialo/`, tytuł artykułu Radia UWM FM i polska nazwa „Żywiciało” w polskich notatkach oraz w portfolio.
+- **Cofnięcie:** w obu miejscach wpisać „Żywiciało”.
+
+## 2026-12-28 - Dodane zdjęcia wybrane przez Piotra i ukryta praca Obsesja w CMS (Piotr) - NIEOPUBLIKOWANE
+- **Piotr:** „c - dodaj, kłos - dodaj, pełzacze - dodaj, herd - dodaj, obsesja - dodaj ale nie robimy na razie tego na widocznej stronie”.
+- **Na koniec Gallery `FWmJ_rvoi`:** Kłos DSC03288, Pełzacze 6, Herd fot. A. Aubry, Wszechkarmicielka fot. Kaja Tarłowska 2 i 6. Alty po angielsku, stare wpisy i kolejność bez zmian.
+- **⚠ Przed publikacją / pokazaniem na stronie:** zgoda i podpis Kai Tarłowskiej do potwierdzenia u Ewy. Podpis A. Aubry przy Herd też (backlog, podpisy zdjęć).
+- **Obsesja** `yaPJS5Fct` (slug `obsesja`, Order 27): **Draft** + Show on Works = Off, bez poprzedniej / następnej pracy; żadna inna praca do niej nie prowadzi. Okładka + 4 zdjęcia w Gallery (wybór okładki: Claude). Kategoria Sculpture, materiał „paper, yarn”, link do Dysku.
+  Brakuje: rok (portfolio 2014, nazwy plików 2015), tytuł angielski, opis, wymiary, miejsce, podpis zdjęć, zdjęcia poziome i grafika. Żeby ją pokazać: uzupełnić, wyłączyć Draft, włączyć Show on Works, ustawić kolumny, Works no. oraz Previous / Next.
+- **Sprawdzone w Preview (1200 px):** nie ma jej w Grid, List ani w Previous / Next przy Billboard; Locations i Home nie korzystają z listy prac CMS. Adresu `/2.-work/obsesja` nie sprawdzono, bo to wymaga publikacji (pozycje Draft nie wchodzą do publikacji).
+- **Sprostowanie:** stare miniatury z Gallery na liście Work są ukryte na wszystkich breakpointach, więc obecnie Gallery nie widać nigdzie na stronie.
+- **Niedodane:** dłoń „Do siebie” i „stwór 1” (grupa A), 2 podobne „Do siebie” (grupa B). Piotr o nich nie napisał.
+
+## 2026-12-28 - Work (Grid): Herd, próba z początkiem `dziki1.MP4` zamiast dziki3 (Piotr) - 🟡 we Framerze, czeka na wybór Piotra, NIEOPUBLIKOWANE
+- Teraz w kafelku: sekundy 0-10 z `dziki1.MP4`, kadr pionowy 720 × 968, bez dźwięku, 0,76 MB. Dzik z boku; koniec tułowia i mały dzik poza kadrem. Mechanizm i strona pracy Herd bez zmian.
+- **Powrót do dziki3** (wpis niżej): w CMS Herd wpisać z powrotem film `https://framerusercontent.com/assets/ZirpJXj9CC5vgEK57EP7YzcSMgs.mp4` (`i9vBMSApT`) i pierwszy kadr `https://framerusercontent.com/images/2PhRzGb20leRDuElKBoE2ZL7hk.jpg` (`OTMlk9dK7`, alt „Herd, close-up of the eye of a boar made of branches”).
+- Zdanie Claude: dziki1 lepszy (dzik czytelny od pierwszej klatki, patrzy w tę samą stronę i ma podobne kolory co zdjęcie po filmie); dziki3 ma więcej ruchu, ale zaczyna się nieczytelnym zbliżeniem.
+- Sprawdzone w Preview (Chrome) na 1200, 810, 600 i 390. Safari i prawdziwy telefon nie.
+
+## 2026-12-28 - Work (Grid): Herd najpierw gra film, potem zostaje zdjęcie (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- Ten sam mechanizm co The All-Nourisher (wpis niżej); wypełnione tylko pola CMS `i9vBMSApT` i `OTMlk9dK7` w Herd. Komponent bez zmian.
+- Plik Piotra `dziki3 zbliżenie.MP4` (27,8 s, 269 MB) → fragment 6-17 s (**11 s**, od zbliżenia na oko do całej głowy dzika), pionowy kadr 720 × 968 jak zdjęcie okładki, 25 kl./s, bez dźwięku, **0,85 MB**. Kadr przesuwa się lekko za dzikiem. Wybór fragmentu przez Claude, do oceny Piotra.
+- Zmiana okładki Herd na inne proporcje = film będzie przycięty, wtedy przygotować nowy kadr.
+- Jasne niebo filmu zlewa się z białym tłem strony; na brzegu kafelka widać wtedy cienką, jasnoszarą linię.
+- Sprawdzone w Preview (Chrome) na 1200, 810, 600 i 390: film, potem zdjęcie. All-Nourisher dalej działa. Safari i prawdziwy telefon nie.
+
+## 2026-12-28 - Zdjęcia z folderu wetransfer/images porównane z CMS, 12 dopisanych do starego pola Gallery (Piotr) - NIEOPUBLIKOWANE
+- **Prośba:** sprawdzić, czy wszystkie zdjęcia z folderu na komputerze Piotra (78) są w CMS Works przy swoich pracach, bez duplikatów pod inną nazwą lub w innym kadrze.
+- **Wynik:** 52 już są (także inny kadr, rozmiar lub kolor), 12 dodanych, 9 czeka na decyzję Piotra, 5 z pracy Obsesja, której w CMS nie ma.
+- **Dodane na koniec Gallery `FWmJ_rvoi`:** Do siebie 9 (warstwy 1, 2, 3 i profil twarzy), Państwo Gąbczakowie 1 (dłoń), Wszechkarmicielka 1 (cała maciora, pion), Rzeźby kameralne 1 (płaskorzeźba z przodu). Alty po angielsku. Okładki, kolejność i pozostałe pola bez zmian.
+- **Nie widać ich na stronie:** Gallery nie jest dziś nigdzie wyświetlana (miniatury na liście Work są ukryte, patrz wpis wyżej). Strona pracy bierze zdjęcia z Photo 1, Photo 2 i Project page gallery `LQu8DwI5z` (przy 4+ slajder pokazuje tylko 4 pierwsze, kadr 3:2).
+- **Niedodane, zdjęte 09.12 na prośbę Piotra:** Do siebie dłoń, Pełzacze 6, Herd fot. A. Aubry, Kłos DSC03288, Słoneczny Stwór „stwór 1”. Pliki są w zasobach Framera (nazwy: wpis z 09.12).
+- **Niedodane, bardzo podobne do dodanych:** Do siebie „2warstwa…rzeźba” i „3warstwa…całość” (to osobne ujęcia, nie kadry tego samego zdjęcia).
+- **Niedodane, zgoda:** Wszechkarmicielka, fot. Kaja Tarłowska 2 i 6.
+- **Powtórki, które już były w CMS (nieusuwane):** Rzeźby kameralne, bogini od strony głowy dwa razy (`kO6QeKt4`, `UaR431MJ`); Słoneczny Stwór, to samo ujęcie w dwóch kadrach (`32Ajszwd` w Gallery, `phAlVVob` w Photo 1) oraz `upB90nOT` jako Photo 2 i w galerii strony pracy. Państwo Gąbczakowie: `I85fr5xi` w Gallery leży na boku. Bogini od tyłu jest tylko jako mały plik 598 × 413 (w folderze jest 2400 × 1600).
+- **Sprawdzone:** porównanie punktów obrazu (SIFT, też odbicia) i obejrzenie wszystkich zdjęć; po zapisie liczby zdjęć, brak powtórzeń, stare wpisy bez zmian. Podgląd: pliki projektu, `ewa-dabrowska/zdjecia-cms/zdjecia-do-decyzji.jpg`.
+
+## 2026-12-28 - Strona pracy Herd: wideo zamiast drugiego szerokiego zdjęcia (Piotr) - we Framerze, NIEOPUBLIKOWANE
+- Plik Piotra `dziki1.MP4` (1920 × 1080, 50 kl./s, 30 s, 269 MB) zmniejszony do 1600 × 900, 25 kl./s, bez dźwięku, **5,0 MB** (limit transferu). Oryginał na komputerze Piotra nieruszony.
+- **Natywnie, z CMS:** nowe pola Works „Photo 2 video”, „Photo 2 video first frame”, „Photo 2 video description”. Pole wideo wypełnione = wideo zamiast zdjęcia 2; puste = zdjęcie jak dotąd. Wypełnione tylko w Herd. Powrót do zdjęcia: wyczyścić pole wideo (Photo 2 w Herd zostało w CMS).
+- **Przyjęte przez Claude, do oceny Piotra:** gra samo, w pętli, bez dźwięku i przycisków; bez paralaksy (obcinałaby pysk dzika); tablet 16:9 zamiast 3:2, żeby było widać oba dziki. Telefon 5:4 jak zdjęcia, kadr przesunięty w lewo na dużego dzika, mały wychodzi poza kadr.
+- Pętla ma widoczny przeskok (kamera na końcu stoi inaczej niż na początku).
+- Obejrzane w Preview: gra na 1200, 810 (tylko górny pas wideo) i 390 px. Inna praca (zdjęcie 2) na canvasie w 3 szerokościach bez zmian. Prawdziwy telefon i Safari nie.
+
+## 2026-12-28 - Work (Grid): The All-Nourisher najpierw gra film poklatkowy, potem zostaje zdjęcie (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- Film ze stopki (ten sam plik, 13 s, 1,26 MB) gra raz, bez dźwięku, gdy połowa kafelka jest na ekranie. Po prawdziwym końcu filmu (zdarzenie onEnd komponentu Video, nie ustawiony czas) zdjęcie wyłania się w 0,6 s. Powtórka dopiero po ponownym wejściu na stronę. Bez kodu.
+- **Komponent work-image-reveal `mgqTauKA6`:** warstwa `FXeLch8X3` (film `U4Fd5Xrt6`, Fit cover, pointer events none) w `zI81K29yG`; warianty Static `lGKF24aRz` → „Video 1: start” `KJi40TZx_` → „Video 2: gra” `zAEnZBKqX` (onPlay) → „Video 3: koniec, zdjęcie” `IVWTj1MoR` (onEnd). Zmienne Video `XlqdPVmz4` i pierwszy kadr `GIQ5HdH0L`.
+- **Zabezpieczenie:** jeśli film nie ruszy w 4 s (np. iPhone w trybie oszczędzania energii), kafelek sam przechodzi na zdjęcie.
+- **CMS Works:** pola „Grid video (plays once, then cover)” `i9vBMSApT` i „Grid video first frame” `OTMlk9dK7`. Inna praca z filmem = wypełnić oba pola; puste = zwykłe zdjęcie. Zmiana filmu = zmień też pierwszy kadr.
+- 4 instancje w kolumnach Work: Scroll Variant onInView (próg 0,5, bez powtórki) Static → Video 1. Nie usuwać, uruchamia film.
+- Film ma proporcje 3:2, więc boki są lekko przycięte do kadru zdjęcia. Widok List i stopka bez zmian.
+- Sprawdzone w Preview (Chrome) na 1200, 810, 600 i 390. Zabezpieczenia i Safari / iPhone nie sprawdzono.
+- **Transfer:** w grudniu ten plik zużył 1,88 GB z 5 GB. Stopka używa tego samego pliku, więc przeglądarka zwykle nie pobiera go drugi raz.
+
+## 2026-12-28 - Home, Practice: świnka po obrocie głowy macha ogonkiem (Piotr)
+- Trzy machnięcia (2,1-3,7 s cyklu 6 s), gdy świnka patrzy na widza; potem głowa wraca do profilu. Do 38 stopni na zewnątrz i tylko 8 w stronę tułowia, żeby ogonek nie wchodził w kontur. Reszta ruchu bez zmian.
+- Ogonek jest osobną ścieżką w SVG (`TAIL`, `WAG` w `tools/ruch-home/generate.mjs`). Wgrane w `ylZjdNRp7` na 3 szerokościach i w kopii `GpyEXcoqz` na „grafiki”. Nieopublikowane.
+
+## 2026-12-28 - Home, Practice: ślimak rysuje się raz przy scrollu i potem się kołysze, uszy głowy olmeckiej się obracają (Piotr)
+- **Ślimak:** nowy komponent „Practice Snail” `gssVUZztv` zamiast warstwy `mARQUQmlg` (usunięta). Warianty: Drawn `xAavMoiL7`, Hidden `a9ZFnsKG6`, Drawn phone `vm3wMcqqA` (grubsza kreska).
+  Na Home instancja `CQOr8PBBg` w `qFg0hhhyh`, Scroll Variant onInView (próg 0, bez powtórki) Hidden -> Drawn; telefon: Hidden -> Drawn phone. Bez kodu.
+  W wariancie Hidden rysunku nie ma, więc zegar animacji w SVG rusza dopiero przy wjeździe na ekran. Sprawdzone w kodzie Framera na opublikowanej stronie i na próbie w Chromium, nie w Preview.
+- Rysowanie raz: 0,4-4,2 s. Potem bez końca kołyszą się różki i ogon (6-8 stopni, cykl 5 s z krótką pauzą), muszla stoi. Ruch wybrał Claude. Wartości: `SNAIL`, `sway` w `tools/ruch-home/generate.mjs`.
+- **Uwaga:** zrzut z Framera łapie początek rysowania, więc ślimaka na nim nie widać. To nie błąd. Kopia na „grafiki”: `aBBoMrC_H`.
+- **Głowa olmecka:** przy obrocie lewe ucho zwęża się o połowę, prawe poszerza o ok. 1/3 (`earL`, `earR`). Czasy bez zmian. Zmieniać osobno na Desktop, Tablet, Phone i w kopii `SdPq97hFE`.
+- Nieopublikowane.
+
+## 2026-12-28 - Home, Practice: ślimak rysuje się kreska po kresce, głowa olmecka lekko się obraca (Piotr)
+- **Ślimak** (`mARQUQmlg`, Drawing & Stop-Motion) nie miał wcześniej animacji. Piotr poprosił o ruch; Claude wybrał rysowanie, bo Piotr mówił wcześniej, że ślimak ma być czytelny jako coś rysowanego (wariant H).
+  Cykl 8 s: cały rysunek, 0,5 s znika, 3,8 s rysuje się od nowa (muszla, łuki w środku, kolce, ogon), potem 3,6 s stoi cały. Kształt i grubość linii bez zmian.
+  Nowa kopia na „grafiki”: `aBBoMrC_H` (svg `eBxG6ZoiF`). Generator: `snail`, czasy w tablicy `SNAIL`.
+- **Głowa olmecka** (`nqnrtfiS9`, kopia `SdPq97hFE`): za spojrzeniem w lewo głowa lekko obraca się w lewo (ok. 8 stopni, 0,6 s), zostaje tak ok. 1,1 s i wraca. Podstawa stoi.
+  Cykl 6,5 s (było 6), oczy zamknięte 2,3 s. Wartości: `ANGLE`, `frames3`, `BLINK`. Zastępuje „Głowa się nie rusza” z wpisu niżej.
+- Wgrane osobno na Desktop, Tablet i Phone. Sprawdzone w Chromium w czasie rzeczywistym, nie w Preview. Nieopublikowane.
+
 ## 2026-12-28 - Stopka na telefonie: nowa ikona Facebooka (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
 - Ikona z obrazka Piotra przerysowana do SVG (`content/ikony/facebook-stopka.svg`, siatka 24): kwadrat z obrysem, pełne „f” z prawej, sięga dolnej krawędzi.
 - Podmieniona tylko maska w `vLnP2vZwM` (szablon Navi-Footer, widoczne na telefonie, ≤ 809 px). Ramka 20 × 20 px, zewnętrzny wymiar kwadratu (20,6 / 24), kolor (Text Black) i aria-label bez zmian. Linku i hovera nie miała i nie ma.
@@ -5666,6 +5783,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 ## 2026-12-28 - Locations: odstęp pinezka - dymek 12 px
 - Prośba Piotra: odstęp między pinezką a dymkiem 8 → **12 px** na wszystkich mapach i rozmiarach. Desktop/Tablet: dymek left 33 → **37 px** (pinezka 25 + 12). Phone (dymek nad pinezką): bottom 38 → **42 px** (pinezka 30 + 12). Wszystkie warianty map frame `R9mXNEqJ8`, też „koniec (bez pinezki)”. Odstęp tekst - ikona w dymku bez zmian (8 px). Bez publikacji (publikowanie zablokowane limitem transferu, Piotr nie chce teraz publikować).
 
+## 2026-12-29 - Locations: „Solar Creature” w jednej linii na kafelku
+- Piotr: nazwa łamała się na dwie linie (na komputerze i tablecie, mimo wolnego miejsca). Przyczyna: tytuł i ramka „heading” miały szerokość auto w komponencie Locations tile `U5tFslXt5`, a Framer liczył ją za wąsko. Zmiana: „heading” `HRl59oURh` i „title” `Y27yp0ON4` szerokość **100%** (warianty Desktop/Tablet/Phone). Najwęższy kafelek (Mobile small) ma ok. 250 px treści, nazwa przy 22 px ok. 110 px, więc mieści się wszędzie. Bez publikacji.
+
 ## 2026-12-28 - Locations: mniejszy odstęp nazwa pracy - lokalizacja na kafelkach
 - Piotr: zmniejszyć odstęp między nazwą pracy a lokalizacją (wartość dobrana przez Claude). Komponent Locations tile `U5tFslXt5`, ramka „heading” `HRl59oURh`: Desktop przez zmienną „Gap title-subtitle” `cklIUYLoy` 12 → **6 px** (ustawione na 16 instancjach kafelków, wszystkie breakpointy); Tablet i Phone (stała wartość w wariancie) 8 → **4 px**. Bez publikacji.
 
@@ -5764,12 +5884,44 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Nowy komponent „Strzałka rysowana (kreska)” `E6xhKWwGt`: Spoczynek `fgMfWanRJ`, Hover `Vc3ybBiw8` (kształt, ruch po łuku i 0,35 s przeniesione bez zmian z `wci2F3QUS`; grot `FyrWjt0pO`, maska `ERrvU2Yaa`, linia `oRCqCBRLi`). ID `lcxjbJWuf`, `h0nT_Il5Z`, `LORRsEgmV`, `G2iXyB9XD` z wcześniejszych wpisów już nie istnieją.
 - **Odległość:** right −19, bottom −4 od napisu we wszystkich trzech i na każdej szerokości. Wcześniej pozycja była liczona od góry napisu, a w Read more od lewej, więc na mniejszych szerokościach odległości się różniły. Desktop: ok. 0,4 px niżej niż było, telefon: ok. 2 px bliżej napisu.
 - **Explore Works** `Fbcd_RtFK`: strzałka `aQYxlQUAo` w komponencie `wci2F3QUS`, nowe zmienne Kolor napisu `OjxjzvJUw` i Krycie strzałki `T3BdNdeFr`. Wygląd i jaśnienie bez zmian.
-- **Read more:** instancja `wci2F3QUS` = `GBFmPrYAV` w `rjtIbkVxZ` (biała także w spoczynku). Stare `dFlKp6nsT` i `zVbjLx00C` ukryte, nie usunięte.
+- **Read more:** instancja `wci2F3QUS` = `GBFmPrYAV` w `rjtIbkVxZ` (początkowo biała także w spoczynku, tego samego dnia zmienione, patrz wpis „Read more: krycie jak Explore Works”). Stare `dFlKp6nsT` i `zVbjLx00C` ukryte, nie usunięte.
 - **View selected works:** strzałka `ZVB3xz_sG` w Intro Subtext, nowy stan hover `uT3QZEeIO` dla wariantu 2, pole najechania `Z4uU6ZXyj` obejmuje strzałkę.
-- Sprawdzone w Preview: 1200 px hover i powrót we wszystkich trzech; 390 px tylko wygląd Read more. Tablet tylko na canvasie (Read more).
-- ⚠ Read more i View selected works nie mają podpiętego linku.
+- Sprawdzone w Preview: 1200 px hover we wszystkich trzech, powrót w View selected works i Read more (w Explore Works nie uchwycony); 390 px tylko wygląd Read more. Tablet tylko na canvasie (Read more).
+- Linki Read more i View selected works: patrz wpis „Linki Read more i View selected works”.
 
 ## 2026-12-28 - About: lead w „The Artist” wyżej na Desktop i Tablet (nieopublikowane)
 - **Piotr:** „desktop i tablet, ten tekst trochę wyżej” (zrzut leadu „Sculptor and land artist…”).
 - **Wykonanie:** „Tekst (sticky)” `ORiib6YUZ`: górny padding Desktop 40 → 16 px, Tablet 32 → 12 px (tekst 24 / 20 px wyżej względem góry zdjęcia). Żeby tekst po przyklejeniu stał w tym samym miejscu ekranu co dotąd (84 px od góry, pod nawigacją), sticky top podniesiony o tyle samo: 44 → 68 i 52 → 72 px. Phone bez zmian. Zdjęcie, odstęp od kreski (40 px) i znaczniki słów nietknięte.
 - Nie sprawdzano w Preview, nie opublikowano.
+
+## 2026-12-28 - Read more: krycie jak Explore Works (NIEOPUBLIKOWANE)
+- **Prośba Piotra:** Read more na Home ma mieć to samo opacity w spoczynku i na hover co Explore Works w hero oraz ten sam styl tekstu.
+- **Zmiana:** `GBFmPrYAV`: Kolor napisu Paper → **Line** `rgb(196,196,196)`, Krycie strzałki 1 → **0,74**. Na hover: napis biały, strzałka 1, 0,35 s. Dotyczy wszystkich szerokości. Explore Works bez zmian.
+- Szarość napisu to kolor, a nie krycie warstwy (krycie warstw w obu = 1).
+- **Styl tekstu** był już wspólny: „Sans Buttons” `hlV5_YYPM` (16 / 15 / 14 px).
+- **View selected works** (bez zmian): ten sam styl, ale pełny kolor i strzałka 1 także w spoczynku, więc na hover rusza się tylko strzałka.
+- Sprawdzone: wartości na Desktop / Tablet / Phone; Preview 1200 px spoczynek, hover i powrót. Tablet i telefon tylko na canvasie.
+
+## 2026-12-28 - Linki Read more i View selected works na Home (NIEOPUBLIKOWANE)
+- **Piotr:** „tak” na pytanie, czy podpiąć Read more do About, a View selected works do Work.
+- Read more `GBFmPrYAV` → `/3.-about`, View selected works `FmsctfxQ7` → `/2.-work` (ten sam adres co Explore Works). Tablet i Phone dziedziczą linki. Otwierają się w tej samej karcie.
+- Sprawdzone kliknięciem w Preview na 1200 px; Tablet i Phone tylko wartości linków.
+
+## 2026-12-28 - About: zdjęcie Ewy na Phone na całą szerokość kolumny (nieopublikowane)
+- **Piotr:** „Na mobile to zdjęcie na całą szerokość kolumny”.
+- **Wykonanie:** ramka zdjęcia `pFjenpbkA` na Phone: szerokość 280 px → Fill (1fr), wysokość 358 px → Auto, bez sztywnej proporcji (jak na Desktop i Tablet; zdjęcie w środku ma wysokość z proporcji pliku). Przy 390 px: 358 × ok. 467 px (było 280 × 358). Desktop i Tablet bez zmian.
+- Uwaga: breakpoint Phone na About sięga do 809 px, więc na szerokich telefonach / małych tabletach zdjęcie rośnie razem z kolumną (do ok. 777 px szerokości).
+- Sprawdzone na zrzucie z canvasu (390 px): wiersze kategorii pod zdjęciem na miejscu. Bez Preview, nie opublikowano.
+
+## 2026-12-28 - Home, Tablet: „Explore Works” równo z „& Sculpture” (NIEOPUBLIKOWANE)
+- **Prośba Piotra:** lewa krawędź „Explore Works” na tablecie ma się zgadzać z „& Sculpture”, jak na desktopie. Było ok. 5,5 px za bardzo w lewo, bo nagłówek ma na Tablecie skalę 0,92, a przycisk nie.
+- **Zmiana:** `subtext` `WBZmTzWqw`, tylko Tablet: lewy padding 239,04 → **250 px** (treść jest wyśrodkowana, więc przesunięcie to połowa różnicy). Zastępuje wartość dla Tabletu z wpisu 2026-12-12. Przesunięcie nagłówka nie zależy od szerokości okna, więc krawędzie zgadzają się na całym zakresie Tabletu.
+- Zmieniając skalę lub tekst heading-02, przelicz ten padding. Desktop i Phone bez zmian.
+- Sprawdzone: Preview 810 × 779. Na wysokim ekranie (canvas 810 × 1080) rzeźba nadal zasłania „&” i słowo „Explore” (znane od 2026-12-12, nieruszane).
+
+## 2026-12-28 - About intro: trawa, odciągi i brzozy przy Kłosie zaczynają się na kresce ziemi (nieopublikowane)
+- **Piotr:** trawa i dwa odciągi Kłosa mają zaczynać się od poziomu kreski ziemi; brzozy wokół Kłosa delikatnie w górę, też od linii ziemi; „Kłos na tablecie źle się spozycjonował”.
+- **Maska Kłosa:** nowy plik `klos-about-na-kresce.svg` (asset `K95NfP1X4PNFXiV1YZsnPzf31L0.svg`) na `Z1Z0SGa7U` (Desktop i Tablet) i na oryginale `gnQDWFOka` na stronie „grafiki”. Źdźbła przesunięte w górę o ok. 4 px (podstawy na wysokości końca masztu), końce odciągów i źdźbeł ścięte płasko; lewa strona 0,5 px wyżej, prawa 0,5 px niżej, bo kreska w tym miejscu lekko opada w prawo. Poprzednia maska: `ndILaxLTPiai1NKhsFQWEdIMfA.svg`.
+- **Brzozy w `cpFshhLvo`:** `bottom` +1 px (wysokie 0 → 1, małe 1 → 2), tak samo kopie na „grafiki” (17 / 18 → 18 / 19).
+- **Pozycja Kłosa:** ramka miała ręcznie `left: 74`, `top: -159` zamiast przypięcia do prawej (zmiana z 28.12, nie z tego wątku) - na komputerze wyglądało to tak samo, na tablecie Kłos lądował przy prawej krawędzi. Przywrócone `right: 119.5`, bez `left` / `top`. `bottom` na Desktop −17 → −19 (jak Tablet), bo przy −17 maszt kończył się 2 px nad kreską.
+- **Sprawdzone:** nową maskę i brzozy +1 px przymierzone w przeglądarce na opublikowanej stronie (tam układ z przypięciem do prawej) przy 810, 1000, 1200 i 1440 px w powiększeniu 4× - wszystko stoi na kresce; zrzuty canvasu Desktop i Tablet po zmianie. Kreska jest odręczna i jej kształt pod Kłosem zależy od szerokości okna, więc dopasowanie jest co do ok. 0,5 px. Bez Preview, nie opublikowano. Zrzut: `about-podglad/about-klos-podstawa-przed-po-2026-12-28.png`.

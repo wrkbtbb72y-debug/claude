@@ -18,11 +18,14 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 - [ ] Brak 2 poziomych, pion z małego pliku: Płanetnik, Liście.
 - [ ] Brak 2 poziomych: Do siebie (jedno jest na Dysku), Państwo Gąbczakowie (na Dysku tylko pionowe).
 - [ ] Brak drugiego poziomego: Duch sowy, Kroppemaan.
-- [ ] Zdjęcia Kai Tarłowskiej (Wszechkarmicielka, Homo empathicus): potwierdzić u Ewy zgodę i podpis.
+- [x] Folder wetransfer/images: dodane Kłos, Pełzacze, Herd, 2 zdjęcia Kai Tarłowskiej i ukryta Obsesja (`decisions.md` 28.12).
+- [ ] Powtórki i drobne błędy zdjęć w CMS (Rzeźby kameralne, Słoneczny Stwór, obrócone zdjęcie Państwa Gąbczaków): Piotr jeszcze nie zdecydował.
+- [ ] Obsesja (ukryta, Draft): rok 2014 czy 2015, tytuł angielski, opis, wymiary, miejsce, podpis zdjęć.
+- [ ] Zdjęcia Kai Tarłowskiej (Wszechkarmicielka, Homo empathicus): potwierdzić u Ewy zgodę i podpis **przed publikacją** (2 zdjęcia są w Gallery Wszechkarmicielki od 28.12).
 
 ## Home, wiersze Practice (2026-12-28)
 - [x] ✅ 2026-12-28 Sculpture: wersja A na Home.
-- [ ] Piotr wybiera rysunek do Land Art (D-G), animację ślimaka (H-I); wysokość wierszy na komputerze i tablecie ustawił sam (ok. 109 px); potem wdrożyć i sprawdzić w Preview. Szczegóły: `decisions.md` 2026-12-28.
+- [ ] Piotr wybiera rysunek do Land Art (D-G); animacja ślimaka zrobiona 28.12 (H, rysowanie); wysokość wierszy na komputerze i tablecie ustawił sam (ok. 109 px); potem wdrożyć i sprawdzić w Preview. Szczegóły: `decisions.md` 2026-12-28.
 - [ ] Śpiewaczki z samym ruchem ust są na Home: Piotr ogląda w Preview i decyduje, czy zostają tak, czy z kręgami (J-L).
 
 ## Przed publikacją: adresy stron (2026-12-28)
@@ -31,7 +34,7 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 ## Jedna rysowana strzałka (2026-12-28)
 - [x] Hover „Explore Works”: grot jedzie do przodu, ogonek lekko się skraca (komponent `wci2F3QUS`).
 - [ ] Home, tablet: zdjęcie w Hero zasłania „&” i „Explore” (zapytać Piotra, czy tak ma być).
-- [ ] Po obejrzeniu przez Piotra w Preview: usunąć ukryte `eBvZBRowr`, `W74JUWfVp`; podmienić przykład na „Buttony”. Ten sam hover dla „Read more” i „View selected works” - do pytania.
+- [ ] Po obejrzeniu przez Piotra w Preview: usunąć ukryte `eBvZBRowr`, `W74JUWfVp`; podmienić przykład na „Buttony”. Ten sam hover dla „Read more” i „View selected works”: zrobione 2026-12-28.
 - [x] „Explore Works” i „Read more” na Home.
 - [x] „View selected works” i przykłady na stronie Design „Buttony”.
 - [ ] Po akceptacji strzałki usunąć ukryte: `FkWyMEgp5` (stara strzałka), `uQzebqCsa` (podkreślenie Read more). Sprawdzić w Preview.
@@ -67,6 +70,8 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 
 **3a. About**
 - [ ] **Dopracować listę podpunktów** (Piotr, 2026-12-27, rozmowa głosowa). Przyjęte: chodzi o wiersze Media / Themes / Materials. Pracuje nad tym Piotr.
+- [ ] **Wybrać wersję układu About: 6A, 6B, 6C, 6C2, 6D lub 6E** (Figma `822:2`, 29.12; wcześniejsze warianty 1-6 zostają, `about-inspiracje.md`), potem tablet i telefon oraz Framer.
+- [ ] About, do Ewy: akceptacja angielskiego szkicu bio (`content/bio.md`) i pytania o nazwy nagród; oryginał zdjęcia z pracowni w Orońsku (obecne jest przerobione w Gemini) i autorzy obu nowych zdjęć.
 - Oś czasu bio w Figmie - do akceptacji; przejrzeć przykłady stron About.
 - **Przed publikacją / 31.12** (Piotr, 2026-12-22; wcześniej „na później”): urozmaicić trzy wiersze z kreskami Media / Themes / Materials na `/about`. Pomysł do ustalenia, we Framerze nic nie zmieniać bez zgody.
 - Przejrzeć `/about` pod kątem zasad kursu, lista w `zasady-klika-struktura.md` (Piotr, 2026-12-22).
@@ -106,7 +111,7 @@ Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, p
 - Hover przycisku kopiowania w stopce już jest (komponent „Copy email button” `pbBiJejav`), nie robić od nowa. Podgląd stanów i szkic Go Back: `/mnt/project-files/stopka/przycisk/przycisk-w-ramce-2026-12-22.png` (rysunek, nie zrzut z Framera).
 - Kurs Klika: moduł 2, rozdział 4 „Components cz. 1”: 4.06 Variants, 4.07 Interakcje między wariantami (hover / pressed, jasny przycisk na hover ciemnieje), 4.09 Interaktywny komponent cz. 2 (warstwa tła w każdym wariancie). Element Copy do maila: moduł 2, lekcja 1.07. Kontrola przed publikacją: moduł 4, lekcja 1.03 „Zadbanie o przyciski”. Nasz przycisk jest zbudowany tak samo; różnica: ciemne tło pojawia się płynnie w miejscu, zamiast wjeżdżać od dołu, a dochodzi czwarty wariant Copied.
 - Propozycja Claude: w ramce tylko „Go Back” `S4FEtybGJ` (ze strzałką, strona pracy) i „View selected works” `TKyIamanV` (Home). Reszta zostaje tekstem.
-- „Read more” na Home (`dFlKp6nsT`) nie ma linku - podpiąć do `/about`.
+- ✅ „Read more” na Home (teraz `GBFmPrYAV`) prowadzi do About (2026-12-28).
 - Strzałka przy „View selected works” (Home, sekcja 2): Piotr 2026-12-24 „na razie nie zmieniajmy”. Pomysł na później: najpierw napis, potem strzałka bez przesuwania (decisions.md).
 - Przyciski i linki (osobny temat): Piotr ujednolica wygląd; styl tekstowy „Button”, 7 stylów do 4 (propozycja; zasady i podział: design-system.md „Przyciski i linki - zasady”), stany default / hover / focus / pressed, komponenty z elementów z czerwonym dopiskiem na stronie Design „Buttony”. Zob. decisions.md 2026-12-24, lekcja Klika 7.08.
 - Do decyzji: usunąć nieużywany, podlinkowany Tile button (pill) z Assets → Workspace.
@@ -282,7 +287,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 - [ ] **Filmy i animacje poklatkowe (Piotr, 2026-12-19):**
   - Filmy (YouTube lub pliki od Ewy) osadzić na wybranych stronach projektów (zamiast strony Film). YouTube = cookies → wiąże się z pytaniem o Privacy Policy.
   - Animacja poklatkowa (ma przyjść od Ewy) na stronie projektu, którego dotyczy.
-  - 1-2 animacje poklatkowe zamiast zdjęć w kafelkach listy projektów (widok Grid na `/projects`).
+  - 1-2 animacje poklatkowe zamiast zdjęć w kafelkach listy projektów (widok Grid na `/projects`). Pierwsza zrobiona 2026-12-28: The All-Nourisher (film raz, potem zdjęcie), nieopublikowane.
   - **Przypomnieć Ewie**, żeby wysłała jeszcze jedną animację poklatkową (czeka na artystkę).
 - [ ] **Publikacje o Ewie - gdzie je umieścić? (Piotr, 2026-12-19, na później):** są artykuły o Ewie, część ciekawa i jest ich sporo.
   Do zastanowienia, gdzie je dać na stronie (osobnej strony Press z formularzem dla prasy nie robimy).
@@ -474,7 +479,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] **[KLIKA]** **Podstrony + szablon (Layout Template) z nawigacją i stopką** — Work, Exhibitions (z mapą prac),
       Film / Performance, Publications / Press, About, Contact. **Wstrzymane na prośbę Piotra (2026-11-15).**
       KLIKA wymaga min. 1 zalinkowanej podstrony i Layout Template z top-barem i stopką.
-      Gdy ruszą: podpiąć linki w menu, Contact → `/contact`, „Read more” → `/about`.
+      Gdy ruszą: podpiąć linki w menu, Contact → `/contact` („Read more” → About zrobione 2026-12-28).
 - [x] **„Where to see” zniknęło z Nav Bar** (2026-11-20, sprawdzone we Framerze — zmienione ręcznie: ten węzeł to teraz „Awards”).
 - [ ] **Ustalić widoczne pozycje menu** — na canvasie: Work · About · Awards (Exhibitions, Film / Performance,
       Publications / Press ukryte); ustalone menu: Work · Exhibitions · Film / Performance · Publications / Press ·

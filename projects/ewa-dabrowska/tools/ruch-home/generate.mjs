@@ -111,9 +111,8 @@ const EXTRA = 6 * (107 / 106)
 const boar = (a, b) => svg(`2.5 ${f(6.5 - EXTRA)} 107 ${f(68.5 + EXTRA)}`, 106, 74, `<path stroke-width="${a}" d="${BODY}">${anim(all.map((t) => body(at(times, hs, t % CYC), at(t2, u2, t))), LONG, keys(all))}</path><path stroke-width="${b}" d="${LEGS}"/><g>${move}<path stroke-width="${b}" d="${UPPER_THIN}"/>${head(a, b)}</g>`)
 
 // ---- glowa olmecka (Piotr 28.12): lekkie uchylenie oczu i powrot do rysunku wyjsciowego ----
-// Co 6 s, pierwszy raz 4,6 s po starcie: 0,7 s otwieranie, 0,5 s patrzy prosto, 0,3 s w lewo (ekranu), 1 s patrzy w lewo,
-// 0,3 s z powrotem, 0,4 s prosto, 0,7 s zamykanie. Oczy zamkniete 2,2 s (Piotr 28.12; przedtem 3,4 s, bez spojrzenia).
-// Poczatek zwrotu glowy dzika (1,4 s cyklu 6 s) wypada teraz, gdy glowa jeszcze patrzy.
+// Co 6,5 s, pierwszy raz 4,6 s po starcie: 0,7 s otwieranie, 0,4 s prosto, zrenice ida w lewo (ekranu, 0,3 s), a glowa obraca sie za nimi (0,6 s),
+// ok. 1,1 s patrzy w lewo, 0,6 s wraca, 0,7 s zamyka oczy. Oczy zamkniete ok. 2,3 s (Piotr 28.12; na poczatku 3,4 s, bez spojrzenia i obrotu).
 const OLMEC_THICK = "M 5.86 61.22 C 4.51 52.66 4.96 38.23 6.76 29.21 C 8.57 15.69 14.43 1.26 32.91 1.08 C 51.39 1.26 55.9 13.89 58.16 28.31 C 60.59 38.23 60.86 52.66 59.51 61.22 C 55.9 62.75 9.92 62.93 5.86 61.22 ZM 7.75 22.45 C 6.76 19.3 4.06 18.84 3.97 22.45 C 4.33 29.21 1.8 37.33 1.08 44.54 C 1.62 46.34 4.06 46.16 5.41 45.26M 57.52 22.45 C 58.16 18.84 60.86 18.84 60.86 22.45 C 60.23 29.21 63.57 37.33 64.92 45.44 C 64.02 46.8 61.76 46.16 60.41 44.54"
 const OLMEC_THIN = "M 13.07 25.79 C 16.23 28.49 21.64 28.67 25.7 26.69M 37.87 27.23 C 41.48 29.03 47.79 28.85 50.94 26.69M 13.52 19.3 C 17.13 16.59 23.44 16.59 27.05 19.75M 37.42 19.75 C 41.48 16.14 47.79 16.59 51.39 19.3M 27.05 28.31 C 26.6 31.92 22.09 34.17 22.09 37.33 C 22.54 40.03 26.15 39.85 27.95 38.68 C 30.66 40.48 33.36 40.48 35.61 38.68 C 37.87 39.85 40.75 39.31 40.75 36.43 C 40.57 34.17 37.42 32.37 36.97 28.76M 21.64 49.23 C 25.25 42.74 28.85 42.74 31.74 43.82 C 34.71 42.74 39.22 43.19 41.93 49.23 C 36.07 47.7 27.05 47.7 21.64 49.23 C 25.25 53.56 37.87 53.11 41.93 49.23M 28.4 57.16 C 30.66 56.08 33.81 56.08 35.61 57.16"
 // [zamkniete = na linii powieki, uchylone, teczowka w lewo]: gorna powieka i teczowka wystajaca spod niej; konce teczowki leza na powiece
@@ -123,15 +122,30 @@ const LIDS = [
   ["M17.1 27.6C17.3 27.7 21.5 27.8 21.7 27.7", "M16.7 22.6C16.5 27.6 22.1 27.6 21.9 22.8", "M14.1 24.26C14.3 27.5 19.3 27.9 19.2 22.06"],
   ["M42.2 28.4C42.4 28.5 46.6 28.5 46.8 28.2", "M41.7 23.4C41.5 28.2 47.1 28.2 46.9 23.1", "M39.1 25.6C39.3 28.4 44.3 28.6 44.2 22.6"],
 ]
-const BLINK = 6, START = 4.6, t3 = [], u3 = [], g3 = [] // u3 = uchylenie, g3 = spojrzenie w lewo
-const step = (t, u, g) => { t3.push(+t.toFixed(1)); u3.push(u); g3.push(g) }
-for (let n = 1; n <= 7; n++) step((n - 1) / 10, ease(n / 7), 0)
-for (let n = 1; n <= 3; n++) step(1.1 + n / 10, 1, ease(n / 3))
-for (let n = 1; n <= 3; n++) step(2.4 + n / 10, 1, 1 - ease(n / 3))
-for (let n = 1; n <= 7; n++) step(3.1 + n / 10, 1 - ease(n / 7), 0)
-const kt3 = ` begin="${START}s" keyTimes="${t3.map((t) => +(t / BLINK).toFixed(5)).join(";")}"`
-const show = (min) => `<animate attributeName="opacity" dur="${BLINK}s" repeatCount="indefinite" calcMode="discrete"${kt3} values="${u3.map((u) => (u < min ? 0 : 1)).join(";")}"/>`
-const olmec = (a, b) => svg("0 0 66 64", 66, 64, `<path stroke-width="${a}" d="${OLMEC_THICK}"/><path stroke-width="${b}" d="${OLMEC_THIN}"/><g stroke-width="${b}" opacity="0">${show(0.01)}${LIDS.map(([p, q, left]) => `<path d="${p}">${anim(u3.map((u, i) => (left && g3[i] ? mix(q, left, g3[i]) : mix(p, q, u))), BLINK, kt3)}${left ? show(0.6) : ""}</path>`).join("")}</g>`)
+const BLINK = 6.5, START = 4.6
+// Obrot glowy: rysy twarzy leza na walcu o promieniu 29 i obracaja sie o ANGLE (nos i usta wystaja); podstawa stoi.
+// Uszy obracaja sie razem z glowa (Piotr 28.12): lewe odwraca sie od widza i zweza o polowe, prawe wychodzi do przodu i poszerza sie o ok. 1/3.
+// Kontur przesuwa sie w lewo: z lewej o 0,6 j., z prawej o 1,8 j., dzieki temu prawe ucho ma miejsce i nie wychodzi poza ramke rysunku.
+const ANGLE = (8 * Math.PI) / 180
+const pts = (d, fn) => d.replace(/(-?[\d.]+) (-?[\d.]+)/g, (_, x, y) => `${f(fn(+x, +y))} ${y}`)
+const face = (out) => (x) => { const dx = x - 33, z = Math.sqrt(Math.max(0, 29 * 29 - dx * dx)) + out; return 33 + dx * Math.cos(ANGLE) - z * Math.sin(ANGLE) }
+const skull = (x, y) => x - (0.6 + (1.2 * Math.min(1, Math.max(0, x - 6) / 53))) * Math.min(1, Math.max(0, (61 - y) / 16))
+const earL = (x, y) => { const c = 7.9 - (y - 20) * 0.11; return skull(c + (x - c) * 0.5, y) }
+const earR = (x, y) => { const c = 57.6 + (y - 20) * 0.115; return skull(c + (x - c) * 1.35, y) }
+const subs = (d, fns) => d.split("M").filter(Boolean).map((p, i) => pts("M" + p, fns[i])).join("")
+const THICK_TURN = subs(OLMEC_THICK, [skull, earL, earR])
+const THIN_TURN = subs(OLMEC_THIN, [face(0), face(0), face(0), face(0), face(5), face(2), face(1)])
+const frames3 = [] // [czas, uchylenie, spojrzenie, obrot]
+for (let n = 1; n <= 7; n++) frames3.push([(n - 1) / 10, ease(n / 7), 0, 0])
+for (let n = 1; n <= 7; n++) frames3.push([1 + n / 10, 1, ease(Math.min(1, n / 3)), ease(Math.max(0, n - 1) / 6)])
+for (let n = 1; n <= 6; n++) frames3.push([2.8 + n / 10, 1, 1 - ease(n / 6), 1 - ease(n / 6)])
+for (let n = 1; n <= 7; n++) frames3.push([3.5 + n / 10, 1 - ease(n / 7), 0, 0])
+const kt3 = (fr) => ` begin="${START}s" keyTimes="${fr.map((x) => +(x[0] / BLINK).toFixed(5)).join(";")}"`
+const show = (min) => `<animate attributeName="opacity" dur="${BLINK}s" repeatCount="indefinite" calcMode="discrete"${kt3(frames3)} values="${frames3.map((x) => (x[1] < min ? 0 : 1)).join(";")}"/>`
+const turning = frames3.filter((x, i) => !i || x[3] !== frames3[i - 1][3])
+const turned = (d, t) => anim(turning.map((x) => mix(d, t, x[3])), BLINK, kt3(turning))
+const lid = ([p, q, left], [, u, g, h]) => { const d = left && g ? mix(q, left, g) : mix(p, q, u); return h ? mix(d, pts(d, face(0)), h) : d }
+const olmec = (a, b) => svg("0 0 66 64", 66, 64, `<path stroke-width="${a}" d="${OLMEC_THICK}">${turned(OLMEC_THICK, THICK_TURN)}</path><path stroke-width="${b}" d="${OLMEC_THIN}">${turned(OLMEC_THIN, THIN_TURN)}</path><g stroke-width="${b}" opacity="0">${show(0.01)}${LIDS.map((l) => `<path d="${l[0]}">${anim(frames3.map((x) => lid(l, x)), BLINK, kt3(frames3))}${l[2] ? show(0.6) : ""}</path>`).join("")}</g>`)
 
 // ---- dzik, propozycja (Piotr 28.12): wzor recznie poprawionej malej swinki ze Stada na Work (wektor kp_KWRP8Q, "Dzik mały") ----
 // Ma ona prawie te sama wielkosc co dzik na Home (91 i 100 px): ucho konczy sie na konturze, 7 kresek szczeciny, 3 rzedy fal.
@@ -155,9 +169,31 @@ const BRISTLES = [[45.2, -0.4, -4.9], [50.9, 0, -3.9], [57, 0.3, -5.4], [62.8, 1
   .map(([x, dx, dy]) => { const q = x > 77 ? bez(RUMP, onX(RUMP, x)) : back(x); return `M${pt(q)}l${dx} ${dy}` }).join("")
 const LEGS_NEW = "M27 64H33.4M39.6 65.5H46.4M71.6 65.5H78.4M86.5 65H93"
 const ROWS = { wzor: [[38.2, 27.7, 6.07, 6], [32, 37.2, 5.2, 10], [44.4, 46.6, 6.07, 7]], rzadsze: [[38.2, 27.7, 6.5, 6], [32, 37.2, 6.5, 8], [44.4, 46.6, 6.5, 7]] }
+// Ogonek (Piotr 28.12): po zwrocie glowy, gdy swinka patrzy na widza (2,1-3,7 s cyklu 6 s), trzy machniecia wokol nasady; w strone tulowia tylko 8 stopni, zeby nie wchodzil w kontur
+const TAIL = "M101 39.5c3.3-.6 5.2-3.4 4-5.8-.9-1.7-3-1.4-3.1.3", WAG = [[0, 0], [2.1, 0], [2.35, 38], [2.65, -8], [2.95, 36], [3.25, -6], [3.5, 18], [3.7, 0], [LONG, 0]]
+const tail = (b) => `<path stroke-width="${b}" d="${TAIL}"><animateTransform attributeName="transform" type="rotate" dur="${LONG}s" repeatCount="indefinite" calcMode="spline" keyTimes="${WAG.map(([t]) => +(t / LONG).toFixed(5)).join(";")}" keySplines="${WAG.slice(1).map(() => ".4 0 .6 1").join(";")}" values="${WAG.map(([, d]) => `${d} 101 39.5`).join(";")}"/></path>`
 const boarNew = (a, b, rows) => {
-  const upper = "M101 39.5c3.3-.6 5.2-3.4 4-5.8-.9-1.7-3-1.4-3.1.3" + BRISTLES + ROWS[rows].map(([x, y, w, n]) => `M${x} ${y}` + `q${f(w / 2)} 3.2 ${w} 0`.repeat(n)).join("")
-  return boar(a, b).replace(LEGS, LEGS_NEW).replace(UPPER_THIN, upper).replace(head(a, b), head(a, b, HEAD_NEW))
+  const upper = BRISTLES + ROWS[rows].map(([x, y, w, n]) => `M${x} ${y}` + `q${f(w / 2)} 3.2 ${w} 0`.repeat(n)).join("")
+  return boar(a, b).replace(LEGS, LEGS_NEW).replace(UPPER_THIN, upper).replace(head(a, b), tail(b) + head(a, b, HEAD_NEW))
 }
-const files = { "singers-desktop": singers(0.841, 0.774, 0.658), "singers-phone": singers(0.962, 0.887, 0.754), "boar-desktop": boarNew(1.01, 0.93, "rzadsze"), "boar-phone": boarNew(1.044, 0.962, "rzadsze"), "stary-boar-desktop": boar(1.01, 0.93), "stary-boar-phone": boar(1.044, 0.962), "olmec-desktop": olmec(1, 0.922), "olmec-phone": olmec(1.035, 0.954), "propozycja-boar-wzor-desktop": boarNew(1.01, 0.93, "wzor"), "propozycja-boar-wzor-phone": boarNew(1.044, 0.962, "wzor") }
+// ---- slimak "Wirowanie" (Drawing & Stop-Motion): rysuje sie raz, potem kolysze rozkami i ogonem (Piotr 28.12) ----
+// We Framerze siedzi w komponencie "Practice Snail": wariant Hidden nie ma rysunku, Drawn ma; Scroll Variant przelacza je, gdy wiersz wjezdza na ekran.
+// Rysunek trafia wtedy na strone od nowa, wiec jego zegar (SMIL) startuje dokladnie w tej chwili.
+// [czy cienka, sciezka, poczatek, koniec rysowania, obrot: [x, y nasady, kat, opoznienie]]; pathLength 1, zeby kazda kreska miala te sama skale
+const SNAIL = [
+  [0, "M30 66C20 50 30 34 46 34 62 34 70 48 62 62 56 70 44 70 40 62 36 54 44 46 52 50", 0.4, 2],
+  [1, "M36 60C30 50 36 40 46 39", 1.9, 2.2],
+  [1, "M50 62C56 58 58 50 54 44", 2.1, 2.4],
+  [0, "M32 52C24 42 16 30 9 13 15 26 24 38 34 46", 2.4, 3, [33, 49, 6, 0]],
+  [0, "M44 35C42 28 44 20 47 15 48 22 48 29 49 35", 2.9, 3.3, [46.5, 35, 8, 0.2]],
+  [0, "M56 39C60 31 61 25 58 19 63 24 64 32 61 41", 3.25, 3.65, [58.5, 40, 8, 0.35]],
+  [0, "M62 60C70 64 78 66 86 63 79 68 70 68 60 64", 3.6, 4.2, [61, 62, -7, 0.5]],
+]
+// kolysanie: 5 s cyklu, z czego ostatnie 1,2 s bez ruchu
+const SWAY = 5, SWAY_AT = 4.6
+const sway = ([x, y, deg, wait]) => `<animateTransform attributeName="transform" type="rotate" begin="${f(SWAY_AT + wait)}s" dur="${SWAY}s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.24;0.54;0.76;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;0 0 1 1" values="${[0, deg, -0.6 * deg, 0, 0].map((v) => `${f(v)} ${x} ${y}`).join(";")}"/>`
+// viewBox wiekszy o 8 px z kazdej strony niz ramka 88 x 64, zeby rozki sie nie obcinaly; skala rysunku bez zmian
+const snail = (a, b) => svg("-2.155 1.94 98.31 75.62", 104, 80, SNAIL.map(([thin, d, t0, t1, move]) => `<path stroke-width="${thin ? b : a}" pathLength="1" stroke-dasharray="1.02 2" d="${d}"><animate attributeName="opacity" dur="${t0}s" values="0;0" /><animate attributeName="stroke-dashoffset" begin="${t0}s" dur="${f(t1 - t0)}s" calcMode="spline" keyTimes="0;1" keySplines=".4 0 .4 1" values="1.02;0"/>${move ? sway(move) : ""}</path>`).join(""))
+
+const files = { "snail-desktop": snail(0.946, 0.871), "snail-phone": snail(0.976, 0.9), "singers-desktop": singers(0.841, 0.774, 0.658), "singers-phone": singers(0.962, 0.887, 0.754), "boar-desktop": boarNew(1.01, 0.93, "rzadsze"), "boar-phone": boarNew(1.044, 0.962, "rzadsze"), "stary-boar-desktop": boar(1.01, 0.93), "stary-boar-phone": boar(1.044, 0.962), "olmec-desktop": olmec(1, 0.922), "olmec-phone": olmec(1.035, 0.954), "propozycja-boar-wzor-desktop": boarNew(1.01, 0.93, "wzor"), "propozycja-boar-wzor-phone": boarNew(1.044, 0.962, "wzor") }
 for (const [n, s] of Object.entries(files)) { fs.writeFileSync(`${out}/${n}.svg`, s); console.log(n, s.length) }
