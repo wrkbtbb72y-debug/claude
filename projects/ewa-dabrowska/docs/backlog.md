@@ -71,6 +71,7 @@
 - [ ] Nowe About: Preview na trzech szerokościach sprawdzone 29.12 (Chrome Piotra), paralaksa zdjęć dodana 29.12; zostaje: ocena Piotra, decyzja o Themes, potem zamiana z obecnym About.
 - [ ] About: znaleźć nowe miejsce dla rysunku świni z prosiętami (All-Nourisher, ukryty 29.12: `PS1CJ6KKO` komputer i tablet, `lPtX8rpHc` telefon).
 - [ ] About: Piotr ocenia nowy ruch na próbie w Materials; potem Media, Biography, Recognition (`decisions.md` 29.12).
+- [ ] Kłos: mały rysunek na kafelkach (`sqDUJloxZ`) ma linki wchodzące do środka; zapytać Piotra, czy też poprawić. Makiety w Figmie (`1037:86`, `1037:87`) mają stare linki i brzozy.
 - [ ] About, do Ewy: akceptacja angielskiego szkicu bio (`content/bio.md`) i pytania o nazwy nagród; oryginał zdjęcia z pracowni w Orońsku (obecne jest przerobione w Gemini) i autorzy obu nowych zdjęć.
 - Oś czasu bio w Figmie - do akceptacji; przejrzeć przykłady stron About.
 - **Przed publikacją / 31.12** (Piotr, 2026-12-22; wcześniej „na później”): urozmaicić trzy wiersze z kreskami Media / Themes / Materials na `/about`. Pomysł do ustalenia, we Framerze nic nie zmieniać bez zgody.
