@@ -7,6 +7,12 @@ Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania d
 **Jakość:** najlepiej oryginały z aparatu, poziome od 2400 px szerokości (minimum 2000). Zdjęcia z Instagrama mają najwyżej 1440 px.
 **Oznaczenia:** „podmienić” = jest, ale za małe lub słabe; „dodać” = tego brakuje; „mamy” = plik jest, trzeba go tylko wstawić lub wybrać.
 
+## Brak szerokich zdjęć na stronie pracy (pola Photo 1 i Photo 2, stan 2026-12-29, prace widoczne)
+Puste pole = sekcja się chowa (tak ma działać szablon).
+- **Brak obu (11):** Planetnik, Little Flames, Animal, Leaves, Reconstruction of a Tree, Whirling, Singers from Cered, Trace, To Myself, Mr and Mrs Sponge, Billboard.
+- **Brak drugiego (2):** Owl Spirit, Kroppemaan.
+- **Próbne, do podmiany:** New Species.
+
 ## Najpilniejsze: na stronie jest tylko jedno małe zdjęcie
 | Praca | Podmienić na lepsze | Dodać |
 |---|---|---|
@@ -47,14 +53,15 @@ Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania d
 
 ## New Species (Nowy gatunek)
 - **Podmienić, słaba jakość:** sześć zdjęć dodanych 2026-12-29 do Project page gallery (oryginały to kwadraty 1416 × 1416):
-  1. obie rzeźby w całości, jasny las (w CMS kadr 1416 × 944)
+  1. obie rzeźby w całości, jasny las (w CMS kadr 1416 × 944); **na próbę też Photo 1**, szerokie zdjęcie
   2. głowa z grzebieniem z bliska (w CMS kadr 1416 × 944)
   3. głowa z długim dziobem z bliska (w CMS kadr 1416 × 944)
-  4. zbliżenie na czerwone gałęzie z niebieskimi i żółtymi plamami; slajder go nie pokazuje
+  4. zbliżenie na czerwone gałęzie z niebieskimi i żółtymi plamami; slajder go nie pokazuje, ale **na próbę jest jako Photo 2**, szerokie zdjęcie
   5. mężczyzna w żółtej czapce niesie rzeźbę, z bliska; slajder go nie pokazuje
   6. to samo z daleka, na ścieżce; slajder go nie pokazuje
 - **Podmienić:** zdjęcie główne, 830 × 681 (okładka, hover i pierwsze w galerii); ujęcie podobne do nr 1, ale ciemniejsze i z bliska.
-- **Dodać:** 2 poziome i 1 pionowe do górnej części strony pracy.
+- **Szerokie zdjęcia (Photo 1 i 2):** próbne, 1416 px, nieostre na dużym ekranie; potrzebne pliki od 2400 px.
+- **Dodać:** 1 pionowe.
 - **⚠ Przed publikacją:** zgoda mężczyzny ze zdjęć nr 5 i 6, autor zdjęć i podpis. Bez zgody usunąć nr 5 i 6 z CMS.
 
 ## Częściowo uzupełnione
