@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - About: podział makiet na sekcje + telefon Piotra (Figma) - ✅ podział przyjęty przez Piotra („TAK”), budowa we Framerze niezaczęta
+- **Podział (`1187:2`, `1194:2`, `1194:361`), wygląd identyczny co do piksela:** każda sekcja to teraz „X section” (pełna szerokość, bez tła) → „X wrapper” (dawna ramka Piotra 1120 / 762 / 358) → treść. Sekcje stykają się, odstęp do następnej sekcji to dolny padding. Intro i menu dalej luzem.
+- **Materials + Statement = jedna Materials section:** Materials left (zdjęcie z pracowni + zdanie Statement), Materials right (nagłówek z tekstem + Herd). Pusta ramka „Statement section” i ramka „Frame 8” na telefonie zniknęły, treść została. Na tablecie ramka Artist text skrócona z 716 do 482 px (niewidoczne).
+- **Telefon `1194:361` po zmianach Piotra (obowiązuje, nie cofać):** bez zdjęcia Herd; The All-Nourisher pod zdaniem Statement, z prawej (było pod zdjęciem w Artist); Singers z prawej pod zdjęciem Media; Planetnik z prawej obok nagłówka Recognition (był pod listą); zmienione odstępy między sekcjami.
+- **Grafiki na telefonie (propozycja):** The All-Nourisher i Singers - Relative, do prawej, bo mają własne miejsce w kolumnie. Planetnik - Absolute w Recognition wrapper, bo stoi obok nagłówka; wrapper potrzebuje górnego paddingu 135 px. Na desktopie i tablecie wszystkie Absolute.
+- **Pułapka Framera:** The All-Nourisher na D/T jest w Artist, na telefonie w Materials. Warstwa nie zmienia rodzica między breakpointami, więc potrzebne dwie kopie: jedna ukryta na telefonie, druga widoczna tylko tam. Herd: ukryty na telefonie. Na telefonie w Materials i Biography tekst przed zdjęciem (odwrócona kolejność kolumn).
+- **Do potwierdzenia przez Piotra, nie poprawiane:** 107 px bieli pod stopką (makieta 5497, stopka kończy się na 5390); prawe krawędzie rysunków 23 / 16 / 29 px od marginesu (Nourisher / Singers / Planetnik); tekst - zdjęcie w Media 29 px, w Materials i Biography 32; odstępy między sekcjami: przed Materials 120, przed Media 56, przed Biography 59, nad Planetnikiem 78, przed stopką 195. Style tekstu bez odstępstw.
+
 ## 2026-12-29 - About: teksty na makietach zgodne ze stylami Framera (Figma)
 - Pytanie Piotra, czy makiety używają jego stylów. Wartości sprawdzone na `1187:2`, `1194:2`, `1194:361`: zgodne, poza trzema miejscami. W Figmie wpisane ręcznie (plik nie ma stylów tekstowych), style podpinamy przy budowie we Framerze. Nowy styl niepotrzebny.
 - **Przypisanie:** Serif XL - nagłówek intro, Statement; Serif L - nagłówki sekcji, mail; Serif M - tekst Artist; Serif XS - Biography, lista Recognition; Sans Buttons - opisy, menu, linki stopki, „/ PL”; Sans S - About, Get in touch, Site credits, copyright; Sans Link - EN.
