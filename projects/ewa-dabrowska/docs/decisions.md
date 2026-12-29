@@ -12,7 +12,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Zapas:** `dWVOC4Yms` (bez ruchu, całe zdjęcia) ukryty. Powrót: włączyć go warunkiem „Project page gallery > 3” i ukryć `fKsVgOpXJ`.
 - **Sprawdzone w Preview:** 7 prac ze slajderem na 1200 (Trace i Singers na 1440), 850 i 390. **Niesprawdzone:** okna szersze niż 1440 oraz to, czy przeglądarka pobiera to samo zdjęcie w dwóch rozmiarach (w Preview nie da się tego odczytać; sprawdzić po publikacji).
 
-## 2026-12-29 - Nowe About zbudowane we Framerze na stronie roboczej - 🟡 nieopublikowane, Preview niesprawdzone, Piotr jeszcze nie ocenił
+## 2026-12-29 - Nowe About zbudowane we Framerze na stronie roboczej - 🟡 nieopublikowane, Preview sprawdzone, Piotr jeszcze nie ocenił
 - **Zgoda Piotra („ok”, 29.12):** trzy poprawki na makiecie telefonu i budowa na osobnej stronie. Strona `/about-robocza` (`udbQn9qUn`) w ED Official, kopia `/3.-about`. Obecne About `py5pHOe8e` bez zmian (porównane przed i po). Bez kodu.
 - **Poprawki makiety telefonu `1194:361`, w nawiasie poprzednie wartości:** wysokość 5393 (5497, biel pod stopką usunięta); prawa krawędź rysunków 374, czyli margines 16 px (All-Nourisher 351, Singers 358, Planetnik 345); odstęp tekst - zdjęcie w Media 32 px (29).
 - **Przeniesione z obecnego About:** intro z animacjami, tekst Artist zapalany przy scrollu (cele animacji wskazują na nowe triggery), wjazd zdjęcia, kotwice Back to Top i Contact (ustawione na nowy adres). Nowe bloki mają ten sam efekt pojawiania co dawne wiersze Media / Themes / Materials (od dołu 32 px, 1,1 s).
@@ -20,7 +20,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Struktura:** maksymalna szerokość 1600 px na wrapperach (wcześniej 1680 na sekcjach), „About” nad nagłówkiem jest teraz akapitem (było H2), jeden H1. Statement: styl Serif XL, akapit. Nagroda z 2018 to jeden wiersz z dwiema pozycjami, kreska i kropka Absolute w kolumnie roku.
 - **Różnica od ustaleń:** Singers na telefonie to osobna kopia (tak jak All-Nourisher), bo Framer nie zmienia Absolute na Relative w jednym breakpoincie.
 - **Pułapki:** SVG z Figmy (download_assets) ma w środku tło makiety, przed użyciem jako maska usunąć `<rect>`. Procentowe szerokości Framer zaokrągla do pełnych, dlatego kolumny są w fr (9:5, 23:19).
-- **Sprawdzone:** zrzuty z canvasu 1200 / 810 / 390 obok makiet. **Niesprawdzone:** Preview (przeglądarka w aplikacji Claude wylogowana z Framera), animacje, okna szersze niż 1200.
+- **Sprawdzone:** zrzuty z canvasu 1200 / 810 / 390 obok makiet. Preview w Chrome Piotra (zalogowany do Framera) na 1200, 850 i 390: cała strona przewinięta, animacje, przyklejony tekst Artist i stopka działają; linki Contact i Back to Top kliknięte tylko na 1200. **Niesprawdzone:** okna szersze niż 1200, Safari, prawdziwy telefon.
+- **Uwagi z Preview (nic nie zmieniane):** na tablecie brzoza z intro dotyka początku „with the Forest Floor” (tak samo jest w obecnym About, punkt w backlogu); na komputerze i tablecie tekst Artist na końcu przyklejenia staje ok. 20 px nad rysunkiem The All-Nourisher (nie nachodzi).
 - Do wymiany lub potwierdzenia przez Ewę: zdjęcie z pracowni (przerobione w Gemini), angielskie bio (szkic), ENTRY: nagroda czy stypendium, La Forêt Monumentale: udział w konkursie, nie nagroda.
 
 ## 2026-12-29 - About: podział makiet na sekcje + telefon Piotra (Figma) - ✅ przyjęty przez Piotra („TAK”), budowa: wpis wyżej
