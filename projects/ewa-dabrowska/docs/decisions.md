@@ -80,6 +80,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Kopia z poprawkami `1187:2`** (makieta `1182:2` bez zmian): Planetnik 308 px (było 148), od góry nagłówka do końca listy, na środku kolumny tekstu Biography, kreska 1,3 px bez zmian; lista 24 px pod nagłówkiem (było 49); rok 2018 raz; 140 px do stopki (było 575); pusta ramka pod stopką ucięta.
 - Zrzut: `about-warianty-6-2026-12-29/recognition-przed-i-po.jpg`.
 - **Kreska pod 2018** (pomysł Piotra: ma być widać, że obie ostatnie nagrody są z 2018): w `1187:2` pionowa rysowana kreska w kolorze roku, 1,3 px, od roku do poziomu drugiej nagrody (`1188:19`). Alternatywa z zakrętem do tekstu: `1188:2`. Polecana pionowa. Zrzut: `recognition-kreska-2018.png`.
+- **Kropka na końcu kreski** (Piotr, zostaje kreska pionowa): `1189:2`, 7 px, w kolorze kreski (szarość roku, krycie 50 %, ustawione przez Piotra), na osi kreski, środek na środku liter drugiej nagrody. Kreska kończy się na kropce. Zrzut: `recognition-kropka-2018.png`.
 
 ## 2026-12-29 - About: Recognition bez zdjęć, warianty E-I (Figma) - odrzucone, Piotr ułożył sekcję sam
 - **Piotr:** w Recognition żadnych zdjęć i bez łączenia z Biography (A i C odpadają). Do tego wariant, w którym obecna sekcja jest tylko lekko dopracowana.
