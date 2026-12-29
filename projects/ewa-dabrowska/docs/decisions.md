@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - Home: kliknięcie logo płynnie wraca na górę - ✅ naprawione, nieopublikowane
+- **Usterka:** logo prowadziło do `/#hero`, a Hero jest sticky, więc na przewiniętej Home nic się nie działo (na żywo też). Sekcja sticky nie nadaje się na cel przewijania.
+- **Poprawka (natywnie):** na Home w `Main` pusta warstwa 1 × 1 px **anchor page-top** `b7Jg4KaC8` (absolute, góra, id `page-top`, jak istniejąca „anchor contact”); link logo w navi-top (`Nav-logo` `xeSFL77uw`, wszystkie warianty) `/#hero` → `/#page-top`, Smooth Scroll bez zmian. Wygląd bez zmian. Zastępuje ustalenie „logo → /#hero” z 25.12.
+- **Sprawdzone w Preview (1200 i 390):** z przewiniętej Home płynnie na samą górę, z Work na początek Home. Tablet nieoglądany (te same ustawienia).
+- **Powrót:** link z powrotem na `/#hero`, usunąć `b7Jg4KaC8`.
+
 ## 2026-12-29 - Nowe logo „Ewa Dąbrowska” w pasku nawigacji - 🟡 zrobione na prośbę Piotra, nieopublikowane, czeka na jego ocenę
 - **Piotr:** przysłał obrazek podpisu: zamienić na SVG i podmienić w górnym pasku „w tych samych rozmiarach, co jest obecnie”.
 - **Zmiana:** komponent navi-top `kXt1_NbzS`, warstwa `logo` `CyqmIFAYB`: tylko nowa maska `SIXiKVQsIL1HaO6msCYYScdXrE.svg`. Wymiary, położenie, kolory wariantów, link i Logo scale bez zmian. Warianty mają własne nadpisania maski, więc podmieniona osobno w Navi white, Navi black, Navi grey (Locations) i Navi footer. Nieużywany „Navi black - logo odręczne” `WyPiokuKx` nietknięty.
@@ -13,7 +19,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Pliki:** `content/logo/ewa-dabrowska-logo.svg` (samo logo, przycięte), `content/logo/logo-navi-2026-12-29.svg` (wersja do paska, viewBox 5,5 : 1).
 - **Sprawdzone na zrzutach z canvasu:** 1200 / 900 / 810 / telefon, jasne i ciemne tło. 
 - **Sprawdzone w Preview:** Home 1200 i 390 oraz Work 1200 i 390: logo białe na ciemnej górze Home, ciemne na jasnym, „ą” z ogonkiem, linki obok się mieszczą. Kliknięcie logo na Work prowadzi na Home. Menu na telefonie to te same trzy linki w pasku (osobnego ekranu menu nie ma).
-- **Starsze usterki, niezwiązane z podmianą:** kliknięcie logo na przewiniętej Home nie wraca na górę (tak samo na żywej stronie z poprzednim logo; link `/#hero`, sekcja hero jest prawdopodobnie przyklejona, więc nie ma dokąd przewinąć). Tuż po zjechaniu z ciemnej góry Home pasek jest jeszcze przez chwilę biały na białym tle.
+- **Starsze usterki, niezwiązane z podmianą:** kliknięcie logo na przewiniętej Home nie wracało na górę (naprawione, wpis wyżej; tak samo na żywej stronie z poprzednim logo; link `/#hero`, sekcja hero jest prawdopodobnie przyklejona, więc nie ma dokąd przewinąć). Tuż po zjechaniu z ciemnej góry Home pasek jest jeszcze przez chwilę biały na białym tle.
 
 ## 2026-12-29 - Druga sekcja na Work i About: krótszy, spokojniejszy wjazd - ✅ przyjęte przez Piotra, nieopublikowane
 - **Przyjęte wartości (Piotr 29.12: „ta prędkość pojawiania się tych drugich sekcji przy zmianie strony jest ok”):** start 1,1 s, droga 30 px, czas 0,9 s, krzywa [0.33,1,0.68,1]. Nie zmieniać bez prośby.
