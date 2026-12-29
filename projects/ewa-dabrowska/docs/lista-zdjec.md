@@ -10,7 +10,7 @@ Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania d
 ## Brak szerokich zdjęć na stronie pracy (pola Photo 1 i Photo 2, stan 2026-12-29, prace widoczne)
 Puste pole = sekcja się chowa (tak ma działać szablon).
 - **Brak obu (11):** Planetnik, Little Flames, Animal, Leaves, Reconstruction of a Tree, Whirling, Singers from Cered, Trace, To Myself, Mr and Mrs Sponge, Billboard.
-- **Brak drugiego (2):** Owl Spirit, Kroppemaan.
+- **Brak drugiego (2):** Owl Spirit, Kropemann.
 - **Drugie próbne, do podmiany:** New Species (pierwsze od Piotra, rozmiar wystarczy).
 
 ## Najpilniejsze: na stronie jest tylko jedno małe zdjęcie
@@ -67,7 +67,7 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 - **To Myself (Do siebie):** dodać 2 poziome (mamy jedno: profil 1920 × 1080, w polu Gallery). Podmienić małe: 593 × 1053 i 508 × 903.
 - **Mr and Mrs Sponge (Państwo Gąbczakowie):** dodać 2 poziome (są tylko pionowe). Podmienić: 666 × 801 oraz 801 × 534, które leży na boku.
 - **Owl Spirit (Duch sowy):** dodać drugie poziome.
-- **Kroppemaan:** dodać drugie poziome; obecne 1440 × 950 podmienić na większe.
+- **Kropemann:** dodać drugie poziome; obecne 1440 × 950 podmienić na większe.
 - **Crawlers (Pełzacze):** podmienić pionowe 767 × 1080 i poziome 1471 × 1080. Galeria na stronie pracy pusta.
 - **The All-Nourisher (Wszechkarmicielka):** pionowe to kadr 740 × 1080; mamy lepsze pionowe z całą maciorą (1080 × 1440, w polu Gallery), do decyzji Piotra. Poziome 1471 × 1080 i 1617 × 1080 podmienić na większe. Podpis: Kaja Tarłowska (2 zdjęcia).
 - **Herd:** poziome 1440 × 1080 podmienić na większe. Podpis zdjęcia 1481 × 1080: A. Aubry.

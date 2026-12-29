@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - Praca nazywa się „Kropemann”, wszędzie tak samo (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- **Piotr:** „Kropemann - to jest oficjalna, poprawna nazwa tego projektu”, „upewnij się, że wszędzie na stronie”. Wcześniej było „Kroppemann” (Title) i „Kroppemaan” (Title EN, opis, alty).
+- **Zmienione w CMS Works `PC9Kixkxd`:** Title, Original title, Title (EN), Description, wszystkie alty (10), pole Key oraz slug `kroppemann` → **`kropemann`**. Zmienione też nazwy warstw `HuUzEpzlF` i `sRNpiAFws`.
+- **Linki:** Work, Previous / Next i tytuł strony w przeglądarce biorą nazwę i adres z CMS, ręcznie wpisanych linków do starego adresu nie ma. Po publikacji stary adres `…/kroppemann` przestanie działać; przekierowania nie dodano.
+- **Przeszukany cały ED Official** (strony ze wszystkimi szerokościami, komponenty, CMS, tytuły stron): stara pisownia została tylko w nazwach 6 plików SVG (`kroppemaan-*.svg`, strona Design), niewidocznych na stronie.
+- **W repo zostaje stara pisownia:** transkrypcja portfolio, stare wpisy w tym pliku i kopia CMS z 28.12. ED robocze bez zmian.
+- Obejrzane na canvasie: strona pracy i Work (Grid) na wszystkich szerokościach, Next project na Owl Spirit na komputerze. Preview niesprawdzone.
+
 ## 2026-12-29 - New Species: nowa kolejność slajdera i nowy kafelek Grid - ✅ zrobione, nieopublikowane
 - **Slajder (Piotr):** usunięte pierwsze zdjęcie (dawna okładka), jako ostatnie mężczyzna z rzeźbą na ścieżce. Galeria `LQu8DwI5z` ma 6 zdjęć: obie rzeźby, grzebień, dziób, mężczyzna na ścieżce, dalej niewidoczne: gałęzie, mężczyzna z bliska. Zdjęcie mężczyzny to kadr 3:2 od dołu z pliku już wgranego (nie z nowego załącznika, prośba Piotra).
 - **Kafelek Grid na Work (Piotr):** kadr z pierwszego szerokiego zdjęcia, oba ptaki na środku w poziomie, proporcje jak dotąd (1240 × 1017). Pola Cover image `ENeVKrdEC` oraz Cover image (tablet, phone) `MlbTshKKU` (ten sam plik), bo zwykłe pole ucina 6 px z dołu i na telefonie zniknęłyby stopy.
