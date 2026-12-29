@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - New Species: dwa szerokie zdjęcia na próbę - ✅ zrobione, nieopublikowane, czeka na ocenę Piotra
+- **Piotr:** na podglądzie nie widzi dwóch szerokich zdjęć. Powód: pola Photo 1 `zi0ZrPu1i` i Photo 2 `Tv8ln7Dgq` były puste, a szablon chowa wtedy sekcje. To nie błąd, szablon bez zmian.
+- Wstawione próbnie: Photo 1 = obie rzeźby w lesie, Photo 2 = zbliżenie na czerwone gałęzie (nie ma go w widocznej części slajdera). Pliki 1416 px, do podmiany. Sprawdzone w Preview 1192 i 390 px.
+- Kolejność i długość slajdera na razie bez zmian. Lista prac bez szerokich zdjęć: `lista-zdjec.md`.
+
 ## 2026-12-29 - New Species (Nowy gatunek): 6 zdjęć w galerii - ✅ zrobione, nieopublikowane
 - **Piotr:** dodać sześć zdjęć i zapamiętać, że są do podmiany. Project page gallery `LQu8DwI5z` w `vsIgbPNUX`: dotychczasowe zdjęcie + 6 nowych = 7. Reszta pól bez zmian.
 - **Kolejność:** slajder pokazuje 4 pierwsze: dotychczasowe, obie rzeźby, głowa z grzebieniem, głowa z dziobem. Nie widać: zbliżenia na gałęzie i dwóch zdjęć z mężczyzną (brak zgody).
