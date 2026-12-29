@@ -6,11 +6,25 @@
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
 ## ⚠ NAJPIERW, PRZED PUBLIKACJĄ (2026-12-28)
-- [ ] About na tablecie (ok. 814 px): pień drzewa po lewej zachodzi na nagłówek „A Sculptor Working…” (Preview 28.12).
+- [x] ✅ 29.12 na żywo nie zachodzi (obecne i robocze About). About na tablecie (ok. 814 px): pień drzewa po lewej zachodzi na nagłówek „A Sculptor Working…” (Preview 28.12).
 - [ ] Pasek nawigacji przy szerokości 320 px (najwęższe telefony): „Contact” wychodzi poza ekran (widać w Preview na stronie pracy, 28.12).
 - [ ] Practice na Home: obejrzeć w Preview i w Safari ruch śpiewaczek i dzika (animacja w SVG, `decisions.md` 28.12).
 - [ ] Nowa skala Serif (M, S, L) wprowadzona na próbę: Piotr ogląda. Sprawdzić w Preview ciemniejący lead na About i start animacji nazwy pracy na tablecie.
 - [x] Dwa style miały nazwę „Serif XL”: styl hero (132 px) to od 28.12 Serif XXL.
+
+## Po publikacji 29.12
+Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
+- [ ] Następna publikacja (po „tak” Piotra): poprawka uciętej litery w „Drawing & Stop-Motion” na telefonie i nowszy ruch Materials na roboczej About.
+- [ ] Safari i iPhone Piotra: białe paski, przewijanie, filmy, płynność animacji.
+- [ ] Work, tablet ok. 814 px: mały dzik po prawej lekko wychodzi za margines.
+- [ ] Przy podpinaniu własnej domeny: sprawdzić widoczność w wyszukiwarkach (adres framer.app ma `noindex`).
+
+### Do potwierdzenia przez Ewę (teksty są już na żywo)
+- [ ] 20 opisów prac: Rain Dance, Herd, All-Nourisher, Planetnik, Little Flames, Animal, Leaves, Crawlers, Reconstruction of a Tree, Nursing Mother, Whirling, Micro voyagers, Singers from Cered, Trace, Owl Spirit, Kropemann, To Myself, Mr and Mrs Sponge, Billboard, New Species. Do przejrzenia PL / EN: https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD
+- [ ] Czy All-Nourisher należy do „Nourbody”.
+- [ ] Solar Creature: opis, role partnerów (Organiser / Organiser / Partner), zgoda na logotyp Centrum Myśli Jana Pawła II.
+- [ ] Robocza About: angielskie bio, ENTRY (nagroda czy stypendium), La Forêt Monumentale (udział w konkursie, nie nagroda), zdjęcie z pracowni.
+- [ ] Ear of Grain: miejsce, Zawoja czy Bug Meadow.
 
 ## Zdjęcia do wszystkich prac (2026-12-29)
 **Jedna lista: `lista-zdjec.md`** (podmienić, dodać, znaleźć, podpisy). Nowe braki dopisywać tam. Wybór zdjęć i grafik: `content/wybor-zdjec-i-grafik.json`.
@@ -26,7 +40,7 @@
 - [ ] Śpiewaczki z samym ruchem ust są na Home: Piotr ogląda w Preview i decyduje, czy zostają tak, czy z kręgami (J-L).
 
 ## Przed publikacją: adresy stron (2026-12-28)
-- [ ] `/2.-work` i `/3.-about`: przywrócić `/work` i `/about` (za zgodą Piotra).
+- [ ] 29.12: `/work` i `/about` dają na żywo 404. `/2.-work` i `/3.-about`: przywrócić `/work` i `/about` (za zgodą Piotra).
 
 ## Jedna rysowana strzałka (2026-12-28)
 - [x] Hover „Explore Works”: grot jedzie do przodu, ogonek lekko się skraca (komponent `wci2F3QUS`).
@@ -601,7 +615,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] Ewa potwierdza role trzech instytucji przy Słonecznym Stworze (Centrum, Dzielnica Wisła, Zarząd Zieleni).
 - [x] ~~Wysłać Zarządowi Zieleni stronę z ich logotypem do akceptacji~~ - Piotr zdecydował 27.12: maila nie przygotowujemy.
 - [ ] Przed publikacją: Ewa pyta Centrum Myśli Jana Pawła II, czy możemy pokazać ich logotyp na jej stronie.
-- [ ] Zakładki pracy: po publikacji sprawdzić na żywo klikanie (jedna otwarta naraz); także przewijanie na iPhonie; ocena Piotra, czy przewijanie na telefonie zostaje (decisions.md 2026-12-27).
+- [ ] Zakładki pracy: ✅ klikanie na żywo działa (29.12, 1200 / 810 / 390). Zostaje: przewijanie na iPhonie; ocena Piotra, czy przewijanie na telefonie zostaje (decisions.md 2026-12-27).
 - [ ] Dopracować wizualnie ostatnią zakładkę na stronie pracy: Location (Piotr, 2026-12-24). Press gotowe we Framerze 2026-12-27 (ramki, nieopublikowane). Specifications gotowe we Framerze 2026-12-27 (układ 2, nieopublikowane; po publikacji sprawdzić klik na żywo).
   - 2026-12-27: 7 materiałów do Press o Słonecznym Stworze oraz wymiary i materiały z katalogu: `content/awards-press.md` → „Słoneczny Stwór (Solar Creature)”. Czeka na wybór Piotra.
 - [x] Solar Creature, telefon: odstęp akapitów opisu ustawiony roboczo na 24 px (było 0) - Piotr ma potwierdzić. → w stylu jest teraz 12 px (27.12).
