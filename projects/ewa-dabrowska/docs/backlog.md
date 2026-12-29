@@ -68,7 +68,7 @@
 **3a. About**
 - [ ] **Dopracować listę podpunktów** (Piotr, 2026-12-27, rozmowa głosowa). Przyjęte: chodzi o wiersze Media / Themes / Materials. Pracuje nad tym Piotr.
 - [x] ✅ 2026-12-29 Układ About wybrany i zbudowany na `/about-robocza` (`udbQn9qUn`, `decisions.md`).
-- [ ] Nowe About: sprawdzić w Preview na trzech szerokościach (potrzebne zalogowanie Piotra do Framera w przeglądarce aplikacji Claude), ocena Piotra, decyzja o Themes, potem zamiana z obecnym About.
+- [ ] Nowe About: Preview na trzech szerokościach sprawdzone 29.12 (Chrome Piotra); zostaje: ocena Piotra, decyzja o Themes, potem zamiana z obecnym About.
 - [ ] About, do Ewy: akceptacja angielskiego szkicu bio (`content/bio.md`) i pytania o nazwy nagród; oryginał zdjęcia z pracowni w Orońsku (obecne jest przerobione w Gemini) i autorzy obu nowych zdjęć.
 - Oś czasu bio w Figmie - do akceptacji; przejrzeć przykłady stron About.
 - **Przed publikacją / 31.12** (Piotr, 2026-12-22; wcześniej „na później”): urozmaicić trzy wiersze z kreskami Media / Themes / Materials na `/about`. Pomysł do ustalenia, we Framerze nic nie zmieniać bez zgody.
