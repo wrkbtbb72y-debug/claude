@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - About: 6 wariantów układu pod dwiema pierwszymi sekcjami (Figma) - 🟡 czeka na wybór Piotra
+- **Prośba Piotra:** intro i sekcja z tekstem i zdjęciem bez zmian, pod spodem coś nowego w charakterze strony wybranego projektu; treść z Media / Themes / Materials, nowe zdjęcia i nowy tekst.
+- Figma, strona About `822:2`, Desktop 1200. Opis, ID i zalety / wady: `about-inspiracje.md` → „6 wariantów 2026-12-29”. We Framerze nic nie zmienione.
+- **Rekomendacja Claude:** wariant 1 (te same klocki co strona projektu, najmniej pracy przed 31.12). Ewentualnie z rzędem rysunków z wariantu 2.
+
 ## 2026-12-28 - Wystawa „Żywiciało” po angielsku nazywa się „Nourbody” (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
 - **Piotr:** „Nazwa żywiciało po angielsku zamień wszędzie na Nourbody”.
 - **Zmienione w CMS Works, The All-Nourisher `HyQHTegat`:** opis (The exhibition “Nourbody” speaks about us…) i tytuł pierwszej pozycji Press `IdmqaTfjH`. Przeszukany cały ED Official (strony, komponenty, CMS, alty): więcej wystąpień nie ma.
