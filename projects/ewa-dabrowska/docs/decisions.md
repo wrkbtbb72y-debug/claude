@@ -18,6 +18,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Trace (Piotr):** Photo 1 = „Ślad_02” z włączonym „show whole bottom”, Photo 2 = kadr ścieżki popiołu (to samo zdjęcie jest też trzecie w galerii). Oba mają 1067 px, więc są próbne.
 - **Singers from Cered (Piotr):** z czterech dodane trzy: maska z bliska, ciemna głowa, ciemna postać nad stawem; do podmiany. Pominięte trzy postaci na łące, prawie identyczne z dotychczasowym. Nie wiadomo na pewno, czy ciemna postać to ta praca: zapytać Ewę.
 
+## 2026-12-29 - About: główna makieta + tablet i telefon (Figma) - 🟡 tablet i telefon czekają na ocenę Piotra
+- **Główna makieta About: `1187:2` „About - Desktop 1200”.** Piotr sam podzielił ją na sekcje; ramki nazwane: Artist / Materials / Statement / Media / Biography / Recognition section, w nich „... text”, Recognition list, Footer. Układ bez zmian.
+- **Tablet 810 `1194:2`, Phone 390 `1194:361`** (obok, te same nazwy ramek). Padding 24 / 16, style tekstowe z ED Official (Serif XL 40 / 36, L 32 / 30, M 26 / 24, XS 20 / 18, Sans Buttons 15 / 14, Sans S 14 / 13).
+- Tablet: układ jak na desktopie, odstępy ok. 70 %. Phone: jedna kolumna, zawsze nagłówek i tekst nad zdjęciem; Herd w połowie szerokości z prawej.
+- **Grafiki liniowe we Framerze: Absolute (Piotr).** Wyjątek proponowany na Phone: The All-Nourisher, Singers from Cered i Planetnik w zwykłym układzie (Relative), bo w jednej kolumnie nie ma dla nich wolnego miejsca i przy dłuższym tekście Absolute by na niego nachodził.
+- **Do budowy we Framerze (propozycje, czekają na Piotra):** (1) Materials i Statement jako jedna sekcja z dwiema kolumnami, bo zdjęcie Herd wystaje 160 px w górę ponad ramkę Statement; (2) ramki Piotra mają 1120 px, czyli są wrapperami; section dochodzi wokół, na całą szerokość, z paddingiem; (3) wiersze Recognition jako stacki, żeby zawijały się na telefonie, kreska z kropką Absolute.
+- Zrzut: `about-warianty-6-2026-12-29/about-trzy-szerokosci.jpg`. We Framerze nic nie zmieniono.
+
 ## 2026-12-29 - Owl Spirit: polska nazwa „Duch Sowy” i 2 zdjęcia w galerii - ✅ zrobione, nieopublikowane
 - **Nazwa (Piotr):** „Nazwę polską tego projektu ustaw na Duch Sowy”. Praca `LoOLLOTyE`: pole Title `W9dTpoMPQ` „Owl Spirit” → „Duch Sowy” (to ono stoi nad angielskim nagłówkiem na stronie pracy), pole Original title `MAbF_B5jn` „Duch sowy” → „Duch Sowy”; tak samo alt okładki, alt zdjęcia w widoku List i alt „Back 6” (`r0up37TxB`). Angielska nazwa „Owl Spirit” i adres `duch-sowy` bez zmian. W plikach źródłowych (`content/sources/`) zostaje stara pisownia, bo to zapis portfolio.
 - **Zdjęcia (Piotr):** z trzech przysłanych dodane dwa do Project page gallery `LQu8DwI5z`: sowa i osoba na gałęzi, sowa z bliska i nieostra osoba w czapce. Oba przycięte przed wgraniem do 3:2 (1080 × 720). Są do podmiany.
