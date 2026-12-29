@@ -5,6 +5,19 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - Slajder na stronie pracy: szerokość ramki ze zdjęcia - ✅ zrobione, nieopublikowane
+- **Piotr:** miejsce na zdjęcie ma się samo dopasować do jego szerokości, bez białych boków. Zrobione natywnie, bez kodu, w szablonie `U0KYpEZeK`: sekcja `dWVOC4Yms`. Wysokość wszystkich zdjęć i odstęp (24 px) są stałe, szerokość wynika ze zdjęcia (Width: Fit Image).
+- **Stary slider** `O0sT1rw3z` (stałe ramki 3:2 z paralaksą) zostaje ukryty jako zapas. Powrót: włączyć go warunkiem „Project page gallery > 3” i ukryć nowy. W nowym nie ma paralaksy wewnątrz zdjęć.
+- **Jak działa:** pasek `HIafirKWq` jest dosunięty do prawej, więc ostatnie zdjęcie zawsze kończy równo z marginesem. Niewidoczna miniatura 1:5 `TSskGp4Si` z tymi samymi zdjęciami ustala długość scrolla. Trigger `fq0bgiuqv` daje stałe tempo. Wysokość sekcji musi być Auto na każdym breakpoincie (sztywne 350vh na tablecie psuło start).
+- **Ograniczenia:** na starcie pierwsze zdjęcie może stać do ok. 35 px obok marginesu, zależnie od szerokości okna (Płomyki, same kwadraty: do ok. 100 px przy 1920). Suma proporcji czterech zdjęć do ok. 6,3; cztery panoramy wymagałyby dłuższego triggera.
+- **Więcej niż 4 zdjęcia:** da się, trzeba podnieść limit w `tDzBDF9OV` i `e3YDM24Qu` oraz wydłużyć trigger. Na razie niewdrożone.
+- **Sprawdzone w Preview:** Trace, Singers, New Species, Little Flames, Animal, Solar Creature, Small-Scale Sculptures przy 1192 px; Trace też w układzie komputerowym (ok. 1230 px) i na telefonie, Little Flames na tablecie 850 i telefonie 390. Szersze ekrany tylko policzone.
+- **Trace:** zdjęcie z białymi bokami zastąpione oryginałem 1080 × 1144.
+
+## 2026-12-29 - Trace: dwa szerokie zdjęcia; Singers from Cered: 3 zdjęcia w galerii - ✅ zrobione, nieopublikowane
+- **Trace (Piotr):** Photo 1 = „Ślad_02” z włączonym „show whole bottom”, Photo 2 = kadr ścieżki popiołu (to samo zdjęcie jest też trzecie w galerii). Oba mają 1067 px, więc są próbne.
+- **Singers from Cered (Piotr):** z czterech dodane trzy: maska z bliska, ciemna głowa, ciemna postać nad stawem; do podmiany. Pominięte trzy postaci na łące, prawie identyczne z dotychczasowym. Nie wiadomo na pewno, czy ciemna postać to ta praca: zapytać Ewę.
+
 ## 2026-12-29 - About: główna makieta + tablet i telefon (Figma) - 🟡 tablet i telefon czekają na ocenę Piotra
 - **Główna makieta About: `1187:2` „About - Desktop 1200”.** Piotr sam podzielił ją na sekcje; ramki nazwane: Artist / Materials / Statement / Media / Biography / Recognition section, w nich „... text”, Recognition list, Footer. Układ bez zmian.
 - **Tablet 810 `1194:2`, Phone 390 `1194:361`** (obok, te same nazwy ramek). Padding 24 / 16, style tekstowe z ED Official (Serif XL 40 / 36, L 32 / 30, M 26 / 24, XS 20 / 18, Sans Buttons 15 / 14, Sans S 14 / 13).
