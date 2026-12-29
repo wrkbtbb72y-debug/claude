@@ -5,7 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2026-12-29 - Przejście Work i About: warianty „najpierw tekst” - 🟡 tylko podgląd, czeka na wybór Piotra (Framer bez zmian)
+## 2026-12-29 - Przejście Work i About: wdrożony wariant B (najpierw tekst, potem cała reszta) - ✅ wybór Piotra, nieopublikowane
+- **Piotr:** „ja bym chciał ten wariant B”. Zastępuje opóźnienia „napisy po rysunkach” z wcześniejszego wpisu z 29.12.
+- **Start (Appear, Work, About `/3.-about`, robocza About, wszystkie breakpointy):** podpis 0,3 s, nagłówek 0,4 s, rysunki i druga sekcja razem 1,1 s. Czasy trwania, droga i krzywe bez zmian. Linia ziemi jest od razu.
+- **Work:** opóźnienie drugiej sekcji jest na ramce `Ka5q2LxFK` „work list” (nowy Appear 1,1 s / 1,6 s / y 60). `c71iNjLDr` i `uUEzf1run` zostały z delay 0, żeby przełączanie Grid / List nie czekało. **Tych dwóch nie opóźniać.** Przełącznik `zJWrx6eck` ma nowy Appear 1,1 s / 0,6 s (samo opacity) i wchodzi z rysunkami.
+- **Nagłówek:** warianty „(po rysunkach)” w `zZDztY6c6` mają teraz delay 0,4 s. Nazwa wariantów jest myląca (dziś są przed rysunkami), ale nie zmieniana.
+- **Powrót:** podpis 0,6, nagłówek 0,75, rysunki 0,3, druga sekcja About 0; na Work usunąć Appear z `Ka5q2LxFK` i `zJWrx6eck`.
+- **Sprawdzone w Preview na zrzutach w trakcie ruchu:** Work i About 1200, 974 i 390, robocza About 974; na Work także przełączenie Grid na List i obrazek przy hoverze listy (1200). **Nieoglądane w ruchu:** robocza About 1200 i 390, Work Mobile large (te same ustawienia, odczytane), Safari.
+
+## 2026-12-29 - Przejście Work i About: warianty „najpierw tekst” - ✅ Piotr wybrał B (wpis wyżej)
 - **Piotr:** kolejność mu nie pasuje; na Home pierwszy jest napis, a na Work i About odwrotnie. Chce zobaczyć wariant: najpierw podpis i nagłówek, potem cała reszta. To odwraca wcześniejszą zgodę z 29.12 (napisy po rysunkach), ale wdrożenie dopiero po wyborze.
 - **Przyczyna:** nie tylko intro. Druga sekcja (Work `c71iNjLDr` / `uUEzf1run`, About `Zl7x1yq0C`) ma Appear bez opóźnienia, więc rusza jako pierwsza; potem rysunki 0,3 s, podpis 0,6 s, nagłówek 0,75 s.
 - **Podgląd:** https://claude.ai/artifact/6yDwbeg4DRWFDW8VvgZCMv, film i pliki strony: project-files `ewa-dabrowska/przejscie-work-about/`.
