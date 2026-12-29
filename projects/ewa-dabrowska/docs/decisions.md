@@ -9,7 +9,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Przyjęte wartości (Piotr 29.12: „ta prędkość pojawiania się tych drugich sekcji przy zmianie strony jest ok”):** start 1,1 s, droga 30 px, czas 0,9 s, krzywa [0.33,1,0.68,1]. Nie zmieniać bez prośby.
 - **Piotr:** druga sekcja po wczytaniu strony pokonuje za długą drogę i ruch jest za gwałtowny; skrócić, żeby był bardziej „szlachetny”.
 - **Appear na Work `Ka5q2LxFK`, About `Zl7x1yq0C`, roboczej About `gIyXaiMER` (wszystkie breakpointy):** droga 60 → 30 px, czas 1,6 → 1,8 → **0,9 s** (Piotr o 1,8 s: „strasznie wolny”), krzywa [0.16,1,0.3,1] → [0.33,1,0.68,1] (stara robiła prawie całą drogę w pierwszej chwili, stąd szarpnięcie). Start 1,1 s i kolejność z wariantu B bez zmian.
-- **Przełączanie Grid / List** (`c71iNjLDr`, `uUEzf1run`) ma dalej stary wjazd 60 px / 1,6 s, bo uwaga dotyczyła wczytania strony. Czy dać tam nowy, Piotr jeszcze nie zdecydował.
+- **Przełączanie Grid / List** (`c71iNjLDr`, `uUEzf1run`): od 29.12 (Piotr głosem: „tak”) ten sam wjazd, 60 → 30 px, 1,6 → 0,9 s, ta sama krzywa, **start od razu (delay 0)**, wszystkie 4 breakpointy. Do oceny Piotra. Uwaga: `uUEzf1run` ma własny Appear na każdym breakpoincie, więc zmieniać go osobno na każdym. Sprawdzone w Preview na 1200 i 390.
 - **Sprawdzone w Preview na zrzutach w trakcie ruchu:** Work i About 1200 i 390, robocza About 1200 i 850. Na roboczej 1200 zdjęcie stoi pod linią intro, a tekst dalej się zatrzymuje. **Nieoglądane:** Work i About na tablecie, robocza na telefonie (te same ustawienia). Wersja 0,9 s obejrzana tylko na 1200 (trzy strony).
 
 ## 2026-12-29 - Adresy `/work` i `/about` przywrócone, druga publikacja - ✅ wybór Piotra na karcie, opublikowane
