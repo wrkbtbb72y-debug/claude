@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - Slajder: zdjęcia znów przesuwają się w ramkach - ✅ zrobione, nieopublikowane, Piotr jeszcze nie ocenił
+- **Piotr:** „a nie da sie zrobic tak, by jednak sie przesuwały wewnatrz ramek?”. Da się, bez kodu. W szablonie `U0KYpEZeK` działa teraz sekcja `fKsVgOpXJ`, szerokość ramki dalej wynika ze zdjęcia.
+- **Budowa:** niewidoczne zdjęcie `zBnjrWXWe` (Fit Image, wysokość 86 %) daje szerokość; na nim ramka `NsKfiwQNb` (116,28 % wysokości, Overflow: Clip, nie Hidden, bo Hidden psuje sticky), w niej obraz `zHWXQNwqA` (116,28 % szerokości) z efektem scroll x od -34 do 34 px (tablet od -21 do 21), cel `hZupDg_xH`. Alt ma tylko zdjęcie dające szerokość.
+- **Koszt:** w każdej chwili schowane jest ok. 14 % szerokości zdjęcia (część boków odsłania się przy ruchu), z góry i z dołu nic. Na telefonie zdjęcia stoją całe, jedno pod drugim, bez ruchu.
+- **Zapas:** `dWVOC4Yms` (bez ruchu, całe zdjęcia) ukryty. Powrót: włączyć go warunkiem „Project page gallery > 3” i ukryć `fKsVgOpXJ`.
+- **Sprawdzone w Preview:** 7 prac ze slajderem na 1200 (Trace i Singers na 1440), 850 i 390. **Niesprawdzone:** okna szersze niż 1440 oraz to, czy przeglądarka pobiera to samo zdjęcie w dwóch rozmiarach (w Preview nie da się tego odczytać; sprawdzić po publikacji).
+
 ## 2026-12-29 - Nowe About zbudowane we Framerze na stronie roboczej - 🟡 nieopublikowane, Preview niesprawdzone, Piotr jeszcze nie ocenił
 - **Zgoda Piotra („ok”, 29.12):** trzy poprawki na makiecie telefonu i budowa na osobnej stronie. Strona `/about-robocza` (`udbQn9qUn`) w ED Official, kopia `/3.-about`. Obecne About `py5pHOe8e` bez zmian (porównane przed i po). Bez kodu.
 - **Poprawki makiety telefonu `1194:361`, w nawiasie poprzednie wartości:** wysokość 5393 (5497, biel pod stopką usunięta); prawa krawędź rysunków 374, czyli margines 16 px (All-Nourisher 351, Singers 358, Planetnik 345); odstęp tekst - zdjęcie w Media 32 px (29).
