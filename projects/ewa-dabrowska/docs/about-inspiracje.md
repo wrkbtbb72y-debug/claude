@@ -70,3 +70,21 @@ Warianty 1-3 w klimacie inspiracji (po obejrzeniu strony przerysowane: zdjęcie 
 - Piotrowi podoba się rysunek liniowy dzika (ikona `content/ikony/herd.svg`) - używać w części wariantów.
 - Makiety w plikach projektu `ewa-dabrowska/about-uklad/runda-2/`: A schodki 01-03 (jak dawny wariant 2), B trzy kolumny pod kreską, C wiersze (duża nazwa z lewej, treść z prawej), D duże zdania szeryfem różnie wyrównane, E Media jako lista słów + Themes i Materials obok. Wybór układu kategorii: czeka na Piotra.
 - Dodany wariant **F** (prośba Piotra): początek jak w dawnym wariancie 1 - duże zdanie wyśrodkowane, zdjęcie obok, lekko nachodzi; niżej trzy kategorie w kolumnach ustawionych schodkowo, z rysunkiem dzika.
+
+## 6 wariantów 2026-12-29 (Figma, strona About `822:2`, Desktop 1200) - czeka na wybór Piotra
+
+Nad starszymi makietami (x od -1415, y -20200). Intro i sekcja „The Artist” wszędzie takie same (lead 28 px jak we Framerze). Bez kodu do zrobienia we Framerze.
+
+| Wariant | ID | Co pod spodem | Zyskuje | Traci |
+|---|---|---|---|---|
+| 1 Jak strona projektu | `1150:2` | zdanie z rysunkiem stojącym na zdjęciu, bio + portret, zakładki z pionowymi kreskami | wspólny język z Work, gotowe klocki | najmniej zaskakuje |
+| 2 Procesja rysunków | `1151:2` | 5 rysunków na jednej linii = Media, duże zdania, zdjęcie na całą szerokość, materiały w kolumnach | nawiązuje do intro | trudny rząd na telefonie |
+| 3 Zielnik materiałów | `1151:461` | siatka 3 × 2 zdjęć prac w rysowanych ramkach | materiały widać na pracach | powtarza trochę Work |
+| 4 Przyklejony portret | `1151:888` | portret sticky z lewej, bio i kategorie z prawej | najczytelniejszy | spokojny, efekt dopiero w ruchu |
+| 5 Trzy sceny | `1151:1313` | 3 zdjęcia 1200 × 800 z białym tekstem na dole, bio na środku | najmocniejszy obraz | tekst na zdjęciach, ciężkie pliki |
+| 6 Spacer | `1151:1682` | rozsypane zdjęcia, teksty i rysunki | swobodny rytm jak Home | najwięcej pracy na tablet i telefon |
+
+- Zrzuty: pliki projektu `ewa-dabrowska/about-warianty-2026-12-29/`.
+- Zdjęcie z pracowni w Orońsku jest tymczasowe (po Gemini), podmienić na oryginał.
+- Uwaga do wariantu 3: Obsesja i Girl with a Bun są ukryte na Work; Obsesja bez zatwierdzonego tytułu angielskiego (Piotr 28.12: na razie nie pokazywać na widocznej stronie). Planetnik ma tylko małe zdjęcie (601 × 801).
+- Uwaga do wariantu 2: przypisanie Singers from Cered do „Music and singing” to pomysł Claude (w bazie to land art), do potwierdzenia u Ewy.
