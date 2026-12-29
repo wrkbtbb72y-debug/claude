@@ -1155,3 +1155,5 @@ Paralaksa zdjęć (29.12): ramka z przycinaniem i elementId `photo-<nazwa>`, w �
 | Herd | `vzXZsQq96` | `xeHDj9TKL` | `T5znmjpp1` | -15, -10, ukryte | -14/-5/14 | -9/-5/9 | - |
 | Portret | `voa1lqFli` | `t8WX41IOm` | `nbnHNnpzC` | -22, -14, -14 | -21/-2/21 | -13/-3/13 | -13/-2/13 |
 | Rain Dance (wyłączona, wartości 0) | `jG6nsee3D` | `k0TAt8zc8` | `o2g2Lgpwq` | 0 | 0 | 0 | 0 |
+
+Ruch całego zdjęcia Herd (29.12, w `RrauSlQzk`): ramka `vzXZsQq96` siedzi w slocie `dRg5eP5i6` „Herd - miejsce w układzie” (trzyma szerokość i efekt pojawiania). Scroll Transform y na `vzXZsQq96`: Desktop 220/220/0, Tablet 160/160/0. Start: `JTWwbRGZQ` (w slocie), koniec: `u6WhCNbOs` (100vh, w `Lv_St1jxy` absolute, top = góra akapitu Materials: 66 px Desktop, 62 px Tablet; po zmianie układu tekstu poprawić top). Wyłączenie: y = 0.
