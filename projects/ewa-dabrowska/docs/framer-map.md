@@ -1158,6 +1158,8 @@ Paralaksa zdjęć (29.12): ramka z przycinaniem i elementId `photo-<nazwa>`, w �
 
 Ruch całego zdjęcia Herd (29.12, w `RrauSlQzk`): ramka `vzXZsQq96` siedzi w slocie `dRg5eP5i6` „Herd - miejsce w układzie” (trzyma szerokość i efekt pojawiania). Scroll Transform y na `vzXZsQq96`, dwa kroki: Desktop 160 → -190, Tablet 115 → -120, cel drugiego kroku: `JTWwbRGZQ` „trigger herd move (150vh)” (absolute, top 0 w slocie). Ruch trwa, dopóki wyzwalacz wchodzi na ekran od dołu: od jego górnej do dolnej krawędzi, więc wysokość wyzwalacza = długość ruchu. Krok pośredni z celem 1 px nie działał jako start. Tempo: większa różnica y = szybciej. Wyłączenie: y = 0. W Preview po zmianie rozmiaru okna trzeba odświeżyć podgląd, inaczej zdjęcie stoi w złym miejscu.
 
+Ruch całego zdjęcia Rain Dance (29.12, `/about-robocza`, wzór jak Herd): slot `jAZaYrdzh` „Rain Dance - miejsce w układzie” (trzyma szerokość 9fr / 42fr / 100% i efekt pojawiania) → zdjęcie `jG6nsee3D` (100%, Scroll Transform, 2 sekcje: Desktop y 160 → -237, Tablet 115 → -151, Phone 0 → 0) + trigger `aiB0ryz4k` „trigger rain dance move (170vh)” (absolute, 1 px × 170vh). Wysokość triggera = długość ruchu; przy zmianie wysokości trzeba przeliczyć y, inaczej zmieni się prędkość.
+
 ## Nazwy warstw intro (ED Official, 2026-12-29)
 
 Na wszystkich trzech stronach te same nazwy; przy nowym intro użyć ich ponownie.
