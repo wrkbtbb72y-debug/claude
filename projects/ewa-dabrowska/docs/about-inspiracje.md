@@ -101,7 +101,7 @@ Na prawo od wariantu 6. Wspólne: siatka 12 kolumn (odstęp 24, boki 40, zapisan
 | 6D Coraz bliżej | `1154:1488` | zdjęcia rosną od stada w lesie po twarz Ewy | zdjęcie 4 / 6 / 8 / 12, tekst od lewej | pełna szerokość, rośnie wysokość |
 | 6E Linia nad zdjęciem | `1156:2` | zdjęcie wisi na linii; tytuł, tekst i stojący na linii rysunek razem obok zdjęcia, na zmianę z prawej i z lewej | 7 + 4 na zmianę, 200 px między sekcjami, 24 px nad i pod linią oraz pod tytułem | rysunek na linii, tytuł, tekst, zdjęcie |
 | 6C2 Pień, dopracowany | `1160:2` | ciągły pień do linii ziemi; z pnia wyrasta gałąź, nad nią rysunek, pod nią tytuł i tekst, zdjęcie po drugiej stronie; Recognition: lata z lewej, nagrody z prawej na gałązkach | 5 + pień 2 + 5, 200 px między rozdziałami, 24 px nad i pod gałęzią | pień przy lewej krawędzi, wszystko w jednej kolumnie |
-| 6F Spacer z marginesami | `1164:2` | słowa idą lewą stroną, zdjęcia mijasz po drodze, raz z daleka, raz z bliska; po prawej tylko teksty bez nagłówków | zdjęcia na 3, 4, 5, 6, 7, 12 kolumn; sąsiednie nigdy tej samej szerokości; 200 px między sekcjami, 24 px od rysunku do zdjęcia, 12 px do podpisu | nagłówek, tekst, zdjęcia pod spodem: duże na całą szerokość, małe na pół ekranu |
+| 6F Spacer z marginesami | `1164:2` | rozsypane zdjęcia z wariantu 6 (te same, ta sama kolejność i rozmiary) na siatce; nagłówki z tekstem zawsze po lewej, po prawej zdania bez nagłówków | zdjęcia na 3, 6, 7 i 8 kolumn; 200 px między sekcjami, 24 px od rysunku do zdjęcia, 48 px od tekstu do zdjęcia pod nim | nagłówek, tekst, zdjęcia pod spodem: duże na całą szerokość, małe na pół ekranu |
 
 Zrzuty: pliki projektu `ewa-dabrowska/about-warianty-6-2026-12-29/`.
 

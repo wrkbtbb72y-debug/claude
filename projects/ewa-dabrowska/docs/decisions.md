@@ -7,8 +7,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ## 2026-12-29 - About: nowy wariant 6F „Spacer z marginesami” (Figma) - 🟡 czeka na wybór Piotra
 - **Piotr:** w wariancie 6 podobają mu się bardzo różne rozmiary i wymiary zdjęć. Chce to zachować, ale z paddingami bocznymi, dopracowanymi odstępami i tekstami po lewej i prawej; Materials, Media, Biography i Recognition razem z tekstem zawsze po lewej.
-- **6F `1164:2`** (osobna ramka; 6, 6E, 6C2 bez zmian): zdjęcia na 3, 4, 5, 6, 7 i 12 kolumn. Po prawej tylko teksty bez nagłówka: zdanie „Art that asks…”, zdanie o muzyce i rzeźbie (z bio), podpis Rain Dance. The Artist od linii intro, w tym samym układzie co reszta.
-- Doszły zdjęcia prac: Herd w lesie, Mr and Mrs Sponge, Solar Creature. We Framerze nic nie zmienione.
+- **Poprawka Piotra (ten sam dzień):** rozkład zdjęć ma być podobny jak w wariancie 6, bo ten mu się podobał.
+- **6F `1164:2`** (osobna ramka; 6, 6E, 6C2 bez zmian): te same 5 zdjęć co w 6, w tej samej kolejności i prawie tych samych rozmiarach. Pracownia i Rain Dance wsunięte w marginesy 40 px, zdjęcie w The Artist wisi na linii intro (548 × 660). Materials i Biography stoją z lewej nad zdjęciem, Media obok.
+- Po prawej teksty bez nagłówka: „Art that asks…” (36 px zamiast 48, nad Herd) i zdanie o muzyce i rzeźbie. Doszły podpisy Herd i Rain Dance. We Framerze nic nie zmienione.
 
 ## 2026-12-29 - About: sekcja „The Artist” dopasowana do reszty w 6E i 6C2 (Figma) - 🟡 czeka na wybór Piotra
 - **Piotr:** druga sekcja nie pasuje do reszty strony pod nią, można ją zmienić.
