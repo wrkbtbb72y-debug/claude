@@ -55,8 +55,10 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
   3. głowa z długim dziobem z bliska (w CMS kadr 1416 × 944)
   4. zbliżenie na czerwone gałęzie z niebieskimi i żółtymi plamami; slajder go nie pokazuje, ale **na próbę jest jako Photo 2**, szerokie zdjęcie
   5. mężczyzna w żółtej czapce niesie rzeźbę, z bliska; slajder go nie pokazuje
-  6. to samo z daleka, na ścieżce; slajder go nie pokazuje
-- **Podmienić:** zdjęcie główne, 830 × 681 (okładka, hover i pierwsze w galerii); ujęcie podobne do nr 1, ale ciemniejsze i z bliska.
+  6. to samo z daleka, na ścieżce (w CMS kadr 1416 × 944); **ostatnie, czwarte w slajderze**
+- **Kolejność w galerii (29.12):** 1, 2, 3, 6, 4, 5. Dawne zdjęcie główne usunięte z galerii.
+- **Okładka (kafelek Grid):** kadr 1240 × 1017 z szerokiego zdjęcia Piotra, rozmiar wystarczy.
+- **Podmienić:** dawna okładka, 830 × 681, została tylko w podglądzie po najechaniu na liście prac.
 - **Photo 1 (pierwsze szerokie):** plik od Piotra z 2026-12-29, 2688 × 1512, rozmiar wystarczy.
 - **Photo 2 (drugie szerokie):** próbne, 1416 px, nieostre na dużym ekranie; potrzebny plik od 2400 px.
 - **Dodać:** 1 pionowe.
