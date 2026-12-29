@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - About: kopia wariantu 6 z luźnymi elementami `1180:2` (Figma)
+- **Piotr:** chce sam dowolnie przestawiać elementy, bez ramek i auto layoutu. Kopia stoi na prawo od `1146:1799`; oryginał bez zmian.
+- Jedna ramka strony, w niej 64 luźne elementy z opisowymi nazwami. Każdy rysunek liniowy to jedna grupa. Piotr będzie ją zmieniał ręcznie, więc przed pracą nad About odczytać jej aktualny stan i zapytać, która makieta obowiązuje.
+
 ## 2026-12-29 - About: wysokości zdjęć w pełnych liczbach, wariant 6 na siatce `1146:1799` (Figma)
 - **Piotr:** wysokości zdjęć bez ułamków, szerokości bez zmian, zdjęcia można przycinać.
 - Ewa z dzikiem 716, pracownia 482, Herd 403, Rain Dance 428, portret 685, kadr wideo w stopce 373. Odstępy w pionie też całkowite. We Framerze nic nie zmienione.
