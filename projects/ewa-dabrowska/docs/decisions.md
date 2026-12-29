@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - Praca nazywa się „Kropemann”, wszędzie tak samo (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- **Piotr:** „Kropemann - to jest oficjalna, poprawna nazwa tego projektu”, „upewnij się, że wszędzie na stronie”. Wcześniej było „Kroppemann” (Title) i „Kroppemaan” (Title EN, opis, alty).
+- **Zmienione w CMS Works `PC9Kixkxd`:** Title, Original title, Title (EN), Description, wszystkie alty (10), pole Key oraz slug `kroppemann` → **`kropemann`**. Zmienione też nazwy warstw `HuUzEpzlF` i `sRNpiAFws`.
+- **Linki:** Work, Previous / Next i tytuł strony w przeglądarce biorą nazwę i adres z CMS, ręcznie wpisanych linków do starego adresu nie ma. Po publikacji stary adres `…/kroppemann` przestanie działać; przekierowania nie dodano.
+- **Przeszukany cały ED Official** (strony ze wszystkimi szerokościami, komponenty, CMS, tytuły stron): stara pisownia została tylko w nazwach 6 plików SVG (`kroppemaan-*.svg`, strona Design), niewidocznych na stronie.
+- **W repo zostaje stara pisownia:** transkrypcja portfolio, stare wpisy w tym pliku i kopia CMS z 28.12. ED robocze bez zmian.
+- Obejrzane na canvasie: strona pracy i Work (Grid) na wszystkich szerokościach, Next project na Owl Spirit na komputerze. Preview niesprawdzone.
+
 ## 2026-12-29 - New Species: pierwsze szerokie zdjęcie bez ucinania dołu, zgody na zdjęcia - ✅ zrobione, nieopublikowane
 - **Piotr:** nie ucinać tego zdjęcia od dołu; ma zgody na wszystkie zdjęcia. Dopiski o zgodach, autorach i AI usunięte z listy, nie wracać do tego.
 - Nowe pole CMS „Photo 1: show whole bottom (no parallax)” `bHN3myB4c` (domyślnie wyłączone, włączone tylko w New Species). Włączone pokazuje drugi wrapper `Nag6UegRV` ze zdjęciem `rJYAtVS1K` dosuniętym do dołu, bez paralaksy; zwykły wrapper `g4IWnZW93` jest wtedy ukryty. Inne prace bez zmian.

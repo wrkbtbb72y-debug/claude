@@ -30,7 +30,7 @@
 | Wirowanie (`wirowanie`) | Wirowanie Ewy Dąbrowskiej i Jana Sajdaka | Article | Defabryka | 12 October 2020 | PL | https://defabryka.pl/wirowanie-ewy-dabrowskiej-i-jana-sajdaka/ |
 | Micro Voyagers (`micro-voyagers`) | Nowe projekty Ewy Dąbrowskiej | Article | Defabryka | 25 September 2020 | PL | https://defabryka.pl/nowe-projekty-ewy-dabrowskiej/ |
 | Ślad (`slad`) | Ślad (tekst z katalogu: Marta Ryczkowska) | Exhibition | Landart Festiwal | | PL (jest też EN: `/landart_realization/the-trace/`) | https://landart.lubelskie.pl/landart_realization/slad/ |
-| Kroppemann (`kroppemann`) | 2019 was een heerlijke zomer | Blog | Stunzel.nl | 2 September 2019 | NL | https://stunzel.nl/2019/09/2019-was-een-heerlijke-zomer/ |
+| Kropemann (`kropemann`) | 2019 was een heerlijke zomer | Blog | Stunzel.nl | 2 September 2019 | NL | https://stunzel.nl/2019/09/2019-was-een-heerlijke-zomer/ |
 | Do Siebie (`do-siebie`) | Nagroda im. prof. Karola Stryjeńskiego | Award | ASP w Warszawie | | PL | https://asp.waw.pl/towarzystwo-przyjaciol-asp-w-warszawie/tp-asp-nagroda-im-prof-karola-stryjenskiego/ |
 | Państwo Gąbczakowie (`panstwo-gabczakowie`) | Wyjście z akademii | Article | Czas Kultury (Anna Bartosiewicz) | 24 August 2017 | PL | https://czaskultury.pl/czytanki/wyjscie-z-akademii/ |
 
@@ -48,7 +48,7 @@ Nie znaleziono to nie dowód, że tekstów nie ma. Ewa może mieć wycinki albo 
 - **Pełzacze:** teksty o festiwalu w Zawoi wymieniają Ewę tylko na liście artystów, bez tej pracy: „Land art pod Diablakiem”, Dzikie Życie, October 2021, https://dzikiezycie.pl/archiwum/2021/pazdziernik-2021/land-art-pod-diablakiem · https://zawoja.pl/festiwal-land-art-sztuka-w-objeciach-babiej-gory/ (9.08.2021) · https://www.bpn.babia-gora.pl/festiwal-land-art-w-zawoi/ (19.08.2021).
 - **Płanetnik:** „Na pikniku z Płanetnikiem”, Fundacja Mapa Pasji, 21 August 2023, https://mapapasji.pl/na-pikniku-z-planetnikiem/. Pisze o instalacji w skansenie w Zawoi zrobionej przez „artystów land artu”, bez nazwisk. Prawdopodobnie ta rzeźba; potwierdzić u Ewy.
 - **Stado:** Ouest-France, 28 June 2024 (myli tytuł pracy z imieniem artystki), https://www.ouest-france.fr/culture/arts/deuxieme-edition-de-la-foret-monumentale-pres-de-rouen-quatre-kilometres-a-la-rencontre-des-geants-3ea36cce-355d-11ef-9b10-5a27d20f46dc
-- **Kroppemann:** lista prac 2019 (tylko tytuł i nazwisko), https://kunstroute-kyllburg.de/kunstwerke-2019/
+- **Kropemann:** lista prac 2019 (tylko tytuł i nazwisko), https://kunstroute-kyllburg.de/kunstwerke-2019/
 - **Do siebie:** ten sam tekst Radia UWM FM co przy Wszechkarmicielce opisuje dyplom, ale z błędnym tytułem „Dla siebie”.
 - **Odrzucone:** defabryka „Sajdak i Dąbrowska na Kunstroute Kyllburg” (opisuje ptaki, czyli „Family” Jana Sajdaka, nie „Animal”).
 - **Nie dało się otworzyć:** strona dyplomu „Do siebie” https://comingout2018.asp.waw.pl/?graduates=ewa-dabrowska, tekst Kukbuka o weekendzie 16-17 maja (Homo empathicus?), filmy YouTube o festiwalu w Zawoi.
@@ -59,4 +59,4 @@ Nie znaleziono to nie dowód, że tekstów nie ma. Ewa może mieć wycinki albo 
 - **Żywiciało:** wystawa wspólna z Izą Jadach (kurator Leszek Golec).
 - **Państwo Gąbczakowie:** Czas Kultury podaje lata 2015-2017, CMS 2014, artysci.rzezba-oronsko.pl „Unideal body” 2015.
 - **Animal:** strona Kunstroute opisuje dużą samicę z młodym.
-- **Kroppemann:** organizator pisze „Kroppemaan”.
+- **Kropemann:** organizator pisze „Kroppemaan”; na stronie zawsze „Kropemann” (Piotr, 2026-12-29).
