@@ -1129,3 +1129,18 @@ main x6eNt3Oet
 ## ED Official: strona Design „Buttony” (2026-12-24)
 
 `MKTuKN2Vf`, ramka `nIye_EWX4`: przegląd wszystkich przycisków i linków w 8 sekcjach według wyglądu. Folder komponentów „Buttony” `RZE414gIS`. Szczegóły: decisions.md (2026-12-24).
+
+## `/about-robocza` - nowe About (od 2026-12-29, nieopublikowane)
+
+Strona `udbQn9qUn`, szablon Navi-Footer `eXZyJj6ik`. Breakpointy: Desktop `LH5uL6AnE`, Tablet `D0sBPJ5bx`, Phone `ZJEvfrc_8`. Main `IKk4Em6J8`.
+
+| Sekcja | Section | Wrapper | Ważne warstwy |
+|---|---|---|---|
+| Intro | `rfnYh_OGL` | `DDmSiT2Up` | jak na `/3.-about` |
+| Artist | `TmhBGgVWt` | `WWy9s1khW` | rząd `gIyXaiMER`, All-Nourisher `PS1CJ6KKO` (D/T, Absolute) |
+| Materials | `GXOezIpH8` | `qIskABzWz` | lewa `D1FLDcjKU` (zdjęcie `HgzxSUhIL`, Statement `XsMoQjgNR`, All-Nourisher tylko telefon `lPtX8rpHc`), prawa `RrauSlQzk` (Herd `vzXZsQq96`, ukryty na telefonie) |
+| Media | `XsiNztoof` | `Bkr6o7sjy` | tekst `HVFnPLUhp`, zdjęcie `jG6nsee3D`, Singers D/T `UfzJxGwv7`, tylko telefon `b5STRFxDZ` |
+| Biography | `qyoTWdcz_` | `bajpZtFLy` | portret `voa1lqFli`, tekst `f87HaNPbV` |
+| Recognition | `uIxZap3sx` | `JIaeTRUsX` | lista `H3m5PKXNj`, kreska `UNtEZFZsG`, kropka `Kp2DUWdNh`, Planetnik `O6CS9WxgA` |
+
+Triggery intro `eht9duDrU` i kotwica contact `ysBip4qVg` są na końcu main.
