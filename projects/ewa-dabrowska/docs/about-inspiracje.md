@@ -105,6 +105,14 @@ Na prawo od wariantu 6. Wspólne: siatka 12 kolumn (odstęp 24, boki 40, zapisan
 
 Zrzuty: pliki projektu `ewa-dabrowska/about-warianty-6-2026-12-29/`.
 
+**Siatka wariantu 6 (`1146:1799`, 1200 px).** Kolumna 71,33 px; początki kolumn: 40, 135, 231, 326, 421, 517, 612, 707, 803, 898, 993, 1089.
+1. 12 kolumn, odstęp 24, boki 40. Każdy element zaczyna się od krawędzi kolumny.
+2. Teksty zaczynają się w kolumnie 1 albo 9 (lata nagród w 8). Nagłówek równo z górą zdjęcia lub listy obok.
+3. Zdjęcia mają 3, 6 albo 7 kolumn i nie wychodzą poza boki.
+4. 140 px między sekcjami, 24 px od rysunku do zdjęcia i od nagłówka do tekstu.
+5. Rysunek stoi nad zdjęciem albo pod tekstem, wtedy równo z dołem zdjęcia lub listy obok.
+Zdanie „Art that asks…” stoi w połowie wysokości między pracownią a Media.
+
 **Ruch w 6C2 (propozycje, natywnie, bez kodu; nic nie wdrożone).** Podgląd: https://claude.ai/artifact/WgHyQUwGuhwX24qbjMMtp8, pliki `ewa-dabrowska/about-6c2-ruch/`.
 1. Pień i gałąź rysują się, gdy rozdział wjeżdża na ekran: Vector Set → Stroke w komponencie, start przez Scroll Variant (M2 7.14, 7.15). Pień w odcinkach, po jednym na rozdział. Polecane.
 2. Po gałęzi rysuje się rysunek, potem wchodzą tytuł i tekst, a zdjęcie wysuwa się od strony pnia: opóźnienia w tym samym komponencie, Appear (M2 7.01-7.11). Polecane.
