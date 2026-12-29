@@ -16,7 +16,6 @@ Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania d
 | Singers from Cered | jedyne zdjęcie, 857 × 566 | 2 poziome, 1 pionowe, galeria |
 | Trace (Ślad) | jedyne zdjęcie, 783 × 575 | 2 poziome, 1 pionowe, galeria |
 | Billboard | jedyne zdjęcie, 738 × 487 | 2 poziome, 1 pionowe, galeria |
-| New Species (Nowy gatunek) | jedyne zdjęcie, 830 × 681 | 2 poziome, 1 pionowe, galeria |
 
 ## Animal (Zwierzę)
 - **Podmienić, słaba jakość:** cztery zdjęcia z Instagrama dodane 2026-12-29 do Project page gallery:
@@ -46,6 +45,18 @@ Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania d
 - **Dodać:** 2 poziome i 1 pionowe do górnej części strony pracy.
 - **⚠ Przed publikacją:** zgoda osoby ze zdjęcia nr 2, autor zdjęć i podpis.
 
+## New Species (Nowy gatunek)
+- **Podmienić, słaba jakość:** sześć zdjęć dodanych 2026-12-29 do Project page gallery (oryginały to kwadraty 1416 × 1416):
+  1. obie rzeźby w całości, jasny las (w CMS kadr 1416 × 944)
+  2. głowa z grzebieniem z bliska (w CMS kadr 1416 × 944)
+  3. głowa z długim dziobem z bliska (w CMS kadr 1416 × 944)
+  4. zbliżenie na czerwone gałęzie z niebieskimi i żółtymi plamami; slajder go nie pokazuje
+  5. mężczyzna w żółtej czapce niesie rzeźbę, z bliska; slajder go nie pokazuje
+  6. to samo z daleka, na ścieżce; slajder go nie pokazuje
+- **Podmienić:** zdjęcie główne, 830 × 681 (okładka, hover i pierwsze w galerii); ujęcie podobne do nr 1, ale ciemniejsze i z bliska.
+- **Dodać:** 2 poziome i 1 pionowe do górnej części strony pracy.
+- **⚠ Przed publikacją:** zgoda mężczyzny ze zdjęć nr 5 i 6, autor zdjęć i podpis. Bez zgody usunąć nr 5 i 6 z CMS.
+
 ## Częściowo uzupełnione
 - **To Myself (Do siebie):** dodać 2 poziome (mamy jedno: profil 1920 × 1080, w polu Gallery). Podmienić małe: 593 × 1053 i 508 × 903.
 - **Mr and Mrs Sponge (Państwo Gąbczakowie):** dodać 2 poziome (są tylko pionowe). Podmienić: 666 × 801 oraz 801 × 534, które leży na boku.
@@ -72,6 +83,7 @@ Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania d
 - [ ] Animal: cztery osoby na zdjęciu, autor czterech zdjęć
 - [ ] Leaves: osoby na dwóch zdjęciach, autor trzech zdjęć
 - [ ] Little Flames: osoba z aparatem na jednym zdjęciu, autor trzech zdjęć
+- [ ] New Species: mężczyzna na dwóch zdjęciach, autor sześciu zdjęć
 - [ ] The All-Nourisher i The Nursing Mother: Kaja Tarłowska
 - [ ] Herd: A. Aubry
 - [ ] Obsesja: autor zdjęć (gdy praca będzie pokazywana)
