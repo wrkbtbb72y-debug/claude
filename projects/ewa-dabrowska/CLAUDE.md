@@ -45,6 +45,7 @@ są względem tego folderu** (np. `docs/brief.md` = `projects/ewa-dabrowska/docs
 | `docs/decisions.md` | Log decyzji (co, dlaczego, kiedy) | Gdy coś wydaje się „dziwne” — może było celowe |
 | `docs/ustalenia/` | Dokument ustaleń z klientką (HTML → PDF, najnowsza wersja = najwyższy numer) | Gdy trzeba wysłać artystce aktualny stan ustaleń |
 | `docs/backlog.md` | Znane problemy i plan prac z priorytetami | Na start sesji roboczej |
+| `docs/lista-zdjec.md` | Zdjęcia do podmiany, dodania i znalezienia dla wszystkich prac + zgody | Przy zdjęciach prac i przed publikacją |
 | `docs/zaliczenie-klika.md` | **Wymagania zaliczenia kursu KLIKA** (21 punktów) ze statusami ✅ / 🟡 / ⬜ / ❓ | Gdy Piotr pyta, co zostało do zaliczenia; przy planowaniu prac; po każdej zmianie we Framerze, która spełnia punkt |
 | `docs/kurs-klika.md` | **Cały kurs Klika w skrócie** (zasady z numerami lekcji) + różnice względem naszych ustaleń | **Zawsze**, zanim powiesz, jak coś zrobić we Framerze, co mówi kurs albo że czegoś „nie da się” |
 | `docs/mapa-do-zrobienia.md` | **Mapa tego, co zostało** (wersja graficzna: https://claude.ai/artifact/GpWN34QkuKtWvtEXSjPLKx, dane w `tools/mapa/build.py`): punkty według stron i tematów ogólnych, z terminem (31.12 / później / decyzja) | Gdy Piotr pyta, co zostało; po zamknięciu lub dodaniu punktu |

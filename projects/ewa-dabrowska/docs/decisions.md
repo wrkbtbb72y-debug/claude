@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - Animal: 4 zdjęcia w galerii + jedna lista zdjęć dla wszystkich prac - ✅ zrobione, nieopublikowane
+- **Piotr:** dodać cztery zdjęcia do Animal, zapamiętać, że są słabej jakości i do podmiany, i prowadzić jedną listę zdjęć do podmiany, dodania i znalezienia dla wszystkich prac.
+- **CMS:** Animal `yNUF1oKTo`, pole Project page gallery `LQu8DwI5z`, po dotychczasowym zdjęciu; razem 5, więc na stronie pracy działa slajder. Alty po angielsku. Reszta pól bez zmian.
+- **Kolejność:** zdjęcie z czterema osobami jest ostatnie (piąte), bo slajder pokazuje 4 pierwsze, a zgody tych osób jeszcze nie ma. Sprawdzone w Preview (1192 px) i na zrzutach trzech breakpointów.
+- **Lista:** `docs/lista-zdjec.md`; zastępuje rozproszone punkty w `backlog.md`.
+
 ## 2026-12-29 - About: Recognition w układzie Piotra + 4 poprawki (Figma) - 🟡 czeka na „tak” Piotra
 - **Piotr** sam ułożył Recognition w `1182:2`: nagłówek i lista z lewej (kolumny 1-7), Planetnik z prawej. To jest kierunek, warianty A-I odpadają.
 - **Kopia z poprawkami `1187:2`** (makieta `1182:2` bez zmian): Planetnik 308 px (było 148), od góry nagłówka do końca listy, na środku kolumny tekstu Biography, kreska 1,3 px bez zmian; lista 24 px pod nagłówkiem (było 49); rok 2018 raz; 140 px do stopki (było 575); pusta ramka pod stopką ucięta.

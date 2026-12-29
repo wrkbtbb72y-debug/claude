@@ -1,0 +1,59 @@
+# Lista zdjęć do wszystkich prac: podmienić, dodać, znaleźć
+
+Jedna lista dla całej strony (prośba Piotra, 2026-12-29). Uzupełniana na bieżąco: nowe braki dopisywać tutaj, nie w `backlog.md`.
+Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania dla Piotra: https://claude.ai/artifact/29eED2hWcdszTovPqHqPyd (przed pracą nad listą sprawdzić, czy Piotr coś tam dopisał, i przenieść tutaj; nowe pozycje dopisywać w obu miejscach).
+
+**Czego potrzebuje strona pracy:** 2 zdjęcia poziome, 1 pionowe i galeria (4 zdjęcia albo więcej dają slajder, który pokazuje tylko 4 pierwsze, w kadrze 3:2).
+**Jakość:** najlepiej oryginały z aparatu, poziome od 2400 px szerokości (minimum 2000). Zdjęcia z Instagrama mają najwyżej 1440 px.
+**Oznaczenia:** „podmienić” = jest, ale za małe lub słabe; „dodać” = tego brakuje; „mamy” = plik jest, trzeba go tylko wstawić lub wybrać.
+
+## Najpilniejsze: na stronie jest tylko jedno małe zdjęcie
+| Praca | Podmienić na lepsze | Dodać |
+|---|---|---|
+| Planetnik | jedyne zdjęcie, pionowe, 601 × 801 | 2 poziome, galeria |
+| Little Flames (Płomyki) | jedyne zdjęcie, 740 × 629 | 2 poziome, 1 pionowe, galeria |
+| Leaves (Liście) | jedyne zdjęcie, pionowe, 598 × 797 | 2 poziome, galeria |
+| Reconstruction of a Tree (Rekonstrukcja drzewa) | jedyne zdjęcie, 869 × 638 | 2 poziome, 1 pionowe, galeria |
+| Whirling (Wirowanie) | jedyne zdjęcie, 769 × 800 | 2 poziome, 1 pionowe, galeria |
+| Singers from Cered | jedyne zdjęcie, 857 × 566 | 2 poziome, 1 pionowe, galeria |
+| Trace (Ślad) | jedyne zdjęcie, 783 × 575 | 2 poziome, 1 pionowe, galeria |
+| Billboard | jedyne zdjęcie, 738 × 487 | 2 poziome, 1 pionowe, galeria |
+| New Species (Nowy gatunek) | jedyne zdjęcie, 830 × 681 | 2 poziome, 1 pionowe, galeria |
+
+## Animal (Zwierzę)
+- **Podmienić, słaba jakość:** cztery zdjęcia z Instagrama dodane 2026-12-29 do Project page gallery:
+  1. zwierzę z bliska, drugie w tle (1440 × 1101)
+  2. dwa zwierzęta od tyłu, ciemny las (1080 × 826)
+  3. zwierzę z daleka między drzewami (1440 × 1101)
+  4. cztery osoby przy rzeźbie (1440 × 1100), ostatnie w galerii, slajder go nie pokazuje
+- **Podmienić:** zdjęcie główne, 904 × 664 (okładka, hover i pierwsze w galerii).
+- **Dodać:** 2 poziome i 1 pionowe do górnej części strony pracy.
+- **⚠ Przed publikacją:** ustalić zgodę czterech osób ze zdjęcia nr 4 oraz autora wszystkich czterech zdjęć i podpis. Bez zgody usunąć zdjęcie nr 4 z CMS.
+
+## Częściowo uzupełnione
+- **To Myself (Do siebie):** dodać 2 poziome (mamy jedno: profil 1920 × 1080, w polu Gallery). Podmienić małe: 593 × 1053 i 508 × 903.
+- **Mr and Mrs Sponge (Państwo Gąbczakowie):** dodać 2 poziome (są tylko pionowe). Podmienić: 666 × 801 oraz 801 × 534, które leży na boku.
+- **Owl Spirit (Duch sowy):** dodać drugie poziome.
+- **Kroppemaan:** dodać drugie poziome; obecne 1440 × 950 podmienić na większe.
+- **Crawlers (Pełzacze):** podmienić pionowe 767 × 1080 i poziome 1471 × 1080. Galeria na stronie pracy pusta.
+- **The All-Nourisher (Wszechkarmicielka):** pionowe to kadr 740 × 1080; mamy lepsze pionowe z całą maciorą (1080 × 1440, w polu Gallery), do decyzji Piotra. Poziome 1471 × 1080 i 1617 × 1080 podmienić na większe. ⚠ Zgoda i podpis Kai Tarłowskiej (2 zdjęcia).
+- **Herd:** poziome 1440 × 1080 podmienić na większe. ⚠ Zdjęcie A. Aubry (1481 × 1080): potwierdzić zgodę i podpis.
+- **Small-Scale Sculptures (Rzeźby kameralne):** dużo małych: 533 × 800, 598 × 413, 425 × 638, 558 × 800, 3 × 425 × 637, 558 × 801, 432 × 647. Dla 598 × 413 (bogini od tyłu) mamy 2400 × 1600 w folderze Piotra. Bogini od strony głowy jest w galerii dwa razy.
+
+## Zdjęcia wystarczą, drobne sprawy
+- **Solar Creature (Słoneczny Stwór):** duże pliki. Jedno zdjęcie powtarza się (Photo 2 i galeria strony), dwa inne to prawie to samo ujęcie. Do decyzji Piotra.
+- **Rain Dance (Taniec deszczu):** nic pilnego; zdjęcie w galerii strony 1526 × 987, można podmienić na większe.
+- **Ear of Grain (Kłos):** nic pilnego; jedno 1528 × 1025, można podmienić na większe.
+- **The Nursing Mother (Homo Empathicus):** duże pliki. ⚠ Zgoda i podpis Kai Tarłowskiej.
+
+## Prace ukryte (nie widać ich na stronie)
+- **Obsesja:** 5 pionowych 1080 × 1620; dodać 2 poziome. Autor zdjęć nieznany.
+- **Micro voyagers:** jedyne zdjęcie, 711 × 400, do podmiany; brakuje reszty.
+- **Heads and Busts (Głowy i popiersia):** małe 558 × 801, 647 × 432, 558 × 800, do podmiany.
+- **Girl with a Bun, Relief, Olmec Head:** ukryte; uzupełniać dopiero, gdy Piotr zdecyduje je pokazać.
+
+## Zgody i podpisy do zebrania przed publikacją
+- [ ] Animal: cztery osoby na zdjęciu, autor czterech zdjęć
+- [ ] The All-Nourisher i The Nursing Mother: Kaja Tarłowska
+- [ ] Herd: A. Aubry
+- [ ] Obsesja: autor zdjęć (gdy praca będzie pokazywana)

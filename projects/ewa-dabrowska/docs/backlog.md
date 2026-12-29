@@ -12,16 +12,13 @@
 - [ ] Nowa skala Serif (M, S, L) wprowadzona na próbę: Piotr ogląda. Sprawdzić w Preview ciemniejący lead na About i start animacji nazwy pracy na tablecie.
 - [x] Dwa style miały nazwę „Serif XL”: styl hero (132 px) to od 28.12 Serif XXL.
 
-## Brakujące zdjęcia do stron prac (2026-12-28)
-Szczegóły: `content/wybor-zdjec-i-grafik.json`. Poprosić Ewę o oryginały, poziome najlepiej od 2000 px szerokości.
-- [ ] Jedno małe zdjęcie, brak wszystkich trzech: Płomyki, Animal, Rekonstrukcja drzewa, Wirowanie, Singers from Cered, Ślad, Billboard, Nowy gatunek, Micro voyagers (ukryta).
-- [ ] Brak 2 poziomych, pion z małego pliku: Płanetnik, Liście.
-- [ ] Brak 2 poziomych: Do siebie (jedno jest na Dysku), Państwo Gąbczakowie (na Dysku tylko pionowe).
-- [ ] Brak drugiego poziomego: Duch sowy, Kroppemaan.
+## Zdjęcia do wszystkich prac (2026-12-29)
+**Jedna lista: `lista-zdjec.md`** (podmienić, dodać, znaleźć, zgody). Nowe braki dopisywać tam. Wybór zdjęć i grafik: `content/wybor-zdjec-i-grafik.json`.
+- [ ] Poprosić Ewę o oryginały zdjęć z listy.
+- [ ] ⚠ Przed publikacją: zgody i podpisy z końca listy (Animal: cztery osoby na zdjęciu i autor; Kaja Tarłowska; A. Aubry).
 - [x] Folder wetransfer/images: dodane Kłos, Pełzacze, Herd, 2 zdjęcia Kai Tarłowskiej i ukryta Obsesja (`decisions.md` 28.12).
 - [ ] Powtórki i drobne błędy zdjęć w CMS (Rzeźby kameralne, Słoneczny Stwór, obrócone zdjęcie Państwa Gąbczaków): Piotr jeszcze nie zdecydował.
 - [ ] Obsesja (ukryta, Draft): rok 2014 czy 2015, tytuł angielski, opis, wymiary, miejsce, podpis zdjęć.
-- [ ] Zdjęcia Kai Tarłowskiej (Wszechkarmicielka, Homo empathicus): potwierdzić u Ewy zgodę i podpis **przed publikacją** (2 zdjęcia są w Gallery Wszechkarmicielki od 28.12).
 
 ## Home, wiersze Practice (2026-12-28)
 - [x] ✅ 2026-12-28 Sculpture: wersja A na Home.
@@ -567,7 +564,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
   - Sposób: Vector Set (kurs M2 4.11). Do sprawdzenia próbą, czy jedna zmiana przechodzi na wszystkie wstawione grafiki. Pełne pomiary: decisions.md, 2026-12-26.
 - [x] Framer project skill **`ewa-brand`** z zasadami marki i listą kotwic scrolla (2026-11-15).
 - [x] Pole **Gallery** w CMS Works uzupełnione zdjęciami z Google Drive (2026-12-08, 26 zdjęć w 14 pracach, alt po angielsku, bez duplikatów okładki).
-- [ ] Gallery - brak dodatkowych zdjęć: Płanetnik, Płomyki, Zwierzę, Liście, Rekonstrukcja drzewa, Wirowanie, Singers from Cered, Nowy gatunek, Ślad, Billboard (na Drive tylko zdjęcie okładki). Kłos uzupełniony 2026-12-08 (3 zdjęcia z czatu). Słoneczny Stwór uzupełniony 2026-12-08 (6 zdjęć z czatu).
+- [ ] Gallery - brak dodatkowych zdjęć: patrz `lista-zdjec.md`.
 - [ ] /prace Phone: sekcja Locations (mapa + panele sticky) - osobny układ mobilny (np. mapa nad listą 4 kart, bez animacji). Na Tablet sprawdzić w Preview. (2026-12-09)
   - Research wzorców (2026-12-15): 3 sposoby spotykane na stronach - (A) mapa przyklejona u góry ekranu (ok. 40-50 % wysokości), kafelki przewijają się pod nią; (B) mapa na cały ekran w tle, kafelki jako półprzezroczyste karty przewijane po niej (wyśrodkowane - tak robi szablon Mapbox Storytelling poniżej 750 px); (C) bez sticky - każdy kafelek z własną mapą nad sobą. Odradzane: przełączanie kart klikaniem/swipe. Źródło: pudding.cool/process/responsive-scrollytelling. Decyzja Piotra - TODO.
   - Przykłady do podejrzenia (2026-12-15): darmowe komponenty Framera z układem Tablet/Phone - scrollytellingsplit.framer.website, scroll-synced-showcase.framer.website, webx-bodilum.framer.website/components/demo/sticky-editorial; mapa sticky z boku: nbcnews.com/specials/ukraine-attacked-sites-targeted-russia-invasion.
@@ -613,7 +610,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [x] ✅ 28.12 Preview nowej strony `/work/:slug` na 3 szerokościach (decisions.md).
 - [ ] Po publikacji: czy Contact w menu i „Back to Top” przewijają stronę (28.12 wieczorem Back to Top działa w Preview na About; Contact niesprawdzony).
 - [x] Rysunki wszystkich prac i zdjęcia, które były w projekcie (28.12). Wybór czeka na ocenę Piotra.
-- [ ] Większe zdjęcia od Ewy (poziome min. ok. 2400 px): Planetnik, Little Flames, Animal, Leaves, Reconstruction of a Tree, Whirling, Singers from Cered, Trace, Billboard, New Species; drugie poziome: Owl Spirit, Kroppemaan; poziome: To Myself, Mr and Mrs Sponge.
+- [ ] Większe zdjęcia od Ewy: patrz `lista-zdjec.md`.
 - [ ] Piotr: przejrzeć 20 opisów po angielsku (https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD), potem zgoda Ewy na treść. Ewa: czy Wszechkarmicielka to praca z wystawy „Żywiciało”.
 - [ ] Od Ewy: opisy (Description): klos, rzezby-kameralne, szerszy dla panstwo-gabczakowie; Short text: rzezby-kameralne, klos, panstwo-gabczakowie; rok Kłosa; status i partnerzy prac.
 - [ ] Sprzeczność: Kłos ma w CMS Location „Zawoja, Poland”, a na kafelku i mapie „Bug Meadow”. Do potwierdzenia u Ewy.
