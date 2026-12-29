@@ -175,7 +175,7 @@
 
 ## ED Official, Work, Locations: gradienty przy krawędziach (2026-12-29)
 - [x] Paski dodane we Framerze (nieopublikowane, decisions.md 2026-12-29).
-- [ ] Piotr: obejrzeć w Preview i powiedzieć, czy wysokość pasków (12 % ekranu) pasuje.
+- [ ] Piotr: obejrzeć w Preview i powiedzieć, czy wysokość pasków (20 % ekranu, zmienione z 12) pasuje.
 
 ## ED Official, Work, Locations: przegląd warstw (2026-12-27) - zrobione i opublikowane
 **Wykonane 2026-12-27 (zgoda Piotra „ok”), opis w decisions.md.** Niżej lista z przeglądu. Uwaga: zmienna Fill jednak coś zmieniała (białe tło kafelków na telefonie), przywrócone.

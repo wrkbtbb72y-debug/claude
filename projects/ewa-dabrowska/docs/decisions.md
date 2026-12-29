@@ -6110,4 +6110,5 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Górny pasek ma szerokość kolumny kafelków (Desktop 50 %, Tablet 66,67 %, przy prawej krawędzi), żeby na niskich ekranach nie rozjaśniał nagłówka. Tło ma ten sam kolor, więc różnicy nie widać. Dolny ma 100 %.
 - Mobile large i small: górny pasek ukryty, bo tam kafelki już znikają w gradiencie pod nagłówkiem (`Jkcy1xkZL`). Dolny działa.
 - Zmiana tła sekcji = zmiana koloru także w obu gradientach. **Cofnięcie:** usunąć `kh5kHNXRM`.
+- **Tego samego dnia: wysokość obu pasków 12vh → 20vh** (Piotr: „daj 20”), na wszystkich breakpointach.
 - Sprawdzone: screenshoty 4 breakpointów z Framera oraz próba przewijania: te same paski dołożone tymczasowo do kopii żywej strony otwartej w przeglądarce (1280 × 800, 1280 × 680, 1024 × 768, 820, 600, 390). Preview we Framerze nieobejrzany. Nieopublikowane.
