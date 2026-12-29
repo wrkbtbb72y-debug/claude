@@ -22,7 +22,7 @@ Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
 | Oznaczenia sekcji: przywrócić czy usunąć ukryte paski | decyzja, nie na teraz |
 | (st.) Tablet: „& Sculpture” wchodzi na rzeźbę, „Explore Works” słabo widać | 31.12, sprawdzić w podglądzie |
 | (st.) Sekcja z logotypami instytucji (wybór logotypów od Ewy) | później |
-| Telefon: ucięta litera w „Drawing & Stop-Motion” poprawiona 29.12, czeka na publikację | 31.12 |
+| ✅ Telefon: ucięta litera w „Drawing & Stop-Motion” poprawiona i opublikowana 29.12 | 31.12 |
 
 ## Work (lista prac)
 | Co | Kiedy |
