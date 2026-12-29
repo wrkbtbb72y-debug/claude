@@ -99,6 +99,14 @@ Na prawo od wariantu 6. Wspólne: siatka 12 kolumn (odstęp 24, boki 40, zapisan
 | 6B Linia ziemi | `1154:494` | zdjęcia i rysunki stoją na wspólnej linii, słowa pod nią | 7 + 4 na zmianę | na linii zdjęcie, rysunek na własnej krótkiej linii |
 | 6C Pień | `1154:1002` | pionowa kreska w środku, rysunek otwiera rozdział | 5 + 2 + 5, 48 px nad i pod rysunkiem | rysunek na środku, pod nim zdjęcie i tekst |
 | 6D Coraz bliżej | `1154:1488` | zdjęcia rosną od stada w lesie po twarz Ewy | zdjęcie 4 / 6 / 8 / 12, tekst od lewej | pełna szerokość, rośnie wysokość |
-| 6E Linia nad zdjęciem | `1156:2` | zdjęcie wisi na linii; tytuł, tekst i stojący na linii rysunek razem obok zdjęcia, na zmianę z prawej i z lewej | 7 + 4 na zmianę, 24 px pod linią i pod tytułem | rysunek na linii, tytuł, tekst, zdjęcie |
+| 6E Linia nad zdjęciem | `1156:2` | zdjęcie wisi na linii; tytuł, tekst i stojący na linii rysunek razem obok zdjęcia, na zmianę z prawej i z lewej | 7 + 4 na zmianę, 200 px między sekcjami, 24 px nad i pod linią oraz pod tytułem | rysunek na linii, tytuł, tekst, zdjęcie |
+| 6C2 Pień, dopracowany | `1160:2` | ciągły pień do linii ziemi; z pnia wyrasta gałąź, nad nią rysunek, pod nią tytuł i tekst, zdjęcie po drugiej stronie; Recognition: lata z lewej, nagrody z prawej na gałązkach | 5 + pień 2 + 5, 200 px między rozdziałami, 24 px nad i pod gałęzią | pień przy lewej krawędzi, wszystko w jednej kolumnie |
 
 Zrzuty: pliki projektu `ewa-dabrowska/about-warianty-6-2026-12-29/`.
+
+**Ruch w 6C2 (propozycje, natywnie, bez kodu; nic nie wdrożone).** Podgląd: https://claude.ai/artifact/WgHyQUwGuhwX24qbjMMtp8, pliki `ewa-dabrowska/about-6c2-ruch/`.
+1. Pień i gałąź rysują się, gdy rozdział wjeżdża na ekran: Vector Set → Stroke w komponencie, start przez Scroll Variant (M2 7.14, 7.15). Pień w odcinkach, po jednym na rozdział. Polecane.
+2. Po gałęzi rysuje się rysunek, potem wchodzą tytuł i tekst, a zdjęcie wysuwa się od strony pnia: opóźnienia w tym samym komponencie, Appear (M2 7.01-7.11). Polecane.
+3. W Recognition lata zapalają się po kolei (Scroll Transform 20 → 100%, M3 rozdz. 3). Po 31.12.
+4. Hover na zdjęciu porusza rysunek i przyciemnia gałąź; tylko gdy zdjęcie jest linkiem do pracy (M2 7.12), jeden komponent na rozdział. Po 31.12, na telefonie go nie ma.
+Reduced motion włączyć (M4 2.02). Scroll Transform bywał w tym projekcie skokowy, dlatego pień na Scroll Variant.
