@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-29 - Intro na Work i About: te same nazwy warstw, napisy po rysunkach - ✅ prośba Piotra, nieopublikowane
+- **Nazwy (Work, About `/3.-about`, robocza About), wszystkie breakpointy, sam układ bez zmian:** Intro section → Intro hero → Intro text (maska: label → label, statement) oraz Images Absolute (1 - Image Left, 2 - Space Middle, 3 - Image Right); linia ziemi = bar-line. Co jest na rysunku, mówi warstwa w środku kolumny.
+  Dawniej: Work „Intro wrapper”, „1 - Solar Creature”, „3 - Herd”; About „Intro kompozycja”, „Tekst (wrapper)”, „Tekst”, „Eyebrow (About)”, „1 - Ewa i brzoza”, „3 - Kłos”, „bar-line (ziemia)”.
+- **Różnice, które zostały (wynikają z budowy):** na obu About jest dodatkowa ramka „Intro text wrapper” nad „Intro text”; robocza About ma jeszcze „Intro wrapper” (max 1600, struktura Klika) między sekcją a hero; na Work bar-line jest w „view-switch-bar”.
+- **Nowe intro = te same nazwy.**
+- **Opóźnienie napisów (zgoda Piotra: „tak”):** wcześniej napisy (0,2 / 0,28 s) ruszały przed rysunkami (0,3 s). Teraz: rysunki 0,3 s, mały napis 0,6 s, nagłówek 0,75 s. Czas 0,95 s, droga i krzywa bez zmian. Zastępuje opóźnienia z 28.12 na tych trzech stronach.
+- **Jak:** mały napis = delay w Appear; nagłówek = nowe warianty „(po rysunkach)” w komponencie `zZDztY6c6`: Desktop `OJSbvYc0u`, Tablet `bl5a94JA1`, Phone `wvp80YVQB`. Strony prac z CMS dalej na starych wariantach (0,28 s), bo nie mają rysunków w intro. **Zmiana tempa nagłówka: poprawić 4 warstwy „linijka: ruch” w każdym z tych trzech wariantów.**
+- **Powrót:** mały napis delay 0,2 s, w instancjach nagłówka warianty Desktop / Tablet / Phone.
+- **Sprawdzone w Preview klatka po klatce:** robocza About 1200 / 850 / 390, Work 1200 i 390, obecne About 1200. **Nieoglądane w ruchu:** Work na tablecie i dużym telefonie, obecne About na tablecie i telefonie (te same ustawienia, sprawdzone odczytem), Safari.
+
 ## 2026-12-29 - Slajder: zdjęcia znów przesuwają się w ramkach - ✅ zrobione, nieopublikowane, Piotr jeszcze nie ocenił
 - **Piotr:** „a nie da sie zrobic tak, by jednak sie przesuwały wewnatrz ramek?”. Da się, bez kodu. W szablonie `U0KYpEZeK` działa teraz sekcja `fKsVgOpXJ`, szerokość ramki dalej wynika ze zdjęcia.
 - **Budowa:** niewidoczne zdjęcie `zBnjrWXWe` (Fit Image, wysokość 86 %) daje szerokość; na nim ramka `NsKfiwQNb` (116,28 % wysokości, Overflow: Clip, nie Hidden, bo Hidden psuje sticky), w niej obraz `zHWXQNwqA` (116,28 % szerokości) z efektem scroll x od -34 do 34 px (tablet od -21 do 21), cel `hZupDg_xH`. Alt ma tylko zdjęcie dające szerokość.

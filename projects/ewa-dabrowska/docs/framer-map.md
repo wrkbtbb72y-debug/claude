@@ -1157,3 +1157,21 @@ Paralaksa zdjęć (29.12): ramka z przycinaniem i elementId `photo-<nazwa>`, w �
 | Rain Dance (wyłączona, wartości 0) | `jG6nsee3D` | `k0TAt8zc8` | `o2g2Lgpwq` | 0 | 0 | 0 | 0 |
 
 Ruch całego zdjęcia Herd (29.12, w `RrauSlQzk`): ramka `vzXZsQq96` siedzi w slocie `dRg5eP5i6` „Herd - miejsce w układzie” (trzyma szerokość i efekt pojawiania). Scroll Transform y na `vzXZsQq96`: Desktop 220/220/0, Tablet 160/160/0. Start: `JTWwbRGZQ` (w slocie), koniec: `u6WhCNbOs` (100vh, w `Lv_St1jxy` absolute, top = góra akapitu Materials: 66 px Desktop, 62 px Tablet; po zmianie układu tekstu poprawić top). Wyłączenie: y = 0.
+
+## Nazwy warstw intro (ED Official, 2026-12-29)
+
+Na wszystkich trzech stronach te same nazwy; przy nowym intro użyć ich ponownie.
+
+| Warstwa | Work | About `/3.-about` | About robocza |
+|---|---|---|---|
+| Intro section | `S26bLNKJM` | `fNRC4CKvW` | `rfnYh_OGL` |
+| Intro wrapper (max 1600) | brak | brak | `DDmSiT2Up` |
+| Intro hero | `xgvf_nXYu` | `QA6Kweq5F` | `IEzvABuTe` |
+| Intro text wrapper | brak | `Rx4SJMEK8` | `L0FGva3Pn` |
+| Intro text | `KeeLMyGQQ` | `xh5ieXUgA` | `zO2OSY8DD` |
+| maska: label | `ehQPJfg71` | `JLrHYFpNf` | `bX615DCdk` |
+| statement | `OCc_sbdHV` | `VT5erw5uo` | `HZQY2OrNg` |
+| Images Absolute | `DBzEnhWhR` | `tlQJg0rqY` | `ILvxsWMIU` |
+| 1 - Image Left | `tbakCbl6v` | `FXZCkmLaG` | `emtnUZrVK` |
+| 3 - Image Right | `SwOJwnbpp` | `cpFshhLvo` | `qN7UJLmn6` |
+| bar-line | `WFixoUnFc` | `vW3PYzC3E` | `gLHIqee8O` |
