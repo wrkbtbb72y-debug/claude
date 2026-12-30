@@ -4,7 +4,7 @@
 > Po zmianie punktu popraw listę niżej oraz dane w `tools/mapa/build.py` (`AREAS`, `STAGES`, `TERAZ`, `KURS`, `STAN`), uruchom `python3 build.py plik.html` (obrazek na telefon: `node obrazek.js plik.html obraz.png`)
 > i zaktualizuj ten sam artefakt (slug `801b21ea-881b-456f-93b8-680f47db03a7`).
 >
-> Stan 2026-12-30: 63 z 88 gotowe, zostało 25 (9 Piotr, 10 Claude, 6 Ewa). Od 28.12 wykreślone 12 z 35 punktów, doszło 7 nowych.
+> Stan 2026-12-30: 64 z 88 gotowe, zostało 24 (9 Piotr, w tym 1 odłożony, 10 Claude, 5 Ewa). Od 28.12 wykreślone 12 z 35 punktów, doszło 7 nowych.
 > Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
 > Rzeczy zrobione pominięte. Szczegóły punktów są w `backlog.md`. To materiał do wykresu / tabeli, o którą prosił Piotr.
 > Podział na „31.12” i „później” to propozycja Claude tam, gdzie Piotr nie podał terminu.
@@ -53,7 +53,7 @@ Practice (rysunek do Land Art, śpiewaczki; ✅ 30.12 Piotr: „Zostają, jest o
 | Zakładki Słonecznego Stwora: klient (potwierdzić Centrum Myśli Jana Pawła II), wymiary, artykuły | 31.12, od Ewy |
 | Zleceniodawca do każdej pracy (zakładka Partners, z logotypem) | od Ewy |
 | Sekcja o lokalizacji na 4 stronach (Herd, Słoneczny Stwór, Pełzacze, Kłos) | 31.12 |
-| Opisy prac: 28.12 w CMS propozycje po angielsku w 20 pracach (z portfolio, do 420 znaków), czekają na Piotra i zgodę Ewy; 30.12 doszedł Kłos (zaakceptowany przez Piotra); Rzeźby kameralne bez opisu, tekst na razie odłożony (Piotr 30.12) **[K 3]** | 31.12 |
+| Opisy prac: 28.12 w CMS propozycje po angielsku w 20 pracach (z portfolio, do 420 znaków), czekają na Piotra i zgodę Ewy; 30.12 doszedł Kłos (zaakceptowany przez Piotra); przegląd 20 opisów Piotr odłożył na później (30.12); Rzeźby kameralne bez opisu, tekst na razie odłożony (Piotr 30.12) **[K 3]** | 31.12 |
 | Krótkie teksty: brak w 2 pracach (Rzeźby kameralne, Państwo Gąbczakowie) **[K 3]** | 31.12 |
 | (st.) 10 widocznych prac bez galerii, większość bez pionowego zdjęcia | 31.12: ukryć puste miejsca; zdjęcia później |
 | (st.) Autorzy zdjęć: podpisani tylko przy Stadzie i Homo Empathicus | zebrać od Ewy |
