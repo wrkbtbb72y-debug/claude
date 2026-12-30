@@ -19,7 +19,7 @@ AREAS = [
  ('Work', 'herd',
   ['Widok Grid i widok List', 'Zdjęcie i rysunek po najechaniu na wiersz listy', 'Sekcja Locations z mapami i pineskami, także na telefonie',
    'Rysunki i linia ziemi w intro', 'Jednolite nazwy i numery prac', 'Filmy w trzech kafelkach', 'Rysunek Pełzaczy i ruch postaci w intro', 'Osobny układ na duży i mały telefon'],
-  [('Rok pracy Kłos', E)],
+  [],
   ['Hover kafelków w widoku Grid', 'Dymek obok kursora']),
  ('Strona pracy', 'sloneczny-stwor',
   ['Układ na komputer, tablet i telefon', 'Układ z roboczej 4 podpięty do wszystkich prac w CMS', 'Zakładki Partners, Specifications, Press i Location',
@@ -27,7 +27,7 @@ AREAS = [
    'Zdjęcia mają opisy alt', 'Puste miejsca same się ukrywają', 'Previous i Next przez wszystkie prace', 'Animacje sprawdzone w Preview', 'Zdjęcia wybrane z Dysku Ewy', 'Filmy na stronach Herd i Whirling', 'Szkice 20 angielskich opisów', 'Strony prac przejrzane i poprawione'],
   [('Przejrzeć 20 angielskich opisów', P),
    ('Krótkie teksty w 3 pracach, w których ich brakuje', C),
-   ('Większe zdjęcia do części prac', E), ('Zgoda na opisy i brakujące: Kłos, Rzeźby kameralne', E), ('Partnerzy i status prac', E)],
+   ('Większe zdjęcia do części prac', E), ('Zgoda na opisy i brakujące: Rzeźby kameralne', E), ('Partnerzy i status prac', E)],
   ['Szerokie zdjęcia: osobny kadr albo zdjęcie na telefon', 'Autorzy zdjęć', 'Więcej filmów', 'Znaczek kategorii', 'Zdjęcie po najechaniu na Previous i Next']),
  ('About', 'karmiaca',
   ['Intro z rysunkami', 'Tekst, którego słowa ciemnieją po kolei', 'Nowy układ na trzech ekranach', 'Materials, Media, Biography i Recognition zamiast listy podpunktów', 'Zakończenie strony z Tańcem deszczu', 'Telefon: wyrównanie dużego tekstu', 'Ewa porusza głową, Kłos oddycha'],
@@ -63,7 +63,7 @@ STAGES = [('Budowa stron', 'Home, Work, strona pracy i About stoją', 'done'),
  ('Test i wysłanie', 'Test na ekranach, domena, zaliczenie', '')]
 TERAZ = [
  ('1. Ty: obejrzyj i daj zgodę', 'Obejrzyj nową About i logo w pasku, są już na żywo. Na koniec potrzebna jest zgoda na ostatnią publikację, bo na żywo jest wersja z 30 grudnia, 11:31.', []),
- ('2. Ewa: cztery odpowiedzi', 'Prawdziwy e-mail, zgoda na bio i opisy prac, rok Kłosa. Większe zdjęcia mogą dojść po terminie.', []),
+ ('2. Ewa: trzy odpowiedzi', 'Prawdziwy e-mail, zgoda na bio i opisy prac. Większe zdjęcia mogą dojść po terminie.', []),
  ('3. Claude: porządki pod kurs', 'Tytuły i opisy podstron, struktura i nazwy warstw, hover na pozostałych przyciskach.', []),
  ('4. Na koniec: test', 'Claude sprawdza szerokości od 1920 do 390 px, a Ty otwierasz stronę na iPhonie. Potem można wysyłać na zaliczenie.', []),
 ]

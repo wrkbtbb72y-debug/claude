@@ -331,7 +331,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
   - [ ] Piotr sprawdza to w Preview na `/work` i publikuje.
   Przemyśleć też animację po najechaniu na wiersz (teraz wysuwa się czarne tło).
 - [ ] Intro-section i lista: sprawdzić odstępy na Tablet / Phone w Preview (intro ma własny padding 40 + main 24 / 16).
-- [ ] Kłos nie ma roku - w liście zostaje samotna kropka „·” po miejscu (też w robocze); uzupełnić rok albo ukrywać kropkę.
+- [x] (30.12: rok 2026 od Piotra) Kłos nie ma roku - w liście zostaje samotna kropka „·” po miejscu (też w robocze); uzupełnić rok albo ukrywać kropkę.
 - [ ] **Brakujące podstrony w ED Official (przegląd ustaleń v3, 2026-12-19):** są Home, `/projects`, `/about`. Brakuje: strona projektu
   (`/projects/:slug`, linki z listy i z Home). ~~Exhibitions~~ (nie robimy, 2026-12-19),
   ~~Publications / Press~~ (bez formularza dla prasy; gdzie dać artykuły o Ewie - otwarte, 2026-12-19),
@@ -644,7 +644,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [x] Rysunki wszystkich prac i zdjęcia, które były w projekcie (28.12). Wybór czeka na ocenę Piotra.
 - [ ] Większe zdjęcia od Ewy: patrz `lista-zdjec.md`.
 - [ ] Piotr: przejrzeć 20 opisów po angielsku (https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD), potem zgoda Ewy na treść. Ewa: czy Wszechkarmicielka to praca z wystawy „Żywiciało”.
-- [ ] Od Ewy: opisy (Description): rzezby-kameralne, szerszy dla panstwo-gabczakowie; Short text: rzezby-kameralne, panstwo-gabczakowie; rok Kłosa; status i partnerzy prac.
+- [ ] Od Ewy: opisy (Description): rzezby-kameralne, szerszy dla panstwo-gabczakowie; Short text: rzezby-kameralne, panstwo-gabczakowie; status i partnerzy prac.
 - [x] Kłos: miejsce w CMS poprawione z „Zawoja” na „Stary Bubel, Poland” (Piotr, 30.12).
 - [x] ✅ 30.12: robocza 4 i stary szablon `/work-archive` usunięte (decisions.md), nieopublikowane.
 - [ ] Partners przy 2 oraz 4 i więcej partnerach: układ do ustalenia.
