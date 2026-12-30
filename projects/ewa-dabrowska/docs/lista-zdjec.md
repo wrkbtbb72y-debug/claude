@@ -82,7 +82,7 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 ## Zdjęcia wystarczą, drobne sprawy
 - **Solar Creature (Słoneczny Stwór):** duże pliki. Jedno zdjęcie powtarza się (Photo 2 i galeria strony), dwa inne to prawie to samo ujęcie. Do decyzji Piotra.
 - **Rain Dance (Taniec deszczu):** nic pilnego; zdjęcie w galerii strony 1526 × 987, można podmienić na większe.
-- **Ear of Grain (Kłos):** nic pilnego; jedno 1528 × 1025, można podmienić na większe.
+- **Ear of Grain (Kłos):** nic pilnego; jedno 1528 × 1025, można podmienić na większe. Od 30.12 działa slajder, 4 zdjęcia: osoba na ławce (1365 × 2048), łąka i drzewa (2048 × 1365), uniesione ręce (1365 × 2048), widok z daleka (2000 × 1333). Rozmiary wystarczą.
 - **The Nursing Mother (Homo Empathicus):** duże pliki. Podpis: Kaja Tarłowska.
 
 ## Prace ukryte (nie widać ich na stronie)

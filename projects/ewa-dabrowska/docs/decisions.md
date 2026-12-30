@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Kłos (Ear of Grain): cztery zdjęcia w slajderze - ✅ (Piotr: „Tak”), NIEOPUBLIKOWANE
+- CMS `pkiJgE0Ya`, Project page gallery `LQu8DwI5z` (była pusta): osoba na ławce, łąka i drzewa, osoba z uniesionymi rękami (trzy nowe od Piotra), widok z daleka. To ostatnie Piotr przysłał też sam; to samo ujęcie było już w polu Gallery (`klos-meadow.jpg`), więc użyty jest plik z CMS. Reszta pól bez zmian.
+- Zdjęcie z ławką ma prawie białe niebo, więc jego góra zlewa się z białym tłem strony.
+- Preview 1514, 850 i 390 px. Po zmianie szerokości podglądu z tabletu na telefon w trakcie ruchu slajdera zdjęcia stały przesunięte w prawo; po przeładowaniu podglądu na 390 stoją równo.
+
 ## 2026-12-30 - Kłos: propozycja opisu po angielsku - 🟡 czeka na „tak” Piotra, NIE wpisane do CMS
 - **Źródło:** pełny polski tekst od Piotra: `content/sources/klos-opis-2026-12-30.md`.
 - **Description (413 znaków, 2 akapity):**
