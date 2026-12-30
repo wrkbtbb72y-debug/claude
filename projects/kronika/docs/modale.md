@@ -18,6 +18,7 @@ Figma (oryginał): strona „Modale” `11969:53922`. Na górze ramka „Screeny
 - Stopka zawsze szara #F6F6F6 z kreską u góry 1 px #1A1A1A 10 %, przyciski **po prawej**, kolejność: Anuluj (Secondary) → akcja (Primary). Typ 4: jeden przycisk „Zamknij”.
 - Pytanie „Czy na pewno…” to **ostatni akapit treści** (Body 3, czarny), nie w stopce - rozwiązuje problem „tekstu nad przyciskami”. W typie 3 pytanie czerwone #9A1C31 z ikoną lucide/triangle-alert 20.
 - Przyciski: komponent „Przycisk CTA 46 px” (Hug). Jeden wypełniony przycisk na modal.
+- **Etykieta przycisku akcji = sam czasownik** (decyzja użytkownika 2026-12-30): „Zaakceptuj”, „Zablokuj”, „Usuń” - nie „Tak, zaakceptuj wniosek”.
 - **Kolor przycisku akcji:** czarny #1A1A1A = domyślny/neutralny; zielony #15682D = akceptacja/zatwierdzenie wniosku; czerwony #9A1C31 = usunięcie/blokada (nieodwracalne). Hover jak w palecie (#333333 / #115525 / #7E1728). Bez stałej obwódki focus.
 - Bez zaokrągleń, cień 0/8/32 czarny 16 %, nakładka #1A1A1A 50 %.
 
