@@ -6762,3 +6762,8 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Ruch natywnie, bez kodu: Scroll Variant „scroll direction” (przewijanie w dół → Kompaktowy, w górę → powrót).
 - Oryginalny navi-top, szablon Navi-Footer i prawdziwe strony bez zmian. Komputer i tablet na stronie próbnej mają stary pasek.
 - Do sprawdzenia w Preview na telefonie. Gdy Piotr zdecyduje, przenieść na prawdziwy szablon albo usunąć stronę, szablon i komponent próbny.
+
+## 2026-12-30 - Odstęp między linkami w pasku: 44 px na komputerze i tablecie
+
+- Piotr: „daj 44” na desktopie, potem „też daj” na tablecie. „Links gap” na instancji top-bar w szablonie Navi-Footer: Desktop, Tablet i Tablet landscape 36 → 44 px. Phone S bez zmian (24 px).
+- To samo w próbnym szablonie „Navi-Footer (próba paska telefon)”. Nieopublikowane.
