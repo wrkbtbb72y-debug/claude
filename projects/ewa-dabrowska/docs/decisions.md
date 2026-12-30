@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Home (Phone): kafelki w drugiej sekcji ruszają od wjazdu sekcji, jak na innych breakpointach (ED Official) - ✅, NIEOPUBLIKOWANE
+
+- **Piotr:** „moment startu na mobile jak na pozostalych breakpointach”. Wcześniej na Phone kafelki stały, aż góra sekcji doszła do góry ekranu. W notatkach nie było powodu dawnego ustawienia.
+- Tylko Phone, Photo gallery `w7vXCw1jK`: Scroll Transform 11 kafelków (też 3 ukrytych) ma viewport **end** (było start). Trigger photos pinned `Gzw5d78js` na Phone przypięty od dołu (bottom 0, było top 0), jak na Desktop / Tablet.
+- Dzięki temu nowy ruch jest tylko przy wjeździe. Gdy sekcja stoi, przebieg jest taki sam jak przedtem. Ostatni krok (`v2ApLIm7d`) ma to samo y co poprzedni, żeby wyjście z sekcji się nie zmieniło; dawne y: Back -891, Middle 3 -1533, Middle 2 -1125, Front 1 -2057, Front 2 -2029.
+- Back 4 (figura) `g9sCb4UKO` na Phone startuje z y **-662** (było -940), bo inaczej przy wjeździe krawędź sekcji ucinała jej głowę.
+- Preview 390 × 760: wjazd, środek i wyjście sprawdzone. Uwaga: Preview po zmianie przez API trzeba odświeżyć, bo pokazuje stary stan.
+- Bez zmian: napis na Phone (ruch wyłączony), Desktop (Back 1 dalej viewport start, jest ukryty), Tablet, `/home-about-proba`.
+
 ## 2026-12-30 - Stopka: przycisk kopiowania maila nie zostaje czarny po tapnięciu (ED Official) - ✅, NIEOPUBLIKOWANE
 
 - **Piotr:** na iPhonie ikona po kliknięciu zostaje na czarnym tle. Przyczyna: telefon po tapnięciu włącza „hover” i trzyma go, aż dotknie się czegoś innego.
