@@ -6781,3 +6781,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Zmiana (Piotr 30.12, 19:07): zamiast kropek ręcznie rysowany ukośnik jak między Grid / List (komputer i tablet). Warstwa „ukośnik (komputer i tablet)” w Nav link: 6 × 14 px, 8 px przed napisem, ramka z maską SVG (lekko wygięta kreska, zaokrąglone końce), kolor = kolor tekstu linku, krycie 100% jak ukośnik Grid / List. Zmienne dalej nazywają się „Kropka” (Nav link) i „Kropki przy linkach” (navi-top).
 - Poprawka (Piotr 30.12, 19:08): odstęp ukośnik-napis 6 px (left -12 px). Ukośnik Grid / List bez zmian.
 - Poprawka (Piotr 30.12, 19:09): ukośniki w pasku mają krycie 60% (wartość przyjęta jak przy kropkach, Piotr nie podał liczby).
+- Porządek nazw (30.12): zmienne nazywają się teraz „Ukośnik” (Nav link, e0_zALcOs) i „Ukośniki przy linkach” (navi-top, fD3o4J8Mn), domyślnie wył.; włączone w szablonie Navi-Footer na Desktop i obu tabletach, dlatego na stronie komponentu ukośników nie widać.
