@@ -23,6 +23,29 @@
 - [x] ✅ 30.12 nazwy po starych funkcjach (`vdb4HR0K3` „Tekst (sticky)” zostaje, bo sticky działa): `sVOemVdl1` „przycina tylko z lewej”, `a2luhp19d` „ruch jak na Home”; Scroll Section `photo-artist`, `photo-studio`, `photo-rain-dance`, `photo-portrait`, `rain-dance-slot` niczego nie obsługują
 Struktura main > section > wrapper zgodna z kursem we wszystkich 7 sekcjach.
 
+## Home: przegląd zbędnych warstw i audyt z kursem (30.12, tylko odczyt, nic nie zmienione; czeka na zgodę Piotra)
+
+Pełny audyt: https://claude.ai/artifact/LypuoKT2N7Ri6Ru8bjeRuX. Obrazek rzeczy obok strony: pliki projektu `ewa-dabrowska/home-przeglad/smieci-obok-strony.png`. Animacje w Preview i ekrany powyżej 1200 px nie były sprawdzane.
+
+**A. Do usunięcia (nic z tego nie korzysta):**
+- [ ] obok strony: `ncAV3y8gs` (z `dLud0gun1`), `Vtct7aCcQ`, `Y5qcuTtCO` „fcsef”; nad stroną: `G_rqs_NjS` „nav-bar-scroll” z gradientem `w0JTswmlR` (top -729, tag header)
+- [ ] ukryte na 3 breakpointach, zastąpione linkiem ze strzałką `wci2F3QUS`: `eBvZBRowr`, `FkWyMEgp5`, `W74JUWfVp`; `dFlKp6nsT`, `uQzebqCsa`, `zVbjLx00C`
+
+**B. Do decyzji Piotra:** ukryte paski `ZdUJ_Njfj` Explore bar i `ajV8mxNu0` About bar (oznaczenia sekcji). `ZUgX9K6iw` „trigger bar hide” służy tylko Explore bar; `dVDQYPoId` steruje też napisem, więc zostaje.
+
+**C. Potrzebne, nie usuwać:** `yyaPbmokz` Back 1 (tylko telefon); `VUAx8N174`, `r0up37TxB`, `v6ihzv4kH`, numery 01-04 (ukryte tylko na telefonie); wszystkie pozostałe triggery, anchory i spacery.
+
+**D. Zgodność z kursem, bez zmiany wyglądu:**
+- [ ] tagi: `s4sW0h3St` main, `m7co9cwAL` i `dQYZirZP5` section; `vpPlstIgh` H1 na P; `k_RGUPMD5` H3 na H2
+- [ ] podwójny link: zdjąć z ramki `TKyIamanV` (zostaje na `FmsctfxQ7`); podpisy zdjęć na wysokość Fit; rysunki Practice Aria Hidden
+- [ ] paddingi do wielokrotności 4: `iRHoJAOY3` (D 19,8 / T 14,2, 15, 239,04 / P 16,4, 8,4), `WBZmTzWqw` T 250, gap `rcotfbjpO` P 47. Wyjątki: 1-8 px przy rysunkach Practice, right 43 w `jmG4wNrd5`
+
+**E. Struktura (osobna zgoda, potem Preview):**
+- [ ] usunąć `aQvhOQl2i` footer-reveal-wrap i ramkę bez nazwy `a75O809_M` (na telefonie przycina zdjęcie 311 do 276 px)
+- [ ] `cMqXr8Vbj` jako section (padding 40 / 24 / 16), `rcotfbjpO` jako wrapper (max 1600); max width z `m7co9cwAL`
+
+**F. Później:** wiersze Practice i zdjęcia z podpisem jako komponenty; podpisy zdjęć po angielsku (teraz 3 PL + Herd); linki ze zdjęć do stron prac.
+
 ## ⚠ NAJPIERW, PRZED PUBLIKACJĄ (2026-12-28)
 - [x] ✅ 29.12 na żywo nie zachodzi (obecne i robocze About). About na tablecie (ok. 814 px): pień drzewa po lewej zachodzi na nagłówek „A Sculptor Working…” (Preview 28.12).
 - [ ] Pasek nawigacji przy szerokości 320 px (najwęższe telefony): „Contact” wychodzi poza ekran (widać w Preview na stronie pracy, 28.12).
