@@ -6817,3 +6817,11 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
 - Pomiar z klatek nagrania (znaczniki czasu, 2 próby): wysuwanie ok. 0,30 s, szybki start i łagodne hamowanie; wsuwanie ok. 0,19 s, szybciej, przyspiesza do końca. Cały pasek z linkami zjeżdża z góry jak jedna płachta (linki jadą razem z tłem, dolny link widać pierwszy).
 - We Framerze (ED Official, komponent „menu telefonu” zhZCbbdVq, nieopublikowane): przejście do Otwarte (LX6DbSTkl) tween 0,35 s ease [0.33,1,0.68,1]; do Zamknięte (z77y0FS7R) tween 0,2 s ease [0.4,0,0.9,1]. Ramka „linki” (Zg0L9qdXM) ma białe tło i rozkład „end”, więc treść jest przyklejona do dolnej krawędzi i zjeżdża razem z nią. Tło (ednvte8S0) tylko pod górnym rzędem, 60 px. Ikona plus/minus ma te same czasy.
 - Nie da się 1:1: ikona na wzorcu to inna, animowana grafika; zostaje nasz rysowany plus/minus.
+
+## 2026-12-30 - Naprawa: pasek nad stopką wysuwał się biały zamiast czarnego
+
+- Zgłoszenie Piotra: na stopce pasek nawigacji wysuwa się biały, a nie czarny.
+- Przyczyna (mój błąd z tego samego dnia): przy usuwaniu „nieużywanych” wariantów navi-top usunąłem „Navi footer” (dXwdV8c94). Był używany, tylko nie na canvasie: ustawia go override `withNaviReveal` (Overrides/FooterReveal.tsx, stała NAVI_ON_FOOTER), gdy stopka jest odsłonięta. Bez niego komponent brał wariant główny Navi white (białe logo i linki).
+- Naprawa: odtworzony wariant „Navi footer” jako kopia Navi black (ciemne logo i linki, bez tła), kreska Navi-line ELZCLCOFm z kryciem 0,2 jak dawniej. Nowe ID `ruXG2MEsM` (starego nie da się przywrócić). W override zmieniona tylko ta jedna stała na nowe ID, logika bez zmian.
+- Lekcja: przed usunięciem wariantu sprawdzić też pliki kodu (overrides) pod kątem jego ID.
+- Do sprawdzenia w Preview na wszystkich szerokościach.
