@@ -96,13 +96,14 @@ let eMode='head';
 const E={head:{y:gkSpring(GK.W_HEAD),p:gkSpring(GK.W_HEAD)},lag:{y:gkSpring(GK.W_LAG),p:gkSpring(GK.W_LAG)},eyes:{y:gkSpring(GK.W_EYES),p:gkSpring(GK.W_EYES)}};
 function drawEwa(time){
   const st={yaw:E.head.y.x,pitch:E.head.p.x},lg={yaw:E.lag.y.x,pitch:E.lag.p.x};
-  for(const h of headEls)h.e.setAttribute('d',mapPath(h.d,(x,y)=>ewaPoint(x,y,h.kind,st,lg)));
+  for(const h of headEls){let d;if(h.kind==='brow'){const F=ewaAffine(gkBBoxC(h.d),st);d=mapPath(h.d,F.map);}else if(h.kind==='nose')d=ewaNose(h.d,st);else d=mapPath(h.d,(x,y)=>ewaPoint(x,y,h.kind,st,lg));h.e.setAttribute('d',d);}
   fill2.setAttribute('d',mapPath(FILL2,(x,y)=>ewaPoint(x,y,'bun',st,lg)));
-  const c=closed(REDUCE?-1:time);const f=(x,y)=>ewaPoint(x,y,'surf',st,lg);
-  eye.ll.setAttribute('d',mapPath(lid(74.4,76.9,c),f));eye.lr.setAttribute('d',mapPath(lid(86,88.5,c),f));
+  const c=closed(REDUCE?-1:time);
+  const FL=ewaAffine([76.9,26.2],st),FR=ewaAffine([88.5,26.2],st);
+  eye.ll.setAttribute('d',mapPath(lid(74.4,76.9,c),FL.map));eye.lr.setAttribute('d',mapPath(lid(86,88.5,c),FR.map));
   const ex=E.eyes.y.x*(eMode==='eyes'?EWA_RIG.eyesOnlyYawPx:EWA_RIG.eyeYawPx),ey=E.eyes.p.x*(eMode==='eyes'?EWA_RIG.eyesOnlyPitchPx:EWA_RIG.eyePitchPx);
   const ry=Math.max(0,1-c*1.15);
-  for(const [p,cx] of [[eye.pl,76.9],[eye.pr,88.5]]){const q=f(cx,27.2+.5*c);const sx=Math.max(.55,Math.min(1.2,f(cx+.5,27.2)[0]-f(cx-.5,27.2)[0]));p.setAttribute('rx',sx.toFixed(2));p.setAttribute('cx',(q[0]+ex*(1-c)).toFixed(2));p.setAttribute('cy',(q[1]+ey*(1-c)).toFixed(2));p.setAttribute('ry',ry.toFixed(2));}
+  for(const [p,cx,F] of [[eye.pl,76.9,FL],[eye.pr,88.5,FR]]){const q=F.map(cx+ex*(1-c),27.2+.5*c+ey*(1-c));const sx=Math.max(.6,Math.min(1.1,F.J[0]));p.setAttribute('rx',sx.toFixed(2));p.setAttribute('cx',q[0].toFixed(2));p.setAttribute('cy',q[1].toFixed(2));p.setAttribute('ry',ry.toFixed(2));}
 }
 
 // ---------- SŁONECZNY STWÓR ----------
@@ -161,6 +162,8 @@ function stepAll(time,dt){
 // do nagrań: renderAt(t) z ustawionym pokazem
 window.__manual=false;
 window.renderAt=(t,opts={})=>{if(opts.mode)eMode=opts.mode;demoE=demoS=true;let tt=opts.from??0;for(const s of [E,S])for(const k in s){s[k].y.x=s[k].y.v=0;if(s[k].p){s[k].p.x=s[k].p.v=0;}}SOPEN.x=SOPEN.v=0;if(opts.smode)sMode=opts.smode;while(tt<t){stepAll(tt,1/120);tt+=1/120;}};
+window.__poseE=(y,p)=>{for(const k of ["head","lag","eyes"]){E[k].y.x=y;E[k].p.x=p;E[k].y.v=E[k].p.v=0;}drawEwa(-5);};
+window.__HE=HE;
 function loop(){const now=performance.now()/1000;const dt=Math.min(.05,now-last);last=now;if(!window.__manual)stepAll(now-t0,dt);requestAnimationFrame(loop);}
 drawEwa(0);drawStwor(0);loop();
 }
