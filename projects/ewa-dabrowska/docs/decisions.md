@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Work (Grid): The Nursing Mother o 24 px niższa na tablecie i telefonie
+
+- **Piotr (18:50, 18:51):** skrócić kafelek o 24 px łącznie, od góry i od dołu, na tablecie i tak samo na mobile. Desktop bez zmian.
+- Tablet (`SYGompCql`): `HPuGQ5xjj4e0rR4H9nuRAHEJ5M.jpg`, 1440×2012; przy 810 px kafelek ma 334 px zamiast 358.
+- Telefon (`MlbTshKKU`): `c3S0eTH97NAZCqquwmQ5qAFa0cM.jpg`, 1440×1947; przy 390 px kafelek ma 224 px zamiast 248.
+  To samo zdjęcie służy obu mobile, więc na szerszym (500-809 px) ucina się proporcjonalnie więcej, np. ok. 40 px przy 600 px.
+- Wcześniej oba pola były puste (zwykła okładka `ENeVKrdEC`); wyczyszczenie pola przywraca poprzedni wygląd. Rzeźba w całości, pełna szerokość zdjęcia.
+- Podgląd 810, 600 i 390 px: OK. Nieopublikowane.
+
+---
+
 ## 2026-12-30 - Work (Grid): Whirling niższy na tablecie, osobne zdjęcia kafelków na tablet i telefon
 
 - **Piotr (18:46):** kafelek Whirling przyciąć trochę od góry i od dołu, tylko na tablecie. Przycięte po 9% z każdej strony: zdjęcie `WZTtDBPDbAWlXaS4ZhRHTB8YaWg.jpg` (769×656, wcześniej 769×800).
