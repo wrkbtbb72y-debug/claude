@@ -10,13 +10,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Zdjęcie z ławką ma prawie białe niebo, więc jego góra zlewa się z białym tłem strony.
 - Preview 1514, 850 i 390 px. Po zmianie szerokości podglądu z tabletu na telefon w trakcie ruchu slajdera zdjęcia stały przesunięte w prawo; po przeładowaniu podglądu na 390 stoją równo.
 
-## 2026-12-30 - Kłos: propozycja opisu po angielsku - 🟡 czeka na „tak” Piotra, NIE wpisane do CMS
+## 2026-12-30 - Kłos: opis po angielsku i poprawki danych - ✅ w CMS (Piotr: „Tak”), NIEOPUBLIKOWANE
+- **Wpisane w `pkiJgE0Ya`:** Description i Short text (niżej), Location „Stary Bubel, Poland” (było „Zawoja, Poland”), Artists „Ewa Dąbrowska, Jan Sajdak” (było „Ewa Dąbrowska”), Collaborators „Jan Sajdak” (było puste), Dimensions „over 7.5 m tall” (było puste). Zrzuty na canvasie w 3 szerokościach bez zastrzeżeń; Preview niesprawdzone. Rok i Context dalej puste.
 - **Źródło:** pełny polski tekst od Piotra: `content/sources/klos-opis-2026-12-30.md`.
 - **Description (413 znaków, 2 akapity):**
   - Ear of Grain is like a plant flame, bursting out where the earth meets the sun’s rays and feeding us all. This simple wicker spindle, over 7.5 metres tall, was made with Jan Sajdak for the Land Art Festival in Stary Bubel.
   - It is meant to be seen from afar, as one small part of the landscape: a meadow of rust-red sorrel, hop-covered bushes and tall willows. A bench marks the best place to take in the whole view.
 - **Short text (93 znaki):** A simple, slender form that acts as a totem: a single focal point for a monumental landscape.
-- **Różnice z CMS (`pkiJgE0Ya`):** Location „Zawoja, Poland” (tekst: Stary Bubel nad Bugiem; Location place „Bug Meadow” pasuje); Artists tylko Ewa Dąbrowska, Collaborators puste (tekst: razem z Janem Sajdakiem); Dimensions puste (tekst: ponad 7,5 m); Context puste (tekst: festiwal land art). Materiał „Willow” zgodny z wikliną. Roku nie ma ani w CMS, ani w tekście; szybkie szukanie w sieci też go nie dało.
+- **Różnice z CMS przed zmianą:** Location „Zawoja, Poland” (tekst: Stary Bubel nad Bugiem; Location place „Bug Meadow” pasuje); Artists tylko Ewa Dąbrowska, Collaborators puste (tekst: razem z Janem Sajdakiem); Dimensions puste (tekst: ponad 7,5 m); Context puste (tekst: festiwal land art). Materiał „Willow” zgodny z wikliną. Roku nie ma ani w CMS, ani w tekście; szybkie szukanie w sieci też go nie dało.
 
 ## 2026-12-30 - Strona pracy: usunięte trzy stare, ukryte slajdery - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 
