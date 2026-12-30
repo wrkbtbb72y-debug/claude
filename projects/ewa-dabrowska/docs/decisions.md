@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Work (Grid), The All-Nourisher: film w kafelku bez pierwszej sceny - ✅, NIEOPUBLIKOWANE
+
+Piotr: animacja w kafelku ma się zaczynać od drugiej sceny. Opis pierwszej sceny (szeroki, jasny widok oranżerii, 0-6,5 s) potwierdził przed zmianą.
+
+- **CMS Works `HyQHTegat`:** film `i9vBMSApT` = `3EShDgD4KxOS5ryrQHuIeDxvA.mp4` (od 6,5 s oryginału do końca, trwa 6,5 s, 0,69 MB, bez dźwięku), pierwszy kadr `OTMlk9dK7` = `mFTxEdTusnwYtHTVHMXgXEMC9ag.jpg` z nowym alt. Dalej gra w pętli.
+- **Stopka bez zmian:** ma cały film (13 s). Kafelek i stopka używają teraz dwóch różnych plików, więc na Work pobierają się oba.
+- **Powrót:** film `XiCzw1IX39UEvP11vGxlZgNf8Sg.mp4`, kadr `kUUiz59GSynnBQxtshfJzk2RIZs.jpg`.
+- **Sprawdzone w Preview (Chrome):** 1200, 810, 600 i 390: tylko druga i trzecia scena, film wraca do początku. Niesprawdzone: Safari i prawdziwy telefon.
+
+---
+
 ## 2026-12-30 - Home, sekcja About: dłuższy sticky cytatu, wersja próbna - 🟡 CZEKA NA OCENĘ PIOTRA, NIESPRAWDZONE W PREVIEW, NIEOPUBLIKOWANE
 
 Piotr (18:31): na boku alternatywna wersja, w której cytat „Every blade of grass…” jedzie nie do dolnej krawędzi zdjęcia, tylko do chwili, gdy jego górna krawędź zrówna się z pierwszą kreską listy Practice.
