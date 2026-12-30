@@ -6546,6 +6546,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **About, intro: drzewa i trawa na kresce podłogi (Piotr 30.12, ok. 13:40, rozmowa):** w komponencie „About - grafika (Ewa i drzewa)” `s6HLGVkdg`, tylko w Variant 10 (`VxbW3NPY5…`), dół warstw obniżony: Brzoza `uhFr6uOMA` 0 → -2,5 px, Brzoza 2 `t8KVNsa8A` 1 → -1,5, Brzoza 3 `F3vEgu3Au` 0 → -2,5, Krzew `eupXNC2iK` 1 → -1,5, Trawa `R50udZi92` 1,5 → -2. Ewa `cjO5Z2q8J` i głowa `XNdxuI6GA` bez zmian (left 7, bottom -1). Na Desktop i Tablet stykają się teraz z kreską; na Phone (Piotr: tam już było dobrze) trawa wchodzi ok. 1-2 px w kreskę, na zrzucie niewidoczne (warianty są wspólne dla breakpointów, osobnego ustawienia dla telefonu nie ma).
   - Środkowe małe drzewko (Brzoza 2): krótsze o 16 px od góry (ścieżki pnia `LzLO7V2k6`, `XUVSootBS` zaczynają się na y 17,44), najwyższa kreska kory `Gix77q8eq` ukryta, gałązki z lewej (`aZaeuMHfL`, `sAJhvTldQ`) 8 px niżej.
   - Drzewo pierwsze od prawej (Brzoza 3): krótsze o 16 px od góry (`ZLbaFDDys`, `rAwB6g_oY` od y 66,5), kreski kory nad nowym czubkiem ukryte (`ZfTgKu6Za`, `SpnTS7AS9`, `zaj_xr8LD`), gałązki z prawej (`BbvnUXmDE`, `AW14IH_Wx`) 12 px niżej. Nieopublikowane.
+  - Lewe drzewo za Ewą (Brzoza `uhFr6uOMA`, Variant 10) 8 px w lewo: left 15 → 7 px (Piotr 30.12, 13:50). Kawałek pnia widoczny pod ręką Ewy to ten sam pień (nie osobna warstwa), więc przesunął się razem z drzewem i teraz chowa się za rękawem. Ewa i głowa bez zmian. Nieopublikowane.
 
 ## 2026-12-30 - Górny pasek: bez stałego podkreślenia linku bieżącej strony
 
