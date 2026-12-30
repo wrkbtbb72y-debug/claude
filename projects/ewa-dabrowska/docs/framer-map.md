@@ -1156,6 +1156,8 @@ Strona `udbQn9qUn`, szablon Navi-Footer `eXZyJj6ik`. Breakpointy: Desktop `LH5uL
 
 Kotwica contact `ysBip4qVg` jest na końcu main (triggery intro `eht9duDrU` usunięte 30.12, nic ich nie używało).
 
+**Od 30.12, 14:45 zdjęcia są wprost na ramkach (kolumna „Obraz” w tabeli niżej nieaktualna, warstwy usunięte).**
+
 Paralaksa zdjęć (29.12): ramka z przycinaniem i elementId `photo-<nazwa>`, w środku obraz (fill i alt są na nim, nie na ramce) oraz „trigger holder” z wyzwalaczem 100vh. Efekt: Scroll Transform, viewport end, y: start / pełne wejście / wyjście. Insety to góra/dół w px.
 
 | Zdjęcie | Ramka | Obraz | Wyzwalacz końca | Insety D / T / P | y D | y T | y P |
