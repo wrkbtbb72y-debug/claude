@@ -5,13 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2026-12-30 - Zdjęcie w Materials na About: znaleziony oryginał (jeszcze nie podmienione)
+## 2026-12-30 - Zdjęcie w Materials na About: podmienione na oryginał
 
 - Piotr poprosił o odszukanie odpowiednika zdjęcia z sekcji Materials (węzeł `HgzxSUhIL`) w folderze na jego komputerze
   `Downloads/wetransfer_20240122_175545-jpg_2026-12-29_2124`. To ten sam kadr: `20240209_164704.jpg`, 4032 x 3024 (oryginał z telefonu).
 - Obecne zdjęcie na stronie (2304 x 1728) różni się od oryginału w szczegółach: inna twarz Ewy, na kalendarzu 2022 zamiast 2023,
   brak pierścionka i szwów na prosiakach. Wygląda na wersję powiększoną przez AI (wniosek z porównania, nie potwierdzony).
-- Rekomendacja: podmienić na oryginał, zmniejszony przed wgraniem. Czeka na „tak” Piotra. Na stronie nic nie zmieniono.
+- Rekomendacja: podmienić na oryginał, zmniejszony przed wgraniem. Piotr: „podmien na 20240209_164704” (30.12).
+- **Zrobione:** `HgzxSUhIL` ma `h0SoOdNnmmSZSOej0eqVSsEo.jpg` (2400 x 1800, ok. 0,5 MB); kadr, alt i ruch przy scrollu bez zmian.
+  Poprzednie zdjęcie: `CTAIV60uTLPMK0K0cnZT9MZ4jI.jpg`. Nieopublikowane.
 - Ta sama seria: `20240209_164707`, `164710` (podobne kadry), `164735`, `164748` (widok z góry na całą pracę).
 
 ---
