@@ -16,7 +16,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Podpisy zdjęć:** wysokość Fit. Wyższe o 3-7 px, więc bottom zdjęć `YtgxInlFG` i `v6ihzv4kH` zmniejszone o tyle samo i zdjęcia stoją jak wcześniej.
 - **Paddingi nagłówka (zastępuje wcześniejszy wyjątek „nie zaokrąglać”):** `iRHoJAOY3` 20 / 20, tablet 16 / 16 / 240, telefon 16 / 8; `WBZmTzWqw` tablet 252. „&” i „Explore Works” dalej równo, wiersze na tablecie przesunięte o 1-3 px.
 - **Zdjęcie Słonecznego Stwora na telefonie:** kadr bez zmian. Zapowiedź na karcie, że będzie większe o ok. 35 px, była błędna: bez ramki wyszłoby poza ekran, więc ma od razu 276 × 316.
-- **Zostają:** ukryte paski `ZdUJ_Njfj` i `ajV8mxNu0` do decyzji Piotra.
+- **Ukryte paski usunięte (zgoda Piotra 30.12, 19:36):** `ZdUJ_Njfj` Explore bar i `ajV8mxNu0` About bar, razem z `ZUgX9K6iw` „trigger bar hide”, który służył tylko im. Nic się nie przesunęło na 3 szerokościach. Kopie pasków są jeszcze na `/home-about-proba`.
 - **Sprawdzone:** pozycje warstw przed i po na 3 szerokościach; Preview 1200, 1900, 825 i 390 (ruch zdjęć, przyklejony cytat, kolor paska, link do Work). Strona próbna `/home-about-proba` ma jeszcze stary układ warstw.
 
 ---
