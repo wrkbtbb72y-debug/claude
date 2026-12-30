@@ -4,7 +4,7 @@
 > Po zmianie punktu popraw listę niżej oraz dane w `tools/mapa/build.py` (`AREAS`, `STAGES`, `TERAZ`, `KURS`, `STAN`), uruchom `python3 build.py plik.html` (obrazek na telefon: `node obrazek.js plik.html obraz.png`)
 > i zaktualizuj ten sam artefakt (slug `801b21ea-881b-456f-93b8-680f47db03a7`).
 >
-> Stan 2026-12-30: 56 z 88 gotowe, zostały 32 (13 Piotr, 12 Claude, 7 Ewa). Od 28.12 wykreślone 10 z 35 punktów, doszło 7 nowych.
+> Stan 2026-12-30: 57 z 88 gotowe, zostało 31 (13 Piotr, 11 Claude, 7 Ewa). Od 28.12 wykreślone 10 z 35 punktów, doszło 7 nowych.
 > Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
 > Rzeczy zrobione pominięte. Szczegóły punktów są w `backlog.md`. To materiał do wykresu / tabeli, o którą prosił Piotr.
 > Podział na „31.12” i „później” to propozycja Claude tam, gdzie Piotr nie podał terminu.
@@ -12,7 +12,7 @@
 
 ## Najważniejsze przed końcem 31.12 (stan 30.12)
 - **Piotr:** obejrzeć w Preview nową About, logo w pasku i intro na Work; zgoda na publikację (zmian z 30.12 nie ma na żywo); potem iPhone.
-- **Claude:** obrazek do udostępniania, tytuły i opisy podstron, struktura i nazwy warstw, hover na pozostałych przyciskach, test 1920-390.
+- **Claude:** tytuły i opisy podstron, struktura i nazwy warstw, hover na pozostałych przyciskach, test 1920-390.
 - **Ewa:** e-mail, linki Instagram i Facebook, zgoda na bio i opisy, rok Kłosa. Wiadomość do Ewy przygotowana 28.12, nie wiadomo, czy wysłana.
 
 ## Wykreślone od 28.12
@@ -108,7 +108,7 @@ Practice (rysunek do Land Art, śpiewaczki); ocena Pełzaczy i intro na Work; pr
 | ✅ Plan Basic, dwie publikacje 29.12 | 31.12 |
 | Kolejna publikacja: zmiany z 30.12 nie są na żywo, potrzebne „tak” Piotra | decyzja, przed 31.12 |
 | **Przed publikacją:** usunąć strony testowe. Robocze 1-3 Solar Creature zniknęły z projektu 27.12. Kopii Home też już nie ma. Została `/sun-creature-robocza-4` (nie draft) | 31.12 |
-| Obraz do udostępniania **[K 17]** (favicon ✅ 25.12, 6b-12) | 31.12 |
+| ✅ Obraz do udostępniania **[K 17]** (30.12, Stado; favicon 25.12), czeka na publikację | 31.12 |
 | Tytuły i opisy podstron **[K 16]** | 31.12 |
 | Struktura i nazwy warstw: znaczniki, wrappery, kolory ze stylów, stopka jako komponent **[K 5, 6, 10, 11, 18, 19]** | 31.12, na koniec |
 | Test 1920 → 390 i pełny przegląd w podglądzie **[K 7]** | 31.12, na koniec |
