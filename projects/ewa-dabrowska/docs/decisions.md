@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Podkreślenie linków Instagram i Facebook w stopce: kolor tekstu, 1 px niżej - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- **Piotr:** podkreślenie na hover ma być tego samego koloru co tekst linków i jeden piksel niżej.
+- Nowy styl linku „Footer Social Link” (`KtRbtOFk8`), tylko dla `fn5hDUUXT` i `ryraGTSmK`: kopia „Breadcrumb Link”, na hover podkreślenie w Text Black (`2f9d9b90…`, jak tekst), offset 2 px (domyślny „auto” wypadał ok. 1 px).
+- Osobny styl, bo „Breadcrumb Link” (`JTNd8ETKs`) mają też okruszki „All Works” na stronie pracy i w archiwum; tam bez zmian.
+- Zmierzone w Preview (974 px): linia zeszła o ok. 1 px, kolor równy tekstowi (#1B1B1B). Przed zmianą kolor też był praktycznie ten sam, teraz jest ustawiony na stałe.
+- Preview nie pokazuje zmian stylu linku na bieżąco: trzeba kliknąć odświeżenie w podglądzie.
+
 ## 2026-12-30 - Rzeźby kameralne: roboczy opis po angielsku - ✅ w CMS (Piotr: „Tak”), NIEOPUBLIKOWANE
 - **Piotr** przysłał polski tekst (wcześniej tego dnia odłożony): `content/sources/rzezby-kameralne-opis-2026-12-30.md`. Praca w CMS: `SMqnlHaFC`.
 - **Description (407 znaków, 2 akapity; oryginał w pierwszej osobie, tu w trzeciej jak w innych pracach):**
