@@ -6782,3 +6782,11 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Poprawka (Piotr 30.12, 19:08): odstęp ukośnik-napis 6 px (left -12 px). Ukośnik Grid / List bez zmian.
 - Poprawka (Piotr 30.12, 19:09): ukośniki w pasku mają krycie 60% (wartość przyjęta jak przy kropkach, Piotr nie podał liczby).
 - Porządek nazw (30.12): zmienne nazywają się teraz „Ukośnik” (Nav link, e0_zALcOs) i „Ukośniki przy linkach” (navi-top, fD3o4J8Mn), domyślnie wył.; włączone w szablonie Navi-Footer na Desktop i obu tabletach, dlatego na stronie komponentu ukośników nie widać.
+
+## 2026-12-30 - Usunięte nieużywane warianty navi-top
+
+- Piotr: „Usuń wszystkie nieużywane, stare warianty paska nawigacyjnego.”
+- Sprawdzone w całym projekcie (instancje, breakpointy, Scroll Variant, zmienne szablonów, ustawienia stron, strona Podgląd): nieużywane były „Navi black - logo odręczne” (WyPiokuKx) i „Navi footer” (dXwdV8c94). Oba usunięte.
+- Zostały: Navi white, Navi black, Navi grey (Locations), wszystkie używane przez szablon Navi-Footer przy scrollu.
+- Odręczne logo z usuniętego wariantu zapisane: `assets/logo/logo-odreczne-navi-wariant-usuniety-2026-12-30.svg` (temat odręcznego logo dalej otwarty).
+- Inne komponenty paska: tylko „navi-top telefon (próba)” (czeka na decyzję, nie ruszany) i „Nav link”.
