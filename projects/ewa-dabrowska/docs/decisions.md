@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Pełzacze: rysunek w hoverze listy na Work według zdjęcia - ✅ we Framerze, NIEOPUBLIKOWANE, czeka na ocenę Piotra
+- **Prośba Piotra:** grafika liniowa Pełzaczy ma trochę bardziej przypominać kształt ze zdjęcia (okładka pracy).
+- **Zmiana:** sylwetki obrysowane ze zdjęcia: haczyk w lewo, gruby grzbiet, długi cienki ogon po ziemi w prawo, patyki biegną łukiem od czubka do ogona. Zostają trzy postacie, góry w tle, ramka 376 × 356, szerokość rysunku, kolor, grubości i krycia kresek. Rysunek jest niższy (ok. 125 zamiast 151 j.), bo rzeźby są niskie.
+- **Gdzie:** tylko CMS Works, pole „Graphic centred (list hover)” `bN1VRZ1JI`, praca `jTrgPBpAh`: `PX6btHUKHhW5wa0a97gONsHyp7o.svg`. Powrót: `cHpnRqC8GkTzxSKpNIWb4WuYGr0.svg`.
+- **Strona „grafiki”:** poprzednia wersja `xX_Gun1Fw`, nowa `dWTYnib4y`; Rekonstrukcja drzewa i Homo empathicus przesunięte w prawo (left 1440 i 1600).
+- **Bez zmian, inny rysunek (niskie kopczyki z górą):** strona pracy (Statement graphic, 3 pliki), kafelek w Locations (`tile graphic`), stary szablon `/work-archive` (Graphic). Rycina mapy też bez zmian. Do decyzji Piotra, czy tam też nowe sylwetki.
+- **Sprawdzone w Preview:** Work, List, 1200 px. Przy tej szerokości prawy brzeg rysunku zachodzi na kolumnę z miejscami; szerokość jest taka jak poprzednio, więc to nie skutek zmiany. Tablet nieoglądany.
+- **Pliki:** `content/grafiki/hover-lista/pelzacze.svg` (stary: `pelzacze-stary-2026-12-22.svg`), generator `tools/pelzacze-hover.py`.
+
 ## 2026-12-30 - Wirowanie (Whirling): film na stronie pracy i na kafelku Work (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
 - **Prośba Piotra:** film `WIROWANIE 1.mp4` jako pierwszy szeroki kadr na stronie pracy, na szerokość kolumny; na kafelku Work (Grid) zamiast zdjęcia ok. 20 s od 0:55. Oryginał (164 MB, 4:30, z dźwiękiem) nieruszony.
 - **Strona pracy, natywnie z CMS:** nowe pola Works „Photo 1 video” `nZZrZM2uH`, „Photo 1 video first frame” `oXKCqWxSH`, „Photo 1 video description” `pMaWXsIbt`. Wypełnione wideo przykrywa zdjęcie 1; puste = zdjęcie jak dotąd. Wypełnione tylko w Wirowaniu. Warstwa `HOjc6az9B` (Video `lfcLSHeU3`) leży na zdjęciu w `g4IWnZW93`, więc nie działa z włączonym „show whole bottom” `bHN3myB4c`. Photo 1 musi być wypełnione (od niego zależy widoczność sekcji).
