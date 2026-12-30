@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Ear of Grain (Kłos), Partners: Landart Festiwal - ✅ (prośba Piotra), NIEOPUBLIKOWANE; Sami Swoi 🟡 czeka na logotyp
+
+- **Landart Festiwal:** Partner 1 w `pkiJgE0Ya`, rola „Partner” (nie „Organiser”: organizatorem festiwalu jest Fundacja Latająca Ryba i Urząd Marszałkowski Woj. Lubelskiego). Logotyp czarny, wektor z oficjalnego pliku dla prasy: https://landart.lubelskie.pl/for-press/ (`Landart_Festiwal_logo.pdf`), przycięty do krawędzi znaku; kopia w plikach projektu `ewa-dabrowska/partners-klos/`.
+- **Agroturystyka Sami Swoi NIE dodana.** Link od Piotra (agroturystyka-samiswoi.pl) to inne miejsce o tej samej nazwie: Szałkowo koło Iławy. Właściwa jest w Bubel-Łukowiska 17 koło Janowa Podlaskiego (https://meteor-turystyka.pl/samiswoi-bubel-lukowiska,bubel-lukowiska.html). Jej strony ani logotypu nie znaleziono.
+- **Dwóch partnerów:** komponent już to obsługuje, dwie równe ramki obok siebie (na telefonie jedna pod drugą). Logo 1 ma stałą wysokość 57 px, logo 2 66, logo 3 82; zakładka pokazuje się tylko, gdy jest logo 1.
+- Preview: komputer, tablet, telefon.
+
 ## 2026-12-30 - Kłos (Ear of Grain): cztery zdjęcia w slajderze - ✅ (Piotr: „Tak”), NIEOPUBLIKOWANE
 - CMS `pkiJgE0Ya`, Project page gallery `LQu8DwI5z` (była pusta): osoba na ławce, łąka i drzewa, osoba z uniesionymi rękami (trzy nowe od Piotra), widok z daleka. To ostatnie Piotr przysłał też sam; to samo ujęcie było już w polu Gallery (`klos-meadow.jpg`), więc użyty jest plik z CMS. Reszta pól bez zmian.
 - Zdjęcie z ławką ma prawie białe niebo, więc jego góra zlewa się z białym tłem strony.
