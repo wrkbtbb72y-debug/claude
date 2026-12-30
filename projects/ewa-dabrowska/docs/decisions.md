@@ -5,6 +5,22 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Home: usunięte śmieci, poprawki i układ warstw według kursu - ✅ (Piotr wybrał „Wszystko, razem z układem”), NIEOPUBLIKOWANE
+
+- **Usunięte (10):** `ncAV3y8gs`, `Vtct7aCcQ`, `Y5qcuTtCO` „fcsef”, `G_rqs_NjS` nav-bar-scroll; ukryte `eBvZBRowr`, `FkWyMEgp5`, `W74JUWfVp`, `dFlKp6nsT`, `uQzebqCsa`, `zVbjLx00C`.
+- **Usunięte zbędne stacki:** `aQvhOQl2i` footer-reveal-wrap (About jest teraz wprost w Main) i ramka bez nazwy `a75O809_M` (zdjęcie `A0349sym6` jest wprost w `Us4hnHVYo`).
+- **About:** sekcja `cMqXr8Vbj` „About” (tag section, clip, padding 220 40 200 / 280 24 200 / 220 16 80), w niej wrapper `rcotfbjpO` (div, max 1600, bez paddingu, gap telefon 47 → 48). Cel koloru paska dalej `cMqXr8Vbj`.
+- **Hero `m7co9cwAL`:** bez max width. `jmG4wNrd5` bottom elements: środek 50 %, szerokość 100 %, max 1680, padding 0 44 0 40 / 0 24 / 0 16 (było: left 40, right 43).
+- **Znaczniki:** Main = main, Hero i Work = section; „& Sculpture” `vpPlstIgh` H1 → P (jeden H1: „Land-Art”), „Practice” H3 → H2; rysunki Practice Aria Hidden.
+- **Link:** zdjęty z ramki `TKyIamanV`, zostaje na `FmsctfxQ7`.
+- **Podpisy zdjęć:** wysokość Fit. Wyższe o 3-7 px, więc bottom zdjęć `YtgxInlFG` i `v6ihzv4kH` zmniejszone o tyle samo i zdjęcia stoją jak wcześniej.
+- **Paddingi nagłówka (zastępuje wcześniejszy wyjątek „nie zaokrąglać”):** `iRHoJAOY3` 20 / 20, tablet 16 / 16 / 240, telefon 16 / 8; `WBZmTzWqw` tablet 252. „&” i „Explore Works” dalej równo, wiersze na tablecie przesunięte o 1-3 px.
+- **Zdjęcie Słonecznego Stwora na telefonie:** kadr bez zmian. Zapowiedź na karcie, że będzie większe o ok. 35 px, była błędna: bez ramki wyszłoby poza ekran, więc ma od razu 276 × 316.
+- **Zostają:** ukryte paski `ZdUJ_Njfj` i `ajV8mxNu0` do decyzji Piotra.
+- **Sprawdzone:** pozycje warstw przed i po na 3 szerokościach; Preview 1200, 1900, 825 i 390 (ruch zdjęć, przyklejony cytat, kolor paska, link do Work). Strona próbna `/home-about-proba` ma jeszcze stary układ warstw.
+
+---
+
 ## 2026-12-30 - Work (Grid): krótsza 4. kolumna na komputerze
 
 Piotr chciał skrócić 4. kolumnę kafelków na komputerze i wybrał dwa kafelki (Nursing Mother bez zmian):
