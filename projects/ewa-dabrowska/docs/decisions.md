@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Work, intro: większa świnka zwraca głowę i macha ogonkiem - ✅ we Framerze, NIEOPUBLIKOWANE, czeka na ocenę Piotra
+- **Prośba Piotra:** osobna animacja większej świnki na Work, taka jak na Home, tylko bez podnoszenia nóg.
+- **Zrobione:** ten sam ruch i rytm co na Home (cykl 6 s: obrót głowy do widza, trzy machnięcia ogonkiem, powrót). Pominięte unoszenie tułowia, bo to ono wydłużało nogi na Home. Tułów i nogi stoją. Pierwszy obrót ok. 2,9 s po wejściu, po pojawieniu się grafik intro. Świnka na Home i mała świnka bez zmian.
+- **Gdzie:** `PdV0Rkkmu` (SVGNode, animacja SMIL w środku, bez komponentu kodowego) w Stadzie `tXRDEnB9y`: left 1, top 12, 165 × 114. Rozmiar, miejsce i grubość linii jak wcześniej. Komputer i tablet; na obu mobile ukryta, bo tam intro nie pokazuje świnek.
+- **Powrót:** ukryć `PdV0Rkkmu`, pokazać `I3BnvmrSE` (stary rysunek, ukryty) na Desktop i Tablet.
+- **Strona „grafiki”:** nieruchoma `OrC3a9AqG`, nowa `Tw08poh5C`, pod kopią dzika z Home.
+- **Kolor:** wpisany w SVG `#1B1B1B`, nie idzie za tokenem „Grafiki liniowe”; przy zmianie tokenu zmienić też tu.
+- **Generator:** `node tools/ruch-home/swinka-work.mjs <plik.svg>`.
+- **Sprawdzone w Preview:** 1200, 974 i 390. **Niesprawdzone:** Safari.
+
 ## 2026-12-30 - Pełzacze: rysunek w hoverze listy na Work według zdjęcia - ✅ we Framerze, NIEOPUBLIKOWANE, czeka na ocenę Piotra
 - **Prośba Piotra:** grafika liniowa Pełzaczy ma trochę bardziej przypominać kształt ze zdjęcia (okładka pracy).
 - **Zmiana:** sylwetki obrysowane ze zdjęcia: haczyk w lewo, gruby grzbiet, długi cienki ogon po ziemi w prawo, patyki biegną łukiem od czubka do ogona. Zostają trzy postacie, góry w tle, ramka 376 × 356, szerokość rysunku, kolor, grubości i krycia kresek. Rysunek jest niższy (ok. 125 zamiast 151 j.), bo rzeźby są niskie.
