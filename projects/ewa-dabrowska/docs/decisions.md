@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Home, sekcja About: dłuższy sticky cytatu przeniesiony na Home (ED Official) - ✅ (Piotr 21:49), NIEOPUBLIKOWANE
+
+- **Efekt (tylko Desktop, od 1200 px):** cytat „Every blade of grass…” jedzie przyklejony dalej niż zdjęcie i zatrzymuje się wyśrodkowany w pionie na napisie „Land Art & Happenings”. Tablet i telefon bez zmian.
+- **Zmienione:** `about-quote` `Gao9VgtXv` wysokość auto (było: proporcje 1,5), gap **207** na Desktop (było 14); nowa pusta ramka `quote-track (wysokość zdjęcia)` `yhglMoB73` (proporcje 1,5, ukryta na Tablet i Phone, gdzie gap 14). Nic więcej; wiersze Practice i grafiki nietknięte.
+- **Uwaga:** zmiana proporcji zdjęcia, odstępu nad Practice (160) lub wysokości wiersza listy = poprawić 207 (albo proporcje `quote-track`).
+- **Sprawdzone w Preview:** 1200 i 1500 (wyrównanie), 900 i 390 (układ jak przedtem); przy 1200 też odsłanianie stopki i kolor paska.
+- Strona próbna `/home-about-proba` zostaje, dopóki Piotr nie zdecyduje o usunięciu.
+
+---
+
 ## 2026-12-30 - Home, Practice: ślimak ma pierwszą kreskę (muszlę) gotową od razu (ED Official) - ✅, NIEOPUBLIKOWANE
 
 - Prośba Piotra: gdy ślimak pojawia się na ekranie, część, od której zaczyna się rysowanie, ma być już narysowana.
@@ -139,7 +149,7 @@ Piotr: animacja w kafelku ma się zaczynać od drugiej sceny. Opis pierwszej sce
 
 ---
 
-## 2026-12-30 - Home, sekcja About: dłuższy sticky cytatu, wersja próbna - 🟡 CZEKA NA OCENĘ PIOTRA, NIEOPUBLIKOWANE
+## 2026-12-30 - Home, sekcja About: dłuższy sticky cytatu, wersja próbna - ✅ WYBRANA, przeniesiona na Home (wpis wyżej)
 
 **Zmiana 20:41 (zrzut Piotra), aktualna:** cały dwuwierszowy cytat zatrzymuje się wyśrodkowany w pionie względem napisu „Land Art & Happenings” (pierwszy wiersz nad jego środkiem, drugi pod). Tylko gap w `about-quote` `V4o9i3HtP` na Desktop: **207**. Wcześniejsze próby, odrzucone: 184 (góra cytatu do kreski, opis niżej) i 226 (pierwszy wiersz na linii pisma napisu). Sprawdzone w Preview na 1200, 1500 i 1920: środki się zgadzają, cytat na nic nie nachodzi. Zmiana wysokości wiersza listy lub odstępu nad Practice = poprawić 207.
 
