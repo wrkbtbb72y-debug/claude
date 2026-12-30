@@ -6835,3 +6835,5 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
 - Desktop i Tablet bez zmian. Wersja z 96 px nieopublikowana.
 - **Poprawka (Piotr 30.12, 20:03: „przesunęły się za bardzo w górę”):** `bottom elements` 56 px nad dołem zamiast 96 (Home i próbna). Na iPhonie Piotra pasek zasłania ok. 40 px, więc zostaje 16 px nad paskiem. Ryzyko (z wyliczeń, niesprawdzone na urządzeniu): w starszym Safari i na iPhonie SE pasek jest wyższy (ok. 80-95 px) i może zasłonić ikony. Nieopublikowane.
 - Zasada na przyszłość: przy hero 100vh na telefonie dolne elementy przypinać w px od dołu, nie w %, bo pasek adresu ma stałą wysokość w px.
+
+- 2026-12-30 (Piotr: „daj 80%”): kreski w wysuwanym menu na telefonie (komponent „menu telefonu”, 5 warstw: nA7QhqCaa, TkXSzsBUG, dBXqCez7a, B71vPkMlq, oHEo1cbgz) mają krycie 80% (wcześniej 100%). Nieopublikowane.
