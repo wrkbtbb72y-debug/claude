@@ -11,7 +11,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Liczy się widoczny rysunek w spoczynku, nie ramka SVG. Ramki `DYf_JZBK6`, `jaPxe80yL`, `qFg0hhhyh`, `sDQSi1P2m`: Align Center zamiast End, a padding wyrównuje pusty margines w SVG:
   świnka dół 6 (telefon 4), głowa góra 1, ślimak dół 1, śpiewacy dół 8 (telefon 5). Po zmianie wielkości lub kształtu rysunku przeliczyć padding.
 - Odstępy góra / dół po zmianie (px, desktop · tablet · telefon): świnka 27/26 · 25/25 · 17/16; głowa 27/27 · 26/25 · 17/18; ślimak 28/28 · 27/27 · 18/19; śpiewacy 20/20 · 19/19 · 15/15. Przed: np. świnka 42/10.
-- Wielkość, położenie w poziomie, wysokość wierszy i tekst bez zmian. Ruch nie dotyka kresek. Nieopublikowane.
+- Wielkość, położenie w poziomie, wysokość wierszy i tekst bez zmian. Sprawdzone w Preview na 1200, 974 i 390: odstępy równe, ruch nie dotyka kresek (świnka uniesiona: do górnej kreski ok. 14 px na telefonie, ponad 20 px na tablecie i komputerze). Nieopublikowane.
 
 ## 2026-12-30 - Ikona Facebooka w stopce: „f” dalej od prawej krawędzi ramki - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 - Litera „f” przesunięta w lewo o 1 px przy 20 px (1,2 w siatce 24). Kształt i wielkość litery, ramka i kolor bez zmian. Plik: `content/ikony/facebook-stopka.svg`.
