@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Ikony social w hero Home robią się białe po najechaniu - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- **Piotr:** „Te ikony na hover niech się robią białe.”
+- Facebook `oqScNSEwq` i Instagram `S3IIJtek2`: natywny Hover, wypełnienie z Text Grey na Paper (biały), tween 0,3 s. Bez kodu, linki bez zmian.
+- Instagram jest teraz ramką z maską, tak jak Facebook (kolor = Fill), bo koloru gotowej ikony nie da się płynnie zmienić hoverem. Ten sam kształt, kreska 1,5 i rozmiar 22 px; plik `content/ikony/instagram-hero.svg`. Dawna ikona `aiq7rcXLI` usunięta.
+- Ikony w stopce na telefonie bez zmian: stoją na jasnoszarym tle, biel byłaby słabo widoczna.
+- Sprawdzone w Preview (974 px): obie ikony bieleją, link do Instagrama działa.
+
 ## 2026-12-30 - Linki do Instagrama i Facebooka Ewy - ✅ podpięte w ED Official, NIEOPUBLIKOWANE
 - **Adresy od Piotra:** Instagram https://www.instagram.com/ewa_barylajt/ · Facebook https://www.facebook.com/ewa.dabrowska.3344. Otwierają się w nowej karcie.
 - **Hero na Home:** Facebook `oqScNSEwq`, Instagram w nowej ramce z linkiem `S3IIJtek2` (ikona `aiq7rcXLI` w środku). Wygląd bez zmian.
