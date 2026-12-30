@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Strona pracy: mniejsza paralaksa dwóch dużych zdjęć, mniej ucinania - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- **Piotr:** „delikatnie mniejszy ten paralaks. Bo te zdjęcia często są za bardzo ucięte”. Dotyczy szablonu `U0KYpEZeK`, więc wszystkich prac. Sam mniejszy ruch nie pokazuje więcej zdjęcia, dlatego ramka na komputerze jest też trochę wyższa.
+- Photo 1: ramka `g4IWnZW93`, zdjęcie `Et3tfBPC8`; Photo 2: ramka `dSj3dUK7Z`, zdjęcie `wbIWmbn_h`. Wartości przed → po:
+  - Desktop: ruch -56 / -15 / 28 px → -28 / -8 / 14 px; ramka 1.78 → 1.65; zdjęcie 1.5 bez zmian. Ze zdjęcia 3:2 widać ok. 91% wysokości zamiast 84%.
+  - Tablet: ruch -17 / 3 / 17 px → -8 / 1 / 8 px; zdjęcie 1.4 → 1.45; ramka 1.5 bez zmian.
+  - Telefon: ruch -6 / 2 / 6 px → -3 / 1 / 3 px; zdjęcie 1.18 → 1.21; ramka 1.25 bez zmian.
+- Zapas zdjęcia musi być większy niż ruch, inaczej widać puste krawędzie. Wersja „cały dół zdjęcia” (`Nag6UegRV`) i ramka wideo (`G5hJMhtbc`) bez zmian.
+- **Kłos, Photo 2:** to samo zdjęcie z pełnego oryginału Piotra (`DSC02949.JPG`), z większym zapasem nieba: `oW2XDSPvodWqmE8k4T9gZXccyQ.jpg`, 2400 × 1600 (było 1528 × 1025, `FT5xTgR3GBAfD5PfWsywb9Vb0g.jpg`). Cały czubek widoczny na każdej szerokości.
+- Preview: Kłos na 1568 / 810 / 390, Solar Creature i The All-Nourisher na 1568. Pustych krawędzi brak.
+
 ## 2026-12-30 - Kłos: dwa duże zdjęcia zamienione miejscami - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 - CMS `pkiJgE0Ya`: Photo 1 `zi0ZrPu1i` = Kłos na środku, łąka i drzewa (`eJLY6YFVRzUIEnZsu7JZDkFckQ.jpg`); Photo 2 `Tv8ln7Dgq` = Kłos z bliska na tle nieba (`FT5xTgR3GBAfD5PfWsywb9Vb0g.jpg`, 1528 × 1025). Szablon i slajder bez zmian. Zastępuje układ Photo 2 z wpisu niżej.
 - Preview 1514 / 1200 / 850 / 390: Photo 1 pokazuje całego Kłosa. Photo 2 na komputerze (kadr 16:9) ucina kawałek cienkiego czubka u góry; na tablecie czubek widoczny w całości, na telefonie też.
