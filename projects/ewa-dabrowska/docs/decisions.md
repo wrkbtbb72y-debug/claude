@@ -401,7 +401,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Poniżej 1560 tekst jest bardziej w prawo (1440: 77 px, 1200: 124 px), bo portret 520 + 120 odstępu zajmuje to miejsce.
 - **Recognition: kreska „ciąg dalszy” pod 2025 (Piotr, 30.12, nieopublikowane).** Symbolizuje, że lista będzie miała dalszy ciąg.
   Wersja 2 (Piotr, 30.12, 14:55): dłuższy odcinek ciągły i widoczniejsze kawałki, kreska „rozpływa się”. Ciągła 22 px (telefon 16; było 16 / 10),
-  potem kawałki 6, 4, 3, 2 px z przerwami 3, 4, 5, 6 px (było trzy po 2 px), razem 55 px (telefon 49; było 28 / 22). Maska kawałków `center`, bo `top` je ścieniał;
+  potem kawałki 4, 3, 2 px z przerwami 4, 5, 6 px (było trzy po 2 px), razem 46 px (telefon 40; było 28 / 22). Kawałek 6 px usunięty na prośbę Piotra (15:06, „jedna kreska za dużo”). Maska kawałków `center`, bo `top` je ścieniał;
   grubość, kolor i krycie jak kreska nad 2018. Ramka `nvaqTuC8n` w „year” `zZ_jIWQqn` (absolute, układ listy bez zmian).
   Gdy dojdzie nowszy rok, przenieść kreskę do ostatniego wiersza. Preview sprawdzone na trzech szerokościach.
 - **Taniec deszczu większy o 18% (Piotr, 30.12: „możesz trochę powiększyć”).** Ramka `aI39HhP0x` i rysunek `g4uNx46Q0`: desktop 241 × 305 → 284 × 360, tablet 194 × 245 → 229 × 290, telefon 127 × 161 → 150 × 190. Grubości w SVG podzielone przez tę samą skalę, więc kreska na ekranie bez zmian (kontur 1,5 / 1,4 / 1,4 px). Położenie według zasady niżej. Sprawdzone w Preview na trzech szerokościach, nieopublikowane.
