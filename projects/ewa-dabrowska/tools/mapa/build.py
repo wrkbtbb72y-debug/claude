@@ -36,8 +36,8 @@ AREAS = [
    ('Przegląd według zasad kursu', C), ('Zgoda na bio, nagrody i autorzy zdjęć', E)],
   ['Sekcja Publications (termin otwarty)', 'Nowe miejsce dla świni z prosiętami']),
  ('Stopka', 'owl-spirit',
-  ['Układ na komputer, tablet i telefon', 'Kopiowanie maila z potwierdzeniem', 'Jedna stopka dla wszystkich stron', 'Nowy ruch przy wjeżdżaniu, na wszystkich stronach'],
-  [('„Site credits” i Privacy Policy: czy zostają', P), ('Prawdziwy e-mail', E), ('Linki do Instagrama i Facebooka', E)],
+  ['Układ na komputer, tablet i telefon', 'Kopiowanie maila z potwierdzeniem', 'Jedna stopka dla wszystkich stron', 'Nowy ruch przy wjeżdżaniu, na wszystkich stronach', 'Linki do Instagrama i Facebooka'],
+  [('„Site credits” i Privacy Policy: czy zostają', P), ('Prawdziwy e-mail', E)],
   []),
  ('Nawigacja', 'animal',
   ['Trzy pozycje: Work, About, Contact', 'Pasek chowa się przy scrollu w dół i wraca w górę', 'Pasek dopasowany do jasnych i ciemnych sekcji', 'Podkreślenie po najechaniu i na bieżącej stronie'],
@@ -59,12 +59,12 @@ AREAS = [
 ]
 STAGES = [('Budowa stron', 'Home, Work, strona pracy i About stoją', 'done'),
  ('Dopracowanie wyglądu', 'Tu jesteś. Zostały głównie Twoje oceny i przyciski', 'here'),
- ('Treści od Ewy', 'Zdjęcia, opisy, e-mail, linki, bio', ''),
+ ('Treści od Ewy', 'Zdjęcia, opisy, e-mail, bio', ''),
  ('Porządki pod kurs', 'Tytuły, warstwy, przyciski', ''),
  ('Test i wysłanie', 'Test na ekranach, domena, zaliczenie', '')]
 TERAZ = [
  ('1. Ty: obejrzyj i daj zgodę', 'Obejrzyj w Preview nową About, logo w pasku i ruch w intro na Work. Potem zdecyduj o publikacji, bo zmian z 30 grudnia nie ma jeszcze na żywo.', []),
- ('2. Ewa: pięć odpowiedzi', 'Prawdziwy e-mail, linki do Instagrama i Facebooka, zgoda na bio i opisy prac, rok Kłosa. Większe zdjęcia mogą dojść po terminie.', []),
+ ('2. Ewa: cztery odpowiedzi', 'Prawdziwy e-mail, zgoda na bio i opisy prac, rok Kłosa. Większe zdjęcia mogą dojść po terminie.', []),
  ('3. Claude: porządki pod kurs', 'Tytuły i opisy podstron, struktura i nazwy warstw, hover na pozostałych przyciskach.', []),
  ('4. Na koniec: test', 'Claude sprawdza szerokości od 1920 do 390 px, a Ty otwierasz stronę na iPhonie. Potem można wysyłać na zaliczenie.', []),
 ]

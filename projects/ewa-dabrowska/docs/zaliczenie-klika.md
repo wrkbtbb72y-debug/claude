@@ -74,7 +74,7 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 | 18 | Warstwy są ponazywane. | 🟡 | 2026-12-22: większość nazwana | Kilkanaście ramek bez nazwy albo „Image”, „Section 2” (Home, Work, About) |
 | 19 | Ustawione są znaczniki elementów header, nav, main, section, footer. | 🟡 | 2026-12-22: zob. #5 | Home: `main` i `section`; szablon: `header` / `nav`, `footer` |
 | 20 | Wszystkie obrazy mają swój alt-text. | ✅ | 2026-12-22: wszystkie zdjęcia w CMS Works i zdjęcie Ewy | Nowe zdjęcia z opisem; ikony i kreski dekoracyjne bez opisu |
-| 21 | Wszystkie elementy linkujące bez etykiety tekstowej mają swój aria-label. | ✅ | 2026-12-22: logo, mapy i kopiowanie maila mają etykiety; brak linków bez etykiety | Ikony Instagram / Facebook mają etykiety, ale nie mają jeszcze linków |
+| 21 | Wszystkie elementy linkujące bez etykiety tekstowej mają swój aria-label. | ✅ | 2026-12-22: logo, mapy i kopiowanie maila mają etykiety; brak linków bez etykiety | Ikony Instagram / Facebook mają etykiety i linki (30.12) |
 
 ## Zasady aktualizacji
 
