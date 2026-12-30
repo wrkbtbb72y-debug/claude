@@ -5,6 +5,23 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Work (Grid): krótsza 4. kolumna na komputerze
+
+Piotr chciał skrócić 4. kolumnę kafelków na komputerze i wybrał dwa kafelki (Nursing Mother bez zmian):
+
+| Praca | Nowe zdjęcie kafelka (`ENeVKrdEC`) | Poprzednie, dziś w polu „Cover image (tablet, phone)” (`MlbTshKKU`) |
+|---|---|---|
+| Small-Scale Sculptures | `azVd9YCIsuZwt2sEdSy5tff5Ec.jpg`, 1600×800 (2:1, pełna szerokość, ucięte tylko czarne tło) | `qqXAad38c5n4JDU2BGvXANqhLA.jpg` |
+| Owl Spirit | `hWfwMi6EB6cGFZXemJ7xHUV38xc.jpg`, 1025×1281 (4:5, ucięty dół) | `YFnNyJ8AQXa03hz2AZueTbvqdY.jpg` |
+
+- Tablet i telefon, strony prac i hover listy bez zmian.
+- Na ekranie 1512 px kafelki są niższe łącznie o ok. 190 px (z proporcji zdjęć); w podglądzie kolumna 4 kończy się ok. 80 px niżej niż kolumny 2 i 3.
+  Zastępuje to wcześniejszy zapis „ok. 90 px” z wpisu o 4 kafelkach.
+- Podgląd sprawdzony na 1512 i 810 px; na 390 px obejrzane Small-Scale Sculptures, Owl Spirit nie.
+- Nieopublikowane.
+
+---
+
 ## 2026-12-30 - Work (Grid): nowe zdjęcia w 4 kafelkach, Kropemann ma slajder - ✅ sprawdzone w Preview, NIEOPUBLIKOWANE
 
 Prośby Piotra (18:05-18:20). W kafelkach zmienione tylko pola Cover image `ENeVKrdEC` i Cover image (tablet, phone) `MlbTshKKU` (ten sam plik), z nowym altem po angielsku. Zdjęcia na stronach prac i hover listy `owi2IsC9a` bez zmian. Kopia Work „Robocza - pasek telefon (próba)” bierze te same pola.
