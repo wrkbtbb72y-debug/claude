@@ -22,7 +22,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - [ ] Przy podpinaniu własnej domeny: sprawdzić widoczność w wyszukiwarkach (adres framer.app ma `noindex`).
 
 ### Do potwierdzenia przez Ewę (teksty są już na żywo)
-- [ ] Pełzacze: Piotr wybiera wariant czubków (1-4), potem podmiana w hoverze na Work; wybór uproszczonej, spiczastej wersji na stronę pracy (najnowsze, z obrysów Piotra: `1221:2` (środkowy największy, z kreskami, do akceptacji), `1220:2` (bez kresek), `1219:2` i `1219:36` w Figmie; wcześniej 6 kopii od `1217:79`); decyzja, czy dać ją też na kafelek w Locations (`decisions.md` 30.12).
+- [x] Pełzacze: wersja `1221:2` wstawiona wszędzie we Framerze (hover, strona pracy, Locations, archiwum, „grafiki”), nieopublikowana (`decisions.md` 30.12).
 - [ ] 20 opisów prac: Rain Dance, Herd, All-Nourisher, Planetnik, Little Flames, Animal, Leaves, Crawlers, Reconstruction of a Tree, Nursing Mother, Whirling, Micro voyagers, Singers from Cered, Trace, Owl Spirit, Kropemann, To Myself, Mr and Mrs Sponge, Billboard, New Species. Do przejrzenia PL / EN: https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD
 - [ ] Czy All-Nourisher należy do „Nourbody”.
 - [ ] Solar Creature: opis, role partnerów (Organiser / Organiser / Partner), zgoda na logotyp Centrum Myśli Jana Pawła II.
