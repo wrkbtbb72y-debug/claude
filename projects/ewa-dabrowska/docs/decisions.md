@@ -13,7 +13,7 @@ Prośby Piotra (14:34 i 14:35). CMS ED Official, praca `SMqnlHaFC`, nieopublikow
 - **Photo 1 (pierwsze duże):** `MXiHKAwDreUwZygQXvpxtuHQs.jpg` (2400×2000). Było: plik o początku nazwy `qqXAad38c5n4JDU2BGvXANqhLA.jpg`, przycięty po bokach o ok. 6% z lewej i 4% z prawej względem oryginału.
 - Oryginał (bogini KPO_1, 3:2) ma pełną szerokość, ale ramka na tablecie i telefonie jest wyższa niż 3:2 i znów cięłaby boki. Dlatego do pliku dodano u góry i u dołu po 200 px ciemnego tła (odbicie lustrzane brzegu zdjęcia). Samo zdjęcie w środku bez zmian.
 - Sprawdzone w Preview: 1512, 810, 390.
-- To samo ujęcie głowy z kokiem (zbliżenie) jest też pierwsze w slajderze. Do decyzji Piotra.
+- Slajder: zbliżenie głowy z kokiem powtarzało ujęcie z Details tuż nad nim, więc przeszło na koniec. Nowa kolejność: głowa olmecka (`mH1tqDQ3`), głowa z kokiem z boku (`3MAFYofs`), relief z bliska (`2I2RIM4f`), zbliżenie głowy z kokiem (`X8WoxbID`). Była: `X8WoxbID`, `2I2RIM4f`, `mH1tqDQ3`, `3MAFYofs`. Zmiana zaproponowana przez Claude, Piotr jeszcze jej nie potwierdził. Sprawdzona w Preview na 1512.
 
 ---
 
