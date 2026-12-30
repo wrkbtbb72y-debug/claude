@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Hero na Home: ta sama ikona Facebooka co w stopce - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- W `socials` `BPIYdvKE_` ikona z zestawu (`B3rx02Stn`, samo „f” bez ramki) zastąpiona ramką `oqScNSEwq` z maską jak w stopce (`content/ikony/facebook-stopka.svg`). Rozmiar 22 × 22 px, kolor (biel 50%), odstęp i animacja wejścia bez zmian. Kolor zmienia się w polu Fill.
+- Stara warstwa usunięta z Home; jej kopia została na stronie „Buttony” (`gvbXfMmiP`).
+- Sprawdzone w Preview na 974 i 390 px oraz na zrzutach 1200 / 810 / 390. Bez linku, jak dotąd.
+
 ## 2026-12-30 - Home, Practice: rysunki dokładnie na środku między kreskami (Piotr)
 
 - „Te grafiki na wszystkich breakpointach ustaw tak, żeby były umieszczone na środku pomiędzy kreską na ich górze i na ich dole.” Zastępuje cofnięte wyśrodkowanie z 28.12.
@@ -15,7 +20,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ## 2026-12-30 - Ikona Facebooka w stopce: „f” dalej od prawej krawędzi ramki - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 - Litera „f” przesunięta w lewo o 1 px przy 20 px (1,2 w siatce 24). Kształt i wielkość litery, ramka i kolor bez zmian. Plik: `content/ikony/facebook-stopka.svg`.
-- Podmieniona maska w `vLnP2vZwM` (szablon Navi-Footer, repliki dziedziczą). Ta ikona jest tylko w stopce na telefonie; w hero na Home jest inna (samo „f” bez ramki), bez zmian.
+- Podmieniona maska w `vLnP2vZwM` (szablon Navi-Footer, repliki dziedziczą). Ikona jest w stopce na telefonie, a od tego samego dnia też w hero na Home (wpis wyżej).
 - Sprawdzone w Preview na 390 px. Powrót: maska `TxrxzflbGLrBFQqmOQ5CV1t0k.svg`.
 
 ## 2026-12-30 - Pasek nawigacji: Work, About i logo otwierają stronę od razu od góry, bez przewijania - ✅ (prośba Piotra), NIEOPUBLIKOWANE
