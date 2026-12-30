@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Strona pracy: usunięte trzy stare, ukryte slajdery - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+
+- **Usunięte z `U0KYpEZeK`:** `O0sT1rw3z` (stałe ramki 3:2), `dWVOC4Yms` (bez ruchu w ramkach), `u95fXe12X` (dziwny początek). Razem 52 ze 146 warstw. Powrót tylko przez historię wersji Framera; opisy „Zapas / Powrót” w starszych wpisach są nieaktualne.
+- **Zostają (używane):** slajder `fKsVgOpXJ` (4+ zdjęć), rząd `kobXYFhuE` (1-3 zdjęcia), warstwy zależne od pól CMS i wszystkie „trigger”.
+- Porównanie przed / po: pozostałe warstwy na 3 szerokościach bez zmian. Preview na komputerze: Solar Creature, The All-Nourisher (5 zdjęć), Owl Spirit (3 zdjęcia).
+
 ## 2026-12-30 - Paddingi są wielokrotnością 4 (ED Official) - ✅ (zasada Piotra), NIEOPUBLIKOWANE
 - **Piotr:** paddingi „na tej stronie i innych” bez przypadkowych wartości typu 13, 17, 21; „wszędzie, gdzie się da i nie rozwali to czegoś” wielokrotność 4. Zasada w `design-system.md`.
 - **Zmienione (przed → po; żeby cofnąć, wpisać wartość „przed”):**
