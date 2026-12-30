@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Kłos: drugie duże zdjęcie z całym Kłosem - ✅ (Piotr: „Ono jest super, ja bym je zostawił”), NIEOPUBLIKOWANE
+- **Piotr:** Kłos na drugim dużym zdjęciu był ucięty; wolał inne zdjęcie niż zmianę kadru. Ucięty był już w samym pliku, więc kadr by nie pomógł.
+- CMS `pkiJgE0Ya`, Photo 2 `Tv8ln7Dgq` = Kłos na środku, łąka i drzewa (`klos-meadow-trees.jpg`, 2048 × 1365). To samo zdjęcie jest też drugie w slajderze (slajder działa od 4 zdjęć).
+- Poprzednie Photo 2 (`gLLmq7015PEU1DXuntXdJnuFHh8.jpg`, 2800 × 1866) zachowane w polu Gallery `FWmJ_rvoi`. Szablon bez zmian. Cały Kłos widoczny w Preview na 1568, 850 i 390 px.
+
 ## 2026-12-30 - Ear of Grain (Kłos), Partners: Landart Festiwal - ✅ (prośba Piotra), NIEOPUBLIKOWANE; Sami Swoi 🟡 czeka na logotyp
 
 - **Landart Festiwal:** Partner 1 w `pkiJgE0Ya`, rola „Partner” (nie „Organiser”: organizatorem festiwalu jest Fundacja Latająca Ryba i Urząd Marszałkowski Woj. Lubelskiego). Logotyp czarny, wektor z oficjalnego pliku dla prasy: https://landart.lubelskie.pl/for-press/ (`Landart_Festiwal_logo.pdf`), przycięty do krawędzi znaku; kopia w plikach projektu `ewa-dabrowska/partners-klos/`.
