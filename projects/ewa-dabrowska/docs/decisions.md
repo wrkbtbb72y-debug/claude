@@ -5,10 +5,31 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Pasek nawigacji: Work, About i logo otwierają stronę od razu od góry, bez przewijania - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- **Prośba:** po Contact (przewinięcie do stopki) klik w inny link paska ma po prostu pokazać stronę, bez przesuwania w górę. Zastępuje „płynny powrót na górę” w pasku z 25.12 i „logo płynnie wraca na górę” z 29.12.
+- **Przyczyna:** linki prowadziły do kotwic na górze stron (`/work#work-intro`, `/about#about-intro`, `/#page-top`) z włączonym Smooth Scroll, więc nowa strona otwierała się przewinięta w dół i jechała w górę ok. 1,3 s. Na tej samej stronie przewija dodatkowo Lenis: łapie każdy link zaczynający się od `#`, także przy wyłączonym Smooth Scroll.
+- **Zmiana (natywnie):** Work → `/work`, About → `/about`, logo → `/` (navi-top `kXt1_NbzS`, wszystkie warianty), Smooth Scroll wyłączony. W `Nav link` `NPrBuaq0c` nowa zmienna „Smooth scroll” `gYJaIDorH` (domyślnie nie; tak tylko w Contact `kZ7U22Yud`).
+- **Zasada:** link paska do strony ma być bez kotwicy, inaczej wróci przewijanie. Contact i Back to Top bez zmian (płynne).
+- **Dotyczy każdego kliknięcia w pasku**, nie tylko po Contact: Framer bez kodu nie rozróżnia, skąd ktoś kliknął. Na bieżącej stronie: natychmiastowy skok na górę, bez ponownego ładowania i animacji wejścia.
+- **Sprawdzone:** pomiar pozycji scrolla na obecnej żywej stronie z podmienionymi w locie linkami (1200 i 390): Work, About i logo, z innej i z tej samej strony, bez animacji. Podgląd Framera (974): About z przewiniętej About oraz Work i logo z innej strony od razu od góry. Telefonu i desktopu w podglądzie nie oglądano (te same ustawienia). Contact działa w podglądzie tylko czasami, także na starych ustawieniach. **Po publikacji:** kliknąć raz Contact, potem Work.
+- **Powrót:** poprzednie adresy z kotwicami i „Smooth scroll” = tak.
+- Kotwica `page-top` `b7Jg4KaC8` na Home nie jest już używana przez logo (zostaje).
+
+## 2026-12-30 - Work, intro: większa świnka zwraca głowę i macha ogonkiem - ✅ we Framerze, NIEOPUBLIKOWANE, czeka na ocenę Piotra
+- **Prośba Piotra:** osobna animacja większej świnki na Work, taka jak na Home, tylko bez podnoszenia nóg.
+- **Zrobione:** ten sam ruch i rytm co na Home (cykl 6 s: obrót głowy do widza, trzy machnięcia ogonkiem, powrót). Pominięte unoszenie tułowia, bo to ono wydłużało nogi na Home. Tułów i nogi stoją. Pierwszy obrót ok. 2,9 s po wejściu, po pojawieniu się grafik intro. Świnka na Home i mała świnka bez zmian.
+- **Gdzie:** `PdV0Rkkmu` (SVGNode, animacja SMIL w środku, bez komponentu kodowego) w Stadzie `tXRDEnB9y`: left 1, top 12, 165 × 114. Rozmiar, miejsce i grubość linii jak wcześniej. Komputer i tablet; na obu mobile ukryta, bo tam intro nie pokazuje świnek.
+- **Powrót:** ukryć `PdV0Rkkmu`, pokazać `I3BnvmrSE` (stary rysunek, ukryty) na Desktop i Tablet.
+- **Strona „grafiki”:** nieruchoma `OrC3a9AqG`, nowa `Tw08poh5C`, pod kopią dzika z Home.
+- **Kolor:** wpisany w SVG `#1B1B1B`, nie idzie za tokenem „Grafiki liniowe”; przy zmianie tokenu zmienić też tu.
+- **Generator:** `node tools/ruch-home/swinka-work.mjs <plik.svg>`.
+- **Sprawdzone w Preview:** 1200, 974 i 390. **Niesprawdzone:** Safari.
+
 ## 2026-12-30 - Pełzacze: rysunek w hoverze listy na Work według zdjęcia - ✅ we Framerze, NIEOPUBLIKOWANE, czeka na ocenę Piotra
 - **Prośba Piotra:** grafika liniowa Pełzaczy ma trochę bardziej przypominać kształt ze zdjęcia (okładka pracy).
 - **Zmiana:** sylwetki obrysowane ze zdjęcia: haczyk w lewo, gruby grzbiet, długi cienki ogon po ziemi w prawo, patyki biegną łukiem od czubka do ogona. Zostają trzy postacie, góry w tle, ramka 376 × 356, szerokość rysunku, kolor, grubości i krycia kresek. Rysunek jest niższy (ok. 125 zamiast 151 j.), bo rzeźby są niskie.
 - **Gdzie:** tylko CMS Works, pole „Graphic centred (list hover)” `bN1VRZ1JI`, praca `jTrgPBpAh`: `PX6btHUKHhW5wa0a97gONsHyp7o.svg`. Powrót: `cHpnRqC8GkTzxSKpNIWb4WuYGr0.svg`.
+- **(cd., Piotr 02:15) „Nowe lepsze, tylko trochę mniej kresek w środku”:** duży Pełzacz 8 → 5 kresek, małe 4 → 3, kontury bez zmian. Aktualny plik w CMS i na „grafiki” (`dWTYnib4y`): `S77hDCTVYk7ZUcuI6jkzkb242U.svg` (gęstsza wersja: `PX6btHUKHhW5wa0a97gONsHyp7o.svg`). Sprawdzone w Preview na 1200 px.
 - **Strona „grafiki”:** poprzednia wersja `xX_Gun1Fw`, nowa `dWTYnib4y`; Rekonstrukcja drzewa i Homo empathicus przesunięte w prawo (left 1440 i 1600).
 - **Bez zmian, inny rysunek (niskie kopczyki z górą):** strona pracy (Statement graphic, 3 pliki), kafelek w Locations (`tile graphic`), stary szablon `/work-archive` (Graphic). Rycina mapy też bez zmian. Do decyzji Piotra, czy tam też nowe sylwetki.
 - **Sprawdzone w Preview:** Work, List, 1200 px. Przy tej szerokości prawy brzeg rysunku zachodzi na kolumnę z miejscami; szerokość jest taka jak poprzednio, więc to nie skutek zmiany. Tablet nieoglądany.
@@ -18,6 +39,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Piotr:** kilka rodzajów animacji Kłosa do pokazania; jedna obowiązkowa: Kłos w najszerszym miejscu cyklicznie rozszerza się i zwęża, jakby coś w środku oddychało. Mruganie Ewy wdraża osobny wątek.
 - **Podgląd:** https://claude.ai/artifact/CZyqRj13abGGZjme5cEqMi (kopia: project-files `ewa-dabrowska/klos-ruch/index.html`). Aktualny rysunek `klos-about-na-kresce-v2.svg`, skala 1:1, z drzewami i kreską; u góry całe intro z mrugającą Ewą.
 - **Warianty:** Oddychanie (5,6 s, polecane przez Claude), Fala oddechu (6 s), Wiatr (10 s), Światło (5,6 s), Obrót (16 s). Grubość linii stała, podstawa stoi.
+- **Druga runda (Piotr, 30.12, 02:14):** oddychanie z trochę mniejszym rozszerzeniem (`lekki`, 27 % zamiast 42 %, 5,6 s) i osobno to samo połączone z wiatrem (`lekkiwiatr`, wspólna pętla 11,2 s). Dodane na początku tej samej strony podglądu, czekają na wybór.
 - **Wykonanie po wyborze:** bez komponentu kodowego, SVG z animacją w środku (SMIL) jako SVGNode w miejsce maski `sOzy0dxTQ`, tak jak Taniec deszczu. Plik: `node tools/klos-ruch/klos.mjs oddech` (też: fala, wiatr, swiatlo, obrot). Zmienić także kopię na „grafiki” (`leVfRECqZ`). Na telefonie Kłos jest w intro ukryty.
 - **Sprawdzone:** klatki ruchu w Chromium. **Niesprawdzone:** Safari i Preview Framera.
 
@@ -142,6 +164,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Link „Contact” nie przewija w Preview: ograniczenie podglądu, nie usterka (sprawdzone 30.12).** Na żywej (starszej) About klik przewija do stopki. We Framerze każda strona ma kotwicę `contact` na dole main i link do niej (Home, Work, About, `/work/:slug`), nic nie zniknęło. Nic nie zmieniano; po publikacji kliknąć raz na nowej wersji.
 - **Recognition: większy odstęp między wierszami (Piotr, 30.12).** Desktop 24 -> 31, tablet 20 -> 26, telefon 19 -> 24 px (`H3m5PKXNj` i `f71cxANV4`, zawsze ta sama wartość). Kreska do 2018 wydłuża się sama.
 - **Śpiewacy na About, tylko desktop: 10 % mniejsi (Piotr, 30.12).** `JcLc4l0oa` 409 -> 368 px szerokości, środek i ramka `a2luhp19d` bez zmian, grubość kreski na ekranie ta sama. Tablet, telefon i Home bez zmian.
+- **Taniec deszczu większy o 18% (Piotr, 30.12: „możesz trochę powiększyć”).** Ramka `aI39HhP0x` i rysunek `g4uNx46Q0`: desktop 241 × 305 → 284 × 360, tablet 194 × 245 → 229 × 290, telefon 127 × 161 → 150 × 190. Grubości w SVG podzielone przez tę samą skalę, więc kreska na ekranie bez zmian (kontur 1,5 / 1,4 / 1,4 px). Położenie według zasady niżej. Sprawdzone w Preview na trzech szerokościach, nieopublikowane.
 - **Taniec deszczu (Piotr, 30.12):** desktop: środek między końcem listy a prawą krawędzią kolumny. Tablet i telefon: pod listą, na środku.
 - **About, duży tekst Artist i „Work that examines…”: wyśrodkowane tylko na telefonie (Piotr, 30.12).** Na tablecie próba środka cofnięta na jego prośbę, oba teksty stoją przy lewej krawędzi jak wcześniej (kolumny 23fr / 42fr, odstęp 89). Desktop bez zmian, czeka na odpowiedź.
 - **Intro About (Piotr, 30.12):** pierwsze drzewo od prawej przy Ewie (`F3vEgu3Au` w wariancie 10) i pierwsze od lewej przy Kłosie (`vXB33q4DY`, oryginał „grafiki” `ZiLraDgZ1`) krótsze o 20 px od góry, gałązki 20 px niżej. Na tablecie drzewo `vXB33q4DY` ukryte.

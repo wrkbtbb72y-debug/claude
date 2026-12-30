@@ -10,6 +10,7 @@
 - [ ] Pasek nawigacji przy szerokości 320 px (najwęższe telefony): „Contact” wychodzi poza ekran (widać w Preview na stronie pracy, 28.12).
 - [x] ✅ 29.12 naprawione, nieopublikowane (link `/#page-top`). Kliknięcie logo na przewiniętej Home nie wraca na górę strony (Preview i żywa strona, 1200 px, 29.12; link `/#hero`).
 - [ ] Practice na Home: obejrzeć w Preview i w Safari ruch śpiewaczek i dzika (animacja w SVG, `decisions.md` 28.12).
+- [ ] Work, intro: ruch większej świnki - ocena Piotra i sprawdzenie w Safari (`decisions.md` 30.12).
 - [ ] Nowa skala Serif (M, S, L) wprowadzona na próbę: Piotr ogląda. Sprawdzić w Preview ciemniejący lead na About i start animacji nazwy pracy na tablecie.
 - [x] Dwa style miały nazwę „Serif XL”: styl hero (132 px) to od 28.12 Serif XXL.
 
@@ -637,6 +638,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 
 ## Strona projektu z CMS (2026-12-28)
 - [x] ✅ 28.12 Preview nowej strony `/work/:slug` na 3 szerokościach (decisions.md).
+- [ ] Po publikacji: Contact, a potem Work / About / logo: strona ma się pojawić od góry bez przewijania (decisions.md 2026-12-30).
 - [ ] Po publikacji: czy Contact w menu i „Back to Top” przewijają stronę (28.12 wieczorem Back to Top działa w Preview na About; Contact niesprawdzony).
 - [x] Rysunki wszystkich prac i zdjęcia, które były w projekcie (28.12). Wybór czeka na ocenę Piotra.
 - [ ] Większe zdjęcia od Ewy: patrz `lista-zdjec.md`.

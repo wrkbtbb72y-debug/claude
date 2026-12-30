@@ -34,15 +34,17 @@ const ewa=`<g transform="translate(77 ${C-3-365.5})">`+
  `<ellipse class="p" cx="76.9" cy="27.2" rx="1" ry="1" fill="#1B1B1B" stroke="none"/><ellipse class="p" cx="88.5" cy="27.2" rx="1" ry="1" fill="#1B1B1B" stroke="none"/><path class="lid" data-x="74.4" data-c="76.9" stroke-width="1.41"/><path class="lid" data-x="86" data-c="88.5" stroke-width="1.41"/></g></g>`;
 const A='fill="none" stroke="#1B1B1B" stroke-linecap="round" stroke-linejoin="round"';
 const L=[
- ['oddech','Oddychanie','Kłos powoli rozszerza się w najszerszym miejscu i zwęża, jakby coś w nim oddychało. Czubek, podstawa i oś stoją.','Jeden oddech: 5,6 s'],
+ ['lekki','Lżejsze oddychanie','Jak oddychanie, ale Kłos rozszerza się o około jedną trzecią mniej.','Nowe. Jeden oddech: 5,6 s'],
+ ['lekkiwiatr','Lżejsze oddychanie i wiatr','Kłos oddycha i jednocześnie lekko się wychyla. Podstawa stoi.','Nowe. Dwa oddechy na jeden ruch wiatru: 11,2 s'],
+ ['oddech','Oddychanie, pierwsza wersja','Kłos powoli rozszerza się w najszerszym miejscu i zwęża, jakby coś w nim oddychało. Czubek, podstawa i oś stoją.','Jeden oddech: 5,6 s'],
  ['fala','Fala oddechu','To samo rozszerzenie, ale wędruje od podstawy do czubka, a potem jest chwila przerwy.','Jedna fala: 6 s'],
  ['wiatr','Wiatr','Cały Kłos lekko się wychyla, najmocniej przy czubku. Podstawa stoi w miejscu.','Cały ruch: 10 s'],
  ['swiatlo','Światło','Obrys stoi. Poprzeczne kreski po kolei bledną i wracają, od dołu do góry.','Jedno przejście: 5,6 s'],
  ['obrot','Obrót','Obrys stoi. Poprzeczne kreski krążą wokół osi, jakby Kłos powoli się obracał.','Pełny obrót: 16 s']];
 process.stdout.write(`<!DOCTYPE html>
 <html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kłos w ruchu: pięć wariantów</title>
-<meta name="claude:search" content="Podgląd pięciu animacji rysunku Kłosa z intro strony About: oddychanie, fala oddechu, wiatr, światło i obrót. U góry całe intro z przełącznikiem wariantów, niżej wszystkie warianty obok siebie. Czarne cienkie linie na białym tle.">
+<title>Kłos w ruchu: siedem wariantów</title>
+<meta name="claude:search" content="Podgląd siedmiu animacji rysunku Kłosa z intro strony About: lżejsze oddychanie, lżejsze oddychanie z wiatrem, oddychanie, fala oddechu, wiatr, światło i obrót. U góry całe intro z przełącznikiem wariantów, niżej wszystkie warianty obok siebie. Czarne cienkie linie na białym tle.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif&display=swap">
 <style>
 :root{color-scheme:light}*{box-sizing:border-box;min-width:0}
@@ -59,15 +61,14 @@ svg{display:block;width:100%;height:auto}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:48px 30px;margin-top:40px}
 .grid svg{max-width:380px;margin:0 auto 14px}
 .card p{margin-top:6px;max-width:44ch}.t{color:#666;font-size:14px}
-.rec{font-size:14px;font-weight:600}
 .how{margin-top:48px;padding-top:20px;border-top:1px solid #ddd;max-width:72ch}
 </style></head><body><main>
-<h1>Kłos w ruchu: pięć wariantów</h1>
+<h1>Kłos w ruchu: siedem wariantów</h1>
 <div class="stage"><div class="bar" role="group" aria-label="Wariant w całym intro">${L.map(([k,t],i)=>`<button id="b-${k}" data-k="${k}" aria-pressed="${!i}">${t}</button>`).join('')}<button id="b-stoi" data-k="stoi" aria-pressed="false">Bez ruchu</button></div>
-<svg viewBox="0 250 1200 480" ${A} role="img" aria-label="Intro strony About z Ewą po lewej i Kłosem po prawej"><text x="600" y="294" font-size="14" font-family="Instrument Sans,sans-serif">About</text><g font-family="Instrument Serif,serif" font-size="52"><text x="600" y="357">A Sculptor Working</text><text x="600" y="414">with the Forest Floor</text></g>${ewa}${birch}${ground}<g id="slot">${klos('oddech')}</g></svg></div>
-<div class="grid">${L.map(([k,t,d,c],i)=>`<section class="card"><svg viewBox="780 350 380 372" ${A} role="img" aria-label="${t}">${birch}${ground}${klos(k)}</svg><h2>${t}</h2>${i?'':'<p class="rec">Polecam</p>'}<p>${d}</p><p class="t">${c}</p></section>`).join('')}
+<svg viewBox="0 250 1200 480" ${A} role="img" aria-label="Intro strony About z Ewą po lewej i Kłosem po prawej"><text x="600" y="294" font-size="14" font-family="Instrument Sans,sans-serif">About</text><g font-family="Instrument Serif,serif" font-size="52"><text x="600" y="357">A Sculptor Working</text><text x="600" y="414">with the Forest Floor</text></g>${ewa}${birch}${ground}<g id="slot">${klos('lekki')}</g></svg></div>
+<div class="grid">${L.map(([k,t,d,c],i)=>`<section class="card"><svg viewBox="780 350 380 372" ${A} role="img" aria-label="${t}">${birch}${ground}${klos(k)}</svg><h2>${t}</h2><p>${d}</p><p class="t">${c}</p></section>`).join('')}
 <section class="card"><svg viewBox="780 350 380 372" ${A} role="img" aria-label="Bez ruchu">${birch}${ground}${klos('stoi')}</svg><h2>Bez ruchu</h2><p>Tak jest teraz na stronie, do porównania.</p></section></div>
-<div class="how"><h2>We Framerze</h2><p style="margin-top:8px">Wszystkie pięć da się zrobić bez komponentu kodowego: ruch jest zapisany w samym rysunku SVG, tak jak w Tańcu deszczu na About. Grubość linii się nie zmienia. Na telefonie Kłos jest w intro ukryty, więc ruch będzie tylko na komputerze i tablecie.</p></div>
+<div class="how"><h2>We Framerze</h2><p style="margin-top:8px">Wszystkie siedem da się zrobić bez komponentu kodowego: ruch jest zapisany w samym rysunku SVG, tak jak w Tańcu deszczu na About. Grubość linii się nie zmienia. Na telefonie Kłos jest w intro ukryty, więc ruch będzie tylko na komputerze i tablecie.</p></div>
 </main><script>{
 const all=[...document.querySelectorAll('svg')],still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(still)all.forEach(s=>s.pauseAnimations());
