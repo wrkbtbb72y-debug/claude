@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Obrazek do udostępniania (Social Image): 4 propozycje - 🟡 czeka na wybór Piotra
+- 1: ciemne tło i wycięty Słoneczny Stwór z hero Home; 2: złota twarz z bliska (rekomendacja Claude, najczytelniejsza w małym rozmiarze); 3: Stado w lesie; 4: grafiki liniowe na białym tle (kreska pogrubiona do 3,2 px, żeby była widoczna w miniaturze).
+- 1200 x 630, Instrument Serif, tekst „Ewa Dąbrowska” i „Land-Art & Sculpture” (2 bez podpisu). Rzeźbę bogini pominięto: akt może być problemem w podglądach na Facebooku i LinkedInie (ocena Claude, niesprawdzona).
+- PNG i plansza: folder projektu `ewa-dabrowska/social-image-2026-12-30/`. Skrypty: `tools/social-image/` (zdjęcia z Framera: `sun2` = `31w7UqUoXKOGNIm9733Q7S2UPqc.jpg`, `herd` = `CJNQrtswyzWnXRznGpfOxz7fo.jpg`, `hero` = `AWVde0NbOwwzXUbyfJy2L1BAmA.png`).
+- Nic nie wgrane do Framera. Po wyborze: ustawienia strony ED Official → Social Image (`metadata.socialImage` na root), potem odhaczyć K 17 w `zaliczenie-klika.md`.
+
 ## 2026-12-30 - Slajder na stronie pracy: zdjęcia stoją na miejscu, w bok ruszają dopiero po dojechaniu - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 - **Piotr (Solar Creature):** „Czemu […] slider rozpoczyna się tak dziwnie, a nie po prostu zaczyna się przesuwać w momencie, jak się do niego dojedzie.”
 - **Przyczyna:** ruch był liczony od KOŃCA sekcji, ze stałym zasięgiem 2400 px scrolla. Przyklejenie trwa krócej (ok. 900-1750 px, zależnie od zdjęć), więc rząd jechał z prawej już przy wjeżdżaniu na ekran.
