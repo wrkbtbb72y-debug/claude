@@ -6790,3 +6790,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Zostały: Navi white, Navi black, Navi grey (Locations), wszystkie używane przez szablon Navi-Footer przy scrollu.
 - Odręczne logo z usuniętego wariantu zapisane: `assets/logo/logo-odreczne-navi-wariant-usuniety-2026-12-30.svg` (temat odręcznego logo dalej otwarty).
 - Inne komponenty paska: tylko „navi-top telefon (próba)” (czeka na decyzję, nie ruszany) i „Nav link”.
+- Zmiana (Piotr 30.12, 19:12): ukośnik w Nav link jest zwykłym elementem stacka (relative), nie absolute. Wariant linku: [ukośnik 6 × 14] + [„napis” = Label + podkreślenie], gap 6 px; podkreślenie zostaje tylko pod napisem. „Links gap” na Desktop i obu tabletach 44 → 32 px (oba szablony), żeby wygląd się nie zmienił (zrzut przed i po identyczny). Telefon: ukośnik ukryty, bez pustego miejsca, odstęp 24 px.
