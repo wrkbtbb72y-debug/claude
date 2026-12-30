@@ -4,23 +4,32 @@
 > Po zmianie punktu popraw listę niżej oraz dane w `tools/mapa/build.py` (`AREAS`, `STAGES`, `TERAZ`, `KURS`, `STAN`), uruchom `python3 build.py plik.html` (obrazek na telefon: `node obrazek.js plik.html obraz.png`)
 > i zaktualizuj ten sam artefakt (slug `801b21ea-881b-456f-93b8-680f47db03a7`).
 >
-> Stan 2026-12-28. Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
+> Stan 2026-12-30: 56 z 88 gotowe, zostały 32 (13 Piotr, 12 Claude, 7 Ewa). Od 28.12 wykreślone 10 z 35 punktów, doszło 7 nowych.
+> Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
 > Rzeczy zrobione pominięte. Szczegóły punktów są w `backlog.md`. To materiał do wykresu / tabeli, o którą prosił Piotr.
 > Podział na „31.12” i „później” to propozycja Claude tam, gdzie Piotr nie podał terminu.
 > **[K nr]** = warunek zaliczenia KLIKA (`zaliczenie-klika.md`). **(st.)** = temat ze starszej listy, przypomniany 22.12.
 
-## Priorytet na 27.12 (Piotr)
-Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
+## Najważniejsze przed końcem 31.12 (stan 30.12)
+- **Piotr:** obejrzeć w Preview nową About, logo w pasku i intro na Work; zgoda na publikację (zmian z 30.12 nie ma na żywo); potem iPhone.
+- **Claude:** obrazek do udostępniania, tytuły i opisy podstron, struktura i nazwy warstw, hover na pozostałych przyciskach, test 1920-390.
+- **Ewa:** e-mail, linki Instagram i Facebook, zgoda na bio i opisy, rok Kłosa. Wiadomość do Ewy przygotowana 28.12, nie wiadomo, czy wysłana.
+
+## Wykreślone od 28.12
+Cytat na Home; „Read more” do About; zdjęcia z Dysku Ewy; animacje strony pracy sprawdzone w Preview; lista podpunktów na About (nowy układ); próby na About; zakończenie About; wyrównanie tekstu na telefonie; Previous / Next klikalne w całości; plan Basic i publikacja (29.12).
+
+## Nowe od 28.12
+Practice (rysunek do Land Art, śpiewaczki); ocena Pełzaczy i intro na Work; przegląd 20 opisów; ocena nowej About; tekst Themes; zgoda na kolejną publikację; iPhone / Safari.
 
 ## Home
 | Co | Kiedy |
 |---|---|
-| Sekcja About: obejrzeć w Preview przypięty cytat (animacja słów usunięta 28.12) | 31.12 |
+| ✅ Przypięty cytat, animacja słów usunięta 28.12 | 31.12 |
 | ✅ Grafiki liniowe na Home i wiersze Practice: wybrany wariant A, opublikowane 27.12 | 31.12 |
 | Przegląd całej strony i „latających kafelków”, korekta mentorki | 31.12 |
-| „Read more” bez linku → `/about` | 31.12 |
+| ✅ „Read more” → `/about` | 31.12 |
 | Oznaczenia sekcji: przywrócić czy usunąć ukryte paski | decyzja, nie na teraz |
-| (st.) Tablet: „& Sculpture” wchodzi na rzeźbę, „Explore Works” słabo widać | 31.12, sprawdzić w podglądzie |
+| Tablet: „Explore Works” wyrównane 28.12; zdjęcie zasłania „&”, zapytać Piotra, czy tak ma być | 31.12, decyzja |
 | (st.) Sekcja z logotypami instytucji (wybór logotypów od Ewy) | później |
 | ✅ Telefon: ucięta litera w „Drawing & Stop-Motion” poprawiona i opublikowana 29.12 | 31.12 |
 
@@ -38,7 +47,7 @@ Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
 | Co | Kiedy |
 |---|---|
 | ✅ Podpunkty: zakładki Partners, Specifications, Press, Location w układach wybranych przez Piotra (28.12), czeka na publikację | 31.12 |
-| Dopracować do końca **robocza 4**: docelowo wzór (szablon) stron wszystkich prac (Piotr 27.12) (`/sun-creature-robocza-4`: nowy układ na 3 rozmiarach, galeria pozioma, zakładki, Previous / Next odjeżdża z treścią, pełna stopka) | 31.12, decyzja |
+| ✅ Dopracować do końca **robocza 4**: docelowo wzór (szablon) stron wszystkich prac (Piotr 27.12) (`/sun-creature-robocza-4`: nowy układ na 3 rozmiarach, galeria pozioma, zakładki, Previous / Next odjeżdża z treścią, pełna stopka) | 31.12, decyzja |
 | Szerokie zdjęcia: osobny kadr albo inne zdjęcie na telefon (Piotr: „później wrócimy”) | później |
 | ✅ 28.12, czeka na publikację: Gdy robocza 4 będzie gotowa: przepiąć ją jako wzór podstron wszystkich prac w CMS, `/work/:slug` (Piotr 27.12; od 28.12 wspólny szablon `eXZyJj6ik`) | 31.12, po dopracowaniu |
 | Zakładki Słonecznego Stwora: klient (potwierdzić Centrum Myśli Jana Pawła II), wymiary, artykuły | 31.12, od Ewy |
@@ -55,15 +64,15 @@ Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
 ## About
 | Co | Kiedy |
 |---|---|
-| **Dopracować listę podpunktów** (Piotr 27.12): wiersze Media / Themes / Materials. Robi Piotr | 31.12 |
-| Zakończenie strony (pusto pod Materials) | 31.12 |
+| ✅ 30.12 (nowy układ About; otwarty tylko tekst Themes) **Dopracować listę podpunktów** (Piotr 27.12): wiersze Media / Themes / Materials. Robi Piotr | 31.12 |
+| ✅ Zakończenie strony (Recognition i Taniec deszczu, 30.12) | 31.12 |
 | Przegląd wg zasad kursu | 31.12 |
 | (st.) Ostateczny tekst bio i autor zdjęcia Ewy **[K 3]** | 31.12, od Ewy |
-| (st.) Telefon: duży tekst wyśrodkowany, reszta do lewej | 31.12 |
-| (st.) Zamknąć próby: trawa, ikonki, układ drzew (logo: zob. Nawigacja) | decyzja |
+| ✅ 30.12 (st.) Telefon: duży tekst wyśrodkowany | 31.12 |
+| ✅ (st.) Zamknąć próby: trawa, ikonki, układ drzew (logo: zob. Nawigacja) | decyzja |
 | Sekcja Publications (układ do wyboru, potrzebne linki) | termin otwarty |
 | (st.) Oś czasu bio (propozycja w Figmie) | decyzja |
-| Mruganie Ewy zamiast machania (szkic do oceny) i animacja grafik w intro | później |
+| ✅ 30.12 Głowa Ewy za kursorem i oddech Kłosa w intro, czeka na ocenę Piotra | 31.12 |
 
 ## Stopka
 | Co | Kiedy |
@@ -87,7 +96,7 @@ Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
 | Co | Kiedy |
 |---|---|
 | Wspólny wygląd, także ramka przy Go Back i View selected works | 31.12, decyzja (Piotr chce uporządkować sam) |
-| Previous / Next: co jest klikalne | 31.12, decyzja |
+| ✅ Previous / Next: klikalna cała ramka | 31.12, decyzja |
 | Osobny styl tekstowy przycisków | 31.12 |
 | Spójny hover i klik **[K 12]** (kurs wymaga hover) | 31.12 |
 | Komplet stanów: default, hover, focus, pressed | 31.12 (propozycja Claude) |
@@ -96,7 +105,8 @@ Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
 ## Tematy ogólne
 | Co | Kiedy |
 |---|---|
-| Publikacja: transfer darmowego planu wyczerpany, plan Basic albo od 1 stycznia (Piotr decyduje) | decyzja, przed 31.12 |
+| ✅ Plan Basic, dwie publikacje 29.12 | 31.12 |
+| Kolejna publikacja: zmiany z 30.12 nie są na żywo, potrzebne „tak” Piotra | decyzja, przed 31.12 |
 | **Przed publikacją:** usunąć strony testowe. Robocze 1-3 Solar Creature zniknęły z projektu 27.12. Kopii Home też już nie ma. Została `/sun-creature-robocza-4` (nie draft) | 31.12 |
 | Obraz do udostępniania **[K 17]** (favicon ✅ 25.12, 6b-12) | 31.12 |
 | Tytuły i opisy podstron **[K 16]** | 31.12 |
