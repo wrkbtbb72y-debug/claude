@@ -29,7 +29,8 @@ def make(cfg):
     return '<svg xmlns="http://www.w3.org/2000/svg" width="320" height="195.2" viewBox="0 0 320 195.2" fill="none"><g stroke="#1B1B1B" stroke-width="1.4933" stroke-linecap="round" stroke-linejoin="round">'+o+'</g></svg>'
 k=.3
 V={'a':make({'lewy':(46.9,102.08/337.5,0),'środkowy':(128,160.85/222.5,1),'prawy':(245.5,.25,0)}),
-   'b':make({n:(13+(P[n][0][0]+float(P[n][1].split()[0])-57.5)*k,k,0) for n in P})}
+   'b':make({n:(13+(P[n][0][0]+float(P[n][1].split()[0])-57.5)*k,k,0) for n in P}),
+   'c':make({'lewy':(32,.26,0),'środkowy':(127,.68,0),'prawy':(244,.25,0)})}  # środkowy największy
 M='<g fill="none" stroke="#1B1B1B" stroke-width="1.4933" stroke-linecap="round" stroke-linejoin="round"><path id="góra" transform="translate(1.386 1.291)" d="M0 106.7585C18.3013 91.5079 39.6533 67.1053 61.0052 45.7533C68.6312 50.9385 74.4263 56.125 80.8325 61.6151C97.6079 39.6533 118.9598 12.2013 143.3624 0C153.4279 8.5408 161.6638 21.352 170.8144 31.7224C178.1354 27.452 183.0157 23.7915 188.5058 20.7421C216.5677 45.7533 253.1716 76.2559 317.2275 100.6585"/><path id="kreski na górze" opacity=".55" transform="translate(58.426 15.017)" d="M71.0707 7.626L80.2214 11.2865M95.4733 0L87.8473 6.7099M107.6746 16.7766L96.998 19.826M8.5408 45.7533L0 50.6348M135.1266 19.826L143.6674 27.1458"/><path id="zbocze" transform="translate(1.386 126.351)" d="M0 67.1065C82.3572 42.7039 186.0651 18.3026 317.2275 0"/></g>'
 import os; out=sys.argv[1]; os.makedirs(out,exist_ok=True)
 for q,s in V.items():
