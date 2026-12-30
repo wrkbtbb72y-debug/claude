@@ -662,7 +662,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [x] Rysunki wszystkich prac i zdjęcia, które były w projekcie (28.12). Wybór czeka na ocenę Piotra.
 - [ ] Większe zdjęcia od Ewy: patrz `lista-zdjec.md`.
 - [ ] Piotr: przejrzeć 20 opisów po angielsku (https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD), potem zgoda Ewy na treść. Ewa: czy Wszechkarmicielka to praca z wystawy „Żywiciało”.
-- [ ] Rzeźby kameralne: tekst na razie odłożony (Piotr 30.12), wróci do niego później.
+- [ ] Rzeźby kameralne: propozycja opisu, krótkiego zdania i materiałów czeka na „tak” Piotra (30.12, decisions.md); potem wpisać do CMS `SMqnlHaFC`.
 - [ ] Od Ewy: opisy (Description): rzezby-kameralne, szerszy dla panstwo-gabczakowie; Short text: rzezby-kameralne, panstwo-gabczakowie; status i partnerzy prac.
 - [x] Kłos: miejsce w CMS poprawione z „Zawoja” na „Stary Bubel, Poland” (Piotr, 30.12).
 - [x] ✅ 30.12: robocza 4 i stary szablon `/work-archive` usunięte (decisions.md), nieopublikowane.
