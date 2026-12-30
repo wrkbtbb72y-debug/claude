@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Rzeźby kameralne: szersze i większe zdjęcia w slajderze - 🟡 NIESPRAWDZONE W PREVIEW, NIEOPUBLIKOWANE
+
+Piotr (15:12): na komputerze i tablecie dać więcej tła po bokach, żeby zdjęcia wyglądały na szersze; zdjęcia są nieostre, poprawić jakość.
+
+- Project page gallery `LQu8DwI5z`, pliki złożone od nowa z oryginałów z folderu Piotra bez zmniejszania, proporcje 2:1 (były 3:2): `cB9x7P0d` (głowa olmecka), `9dZ1DE9g` (głowa z kokiem), `TsvxDXZC` (długa twarz na wprost), `62zdxjpL` (długa twarz z boku). 4800×2400, a `TsvxDXZC` 3742×1871, bo tyle ma oryginał. Były: `QPmaYz19`, `qw4ZEqSq`, `hZ8xTht5`, `JI1qiJJA` (2400×1600). Telefon bez zmian.
+- **Nieostrość:** oryginały są ostre, poprzednie pliki też (porównane w 100%). Framer podaje przeglądarce mniejsze kopie (512, 1024, 2048, 4096 px) i mocno je kompresuje; kopie 512 i 1024 px są wyraźnie miękkie. Podejrzenie, niepotwierdzone: slajder dostaje za małą kopię. Do sprawdzenia w Preview: `sizes` i `currentSrc` obrazków w slajderze. Jeśli kopia jest za mała, ustawić w panelu obrazu (warstwa `zHWXQNwqA`) większą Resolution; przez API się nie da.
+- Do sprawdzenia: 1512 i 810 (cały rząd dojeżdża do końca, pasek postępu). Chrome Piotra rozłączył się w trakcie.
+
+---
+
 ## 2026-12-30 - Rzeźby kameralne: w slajderze ciemne tło, na telefonie pionowe oryginały - NIEOPUBLIKOWANE
 
 Piotr (15:03): „Zrób tak, ale to rozwiązanie na razie zastosujmy tylko na tej stronie Wybranego projektu.” Na inne prace nie rozszerzać bez jego prośby.
