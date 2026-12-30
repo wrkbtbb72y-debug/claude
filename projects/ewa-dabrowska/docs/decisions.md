@@ -591,6 +591,10 @@ Prośby Piotra (14:34 i 14:35). CMS ED Official, praca `SMqnlHaFC`, nieopublikow
   Zdjęcia siedzą teraz wprost na ramkach `sVOemVdl1`, `HgzxSUhIL`, `jG6nsee3D`, `voa1lqFli` (fill i alt przeniesione; warstwy „obraz” `WAdpcFniF`, `E5lbcwQlH`, `k0TAt8zc8`, `t8WX41IOm` usunięte). Podmiana zdjęcia = fill na tej ramce.
   Wygląd bez zmian, sprawdzone w Preview na trzech szerokościach. Powrót: historia wersji Framera sprzed 30.12, 14:44.
   Komponent `s6HLGVkdg` (14:50): usunięte warianty A1a-A7b oraz ukryte „Brzoza 4” i „Krzew 2”. Zostały „Obecny” (główny) i Variant 10 (używany). Ruch głowy sprawdzony w Preview.
+- **About, telefon bez animacji słów (Piotr, 30.12, 21:12, nieopublikowane):** w The Artist tekst `BeQc1mzZ9` „lead” na Phone nie
+  ma już Text Effect (był wyraz po wyrazie, 10% krycia) i jest od razu w pełnym kolorze. Był to jedyny Text Effect na telefonie.
+  Desktop i tablet bez zmian: tam widać `GdtsBTEi_` (słowa ciemnieją ze scrollem). Piotr sam przestawił na telefonie ten tekst
+  nad zdjęcie i wyrównał do lewej - nie cofać. Sprawdzone w Preview na telefonie.
 - **About, telefon bez różnych prędkości scrolla (Piotr, 30.12, 21:06, nieopublikowane):** na Phone `ZJEvfrc_8` wszystkie
   Scroll Transform mają y 0 → 0, całość jedzie zwykłym tempem. Wyzerowane 30.12: rysunki intro `ILvxsWMIU` i kreska
   `gLHIqee8O` (było 0 → -63), zdjęcie Ewy `sVOemVdl1` (12 → -51), zdjęcie z pracowni `HgzxSUhIL` (24 → -37); reszta miała 0
