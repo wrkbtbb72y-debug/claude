@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Decyzje Piotra z mapy, punkt po punkcie
+- **Practice na Home:** rysunek w wierszu Land Art i ruch śpiewaczek (same usta, bez kręgów) zostają. Piotr: „Zostają, jest ok.”
+
 ## 2026-12-30 - Usunięte strony: robocza 4 i `/work-archive` - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 - **Piotr:** „stronę sun-creature-robocza-4 chyba już można usunąć”, „Tak samo. work-archive”. Usunięte z ED Official: `l1K1vu7_z` (`/sun-creature-robocza-4`) i `oVFwZQrX5` (`/work-archive/:slug`, stary szablon prac, razem z leżącą obok kopią strony pracy `cLRAZWo8c`).
 - **Sprawdzone przed usunięciem:** teksty, zdjęcia, rysunki, Partners, Specifications, Press i Location z roboczej 4 są we wpisie Słoneczny Stwór w CMS. Żadna z dwóch stron nie miała tekstu, zdjęcia ani komponentu, którego nie ma gdzie indziej. Nie linkowała do nich żadna widoczna strona. Przepadł tylko sam stary układ szablonu.
