@@ -14,10 +14,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - CMS `pkiJgE0Ya`, Photo 2 `Tv8ln7Dgq` = Kłos na środku, łąka i drzewa (`klos-meadow-trees.jpg`, 2048 × 1365). To samo zdjęcie jest też drugie w slajderze (slajder działa od 4 zdjęć).
 - Poprzednie Photo 2 (`gLLmq7015PEU1DXuntXdJnuFHh8.jpg`, 2800 × 1866) zachowane w polu Gallery `FWmJ_rvoi`. Szablon bez zmian. Cały Kłos widoczny w Preview na 1568, 850 i 390 px.
 
-## 2026-12-30 - Ear of Grain (Kłos), Partners: Landart Festiwal - ✅ (prośba Piotra), NIEOPUBLIKOWANE; Sami Swoi 🟡 czeka na logotyp
+## 2026-12-30 - Ear of Grain (Kłos), Partners: Landart Festiwal - ✅ (prośba Piotra), NIEOPUBLIKOWANE; Sami Swoi ✅ placeholder z nazwą, 🟡 logotyp do podmiany
 
 - **Landart Festiwal:** Partner 1 w `pkiJgE0Ya`, rola „Partner” (nie „Organiser”: organizatorem festiwalu jest Fundacja Latająca Ryba i Urząd Marszałkowski Woj. Lubelskiego). Logotyp czarny, wektor z oficjalnego pliku dla prasy: https://landart.lubelskie.pl/for-press/ (`Landart_Festiwal_logo.pdf`), przycięty do krawędzi znaku; kopia w plikach projektu `ewa-dabrowska/partners-klos/`.
-- **Agroturystyka Sami Swoi NIE dodana.** Link od Piotra (agroturystyka-samiswoi.pl) to inne miejsce o tej samej nazwie: Szałkowo koło Iławy. Właściwa jest w Bubel-Łukowiska 17 koło Janowa Podlaskiego (https://meteor-turystyka.pl/samiswoi-bubel-lukowiska,bubel-lukowiska.html). Jej strony ani logotypu nie znaleziono.
+- **Agroturystyka Sami Swoi:** Partner 2, rola „Partner” (rola do potwierdzenia przez Ewę). Właściwa strona (link od Piotra): https://noclegi.xn--janw-sqa.com.pl/ (Bubel-Łukowiska, potwierdzone adresem podstrony Kontakt i telefonem 513 530 964 z katalogu noclegów). Pierwszy link, agroturystyka-samiswoi.pl, to inne miejsce koło Iławy.
+- **Placeholder zamiast logotypu (prośba Piotra):** strona agroturystyki nie ma logotypu, tylko nazwę zwykłym tekstem. W polu Partner 2 logo `CI0npfeuQ` jest nazwa „Sami Swoi” złożona krojem strony (Instrument Serif 36 px, SVG 66 px wysokości, #1a1a1a, alt „Agroturystyka Sami Swoi”); to nie jest ich znak. Plik: `partners-klos/sami-swoi-name.svg`. Podmiana: wgrać logotyp w to samo pole CMS i zmienić alt.
 - **Dwóch partnerów:** komponent już to obsługuje, dwie równe ramki obok siebie (na telefonie jedna pod drugą). Logo 1 ma stałą wysokość 57 px, logo 2 66, logo 3 82; zakładka pokazuje się tylko, gdy jest logo 1.
 - Preview: komputer, tablet, telefon.
 
