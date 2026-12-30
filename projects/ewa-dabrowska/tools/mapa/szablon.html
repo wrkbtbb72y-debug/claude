@@ -84,8 +84,7 @@ footer{padding-block:28px 48px;font-size:14px;color:var(--soft)}
 .w::before,.v .t::after{display:none!important}
 .v:first-child .t::before,.v:not(:first-child) .t::before{content:"";position:absolute;display:block;left:-22px;right:auto;bottom:32px;height:10px;width:22px;background:var(--grow)}
 .t+.n::before{display:none}
-.t .ik{left:calc(var(--p)*1% + 6px);bottom:8px;translate:none;height:min(58px,calc(74px/var(--r)))}
-.v[style*="--p:8"] .ik{translate:-34% 0}
+.t .ik{left:min(calc(var(--p)*1% + 6px),calc(100% - 8px - min(58px*var(--r),74px)));bottom:8px;translate:none;height:min(58px,calc(74px/var(--r)))}
 .n{align-self:end;font-size:20px}.k{align-self:start;margin:2px 0 0}
 .goal{left:auto;right:118px;top:-6px;bottom:-6px;border-top:0;border-right:2px dashed var(--ink)}
 .goal span{right:-2px;bottom:100%;white-space:nowrap;padding:0 0 4px}

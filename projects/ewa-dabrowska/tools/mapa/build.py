@@ -97,7 +97,7 @@ for i, (n, ic, done, now, later) in enumerate(AREAS):
             f'<span class="k">{len(done)} z {len(done)+len(now)}</span></button>')
     lat = f'<div><h4>Może poczekać</h4><ul class="z">{items(later)}</ul></div>' if later else ''
     pan += (f'<section class="p" id="p{i}" aria-labelledby="v{i}"{"" if sel else " hidden"}><h3>{n}</h3><div class="c3">'
-            f'<div><h4>Do 31 grudnia</h4><ul>{items(now)}</ul></div><div><h4>Gotowe</h4><ul class="g">{items(done)}</ul></div>{lat}</div></section>')
+            f'<div><h4>Do 31 grudnia</h4><ul>{items(now) or "<li>Wszystko gotowe</li>"}</ul></div><div><h4>Gotowe</h4><ul class="g">{items(done)}</ul></div>{lat}</div></section>')
 def by(w): return ''.join(f'<li>{e(t)} <small>{a[0]}</small></li>' for a in AREAS for t, k in a[3] if k == w)
 def cnt(w): return sum(k == w for a in AREAS for _, k in a[3])
 def odm(n):
