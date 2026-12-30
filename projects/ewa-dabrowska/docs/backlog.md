@@ -150,7 +150,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
   w ED robocze. Tamta animacja to komponent kodowy (`ArtworkMorph404.tsx`) - **tu wolno użyć komponentów kodowych**
   (wyjątek od „bez kodu”, decyzja Piotra 2026-12-19, decisions.md).
   Pomysł na własny ruch (niezależny od kursora): postać Ewy w pierwszej sekcji `/about` co jakiś czas delikatnie macha ręką.
-  Szkic wariantów w `tools/ewa-machanie/`; wybrany kierunek C, poprawiony jako C2 według szkicu Piotra (2026-12-21). 2026-12-22 Piotr: zamiast machania mruganie oczami (szkic `mruganie.html`, do akceptacji); potem komponent kodowy.
+  Szkic wariantów w `tools/ewa-machanie/`; wybrany kierunek C, poprawiony jako C2 według szkicu Piotra (2026-12-21). 2026-12-22 Piotr: zamiast machania mruganie oczami (szkic `mruganie.html`). ✅ 30.12 wdrożone natywnie, bez kodu (decisions.md), nieopublikowane.
   Oprócz własnego ruchu: interaktywność na kursor - postać podąża za kursorem wzrokiem albo ręką (do ustalenia później).
 - ✅ Łagodniejsze przejścia między stronami (28.12): Piotr zaakceptował, nieopublikowane (decisions.md). Rysowanie kreski (punkt niżej) to możliwy kolejny krok.
 - Animacja ładowania stron / podstron (Piotr, 2026-12-21): przy przejściu między stronami (np. z Projects na About) najpierw rysuje się kreska od lewej do prawej, a dopiero po niej pojawia się grafika. Na razie tylko zapisane - nic nie wdrażać; sposób (natywnie czy komponent) do ustalenia.

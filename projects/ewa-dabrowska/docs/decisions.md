@@ -14,6 +14,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Sprawdzone w Preview:** Work, List, 1200 px. Przy tej szerokości prawy brzeg rysunku zachodzi na kolumnę z miejscami; szerokość jest taka jak poprzednio, więc to nie skutek zmiany. Tablet nieoglądany.
 - **Pliki:** `content/grafiki/hover-lista/pelzacze.svg` (stary: `pelzacze-stary-2026-12-22.svg`), generator `tools/pelzacze-hover.py`.
 
+## 2026-12-30 - Intro About: pięć szkiców ruchu Kłosa - 🟡 czeka na wybór Piotra, we Framerze nic nie zmienione
+- **Piotr:** kilka rodzajów animacji Kłosa do pokazania; jedna obowiązkowa: Kłos w najszerszym miejscu cyklicznie rozszerza się i zwęża, jakby coś w środku oddychało. Mruganie Ewy wdraża osobny wątek.
+- **Podgląd:** https://claude.ai/artifact/CZyqRj13abGGZjme5cEqMi (kopia: project-files `ewa-dabrowska/klos-ruch/index.html`). Aktualny rysunek `klos-about-na-kresce-v2.svg`, skala 1:1, z drzewami i kreską; u góry całe intro z mrugającą Ewą.
+- **Warianty:** Oddychanie (5,6 s, polecane przez Claude), Fala oddechu (6 s), Wiatr (10 s), Światło (5,6 s), Obrót (16 s). Grubość linii stała, podstawa stoi.
+- **Wykonanie po wyborze:** bez komponentu kodowego, SVG z animacją w środku (SMIL) jako SVGNode w miejsce maski `sOzy0dxTQ`, tak jak Taniec deszczu. Plik: `node tools/klos-ruch/klos.mjs oddech` (też: fala, wiatr, swiatlo, obrot). Zmienić także kopię na „grafiki” (`leVfRECqZ`). Na telefonie Kłos jest w intro ukryty.
+- **Sprawdzone:** klatki ruchu w Chromium. **Niesprawdzone:** Safari i Preview Framera.
+
 ## 2026-12-30 - Wirowanie (Whirling): film na stronie pracy i na kafelku Work (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
 - **Prośba Piotra:** film `WIROWANIE 1.mp4` jako pierwszy szeroki kadr na stronie pracy, na szerokość kolumny; na kafelku Work (Grid) zamiast zdjęcia ok. 20 s od 0:55. Oryginał (164 MB, 4:30, z dźwiękiem) nieruszony.
 - **Strona pracy, natywnie z CMS:** nowe pola Works „Photo 1 video” `nZZrZM2uH`, „Photo 1 video first frame” `oXKCqWxSH`, „Photo 1 video description” `pMaWXsIbt`. Wypełnione wideo przykrywa zdjęcie 1; puste = zdjęcie jak dotąd. Wypełnione tylko w Wirowaniu. Warstwa `HOjc6az9B` (Video `lfcLSHeU3`) leży na zdjęciu w `g4IWnZW93`, więc nie działa z włączonym „show whole bottom” `bHN3myB4c`. Photo 1 musi być wypełnione (od niego zależy widoczność sekcji).
@@ -126,6 +133,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   - Zdanie „Work that examines…” ma teraz tag h2 (był drugi H1; wygląd bez zmian).
 - **Porządki na About (Piotr, 30.12), usunięte warstwy:** stary układ śpiewaków `F6cQGiOJt`; druga ziemia `fTFaFzdAK` (kopia rysunku na „grafiki” `jVcTaH2ct`); ukryty podpis `zf7y9md1B`; All-Nourisher `PS1CJ6KKO` i `lPtX8rpHc` (oryginał „grafiki” `lC3dER_H1`); zdjęcie Herd `vzXZsQq96` (jest w galerii pracy Herd w CMS); śpiewacy bez ruchu `Q3UAXaJqH` i `b5STRFxDZ` (oryginały `OxMDWX57A`, `q1yub43De`); nieużywane wyzwalacze `s8oI_B36J`, `VsEKkWBe5`, `kKfIklVv3`, `eht9duDrU`. Planetnika usunął wcześniej sam Piotr. **Zostawione, bo nie wiadomo, czy potrzebne** (leżą obok strony, nie są jej częścią): `p1gyit0Pu` „Stado”, `PYMHpTI7A` „Kłos”, `BBmnQHjWT` „Phone” (kopia strony pracy).
 - **Usta śpiewaków na szyjach (telefon, zgłosił Piotr 30.12):** postacie i usta były osobnymi warstwami, a na telefonie postacie miały własne położenie, o 13 px za wysoko. Teraz jeden rysunek, więc usta nie mogą się rozjechać. Na Home położenie jest w procentach jednej ramki i było dobre.
+- **Ewa mruga w intro About (Piotr, 30.12: „dodaj mruganie na stronę”).** Zrobione natywnie, bez komponentu kodowego: ruch zapisany w SVG, jak na Home.
+  - Warstwa „Oczy (mruganie)” `tRXgxf0vr` w komponencie `s6HLGVkdg`, w tym samym układzie co „Ewa” `cjO5Z2q8J` (left +72, bottom +284). Po przesunięciu Ewy w wariancie przesunąć też oczy.
+  - Stare oczy (`M93hiicWN`, `ty5MkDOAw`, `cGRNuViUj`, `xQZs_krGS`) mają krycie 0, nie usunięte. Powrót: krycie 1 i usunięcie `tRXgxf0vr`.
+  - Pętla 22 s, mrugnięcia w 3 / 5,9 / 11,2 / 14 + 14,38 (podwójne) / 18,9 s, jedno trwa 0,26 s. Losowych odstępów SVG nie umie, stąd nierówna pętla. Liczby: `tools/ewa-machanie/mruganie-svg.mjs`.
+  - „Ogranicz ruch”: styl w SVG pokazuje nieruchome, otwarte oczy (sprawdzone w Chromium poza Framerem, nie w Preview).
+  - Preview: mrugnięcie i twarz z bliska na trzech szerokościach, start po animacji wejścia (sprawdzone na tablecie). Kopia na „grafiki”: `WVAlz4jI9` (instancja komponentu). Nieopublikowane.
 - **Link „Contact” nie przewija w Preview: ograniczenie podglądu, nie usterka (sprawdzone 30.12).** Na żywej (starszej) About klik przewija do stopki. We Framerze każda strona ma kotwicę `contact` na dole main i link do niej (Home, Work, About, `/work/:slug`), nic nie zniknęło. Nic nie zmieniano; po publikacji kliknąć raz na nowej wersji.
 - **Recognition: większy odstęp między wierszami (Piotr, 30.12).** Desktop 24 -> 31, tablet 20 -> 26, telefon 19 -> 24 px (`H3m5PKXNj` i `f71cxANV4`, zawsze ta sama wartość). Kreska do 2018 wydłuża się sama.
 - **Śpiewacy na About, tylko desktop: 10 % mniejsi (Piotr, 30.12).** `JcLc4l0oa` 409 -> 368 px szerokości, środek i ramka `a2luhp19d` bez zmian, grubość kreski na ekranie ta sama. Tablet, telefon i Home bez zmian.
