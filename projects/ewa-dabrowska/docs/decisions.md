@@ -5,6 +5,19 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Home, sekcja About: dłuższy sticky cytatu, wersja próbna - 🟡 CZEKA NA OCENĘ PIOTRA, NIESPRAWDZONE W PREVIEW, NIEOPUBLIKOWANE
+
+Piotr (18:31): na boku alternatywna wersja, w której cytat „Every blade of grass…” jedzie nie do dolnej krawędzi zdjęcia, tylko do chwili, gdy jego górna krawędź zrówna się z pierwszą kreską listy Practice.
+
+- **Osobna strona `/home-about-proba`** `XSTs4AZ7j` w ED Official: pełna kopia Home, wersja robocza (Draft), bez linku w menu. Oryginalna Home bez zmian.
+- **Tylko Desktop (od 1200 px).** Tablet i telefon jak na Home, bo tam cytat stoi nad zdjęciem i nie jest przyklejony.
+- **Budowa:** `about-quote` `V4o9i3HtP` ma wysokość auto (było: proporcje 1,5) i gap 184; pod `quote-sticky` `StKUgViCp` nowa pusta ramka `quote-track (wysokość zdjęcia)` `qxUN7s5t3` (proporcje 1,5, ukryta na Tablet i Phone, gdzie gap 14).
+- **Skąd 184:** od dołu zdjęcia do kreski jest 192 px (160 + 20 + 12), minus 8 px, o które litery zaczynają się niżej niż ramka tekstu. Zmiana odstępu nad Practice = ta sama zmiana gap.
+- **Sprawdzone:** pozycja końcowa na zrzucie z canvasu przy 1200 (góra „E” na wysokości kreski, różnica 1 px); model układu w zwykłej przeglądarce przy 1200, 1440 i 1920 daje to samo. Cytat na nic nie nachodzi. Preview nie: komputer Piotra był offline.
+- **Jeśli tak:** przenieść te same ustawienia na Home (`Gao9VgtXv`, jedna nowa ramka) i usunąć stronę próbną. Jeśli nie: tylko usunąć stronę.
+
+---
+
 ## 2026-12-30 - Rzeźby kameralne: szersze i większe zdjęcia w slajderze - 🟡 NIESPRAWDZONE W PREVIEW, NIEOPUBLIKOWANE
 
 Piotr (15:12): na komputerze i tablecie dać więcej tła po bokach, żeby zdjęcia wyglądały na szersze; zdjęcia są nieostre, poprawić jakość.
