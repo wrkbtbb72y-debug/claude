@@ -6767,3 +6767,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - Piotr: „daj 44” na desktopie, potem „też daj” na tablecie. „Links gap” na instancji top-bar w szablonie Navi-Footer: Desktop, Tablet i Tablet landscape 36 → 44 px. Phone S bez zmian (24 px).
 - To samo w próbnym szablonie „Navi-Footer (próba paska telefon)”. Nieopublikowane.
+
+## 2026-12-30 - Kropki przed linkami w pasku na tablecie i telefonie
+
+- Piotr: na tablecie i mobile po lewej każdego linku mała czarna kropka. Na komputerze bez kropek.
+- Komponent Nav link (NPrBuaq0c): nowa zmienna „Kropka” (boolean, domyślnie wył.) i warstwa „kropka (tablet i telefon)”, 4 × 4 px, koło, położona absolutnie 10 px na lewo od tekstu (nie dodaje szerokości). Kolor = kolor tekstu linku, więc nad ciemnymi sekcjami kropka robi się jasna razem z linkiem (założenie Claude, do potwierdzenia przez Piotra).
+- navi-top (kXt1_NbzS): zmienna „Kropki przy linkach” podpięta pod 3 linki. W szablonie Navi-Footer: Desktop wył., Tablet, Tablet landscape i Phone S wł. To samo w szablonie próbnym (na jego telefonie jest próbny pasek bez kropek).
+- Szerokość: przy 390 px między logo a kropką przed Work ok. 38 px, przy 375 px ok. 23 px. Przy 320 px pasek dalej się nie mieści (znany problem z 28.12), kropka nic tu nie zmienia w układzie.
