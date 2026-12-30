@@ -5,6 +5,23 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Work (Grid): nowe zdjęcia w 4 kafelkach, Kropemann ma slajder - ✅ sprawdzone w Preview, NIEOPUBLIKOWANE
+
+Prośby Piotra (18:05-18:20). W kafelkach zmienione tylko pola Cover image `ENeVKrdEC` i Cover image (tablet, phone) `MlbTshKKU` (ten sam plik), z nowym altem po angielsku. Zdjęcia na stronach prac i hover listy `owi2IsC9a` bez zmian. Kopia Work „Robocza - pasek telefon (próba)” bierze te same pola.
+
+| Praca | Teraz | Było |
+|---|---|---|
+| Little Flames `hi63Mr6_q` | `W3ZYwGkO` 1440×1440, całe zdjęcie | `xnkBCy5OOwMAgQe37gEw0Mqw` 740×629 |
+| Ear of Grain `pkiJgE0Ya` | `Tx73fh9l` 1077×1368, kadr z `oW2XDSPv`, cały kłos na środku, ok. 80% wysokości | `qJZR3JZ0RmiwFrFNtL3ctta9HQ` 2969×4216 |
+| Crawlers `jTrgPBpAh` | `hEJ7l59v` 1035×760, kadr z `1N31cM6z`, największa rzeźba na środku, dwie mniejsze też całe | `mNtdClcX9YvZFkpYvsfvkMtTiZI` 1471×1080 |
+| Trace `WcE7DIeyp` | `VCxdRNwb` 1080×1144, całe zdjęcie, bez kadrowania | `k9FdLPsWj5kVQHyPDuIpsjvrk` 783×575 |
+
+- **Kolumny:** proporcje kadru kłosa (1,27) dobrane tak, żeby wyrównać wyższy kafelek Little Flames w tej samej kolumnie. Trace jest wyższy, więc przy 1512 kolumna 4 kończy się ok. 90 px niżej niż pozostałe (Piotr widział montaż z przesunięciem i napisał „ok”).
+- **Sprawdzone:** 1512, 810 i 390 (Crawlers na 390 widoczny tylko fragment).
+- **Kropemann `PC9Kixkxd`:** do Project page gallery `LQu8DwI5z` doszło czwarte zdjęcie, zbliżenie głowy `XHy4SKN4` (to samo co Portrait image), bo slajder działa od 4 zdjęć. Sprawdzone na 1512, 810 i 390.
+
+---
+
 ## 2026-12-30 - Work (Grid), The All-Nourisher: film w kafelku bez pierwszej sceny - ✅, NIEOPUBLIKOWANE
 
 Piotr: animacja w kafelku ma się zaczynać od drugiej sceny. Opis pierwszej sceny (szeroki, jasny widok oranżerii, 0-6,5 s) potwierdził przed zmianą.
@@ -29,15 +46,15 @@ Piotr (18:31): na boku alternatywna wersja, w której cytat „Every blade of gr
 
 ---
 
-## 2026-12-30 - Rzeźby kameralne: szersze i większe zdjęcia w slajderze - 🟡 NIESPRAWDZONE W PREVIEW, NIEOPUBLIKOWANE
+## 2026-12-30 - Rzeźby kameralne: szersze i większe zdjęcia w slajderze - ✅ sprawdzone w Preview, NIEOPUBLIKOWANE
 
 Piotr (15:12): na komputerze i tablecie dać więcej tła po bokach, żeby zdjęcia wyglądały na szersze; zdjęcia są nieostre, poprawić jakość.
 
 - Project page gallery `LQu8DwI5z`, pliki złożone od nowa z oryginałów z folderu Piotra bez zmniejszania, proporcje 2:1 (były 3:2): `cB9x7P0d` (głowa olmecka), `9dZ1DE9g` (głowa z kokiem), `TsvxDXZC` (długa twarz na wprost), `62zdxjpL` (długa twarz z boku). 4800×2400, a `TsvxDXZC` 3742×1871, bo tyle ma oryginał. Były: `QPmaYz19`, `qw4ZEqSq`, `hZ8xTht5`, `JI1qiJJA` (2400×1600). Telefon bez zmian.
 - **Nieostrość, przyczyna znaleziona:** oryginały i pliki są ostre. Framer liczył rozmiar zdjęć w slajderze z małych liczb pomocniczych w szablonie (86%, miara 112,6 px), więc w `sizes` wpisywał ok. 170 px, a przeglądarka brała kopię 512 px i rozciągała ją do ok. 1000 px. Odczytane z opublikowanej strony The All-Nourisher (tam działa ten sam slajder). Dotyczy slajderów wszystkich prac.
-- **Poprawka w szablonie:** w niewidocznej mierze, w „photo 1:5” `g3ANCh4hU`, nowa przycięta warstwa „ostrość” `zKA3JZDVn` z tym samym zdjęciem (650% na Desktop, 600% na Tablet, ukryta na Phone). Framer bierze największy rozmiar, więc powinien podać dużą kopię. **Nie usuwać tej warstwy.** Układ się nie zmienia, zdjęcia w slajderach będą więcej ważyć. Skutek do potwierdzenia w Preview (`sizes`, `currentSrc`).
+- **Poprawka w szablonie (działa, dotyczy slajderów wszystkich prac):** „miejsce na zdjęcie” `zBnjrWXWe` ma Min Height 520 px na Desktop i 320 px na Tablet, na Phone bez. Framer liczy `sizes` osobno dla każdego zdjęcia, a wysokość w % zamienia na 86 px; minimalna wysokość daje mu prawdziwą skalę. Jest zawsze mniejsza od rzeczywistej wysokości (529 px przy 1200, 326 px przy 810), więc układ się nie zmienia. **Nie usuwać i nie zwiększać; nie dawać w vh** (w wysokim oknie powiększyłaby zdjęcia). Wcześniejsza próba z ukrytą warstwą „ostrość” `zKA3JZDVn` nie działała i jest usunięta.
 - **Złoty środek wagi (prośba Piotra 15:27: ostre, ale maksymalnie lekkie):** w CMS pliki 2800×1400, czyli tyle, ile slajder pokazuje na ekranie Retina przy ok. 1440 px. Cztery zdjęcia ważą razem ok. 460 KB; kopie 4096 px ważyły ok. 1,3 MB, a 2048 px ok. 260 KB, ale były trochę bardziej miękkie. Pliki: `jebruMXI`, `lG6c36vd`, `6lkwmVZN`, `hOxVycWO` (zastąpiły `cB9x7P0d`, `9dZ1DE9g`, `TsvxDXZC`, `62zdxjpL`). Zasada na przyszłość: zdjęcia do slajdera o wysokości ok. 1400 px, nie większe.
-- Do sprawdzenia: 1512 i 810 (cały rząd dojeżdża do końca, pasek postępu). Chrome Piotra rozłączył się w trakcie.
+- Sprawdzone w Preview (30.12 wieczorem): 1512 i 810 ostre, The All-Nourisher na 1512 też. Przy 1512 ostatnie zdjęcie 2:1 kończy się ok. 77 px za prawym marginesem (ok. 37 px za krawędzią okna), rzeźba widoczna w całości. To znane ograniczenie miary, dokładnej przy 1350 px; koniec rzędu na 810 nieoglądany.
 
 ---
 

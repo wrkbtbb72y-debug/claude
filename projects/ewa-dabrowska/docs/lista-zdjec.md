@@ -73,7 +73,7 @@ Liczba = różne ujęcia w CMS (kadry tego samego zdjęcia liczone raz). Prace w
   1. trzy płomyki na śniegu, niebieskie niebo
   2. trzy płomyki nad zaspą, osoba z aparatem
   3. trzy płomyki z bliska, od dołu
-- **Podmienić:** zdjęcie główne, 740 × 629 (okładka, hover i pierwsze w galerii).
+- **Podmienić:** dawne zdjęcie główne, 740 × 629 (hover listy i pierwsze w galerii). Kafelek Grid ma od 30.12 zdjęcie nr 3 z listy wyżej.
 - **Dodać:** 2 poziome i 1 pionowe do górnej części strony pracy.
 
 ## New Species (Nowy gatunek)
