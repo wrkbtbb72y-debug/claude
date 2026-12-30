@@ -109,7 +109,7 @@ Practice (rysunek do Land Art, śpiewaczki); ocena Pełzaczy i intro na Work; pr
 | ✅ Plan Basic, dwie publikacje 29.12 | 31.12 |
 | Kolejna publikacja: zmiany z 30.12 nie są na żywo, potrzebne „tak” Piotra | decyzja, przed 31.12 |
 | **Przed publikacją:** usunąć strony testowe. Robocze 1-3 Solar Creature zniknęły z projektu 27.12. Kopii Home też już nie ma. Została `/sun-creature-robocza-4` (nie draft) | 31.12 |
-| ✅ Obraz do udostępniania **[K 17]** (30.12, Stado; favicon 25.12), czeka na publikację | 31.12 |
+| ✅ Obraz do udostępniania **[K 17]** (30.12, złota twarz; favicon 25.12), czeka na publikację | 31.12 |
 | Tytuły i opisy podstron **[K 16]** | 31.12 |
 | Struktura i nazwy warstw: znaczniki, wrappery, kolory ze stylów, stopka jako komponent **[K 5, 6, 10, 11, 18, 19]** | 31.12, na koniec |
 | Test 1920 → 390 i pełny przegląd w podglądzie **[K 7]** | 31.12, na koniec |
