@@ -6644,3 +6644,13 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Wynik:** strona przeglądu https://claude.ai/artifact/FdKSkhkejBX7trRspd8nZ5 (16 stron z list ze zrzutami 1200 / 810 / 390 i otwartym menu, 3 nowe bez zrzutów, pełna lista inspiracji, 9 wariantów dla Ewy na 1200 / 810 / 390 / 320).
 - **Wnioski:** przy 2-4 linkach strony zostawiają je odsłonięte na komputerze; na telefonie najczęściej „Menu” + pełny ekran, rzadziej drugi rząd linków (Formafantasma). Pływającego paska na dole nie ma żadna strona z list.
 - **Rekomendacja Claude:** komputer i tablet bez zmian; telefon: wariant 2 (linki w drugim rzędzie pod logo). Alternatywy w jednym rzędzie: wariant 1 (mniejsze logo i linki 14 px) lub 6 (na telefonie tylko Work i About). Wariant 3 („Menu” + ekran) wymagałby gotowego komponentu kodowego do blokady przewijania (Klika M2 6.09). Decyzja Piotra: _czeka_. Nic we Framerze nie zmieniano.
+
+## 2026-12-30 - Próbny pasek na telefonie (wariant 2) na osobnej stronie
+
+- Piotr: na razie nie na prawdziwą stronę, tylko próbna wersja do podglądu.
+- ED Official, strona „Robocza - pasek telefon (próba)”, adres `/robocza-pasek-telefon` (kopia Work, id COw38zaPa), bez linku w menu, nieopublikowana.
+- Strona używa kopii szablonu: „Navi-Footer (próba paska telefon)” (Jsc7TjAjk). W breakpoincie Phone S kopii stary top-bar ukryty, widoczna instancja coz5n6pyt nowego komponentu.
+- Komponent „navi-top telefon (próba)” (UmvXYLdqL): wariant „Pełny” (qRDhNlFwH, 96 px, logo na środku u góry, pod nim Work / About / Contact na środku, odstęp 40 px) i „Kompaktowy” (lw1m0JLGZ, 52 px, logo znika, linki podjeżdżają do góry). Przejście 0,7 s, ease (0.645, 0.045, 0.355, 1), jak Formafantasma.
+- Ruch natywnie, bez kodu: Scroll Variant „scroll direction” (przewijanie w dół → Kompaktowy, w górę → powrót).
+- Oryginalny navi-top, szablon Navi-Footer i prawdziwe strony bez zmian. Komputer i tablet na stronie próbnej mają stary pasek.
+- Do sprawdzenia w Preview na telefonie. Gdy Piotr zdecyduje, przenieść na prawdziwy szablon albo usunąć stronę, szablon i komponent próbny.
