@@ -24,6 +24,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - To samo na próbnej `/home-about-proba` (ten sam komponent) i w oryginale na „grafiki” (`eBxG6ZoiF`). Generator: `tools/ruch-home/generate.mjs`.
 - Sprawdzone w Preview na Home: 1200, 810, 390. Zastępuje czasy i opis wariantu Hidden z wpisu 2026-12-28.
 
+## 2026-12-30 - Home (Phone): napis „A multidisciplinary art…” wjeżdża w tempie figury po lewej (ED Official) - ✅
+
+- **Piotr:** „na mobile chciałbym, żeby tekst wszedł prędkością tego obrazka po lewej stronie”. Wcześniej napis na Phone nie miał własnego ruchu.
+- Main text `BecTYsL8P`, tylko Phone: Scroll Transform viewport start, y **-140 → 0 px**, cele Hero `m7co9cwAL` → trigger photos entry `pjIeaPDbK`. To ta sama różnica co w Back 4 `g9sCb4UKO` (-662 → -522). **Zmieniając ruch Back 4 przy wjeździe, zmień też napis.**
+- Po dojechaniu sekcji napis stoi tam, gdzie stał. Trigger `EPV5gjzSB` nie jest już używany przez napis. Desktop i Tablet bez zmian.
+- Pomiar co 20 px scrolla na żywej stronie (100vh 735, widoczne 695 i 735): napis i figura po ok. 16 px, różnica do 0,1 px, po przyklejeniu napis stoi. Prawdziwy iPhone niesprawdzony.
+- Stan: zmiana jest już na żywej stronie (publikacja nie z tego wątku). Poprawka skoku kafelków i napis bez kropki też są opublikowane.
+
 ## 2026-12-30 - Home (Phone): skok kafelków w dół przy wjeździe naprawiony; kropka po „sound” usunięta (ED Official) - ✅, NIEOPUBLIKOWANE
 
 - **Piotr (nagranie z iPhone'a, żywa strona):** kafelki na początku ruchu robią nagły ruch w dół. Zastępuje ustawienia triggerów z wpisu niżej.
