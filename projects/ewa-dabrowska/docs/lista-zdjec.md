@@ -9,7 +9,7 @@ Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania d
 
 ## Brak szerokich zdjęć na stronie pracy (pola Photo 1 i Photo 2, stan 2026-12-29, prace widoczne)
 Puste pole = sekcja się chowa (tak ma działać szablon).
-- **Brak obu (10):** Planetnik, Little Flames, Animal, Leaves, Reconstruction of a Tree, Whirling, Singers from Cered, To Myself, Mr and Mrs Sponge, Billboard.
+- **Brak obu (10):** Planetnik, Little Flames, Animal, Leaves, Reconstruction of a Tree, Whirling (od 30.12 zamiast pierwszego jest film), Singers from Cered, To Myself, Mr and Mrs Sponge, Billboard.
 - **Brak drugiego (2):** Owl Spirit, Kropemann.
 - **Drugie próbne, do podmiany:** New Species (pierwsze od Piotra, rozmiar wystarczy).
 - **Oba próbne, do podmiany:** Trace (szerokość tylko 1067 px, nieostre na dużym ekranie).
@@ -19,7 +19,7 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 |---|---|---|
 | Planetnik | jedyne zdjęcie, pionowe, 601 × 801 | 2 poziome, galeria |
 | Reconstruction of a Tree (Rekonstrukcja drzewa) | jedyne zdjęcie, 869 × 638 | 2 poziome, 1 pionowe, galeria |
-| Whirling (Wirowanie) | jedyne zdjęcie, 769 × 800 | 2 poziome, 1 pionowe, galeria |
+| Whirling (Wirowanie) | jedyne zdjęcie, 769 × 800; od 30.12 pierwszy szeroki kadr = film | 1 poziome, 1 pionowe, galeria |
 | Billboard | jedyne zdjęcie, 738 × 487 | 2 poziome, 1 pionowe, galeria |
 
 ## Animal (Zwierzę)
