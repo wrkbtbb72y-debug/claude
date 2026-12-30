@@ -100,7 +100,9 @@ Piotr: animacja w kafelku ma się zaczynać od drugiej sceny. Opis pierwszej sce
 
 ---
 
-## 2026-12-30 - Home, sekcja About: dłuższy sticky cytatu, wersja próbna - 🟡 CZEKA NA OCENĘ PIOTRA, NIESPRAWDZONE W PREVIEW, NIEOPUBLIKOWANE
+## 2026-12-30 - Home, sekcja About: dłuższy sticky cytatu, wersja próbna - 🟡 CZEKA NA OCENĘ PIOTRA, NIEOPUBLIKOWANE
+
+**Zmiana 20:34 (prośba Piotra):** cytat zatrzymuje się niżej, równo z napisem „Land Art & Happenings”: pierwszy wiersz cytatu stoi na tej samej linii pisma. Tylko gap w `about-quote` `V4o9i3HtP` na Desktop: 184 → **226** (liczby 184 niżej są z pierwszej wersji, do kreski). Sprawdzone w Preview na 1200, 1500 i 1920: wyrównanie trzyma się (różnica poniżej 1 px), cytat na nic nie nachodzi. Wysokość wiersza listy lub odstęp nad Practice zmieniony = poprawić 226.
 
 Piotr (18:31): na boku alternatywna wersja, w której cytat „Every blade of grass…” jedzie nie do dolnej krawędzi zdjęcia, tylko do chwili, gdy jego górna krawędź zrówna się z pierwszą kreską listy Practice.
 
