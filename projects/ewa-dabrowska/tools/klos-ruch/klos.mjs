@@ -1,6 +1,6 @@
 // Ruch Kłosa (intro About). Rysunek = maska klos-about-na-kresce-v2.svg z ED Official (30.12.2026).
 // Każdy wariant to gotowy plik SVG z animacją w środku (SMIL), taki jak Taniec deszczu: bez komponentu kodowego.
-// Użycie: node klos.mjs <wariant> > klos-<wariant>.svg   (stoi, lekki, lekkiwiatr, oddech, fala, wiatr, swiatlo, obrot)
+// Użycie: node klos.mjs <wariant> > klos-<wariant>.svg   (stoi, razem, lekki, lekkiwiatr, oddech, fala, wiatr, swiatlo, obrot)
 import {pathToFileURL} from 'node:url';
 const AX=55, n=v=>+v.toFixed(3);
 const RIBS=[[53.4,18.6,56.7,18.5],[52.4,24,57.6,23.9],[51.6,28.9,58.7,28.7],[50.6,34,59.5,33.7],[50.3,39.2,59.9,39.3],[49.7,44.3,60.5,44],[49.5,49.4,60.8,49.7],[49.4,54.6,60.3,54.5],[50,60,60.2,59.6],[50.1,64.9,60,64.6],[51,69.7,58.9,69.8],[51.8,75,58.2,75.2],[52.4,80.4,57.2,80.3],[53.5,85.3,56.4,85.4]];
@@ -30,6 +30,9 @@ export const V={
  lekkiwiatr:()=>{const ez=x=>{let a=0,b=1;const X=t=>3*.42*t*(1-t)**2+3*.58*t*t*(1-t)+t**3;for(let i=0;i<30;i++){const m=(a+b)/2;X(m)<x?a=m:b=m}return 3*a*a-2*a**3};
   const key=(T,W,t)=>{let i=0;while(i<T.length-2&&t>T[i+1])i++;return W[i]+(W[i+1]-W[i])*ez((t-T[i])/(T[i+1]-T[i]))};
   const F=45,fr=[];for(let k=0;k<=F;k++){const u=k/F,b=bulge(.27*key([0,.36,.4,.87,1],[0,1,1,0,0],k===F?0:(u*2)%1),51,26),w=bend(key([0,.2,.36,.52,.74,.89,1],[0,2.1,.8,1.7,-.5,.3,0],u));fr.push(shape((x,y)=>w(...b(x,y))))}return draw(fr,11.2)},
+ // 30.12, prośba Piotra: wdech, gdy Kłos się pochyla, wydech, gdy się prostuje; rozszerzenie 27 %, wychylenie czubka 2,9 (było 2,1)
+ // dwa oddechy w pętli 12,8 s, drugie pochylenie trochę słabsze, żeby ruch nie był mechaniczny
+ razem:()=>{const b=bulge(.27,51,26),r=shape(id),w=A=>shape((x,y)=>bend(A)(...b(x,y))),a=w(2.9),c=w(2.4);return draw([r,a,a,r,r,c,c,r,r],12.8,[0,.2,.22,.45,.5,.7,.72,.95,1],true)},
  // to samo rozszerzenie, ale wędruje od podstawy do czubka
  fala:()=>{const F=28,fr=[],t=[];for(let i=0;i<=F;i++){const u=i/F,c=94-u*86,e=Math.sin(Math.PI*u)**.8;fr.push(shape(bulge(.5*e,c,13)));t.push(n(u*.8))}fr.push(fr[0]);t.push(1);return draw(fr,6,t)},
  wiatr:()=>draw([0,2.1,.8,1.7,-.5,.3,0].map(a=>shape(bend(a))),10,[0,.2,.36,.52,.74,.89,1],true),
