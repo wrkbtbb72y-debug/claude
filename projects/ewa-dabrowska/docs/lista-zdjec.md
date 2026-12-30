@@ -33,7 +33,7 @@ Liczba = różne ujęcia w CMS (kadry tego samego zdjęcia liczone raz). Prace w
 | Mr and Mrs Sponge | 4 | oba duże, slajder (pusty) |
 | Herd | 4 + 2 filmy | slajder (pusty) |
 | Animal | 5 | oba duże, Details |
-| Kropemann | 5 | drugie duże, 1 do slajdera |
+| Kropemann | 5 | drugie duże |
 | Owl Spirit | 5 | drugie duże, 1 do slajdera |
 | New Species | 6 | Details |
 | To Myself | ponad 10 | oba duże, slajder (pusty) |
@@ -105,7 +105,7 @@ Liczba = różne ujęcia w CMS (kadry tego samego zdjęcia liczone raz). Prace w
 
 ## Przycięte i całe wersje (stan po 29.12)
 - W slajderze są całe zdjęcia: Trace (ścieżka popiołu, widok pod słońce), Singers from Cered (trzy), New Species (cztery pierwsze). Przycięte wersje 3:2 leżą w plikach projektu: `ewa-dabrowska/slajder-2026-12-29/przyciete-3x2/`.
-- Kropemann i Owl Spirit mają 3 zdjęcia, czyli rząd 3:2; całe pliki pomogą dopiero od 4 zdjęć.
+- Owl Spirit ma 3 zdjęcia, czyli rząd 3:2; całe pliki pomogą dopiero od 4 zdjęć. Kropemann ma od 30.12 cztery (doszło zbliżenie głowy) i działa u niego slajder.
 - Animal i New Species mają w slajderze po 4 zdjęcia. Niewidoczne wcześniej (Animal: cztery osoby przy rzeźbie; New Species: gałęzie z bliska, mężczyzna z bliska) są od 30.12 w polu Gallery.
 
 ## Zdjęcia wystarczą, drobne sprawy
