@@ -18,6 +18,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - PNG i plansza: folder projektu `ewa-dabrowska/social-image-2026-12-30/`. Skrypty: `tools/social-image/` (zdjęcia z Framera: `sun2` = `31w7UqUoXKOGNIm9733Q7S2UPqc.jpg`, `herd` = `CJNQrtswyzWnXRznGpfOxz7fo.jpg`, `hero` = `AWVde0NbOwwzXUbyfJy2L1BAmA.png`).
 - **Ostatecznie (Piotr 30.12, 11:40):** „2. ale dodaj Land Art and Sculpture”: złota twarz z podpisem „Land-Art & Sculpture” (62 px) pod nazwiskiem, plik `2-zlota-twarz-v2.jpg`. Zastąpiła Stado, wgrane kilka minut wcześniej.
 - **Wcześniej (Piotr 30.12, 11:34), zastąpione:** „3. ale dodaj Land Art and Sculpture”. Podpis „Land-Art & Sculpture” (pisownia jak w hero na Home) był mały po prawej, teraz jest duży pod nazwiskiem (68 px). Plik `3-stado-v2.jpg`.
+- **Makieta do kadrowania przez Piotra (30.12):** Figma „E.D. Web”, strona „pełzacze grafiki + obrazek social media” (`1211:32`), ramka `1215:2` (1200 x 630, przycina). Warstwy: całe zdjęcie `1215:3`, przyciemnienie `1215:4` (zablokowane), teksty `1215:5` i `1215:6`. Gdy Piotr powie, że kadr gotowy: wyeksportować ramkę w 1200 x 630 i podmienić obrazek w ED Official.
 - Wgrane w ustawieniach całej strony ED Official (`metadata.socialImage` na root); żadna podstrona nie ma własnego obrazka, więc wszystkie biorą ten. Na żywo dopiero po publikacji.
 
 ## 2026-12-30 - Slajder na stronie pracy: zdjęcia stoją na miejscu, w bok ruszają dopiero po dojechaniu - ✅ (prośba Piotra), NIEOPUBLIKOWANE
