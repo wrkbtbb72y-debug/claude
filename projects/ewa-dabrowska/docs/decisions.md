@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Wirowanie (Whirling): film na stronie pracy i na kafelku Work (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- **Prośba Piotra:** film `WIROWANIE 1.mp4` jako pierwszy szeroki kadr na stronie pracy, na szerokość kolumny; na kafelku Work (Grid) zamiast zdjęcia ok. 20 s od 0:55. Oryginał (164 MB, 4:30, z dźwiękiem) nieruszony.
+- **Strona pracy, natywnie z CMS:** nowe pola Works „Photo 1 video” `nZZrZM2uH`, „Photo 1 video first frame” `oXKCqWxSH`, „Photo 1 video description” `pMaWXsIbt`. Wypełnione wideo przykrywa zdjęcie 1; puste = zdjęcie jak dotąd. Wypełnione tylko w Wirowaniu. Warstwa `HOjc6az9B` (Video `lfcLSHeU3`) leży na zdjęciu w `g4IWnZW93`, więc nie działa z włączonym „show whole bottom” `bHN3myB4c`. Photo 1 musi być wypełnione (od niego zależy widoczność sekcji).
+- **Photo 1 było w Wirowaniu puste** (sekcji nie było widać). Wstawiony kadr z filmu (zwierzę z odwróconą głową, 141,5 s), ten sam jest obrazem zastępczym. Zdjęcie w galerii na dole bez zmian.
+- **Plik:** 1280 × 850, bez dźwięku, 12,6 MB, sekundy 0,95-260,8. Wycięte czarne pasy z boków i napisy końcowe (muzyka i realizacja animacji: Ewa Dąbrowska; ożywianie plasteliny: Jan Sajdak; miks i efekty dźwiękowe: Paweł Kreis; dofinansowanie MKiDN „Kultura w sieci”). Film zaczyna się i kończy czernią, więc pętla nie ma przeskoku.
+- **Kadr:** komputer 16:9 (ucięta głównie podłoga; ok. 3:48 czubki uniesionych dłoni przy samej krawędzi), tablet cały kadr 3:2, telefon 5:4 (lekko ucięte boki). Gra samo, w pętli, bez dźwięku i przycisków (przyjęte domyślnie).
+- **Kafelek Work:** pola `i9vBMSApT` i `OTMlk9dK7`, ten sam mechanizm co Herd. Fragment 0:55-1:15 (głowa z plasteliny), 20 s, 720 × 750, 1 MB, zbliżenie na głowę; koniec przenika w początek przez 0,6 s. Okładka, widok List i Home bez zmian (Home nie używa tego komponentu).
+- **Powrót:** wyczyścić pole wideo w CMS (osobno strona pracy i kafelek).
+- Sprawdzone w Preview (Chrome): strona pracy 1200 / 974 / 390, kafelek 1200 / 1000 / 390; przy 600 widać tylko górę kafelka. Całego filmu w podglądzie, Safari i prawdziwego telefonu nie sprawdzono.
+- **Do decyzji Piotra:** czy film ma mieć dźwięk (np. przyciski odtwarzania) i czy dopisać twórców z napisów końcowych.
+
 ## 2026-12-29 - Home: kliknięcie logo płynnie wraca na górę - ✅ naprawione, nieopublikowane
 - **Usterka:** logo prowadziło do `/#hero`, a Hero jest sticky, więc na przewiniętej Home nic się nie działo (na żywo też). Sekcja sticky nie nadaje się na cel przewijania.
 - **Poprawka (natywnie):** na Home w `Main` pusta warstwa 1 × 1 px **anchor page-top** `b7Jg4KaC8` (absolute, góra, id `page-top`, jak istniejąca „anchor contact”); link logo w navi-top (`Nav-logo` `xeSFL77uw`, wszystkie warianty) `/#hero` → `/#page-top`, Smooth Scroll bez zmian. Wygląd bez zmian. Zastępuje ustalenie „logo → /#hero” z 25.12.
