@@ -392,6 +392,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Porządki na About, druga runda (Piotr, 30.12, 14:44: „Tak”, nieopublikowane).** Usunięte: `BBmnQHjWT` (kopia strony pracy), luźne `p1gyit0Pu` i `PYMHpTI7A`, nieruchomy Kłos `sOzy0dxTQ`, 12 ukrytych gałązek w brzozach po prawej.
   Zdjęcia siedzą teraz wprost na ramkach `sVOemVdl1`, `HgzxSUhIL`, `jG6nsee3D`, `voa1lqFli` (fill i alt przeniesione; warstwy „obraz” `WAdpcFniF`, `E5lbcwQlH`, `k0TAt8zc8`, `t8WX41IOm` usunięte). Podmiana zdjęcia = fill na tej ramce.
   Wygląd bez zmian, sprawdzone w Preview na trzech szerokościach. Powrót: historia wersji Framera sprzed 30.12, 14:44.
+  Komponent `s6HLGVkdg` (14:50): usunięte warianty A1a-A7b oraz ukryte „Brzoza 4” i „Krzew 2”. Zostały „Obecny” (główny) i Variant 10 (używany). Ruch głowy sprawdzony w Preview.
 - **Recognition: kreska „ciąg dalszy” pod 2025 (Piotr, 30.12, nieopublikowane).** Symbolizuje, że lista będzie miała dalszy ciąg.
   Odtworzona z jego zrzutu: linia ciągła 16 px + trzy kreseczki po 2 px, razem 28 px (telefon: 10 px + trzy, razem 22 px);
   grubość, kolor i krycie jak kreska nad 2018. Ramka `nvaqTuC8n` w „year” `zZ_jIWQqn` (absolute, układ listy bez zmian).

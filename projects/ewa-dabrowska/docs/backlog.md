@@ -12,7 +12,7 @@
 - [x] ✅ 30.12 `p1gyit0Pu` „Stado” i `PYMHpTI7A` „Kłos” obok strony: luźne instancje (komponenty `w9ssB21Sv`, `sqDUJloxZ` zostają, są na „grafiki”, Stado też na Work)
 - [x] ✅ 30.12 `sOzy0dxTQ` nieruchomy Kłos w intro, ukryty na 3 breakpointach (zastąpiony przez `VZAaMlhoJ`)
 - [x] ✅ 30.12 12 ukrytych gałązek w brzozach `vXB33q4DY`, `MeCt7yK6e`, `vGrzVT_CS`, `HfGbEw9aN` (niewidoczne na 3 breakpointach)
-- [ ] (zgoda jest; zrobić, gdy wątek z ruchem głowy skończy poprawki drzew) w komponencie `s6HLGVkdg`: 8 nieużywanych wariantów A1a-A7b; potem `GgzfjtINm` „Brzoza 4” i `plIUnxd1e` „Krzew 2” (ukryte w Obecny i Variant 10). Używany jest tylko Variant 10 (About, „grafiki”); „Obecny” to wariant główny, musi zostać
+- [x] ✅ 30.12 w komponencie `s6HLGVkdg`: 8 nieużywanych wariantów A1a-A7b; potem `GgzfjtINm` „Brzoza 4” i `plIUnxd1e` „Krzew 2” (ukryte w Obecny i Variant 10). Używany jest tylko Variant 10 (About, „grafiki”); „Obecny” to wariant główny, musi zostać
 
 **B. Wygląda na zbędne, ale potrzebne:** wszystkie triggery (19 słów + lead end + 5 paralaks, każdy jest celem efektu); `BeQc1mzZ9` lead (telefon) i `GdtsBTEi_` słowa (desktop/tablet); `tRXgxf0vr` i ukryte kreski Ewy w Variant 10 (powrót do wersji bez ruchu głowy); `k0Nf83t64` pusty środek intro; `aUHSydwBp`, `b2ZsfIz42` odstępy; `ysBip4qVg` kotwica contact; `tUPDRXbMx` pasek gradientu (próba, czeka na ocenę Piotra).
 
