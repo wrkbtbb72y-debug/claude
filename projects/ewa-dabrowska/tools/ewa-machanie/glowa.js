@@ -37,12 +37,28 @@ function gkSphere(x,y,C,R,s,P,depth){
 const EWA_RIG={
   C:[82.7,28],R:[16,19],pivot:[82.7,46],
   yawPx:2.4,pitchPx:1.3,shift:[0.5,0.35],rollDeg:2.5,
-  kinds:{0:'shell',2:'shell',1:'hair',3:'hair',4:'hair',5:'hair',6:'hair',7:'hair',8:'hair',9:'bun',10:'bun',11:'ear',12:'ear',13:'ring',14:'ring',15:'surf',16:'surf',19:'nose',20:'surf',21:'neck',22:'neck'},
+  kinds:{0:'shell',2:'shell',1:'hair',3:'hair',4:'hair',5:'hair',6:'hair',7:'hair',8:'hair',9:'bun',10:'bun',11:'ear',12:'ear',13:'ring',14:'ring',15:'brow',16:'brow',19:'nose',20:'surf',21:'neck',22:'neck'},
   // perspektywa rysów: punkty leżą na kuli i obracają się o kąt (yaw w poziomie, pitch w pionie);
   // dzięki temu oko po dalszej stronie się zwęża, a nos i usta wyginają się. comp zmniejsza samo przesunięcie.
   sphere:{yawDeg:22,pitchDeg:14,comp:0.6,noseDepth:0.25},
-  eyeYawPx:0.45,eyePitchPx:0.3, eyesOnlyYawPx:0.75,eyesOnlyPitchPx:0.45,
+  eyeYawPx:0.45,eyePitchPx:0.3, featureSoft:0.55, eyesOnlyYawPx:0.75,eyesOnlyPitchPx:0.45,
 };
+
+// Rysy Ewy jako sztywne elementy na obracającej się głowie (poprawka 30.12): każde oko, brew i nos ma swój punkt
+// zaczepienia na kuli, a sam kształt zmienia się tylko o lokalne skrócenie perspektywiczne (afinicznie), więc oko
+// nie wykrzywia się w środku. Nos: grzbiet leży na twarzy, czubek jest wysunięty do przodu, więc przy obrocie
+// linia nosa się wygina i obraca (czubek idzie w stronę obrotu), a nie tylko przesuwa.
+function ewaSurf(x,y,st,depth){const R=EWA_RIG;const q=gkSphere(x,y,R.C,R.R,st,R.sphere,depth||0);
+  return gkRot(q[0]+st.yaw*R.shift[0],q[1]+st.pitch*R.shift[1],R.pivot[0],R.pivot[1],st.yaw*R.rollDeg*Math.PI/180);}
+// soft (0..1): jak mocno kształt skraca się i pochyla (1 = pełna perspektywa kuli; rysunek wygląda lepiej przy mniejszej)
+function ewaAffine(A,st,soft){const sf=soft??EWA_RIG.featureSoft,e=0.4,a=ewaSurf(A[0],A[1],st),px=ewaSurf(A[0]+e,A[1],st),py=ewaSurf(A[0],A[1]+e,st);
+  const J0=[(px[0]-a[0])/e,(py[0]-a[0])/e,(px[1]-a[1])/e,(py[1]-a[1])/e];const J=[1-(1-J0[0])*sf,J0[1]*sf,J0[2]*sf,1-(1-J0[3])*sf];
+  return {a,J,map:(x,y)=>{const dx=x-A[0],dy=y-A[1];return [a[0]+J[0]*dx+J[1]*dy,a[1]+J[2]*dx+J[3]*dy];}};}
+function gkBBoxC(d){const n=d.match(/-?\d*\.?\d+/g).map(Number);let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;for(let i=0;i<n.length;i+=2){x0=Math.min(x0,n[i]);x1=Math.max(x1,n[i]);y0=Math.min(y0,n[i+1]);y1=Math.max(y1,n[i+1]);}return [(x0+x1)/2,(y0+y1)/2];}
+const EWA_NOSE={top:[82.7,27.5],tipY:34,d0:0.05,d1:0.26};
+function ewaNose(d,st){const N=EWA_NOSE,F=ewaAffine(N.top,st);
+  return mapPath(d,(x,y)=>{const dep=N.d0+(N.d1-N.d0)*gkSmooth((y-N.top[1])/(N.tipY-N.top[1]));
+    const p=F.map(x,y),q1=ewaSurf(x,y,st,dep),q0=ewaSurf(x,y,st,0);return [p[0]+q1[0]-q0[0],p[1]+q1[1]-q0[1]];});}
 // st = {yaw,pitch} głowy, lag = {yaw,pitch} spóźnionych części (kok, kolczyki)
 function ewaPoint(x,y,kind,st,lag){
   const R=EWA_RIG;
