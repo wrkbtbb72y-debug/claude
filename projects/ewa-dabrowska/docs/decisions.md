@@ -6833,4 +6833,5 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
 - 94vh nie wybrane: pasowałoby tylko do tego jednego telefonu (z wyliczeń: na iPhonie SE i w starszym Safari ikony dalej byłyby pod paskiem).
 - **Zrobione (ED Official, tylko Phone, Home i `/home-about-proba`):** Hero znów 100vh, min-height 600 px (było 680). `bottom elements` (Home `lMfzssFrBjmG4wNrd5`, próbna `J6JdLWRkSaImWRQMEo`): przypięte od dołu 96 px zamiast środka na 95,25%. Rzeźba `photo` (`lMfzssFrBMFrVu5cTi`, `J6JdLWRkStJ3spFRxZ`): wysokość 75%, max 516 px (było stałe 516,5 px), żeby na niskich ekranach nie wchodziła na nagłówek.
 - Desktop i Tablet bez zmian. Wersja z 96 px nieopublikowana.
-- Zasada na przyszłość: przy hero 100vh na telefonie dolne elementy trzymać ok. 96 px nad dołem, bo pasek adresu ma stałą wysokość w px, a nie w vh.
+- **Poprawka (Piotr 30.12, 20:03: „przesunęły się za bardzo w górę”):** `bottom elements` 56 px nad dołem zamiast 96 (Home i próbna). Na iPhonie Piotra pasek zasłania ok. 40 px, więc zostaje 16 px nad paskiem. Ryzyko (z wyliczeń, niesprawdzone na urządzeniu): w starszym Safari i na iPhonie SE pasek jest wyższy (ok. 80-95 px) i może zasłonić ikony. Nieopublikowane.
+- Zasada na przyszłość: przy hero 100vh na telefonie dolne elementy przypinać w px od dołu, nie w %, bo pasek adresu ma stałą wysokość w px.
