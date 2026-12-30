@@ -59,7 +59,7 @@ Strona projektu `/projects/:slug` pominięta (buduje ją osobny wątek).
 | Szablon Navi-Footer | ramka „Footer” bez tagu `footer` | dodać tag `footer` |
 | Home `/` | „Main” `s4sW0h3St` bez tagu `main`; sekcje (Hero, Explore bar, Projects, footer-reveal-wrap) bez tagu `section` | dodać tagi (bez zmian układu) |
 | Home | dwa H1: „Land-Art” `tzLoNX_Bq` i „& Sculpture” `vpPlstIgh` | „& Sculpture” → P z tym samym wyglądem (albo jeden H1 z dwiema liniami) |
-| Home | max width 1680 na sekcjach Hero `m7co9cwAL` i About-wrapper `cMqXr8Vbj→section` (zamiast na wrapperze) | zostawić (zasada „Home minimum zmian”, bez tła - nic nie psuje) |
+| Home | max width na wrapperach, nie na sekcjach (Hero `m7co9cwAL`, About `cMqXr8Vbj`) | ✅ poprawione 2026-12-30 za zgodą Piotra |
 | Projects `/projects` (teraz `/work`) - ✅ 21.12: H1 to napis `kmO2Y0n7v`, etykieta to P | brak H1 - „Projects” `pgBCekDg0` jest H2 | zmienić na H1 (wygląd bez zmian) |
 | Projects | sekcje Intro-section i Projects mają max width 1680 na sobie, treść bez wrappera; sekcja „Projects” `Ka5q2LxFK` bez tagu `section` | max width przenieść na nowy „wrapper” w sekcji; tag `section` |
 | Projects | wrapper w Locations `aYLp96gD_` bez nazwy | nazwać „wrapper” |

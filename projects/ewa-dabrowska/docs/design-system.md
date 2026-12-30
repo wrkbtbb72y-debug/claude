@@ -68,7 +68,7 @@ Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekc
 - ⚠ Kolory stylów Serif są tymczasowo zmienione (28.12), oryginały w `decisions.md`.
 - Nowy tekst dostaje jeden z tych 10 stylów. Bez ręcznych rozmiarów, bez wersalików, bez nowych presetów „na jeden raz”.
 - Kolor presetów to Text Black (Serif XXL biały). Na ciemnym tle jasny kolor ustawia się na warstwie, **także na Phone / Tablet** (repliki mają własne nadpisania; po zmianie koloru presetu sprawdzić cytat na Home).
-- Podkreślenia rysowane mają stałą szerokość: „Read more” `uQzebqCsa` 79 / 79 / 74 px, „Get in touch” `gGN8_IW__` 80 / 80 / 74 px. Po zmianie rozmiaru Sans / Sans S sprawdzić, czy pokrywają tekst. Strzałka w hero `FkWyMEgp5`: centerAnchorX 50.65% / 50.95%, Phone left 102 px.
+- Podkreślenia rysowane mają stałą szerokość: „Read more” `uQzebqCsa` 79 / 79 / 74 px, „Get in touch” `gGN8_IW__` 80 / 80 / 74 px. Po zmianie rozmiaru Sans / Sans S sprawdzić, czy pokrywają tekst. (`uQzebqCsa` i `FkWyMEgp5` usunięte z Home 2026-12-30, zastąpione wspólnym linkiem ze strzałką.)
 - Stare presety (Heading 2-4, Body 1-3, Caption…, Button…, Footer…, Links, Work Title, Works List Title) usunięte lub przemianowane; mapowanie w `typografia.md`.
 - Tablica **Fonty** (design page `hGGeRWpBi`, ramka `I5wfzkoxQ`) pokazuje te 8 stylów (21.12). Nie używa presetów (prośba Piotra), więc po zmianie stylu poprawić ją ręcznie.
 - Komponenty listy prac: work-image-reveal `mgqTauKA6`, bar-line (switch) `njZpInVQw`, work-row curtain `y1tAX1jJE` (ID w `framer-map.md`).
