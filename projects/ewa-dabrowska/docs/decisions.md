@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Work (Grid): Small-Scale Sculptures z powrotem w poprzedniej wysokości
+
+- **Piotr (18:41):** przywrócić poprzednią wysokość kafelka, bez ucinania boków. Cofa skrócenie do 2:1 z wpisu „krótsza 4. kolumna”; Owl Spirit zostaje skrócony.
+- Nowe zdjęcie: `oVym3UFw17ujzejOp0As7Frj8rs.jpg`, 1800×1321 (proporcje jak przed skróceniem), z wersji z dorobionym ciemnym tłem u góry i na dole. Rzeźba w całości.
+- Wstawione w obu polach kafelka (`ENeVKrdEC` i `MlbTshKKU`), więc też na tablecie i telefonie: wysokość ta sama, boki już nieucięte. Hover listy i strona pracy bez zmian.
+- Podgląd 1512 (kafelek 247 px, tyle co Solar Creature), 810 i 390 px: OK. Nieopublikowane.
+- Końce kolumn zależą od przewinięcia, bo kolumny mają Parallax 88 / 92 / 96 / 100. W oknie 1512×723 kolumna 4 kończy się teraz mniej więcej równo z kolumnami 2 i 3
+  (kilkanaście px wyżej na końcu sekcji). Wcześniejsze „80 px niżej” było z okna 1512×801; przyczyna różnicy niesprawdzona.
+
+---
+
 ## 2026-12-30 - Home: usunięte śmieci, poprawki i układ warstw według kursu - ✅ (Piotr wybrał „Wszystko, razem z układem”), NIEOPUBLIKOWANE
 
 - **Usunięte (10):** `ncAV3y8gs`, `Vtct7aCcQ`, `Y5qcuTtCO` „fcsef”, `G_rqs_NjS` nav-bar-scroll; ukryte `eBvZBRowr`, `FkWyMEgp5`, `W74JUWfVp`, `dFlKp6nsT`, `uQzebqCsa`, `zVbjLx00C`.
