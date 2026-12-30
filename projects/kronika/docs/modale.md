@@ -1,7 +1,24 @@
 # Modale - propozycja systemu (2026-12-21, do akceptacji)
 
-Figma (oryginał): strona „Modale” `11969:53922`. Na górze ramka „Screeny ze Slacka (11.12)” `11974:1475`
-(3 obecne modale z `kronika-dev` od Michała S.), pod nią „Propozycja systemu modali” `11976:2`.
+Figma (oryginał): strona „Modale” `11969:53922`. Na górze ramka „Screeny istniejących modali (kronika-dev)” `12075:76`
+(kolekcja użytkownika: 3 screeny od Michała S. z 11.12 + 7 od Dominika G. z 30.12; pod każdym nazwa i miejsce występowania),
+pod nią „Propozycja systemu modali” `11976:2`.
+
+## Inwentarz (lista Dominika G., Slack 30.12)
+Sidebar: Menu 2 - hamburger (menu mobilne). Popover: Menu 2 - zmiana języka po zalogowaniu.
+Modale (w nawiasie: jest screen w Figmie):
+- Użytkownicy /admin/users: Usuń konto użytkownika; Wyproś z jednostki (po rozsunięciu wiersza)
+- Edycja uprawnień użytkownika: Wyproś z jednostki
+- Członkowie jednostki /institution/users: Usuń członka z jednostki; edycja uprawnień członka: Wyproś z jednostki
+- Zaproszenia jednostki: Wyślij zaproszenie ponownie; Anuluj zaproszenie
+- Instytucje /admin/institutions: Opublikuj dane; Ukryj dane; Zablokuj instytucję (screen); Odblokuj instytucję
+- Zarządzanie zgłoszeniami /admin/cases: Podejmij (screen); Akceptuj (screen); Odrzuć (screen)
+- Wnioski o rejestrację (lista i szczegóły): Zaakceptuj wniosek (screen); Odrzuć wniosek
+- Źródła danych (lista i szczegóły): Usuń źródło danych
+- Zarządzanie obiektami /admin/objects i Obiekty instytucji: Usuń, Publikuj, Cofnij publikację (screeny - zaślepki)
+- Moje zgłoszenia: Szczegóły zgłoszenia; Anuluj zgłoszenie; Dodaj zgłoszenie
+- Moje adnotacje: Usuń adnotację
+- Profil: Usuwanie konta („Tak, usuń konto”); Wyloguj mnie ze wszystkich urządzeń
 Źródło: wątek ze Slacka (Michał: kolory przycisków w modalach, przyciski po prawej, padding, osobne zadanie na modale).
 
 ## Co jest nie tak w obecnych modalach (screeny)
