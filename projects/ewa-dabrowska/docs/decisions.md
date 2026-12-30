@@ -6905,3 +6905,12 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
 - 2026-12-30: logo w komponencie „menu telefonu” (pd_YS2gVy, oba warianty) poszerzone ze 130 do 132 px przy wysokości 24 px. SVG ma proporcje 88×16 (5,5:1), a maska jest „cover”, więc przy 130 px końcówka ostatniego „a” była ucinana (widoczne na iPhonie Piotra). Wysokość i położenie bez zmian.
 
 - 2026-12-30 (Piotr): na komputerze i obu tabletach logo i linki górnego paska 8 px niżej. W szablonie Navi-Footer (k71iw8WZV, HP104kvZBk71iw8WZV, JtKXhT5kRk71iw8WZV) i w szablonie próbnym (Oql3zzsY8, iujMKOJjeOql3zzsY8, bnVY3G4GGOql3zzsY8): „Padding navi” z 8 px u góry (8 40 0 40 / 8 24 0 24), wysokość paska 60 → 68 px. Krawędź logo od góry ekranu 20 → 28 px, tekst linków 25 → 33 px (z canvasu). Kreska pod paskiem zachowuje ten sam odstęp od napisów. Telefon bez zmian (60 px). Nieopublikowane.
+
+## 2026-12-30 - Menu na telefonie: zamykanie naprawdę animowane (przebudowa)
+
+- Zgłoszenie Piotra (nagranie z iPhone'a, opublikowana strona z poprawką 321 px): pasek przy zamykaniu dalej znika bez animacji. Na klatkach linki znikają w jednej klatce, animuje się tylko białe tło górnego rzędu.
+- Przyczyna (odtworzona na żywej stronie w Chromium): Framer animuje zmianę wysokości „układowo” - przy zamykaniu ramka „linki” od razu ma 0 px i przycina zawartość, a ruch dostaje tylko skalowany rodzic. Otwieranie działało, bo wysokość rosła od razu. Sama stała wysokość 321 px i dłuższy czas tego nie naprawiały.
+- Naprawa (bez kodu): w komponencie „menu telefonu” nowa ramka „linki okno” (xIuV4CSs1): absolute, top 60 px, 100% szerokości, 321 px, przycinanie, bez tła, pointer events none, z-index 6. W niej ramka „linki” (Zg0L9qdXM, absolute, 321 px, pointer events auto): Zamknięte top -321 px (schowana nad oknem), Otwarte top 0. Wysokość nic się nie zmienia, przesuwa się tylko położenie, więc ruch jest w obie strony, a linki wysuwają się spod górnego rzędu. Korzeń wariantów: overflow visible, wysokość = sam górny rząd (60 px). Tło górnego rzędu (ednvte8S0) z-index 7.
+- Czasy bez zmian: otwieranie 0,35 s ease [0.33,1,0.68,1], zamykanie 0,3 s ease [0.4,0,1,1].
+- Sprawdzone w Preview Framera na szerokości 390 px (na próbę zamykanie spowolnione do 3 s, potem przywrócone 0,3 s): zamykanie minusem - linki wjeżdżają w górę; kliknięcie Contact - menu się zamyka i strona przewija do stopki; klik w treść strony pod zamkniętym menu (Explore Works) działa. Nieopublikowane.
+- Uwaga: przy zmianie stylu Serif XL lub liczby linków poprawić 321 px w obu ramkach i top -321 px.
