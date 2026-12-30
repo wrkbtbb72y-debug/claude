@@ -29,7 +29,7 @@ AREAS = [
   [('Obejrzeć strony prac w Preview i na telefonie', P), ('Przejrzeć 20 angielskich opisów', P),
    ('Krótkie teksty w 3 pracach, w których ich brakuje', C),
    ('Większe zdjęcia do części prac', E), ('Zgoda na opisy i brakujące: Kłos, Rzeźby kameralne', E), ('Partnerzy i status prac', E)],
-  ['Szerokie zdjęcia: osobny kadr albo zdjęcie na telefon', 'Autorzy zdjęć', 'Więcej filmów', 'Znaczek kategorii', 'Zdjęcie po najechaniu na Previous i Next', 'Płynne przejście do kolejnej pracy']),
+  ['Szerokie zdjęcia: osobny kadr albo zdjęcie na telefon', 'Autorzy zdjęć', 'Więcej filmów', 'Znaczek kategorii', 'Zdjęcie po najechaniu na Previous i Next']),
  ('About', 'karmiaca',
   ['Intro z rysunkami', 'Tekst, którego słowa ciemnieją po kolei', 'Nowy układ na trzech ekranach', 'Materials, Media, Biography i Recognition zamiast listy podpunktów', 'Zakończenie strony z Tańcem deszczu', 'Telefon: wyrównanie dużego tekstu', 'Ewa porusza głową, Kłos oddycha'],
   [('Ocenić nową stronę w Preview', P), ('Zdecydować, czy wraca tekst Themes', P),
