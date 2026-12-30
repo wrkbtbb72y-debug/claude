@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Kłos: propozycja opisu po angielsku - 🟡 czeka na „tak” Piotra, NIE wpisane do CMS
+- **Źródło:** pełny polski tekst od Piotra: `content/sources/klos-opis-2026-12-30.md`.
+- **Description (413 znaków, 2 akapity):**
+  - Ear of Grain is like a plant flame, bursting out where the earth meets the sun’s rays and feeding us all. This simple wicker spindle, over 7.5 metres tall, was made with Jan Sajdak for the Land Art Festival in Stary Bubel.
+  - It is meant to be seen from afar, as one small part of the landscape: a meadow of rust-red sorrel, hop-covered bushes and tall willows. A bench marks the best place to take in the whole view.
+- **Short text (93 znaki):** A simple, slender form that acts as a totem: a single focal point for a monumental landscape.
+- **Różnice z CMS (`pkiJgE0Ya`):** Location „Zawoja, Poland” (tekst: Stary Bubel nad Bugiem; Location place „Bug Meadow” pasuje); Artists tylko Ewa Dąbrowska, Collaborators puste (tekst: razem z Janem Sajdakiem); Dimensions puste (tekst: ponad 7,5 m); Context puste (tekst: festiwal land art). Materiał „Willow” zgodny z wikliną. Roku nie ma ani w CMS, ani w tekście; szybkie szukanie w sieci też go nie dało.
+
 ## 2026-12-30 - Strona pracy: usunięte trzy stare, ukryte slajdery - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 
 - **Usunięte z `U0KYpEZeK`:** `O0sT1rw3z` (stałe ramki 3:2), `dWVOC4Yms` (bez ruchu w ramkach), `u95fXe12X` (dziwny początek). Razem 52 ze 146 warstw. Powrót tylko przez historię wersji Framera; opisy „Zapas / Powrót” w starszych wpisach są nieaktualne.
