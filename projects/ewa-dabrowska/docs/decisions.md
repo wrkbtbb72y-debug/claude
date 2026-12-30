@@ -101,6 +101,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   - Nagłówek i opis Materials są sticky: stoją, aż zdjęcie obok zjedzie z ekranu. Dzik przeniesiony niżej, obok „Work that examines…”.
   - Opisy w Materials, Media i Biography mają jeden styl: Serif XS.
   - Dolny padding The Artist 220 na desktopie (najpierw 200, potem „nawet 220”), tablet 132, telefon 164 (×1,375).
+- **`/about-robocza` i `/work`: +20 px od kreski w intro do drugiej sekcji (Piotr, 30.12).** Desktop i tablet ok. 40 -> 60 px, telefony +10 px (miały już większy odstęp). Publiczna `/about` nietknięta. Sprawdzone w Preview: desktop, tablet, telefony, Grid i List.
+- **`/about-robocza`, Recognition: Taniec deszczu zamiast Planetnika (Piotr, 30.12).** Ruch taki jak na 404, ale tam był w komponencie kodowym, więc przeniesiony do natywnego SVG z animacją (bez kodu). Planetnik ukryty, nie usunięty.
+- **`/about-robocza`, Recognition: pierwszy wiersz z kropką (Award of the Society...), pod nim 2018 ENTRY (Piotr, 30.12).** Kreska biegnie od kropki w dół do roku.
+- **`/about-robocza`, Biography: tekst ma maksymalną szerokość 680 px, nie dochodzi do prawej krawędzi na szerokich ekranach (Piotr, 30.12).** Zastępuje ustalenie z 29.12, że wiersze sięgają prawej krawędzi. Propozycja większego kroju (Serif M) odpadła.
 - **`/about-robocza`, Recognition: lata od najstarszego (2018) do najnowszego (2025), większy tekst (Piotr, 30.12).**
   Serif XS -> Serif S (22 -> 24 px na desktopie), lata tak samo, żeby stały na jednej linii z nazwami. Nieopublikowane.
 - **`/about-robocza`, Biography: odstęp od portretu do tekstu taki sam jak w Materials (Piotr, 30.12).** Tekst poszerzony do
