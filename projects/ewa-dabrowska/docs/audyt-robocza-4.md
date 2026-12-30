@@ -1,5 +1,7 @@
 # Audyt strony robocza 4: warstwy, Assets, typografia, odstępy (2026-12-28)
 
+> Robocza 4 usunięta 2026-12-30. Audyt zostaje jako historia; strona pracy to teraz `/work/:slug`.
+
 Status: Piotr wybrał „Porządki i style tekstu” (2026-12-28). **Zrobione (nieopublikowane): A1, A3-A7, C1-C4.** A2 wycofane, C5, B i D niezrobione. Szczegóły: `decisions.md`, wpis z 2026-12-28.
 Tabele niżej to stan sprzed zmian.
 Sprawdzone: `/sun-creature-robocza-4` (3 breakpointy), komponenty zakładek, użycie stylów, szablonów i komponentów w całym ED Official. Preview nieoglądane.

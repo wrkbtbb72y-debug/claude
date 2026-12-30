@@ -646,5 +646,5 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] Piotr: przejrzeć 20 opisów po angielsku (https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD), potem zgoda Ewy na treść. Ewa: czy Wszechkarmicielka to praca z wystawy „Żywiciało”.
 - [ ] Od Ewy: opisy (Description): klos, rzezby-kameralne, szerszy dla panstwo-gabczakowie; Short text: rzezby-kameralne, klos, panstwo-gabczakowie; rok Kłosa; status i partnerzy prac.
 - [ ] Sprzeczność: Kłos ma w CMS Location „Zawoja, Poland”, a na kafelku i mapie „Bug Meadow”. Do potwierdzenia u Ewy.
-- [ ] Po akceptacji Piotra: usunąć roboczą 4 i stary szablon `/work-archive`.
+- [x] ✅ 30.12: robocza 4 i stary szablon `/work-archive` usunięte (decisions.md), nieopublikowane.
 - [ ] Partners przy 2 oraz 4 i więcej partnerach: układ do ustalenia.
