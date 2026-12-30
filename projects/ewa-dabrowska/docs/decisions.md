@@ -5,6 +5,19 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Home, Practice: rysunki dokładnie na środku między kreskami (Piotr)
+
+- „Te grafiki na wszystkich breakpointach ustaw tak, żeby były umieszczone na środku pomiędzy kreską na ich górze i na ich dole.” Zastępuje cofnięte wyśrodkowanie z 28.12.
+- Liczy się widoczny rysunek w spoczynku, nie ramka SVG. Ramki `DYf_JZBK6`, `jaPxe80yL`, `qFg0hhhyh`, `sDQSi1P2m`: Align Center zamiast End, a padding wyrównuje pusty margines w SVG:
+  świnka dół 6 (telefon 4), głowa góra 1, ślimak dół 1, śpiewacy dół 8 (telefon 5). Po zmianie wielkości lub kształtu rysunku przeliczyć padding.
+- Odstępy góra / dół po zmianie (px, desktop · tablet · telefon): świnka 27/26 · 25/25 · 17/16; głowa 27/27 · 26/25 · 17/18; ślimak 28/28 · 27/27 · 18/19; śpiewacy 20/20 · 19/19 · 15/15. Przed: np. świnka 42/10.
+- Wielkość, położenie w poziomie, wysokość wierszy i tekst bez zmian. Sprawdzone w Preview na 1200, 974 i 390: odstępy równe, ruch nie dotyka kresek (świnka uniesiona: do górnej kreski ok. 14 px na telefonie, ponad 20 px na tablecie i komputerze). Nieopublikowane.
+
+## 2026-12-30 - Ikona Facebooka w stopce: „f” dalej od prawej krawędzi ramki - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- Litera „f” przesunięta w lewo o 1 px przy 20 px (1,2 w siatce 24). Kształt i wielkość litery, ramka i kolor bez zmian. Plik: `content/ikony/facebook-stopka.svg`.
+- Podmieniona maska w `vLnP2vZwM` (szablon Navi-Footer, repliki dziedziczą). Ta ikona jest tylko w stopce na telefonie; w hero na Home jest inna (samo „f” bez ramki), bez zmian.
+- Sprawdzone w Preview na 390 px. Powrót: maska `TxrxzflbGLrBFQqmOQ5CV1t0k.svg`.
+
 ## 2026-12-30 - Pasek nawigacji: Work, About i logo otwierają stronę od razu od góry, bez przewijania - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 - **Prośba:** po Contact (przewinięcie do stopki) klik w inny link paska ma po prostu pokazać stronę, bez przesuwania w górę. Zastępuje „płynny powrót na górę” w pasku z 25.12 i „logo płynnie wraca na górę” z 29.12.
 - **Przyczyna:** linki prowadziły do kotwic na górze stron (`/work#work-intro`, `/about#about-intro`, `/#page-top`) z włączonym Smooth Scroll, więc nowa strona otwierała się przewinięta w dół i jechała w górę ok. 1,3 s. Na tej samej stronie przewija dodatkowo Lenis: łapie każdy link zaczynający się od `#`, także przy wyłączonym Smooth Scroll.
@@ -40,6 +53,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Podgląd:** https://claude.ai/artifact/CZyqRj13abGGZjme5cEqMi (kopia: project-files `ewa-dabrowska/klos-ruch/index.html`). Aktualny rysunek `klos-about-na-kresce-v2.svg`, skala 1:1, z drzewami i kreską; u góry całe intro z mrugającą Ewą.
 - **Warianty:** Oddychanie (5,6 s, polecane przez Claude), Fala oddechu (6 s), Wiatr (10 s), Światło (5,6 s), Obrót (16 s). Grubość linii stała, podstawa stoi.
 - **Druga runda (Piotr, 30.12, 02:14):** oddychanie z trochę mniejszym rozszerzeniem (`lekki`, 27 % zamiast 42 %, 5,6 s) i osobno to samo połączone z wiatrem (`lekkiwiatr`, wspólna pętla 11,2 s). Dodane na początku tej samej strony podglądu, czekają na wybór.
+- **Trzecia runda (Piotr, 30.12, 02:27):** wdech, gdy Kłos się pochyla, wydech, gdy się prostuje (`razem`). Rozszerzenie dalej 27 %, wychylenie trochę większe (czubek 2,9 zamiast 2,1 jednostki rysunku, co drugie 2,4). Jeden oddech 6,4 s, pętla 12,8 s. Pierwszy na stronie podglądu, czeka na akceptację przed wstawieniem do Framera.
 - **Wykonanie po wyborze:** bez komponentu kodowego, SVG z animacją w środku (SMIL) jako SVGNode w miejsce maski `sOzy0dxTQ`, tak jak Taniec deszczu. Plik: `node tools/klos-ruch/klos.mjs oddech` (też: fala, wiatr, swiatlo, obrot). Zmienić także kopię na „grafiki” (`leVfRECqZ`). Na telefonie Kłos jest w intro ukryty.
 - **Sprawdzone:** klatki ruchu w Chromium. **Niesprawdzone:** Safari i Preview Framera.
 
@@ -711,7 +725,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 | Śpiewaczki `dGTycSu2L` | 1.432 / 1.319 | 1.051 / 0.968 | 1.274 / 1.174 |
 | Usta `iFqni9z7u`, `af_6UsazU`, `tTD5S6QlW` | 1.319 | 0.968 | 1.174 |
 
-- **Położenie:** `graphic row 01-04`: Distribute Center, Align End, dolny padding według Piotra (patrz wpis wyżej), lewy 40 px (telefon 0). ❌ Nie środkować w pionie. Wysokości wierszy i ruch ust bez zmian.
+- **Położenie:** `graphic row 01-04`: Distribute Center, Align End, dolny padding według Piotra (patrz wpis wyżej), lewy 40 px (telefon 0). (Nieaktualne od 30.12: Piotr chce rysunki na środku między kreskami, patrz wpis 2026-12-30.) Wysokości wierszy i ruch ust bez zmian.
 - Zrzuty canvasu w 3 szerokościach; Preview nie.
 
 ### 2026-12-28 · Nazwy na kafelkach miejsc (Work): Serif M zamiast Serif L - ✅ Piotr (we Framerze, NIEOPUBLIKOWANE)
