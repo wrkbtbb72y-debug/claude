@@ -57,9 +57,8 @@ Practice (rysunek do Land Art, śpiewaczki); ocena Pełzaczy i intro na Work; pr
 | Krótkie teksty: brak w 3 pracach (Kłos, Rzeźby kameralne, Państwo Gąbczakowie) **[K 3]** | 31.12 |
 | (st.) 10 widocznych prac bez galerii, większość bez pionowego zdjęcia | 31.12: ukryć puste miejsca; zdjęcia później |
 | (st.) Autorzy zdjęć: podpisani tylko przy Stadzie i Homo Empathicus | zebrać od Ewy |
-| (st.) Filmy na stronach prac, animacja poklatkowa, znaczek kategorii, zdjęcie na hover przy Previous / Next, płynne przejście do kolejnej pracy | później |
+| (st.) Filmy na stronach prac, animacja poklatkowa, znaczek kategorii, zdjęcie na hover przy Previous / Next | później |
 | Previous / Next project: po najechaniu zdjęcie pracy w okienku (Piotr 24.12, „może”) | później, do decyzji |
-| Na końcu strony projektu przy scrollu powoli, samo otwiera się kolejny projekt (Piotr 24.12, do przemyślenia jak) | później |
 
 ## About
 | Co | Kiedy |
