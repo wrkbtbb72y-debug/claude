@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Linki do Instagrama i Facebooka Ewy - ✅ podpięte w ED Official, NIEOPUBLIKOWANE
+- **Adresy od Piotra:** Instagram https://www.instagram.com/ewa_barylajt/ · Facebook https://www.facebook.com/ewa.dabrowska.3344. Otwierają się w nowej karcie.
+- **Hero na Home:** Facebook `oqScNSEwq`, Instagram w nowej ramce z linkiem `S3IIJtek2` (ikona `aiq7rcXLI` w środku). Wygląd bez zmian.
+- **Stopka (szablon Navi-Footer, wszystkie strony):** napisy `fn5hDUUXT` / `ryraGTSmK` (desktop, tablet) i ikony `Ql98d2pri` / `vLnP2vZwM` (telefon). Napisy mają istniejący styl linku „Breadcrumb Link”: po najechaniu podkreślenie. Ikony na razie bez hovera.
+- W menu nie ma ikon social. Przeszukany cały projekt: nie ma innych linków do Instagrama / Facebooka ani zastępczych; kopie na stronie „Buttony” (przegląd, nie strona www) bez linków.
+- Zostaje pytanie: napisy czy ikony w stopce (backlog 3ab).
+
 ## 2026-12-30 - Obrazek do udostępniania (Social Image): 3 „Stado w lesie” - ✅ wybór Piotra, wgrane, NIEOPUBLIKOWANE
 - 1: ciemne tło i wycięty Słoneczny Stwór z hero Home; 2: złota twarz z bliska (rekomendacja Claude, najczytelniejsza w małym rozmiarze); 3: Stado w lesie; 4: grafiki liniowe na białym tle (kreska pogrubiona do 3,2 px, żeby była widoczna w miniaturze).
 - 1200 x 630, Instrument Serif, tekst „Ewa Dąbrowska” i „Land-Art & Sculpture” (2 bez podpisu). Rzeźbę bogini pominięto: akt może być problemem w podglądach na Facebooku i LinkedInie (ocena Claude, niesprawdzona).
