@@ -6796,3 +6796,15 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Poprawka (Piotr 30.12, 19:15): „Links gap” 40 px na Desktop i obu tabletach (oba szablony), telefon 24 px. Przy okazji: kreska podkreślenia w stanach ukrytych odsunięta o 96 px zamiast 64 px (przy Contact wystawał 1 px po wydłużeniu toru).
 - Poprawka (Piotr 30.12, 19:16): ukośnik ma krycie 50%, a po najechaniu (wariant Hover) 100%; płynnie razem z rysowaniem podkreślenia, po zjechaniu wraca do 50%. Link aktywnej strony (Podkreślony) nie ma hovera, zostaje 50%.
 - Poprawka (Piotr 30.12, 19:27): ukośnik zostaje na 50% także po najechaniu (bez 100% na hover).
+
+## 2026-12-30 - Menu na telefonie: plus / minus i wysuwany pasek z linkami
+
+- Piotr: na telefonie zamiast linków ręcznie rysowany plus; po kliknięciu minus i z góry wysuwa się pasek z linkami Home, Work, About, Contact, przedzielonymi rysowanymi kreskami; tło paska i menu białe. Wzór działania (nie wyglądu): Annie Downing Interiors (zrzut Piotra).
+- Odpowiedzi Piotra (19:29): 1. menu tylko na wysokość linków, pod nim widać stronę; 2. strona pod otwartym menu może się przewijać (bez blokady); 3. Contact przewija do stopki i zamyka menu; 4. logo po lewej, plus po prawej.
+- Zasady z kursu: menu jako warianty komponentu (M3 6.03, M2 6.07), ikona jako osobny komponent z 2 wariantami, tło jako osobna warstwa „background” z opacity (M3 6.03), z-index z lukami (linki 6, góra/ikona 8), blokady przewijania brak natywnie (M2 6.09).
+- Zbudowane (ED Official, nieopublikowane):
+  - Komponent „ikona plus-minus (rysowana)” (QhCkBhsaZ): warianty Plus (dELlBA_1S) i Minus (RuupiYk0c); dwie kreski z maską SVG, kolor ze zmiennej „Kolor”; w Minus pionowa kreska obraca się do poziomu i znika (0,5 s).
+  - Komponent „menu telefonu” (zhZCbbdVq): warianty Zamknięte (z77y0FS7R) i Otwarte (LX6DbSTkl). Warstwy: background (biały, 0 → 100%), góra (logo + przycisk menu z ikoną), linki (wysokość 0 → auto, Home / Work / About / Contact, Serif XL, kreski SVG). Zmienne: „Kolor ikony” (logo i plus w stanie zamkniętym), „Contact link”. Kliknięcie linku też zamyka menu.
+  - navi-top: zmienna „Menu telefonu” (EcFvwC9hi). Gdy wł.: zwykłe logo i linki ukryte, widoczne menu telefonu (absolute, na górze, z-index 10). Kolor ikony: Navi white = Bar color, Navi black / grey = ciemny. Overflow wariantów navi-top i ramki navi zmieniony na visible, żeby otwarte menu nie było ucięte.
+  - Szablon Navi-Footer: „Menu telefonu” wł. tylko na Phone S. Szablon próbny: wył. (tam na telefonie jest próbny pasek).
+- Do sprawdzenia w Preview na telefonie: czy menu zostaje otwarte przy przewijaniu, gdy pasek zmienia kolor na granicy sekcji (stan menu jest w osobnym komponencie, więc powinien zostać, ale niesprawdzone), oraz jak zachowuje się kod `withNaviReveal` (chowanie paska przy przewijaniu w dół).
