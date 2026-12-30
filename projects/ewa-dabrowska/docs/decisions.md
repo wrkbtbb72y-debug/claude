@@ -5,6 +5,18 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Stopka: przycisk kopiowania maila nie zostaje czarny po tapnięciu (ED Official) - ✅, NIEOPUBLIKOWANE
+
+- **Piotr:** na iPhonie ikona po kliknięciu zostaje na czarnym tle. Przyczyna: telefon po tapnięciu włącza „hover” i trzyma go, aż dotknie się czegoś innego.
+- Komponent Copy email button `pbBiJejav`: doszły 3 warianty dotykowe bez Hover: **Default (dotyk)** `dNpC0d4fG`, **Pressed (dotyk)** `eo8ylqjH0`, **Copied (dotyk)** `J9w_UX4sP` (ptaszek, po 1,2 s sam wraca). Dotychczasowe warianty bez zmian.
+- Użyte na Tablet, Tablet landscape i Phone S w szablonach Navi-Footer `eXZyJj6ik` i Navi-Footer (próba paska telefon) `Jsc7TjAjk`. Desktop zostaje na Default z hoverem. Bez kodu, adres maila bez zmian.
+- Preview (/work): 390 i 974 px - ptaszek, potem zwykły wygląd mimo kursora w miejscu; 1300 px - hover, ptaszek i powrót jak dotąd. Tablet 810-899 px nieklikany osobno. Prawdziwy iPhone niesprawdzony.
+- Ograniczenie: ekran dotykowy od 1200 px (duży iPad poziomo) dostaje wersję desktop, tam czerń może zostać.
+- **Zauważone, nie zmieniane:** „Back to Top” (widoczny na tablecie) ma taki sam wariant Hover (`UhxLv_1Nk`), więc może zostawać po tapnięciu; wniosek z budowy, nie z testu. Ikony Instagram / Facebook na telefonie nie mają hovera.
+- **Na przyszłość (MCP):** nowy wariant komponentu ustawiać na instancjach w osobnym, późniejszym programie. W jednym programie szablon skompilował się ze starym wariantem, choć canvas wyglądał dobrze.
+
+---
+
 ## 2026-12-30 - Work (Grid): The Nursing Mother o 24 px niższa na tablecie i telefonie
 
 - **Piotr (18:50, 18:51):** skrócić kafelek o 24 px łącznie, od góry i od dołu, na tablecie i tak samo na mobile. Desktop bez zmian.
