@@ -20,19 +20,18 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 
 | ✅ Spełnione | 🟡 Częściowo | ⬜ Nie zaczęte | ❓ Do sprawdzenia | Razem |
 |---|---|---|---|---|
-| 10 | 9 | 1 | 1 | 21 |
+| 11 | 9 | 0 | 1 | 21 |
 
 > Sprawdzony układ warstw i ustawienia, nie wygląd w podglądzie. Lista warunków pochodzi ze screena z 2026-11-15;
 > 22.12 nie dało się otworzyć strony Notion, żeby sprawdzić, czy coś się zmieniło.
 
 ### Do zrobienia
 
-1. Social Image (#17); favicon gotowy 2026-12-25.
-2. Tytuły i opisy podstron (#16).
-3. Hover na wszystkich przyciskach (#12): menu, „View selected works” i „Back to top” już mają (28.12).
-4. Teksty: opisy prac, bio (#3).
-5. Na koniec porządki w warstwach: znaczniki (#5, #19), wrappery (#6), kolory (#10), stopka jako komponent (#11), nazwy (#18).
-6. Test szerokości 1920 → 390 (#7).
+1. Tytuły i opisy podstron (#16).
+2. Hover na wszystkich przyciskach (#12): menu, „View selected works” i „Back to top” już mają (28.12).
+3. Teksty: opisy prac, bio (#3).
+4. Na koniec porządki w warstwach: znaczniki (#5, #19), wrappery (#6), kolory (#10), stopka jako komponent (#11), nazwy (#18).
+5. Test szerokości 1920 → 390 (#7).
 
 ## Wymagania
 
@@ -71,11 +70,11 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 | # | Wymaganie (dosłownie) | Stan | Dowód / gdzie to jest | Co jeszcze zrobić |
 |---|---|---|---|---|
 | 16 | Strona ma wypełnione pole Title i Description w Settings. | 🟡 | 2026-12-22: tytuł i opis całej strony są | Work, About i strona pracy bez własnego tytułu i opisu |
-| 17 | Dodana jest favikona i Social Image. | ⬜ | 2026-12-22: brak obu; 2026-12-25: favicon 6b-12 wgrany (jasny i ciemny), Social Image dalej brak | Przygotować Social Image |
+| 17 | Dodana jest favikona i Social Image. | ✅ | 2026-12-22: brak obu; 2026-12-25: favicon 6b-12 wgrany (jasny i ciemny), Social Image dalej brak; 2026-12-30: Social Image wgrany (złota twarz) | Pojawi się po publikacji |
 | 18 | Warstwy są ponazywane. | 🟡 | 2026-12-22: większość nazwana | Kilkanaście ramek bez nazwy albo „Image”, „Section 2” (Home, Work, About) |
 | 19 | Ustawione są znaczniki elementów header, nav, main, section, footer. | 🟡 | 2026-12-22: zob. #5 | Home: `main` i `section`; szablon: `header` / `nav`, `footer` |
 | 20 | Wszystkie obrazy mają swój alt-text. | ✅ | 2026-12-22: wszystkie zdjęcia w CMS Works i zdjęcie Ewy | Nowe zdjęcia z opisem; ikony i kreski dekoracyjne bez opisu |
-| 21 | Wszystkie elementy linkujące bez etykiety tekstowej mają swój aria-label. | ✅ | 2026-12-22: logo, mapy i kopiowanie maila mają etykiety; brak linków bez etykiety | Ikony Instagram / Facebook mają etykiety, ale nie mają jeszcze linków |
+| 21 | Wszystkie elementy linkujące bez etykiety tekstowej mają swój aria-label. | ✅ | 2026-12-22: logo, mapy i kopiowanie maila mają etykiety; brak linków bez etykiety | Ikony Instagram / Facebook mają etykiety i linki (30.12) |
 
 ## Zasady aktualizacji
 

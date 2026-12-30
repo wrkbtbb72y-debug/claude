@@ -22,7 +22,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - [ ] Przy podpinaniu własnej domeny: sprawdzić widoczność w wyszukiwarkach (adres framer.app ma `noindex`).
 
 ### Do potwierdzenia przez Ewę (teksty są już na żywo)
-- [ ] Pełzacze: Piotr ocenia nowy rysunek w hoverze na Work; decyzja, czy te same sylwetki dać na stronę pracy i kafelek w Locations (`decisions.md` 30.12).
+- [ ] Pełzacze: Piotr wybiera wariant czubków (1-4), potem podmiana w hoverze na Work; wybór uproszczonej, spiczastej wersji na stronę pracy (najnowsze, z obrysów Piotra: `1221:2` (środkowy największy, z kreskami, do akceptacji), `1220:2` (bez kresek), `1219:2` i `1219:36` w Figmie; wcześniej 6 kopii od `1217:79`); decyzja, czy dać ją też na kafelek w Locations (`decisions.md` 30.12).
 - [ ] 20 opisów prac: Rain Dance, Herd, All-Nourisher, Planetnik, Little Flames, Animal, Leaves, Crawlers, Reconstruction of a Tree, Nursing Mother, Whirling, Micro voyagers, Singers from Cered, Trace, Owl Spirit, Kropemann, To Myself, Mr and Mrs Sponge, Billboard, New Species. Do przejrzenia PL / EN: https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD
 - [ ] Czy All-Nourisher należy do „Nourbody”.
 - [ ] Solar Creature: opis, role partnerów (Organiser / Organiser / Partner), zgoda na logotyp Centrum Myśli Jana Pawła II.
@@ -125,7 +125,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - **Ważne (Piotr: „muszą mieć”):** strony 4 prac z sekcji Locations na `/work` (Herd, Słoneczny Stwór, Pełzacze, Kłos) dostają dedykowaną sekcję o lokalizacji, rozwinięcie Locations: obrazek mapy z pineską, a obok na początek krótki tekst o miejscu i link do Map Google (Piotr zgodził się 22.12 na to jako wstępną wersję; robimy dopiero przy stronach tych prac). U pozostałych prac sekcja się nie pokazuje (np. warunek widoczności w szablonie CMS).
 
 **3ab. Stopka, dolny pas (Piotr, 2026-12-22) - do doprecyzowania**
-- Instagram / Facebook: Piotr chce lepszego rozwiązania. Stan sprawdzony 22.12: Desktop i Tablet = napisy (zwykły zapis, bez wielkich liter), Phone = ikony; na Home w hero też ikony. Nigdzie nie ma linków.
+- Instagram / Facebook: Piotr chce lepszego rozwiązania. Stan sprawdzony 22.12: Desktop i Tablet = napisy (zwykły zapis, bez wielkich liter), Phone = ikony; na Home w hero też ikony. ✅ Linki podpięte 30.12 (decisions.md).
 - Propozycja Claude (czeka na decyzję): w stopce napisy na każdym ekranie, na Phone obok siebie w miejscu ikon.
 
 **3ac. Przyciski w ramce (Piotr, 2026-12-22) - propozycja, czeka na decyzję**
@@ -163,7 +163,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - ✅ (21.12) Style tekstowe: 8 stylów, wszystkie teksty podpięte (`typografia.md`).
 
 **5. Publikacja i zaliczenie KLIKA**
-- Obraz do udostępniania (OG): 🟡 4 propozycje z 30.12 czekają na wybór Piotra (decisions.md). Favicon ✅ 2026-12-25 (6b-12).
+- Obraz do udostępniania (OG): ✅ 2026-12-30 wgrany (złota twarz), czeka na publikację. Favicon ✅ 2026-12-25 (6b-12).
 - Linki w menu i stopce (+ aria-label przy ikonach), SEO tytuł / opis podstron.
 - Prawdziwy e-mail zamiast przykładowego.
 - Privacy Policy - otwarte pytanie, czy prawo UE / RODO jej wymaga (YouTube, cookies, analityka).
@@ -173,7 +173,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - Przypomnieć: jeszcze jedna animacja poklatkowa.
 - Nazwa strony z pracami: Projects czy Work? Projekty czy Prace?
 - Potwierdzić nagrody (2026-12-24): czy są inne nagrodzone prace niż „Do siebie” i „Herd”; Inicjatywa Entry to nagroda czy stypendium; patron nagrody TP ASP: Karol (wg ASP) czy Stanisław (wg portfolio) Stryjeński.
-- Prawdziwy e-mail, linki Instagram / Facebook.
+- Prawdziwy e-mail. (✅ Linki Instagram / Facebook są od 30.12.)
 - Dane Słonecznego Stwora, Kłosa, Wszechkarmicielki; akceptacja tytułów EN i opisów prac.
 
 ## ED Official: strona projektu `/projects/:slug` (2026-12-19/20)
@@ -371,6 +371,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
       Do weryfikacji i podpięcia (kotwice `#work`, `#about`, mailto:, profile social).
       KLIKA: linki bez tekstu (logo, ikony social, „Back to top”) muszą mieć **aria-label**.
       ⚠ Pozycje menu zmienią się wg nowej architektury (P1) — linki podpinać już do docelowych podstron.
+      ✅ 2026-12-30: Instagram / Facebook mają linki (hero i stopka).
       🟡 2026-12-03: stopka B - Instagram / Facebook (dolny pas) i PL / EN bez linków; Privacy Policy nie ma
       w stopce B (jest tylko w ukrytym klasycznym dole) - do decyzji, gdzie ją dać.
       ➡ 2026-11-15: menu ma już docelowe pozycje (Work, Where to see — do usunięcia 2026-11-20, Exhibitions, Film / Performance,

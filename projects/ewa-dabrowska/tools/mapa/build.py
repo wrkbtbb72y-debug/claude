@@ -36,8 +36,8 @@ AREAS = [
    ('Przegląd według zasad kursu', C), ('Zgoda na bio, nagrody i autorzy zdjęć', E)],
   ['Sekcja Publications (termin otwarty)', 'Nowe miejsce dla świni z prosiętami']),
  ('Stopka', 'owl-spirit',
-  ['Układ na komputer, tablet i telefon', 'Kopiowanie maila z potwierdzeniem', 'Jedna stopka dla wszystkich stron', 'Nowy ruch przy wjeżdżaniu, na wszystkich stronach'],
-  [('„Site credits” i Privacy Policy: czy zostają', P), ('Prawdziwy e-mail', E), ('Linki do Instagrama i Facebooka', E)],
+  ['Układ na komputer, tablet i telefon', 'Kopiowanie maila z potwierdzeniem', 'Jedna stopka dla wszystkich stron', 'Nowy ruch przy wjeżdżaniu, na wszystkich stronach', 'Linki do Instagrama i Facebooka'],
+  [('„Site credits” i Privacy Policy: czy zostają', P), ('Prawdziwy e-mail', E)],
   []),
  ('Nawigacja', 'animal',
   ['Trzy pozycje: Work, About, Contact', 'Pasek chowa się przy scrollu w dół i wraca w górę', 'Pasek dopasowany do jasnych i ciemnych sekcji', 'Podkreślenie po najechaniu i na bieżącej stronie'],
@@ -50,28 +50,28 @@ AREAS = [
    ('Komplet stanów: default, hover, focus, pressed', C)],
   ['Zamienić luźne linki w komponenty']),
  ('Cała strona', 'rekonstrukcja-drzewa',
-  ['10 stylów tekstu', 'Animacje wymagane w kursie', 'Opisy zdjęć i linków', 'Favicon (głowa Słonecznego Stwora)', 'Strona opublikowana pod adresem roboczym', 'Plan Basic i publikacja 29 grudnia', 'Przejścia między stronami'],
+  ['10 stylów tekstu', 'Animacje wymagane w kursie', 'Opisy zdjęć i linków', 'Favicon (głowa Słonecznego Stwora)', 'Strona opublikowana pod adresem roboczym', 'Plan Basic i publikacja 29 grudnia', 'Przejścia między stronami', 'Obrazek do udostępniania (złota twarz)'],
   [('Zgoda na kolejną publikację: zmiany z 30 grudnia nie są na żywo', P), ('Sprawdzić stronę na iPhonie', P), ('Własna domena', P),
-   ('Obrazek do udostępniania', C), ('Tytuły i opisy podstron', C), ('Struktura i nazwy warstw według kursu', C),
+   ('Tytuły i opisy podstron', C), ('Struktura i nazwy warstw według kursu', C),
    ('Usunąć strony testowe i robocze', C), ('Test od 1920 do 390 px', C)],
   ['Język polski (na sam koniec)', 'Strona 404', 'Własny kursor',
    'Decyzja: kiedy przebudować rysunki na dwie wspólne grubości linii i jeden kolor', 'Analityka i dane dla wyszukiwarek']),
 ]
 STAGES = [('Budowa stron', 'Home, Work, strona pracy i About stoją', 'done'),
  ('Dopracowanie wyglądu', 'Tu jesteś. Zostały głównie Twoje oceny i przyciski', 'here'),
- ('Treści od Ewy', 'Zdjęcia, opisy, e-mail, linki, bio', ''),
- ('Porządki pod kurs', 'Obrazek do udostępniania, tytuły, warstwy, przyciski', ''),
+ ('Treści od Ewy', 'Zdjęcia, opisy, e-mail, bio', ''),
+ ('Porządki pod kurs', 'Tytuły, warstwy, przyciski', ''),
  ('Test i wysłanie', 'Test na ekranach, domena, zaliczenie', '')]
 TERAZ = [
  ('1. Ty: obejrzyj i daj zgodę', 'Obejrzyj w Preview nową About, logo w pasku i ruch w intro na Work. Potem zdecyduj o publikacji, bo zmian z 30 grudnia nie ma jeszcze na żywo.', []),
- ('2. Ewa: pięć odpowiedzi', 'Prawdziwy e-mail, linki do Instagrama i Facebooka, zgoda na bio i opisy prac, rok Kłosa. Większe zdjęcia mogą dojść po terminie.', []),
- ('3. Claude: porządki pod kurs', 'Obrazek do udostępniania, tytuły i opisy podstron, struktura i nazwy warstw, hover na pozostałych przyciskach.', []),
+ ('2. Ewa: cztery odpowiedzi', 'Prawdziwy e-mail, zgoda na bio i opisy prac, rok Kłosa. Większe zdjęcia mogą dojść po terminie.', []),
+ ('3. Claude: porządki pod kurs', 'Tytuły i opisy podstron, struktura i nazwy warstw, hover na pozostałych przyciskach.', []),
  ('4. Na koniec: test', 'Claude sprawdza szerokości od 1920 do 390 px, a Ty otwierasz stronę na iPhonie. Potem można wysyłać na zaliczenie.', []),
 ]
 # 21 warunków: 2 = spełniony, 1 = częściowo, 0 = brak
 KURS = {3: 'Teksty: opisy prac i bio czekają na zgodę', 5: 'Header, main, section i footer na każdej stronie', 6: 'Wrappery z maksymalną szerokością',
  7: 'Test od 1920 do 390 px', 10: 'Wszystkie kolory ze stylów', 11: 'Stopka jako komponent', 12: 'Hover na pozostałych przyciskach',
- 16: 'Tytuły i opisy podstron', 17: 'Obrazek do udostępniania (favicon gotowy)', 18: 'Nazwy wszystkich warstw', 19: 'Znaczniki elementów'}
+ 16: 'Tytuły i opisy podstron', 18: 'Nazwy wszystkich warstw', 19: 'Znaczniki elementów'}
 KZERO = {7}
 
 e = html.escape
