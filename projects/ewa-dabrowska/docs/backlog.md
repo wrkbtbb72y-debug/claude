@@ -47,7 +47,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 
 ## Jedna rysowana strzałka (2026-12-28)
 - [x] Hover „Explore Works”: grot jedzie do przodu, ogonek lekko się skraca (komponent `wci2F3QUS`).
-- [ ] Home, tablet: zdjęcie w Hero zasłania „&” i „Explore” (zapytać Piotra, czy tak ma być).
+- [x] ✅ 30.12 Piotr: „Jest dobrze, jak jest.” Home, tablet: zdjęcie w Hero zasłania „&”, zostaje bez zmian.
 - [ ] Po obejrzeniu przez Piotra w Preview: usunąć ukryte `eBvZBRowr`, `W74JUWfVp`; podmienić przykład na „Buttony”. Ten sam hover dla „Read more” i „View selected works”: zrobione 2026-12-28.
 - [x] „Explore Works” i „Read more” na Home.
 - [x] „View selected works” i przykłady na stronie Design „Buttony”.

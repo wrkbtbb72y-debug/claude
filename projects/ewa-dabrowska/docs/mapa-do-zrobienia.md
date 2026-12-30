@@ -4,7 +4,7 @@
 > Po zmianie punktu popraw listę niżej oraz dane w `tools/mapa/build.py` (`AREAS`, `STAGES`, `TERAZ`, `KURS`, `STAN`), uruchom `python3 build.py plik.html` (obrazek na telefon: `node obrazek.js plik.html obraz.png`)
 > i zaktualizuj ten sam artefakt (slug `801b21ea-881b-456f-93b8-680f47db03a7`).
 >
-> Stan 2026-12-30: 60 z 88 gotowe, zostało 28 (12 Piotr, 10 Claude, 6 Ewa). Od 28.12 wykreślone 12 z 35 punktów, doszło 7 nowych.
+> Stan 2026-12-30: 61 z 88 gotowe, zostało 27 (11 Piotr, 10 Claude, 6 Ewa). Od 28.12 wykreślone 12 z 35 punktów, doszło 7 nowych.
 > Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
 > Rzeczy zrobione pominięte. Szczegóły punktów są w `backlog.md`. To materiał do wykresu / tabeli, o którą prosił Piotr.
 > Podział na „31.12” i „później” to propozycja Claude tam, gdzie Piotr nie podał terminu.
@@ -29,7 +29,7 @@ Practice (rysunek do Land Art, śpiewaczki; ✅ 30.12 Piotr: „Zostają, jest o
 | Przegląd całej strony i „latających kafelków”, korekta mentorki | 31.12 |
 | ✅ „Read more” → `/about` | 31.12 |
 | Oznaczenia sekcji: przywrócić czy usunąć ukryte paski | decyzja, nie na teraz |
-| Tablet: „Explore Works” wyrównane 28.12; zdjęcie zasłania „&”, zapytać Piotra, czy tak ma być | 31.12, decyzja |
+| ✅ Tablet: „Explore Works” wyrównane 28.12; zdjęcie zasłania „&” i tak zostaje (Piotr 30.12) | 31.12 |
 | (st.) Sekcja z logotypami instytucji (wybór logotypów od Ewy) | później |
 | ✅ Telefon: ucięta litera w „Drawing & Stop-Motion” poprawiona i opublikowana 29.12 | 31.12 |
 
