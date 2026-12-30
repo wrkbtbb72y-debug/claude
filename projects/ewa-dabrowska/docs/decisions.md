@@ -404,6 +404,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Zdjęcia siedzą teraz wprost na ramkach `sVOemVdl1`, `HgzxSUhIL`, `jG6nsee3D`, `voa1lqFli` (fill i alt przeniesione; warstwy „obraz” `WAdpcFniF`, `E5lbcwQlH`, `k0TAt8zc8`, `t8WX41IOm` usunięte). Podmiana zdjęcia = fill na tej ramce.
   Wygląd bez zmian, sprawdzone w Preview na trzech szerokościach. Powrót: historia wersji Framera sprzed 30.12, 14:44.
   Komponent `s6HLGVkdg` (14:50): usunięte warianty A1a-A7b oraz ukryte „Brzoza 4” i „Krzew 2”. Zostały „Obecny” (główny) i Variant 10 (używany). Ruch głowy sprawdzony w Preview.
+- **About, druga sekcja: słowa przed zaczernieniem mają opacity 10% (Piotr, 30.12, 15:11; było 25%, nieopublikowane).** Warianty „Jasne L” `srLa4JAv6` i nieużywany „Jasne” `SXlCI_LA_` w `GaHOswr6g`, na telefonie Text Effect tekstu „lead” `BeQc1mzZ9`. Kolor bez zmian (Text Black).
 - **About, odstęp tekst - zdjęcie na komputerze 120 px (było 119) (Piotr, 30.12, nieopublikowane).** Media `Bkr6o7sjy`, Materials `qIskABzWz`, Biography `bajpZtFLy`, a dla równej osi też Statement `p2ZoA4jVL`. Tablet bez zmian (89 / 40).
 - **About, tekst Biography i lewa krawędź zdjęcia w Media (Piotr, 30.12: na szerokich ekranach mają być równo).** Tak jest od okna 1560 px, zmierzone przy 1560 i 2000 (różnica 0); nic nie zmieniane.
   Reguła: oba wrappery max 1600, a zdjęcie `jAZaYrdzh` i „Biography treść” `Q8Obp4PzD` mają to samo max 840 i stoją przy prawej krawędzi. Zmieniając 840 w jednym, zmienić w drugim.
