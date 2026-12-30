@@ -6858,3 +6858,5 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
 - Zasada na przyszłość: przy hero 100vh na telefonie dolne elementy przypinać w px od dołu, nie w %, bo pasek adresu ma stałą wysokość w px.
 
 - 2026-12-30 (Piotr: „daj 80%”): kreski w wysuwanym menu na telefonie (komponent „menu telefonu”, 5 warstw: nA7QhqCaa, TkXSzsBUG, dBXqCez7a, B71vPkMlq, oHEo1cbgz) mają krycie 80% (wcześniej 100%). Nieopublikowane.
+
+- 2026-12-30 (Piotr: menu na telefonie chowa się natychmiast, bez animacji): ramka „linki” w wariancie Otwarte miała wysokość auto, a w Zamknięte 0 px; przejście z auto do 0 Framer animuje niepewnie. Teraz w Otwarte stała wysokość 321 px (tyle, ile zajmują 4 linki i 5 kresek), więc oba kierunki to zmiana liczby na liczbę. Zamykanie wydłużone do 0,3 s, ease [0.4,0,1,1] (łagodniejsze przyspieszenie niż wcześniej; 0,2 s z mocnym przyspieszeniem wyglądało jak natychmiastowe zniknięcie). Ikona plus/minus tak samo. Otwieranie bez zmian. Uwaga: przy zmianie stylu Serif XL lub liczby linków trzeba poprawić te 321 px. Niesprawdzone w Preview.
