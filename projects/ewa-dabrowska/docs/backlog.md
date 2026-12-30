@@ -5,6 +5,24 @@
 >
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
+## About: przegląd zbędnych warstw i układu (30.12, sama lista, NIC nie usunięte, czeka na „tak” Piotra)
+
+**A. Do usunięcia (nic z tego nie korzysta, sprawdzone w całym projekcie):**
+- [ ] `BBmnQHjWT` „Phone” obok strony: stara kopia strony pracy, 107 warstw, nie renderuje się
+- [ ] `p1gyit0Pu` „Stado” i `PYMHpTI7A` „Kłos” obok strony: luźne instancje (komponenty `w9ssB21Sv`, `sqDUJloxZ` zostają, są na „grafiki”, Stado też na Work)
+- [ ] `sOzy0dxTQ` nieruchomy Kłos w intro, ukryty na 3 breakpointach (zastąpiony przez `VZAaMlhoJ`)
+- [ ] 12 ukrytych gałązek w brzozach `vXB33q4DY`, `MeCt7yK6e`, `vGrzVT_CS`, `HfGbEw9aN` (niewidoczne na 3 breakpointach)
+- [ ] w komponencie `s6HLGVkdg`: 8 nieużywanych wariantów A1a-A7b; potem `GgzfjtINm` „Brzoza 4” i `plIUnxd1e` „Krzew 2” (ukryte w Obecny i Variant 10). Używany jest tylko Variant 10 (About, „grafiki”); „Obecny” to wariant główny, musi zostać
+
+**B. Wygląda na zbędne, ale potrzebne:** wszystkie triggery (19 słów + lead end + 5 paralaks, każdy jest celem efektu); `BeQc1mzZ9` lead (telefon) i `GdtsBTEi_` słowa (desktop/tablet); `tRXgxf0vr` i ukryte kreski Ewy w Variant 10 (powrót do wersji bez ruchu głowy); `k0Nf83t64` pusty środek intro; `aUHSydwBp`, `b2ZsfIz42` odstępy; `ysBip4qVg` kotwica contact; `tUPDRXbMx` pasek gradientu (próba, czeka na ocenę Piotra).
+
+**C. Uproszczenia układu (wygląd bez zmian):**
+- [ ] zdjęcia: `WAdpcFniF`, `E5lbcwQlH`, `k0TAt8zc8`, `t8WX41IOm` „obraz” nie ruszają się już w ramkach (wszystkie krawędzie 0), więc fill i alt mogą przejść na ramkę: -4 warstwy, ryzyko małe
+- [ ] `jAZaYrdzh` „Rain Dance - miejsce w układzie”: pozostałość po Scroll Speed; `D1FLDcjKU` „Materials photo”: ramka na jedną warstwę. Ryzyko średnie (szerokości na 3 breakpointach i paralaksa), po 31.12
+- [ ] `L0FGva3Pn` + `zO2OSY8DD` w intro to dwa stacki o tej samej roli: połączyć, ryzyko małe, po 31.12
+- [ ] nazwy po starych funkcjach: `vdb4HR0K3`, `sVOemVdl1` „przycina tylko z lewej”, `a2luhp19d` „ruch jak na Home”; Scroll Section `photo-artist`, `photo-studio`, `photo-rain-dance`, `photo-portrait`, `rain-dance-slot` niczego nie obsługują
+Struktura main > section > wrapper zgodna z kursem we wszystkich 7 sekcjach.
+
 ## ⚠ NAJPIERW, PRZED PUBLIKACJĄ (2026-12-28)
 - [x] ✅ 29.12 na żywo nie zachodzi (obecne i robocze About). About na tablecie (ok. 814 px): pień drzewa po lewej zachodzi na nagłówek „A Sculptor Working…” (Preview 28.12).
 - [ ] Pasek nawigacji przy szerokości 320 px (najwęższe telefony): „Contact” wychodzi poza ekran (widać w Preview na stronie pracy, 28.12).
