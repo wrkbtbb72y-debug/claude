@@ -395,8 +395,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   Zdjęcia siedzą teraz wprost na ramkach `sVOemVdl1`, `HgzxSUhIL`, `jG6nsee3D`, `voa1lqFli` (fill i alt przeniesione; warstwy „obraz” `WAdpcFniF`, `E5lbcwQlH`, `k0TAt8zc8`, `t8WX41IOm` usunięte). Podmiana zdjęcia = fill na tej ramce.
   Wygląd bez zmian, sprawdzone w Preview na trzech szerokościach. Powrót: historia wersji Framera sprzed 30.12, 14:44.
   Komponent `s6HLGVkdg` (14:50): usunięte warianty A1a-A7b oraz ukryte „Brzoza 4” i „Krzew 2”. Zostały „Obecny” (główny) i Variant 10 (używany). Ruch głowy sprawdzony w Preview.
+- **About, odstęp tekst - zdjęcie na komputerze 120 px (było 119) (Piotr, 30.12, nieopublikowane).** Media `Bkr6o7sjy`, Materials `qIskABzWz`, Biography `bajpZtFLy`, a dla równej osi też Statement `p2ZoA4jVL`. Tablet bez zmian (89 / 40).
+- **About, tekst Biography i lewa krawędź zdjęcia w Media (Piotr, 30.12: na szerokich ekranach mają być równo).** Tak jest od okna 1560 px, zmierzone przy 1560 i 2000 (różnica 0); nic nie zmieniane.
+  Reguła: oba wrappery max 1600, a zdjęcie `jAZaYrdzh` i „Biography treść” `Q8Obp4PzD` mają to samo max 840 i stoją przy prawej krawędzi. Zmieniając 840 w jednym, zmienić w drugim.
+  Poniżej 1560 tekst jest bardziej w prawo (1440: 77 px, 1200: 124 px), bo portret 520 + 120 odstępu zajmuje to miejsce.
 - **Recognition: kreska „ciąg dalszy” pod 2025 (Piotr, 30.12, nieopublikowane).** Symbolizuje, że lista będzie miała dalszy ciąg.
-  Odtworzona z jego zrzutu: linia ciągła 16 px + trzy kreseczki po 2 px, razem 28 px (telefon: 10 px + trzy, razem 22 px);
+  Wersja 2 (Piotr, 30.12, 14:55): dłuższy odcinek ciągły i widoczniejsze kawałki, kreska „rozpływa się”. Ciągła 22 px (telefon 16; było 16 / 10),
+  potem kawałki 6, 4, 3, 2 px z przerwami 3, 4, 5, 6 px (było trzy po 2 px), razem 55 px (telefon 49; było 28 / 22). Maska kawałków `center`, bo `top` je ścieniał;
   grubość, kolor i krycie jak kreska nad 2018. Ramka `nvaqTuC8n` w „year” `zZ_jIWQqn` (absolute, układ listy bez zmian).
   Gdy dojdzie nowszy rok, przenieść kreskę do ostatniego wiersza. Preview sprawdzone na trzech szerokościach.
 - **Taniec deszczu większy o 18% (Piotr, 30.12: „możesz trochę powiększyć”).** Ramka `aI39HhP0x` i rysunek `g4uNx46Q0`: desktop 241 × 305 → 284 × 360, tablet 194 × 245 → 229 × 290, telefon 127 × 161 → 150 × 190. Grubości w SVG podzielone przez tę samą skalę, więc kreska na ekranie bez zmian (kontur 1,5 / 1,4 / 1,4 px). Położenie według zasady niżej. Sprawdzone w Preview na trzech szerokościach, nieopublikowane.
