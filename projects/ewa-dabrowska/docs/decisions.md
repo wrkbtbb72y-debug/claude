@@ -12,11 +12,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - W menu nie ma ikon social. Przeszukany cały projekt: nie ma innych linków do Instagrama / Facebooka ani zastępczych; kopie na stronie „Buttony” (przegląd, nie strona www) bez linków.
 - Zostaje pytanie: napisy czy ikony w stopce (backlog 3ab).
 
-## 2026-12-30 - Obrazek do udostępniania (Social Image): 3 „Stado w lesie” - ✅ wybór Piotra, wgrane, NIEOPUBLIKOWANE
+## 2026-12-30 - Obrazek do udostępniania (Social Image): złota twarz Słonecznego Stwora - ✅ wybór Piotra, wgrana, NIEOPUBLIKOWANE
 - 1: ciemne tło i wycięty Słoneczny Stwór z hero Home; 2: złota twarz z bliska (rekomendacja Claude, najczytelniejsza w małym rozmiarze); 3: Stado w lesie; 4: grafiki liniowe na białym tle (kreska pogrubiona do 3,2 px, żeby była widoczna w miniaturze).
 - 1200 x 630, Instrument Serif, tekst „Ewa Dąbrowska” i „Land-Art & Sculpture” (2 bez podpisu). Rzeźbę bogini pominięto: akt może być problemem w podglądach na Facebooku i LinkedInie (ocena Claude, niesprawdzona).
 - PNG i plansza: folder projektu `ewa-dabrowska/social-image-2026-12-30/`. Skrypty: `tools/social-image/` (zdjęcia z Framera: `sun2` = `31w7UqUoXKOGNIm9733Q7S2UPqc.jpg`, `herd` = `CJNQrtswyzWnXRznGpfOxz7fo.jpg`, `hero` = `AWVde0NbOwwzXUbyfJy2L1BAmA.png`).
-- **Piotr (30.12):** „3. ale dodaj Land Art and Sculpture”. Podpis „Land-Art & Sculpture” (pisownia jak w hero na Home) był mały po prawej, teraz jest duży pod nazwiskiem (68 px). Plik `3-stado-v2.jpg`.
+- **Ostatecznie (Piotr 30.12, 11:40):** „2. ale dodaj Land Art and Sculpture”: złota twarz z podpisem „Land-Art & Sculpture” (62 px) pod nazwiskiem, plik `2-zlota-twarz-v2.jpg`. Zastąpiła Stado, wgrane kilka minut wcześniej.
+- **Wcześniej (Piotr 30.12, 11:34), zastąpione:** „3. ale dodaj Land Art and Sculpture”. Podpis „Land-Art & Sculpture” (pisownia jak w hero na Home) był mały po prawej, teraz jest duży pod nazwiskiem (68 px). Plik `3-stado-v2.jpg`.
 - Wgrane w ustawieniach całej strony ED Official (`metadata.socialImage` na root); żadna podstrona nie ma własnego obrazka, więc wszystkie biorą ten. Na żywo dopiero po publikacji.
 
 ## 2026-12-30 - Slajder na stronie pracy: zdjęcia stoją na miejscu, w bok ruszają dopiero po dojechaniu - ✅ (prośba Piotra), NIEOPUBLIKOWANE

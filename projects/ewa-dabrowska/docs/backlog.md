@@ -163,7 +163,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - ✅ (21.12) Style tekstowe: 8 stylów, wszystkie teksty podpięte (`typografia.md`).
 
 **5. Publikacja i zaliczenie KLIKA**
-- Obraz do udostępniania (OG): ✅ 2026-12-30 wgrany (Stado), czeka na publikację. Favicon ✅ 2026-12-25 (6b-12).
+- Obraz do udostępniania (OG): ✅ 2026-12-30 wgrany (złota twarz), czeka na publikację. Favicon ✅ 2026-12-25 (6b-12).
 - Linki w menu i stopce (+ aria-label przy ikonach), SEO tytuł / opis podstron.
 - Prawdziwy e-mail zamiast przykładowego.
 - Privacy Policy - otwarte pytanie, czy prawo UE / RODO jej wymaga (YouTube, cookies, analityka).

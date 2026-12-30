@@ -50,7 +50,7 @@ AREAS = [
    ('Komplet stanów: default, hover, focus, pressed', C)],
   ['Zamienić luźne linki w komponenty']),
  ('Cała strona', 'rekonstrukcja-drzewa',
-  ['10 stylów tekstu', 'Animacje wymagane w kursie', 'Opisy zdjęć i linków', 'Favicon (głowa Słonecznego Stwora)', 'Strona opublikowana pod adresem roboczym', 'Plan Basic i publikacja 29 grudnia', 'Przejścia między stronami', 'Obrazek do udostępniania (Stado)'],
+  ['10 stylów tekstu', 'Animacje wymagane w kursie', 'Opisy zdjęć i linków', 'Favicon (głowa Słonecznego Stwora)', 'Strona opublikowana pod adresem roboczym', 'Plan Basic i publikacja 29 grudnia', 'Przejścia między stronami', 'Obrazek do udostępniania (złota twarz)'],
   [('Zgoda na kolejną publikację: zmiany z 30 grudnia nie są na żywo', P), ('Sprawdzić stronę na iPhonie', P), ('Własna domena', P),
    ('Tytuły i opisy podstron', C), ('Struktura i nazwy warstw według kursu', C),
    ('Usunąć strony testowe i robocze', C), ('Test od 1920 do 390 px', C)],
