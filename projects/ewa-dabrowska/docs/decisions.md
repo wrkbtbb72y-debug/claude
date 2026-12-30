@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Home, Practice: rysunki dokładnie na środku między kreskami (Piotr)
+
+- „Te grafiki na wszystkich breakpointach ustaw tak, żeby były umieszczone na środku pomiędzy kreską na ich górze i na ich dole.” Zastępuje cofnięte wyśrodkowanie z 28.12.
+- Liczy się widoczny rysunek w spoczynku, nie ramka SVG. Ramki `DYf_JZBK6`, `jaPxe80yL`, `qFg0hhhyh`, `sDQSi1P2m`: Align Center zamiast End, a padding wyrównuje pusty margines w SVG:
+  świnka dół 6 (telefon 4), głowa góra 1, ślimak dół 1, śpiewacy dół 8 (telefon 5). Po zmianie wielkości lub kształtu rysunku przeliczyć padding.
+- Odstępy góra / dół po zmianie (px, desktop · tablet · telefon): świnka 27/26 · 25/25 · 17/16; głowa 27/27 · 26/25 · 17/18; ślimak 28/28 · 27/27 · 18/19; śpiewacy 20/20 · 19/19 · 15/15. Przed: np. świnka 42/10.
+- Wielkość, położenie w poziomie, wysokość wierszy i tekst bez zmian. Ruch nie dotyka kresek. Nieopublikowane.
+
 ## 2026-12-30 - Ikona Facebooka w stopce: „f” dalej od prawej krawędzi ramki - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 - Litera „f” przesunięta w lewo o 1 px przy 20 px (1,2 w siatce 24). Kształt i wielkość litery, ramka i kolor bez zmian. Plik: `content/ikony/facebook-stopka.svg`.
 - Podmieniona maska w `vLnP2vZwM` (szablon Navi-Footer, repliki dziedziczą). Ta ikona jest tylko w stopce na telefonie; w hero na Home jest inna (samo „f” bez ramki), bez zmian.
@@ -716,7 +724,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 | Śpiewaczki `dGTycSu2L` | 1.432 / 1.319 | 1.051 / 0.968 | 1.274 / 1.174 |
 | Usta `iFqni9z7u`, `af_6UsazU`, `tTD5S6QlW` | 1.319 | 0.968 | 1.174 |
 
-- **Położenie:** `graphic row 01-04`: Distribute Center, Align End, dolny padding według Piotra (patrz wpis wyżej), lewy 40 px (telefon 0). ❌ Nie środkować w pionie. Wysokości wierszy i ruch ust bez zmian.
+- **Położenie:** `graphic row 01-04`: Distribute Center, Align End, dolny padding według Piotra (patrz wpis wyżej), lewy 40 px (telefon 0). (Nieaktualne od 30.12: Piotr chce rysunki na środku między kreskami, patrz wpis 2026-12-30.) Wysokości wierszy i ruch ust bez zmian.
 - Zrzuty canvasu w 3 szerokościach; Preview nie.
 
 ### 2026-12-28 · Nazwy na kafelkach miejsc (Work): Serif M zamiast Serif L - ✅ Piotr (we Framerze, NIEOPUBLIKOWANE)
