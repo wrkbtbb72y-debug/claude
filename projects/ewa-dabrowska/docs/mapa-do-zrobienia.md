@@ -4,14 +4,14 @@
 > Po zmianie punktu popraw listę niżej oraz dane w `tools/mapa/build.py` (`AREAS`, `STAGES`, `TERAZ`, `KURS`, `STAN`), uruchom `python3 build.py plik.html` (obrazek na telefon: `node obrazek.js plik.html obraz.png`)
 > i zaktualizuj ten sam artefakt (slug `801b21ea-881b-456f-93b8-680f47db03a7`).
 >
-> Stan 2026-12-30: 58 z 88 gotowe, zostało 30 (13 Piotr, 11 Claude, 6 Ewa). Od 28.12 wykreślone 11 z 35 punktów, doszło 7 nowych.
+> Stan 2026-12-30: 59 z 88 gotowe, zostało 29 (13 Piotr, 10 Claude, 6 Ewa). Od 28.12 wykreślone 12 z 35 punktów, doszło 7 nowych.
 > Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
 > Rzeczy zrobione pominięte. Szczegóły punktów są w `backlog.md`. To materiał do wykresu / tabeli, o którą prosił Piotr.
 > Podział na „31.12” i „później” to propozycja Claude tam, gdzie Piotr nie podał terminu.
 > **[K nr]** = warunek zaliczenia KLIKA (`zaliczenie-klika.md`). **(st.)** = temat ze starszej listy, przypomniany 22.12.
 
 ## Najważniejsze przed końcem 31.12 (stan 30.12)
-- **Piotr:** obejrzeć w Preview nową About, logo w pasku i intro na Work; zgoda na publikację (zmian z 30.12 nie ma na żywo); potem iPhone.
+- **Piotr:** obejrzeć nową About, logo w pasku i intro na Work (na żywo od 30.12, 11:31); zgoda na ostatnią publikację późniejszych zmian; potem iPhone.
 - **Claude:** tytuły i opisy podstron, struktura i nazwy warstw, hover na pozostałych przyciskach, test 1920-390.
 - **Ewa:** e-mail, zgoda na bio i opisy, rok Kłosa. Wiadomość do Ewy przygotowana 28.12, nie wiadomo, czy wysłana.
 
@@ -106,7 +106,7 @@ Practice (rysunek do Land Art, śpiewaczki); ocena Pełzaczy i intro na Work; pr
 | Co | Kiedy |
 |---|---|
 | ✅ Plan Basic, dwie publikacje 29.12 | 31.12 |
-| Kolejna publikacja: zmiany z 30.12 nie są na żywo, potrzebne „tak” Piotra | decyzja, przed 31.12 |
+| Ostatnia publikacja: na żywo jest wersja z 30.12, 11:31; późniejsze zmiany czekają na „tak” Piotra | decyzja, przed 31.12 |
 | ✅ 30.12, czeka na publikację: strony testowe usunięte (robocze 1-4 Solar Creature, kopie Home, `/work-archive`) | 31.12 |
 | ✅ Obraz do udostępniania **[K 17]** (30.12, złota twarz; favicon 25.12), czeka na publikację | 31.12 |
 | Tytuły i opisy podstron **[K 16]** | 31.12 |

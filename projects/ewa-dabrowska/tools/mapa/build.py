@@ -50,10 +50,10 @@ AREAS = [
    ('Komplet stanów: default, hover, focus, pressed', C)],
   ['Zamienić luźne linki w komponenty']),
  ('Cała strona', 'rekonstrukcja-drzewa',
-  ['10 stylów tekstu', 'Animacje wymagane w kursie', 'Opisy zdjęć i linków', 'Favicon (głowa Słonecznego Stwora)', 'Strona opublikowana pod adresem roboczym', 'Plan Basic i publikacja 29 grudnia', 'Przejścia między stronami', 'Obrazek do udostępniania (złota twarz)'],
-  [('Zgoda na kolejną publikację: zmiany z 30 grudnia nie są na żywo', P), ('Sprawdzić stronę na iPhonie', P), ('Własna domena', P),
+  ['10 stylów tekstu', 'Animacje wymagane w kursie', 'Opisy zdjęć i linków', 'Favicon (głowa Słonecznego Stwora)', 'Strona opublikowana pod adresem roboczym', 'Plan Basic, publikacje 29 i 30 grudnia', 'Przejścia między stronami', 'Strony testowe i robocze usunięte', 'Obrazek do udostępniania (złota twarz)'],
+  [('Zgoda na ostatnią publikację: zmiany po 11:31 z 30 grudnia', P), ('Sprawdzić stronę na iPhonie', P), ('Własna domena', P),
    ('Tytuły i opisy podstron', C), ('Struktura i nazwy warstw według kursu', C),
-   ('Usunąć strony testowe i robocze', C), ('Test od 1920 do 390 px', C)],
+   ('Test od 1920 do 390 px', C)],
   ['Język polski (na sam koniec)', 'Strona 404', 'Własny kursor',
    'Decyzja: kiedy przebudować rysunki na dwie wspólne grubości linii i jeden kolor', 'Analityka i dane dla wyszukiwarek']),
 ]
@@ -63,7 +63,7 @@ STAGES = [('Budowa stron', 'Home, Work, strona pracy i About stoją', 'done'),
  ('Porządki pod kurs', 'Tytuły, warstwy, przyciski', ''),
  ('Test i wysłanie', 'Test na ekranach, domena, zaliczenie', '')]
 TERAZ = [
- ('1. Ty: obejrzyj i daj zgodę', 'Obejrzyj w Preview nową About, logo w pasku i ruch w intro na Work. Potem zdecyduj o publikacji, bo zmian z 30 grudnia nie ma jeszcze na żywo.', []),
+ ('1. Ty: obejrzyj i daj zgodę', 'Obejrzyj nową About, logo w pasku i ruch w intro na Work, są już na żywo. Na koniec potrzebna jest zgoda na ostatnią publikację, bo na żywo jest wersja z 30 grudnia, 11:31.', []),
  ('2. Ewa: cztery odpowiedzi', 'Prawdziwy e-mail, zgoda na bio i opisy prac, rok Kłosa. Większe zdjęcia mogą dojść po terminie.', []),
  ('3. Claude: porządki pod kurs', 'Tytuły i opisy podstron, struktura i nazwy warstw, hover na pozostałych przyciskach.', []),
  ('4. Na koniec: test', 'Claude sprawdza szerokości od 1920 do 390 px, a Ty otwierasz stronę na iPhonie. Potem można wysyłać na zaliczenie.', []),
