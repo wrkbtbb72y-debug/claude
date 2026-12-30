@@ -6776,3 +6776,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Szerokość: przy 390 px między logo a kropką przed Work ok. 38 px, przy 375 px ok. 23 px. Przy 320 px pasek dalej się nie mieści (znany problem z 28.12), kropka nic tu nie zmienia w układzie.
 
 - Poprawka (Piotr 30.12, 19:04): „nie na tablet i mobile, ale na desktop i tablet”. Kropki: Desktop, Tablet i Tablet landscape wł., Phone S wył. (oba szablony). Uwaga o szerokości przy 320-390 px nieaktualna, bo na telefonie kropek nie ma.
+- Poprawka (Piotr 30.12, 19:05): odstęp kropka-napis 8 px (kropka left -12 px, we wszystkich wariantach Nav link). Warstwa nazywa się teraz „kropka (komputer i tablet)”.
