@@ -12,6 +12,8 @@ const D = {"mane":"M 93.332 17.329 C 100.669 12.329 107.336 13.334 112.998 20.32
 const VW = 230, VH = 356.64
 
 const W_HEAD = 7, W_LAG = 4.5, REACH_X = 260, REACH_Y = 300
+// obrót w prawo słabszy o 28% (Piotr 30.12: przy „Contact” i świnkach głowa szła za bardzo w prawo); w lewo bez zmian
+const RIGHT = 0.72
 const C = [93, 87], PIVOT = [100, 150], SHIFT = [2, 1.2], ROLL_DEG = 4, NECK_FROM = 147, NECK_TO = 195
 const F = { R: 75, S: [11, 6.5], faceR: 34, S2: [4, 2.6], lagFrom: 50, lagTo: 75, lagMix: 0.6 }
 
@@ -101,7 +103,7 @@ export default function SlonecznyStworKursor(props: Props) {
                 const r = el.getBoundingClientRect()
                 const sc = r.width / VW
                 const dx = ptr.x - (r.left + C[0] * sc), dy = ptr.y - (r.top + C[1] * (r.height / VH))
-                ty = dx / Math.hypot(dx, REACH_X); tp = dy / Math.hypot(dy, REACH_Y)
+                ty = dx / Math.hypot(dx, REACH_X); if (ty > 0) ty *= RIGHT; tp = dy / Math.hypot(dy, REACH_Y)
             }
             step(hy, ty, dt); step(hp, tp, dt); step(ly, ty, dt); step(lp, tp, dt)
             setG(draw({ yaw: hy.x, pitch: hp.x }, { yaw: ly.x, pitch: lp.x }))

@@ -6400,6 +6400,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Piotr 30.12, 11:23-11:24:** nos w pozycjach góra-lewo i góra-prawo zmieniony na kształt z jego dwóch zrzutów (mniej spiczasty, zaokrąglony; odczytany z obrazka względem brwi). Linia pod brodą przy głowie zwróconej w górę usunięta. Szkic i komponent na About (nieopublikowane).
 - **Publikacja (Piotr 30.12, 11:30: „opublikuj to na stronie”):** ED Official opublikowane o 11:31 (wersja 329c7e22a, https://heavy-professionals-102233.framer.app). Publikacja objęła wszystkie czekające zmiany (10 pozycji: Navi-Footer, Home, /about, /work, /work/:slug, grafika About, Kłos, Nav link, navi-top, element CMS pelzacze). Bez błędów. Sprawdzone na żywo: Ewa na /about obraca głowę za kursorem. Poprzednia wersja do przywrócenia: 410ebfa81.
 - **Piotr 30.12, 12:21:** nos przy głowie prosto w górę jak na jego grafice („<” z krótką stopką w prawo, od wysokości oczu) zamiast „^” z grzbietem. Pozostałe pozycje bez zmian. Szkic i komponent na About; NIEOPUBLIKOWANE (zgoda z 11:30 dotyczyła poprzedniej wersji).
+- **Stwór na Work, obrót w prawo słabszy (Piotr 30.12, 12:43, rozmowa: przy „Contact” i świnkach głowa szła za bardzo w prawo):** w `Intro/SlonecznyStworKursor.tsx` stała `RIGHT = 0.72`, mnożona przez obrót, gdy kursor jest po prawej. Przy „Contact” obrót spada z ok. 96% do ok. 70% maksimum, przy świnkach z ok. 90% do ok. 65%. W lewo i tempo bez zmian. Nieopublikowane.
 
 ## 2026-12-30 - Górny pasek: bez stałego podkreślenia linku bieżącej strony
 
