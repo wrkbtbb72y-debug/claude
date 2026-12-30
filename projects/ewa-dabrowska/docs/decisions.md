@@ -6779,3 +6779,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Poprawka (Piotr 30.12, 19:05): odstęp kropka-napis 8 px (kropka left -12 px, we wszystkich wariantach Nav link). Warstwa nazywa się teraz „kropka (komputer i tablet)”.
 - Poprawka (Piotr 30.12, 19:05): kropki mają krycie 60% (we wszystkich stanach linku), napisy bez zmian.
 - Zmiana (Piotr 30.12, 19:07): zamiast kropek ręcznie rysowany ukośnik jak między Grid / List (komputer i tablet). Warstwa „ukośnik (komputer i tablet)” w Nav link: 6 × 14 px, 8 px przed napisem, ramka z maską SVG (lekko wygięta kreska, zaokrąglone końce), kolor = kolor tekstu linku, krycie 100% jak ukośnik Grid / List. Zmienne dalej nazywają się „Kropka” (Nav link) i „Kropki przy linkach” (navi-top).
+- Poprawka (Piotr 30.12, 19:08): odstęp ukośnik-napis 6 px (left -12 px). Ukośnik Grid / List bez zmian.
