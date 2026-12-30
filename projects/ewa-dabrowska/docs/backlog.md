@@ -47,7 +47,7 @@ Pełny audyt: https://claude.ai/artifact/LypuoKT2N7Ri6Ru8bjeRuX. Obrazek rzeczy 
 **F. Później:** wiersze Practice i zdjęcia z podpisem jako komponenty; podpisy zdjęć po angielsku (teraz 3 PL + Herd); linki ze zdjęć do stron prac.
 
 ## ⚠ NAJPIERW, PRZED PUBLIKACJĄ (2026-12-28)
-- [ ] Home, About: Piotr ocenia dłuższy sticky cytatu na stronie próbnej `/home-about-proba` (sprawdzić też w Preview). Potem przenieść na Home albo odrzucić, a stronę próbną usunąć (`decisions.md` 30.12).
+- [ ] Home, About: Piotr ocenia dłuższy sticky cytatu na stronie próbnej `/home-about-proba` (koniec ruchu równo z „Land Art & Happenings”, sprawdzone w Preview). Potem przenieść na Home albo odrzucić, a stronę próbną usunąć (`decisions.md` 30.12).
 - [x] ✅ 29.12 na żywo nie zachodzi (obecne i robocze About). About na tablecie (ok. 814 px): pień drzewa po lewej zachodzi na nagłówek „A Sculptor Working…” (Preview 28.12).
 - [ ] Pasek nawigacji przy szerokości 320 px (najwęższe telefony): „Contact” wychodzi poza ekran (widać w Preview na stronie pracy, 28.12).
 - [x] ✅ 29.12 naprawione, nieopublikowane (link `/#page-top`). Kliknięcie logo na przewiniętej Home nie wraca na górę strony (Preview i żywa strona, 1200 px, 29.12; link `/#hero`).
