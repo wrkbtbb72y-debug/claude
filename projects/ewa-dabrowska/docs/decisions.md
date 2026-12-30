@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Pełzacze: rysunek w hoverze listy na Work według zdjęcia - ✅ we Framerze, NIEOPUBLIKOWANE, czeka na ocenę Piotra
+- **Prośba Piotra:** grafika liniowa Pełzaczy ma trochę bardziej przypominać kształt ze zdjęcia (okładka pracy).
+- **Zmiana:** sylwetki obrysowane ze zdjęcia: haczyk w lewo, gruby grzbiet, długi cienki ogon po ziemi w prawo, patyki biegną łukiem od czubka do ogona. Zostają trzy postacie, góry w tle, ramka 376 × 356, szerokość rysunku, kolor, grubości i krycia kresek. Rysunek jest niższy (ok. 125 zamiast 151 j.), bo rzeźby są niskie.
+- **Gdzie:** tylko CMS Works, pole „Graphic centred (list hover)” `bN1VRZ1JI`, praca `jTrgPBpAh`: `PX6btHUKHhW5wa0a97gONsHyp7o.svg`. Powrót: `cHpnRqC8GkTzxSKpNIWb4WuYGr0.svg`.
+- **Strona „grafiki”:** poprzednia wersja `xX_Gun1Fw`, nowa `dWTYnib4y`; Rekonstrukcja drzewa i Homo empathicus przesunięte w prawo (left 1440 i 1600).
+- **Bez zmian, inny rysunek (niskie kopczyki z górą):** strona pracy (Statement graphic, 3 pliki), kafelek w Locations (`tile graphic`), stary szablon `/work-archive` (Graphic). Rycina mapy też bez zmian. Do decyzji Piotra, czy tam też nowe sylwetki.
+- **Sprawdzone w Preview:** Work, List, 1200 px. Przy tej szerokości prawy brzeg rysunku zachodzi na kolumnę z miejscami; szerokość jest taka jak poprzednio, więc to nie skutek zmiany. Tablet nieoglądany.
+- **Pliki:** `content/grafiki/hover-lista/pelzacze.svg` (stary: `pelzacze-stary-2026-12-22.svg`), generator `tools/pelzacze-hover.py`.
+
 ## 2026-12-30 - Intro About: pięć szkiców ruchu Kłosa - 🟡 czeka na wybór Piotra, we Framerze nic nie zmienione
 - **Piotr:** kilka rodzajów animacji Kłosa do pokazania; jedna obowiązkowa: Kłos w najszerszym miejscu cyklicznie rozszerza się i zwęża, jakby coś w środku oddychało. Mruganie Ewy wdraża osobny wątek.
 - **Podgląd:** https://claude.ai/artifact/CZyqRj13abGGZjme5cEqMi (kopia: project-files `ewa-dabrowska/klos-ruch/index.html`). Aktualny rysunek `klos-about-na-kresce-v2.svg`, skala 1:1, z drzewami i kreską; u góry całe intro z mrugającą Ewą.

@@ -21,6 +21,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - [ ] Przy podpinaniu własnej domeny: sprawdzić widoczność w wyszukiwarkach (adres framer.app ma `noindex`).
 
 ### Do potwierdzenia przez Ewę (teksty są już na żywo)
+- [ ] Pełzacze: Piotr ocenia nowy rysunek w hoverze na Work; decyzja, czy te same sylwetki dać na stronę pracy i kafelek w Locations (`decisions.md` 30.12).
 - [ ] 20 opisów prac: Rain Dance, Herd, All-Nourisher, Planetnik, Little Flames, Animal, Leaves, Crawlers, Reconstruction of a Tree, Nursing Mother, Whirling, Micro voyagers, Singers from Cered, Trace, Owl Spirit, Kropemann, To Myself, Mr and Mrs Sponge, Billboard, New Species. Do przejrzenia PL / EN: https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD
 - [ ] Czy All-Nourisher należy do „Nourbody”.
 - [ ] Solar Creature: opis, role partnerów (Organiser / Organiser / Partner), zgoda na logotyp Centrum Myśli Jana Pawła II.
