@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Slajder na stronie pracy: zdjęcia stoją na miejscu, w bok ruszają dopiero po dojechaniu - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- **Piotr (Solar Creature):** „Czemu […] slider rozpoczyna się tak dziwnie, a nie po prostu zaczyna się przesuwać w momencie, jak się do niego dojedzie.”
+- **Przyczyna:** ruch był liczony od KOŃCA sekcji, ze stałym zasięgiem 2400 px scrolla. Przyklejenie trwa krócej (ok. 900-1750 px, zależnie od zdjęć), więc rząd jechał z prawej już przy wjeżdżaniu na ekran.
+- **Zmiana w `fKsVgOpXJ` (bez kodu):** ruch liczony od POCZĄTKU przyklejenia. Rząd `yx2oP40vJ` wyrównany do lewej (Distribute Start), x 0 → −4500 na triggerze `bS76MTkLI` (3600 px, zaczyna się po jednym ekranie sekcji; tempo 1,25 bez zmian). Nowa warstwa `S8I24vOnz` „zatrzymanie na końcu” wokół rzędu: x 0 → 3000 na `kGPzSZPU7` (2400 px pod końcem sekcji), znosi ruch po odklejeniu.
+- Ruch zdjęć w ramkach (±34 / ±21 px) ma teraz trigger `KvSSCYqji`, jak pasek: trwa dokładnie tyle, co przyklejenie. Miara na komputerze: zdjęcia 112,6 px, okno 254 px (dokładnie przy szerokości 1350).
+- **Ograniczenie:** początek jest równy z lewym marginesem zawsze, a na końcu ostatnie zdjęcie może minąć prawy margines o ok. 10-45 px (Framer nie przyjmuje vw na ramkach). Przy szerokościach ponad 1512 różnica rośnie, niesprawdzone.
+- **Zapas:** poprzednia wersja `u95fXe12X` „ZAPAS slider, dziwny początek (ukryty)”, ukryta na wszystkich breakpointach.
+- Preview: 1200 px Solar Creature, Small-Scale, Little Flames, Animal, New Species; 1440 px Singers i Trace (Trace na 1440 tylko koniec); 850 i 390 px Solar Creature i Trace (najszerszy i jeden z najwęższych rzędów). Telefon bez zmian (zdjęcia jedno pod drugim).
+
 ## 2026-12-30 - Hero na Home: ta sama ikona Facebooka co w stopce - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 - W `socials` `BPIYdvKE_` ikona z zestawu (`B3rx02Stn`, samo „f” bez ramki) zastąpiona ramką `oqScNSEwq` z maską jak w stopce (`content/ikony/facebook-stopka.svg`). Rozmiar 22 × 22 px, kolor (biel 50%), odstęp i animacja wejścia bez zmian. Kolor zmienia się w polu Fill.
 - Stara warstwa usunięta z Home; jej kopia została na stronie „Buttony” (`gvbXfMmiP`).
