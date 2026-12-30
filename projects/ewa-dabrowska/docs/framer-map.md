@@ -1069,7 +1069,6 @@ Zasada nazw: `zasady-klika-struktura.md`. Scroll Section triggera = nazwa warstw
 | Home | trigger main-text drift `AEFttPwao` | `intro-drift-range` |
 | Home | trigger main-text drift start (phone) `EPV5gjzSB` (w Scroll runway, nie w sticky scenie) | `intro-drift-start-phone` |
 | Home | trigger subtext start `dVDQYPoId` / switch `Ll1pKa3l5` / slide `fCvZbz_QZ` | `outro-text-start` / `subtext-switch-2` / `outro-text-range` |
-| Home | trigger bar hide `ZUgX9K6iw` | `work-bar-hide` |
 | Home | trigger photos entry `pjIeaPDbK` / pinned `Gzw5d78js` / exit `v2ApLIm7d` | `depth-entry-range` / `depth-pin-range` / `depth-exit-range` |
 | Work | trigger group switch-line `OiIJwYL_Y` → show `y8qrb77MH` (0-30 px) / hide `hZT1YmLMo` (30 px - koniec) | `switch-line-show` / `switch-line-hide` |
 | About | trigger group lead words `hqKBeMT4B` (od góry zdjęcia do: dół zdjęcia minus wysokość tekstu) → trigger lead word 1…19; trigger lead end `hE8iPE1wl` (wszystkie słowa czarne) | `lead-word-1…19`, `lead-word-end` |

@@ -31,7 +31,7 @@ Pełny audyt: https://claude.ai/artifact/LypuoKT2N7Ri6Ru8bjeRuX. Obrazek rzeczy 
 - [x] obok strony: `ncAV3y8gs` (z `dLud0gun1`), `Vtct7aCcQ`, `Y5qcuTtCO` „fcsef”; nad stroną: `G_rqs_NjS` „nav-bar-scroll” z gradientem `w0JTswmlR` (top -729, tag header)
 - [x] ukryte na 3 breakpointach, zastąpione linkiem ze strzałką `wci2F3QUS`: `eBvZBRowr`, `FkWyMEgp5`, `W74JUWfVp`; `dFlKp6nsT`, `uQzebqCsa`, `zVbjLx00C`
 
-**B. Do decyzji Piotra:** ukryte paski `ZdUJ_Njfj` Explore bar i `ajV8mxNu0` About bar (oznaczenia sekcji). `ZUgX9K6iw` „trigger bar hide” służy tylko Explore bar; `dVDQYPoId` steruje też napisem, więc zostaje.
+**B. Usunięte za zgodą Piotra (30.12):** ukryte paski `ZdUJ_Njfj` Explore bar i `ajV8mxNu0` About bar oraz `ZUgX9K6iw` „trigger bar hide”.
 
 **C. Potrzebne, nie usuwać:** `yyaPbmokz` Back 1 (tylko telefon); `VUAx8N174`, `r0up37TxB`, `v6ihzv4kH`, numery 01-04 (ukryte tylko na telefonie); wszystkie pozostałe triggery, anchory i spacery.
 
@@ -156,7 +156,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - Przejrzeć całą stronę pod kątem poprawności wykonania.
 - Przejrzeć strukturę „latających kafelków” w drugiej sekcji (Projects, rozsypane zdjęcia ze scrollem). Pamiętać: Home minimum zmian w warstwach.
 - Przejrzeć korektę strony z kursu. Założenie: chodzi o korektę mentorki, spisaną niżej („Korekta mentorki KLIKA - Misja 8”); nieodhaczone są tam nawigacja widoczna przez cały scroll i pasek „Explore projects” (dziś ukryty) - sprawdzić, czy to już nieaktualne.
-- **Oznaczenia sekcji na Home - ważne, nie na teraz** (Piotr, 2026-12-22): czy użytkownik widzi, na jaką sekcję wjeżdża. Stan (sprawdzony tylko do odczytu 22.12): „Explore bar” i „About bar” („My Journey”) ukryte na wszystkich breakpointach, sekcja About bez widocznej etykiety (tylko małe „Practice” nad listą). Do decyzji: przywrócić oznaczenia (u góry albo z boku) czy usunąć ukryte paski. Do tej decyzji pasków nie usuwać.
+- **Oznaczenia sekcji na Home - zamknięte 30.12: Piotr zgodził się usunąć ukryte paski z Home.** Historia: (Piotr, 2026-12-22): czy użytkownik widzi, na jaką sekcję wjeżdża. Stan (sprawdzony tylko do odczytu 22.12): „Explore bar” i „About bar” („My Journey”) ukryte na wszystkich breakpointach, sekcja About bez widocznej etykiety (tylko małe „Practice” nad listą). Do decyzji: przywrócić oznaczenia (u góry albo z boku) czy usunąć ukryte paski. Do tej decyzji pasków nie usuwać.
 
 **3aab. Strona pojedynczej pracy `/work/:slug` - do dopracowania (Piotr, 2026-12-22, rozmowa głosowa)**
 - [x] ✅ 28.12: wszystkie cztery zakładki w układach wybranych przez Piotra (decisions.md). **Dopracować listę podpunktów na robocza 4** (Piotr, 2026-12-27, rozmowa głosowa). Przyjęte: chodzi o rozwijane Client / Specifications / Press / Location. Pracuje nad tym Piotr. **Stan 2026-12-28:** Location z mapą zrobione we Framerze (decisions.md), nieopublikowane.

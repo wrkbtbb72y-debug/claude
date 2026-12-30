@@ -28,7 +28,7 @@ Practice (rysunek do Land Art, śpiewaczki; ✅ 30.12 Piotr: „Zostają, jest o
 | ✅ Grafiki liniowe na Home i wiersze Practice: wybrany wariant A, opublikowane 27.12 | 31.12 |
 | Przegląd całej strony i „latających kafelków”, korekta mentorki | 31.12 |
 | ✅ „Read more” → `/about` | 31.12 |
-| Oznaczenia sekcji: przywrócić czy usunąć ukryte paski | decyzja, nie na teraz |
+| Oznaczenia sekcji: ukryte paski | usunięte 30.12 (zgoda Piotra) |
 | ✅ Tablet: „Explore Works” wyrównane 28.12; zdjęcie zasłania „&” i tak zostaje (Piotr 30.12) | 31.12 |
 | (st.) Sekcja z logotypami instytucji (wybór logotypów od Ewy) | później |
 | ✅ Telefon: ucięta litera w „Drawing & Stop-Motion” poprawiona i opublikowana 29.12 | 31.12 |
