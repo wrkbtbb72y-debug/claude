@@ -101,7 +101,7 @@ Liczba = różne ujęcia w CMS (kadry tego samego zdjęcia liczone raz). Prace w
 - **Crawlers (Pełzacze):** podmienić pionowe 767 × 1080 i poziome 1471 × 1080. Galeria na stronie pracy pusta.
 - **The All-Nourisher (Wszechkarmicielka):** podmienić na większe: oba szerokie 1471 × 1080 i 1617 × 1080 (od 30.12 także w slajderze), prosięta przy maciorze 1617 × 1080 oraz dwa zdjęcia od Piotra z 30.12: siedząca postać z prosiakiem 853 × 1280 (Details section i slajder) i cała leżąca maciora 1280 × 853 (slajder). Poprzednie pionowe z Details (głowa maciory, 740 × 1080) oraz pionowe z całą maciorą (1080 × 1440) są w polu Gallery, niewidoczne na stronie. Podpis: Kaja Tarłowska (2 zdjęcia).
 - **Herd:** poziome 1440 × 1080 podmienić na większe. Podpis zdjęcia 1481 × 1080: A. Aubry.
-- **Small-Scale Sculptures (Rzeźby kameralne):** dużo małych: 533 × 800, 598 × 413, 425 × 638, 558 × 800, 3 × 425 × 637, 558 × 801, 432 × 647. Dla 598 × 413 (bogini od tyłu) mamy 2400 × 1600 w folderze Piotra. Bogini od strony głowy jest w galerii dwa razy.
+- **Small-Scale Sculptures (Rzeźby kameralne):** potrzebne większe pliki trzech głów: jesionowa z przodu (558 × 801), jej profil ze słojami (425 × 637), sosnowa z sękami (533 × 800). Sześć innych małych podmienione 30.12 na duże. Bogini od strony głowy jest w galerii dwa razy (mała 425 × 638 i duża).
 
 ## Przycięte i całe wersje (stan po 29.12)
 - W slajderze są całe zdjęcia: Trace (ścieżka popiołu, widok pod słońce), Singers from Cered (trzy), New Species (cztery pierwsze). Przycięte wersje 3:2 leżą w plikach projektu: `ewa-dabrowska/slajder-2026-12-29/przyciete-3x2/`.
