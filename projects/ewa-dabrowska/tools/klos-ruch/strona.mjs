@@ -20,7 +20,7 @@ const birch=[
  g(R-17-42,C-312,trunk(cut.k4)+tree(T.brzoza3,30)+tw(['M 26.69 75.75 C 27.71 74.82 30.94 71.5 32.98 70.14 C 35.11 68.7 38.08 67.76 39.1 67.34'])),
  g(R-283-23,C-177,trunk(cut.k2)+tree(T.brzoza2,55)+tw(['M 8.7 56 C 8.12 55.47 6.3 53.6 5.15 52.83 C 3.95 52.02 2.27 51.49 1.69 51.25','M 8.65 68 C 8.22 67.66 6.34 66.42 5.86 66.13'])),
  g(R-99-23,C-177,T.brzoza2.p.slice(0,2).map(st).join('')+tree(T.brzoza2)+tw(['M 8.45 48 C 8.02 47.66 6.14 46.42 5.66 46.13']))].join('');
-const s=376/105, klos=k=>`<g class="klos" data-k="${k}" transform="translate(882.72 ${C+19-376}) scale(${s}) translate(-33 2)">${V[k]()}</g>`;
+const s=376/105, klos=k=>`<g class="klos" data-k="${k}" transform="translate(882.72 ${C+19-376}) scale(${s}) translate(-33 2)">${V[k](1.5)}</g>`;
 const ground=`<path stroke-width="1" d="M 3 11.3 C 30.7 11.48 118.4 12.2 169.2 12.13 C 220 12.09 269.9 10.67 307.7 10.58 C 345.6 10.54 364 11.84 396.4 11.84 C 428.7 11.75 466.5 10.44 501.6 10.47 C 536.7 10.51 571.8 12.16 606.9 12.13 C 642 12.09 684.5 10.67 712.2 10.67 C 739.9 10.67 752 11.75 783 11.84 C 806 11.93 833 10.67 861.8 10.58 C 895 10.58 934.7 12.13 972.6 12.13 C 1010.4 12.16 1069.5 11.03 1088.9 10.85 L 1120 11.3" transform="translate(40 ${C-15.3})"/>`;
 // Ewa: kreski głowy zmienione we Framerze po 19.12
 const old=['M 68.8 27.5','M 69.4 21.4','M 96.8 21.9','M 67.7 30.8','M 66.4 50.2','M 74.4 26.6','M 86 26.6'];
@@ -34,7 +34,7 @@ const ewa=`<g transform="translate(77 ${C-3-365.5})">`+
  `<ellipse class="p" cx="76.9" cy="27.2" rx="1" ry="1" fill="#1B1B1B" stroke="none"/><ellipse class="p" cx="88.5" cy="27.2" rx="1" ry="1" fill="#1B1B1B" stroke="none"/><path class="lid" data-x="74.4" data-c="76.9" stroke-width="1.41"/><path class="lid" data-x="86" data-c="88.5" stroke-width="1.41"/></g></g>`;
 const A='fill="none" stroke="#1B1B1B" stroke-linecap="round" stroke-linejoin="round"';
 const L=[
- ['razem','Wdech z wiatrem','Kłos pochyla się i bierze wdech, prostuje się i robi wydech. Wychyla się trochę mocniej niż wcześniej.','Nowe. Jeden oddech: 6,4 s'],
+ ['razem','Wdech z wiatrem','Kłos pochyla się i bierze wdech, prostuje się i robi wydech. Oddech jest delikatniejszy niż w pozostałych wariantach.','Na stronie About. Start po 1,5 s, jeden oddech: 6,4 s'],
  ['lekki','Lżejsze oddychanie','Jak oddychanie, ale Kłos rozszerza się o około jedną trzecią mniej.','Jeden oddech: 5,6 s'],
  ['lekkiwiatr','Lżejsze oddychanie i wiatr','Kłos oddycha i lekko się wychyla, każde we własnym rytmie. Podstawa stoi.','Dwa oddechy na jeden ruch wiatru: 11,2 s'],
  ['oddech','Oddychanie, pierwsza wersja','Kłos powoli rozszerza się w najszerszym miejscu i zwęża, jakby coś w nim oddychało. Czubek, podstawa i oś stoją.','Jeden oddech: 5,6 s'],
@@ -68,7 +68,7 @@ svg{display:block;width:100%;height:auto}
 <div class="stage"><div class="bar" role="group" aria-label="Wariant w całym intro">${L.map(([k,t],i)=>`<button id="b-${k}" data-k="${k}" aria-pressed="${!i}">${t}</button>`).join('')}<button id="b-stoi" data-k="stoi" aria-pressed="false">Bez ruchu</button></div>
 <svg viewBox="0 250 1200 480" ${A} role="img" aria-label="Intro strony About z Ewą po lewej i Kłosem po prawej"><text x="600" y="294" font-size="14" font-family="Instrument Sans,sans-serif">About</text><g font-family="Instrument Serif,serif" font-size="52"><text x="600" y="357">A Sculptor Working</text><text x="600" y="414">with the Forest Floor</text></g>${ewa}${birch}${ground}<g id="slot">${klos('razem')}</g></svg></div>
 <div class="grid">${L.map(([k,t,d,c],i)=>`<section class="card"><svg viewBox="780 350 380 372" ${A} role="img" aria-label="${t}">${birch}${ground}${klos(k)}</svg><h2>${t}</h2><p>${d}</p><p class="t">${c}</p></section>`).join('')}
-<section class="card"><svg viewBox="780 350 380 372" ${A} role="img" aria-label="Bez ruchu">${birch}${ground}${klos('stoi')}</svg><h2>Bez ruchu</h2><p>Tak jest teraz na stronie, do porównania.</p></section></div>
+<section class="card"><svg viewBox="780 350 380 372" ${A} role="img" aria-label="Bez ruchu">${birch}${ground}${klos('stoi')}</svg><h2>Bez ruchu</h2><p>Nieruchomy rysunek, do porównania.</p></section></div>
 <div class="how"><h2>We Framerze</h2><p style="margin-top:8px">Wszystkie osiem da się zrobić bez komponentu kodowego: ruch jest zapisany w samym rysunku SVG, tak jak w Tańcu deszczu na About. Grubość linii się nie zmienia. Na telefonie Kłos jest w intro ukryty, więc ruch będzie tylko na komputerze i tablecie.</p></div>
 </main><script>{
 const all=[...document.querySelectorAll('svg')],still=matchMedia('(prefers-reduced-motion: reduce)').matches;
