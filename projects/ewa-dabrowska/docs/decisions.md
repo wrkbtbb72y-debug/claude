@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Rzeźby kameralne: warianty slajdera z pionowymi zdjęciami - 🟡 czeka na wybór Piotra
+
+Piotr (14:49): prawie wszystkie zdjęcia tej pracy są pionowe, a slajder pokazuje poziome wycinki; prosi o warianty. Strona bez zmian, obrazki: `/mnt/project-files/ewa-dabrowska/slajder-pionowe-warianty/`.
+
+- **A (rekomendacja):** całe pionowe oryginały 2:3. Bez zmiany szablonu (pionowe są już w slajderach All-Nourisher i Kłos). Potrzeba 5 zdjęć: przy 1440 rząd przesuwa się wtedy o ok. 670 px, przy 4 tylko o ok. 260 px. Na telefonie kolumna ma ok. 2750 px zamiast ok. 1000.
+- **B:** pionowe na ciemnym tle w pliku 3:2. Bez zmiany szablonu, przeróbka każdego pliku. Nie pasuje do zbliżenia płaskorzeźby (KPO_3), które wychodzi poza kadr.
+- **C:** dwa pionowe sklejone w jeden plik. Bez zmiany szablonu, ale slajder działa od 4 plików, więc potrzeba wszystkich 8 pionowych zdjęć (także głowy z kokiem, która jest już w Details).
+- Liczby dla A-C policzone z ustawień szablonu, nie sprawdzone w Preview.
+
+---
+
 ## 2026-12-30 - Rzeźby kameralne: nowe zdjęcie w Details i pełna szerokość pierwszego zdjęcia
 
 Prośby Piotra (14:34 i 14:35). CMS ED Official, praca `SMqnlHaFC`, nieopublikowane.
