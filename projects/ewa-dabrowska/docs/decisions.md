@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Hero na Home: ta sama ikona Facebooka co w stopce - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- W `socials` `BPIYdvKE_` ikona z zestawu (`B3rx02Stn`, samo „f” bez ramki) zastąpiona ramką `oqScNSEwq` z maską jak w stopce (`content/ikony/facebook-stopka.svg`). Rozmiar 22 × 22 px, kolor (biel 50%), odstęp i animacja wejścia bez zmian. Kolor zmienia się w polu Fill.
+- Stara warstwa usunięta z Home; jej kopia została na stronie „Buttony” (`gvbXfMmiP`).
+- Sprawdzone w Preview na 974 i 390 px oraz na zrzutach 1200 / 810 / 390. Bez linku, jak dotąd.
+
 ## 2026-12-30 - Home, Practice: rysunki dokładnie na środku między kreskami (Piotr)
 
 - „Te grafiki na wszystkich breakpointach ustaw tak, żeby były umieszczone na środku pomiędzy kreską na ich górze i na ich dole.” Zastępuje cofnięte wyśrodkowanie z 28.12.
@@ -15,7 +20,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ## 2026-12-30 - Ikona Facebooka w stopce: „f” dalej od prawej krawędzi ramki - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 - Litera „f” przesunięta w lewo o 1 px przy 20 px (1,2 w siatce 24). Kształt i wielkość litery, ramka i kolor bez zmian. Plik: `content/ikony/facebook-stopka.svg`.
-- Podmieniona maska w `vLnP2vZwM` (szablon Navi-Footer, repliki dziedziczą). Ta ikona jest tylko w stopce na telefonie; w hero na Home jest inna (samo „f” bez ramki), bez zmian.
+- Podmieniona maska w `vLnP2vZwM` (szablon Navi-Footer, repliki dziedziczą). Ikona jest w stopce na telefonie, a od tego samego dnia też w hero na Home (wpis wyżej).
 - Sprawdzone w Preview na 390 px. Powrót: maska `TxrxzflbGLrBFQqmOQ5CV1t0k.svg`.
 
 ## 2026-12-30 - Pasek nawigacji: Work, About i logo otwierają stronę od razu od góry, bez przewijania - ✅ (prośba Piotra), NIEOPUBLIKOWANE
@@ -48,13 +53,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Sprawdzone w Preview:** Work, List, 1200 px. Przy tej szerokości prawy brzeg rysunku zachodzi na kolumnę z miejscami; szerokość jest taka jak poprzednio, więc to nie skutek zmiany. Tablet nieoglądany.
 - **Pliki:** `content/grafiki/hover-lista/pelzacze.svg` (stary: `pelzacze-stary-2026-12-22.svg`), generator `tools/pelzacze-hover.py`.
 
-## 2026-12-30 - Intro About: pięć szkiców ruchu Kłosa - 🟡 czeka na wybór Piotra, we Framerze nic nie zmienione
+## 2026-12-30 - Intro About: Kłos bierze wdech, gdy się pochyla na wietrze - ✅ we Framerze, NIEOPUBLIKOWANE
 - **Piotr:** kilka rodzajów animacji Kłosa do pokazania; jedna obowiązkowa: Kłos w najszerszym miejscu cyklicznie rozszerza się i zwęża, jakby coś w środku oddychało. Mruganie Ewy wdraża osobny wątek.
 - **Podgląd:** https://claude.ai/artifact/CZyqRj13abGGZjme5cEqMi (kopia: project-files `ewa-dabrowska/klos-ruch/index.html`). Aktualny rysunek `klos-about-na-kresce-v2.svg`, skala 1:1, z drzewami i kreską; u góry całe intro z mrugającą Ewą.
 - **Warianty:** Oddychanie (5,6 s, polecane przez Claude), Fala oddechu (6 s), Wiatr (10 s), Światło (5,6 s), Obrót (16 s). Grubość linii stała, podstawa stoi.
 - **Druga runda (Piotr, 30.12, 02:14):** oddychanie z trochę mniejszym rozszerzeniem (`lekki`, 27 % zamiast 42 %, 5,6 s) i osobno to samo połączone z wiatrem (`lekkiwiatr`, wspólna pętla 11,2 s). Dodane na początku tej samej strony podglądu, czekają na wybór.
 - **Trzecia runda (Piotr, 30.12, 02:27):** wdech, gdy Kłos się pochyla, wydech, gdy się prostuje (`razem`). Rozszerzenie dalej 27 %, wychylenie trochę większe (czubek 2,9 zamiast 2,1 jednostki rysunku, co drugie 2,4). Jeden oddech 6,4 s, pętla 12,8 s. Pierwszy na stronie podglądu, czeka na akceptację przed wstawieniem do Framera.
-- **Wykonanie po wyborze:** bez komponentu kodowego, SVG z animacją w środku (SMIL) jako SVGNode w miejsce maski `sOzy0dxTQ`, tak jak Taniec deszczu. Plik: `node tools/klos-ruch/klos.mjs oddech` (też: fala, wiatr, swiatlo, obrot). Zmienić także kopię na „grafiki” (`leVfRECqZ`). Na telefonie Kłos jest w intro ukryty.
+- **Wybór Piotra (30.12, 02:30):** „Wdech z wiatrem” (`razem`). Pozostałe warianty zostają tylko na stronie podglądu.
+- **Gdzie:** About `rqPBdP7BU` (SVGNode z ruchem w środku, bez komponentu kodowego) w `qN7UJLmn6`, 158 × 376, right 119,5, bottom -19, pod brzozami jak wcześniej. „grafiki”: `vGuAmL1gz` w `leVfRECqZ`. Plik: `node tools/klos-ruch/klos.mjs razem`.
+- **Powrót:** ukryć nowe, pokazać nieruchome maski `sOzy0dxTQ` (About) i `gnQDWFOka` (grafiki); są ukryte jako zapas.
+- **Kolor** wpisany w SVG (`#1B1B1B`), nie idzie za tokenem „Grafiki liniowe”.
+- **Sprawdzone w Preview (Chrome):** 1200, 900 i 390 (na telefonie Kłosa nie ma, jak dotąd). Niesprawdzone: Safari.
 - **Sprawdzone:** klatki ruchu w Chromium. **Niesprawdzone:** Safari i Preview Framera.
 
 ## 2026-12-30 - Wirowanie (Whirling): film na stronie pracy i na kafelku Work (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
