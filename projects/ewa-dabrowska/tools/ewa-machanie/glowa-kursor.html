@@ -78,6 +78,7 @@ const ew=el('g',{transform:`translate(${EWA_POS.x} ${EWA_POS.y})`},gE);
 el('path',{d:F.body,fill:'#fff'},ew);
 const fill2=el('path',{d:FILL2,fill:'#fff'},ew);
 const chinEl=el('path',stroke('',1.41),ew);
+const noseArm=el('path',stroke('',1.41),ew);
 const HEADI=Object.keys(EWA_RIG.kinds).map(Number);
 const headEls=[];
 BODY.forEach(([d,w],i)=>{if(i===17||i===18)return;const e=el('path',stroke(d,w),ew);if(HEADI.includes(i))headEls.push({e,d,kind:EWA_RIG.kinds[i]});});
@@ -97,7 +98,7 @@ let eMode='head';
 const E={head:{y:gkSpring(GK.W_HEAD),p:gkSpring(GK.W_HEAD)},lag:{y:gkSpring(GK.W_LAG),p:gkSpring(GK.W_LAG)},eyes:{y:gkSpring(GK.W_EYES),p:gkSpring(GK.W_EYES)}};
 function drawEwa(time){
   const st={yaw:E.head.y.x,pitch:E.head.p.x},lg={yaw:E.lag.y.x,pitch:E.lag.p.x};
-  for(const h of headEls){let d;if(h.kind==='brow')d=mapPath(h.d,ewaFeat(st,1));else if(h.kind==='nose')d=ewaNoseP(h.d,st);else if(h.kind==='surf')d=mapPath(h.d,ewaFeat(st,EWA_POSE.mouthT));else d=mapPath(h.d,(x,y)=>ewaPoint(x,y,h.kind,st,lg));h.e.setAttribute('d',d);}
+  for(const h of headEls){let d;if(h.kind==='brow')d=mapPath(h.d,ewaFeat(st,1));else if(h.kind==='nose'){const nk=ewaNoseK(st);d=nk[0];noseArm.setAttribute('d',nk[1]);}else if(h.kind==='surf')d=mapPath(h.d,ewaFeat(st,EWA_POSE.mouthT));else d=mapPath(h.d,(x,y)=>ewaPoint(x,y,h.kind,st,lg));h.e.setAttribute('d',d);}
   fill2.setAttribute('d',mapPath(FILL2,(x,y)=>ewaPoint(x,y,'bun',st,lg)));
   const c=Math.max(closed(REDUCE?-1:time),EWA_POSE.downLids*gkSmooth(st.pitch)*(1-gkSmooth(Math.abs(st.yaw)*1.2)));const FE=ewaFeat(st,1);
   chinEl.setAttribute('d',mapPath(EWA_POSE.chin,ewaFeat(st,0.55)));chinEl.setAttribute('opacity',(gkSmooth((-st.pitch-0.3)/0.6)*(1-gkSmooth(Math.abs(st.yaw)*1.6))).toFixed(3));

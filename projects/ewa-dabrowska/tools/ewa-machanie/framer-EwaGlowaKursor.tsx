@@ -5,7 +5,7 @@ import { addPropertyControls, ControlType, RenderTarget } from "framer"
 // Rysuje tylko ruchome części głowy; reszta postaci i drzewa zostają zwykłymi wektorami w komponencie
 // „About - grafika (Ewa i drzewa)”. Układ współrzędnych = warstwa „Ewa” (156,5 x 316), ścieżki skopiowane 30.12.2026.
 // Ruch wg 9 rysunków Piotra (30.12): rysy mocno przesuwają się w stronę obrotu, owal twarzy mniej, włosy najmniej;
-// nos w prawo „>”, w lewo skośny, w górę krótki łuk + linia pod brodą, w dół dłuższy i opadające powieki.
+// nos: kształty zmierzone z jego rysunków, płynnie przechodzą jeden w drugi; w górę linia pod brodą, w dół opadające powieki.
 // Bez myszy (telefon, tablet): tylko mruganie. „Ogranicz ruch” i canvas: nieruchomo, oczy otwarte.
 // Szkic: repo projects/ewa-dabrowska/tools/ewa-machanie/glowa-kursor.html (+ glowa.js).
 
@@ -14,7 +14,7 @@ const VW = 156.5, VH = 316
 const W_HEAD = 7, W_LAG = 4.5, W_EYES = 16, REACH_X = 260, REACH_Y = 300
 const C = [82.7, 28], RR = [16, 19], PIVOT = [82.7, 46]
 const YAW_PX = 2.4, PITCH_PX = 1.3, SHIFT = [0.5, 0.35], ROLL = 2.5
-const F = [5.2, 3.4], OVAL = [1.8, 1.2], NOSE_SLANT = [2.6, 4.0], NOSE_T = 1.1, MOUTH_T = 0.95, GAZE = [0.9, 0.7], DOWN_LIDS = 0.8
+const F = [5.2, 3.4], OVAL = [1.8, 1.2], MOUTH_T = 0.95, GAZE = [0.9, 0.7], DOWN_LIDS = 0.8
 const CHIN = "M 80.2 43.2 C 81 42.4 84.4 42.4 85.2 43.2"
 
 type S = { yaw: number; pitch: number }
@@ -59,27 +59,30 @@ function point(x: number, y: number, kind: string, st: S, lag: S): Pt {
     }
     return [x, y]
 }
-const NOSE_UP: Pt[] = (() => {
-    const K: Pt[] = [[80.9, 34.5], [81.5, 33.3], [82.7, 32.8], [83.9, 33.3], [84.5, 34.5]]; const pts: Pt[] = [K[0]]
-    for (let i = 0; i < 4; i++) {
-        const p0 = K[Math.max(0, i - 1)], p1 = K[i], p2 = K[i + 1], p3 = K[Math.min(4, i + 2)]
-        pts.push([p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6], [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6], p2)
-    }
-    return pts
-})()
-function nose(d: string, st: S) {
-    const t = T(st), top = [82.7, 27.5], bot = [81, 34.1], yw = st.yaw
-    const side = smooth(Math.abs(yw) * 1.2), up = smooth(-st.pitch * 1.15) * (1 - side), dn = Math.max(0, st.pitch) * (1 - 0.6 * side)
-    const sl = yw * (yw > 0 ? NOSE_SLANT[1] : NOSE_SLANT[0]), hook = yw > 0 ? 1 - 2 * smooth(yw) : 1 + 0.4 * -yw, bx = bot[0] + sl
-    let i = 0
-    return mapPath(d, (x, y) => {
-        let X: number, Y: number; const idx = i++
-        if (idx <= 6) { const k = clamp((y - top[1]) / (bot[1] - top[1]), 0, 1); X = x + sl * k; Y = y } else { X = bx + (x - bot[0]) * hook; Y = y }
-        Y = top[1] + (Y - top[1]) * (1 + 0.25 * dn)
-        const u = NOSE_UP[idx] || [x, y]; X += (u[0] + sl * 0.5 - X) * up; Y += (u[1] - Y) * up
-        return rot(X + t[0] * NOSE_T, Y + t[1] * NOSE_T, rollA(st))
+// Nos: 9 kształtów zmierzonych z rysunków Piotra (30.12), kolejność: góra-lewo, góra, góra-prawo, lewo, środek,
+// prawo, dół-lewo, dół, dół-prawo. Każdy: [kreska nosa (9 pkt grzbietu + 5 stopki), ramię „^” (tylko w górę)].
+// Między nimi punkty mieszają się liniowo, więc nos zmienia kształt bez obracania się.
+const NOSE_KEYS: [number, number][][][] = [[[[81.58,26.46],[81.04,27.05],[80.59,27.72],[80.09,28.35],[79.57,28.98],[79.03,29.58],[78.45,30.13],[77.84,30.67],[77.43,31.35],[77.68,32.02],[78.31,32.39],[79.02,32.55],[79.74,32.46],[80.47,32.47]],[[77.43,31.35],[77.43,31.35],[77.43,31.35],[77.43,31.35],[77.43,31.35],[77.43,31.35]]],[[[82.7,25.41],[82.68,26.02],[82.66,26.64],[82.65,27.25],[82.63,27.86],[82.61,28.47],[82.6,29.08],[82.58,29.7],[82.56,30.31],[83.02,30.41],[83.44,30.65],[83.78,30.97],[84.12,31.31],[84.38,31.7]],[[82.56,30.31],[82.2,30.53],[81.85,30.76],[81.54,31.05],[81.25,31.35],[81.02,31.7]]],[[[83.72,26.39],[84.17,27.07],[84.62,27.75],[85.11,28.4],[85.64,29.02],[86.22,29.6],[86.79,30.17],[87.37,30.75],[87.81,31.42],[87.62,32.07],[87.04,32.45],[86.35,32.6],[85.66,32.54],[84.97,32.4]],[[87.81,31.42],[87.81,31.42],[87.81,31.42],[87.81,31.42],[87.81,31.42],[87.81,31.42]]],[[[81.58,27.37],[81.27,28.19],[80.97,29.02],[80.63,29.83],[80.28,30.64],[79.9,31.43],[79.4,32.16],[78.88,32.86],[78.53,33.66],[78.8,34.31],[79.45,34.63],[80.17,34.68],[80.88,34.56],[81.58,34.36]],[[78.53,33.66],[78.53,33.66],[78.53,33.66],[78.53,33.66],[78.53,33.66],[78.53,33.66]]],[[[82.7,27.5],[82.6,28.36],[82.51,29.23],[82.41,30.09],[82.29,30.95],[82.12,31.81],[81.85,32.63],[81.38,33.36],[81.01,34.13],[81.53,34.63],[82.25,34.86],[82.99,34.91],[83.71,34.7],[84.4,34.4]],[[81.01,34.13],[81.01,34.13],[81.01,34.13],[81.01,34.13],[81.01,34.13],[81.01,34.13]]],[[[83.68,27.37],[83.92,28.21],[84.23,29.03],[84.56,29.84],[84.93,30.64],[85.33,31.42],[85.78,32.17],[86.31,32.87],[86.67,33.66],[86.43,34.3],[85.78,34.58],[85.07,34.64],[84.37,34.54],[83.68,34.36]],[[86.67,33.66],[86.67,33.66],[86.67,33.66],[86.67,33.66],[86.67,33.66],[86.67,33.66]]],[[[81.86,27.44],[81.52,28.28],[81.31,29.16],[81.08,30.04],[80.81,30.91],[80.55,31.78],[80.21,32.63],[79.77,33.43],[79.53,34.29],[79.94,34.87],[80.65,35.1],[81.38,35.06],[82.1,34.87],[82.7,34.43]],[[79.53,34.29],[79.53,34.29],[79.53,34.29],[79.53,34.29],[79.53,34.29],[79.53,34.29]]],[[[82.77,27.09],[82.63,27.94],[82.51,28.8],[82.42,29.66],[82.3,30.52],[82.13,31.37],[81.88,32.2],[81.48,32.97],[81.25,33.8],[81.66,34.4],[82.36,34.64],[83.1,34.65],[83.82,34.47],[84.45,34.08]],[[81.25,33.8],[81.25,33.8],[81.25,33.8],[81.25,33.8],[81.25,33.8],[81.25,33.8]]],[[[83.54,27.44],[83.77,28.31],[84.0,29.19],[84.21,30.07],[84.44,30.95],[84.77,31.79],[85.13,32.63],[85.55,33.43],[85.81,34.29],[85.49,34.86],[84.85,35.08],[84.16,35.08],[83.49,34.94],[82.84,34.71]],[[85.81,34.29],[85.81,34.29],[85.81,34.29],[85.81,34.29],[85.81,34.29],[85.81,34.29]]]]
+function noseShape(st: S): [Pt[], Pt[]] {
+    const u = clamp(st.yaw / 0.9, -1, 1), v = clamp(st.pitch / 0.9, -1, 1)
+    const wx = [Math.max(0, -u), 1 - Math.abs(u), Math.max(0, u)], wy = [Math.max(0, -v), 1 - Math.abs(v), Math.max(0, v)]
+    const blend = (j: number): Pt[] => NOSE_KEYS[4][j].map((_, i) => {
+        let x = 0, y = 0
+        for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) { const w = wy[r] * wx[c]; if (!w) continue; const q = NOSE_KEYS[r * 3 + c][j][i]; x += w * q[0]; y += w * q[1] }
+        return [x, y]
     })
+    return [blend(0), blend(1)]
 }
+function smoothPath(P: Pt[]) {
+    const f = (n: number) => n.toFixed(3)
+    let d = `M ${f(P[0][0])} ${f(P[0][1])}`
+    for (let i = 0; i < P.length - 1; i++) {
+        const p0 = P[Math.max(0, i - 1)], p1 = P[i], p2 = P[i + 1], p3 = P[Math.min(P.length - 1, i + 2)]
+        d += ` C ${f(p1[0] + (p2[0] - p0[0]) / 6)} ${f(p1[1] + (p2[1] - p0[1]) / 6)} ${f(p2[0] - (p3[0] - p1[0]) / 6)} ${f(p2[1] - (p3[1] - p1[1]) / 6)} ${f(p2[0])} ${f(p2[1])}`
+    }
+    return d
+}
+function nose(st: S): [string, string] { const [m, a] = noseShape(st), F = feat(st, 1); return [mapPath(smoothPath(m), F), mapPath(smoothPath(a), F)] }
 function lid(x0: number, cx: number, c: number) {
     const e = 26.6 + 0.3 * c, k = lerp(26.4, 27.2, c), m = lerp(25.2, 28, c)
     return `M ${x0} ${e} C ${x0 + 0.4} ${k} ${cx - 0.8} ${m} ${cx} ${m} C ${cx + 0.8} ${m} ${x0 + 4.6} ${k} ${x0 + 5} ${e}`
@@ -95,15 +98,16 @@ function closed(time: number) {
     }
     return c
 }
-type G = { paths: string[]; chin: string; chinO: number; lids: [string, string]; pupils: [number, number, number][]; }
+type G = { paths: string[]; noseArm: string; chin: string; chinO: number; lids: [string, string]; pupils: [number, number, number][]; }
 function draw(st: S, lag: S, eyes: S, blink: number): G {
-    const paths = PATHS.map(([kind, d]) => kind === "brow" ? mapPath(d, feat(st, 1)) : kind === "nose" ? nose(d, st) : kind === "mouth" ? mapPath(d, feat(st, MOUTH_T)) : mapPath(d, (x, y) => point(x, y, kind, st, lag)))
+    const nz = nose(st)
+    const paths = PATHS.map(([kind, d]) => kind === "brow" ? mapPath(d, feat(st, 1)) : kind === "nose" ? nz[0] : kind === "mouth" ? mapPath(d, feat(st, MOUTH_T)) : mapPath(d, (x, y) => point(x, y, kind, st, lag)))
     const side = smooth(Math.abs(st.yaw) * 1.2)
     const c = Math.max(blink, DOWN_LIDS * smooth(st.pitch) * (1 - side))
     const FE = feat(st, 1), ex = eyes.yaw * GAZE[0], ey = eyes.pitch * GAZE[1], ry = Math.max(0, 1 - c * 1.15)
     const pupils = [76.9, 88.5].map((cx) => { const q = FE(cx + ex * (1 - c), 27.2 + 0.5 * c + ey * (1 - c)); return [q[0], q[1], ry] as [number, number, number] })
     return {
-        paths, chin: mapPath(CHIN, feat(st, 0.55)), chinO: smooth((-st.pitch - 0.3) / 0.6) * (1 - smooth(Math.abs(st.yaw) * 1.6)),
+        paths, noseArm: nz[1], chin: mapPath(CHIN, feat(st, 0.55)), chinO: smooth((-st.pitch - 0.3) / 0.6) * (1 - smooth(Math.abs(st.yaw) * 1.6)),
         lids: [mapPath(lid(74.4, 76.9, c), FE), mapPath(lid(86, 88.5, c), FE)], pupils,
     }
 }
@@ -173,6 +177,7 @@ export default function EwaGlowaKursor(props: Props) {
                 : kind === "ring" ? <path key={i} d={g.paths[i]} {...line} fill={paper} strokeWidth={w} />
                 : <path key={i} d={g.paths[i]} {...line} strokeWidth={w} />
             )}
+            <path d={g.noseArm} {...line} strokeWidth={1.41} />
             <path d={g.chin} {...line} strokeWidth={1.41} opacity={g.chinO} />
             <path d={g.lids[0]} {...line} strokeWidth={1.41} />
             <path d={g.lids[1]} {...line} strokeWidth={1.41} />
