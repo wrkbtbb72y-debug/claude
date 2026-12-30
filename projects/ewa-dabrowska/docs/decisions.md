@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Usunięte strony: robocza 4 i `/work-archive` - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- **Piotr:** „stronę sun-creature-robocza-4 chyba już można usunąć”, „Tak samo. work-archive”. Usunięte z ED Official: `l1K1vu7_z` (`/sun-creature-robocza-4`) i `oVFwZQrX5` (`/work-archive/:slug`, stary szablon prac, razem z leżącą obok kopią strony pracy `cLRAZWo8c`).
+- **Sprawdzone przed usunięciem:** teksty, zdjęcia, rysunki, Partners, Specifications, Press i Location z roboczej 4 są we wpisie Słoneczny Stwór w CMS. Żadna z dwóch stron nie miała tekstu, zdjęcia ani komponentu, którego nie ma gdzie indziej. Nie linkowała do nich żadna widoczna strona. Przepadł tylko sam stary układ szablonu.
+- **CMS przed i po bez różnic:** 28 prac, 99 pól, 50 linków do `/work/:slug`. Jedyna strona pracy to teraz „Work detail” `U0KYpEZeK`.
+- Kopia strony pracy leżąca na płótnie obok About (`BBmnQHjWT`, „Phone”) zostaje; miała link do roboczej 4, teraz pusty. Nie jest częścią strony.
+- **Na żywo** `/sun-creature-robocza-4` zniknie dopiero po publikacji. **Powrót:** historia wersji Framera sprzed 30.12, 12:30.
+
 ## 2026-12-30 - Home, hero: strzałka w dół w kółku porusza się jak w ED robocze, ale o połowę niżej - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 - **Piotr:** animacja „tak, jak jest to zrobione” w ED robocze, „ale żeby ta strzałka nie schodziła aż tak nisko”.
 - Ikona `Z_u9WrR25` w kółku `n938il7Qq` (ED Official) ma Loop: y **3 px** (w robocze `fYi_YuEj7`: 6 px), reszta jak we wzorze: mirror, 0,4 s, ease [0.42,0,0.58,1], przerwa 0,6 s, pauza poza ekranem. Kółko stoi. Bez kodu, tablet i telefon dziedziczą z Desktop. ED robocze bez zmian.

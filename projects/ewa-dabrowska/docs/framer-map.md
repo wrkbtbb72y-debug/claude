@@ -89,6 +89,8 @@ Desktop `KIhFrM5WH`, Tablet `qcYuQF3lf`, Phone `DODnGYGhz`; main `TWN1HTWJ4`:
 
 ### ED Official: STARY szablon, od 28.12 archiwum `/work-archive` (draft) `/projects/:FFbJUpHDa` `oVFwZQrX5` (2026-12-19)
 
+**⚠ USUNIĘTA 2026-12-30 (decisions.md).** Opis zostaje jako historia; obowiązuje „Work detail” `U0KYpEZeK`.
+
 Szablon Navi-Footer (zmienne strony od 2026-12-20 jak na About: Navi variant `X9aezXAzQ` „Navi black” (jak About i Projects od 2026-12-20; wcześniej `WyPiokuKx` „logo odręczne”) - widoczny górny pasek, tło strony Paper; Back to top link jeszcze pusty); breakpointy Desktop `xlxcDBEOM`, Tablet `pMXHuYRoD`, Phone `R8PTYx1SJ`; Lenis `D7jieyo_r`. Struktura Klika: **main** `trElzeY57` (Paper, z 8, gap 0, bez paddingu) →
 - **Intro section** `U9LcI5qSU` (do 2026-12-20 „hero”; od 2026-12-20 `<section>`, wcześniej `<header>`; od 2026-12-20 ustawiony jak intro About: 88vh / Phone 85vh, padding 0/40/81/40, T 24, P 16, treść wyśrodkowana) → wrapper `fszUDL4p9` (max 1600, padding-top 40, Phone padding-bottom 140) →
   „Go Back” `S4FEtybGJ` w ramce `Q96Lx9fY4` (absolute, top 108 / Phone 92, link `/projects`, preset Caption big + link preset **Back Link** `d0WMtOXWj`) i title block `aD6GMs4vo` (gap 12 / P 8):
@@ -1103,6 +1105,8 @@ Efekty na Desktop: 14 × appearEffect, 14 × styleTransformEffect.
 - Publikacja: status „ready”, cel: production, brak URL produkcyjnego, staging wyłączony.
 
 ## ED Official: Solar Creature robocza 4 (`l1K1vu7_z`, 2026-12-24)
+
+**⚠ USUNIĘTA 2026-12-30 (decisions.md).** Opis zostaje jako historia; obowiązuje „Work detail” `U0KYpEZeK`.
 
 Adres `/sun-creature-robocza-4`, od 2026-12-28 wspólny szablon `eXZyJj6ik` „Navi-Footer” (wcześniej własny `gPOasLPSY`, teraz nieużywany).
 
