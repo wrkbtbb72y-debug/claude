@@ -37,7 +37,7 @@ function gkSphere(x,y,C,R,s,P,depth){
 const EWA_RIG={
   C:[82.7,28],R:[16,19],pivot:[82.7,46],
   yawPx:2.4,pitchPx:1.3,shift:[0.5,0.35],rollDeg:2.5,
-  kinds:{0:'shell',2:'shell',1:'hair',3:'hair',4:'hair',5:'hair',6:'hair',7:'hair',8:'hair',9:'bun',10:'bun',11:'ear',12:'ear',13:'ring',14:'ring',15:'brow',16:'brow',19:'nose',20:'surf',21:'neck',22:'neck'},
+  kinds:{0:'oval',2:'shell',1:'hair',3:'hair',4:'hair',5:'hair',6:'hair',7:'hair',8:'hair',9:'bun',10:'bun',11:'ear',12:'ear',13:'ring',14:'ring',15:'brow',16:'brow',19:'nose',20:'surf',21:'neck',22:'neck'},
   // perspektywa rysów: punkty leżą na kuli i obracają się o kąt (yaw w poziomie, pitch w pionie);
   // dzięki temu oko po dalszej stronie się zwęża, a nos i usta wyginają się. comp zmniejsza samo przesunięcie.
   sphere:{yawDeg:22,pitchDeg:14,comp:0.6,noseDepth:0.25},
@@ -59,6 +59,32 @@ const EWA_NOSE={top:[82.7,27.5],tipY:34,d0:0.05,d1:0.26};
 function ewaNose(d,st){const N=EWA_NOSE,F=ewaAffine(N.top,st);
   return mapPath(d,(x,y)=>{const dep=N.d0+(N.d1-N.d0)*gkSmooth((y-N.top[1])/(N.tipY-N.top[1]));
     const p=F.map(x,y),q1=ewaSurf(x,y,st,dep),q0=ewaSurf(x,y,st,0);return [p[0]+q1[0]-q0[0],p[1]+q1[1]-q0[1]];});}
+
+// ---- Ewa wg rysunków Piotra (30.12, 9 pozycji): mocny obrót, rysy wyraźnie przesunięte w stronę obrotu,
+// owal twarzy przesuwa się mniej niż rysy, a obrys włosów najmniej. Nos: przy obrocie w prawo czubek ucieka w prawo
+// i haczyk odwraca się w lewo (">"), w lewo - mocno skośny z haczykiem w prawo; w górę krótki (widać spód nosa)
+// i pojawia się linia pod brodą; w dół nos dłuższy, a powieki opadają (oczy patrzą w dół).
+const EWA_POSE={F:[5.2,3.4],oval:[1.8,1.2],noseSlant:[2.6,4.0],noseT:1.1,mouthT:0.95,
+  gaze:[0.9,0.7],downLids:0.8,chin:'M 80.2 43.2 C 81 42.4 84.4 42.4 85.2 43.2'};
+function ewaT(st){return [st.yaw*EWA_POSE.F[0],st.pitch*EWA_POSE.F[1]];}
+function ewaRoll(p,st){const R=EWA_RIG;return gkRot(p[0],p[1],R.pivot[0],R.pivot[1],st.yaw*R.rollDeg*Math.PI/180);}
+// przesunięcie całego elementu (brew, oko, usta) o T * k
+function ewaFeat(st,k){const T=ewaT(st);return (x,y)=>ewaRoll([x+T[0]*k,y+T[1]*k],st);}
+// nos w górę: krótki łuk (spód nosa), te same 13 punktów co oryginał, żeby kształty płynnie się przenikały
+const EWA_NOSE_UP=(()=>{const K=[[80.9,34.5],[81.5,33.3],[82.7,32.8],[83.9,33.3],[84.5,34.5]];const pts=[K[0]];
+  for(let i=0;i<4;i++){const p0=K[Math.max(0,i-1)],p1=K[i],p2=K[i+1],p3=K[Math.min(4,i+2)];
+    pts.push([p1[0]+(p2[0]-p0[0])/6,p1[1]+(p2[1]-p0[1])/6],[p2[0]-(p3[0]-p1[0])/6,p2[1]-(p3[1]-p1[1])/6],p2);}return pts;})();
+function ewaNoseP(d,st){const P=EWA_POSE,T=ewaT(st),top=[82.7,27.5],bot=[81,34.1];
+  const yw=st.yaw,side=gkSmooth(Math.abs(yw)*1.2),up=gkSmooth(-st.pitch*1.15)*(1-side),dn=Math.max(0,st.pitch)*(1-0.6*side);
+  const sl=yw*(yw>0?P.noseSlant[1]:P.noseSlant[0]);
+  const hook=yw>0?1-2*gkSmooth(yw):1+0.4*(-yw);
+  const bx=bot[0]+sl;let i=0;
+  return mapPath(d,(x,y)=>{let X,Y;const idx=i++;
+    if(idx<=6){const t=gkClamp((y-top[1])/(bot[1]-top[1]),0,1);X=x+sl*t;Y=y;}
+    else{X=bx+(x-bot[0])*hook;Y=y;}
+    Y=top[1]+(Y-top[1])*(1+0.25*dn);
+    const u=EWA_NOSE_UP[idx]||[x,y];X+=(u[0]+sl*0.5-X)*up;Y+=(u[1]-Y)*up;
+    return ewaRoll([X+T[0]*P.noseT,Y+T[1]*P.noseT],st);});}
 // st = {yaw,pitch} głowy, lag = {yaw,pitch} spóźnionych części (kok, kolczyki)
 function ewaPoint(x,y,kind,st,lag){
   const R=EWA_RIG;
@@ -70,7 +96,8 @@ function ewaPoint(x,y,kind,st,lag){
   if(kind==='hair'){ // włosy: przy obrysie trzymają się obrysu, bliżej środka idą za perspektywą
     const u=(x-R.C[0])/R.R[0],v=(y-R.C[1])/R.R[1],z=Math.sqrt(Math.max(0,1-u*u-v*v)),w=Math.pow(z,1.6);
     const a=base(x,y,st,front),b=ewaPoint(x,y,'surf',st,lag);return [a[0]+(b[0]-a[0])*w,a[1]+(b[1]-a[1])*w];}
-  if(kind==='surf'||kind==='nose'){const q=gkSphere(x,y,R.C,R.R,st,R.sphere,kind==='nose'?R.sphere.noseDepth:0);
+  if(kind==='oval'){const P=EWA_POSE;return gkRot(x+st.yaw*P.oval[0],y+st.pitch*P.oval[1],R.pivot[0],R.pivot[1],st.yaw*R.rollDeg*Math.PI/180);}
+  if(kind==='surf'||kind==='nose'){const T=ewaT(st);const q=[x+T[0]-st.yaw*R.shift[0],y+T[1]-st.pitch*R.shift[1]];
     return gkRot(q[0]+st.yaw*R.shift[0],q[1]+st.pitch*R.shift[1],R.pivot[0],R.pivot[1],st.yaw*R.rollDeg*Math.PI/180);}
   if(kind==='ear')return base(x,y,st,()=>-0.15);
   if(kind==='ring'){const p=base(x,y,st,()=>-0.15);return [p[0]+(lag.yaw-st.yaw)*1.6,p[1]+Math.abs(lag.yaw-st.yaw)*0.3];}
