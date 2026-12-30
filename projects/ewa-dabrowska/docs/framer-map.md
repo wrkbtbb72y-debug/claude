@@ -72,6 +72,9 @@ Zmiany tylko na Phone `oDR5W1m24` (ID w replice = `oDR5W1m24<węzeł>`). Szkice 
 - Brzozy, krzew i trawa: wektor `jDlbP1HIm` w tej samej ramce, za Stworem (krycie 55 %, 288 × 275, left −48,99, top −52). Kopia rysunków z wariantu „Variant 10” `VxbW3NPY5` komponentu About, więc zmiana na About nie przenosi się sama. Oryginał na stronie „grafiki”: `lv932oi3_` (wektor `HJQGReFMx`). Od 2026-12-27 lewa brzoza z kępką +8 px w prawo w obu miejscach.
 - Hero: padding dolny 198. Pasek `p9JAqmb4w`: kreska `WFixoUnFc` przed `switch` `zJWrx6eck`, gap 20, wysokość 23. Lista prac `Ka5q2LxFK`: padding górny 47. Sekcja `S26bLNKJM`: zIndex 1.
 
+### ED Official: Work, intro - większa świnka (2026-12-30)
+Stado `tXRDEnB9y`: ruch `PdV0Rkkmu` (SVGNode), stary nieruchomy `I3BnvmrSE` (ukryty, zapas), mała świnka `aw61uUq3Y`. „grafiki”: `OrC3a9AqG` (stara), `Tw08poh5C` (nowa).
+
 ### ED Official: strona projektu z CMS „Work detail” `/work/:FFbJUpHDa` `U0KYpEZeK` (2026-12-28, kopia roboczej 4)
 Desktop `KIhFrM5WH`, Tablet `qcYuQF3lf`, Phone `DODnGYGhz`; main `TWN1HTWJ4`:
 - Intro `r1aSd6nG1`: tytuł PL `j9Iqb_Eux`, H1 `JHTwsyo1K`, okruszek `XktDimSJ1`

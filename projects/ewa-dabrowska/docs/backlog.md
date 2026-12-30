@@ -10,6 +10,7 @@
 - [ ] Pasek nawigacji przy szerokości 320 px (najwęższe telefony): „Contact” wychodzi poza ekran (widać w Preview na stronie pracy, 28.12).
 - [x] ✅ 29.12 naprawione, nieopublikowane (link `/#page-top`). Kliknięcie logo na przewiniętej Home nie wraca na górę strony (Preview i żywa strona, 1200 px, 29.12; link `/#hero`).
 - [ ] Practice na Home: obejrzeć w Preview i w Safari ruch śpiewaczek i dzika (animacja w SVG, `decisions.md` 28.12).
+- [ ] Work, intro: ruch większej świnki - ocena Piotra i sprawdzenie w Safari (`decisions.md` 30.12).
 - [ ] Nowa skala Serif (M, S, L) wprowadzona na próbę: Piotr ogląda. Sprawdzić w Preview ciemniejący lead na About i start animacji nazwy pracy na tablecie.
 - [x] Dwa style miały nazwę „Serif XL”: styl hero (132 px) to od 28.12 Serif XXL.
 
@@ -21,6 +22,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - [ ] Przy podpinaniu własnej domeny: sprawdzić widoczność w wyszukiwarkach (adres framer.app ma `noindex`).
 
 ### Do potwierdzenia przez Ewę (teksty są już na żywo)
+- [ ] Pełzacze: Piotr ocenia nowy rysunek w hoverze na Work; decyzja, czy te same sylwetki dać na stronę pracy i kafelek w Locations (`decisions.md` 30.12).
 - [ ] 20 opisów prac: Rain Dance, Herd, All-Nourisher, Planetnik, Little Flames, Animal, Leaves, Crawlers, Reconstruction of a Tree, Nursing Mother, Whirling, Micro voyagers, Singers from Cered, Trace, Owl Spirit, Kropemann, To Myself, Mr and Mrs Sponge, Billboard, New Species. Do przejrzenia PL / EN: https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD
 - [ ] Czy All-Nourisher należy do „Nourbody”.
 - [ ] Solar Creature: opis, role partnerów (Organiser / Organiser / Partner), zgoda na logotyp Centrum Myśli Jana Pawła II.
@@ -150,6 +152,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
   (wyjątek od „bez kodu”, decyzja Piotra 2026-12-19, decisions.md).
   Pomysł na własny ruch (niezależny od kursora): postać Ewy w pierwszej sekcji `/about` co jakiś czas delikatnie macha ręką.
   Szkic wariantów w `tools/ewa-machanie/`; wybrany kierunek C, poprawiony jako C2 według szkicu Piotra (2026-12-21). 2026-12-22 Piotr: zamiast machania mruganie oczami (szkic `mruganie.html`). ✅ 30.12 wdrożone natywnie, bez kodu (decisions.md), nieopublikowane.
+  2026-12-30: szkic „głowa za kursorem” dla Ewy i Słonecznego Stwora (`tools/ewa-machanie/glowa-kursor.html`), czeka na ocenę Piotra; na stronę tylko jako wspólny komponent kodowy.
   Oprócz własnego ruchu: interaktywność na kursor - postać podąża za kursorem wzrokiem albo ręką (do ustalenia później).
 - ✅ Łagodniejsze przejścia między stronami (28.12): Piotr zaakceptował, nieopublikowane (decisions.md). Rysowanie kreski (punkt niżej) to możliwy kolejny krok.
 - Animacja ładowania stron / podstron (Piotr, 2026-12-21): przy przejściu między stronami (np. z Projects na About) najpierw rysuje się kreska od lewej do prawej, a dopiero po niej pojawia się grafika. Na razie tylko zapisane - nic nie wdrażać; sposób (natywnie czy komponent) do ustalenia.

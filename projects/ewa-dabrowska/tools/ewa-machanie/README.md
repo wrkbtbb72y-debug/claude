@@ -9,3 +9,8 @@ Grafika skopiowana z jego wariantu „Variant 10” w ED Official (Ewa, 3 brzozy
 - Podgląd online: https://claude.ai/artifact/6xmgaDT5ksA2KpUgBdVqez · film/GIF: /mnt/project-files/ewa-dabrowska/ewa-machanie/
 
 Dalej: z wybranego wariantu zrobić komponent kodowy Framera z kontrolkami (lista w decisions.md, 2026-12-19).
+
+## Głowa za kursorem (2026-12-30)
+- `glowa-kursor.html` - Ewa (About) i Słoneczny Stwór (Work): głowa podąża za kursorem, Ewa dalej mruga. Otwierać razem z `data.js`, `engine.js`, `stwor-data.js`, `glowa.js`, `tlo-about.jpg`, `tlo-work.jpg`.
+- `glowa.js` - wspólny silnik (zalążek jednego komponentu kodowego dla obu postaci).
+- Podgląd online: https://claude.ai/artifact/EUaWbzFB3Pbo1ESm5Vwhbr · filmy: /mnt/project-files/ewa-dabrowska/glowa-kursor/

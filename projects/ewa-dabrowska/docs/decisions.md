@@ -15,6 +15,25 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Powrót:** poprzednie adresy z kotwicami i „Smooth scroll” = tak.
 - Kotwica `page-top` `b7Jg4KaC8` na Home nie jest już używana przez logo (zostaje).
 
+## 2026-12-30 - Work, intro: większa świnka zwraca głowę i macha ogonkiem - ✅ we Framerze, NIEOPUBLIKOWANE, czeka na ocenę Piotra
+- **Prośba Piotra:** osobna animacja większej świnki na Work, taka jak na Home, tylko bez podnoszenia nóg.
+- **Zrobione:** ten sam ruch i rytm co na Home (cykl 6 s: obrót głowy do widza, trzy machnięcia ogonkiem, powrót). Pominięte unoszenie tułowia, bo to ono wydłużało nogi na Home. Tułów i nogi stoją. Pierwszy obrót ok. 2,9 s po wejściu, po pojawieniu się grafik intro. Świnka na Home i mała świnka bez zmian.
+- **Gdzie:** `PdV0Rkkmu` (SVGNode, animacja SMIL w środku, bez komponentu kodowego) w Stadzie `tXRDEnB9y`: left 1, top 12, 165 × 114. Rozmiar, miejsce i grubość linii jak wcześniej. Komputer i tablet; na obu mobile ukryta, bo tam intro nie pokazuje świnek.
+- **Powrót:** ukryć `PdV0Rkkmu`, pokazać `I3BnvmrSE` (stary rysunek, ukryty) na Desktop i Tablet.
+- **Strona „grafiki”:** nieruchoma `OrC3a9AqG`, nowa `Tw08poh5C`, pod kopią dzika z Home.
+- **Kolor:** wpisany w SVG `#1B1B1B`, nie idzie za tokenem „Grafiki liniowe”; przy zmianie tokenu zmienić też tu.
+- **Generator:** `node tools/ruch-home/swinka-work.mjs <plik.svg>`.
+- **Sprawdzone w Preview:** 1200, 974 i 390. **Niesprawdzone:** Safari.
+
+## 2026-12-30 - Pełzacze: rysunek w hoverze listy na Work według zdjęcia - ✅ we Framerze, NIEOPUBLIKOWANE, czeka na ocenę Piotra
+- **Prośba Piotra:** grafika liniowa Pełzaczy ma trochę bardziej przypominać kształt ze zdjęcia (okładka pracy).
+- **Zmiana:** sylwetki obrysowane ze zdjęcia: haczyk w lewo, gruby grzbiet, długi cienki ogon po ziemi w prawo, patyki biegną łukiem od czubka do ogona. Zostają trzy postacie, góry w tle, ramka 376 × 356, szerokość rysunku, kolor, grubości i krycia kresek. Rysunek jest niższy (ok. 125 zamiast 151 j.), bo rzeźby są niskie.
+- **Gdzie:** tylko CMS Works, pole „Graphic centred (list hover)” `bN1VRZ1JI`, praca `jTrgPBpAh`: `PX6btHUKHhW5wa0a97gONsHyp7o.svg`. Powrót: `cHpnRqC8GkTzxSKpNIWb4WuYGr0.svg`.
+- **Strona „grafiki”:** poprzednia wersja `xX_Gun1Fw`, nowa `dWTYnib4y`; Rekonstrukcja drzewa i Homo empathicus przesunięte w prawo (left 1440 i 1600).
+- **Bez zmian, inny rysunek (niskie kopczyki z górą):** strona pracy (Statement graphic, 3 pliki), kafelek w Locations (`tile graphic`), stary szablon `/work-archive` (Graphic). Rycina mapy też bez zmian. Do decyzji Piotra, czy tam też nowe sylwetki.
+- **Sprawdzone w Preview:** Work, List, 1200 px. Przy tej szerokości prawy brzeg rysunku zachodzi na kolumnę z miejscami; szerokość jest taka jak poprzednio, więc to nie skutek zmiany. Tablet nieoglądany.
+- **Pliki:** `content/grafiki/hover-lista/pelzacze.svg` (stary: `pelzacze-stary-2026-12-22.svg`), generator `tools/pelzacze-hover.py`.
+
 ## 2026-12-30 - Intro About: pięć szkiców ruchu Kłosa - 🟡 czeka na wybór Piotra, we Framerze nic nie zmienione
 - **Piotr:** kilka rodzajów animacji Kłosa do pokazania; jedna obowiązkowa: Kłos w najszerszym miejscu cyklicznie rozszerza się i zwęża, jakby coś w środku oddychało. Mruganie Ewy wdraża osobny wątek.
 - **Podgląd:** https://claude.ai/artifact/CZyqRj13abGGZjme5cEqMi (kopia: project-files `ewa-dabrowska/klos-ruch/index.html`). Aktualny rysunek `klos-about-na-kresce-v2.svg`, skala 1:1, z drzewami i kreską; u góry całe intro z mrugającą Ewą.
@@ -143,6 +162,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Link „Contact” nie przewija w Preview: ograniczenie podglądu, nie usterka (sprawdzone 30.12).** Na żywej (starszej) About klik przewija do stopki. We Framerze każda strona ma kotwicę `contact` na dole main i link do niej (Home, Work, About, `/work/:slug`), nic nie zniknęło. Nic nie zmieniano; po publikacji kliknąć raz na nowej wersji.
 - **Recognition: większy odstęp między wierszami (Piotr, 30.12).** Desktop 24 -> 31, tablet 20 -> 26, telefon 19 -> 24 px (`H3m5PKXNj` i `f71cxANV4`, zawsze ta sama wartość). Kreska do 2018 wydłuża się sama.
 - **Śpiewacy na About, tylko desktop: 10 % mniejsi (Piotr, 30.12).** `JcLc4l0oa` 409 -> 368 px szerokości, środek i ramka `a2luhp19d` bez zmian, grubość kreski na ekranie ta sama. Tablet, telefon i Home bez zmian.
+- **Taniec deszczu większy o 18% (Piotr, 30.12: „możesz trochę powiększyć”).** Ramka `aI39HhP0x` i rysunek `g4uNx46Q0`: desktop 241 × 305 → 284 × 360, tablet 194 × 245 → 229 × 290, telefon 127 × 161 → 150 × 190. Grubości w SVG podzielone przez tę samą skalę, więc kreska na ekranie bez zmian (kontur 1,5 / 1,4 / 1,4 px). Położenie według zasady niżej. Sprawdzone w Preview na trzech szerokościach, nieopublikowane.
 - **Taniec deszczu (Piotr, 30.12):** desktop: środek między końcem listy a prawą krawędzią kolumny. Tablet i telefon: pod listą, na środku.
 - **About, duży tekst Artist i „Work that examines…”: wyśrodkowane tylko na telefonie (Piotr, 30.12).** Na tablecie próba środka cofnięta na jego prośbę, oba teksty stoją przy lewej krawędzi jak wcześniej (kolumny 23fr / 42fr, odstęp 89). Desktop bez zmian, czeka na odpowiedź.
 - **Intro About (Piotr, 30.12):** pierwsze drzewo od prawej przy Ewie (`F3vEgu3Au` w wariancie 10) i pierwsze od lewej przy Kłosie (`vXB33q4DY`, oryginał „grafiki” `ZiLraDgZ1`) krótsze o 20 px od góry, gałązki 20 px niżej. Na tablecie drzewo `vXB33q4DY` ukryte.
@@ -6270,3 +6290,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Zmiana tła sekcji = zmiana koloru także w obu gradientach. **Cofnięcie:** usunąć `kh5kHNXRM`.
 - **Tego samego dnia: wysokość obu pasków 12vh → 20vh** (Piotr: „daj 20”), na wszystkich breakpointach.
 - Sprawdzone: screenshoty 4 breakpointów z Framera oraz próba przewijania: te same paski dołożone tymczasowo do kopii żywej strony otwartej w przeglądarce (1280 × 800, 1280 × 680, 1024 × 768, 820, 600, 390). Preview we Framerze nieobejrzany. Nieopublikowane.
+## 2026-12-30 - Głowa za kursorem: Ewa (About) i Słoneczny Stwór (Work), szkic 🟡
+- Prośba Piotra: „Pokaż jeszcze animację ruchu głowy Ewy podążającą za pozycją kursora” oraz to samo dla Słonecznego Stwora na Work. Tylko podgląd, we Framerze nic nie zmienione.
+- Szkic: `tools/ewa-machanie/glowa-kursor.html` (+ `glowa.js` wspólny silnik, `stwor-data.js`, tła `tlo-*.jpg` = zrzuty intro z 30.12). Podgląd: https://claude.ai/artifact/EUaWbzFB3Pbo1ESm5Vwhbr, filmy: /mnt/project-files/ewa-dabrowska/glowa-kursor/.
+- Zasada wspólna dla obu postaci: rysy twarzy przesuwają się mocniej niż obrys (obrót „na kuli”), lekkie przechylenie, sprężyny z opóźnieniem (głowa W 7, części spóźnione W 4,5, oczy W 16), szyja/górny tułów płynnie przechodzą w nieruchome ciało. Kursor poza oknem → powrót do pozycji wyjściowej; bez kursora (telefon, tablet) tylko mruganie / Stwór stoi.
+- Ewa: ruszają się twarz, włosy, uszy, kolczyki (z opóźnieniem), kok (z opóźnieniem), szyja; jest też wariant „same oczy” (głowa stoi, ruszają się źrenice). Stwór: twarz najmocniej, grzywa (promienie, okrąg, obrys) z opóźnieniem, górna część tułowia i fal dochodzi do grzywy.
+- Natywnie się nie da (Framer nie śledzi kursora w sposób ciągły ani nie wygina ścieżek). Na stronę: jeden wspólny komponent kodowy dla obu postaci (mieści się w zgodzie z 19.12 na animacje grafik intro About i Projects/Work). Mruganie na About jest już natywne (animowany SVG „Oczy (mruganie)” w komponencie), komponent musiałby je przejąć.
