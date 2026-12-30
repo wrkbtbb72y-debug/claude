@@ -1,7 +1,7 @@
 # Modale - propozycja systemu (2026-12-21, do akceptacji)
 
-Figma (oryginał): strona „Modale” `11969:53922`. Na górze ramka „Screeny istniejących modali (kronika-dev)” `12075:76`
-(kolekcja użytkownika: 3 screeny od Michała S. z 11.12 + 7 od Dominika G. z 30.12; pod każdym nazwa i miejsce występowania),
+Figma (oryginał): strona „Modale” `11969:53922`. Na górze ramka „Screeny istniejących modali (kronika-dev)” `12077:79`
+(kolekcja użytkownika: 3 screeny od Michała S. z 11.12 + 7 od Dominika G. z 30.12; screeny przycięte do modalu z marginesem tła 24 px, nad każdym nazwa i miejsce występowania, rzędy: Zgłoszenia, Wnioski i instytucje, Obiekty, Menu),
 pod nią „Propozycja systemu modali” `11976:2`.
 
 ## Inwentarz (lista Dominika G., Slack 30.12)
