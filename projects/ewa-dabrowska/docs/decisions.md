@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Zdjęcie w Materials na About: znaleziony oryginał (jeszcze nie podmienione)
+
+- Piotr poprosił o odszukanie odpowiednika zdjęcia z sekcji Materials (węzeł `HgzxSUhIL`) w folderze na jego komputerze
+  `Downloads/wetransfer_20240122_175545-jpg_2026-12-29_2124`. To ten sam kadr: `20240209_164704.jpg`, 4032 x 3024 (oryginał z telefonu).
+- Obecne zdjęcie na stronie (2304 x 1728) różni się od oryginału w szczegółach: inna twarz Ewy, na kalendarzu 2022 zamiast 2023,
+  brak pierścionka i szwów na prosiakach. Wygląda na wersję powiększoną przez AI (wniosek z porównania, nie potwierdzony).
+- Rekomendacja: podmienić na oryginał, zmniejszony przed wgraniem. Czeka na „tak” Piotra. Na stronie nic nie zmieniono.
+- Ta sama seria: `20240209_164707`, `164710` (podobne kadry), `164735`, `164748` (widok z góry na całą pracę).
+
+---
+
 ## 2026-12-30 - Work: Kłos wyżej tylko w widoku List - ✅ (Piotr), NIEOPUBLIKOWANE
 - **Piotr:** kafelki nie odzwierciedlają chronologii, więc Kłosa przenieść tylko w widoku List, a w układzie kafelkowym zostawić.
 - Lista `uUEzf1run` sortuje teraz po polu CMS **Order** `u1mk5_i6Y` rosnąco (wcześniej brała ręczną kolejność z CMS). Kafelki dalej biorą ręczną kolejność wierszy w CMS i Works column. **Zasada: kolejność na liście = pole Order, kolejność kafelków = kolejność wierszy w CMS.**
