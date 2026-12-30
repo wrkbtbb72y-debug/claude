@@ -14,6 +14,35 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 - **Drugie próbne, do podmiany:** New Species (pierwsze od Piotra, rozmiar wystarczy).
 - **Oba próbne, do podmiany:** Trace (szerokość tylko 1067 px, nieostre na dużym ekranie).
 
+## Prace z małą liczbą zdjęć (prośba Piotra, 30.12)
+Liczba = różne ujęcia w CMS (kadry tego samego zdjęcia liczone raz). Prace widoczne; pozostałe (Solar Creature, Ear of Grain, The All-Nourisher, Small-Scale Sculptures) mają komplet.
+
+| Praca | Zdjęcia | Brakuje na stronie pracy |
+|---|---|---|
+| Planetnik | 1 | oba duże, slajder |
+| Reconstruction of a Tree | 1 | oba duże, Details, slajder |
+| Billboard | 1 | oba duże, Details, slajder |
+| Whirling | 1 + film | drugie duże, Details, slajder |
+| The Nursing Mother | 2 | slajder (pusty) |
+| Crawlers | 3 | slajder (pusty) |
+| Rain Dance | 3 | slajder (1 zdjęcie) |
+| Trace | 4 | Details |
+| Leaves | 4 | oba duże, 1 do slajdera |
+| Little Flames | 4 | oba duże, Details |
+| Singers from Cered | 4 | oba duże, Details |
+| Mr and Mrs Sponge | 4 | oba duże, slajder (pusty) |
+| Herd | 4 + 2 filmy | slajder (pusty) |
+| Animal | 5 | oba duże, Details |
+| Kropemann | 5 | drugie duże, 1 do slajdera |
+| Owl Spirit | 5 | drugie duże, 1 do slajdera |
+| New Species | 6 | Details |
+| To Myself | ponad 10 | oba duże, slajder (pusty) |
+
+- **Slajder można uzupełnić od razu z CMS:** Herd (4), Mr and Mrs Sponge (4, jedno `I85fr5xi` trzeba obrócić), To Myself.
+- **The Nursing Mother:** w folderze Piotra `Downloads/wetransfer_20240122_175545-jpg_2026-12-29_2124` widać tę rzeźbę na wystawie, m.in. `20240507_154800` (od tyłu) i `20240510_220828` (wieczorem, z prosiakami), oba 3024 x 4032. Rozpoznanie Claude, do potwierdzenia.
+- **Crawlers:** czwarte ujęcie `pelzacze_6` jest w folderze Piotra, ale zdjęte 09.12 na jego prośbę.
+- Do pozostałych prac w folderach Piotra nie ma nowych ujęć.
+
 ## Najpilniejsze: na stronie jest tylko jedno małe zdjęcie
 | Praca | Podmienić na lepsze | Dodać |
 |---|---|---|
