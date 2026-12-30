@@ -60,10 +60,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Druga runda (Piotr, 30.12, 02:14):** oddychanie z trochę mniejszym rozszerzeniem (`lekki`, 27 % zamiast 42 %, 5,6 s) i osobno to samo połączone z wiatrem (`lekkiwiatr`, wspólna pętla 11,2 s). Dodane na początku tej samej strony podglądu, czekają na wybór.
 - **Trzecia runda (Piotr, 30.12, 02:27):** wdech, gdy Kłos się pochyla, wydech, gdy się prostuje (`razem`). Rozszerzenie dalej 27 %, wychylenie trochę większe (czubek 2,9 zamiast 2,1 jednostki rysunku, co drugie 2,4). Jeden oddech 6,4 s, pętla 12,8 s. Pierwszy na stronie podglądu, czeka na akceptację przed wstawieniem do Framera.
 - **Wybór Piotra (30.12, 02:30):** „Wdech z wiatrem” (`razem`). Pozostałe warianty zostają tylko na stronie podglądu.
-- **Gdzie:** About `rqPBdP7BU` (SVGNode z ruchem w środku, bez komponentu kodowego) w `qN7UJLmn6`, 158 × 376, right 119,5, bottom -19, pod brzozami jak wcześniej. „grafiki”: `vGuAmL1gz` w `leVfRECqZ`. Plik: `node tools/klos-ruch/klos.mjs razem`.
+- **Poprawka (Piotr, 30.12, 02:34):** oddech delikatniejszy, rozszerzenie 27 % -> 19 %. Ruch startuje 1,5 s po zakończeniu wejścia grafik (wcześniej od razu). Wychylenie (2,9 / 2,4) i tempo (6,4 s na oddech) bez zmian.
+- **Gdzie:** komponent bez kodu „Kłos (wdech z wiatrem)” `uoEHFJeND`: wariant Start `T2_a6ugDr` (nieruchomy) po Appear z opóźnieniem 3,2 s przełącza się na Ruch `GjzLoA_Br`; przejście natychmiastowe, obie pozycje identyczne, więc bez skoku. 3,2 = 1,1 opóźnienia + 0,6 wejścia „Images Absolute” `ILvxsWMIU` + 1,5. Po zmianie tamtego Appear policzyć od nowa.
+- **Na About:** instancja `VZAaMlhoJ` w `qN7UJLmn6`, 158 × 376, right 119,5, bottom -19. „grafiki”: `vGuAmL1gz` w `leVfRECqZ` (sam rysunek z ruchem, bez opóźnienia). Plik: `node tools/klos-ruch/klos.mjs razem`.
+- **Dlaczego komponent, a nie samo `begin` w SVG:** Framer trzyma rysunek SVG w pamięci strony jeszcze 5 s po wyjściu. Przy szybkim powrocie zegar SVG leciałby dalej i Kłos wchodziłby już w ruchu (zmierzone na żywej stronie na innych rysunkach).
 - **Powrót:** ukryć nowe, pokazać nieruchome maski `sOzy0dxTQ` (About) i `gnQDWFOka` (grafiki); są ukryte jako zapas.
 - **Kolor** wpisany w SVG (`#1B1B1B`), nie idzie za tokenem „Grafiki liniowe”.
-- **Sprawdzone w Preview (Chrome):** 1200, 900 i 390 (na telefonie Kłosa nie ma, jak dotąd). Niesprawdzone: Safari.
+- **Preview (Chrome):** pierwsza wersja sprawdzona na 1200, 900 i 390 (na telefonie Kłosa nie ma, jak dotąd). Poprawka z 02:34 tylko na zrzutach z canvasu, Preview DO SPRAWDZENIA (komputer Piotra był niedostępny). Niesprawdzone: Safari.
 - **Sprawdzone:** klatki ruchu w Chromium. **Niesprawdzone:** Safari i Preview Framera.
 
 ## 2026-12-30 - Wirowanie (Whirling): film na stronie pracy i na kafelku Work (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
