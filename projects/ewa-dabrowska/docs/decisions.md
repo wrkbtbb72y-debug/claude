@@ -5,6 +5,18 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Work (Grid): Whirling niższy na tablecie, osobne zdjęcia kafelków na tablet i telefon
+
+- **Piotr (18:46):** kafelek Whirling przyciąć trochę od góry i od dołu, tylko na tablecie. Przycięte po 9% z każdej strony: zdjęcie `WZTtDBPDbAWlXaS4ZhRHTB8YaWg.jpg` (769×656, wcześniej 769×800).
+- Wysokość kafelka bierze się ze zdjęcia, a film w środku kadruje się sam (cover), po równo z góry i z dołu. Głowa mieści się przez cały film (sprawdzone klatki co 0,5 s).
+- **Zmiana w CMS Works:** tablet ma własne pole **„Cover image (tablet)”** `SYGompCql`. Dotychczasowe `MlbTshKKU` nazywa się teraz **„Cover image (phone)”** i działa na obu mobile.
+  Puste pole (każde z osobna) = zwykła okładka. Zdjęcia z `MlbTshKKU` skopiowane do nowego pola w 8 pracach, więc inne kafelki wyglądają tak samo.
+- **Uwaga na przyszłość:** nowe zdjęcie kafelka na tablet i telefon trzeba wstawić w dwa pola.
+- Na stronie Work, na Tablet, zmienna komponentu `lR_oq7h7a` („Image (tablet, phone)”) jest podpięta do `SYGompCql`, na mobile do `MlbTshKKU`. Komponent bez zmian. Kopie robocze Work niesprawdzone.
+- Podgląd: 810 px kafelek 204 px (było ok. 248), 390 px bez zmian; desktop nie używa tych pól. Nieopublikowane.
+
+---
+
 ## 2026-12-30 - Work (Grid): Small-Scale Sculptures z powrotem w poprzedniej wysokości
 
 - **Piotr (18:41):** przywrócić poprzednią wysokość kafelka, bez ucinania boków. Cofa skrócenie do 2:1 z wpisu „krótsza 4. kolumna”; Owl Spirit zostaje skrócony.
