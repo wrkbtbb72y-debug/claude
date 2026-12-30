@@ -13,7 +13,7 @@
 ## Najważniejsze przed końcem 31.12 (stan 30.12)
 - **Piotr:** obejrzeć nową About i logo w pasku (na żywo od 30.12, 11:31); zgoda na ostatnią publikację późniejszych zmian; potem iPhone.
 - **Claude:** tytuły i opisy podstron, struktura i nazwy warstw, hover na pozostałych przyciskach, test 1920-390.
-- **Ewa:** e-mail, zgoda na bio i opisy, rok Kłosa. Wiadomość do Ewy przygotowana 28.12, nie wiadomo, czy wysłana.
+- **Ewa:** e-mail, zgoda na bio i opisy. Wiadomość do Ewy przygotowana 28.12, nie wiadomo, czy wysłana.
 
 ## Wykreślone od 28.12
 Cytat na Home; „Read more” do About; zdjęcia z Dysku Ewy; animacje strony pracy sprawdzone w Preview; lista podpunktów na About (nowy układ); próby na About; zakończenie About; wyrównanie tekstu na telefonie; Previous / Next klikalne w całości; plan Basic i publikacja (29.12); linki do Instagrama i Facebooka (30.12).
@@ -38,7 +38,7 @@ Practice (rysunek do Land Art, śpiewaczki; ✅ 30.12 Piotr: „Zostają, jest o
 |---|---|
 | ✅ Locations na telefonie: układ mobilny gotowy i opublikowany 27.12 | 31.12 |
 | ✅ Nowy ruch stopki (paralaksa) na wszystkich stronach, próby usunięte 28.12; czeka na publikację | 31.12 |
-| (st.) Kłos bez roku: samotna kropka na liście | 31.12, dane od Ewy |
+| ✅ 30.12 Kłos ma rok 2026 (od Piotra) | 31.12 |
 | ✅ Hover w widoku List: ostateczna wersja opublikowana, komponenty „test hover” usunięte 27.12 | 31.12 |
 | (st.) Hover kafelków w widoku Grid | później |
 | (st.) Dymek obok kursora na kafelku, 1-2 animacje poklatkowe zamiast zdjęć | później |
@@ -121,5 +121,5 @@ Practice (rysunek do Land Art, śpiewaczki; ✅ 30.12 Piotr: „Zostają, jest o
 | (st.) Analityka, dane dla wyszukiwarek, szybkość ładowania, press kit | później |
 
 ## Czeka na Ewę
-E-mail, akceptacja opisów prac i bio, rok Kłosa, dane Słonecznego Stwora i Wszechkarmicielki,
+E-mail, akceptacja opisów prac i bio, dane Słonecznego Stwora i Wszechkarmicielki,
 autorzy zdjęć, lista publikacji, potwierdzenie nagród (czy są inne niż Do siebie i Herd; Entry: nagroda czy stypendium; patron: Karol czy Stanisław Stryjeński), animacja poklatkowa, logotypy, (st.) akceptacja podpisu-logo i angielskich tytułów.
