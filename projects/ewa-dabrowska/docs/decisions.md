@@ -10,8 +10,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Lista `uUEzf1run` sortuje teraz po polu CMS **Order** `u1mk5_i6Y` rosnąco (wcześniej brała ręczną kolejność z CMS). Kafelki dalej biorą ręczną kolejność wierszy w CMS i Works column. **Zasada: kolejność na liście = pole Order, kolejność kafelków = kolejność wierszy w CMS.**
 - Order i ukryte Works no.: Kłos 4 (za Herd), prace z dawnych miejsc 4-23 o jeden dalej. `works.csv` tak samo.
 - Previous / Next bez zmian: Kłos dalej między To Myself i Mr and Mrs Sponge (jak w kafelkach).
-- Zrzuty canvasu: lista na komputerze, tablecie i telefonie, kafelki na komputerze bez zmian. Hover wierszy w Preview niesprawdzony.
-- New Species (2018) stoi na końcu listy, za pracami z 2014; niezmienione, Piotr o tym wie.
+- Zrzuty canvasu: lista na komputerze, tablecie i telefonie, kafelki na komputerze bez zmian. Hover w Preview na szerokości tabletu (974 px) zgodny z zasadą z 25.12: Kłos (4.) pokazuje zdjęcie pod wierszem, Small-Scale Sculptures (5.) nad wierszem. Na szerokości komputera nieobejrzany (okno było za wąskie); warunek jest ten sam.
+- **New Species** (2018) też przeniesiony tylko na liście, zaraz za To Myself (Piotr: „Tak, tak”): Order 25, dalej Mr and Mrs Sponge 26, Billboard 27, ukryta Obsesja 28. Kafelki bez zmian.
 
 ## 2026-12-30 - Kłos (Ear of Grain): rok 2026 - ✅ (Piotr), NIEOPUBLIKOWANE
 - **Piotr:** „Przy Kłosie rok 2026”. CMS `pkiJgE0Ya`, Year `M2WFSGrF4` = 2026 (było puste). Rok widoczny na stronie pracy pod miejscem, sprawdzone na zrzutach canvasu w trzech szerokościach.
