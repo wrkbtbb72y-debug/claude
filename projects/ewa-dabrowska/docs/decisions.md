@@ -613,6 +613,10 @@ Prośby Piotra (14:34 i 14:35). CMS ED Official, praca `SMqnlHaFC`, nieopublikow
   potem kawałki 4, 3, 2 px z przerwami 4, 5, 6 px (było trzy po 2 px), razem 46 px (telefon 40; było 28 / 22). Kawałek 6 px usunięty na prośbę Piotra (15:06, „jedna kreska za dużo”). Maska kawałków `center`, bo `top` je ścieniał;
   grubość, kolor i krycie jak kreska nad 2018. Ramka `nvaqTuC8n` w „year” `zZ_jIWQqn` (absolute, układ listy bez zmian).
   Gdy dojdzie nowszy rok, przenieść kreskę do ostatniego wiersza. Preview sprawdzone na trzech szerokościach.
+- **Taniec deszczu bez przerwy (Piotr, 30.12, 21:19, nieopublikowane):** na `/about` (`g4uNx46Q0`, trzy breakpointy) i w kopii na „grafiki”
+  (`qk6KEEFnq`) postać tańczy bez postoju. Pętla to jeden pełny takt 1,6 s (16 klatek po 0,1 s; było 6,2 s z 2,5 s postoju oraz wejściem
+  i wygaszaniem), tempo i wychylenia bez zmian. Deszcz pada stale: każda z 14 kropli ma własną pętlę 1,4-2,0 s, więc nie ma
+  przeskoku na styku. SVG 27 KB zamiast 52 KB. Strona 404 i ED robocze bez zmian (tam przerwa zostaje).
 - **Taniec deszczu większy o 18% (Piotr, 30.12: „możesz trochę powiększyć”).** Ramka `aI39HhP0x` i rysunek `g4uNx46Q0`: desktop 241 × 305 → 284 × 360, tablet 194 × 245 → 229 × 290, telefon 127 × 161 → 150 × 190. Grubości w SVG podzielone przez tę samą skalę, więc kreska na ekranie bez zmian (kontur 1,5 / 1,4 / 1,4 px). Położenie według zasady niżej. Sprawdzone w Preview na trzech szerokościach, nieopublikowane.
 - **Taniec deszczu (Piotr, 30.12):** desktop: środek między końcem listy a prawą krawędzią kolumny. Tablet i telefon: pod listą, na środku.
 - **About, duży tekst Artist i „Work that examines…”: wyśrodkowane tylko na telefonie (Piotr, 30.12).** Na tablecie próba środka cofnięta na jego prośbę, oba teksty stoją przy lewej krawędzi jak wcześniej (kolumny 23fr / 42fr, odstęp 89). Desktop bez zmian, czeka na odpowiedź.
