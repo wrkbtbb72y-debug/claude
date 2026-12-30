@@ -9,7 +9,7 @@
 - [x] ✅ 29.12 na żywo nie zachodzi (obecne i robocze About). About na tablecie (ok. 814 px): pień drzewa po lewej zachodzi na nagłówek „A Sculptor Working…” (Preview 28.12).
 - [ ] Pasek nawigacji przy szerokości 320 px (najwęższe telefony): „Contact” wychodzi poza ekran (widać w Preview na stronie pracy, 28.12).
 - [x] ✅ 29.12 naprawione, nieopublikowane (link `/#page-top`). Kliknięcie logo na przewiniętej Home nie wraca na górę strony (Preview i żywa strona, 1200 px, 29.12; link `/#hero`).
-- [ ] Practice na Home: obejrzeć w Preview i w Safari ruch śpiewaczek i dzika (animacja w SVG, `decisions.md` 28.12).
+- [ ] (30.12 Piotr przyjął wygląd i ruch, zostaje tylko Safari) Practice na Home: obejrzeć w Preview i w Safari ruch śpiewaczek i dzika (animacja w SVG, `decisions.md` 28.12).
 - [ ] Work, intro: ruch większej świnki - ocena Piotra i sprawdzenie w Safari (`decisions.md` 30.12).
 - [ ] Nowa skala Serif (M, S, L) wprowadzona na próbę: Piotr ogląda. Sprawdzić w Preview ciemniejący lead na About i start animacji nazwy pracy na tablecie.
 - [x] Dwa style miały nazwę „Serif XL”: styl hero (132 px) to od 28.12 Serif XXL.
@@ -39,8 +39,8 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 
 ## Home, wiersze Practice (2026-12-28)
 - [x] ✅ 2026-12-28 Sculpture: wersja A na Home.
-- [ ] Piotr wybiera rysunek do Land Art (D-G); animacja ślimaka zrobiona 28.12 (H, rysowanie); wysokość wierszy na komputerze i tablecie ustawił sam (ok. 109 px); potem wdrożyć i sprawdzić w Preview. Szczegóły: `decisions.md` 2026-12-28.
-- [ ] Śpiewaczki z samym ruchem ust są na Home: Piotr ogląda w Preview i decyduje, czy zostają tak, czy z kręgami (J-L).
+- [x] ✅ 30.12 Piotr: rysunek w wierszu Land Art zostaje taki, jaki jest. Wcześniej: wybór rysunku do Land Art (D-G); animacja ślimaka zrobiona 28.12 (H, rysowanie); wysokość wierszy na komputerze i tablecie ustawił sam (ok. 109 px); potem wdrożyć i sprawdzić w Preview. Szczegóły: `decisions.md` 2026-12-28.
+- [x] ✅ 30.12 Piotr: zostają bez kręgów. Śpiewaczki z samym ruchem ust są na Home: Piotr ogląda w Preview i decyduje, czy zostają tak, czy z kręgami (J-L).
 
 ## Przed publikacją: adresy stron (2026-12-28)
 - [x] ✅ 29.12 `/work` i `/about` przywrócone i opublikowane (`decisions.md`).

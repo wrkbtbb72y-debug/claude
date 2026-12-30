@@ -4,7 +4,7 @@
 > Po zmianie punktu popraw listę niżej oraz dane w `tools/mapa/build.py` (`AREAS`, `STAGES`, `TERAZ`, `KURS`, `STAN`), uruchom `python3 build.py plik.html` (obrazek na telefon: `node obrazek.js plik.html obraz.png`)
 > i zaktualizuj ten sam artefakt (slug `801b21ea-881b-456f-93b8-680f47db03a7`).
 >
-> Stan 2026-12-30: 59 z 88 gotowe, zostało 29 (13 Piotr, 10 Claude, 6 Ewa). Od 28.12 wykreślone 12 z 35 punktów, doszło 7 nowych.
+> Stan 2026-12-30: 60 z 88 gotowe, zostało 28 (12 Piotr, 10 Claude, 6 Ewa). Od 28.12 wykreślone 12 z 35 punktów, doszło 7 nowych.
 > Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
 > Rzeczy zrobione pominięte. Szczegóły punktów są w `backlog.md`. To materiał do wykresu / tabeli, o którą prosił Piotr.
 > Podział na „31.12” i „później” to propozycja Claude tam, gdzie Piotr nie podał terminu.
@@ -19,7 +19,7 @@
 Cytat na Home; „Read more” do About; zdjęcia z Dysku Ewy; animacje strony pracy sprawdzone w Preview; lista podpunktów na About (nowy układ); próby na About; zakończenie About; wyrównanie tekstu na telefonie; Previous / Next klikalne w całości; plan Basic i publikacja (29.12); linki do Instagrama i Facebooka (30.12).
 
 ## Nowe od 28.12
-Practice (rysunek do Land Art, śpiewaczki); ocena Pełzaczy i intro na Work; przegląd 20 opisów; ocena nowej About; tekst Themes; zgoda na kolejną publikację; iPhone / Safari.
+Practice (rysunek do Land Art, śpiewaczki; ✅ 30.12 Piotr: „Zostają, jest ok”); ocena Pełzaczy i intro na Work; przegląd 20 opisów; ocena nowej About; tekst Themes; zgoda na kolejną publikację; iPhone / Safari.
 
 ## Home
 | Co | Kiedy |

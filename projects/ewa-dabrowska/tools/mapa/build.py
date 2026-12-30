@@ -13,8 +13,8 @@ WHO = {P: 'Ty', C: 'Claude', E: 'Ewa'}
 AREAS = [
  ('Home', 'nowy-gatunek',
   ['Pierwszy ekran z przyciskiem Explore Works', 'Rozsypane zdjęcia prac ruszające się przy scrollu',
-   'Cytat, który się zatrzymuje obok zdjęcia', 'Układ na komputer, tablet i telefon', 'Rysunki przy wierszach Practice', 'Ruch rysunków w Practice', 'Cytat bez animacji słów, zatrzymuje się i nic więcej', '„Read more” prowadzi do About'],
-  [('Practice: rysunek do Land Art i ruch śpiewaczek', P), ('Tablet: zdjęcie na górze zasłania „&”, czy tak ma być', P),
+   'Cytat, który się zatrzymuje obok zdjęcia', 'Układ na komputer, tablet i telefon', 'Rysunki przy wierszach Practice', 'Ruch rysunków w Practice', 'Practice: rysunek Land Art i śpiewaczki przyjęte', 'Cytat bez animacji słów, zatrzymuje się i nic więcej', '„Read more” prowadzi do About'],
+  [('Tablet: zdjęcie na górze zasłania „&”, czy tak ma być', P),
    ('Przegląd „latających kafelków” i uwag mentorki', C)],
   ['Oznaczenia sekcji: przywrócić czy usunąć', 'Logotypy instytucji']),
  ('Work', 'herd',
