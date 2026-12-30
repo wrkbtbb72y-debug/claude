@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Strona pracy: paralaksa dużych zdjęć w połowie drogi - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- **Piotr** po zmniejszeniu o połowę: „jakby w ogóle nie było tej paralaksy”; ma być trochę większa, ale nie taka jak pierwotnie. Zastępuje wartości ruchu z wpisu „mniejsza paralaksa” (niżej), ramka na komputerze zostaje 1.65.
+- `Et3tfBPC8` i `wbIWmbn_h` (szablon `U0KYpEZeK`, wszystkie prace), pierwotnie → teraz:
+  - Desktop: -56 / -15 / 28 → -33 / -5 / 28 px, zdjęcie 1.5. To maksimum przy tej ramce na 1200 px (zapas 33,9 px z każdej strony); większy ruch wymaga wyższego zdjęcia, np. 1.45.
+  - Tablet: -17 / 3 / 17 → -12 / 0 / 12 px, zdjęcie 1.43.
+  - Telefon: -6 / 2 / 6 → -4 / 0 / 4 px, zdjęcie 1.2.
+- Sprawdzone w Preview na Kłosie: 1200 / 810 / 390, bez pustych krawędzi, cały czubek widoczny.
+
 ## 2026-12-30 - Strona pracy: mniejsza paralaksa dwóch dużych zdjęć, mniej ucinania - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 - **Piotr:** „delikatnie mniejszy ten paralaks. Bo te zdjęcia często są za bardzo ucięte”. Dotyczy szablonu `U0KYpEZeK`, więc wszystkich prac. Sam mniejszy ruch nie pokazuje więcej zdjęcia, dlatego ramka na komputerze jest też trochę wyższa.
 - Photo 1: ramka `g4IWnZW93`, zdjęcie `Et3tfBPC8`; Photo 2: ramka `dSj3dUK7Z`, zdjęcie `wbIWmbn_h`. Wartości przed → po:
