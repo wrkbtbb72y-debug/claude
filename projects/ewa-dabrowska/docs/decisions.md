@@ -13,6 +13,7 @@ Prośby Piotra (14:34 i 14:35). CMS ED Official, praca `SMqnlHaFC`, nieopublikow
 - **Photo 1 (pierwsze duże):** `MXiHKAwDreUwZygQXvpxtuHQs.jpg` (2400×2000). Było: plik o początku nazwy `qqXAad38c5n4JDU2BGvXANqhLA.jpg`, przycięty po bokach o ok. 6% z lewej i 4% z prawej względem oryginału.
 - Oryginał (bogini KPO_1, 3:2) ma pełną szerokość, ale ramka na tablecie i telefonie jest wyższa niż 3:2 i znów cięłaby boki. Dlatego do pliku dodano u góry i u dołu po 200 px ciemnego tła (odbicie lustrzane brzegu zdjęcia). Samo zdjęcie w środku bez zmian.
 - Sprawdzone w Preview: 1512, 810, 390.
+- **Photo 2 (drugie duże, prośba Piotra 14:40):** bogini od tyłu (KPO_2), `t2bS5BCOgGyX1UvG6R8SThr2l5E.jpg` (2400×2000), z takimi samymi pasami tła u góry i u dołu. Było: `aIHsE2BJpQHI8qpQe2lVi8f92M.jpg` (bogini z bliska), dopisane na koniec Gallery. Sprawdzone w Preview: 1512, 810, 390.
 - Slajder: zbliżenie głowy z kokiem powtarzało ujęcie z Details tuż nad nim, więc przeszło na koniec. Nowa kolejność: głowa olmecka (`mH1tqDQ3`), głowa z kokiem z boku (`3MAFYofs`), relief z bliska (`2I2RIM4f`), zbliżenie głowy z kokiem (`X8WoxbID`). Była: `X8WoxbID`, `2I2RIM4f`, `mH1tqDQ3`, `3MAFYofs`. Zmiana zaproponowana przez Claude, Piotr jeszcze jej nie potwierdził. Sprawdzona w Preview na 1512.
 
 ---
