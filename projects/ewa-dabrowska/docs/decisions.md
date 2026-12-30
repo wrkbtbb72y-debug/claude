@@ -6915,3 +6915,14 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
 - Czasy bez zmian: otwieranie 0,35 s ease [0.33,1,0.68,1], zamykanie 0,3 s ease [0.4,0,1,1].
 - Sprawdzone w Preview Framera na szerokości 390 px (na próbę zamykanie spowolnione do 3 s, potem przywrócone 0,3 s): zamykanie minusem - linki wjeżdżają w górę; kliknięcie Contact - menu się zamyka i strona przewija do stopki; klik w treść strony pod zamkniętym menu (Explore Works) działa. Nieopublikowane.
 - Uwaga: przy zmianie stylu Serif XL lub liczby linków poprawić 321 px w obu ramkach i top -321 px.
+
+## 2026-12-30 - Menu na telefonie: biała płachta od góry ekranu, kolor logo i plusa zmienia się na jej krawędzi
+
+- Prośba Piotra: przy wysuwaniu pasek z logo i plusem ma robić się biały jako pierwszy (tło daje mu zjeżdżająca płachta), a logo i ikona mają zmieniać kolor na czarny dokładnie na wysokości krawędzi płachty; przy zamykaniu odwrotnie. Pionowa kreska plusa ma się chować za poziomą bez utraty krycia, a kolor ma się zmieniać już w trakcie.
+- Budowa (komponent „menu telefonu”, bez kodu):
+  - „płachta” (xIuV4CSs1): absolute, top -381 px, 381 px wysokości, białe tło, przycinanie, pointer events none, z 9. Zamknięte translateY 0 (cała nad ekranem), Otwarte translateY 381 px.
+  - W płachcie „linki” (Zg0L9qdXM) na stałe top 60 px (jadą razem z płachtą) i „góra (czarna kopia)” (nv0FQV2dH): białe tło, czarne logo (bez linku) i czarna ikona plus/minus, top 381 px, Zamknięte translateY 0, Otwarte -381 px. Kopia stoi więc cały czas w miejscu na ekranie, a płachta odsłania ją swoją krawędzią: nad krawędzią logo i ikona czarne, pod nią oryginały (białe nad ciemną sekcją). Kopia: pointer events none, aria-hidden, bez roli przycisku; klik trafia w oryginalny plus i logo pod spodem.
+  - Oryginalne logo i ikona w wariancie Otwarte mają ten sam kolor co w Zamknięte (zmienna „Kolor ikony”), żeby pod krawędzią nic nie migało. Usunięta stara warstwa „background”.
+  - Ikona plus-minus (QhCkBhsaZ), wariant Minus: pionowa kreska krycie 1 (wcześniej 0), sam obrót.
+- Czasy bez zmian: otwieranie 0,35 s, zamykanie 0,3 s. Sprawdzone w Preview na 390 px (na próbę spowolnione do 3 s): otwieranie i zamykanie nad ciemnym Hero i nad jasną sekcją; nad jasną bez mignięcia. Nieopublikowane.
+- Tego samego dnia (Piotr): na stopce bez dolnej kreski paska - w wariancie „Navi footer” (ruXG2MEsM) kreska ELZCLCOFm ma krycie 0. Wariant zostaje (używa go chowanie paska).
