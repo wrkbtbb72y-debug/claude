@@ -72,6 +72,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Practice na Home:** rysunek w wierszu Land Art i ruch śpiewaczek (same usta, bez kręgów) zostają. Piotr: „Zostają, jest ok.”
 - **Home, tablet:** zdjęcie na górze zasłania „&” w „Land-Art & Sculpture” i tak zostaje. Piotr: „Jest dobrze, jak jest.” Nie poprawiać.
 - **Work, intro:** ruch postaci (Słoneczny Stwór za kursorem po zmniejszeniu obrotu w prawo, większa świnka) przyjęty. Piotr: „Jest ok.” Rysunek Pełzaczy wybrany wcześniej tego dnia.
+- **Strony prac:** przejrzane, uwagi wprowadzone (osobne wpisy z 30.12), Piotr przeszedł do kolejnego punktu („Przejdźmy”). Prawdziwy iPhone to osobny punkt.
 
 ## 2026-12-30 - Usunięte strony: robocza 4 i `/work-archive` - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 - **Piotr:** „stronę sun-creature-robocza-4 chyba już można usunąć”, „Tak samo. work-archive”. Usunięte z ED Official: `l1K1vu7_z` (`/sun-creature-robocza-4`) i `oVFwZQrX5` (`/work-archive/:slug`, stary szablon prac, razem z leżącą obok kopią strony pracy `cLRAZWo8c`).

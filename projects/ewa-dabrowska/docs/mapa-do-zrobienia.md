@@ -4,7 +4,7 @@
 > Po zmianie punktu popraw listę niżej oraz dane w `tools/mapa/build.py` (`AREAS`, `STAGES`, `TERAZ`, `KURS`, `STAN`), uruchom `python3 build.py plik.html` (obrazek na telefon: `node obrazek.js plik.html obraz.png`)
 > i zaktualizuj ten sam artefakt (slug `801b21ea-881b-456f-93b8-680f47db03a7`).
 >
-> Stan 2026-12-30: 62 z 88 gotowe, zostało 26 (10 Piotr, 10 Claude, 6 Ewa). Od 28.12 wykreślone 12 z 35 punktów, doszło 7 nowych.
+> Stan 2026-12-30: 63 z 88 gotowe, zostało 25 (9 Piotr, 10 Claude, 6 Ewa). Od 28.12 wykreślone 12 z 35 punktów, doszło 7 nowych.
 > Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
 > Rzeczy zrobione pominięte. Szczegóły punktów są w `backlog.md`. To materiał do wykresu / tabeli, o którą prosił Piotr.
 > Podział na „31.12” i „później” to propozycja Claude tam, gdzie Piotr nie podał terminu.
