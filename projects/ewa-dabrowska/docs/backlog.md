@@ -662,8 +662,8 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [x] Rysunki wszystkich prac i zdjęcia, które były w projekcie (28.12). Wybór czeka na ocenę Piotra.
 - [ ] Większe zdjęcia od Ewy: patrz `lista-zdjec.md`.
 - [ ] Piotr: przejrzeć 20 opisów po angielsku (https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD), potem zgoda Ewy na treść. Ewa: czy Wszechkarmicielka to praca z wystawy „Żywiciało”.
-- [ ] Rzeźby kameralne: propozycja opisu, krótkiego zdania i materiałów czeka na „tak” Piotra (30.12, decisions.md); potem wpisać do CMS `SMqnlHaFC`.
-- [ ] Od Ewy: opisy (Description): rzezby-kameralne, szerszy dla panstwo-gabczakowie; Short text: rzezby-kameralne, panstwo-gabczakowie; status i partnerzy prac.
+- [x] Rzeźby kameralne: opis, krótkie zdanie i materiały wpisane do CMS (Piotr 30.12, decisions.md). Rok 2025 bez zmian.
+- [ ] Od Ewy: opisy (Description): szerszy dla panstwo-gabczakowie; Short text: panstwo-gabczakowie; status i partnerzy prac.
 - [x] Kłos: miejsce w CMS poprawione z „Zawoja” na „Stary Bubel, Poland” (Piotr, 30.12).
 - [x] ✅ 30.12: robocza 4 i stary szablon `/work-archive` usunięte (decisions.md), nieopublikowane.
 - [ ] Partners przy 2 oraz 4 i więcej partnerach: układ do ustalenia.

@@ -5,13 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2026-12-30 - Rzeźby kameralne: roboczy opis po angielsku - 🟡 propozycja, czeka na „tak” Piotra (w CMS nic nie zmienione)
+## 2026-12-30 - Rzeźby kameralne: roboczy opis po angielsku - ✅ w CMS (Piotr: „Tak”), NIEOPUBLIKOWANE
 - **Piotr** przysłał polski tekst (wcześniej tego dnia odłożony): `content/sources/rzezby-kameralne-opis-2026-12-30.md`. Praca w CMS: `SMqnlHaFC`.
 - **Description (407 znaków, 2 akapity; oryginał w pierwszej osobie, tu w trzeciej jak w innych pracach):**
   - This series centres on the human head and draws on early art and the forms of Olmec culture. What interests the artist is a compact, simplified form and its expressive power.
   - Most of the sculptures are made of wood, others of bronze and acrylic resin. Some begin without a 3D model. The series is still open: more heads and fragments of the body are planned, some of them more abstract, in various materials.
 - **Short text (89 znaków):** An ongoing series of heads, where the material sometimes leads the way to the final form.
-- **Różnice z CMS:** Materials „lime wood” i Material (project page) „Lime wood”, a tekst podaje głównie drewno oraz brąz i żywicę akrylową; propozycja: „wood, bronze, acrylic resin” / „Wood, bronze, acrylic resin”. Rok w CMS 2025, a rzeźby w portfolio mają lata 2020-2025 i cykl trwa: rok do potwierdzenia, na razie bez zmian. W portfolio jest żywica, brązu nie ma. Na zdjęciach w galerii samo drewno.
+- **Różnice z CMS:** Materials „lime wood” i Material (project page) „Lime wood”, a tekst podaje głównie drewno oraz brąz i żywicę akrylową; zmienione za zgodą Piotra na „wood, bronze, acrylic resin” / „Wood, bronze, acrylic resin”. Rok w CMS 2025, a rzeźby w portfolio mają lata 2020-2025 i cykl trwa: rok do potwierdzenia, na razie bez zmian. W portfolio jest żywica, brązu nie ma. Na zdjęciach w galerii samo drewno.
+- Zrzuty canvasu w 3 szerokościach bez zastrzeżeń, Preview niesprawdzone. Zdanie o głowach stoi między dwoma zdjęciami leżącej bogini (Photo 1 i 2); zmiana zdjęć do decyzji Piotra.
 
 ## 2026-12-30 - Zdjęcie w Materials na About: podmienione na oryginał
 
