@@ -4,14 +4,14 @@
 > Po zmianie punktu popraw listę niżej oraz dane w `tools/mapa/build.py` (`AREAS`, `STAGES`, `TERAZ`, `KURS`, `STAN`), uruchom `python3 build.py plik.html` (obrazek na telefon: `node obrazek.js plik.html obraz.png`)
 > i zaktualizuj ten sam artefakt (slug `801b21ea-881b-456f-93b8-680f47db03a7`).
 >
-> Stan 2026-12-30: 61 z 88 gotowe, zostało 27 (11 Piotr, 10 Claude, 6 Ewa). Od 28.12 wykreślone 12 z 35 punktów, doszło 7 nowych.
+> Stan 2026-12-30: 62 z 88 gotowe, zostało 26 (10 Piotr, 10 Claude, 6 Ewa). Od 28.12 wykreślone 12 z 35 punktów, doszło 7 nowych.
 > Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
 > Rzeczy zrobione pominięte. Szczegóły punktów są w `backlog.md`. To materiał do wykresu / tabeli, o którą prosił Piotr.
 > Podział na „31.12” i „później” to propozycja Claude tam, gdzie Piotr nie podał terminu.
 > **[K nr]** = warunek zaliczenia KLIKA (`zaliczenie-klika.md`). **(st.)** = temat ze starszej listy, przypomniany 22.12.
 
 ## Najważniejsze przed końcem 31.12 (stan 30.12)
-- **Piotr:** obejrzeć nową About, logo w pasku i intro na Work (na żywo od 30.12, 11:31); zgoda na ostatnią publikację późniejszych zmian; potem iPhone.
+- **Piotr:** obejrzeć nową About i logo w pasku (na żywo od 30.12, 11:31); zgoda na ostatnią publikację późniejszych zmian; potem iPhone.
 - **Claude:** tytuły i opisy podstron, struktura i nazwy warstw, hover na pozostałych przyciskach, test 1920-390.
 - **Ewa:** e-mail, zgoda na bio i opisy, rok Kłosa. Wiadomość do Ewy przygotowana 28.12, nie wiadomo, czy wysłana.
 
@@ -19,7 +19,7 @@
 Cytat na Home; „Read more” do About; zdjęcia z Dysku Ewy; animacje strony pracy sprawdzone w Preview; lista podpunktów na About (nowy układ); próby na About; zakończenie About; wyrównanie tekstu na telefonie; Previous / Next klikalne w całości; plan Basic i publikacja (29.12); linki do Instagrama i Facebooka (30.12).
 
 ## Nowe od 28.12
-Practice (rysunek do Land Art, śpiewaczki; ✅ 30.12 Piotr: „Zostają, jest ok”); ocena Pełzaczy i intro na Work; przegląd 20 opisów; ocena nowej About; tekst Themes; zgoda na kolejną publikację; iPhone / Safari.
+Practice (rysunek do Land Art, śpiewaczki; ✅ 30.12 Piotr: „Zostają, jest ok”); ocena Pełzaczy i intro na Work (✅ 30.12 Piotr: „Jest ok”); przegląd 20 opisów; ocena nowej About; tekst Themes; zgoda na kolejną publikację; iPhone / Safari.
 
 ## Home
 | Co | Kiedy |

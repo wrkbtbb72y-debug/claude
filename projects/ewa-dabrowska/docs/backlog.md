@@ -10,7 +10,7 @@
 - [ ] Pasek nawigacji przy szerokości 320 px (najwęższe telefony): „Contact” wychodzi poza ekran (widać w Preview na stronie pracy, 28.12).
 - [x] ✅ 29.12 naprawione, nieopublikowane (link `/#page-top`). Kliknięcie logo na przewiniętej Home nie wraca na górę strony (Preview i żywa strona, 1200 px, 29.12; link `/#hero`).
 - [ ] (30.12 Piotr przyjął wygląd i ruch, zostaje tylko Safari) Practice na Home: obejrzeć w Preview i w Safari ruch śpiewaczek i dzika (animacja w SVG, `decisions.md` 28.12).
-- [ ] Work, intro: ruch większej świnki - ocena Piotra i sprawdzenie w Safari (`decisions.md` 30.12).
+- [ ] (30.12 Piotr przyjął ruch postaci, zostaje tylko Safari) Work, intro: ruch większej świnki - sprawdzenie w Safari (`decisions.md` 30.12).
 - [ ] Nowa skala Serif (M, S, L) wprowadzona na próbę: Piotr ogląda. Sprawdzić w Preview ciemniejący lead na About i start animacji nazwy pracy na tablecie.
 - [x] Dwa style miały nazwę „Serif XL”: styl hero (132 px) to od 28.12 Serif XXL.
 
