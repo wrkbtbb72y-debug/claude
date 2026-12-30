@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Rzeźby kameralne: 6 małych zdjęć w polu Gallery podmienionych na duże - NIEOPUBLIKOWANE
+
+- Piotr: „Zobacz, które z tego folderu można podmienić” (folder `wetransfer/images/Rzeźby kameralne`, 10 plików KPO). Praca `SMqnlHaFC`, pole Gallery `FWmJ_rvoi` (niewidoczne na stronie). Kolejność i alty bez zmian.
+- Było → jest: `vqvIVgmP` → `9wzKFKXz` (panna z kokiem KPO_1), `zP0Afu2c` → `DJF8auW5` (panna KPO_2), `r1czlr4h` → `WE07JrMF` (płaskorzeźba KPO_2), `8W6CSGC8` → `92DQH93o` (głowa olmecka KPO_1), `NnYc0p6J` → `IGxMYUZM` (olmecka KPO_2), `KkD0WUK4` → `TURtBLsdb536vmCv4QRU0Kzi3w.jpg` (bogini od tyłu KPO_2, 2400 x 1600, nowy plik). Pięć pierwszych dużych plików było już w CMS przy ukrytych pracach.
+- Nie podmienione: `UaR431MJ` (bogini od strony głowy), bo duża wersja `kO6QeKt4` już jest w tej galerii.
+- Brak dużych plików: `Gwc2NQtH` (głowa z jesionu z przodu), `Z2ilzsFI` (jej profil), `N2hlGl4c` (sosnowa głowa z sękami). Piotr ma podesłać, jeśli je ma.
+- Zdjęcia widoczne na stronie pracy są zrobione z plików z tego folderu, wystarczą.
+
+---
+
 ## 2026-12-30 - Podkreślenie linków Instagram i Facebook w stopce: kolor tekstu, 1 px niżej - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 - **Piotr:** podkreślenie na hover ma być tego samego koloru co tekst linków i jeden piksel niżej.
 - Nowy styl linku „Footer Social Link” (`KtRbtOFk8`), tylko dla `fn5hDUUXT` i `ryraGTSmK`: kopia „Breadcrumb Link”, na hover podkreślenie w Text Black (`2f9d9b90…`, jak tekst), offset 2 px (domyślny „auto” wypadał ok. 1 px).
