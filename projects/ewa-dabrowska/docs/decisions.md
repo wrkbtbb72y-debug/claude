@@ -6825,3 +6825,12 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
 - Naprawa: odtworzony wariant „Navi footer” jako kopia Navi black (ciemne logo i linki, bez tła), kreska Navi-line ELZCLCOFm z kryciem 0,2 jak dawniej. Nowe ID `ruXG2MEsM` (starego nie da się przywrócić). W override zmieniona tylko ta jedna stała na nowe ID, logika bez zmian.
 - Lekcja: przed usunięciem wariantu sprawdzić też pliki kodu (overrides) pod kątem jego ID.
 - Do sprawdzenia w Preview na wszystkich szerokościach.
+
+## 2026-12-30 - Home, telefon: dół hero nad paskiem adresu przeglądarki
+
+- Zgłoszenie Piotra: na iPhonie (Safari) pasek adresu przycina strzałkę w dół i ikony social media w hero. Ma być bez kodu.
+- Próba 1 (85vh, zgoda Piotra, była na żywo od 19:57 UTC): hero za krótkie, pod spodem od razu biały pasek. Odrzucone (Piotr: „skróciła się za bardzo”). Błąd był w przeliczeniu: 100vh na tym iPhonie to ok. 735 px (nie 793), nad paskiem widać ok. 695 px.
+- 94vh nie wybrane: pasowałoby tylko do tego jednego telefonu (z wyliczeń: na iPhonie SE i w starszym Safari ikony dalej byłyby pod paskiem).
+- **Zrobione (ED Official, tylko Phone, Home i `/home-about-proba`):** Hero znów 100vh, min-height 600 px (było 680). `bottom elements` (Home `lMfzssFrBjmG4wNrd5`, próbna `J6JdLWRkSaImWRQMEo`): przypięte od dołu 96 px zamiast środka na 95,25%. Rzeźba `photo` (`lMfzssFrBMFrVu5cTi`, `J6JdLWRkStJ3spFRxZ`): wysokość 75%, max 516 px (było stałe 516,5 px), żeby na niskich ekranach nie wchodziła na nagłówek.
+- Desktop i Tablet bez zmian. Wersja z 96 px nieopublikowana.
+- Zasada na przyszłość: przy hero 100vh na telefonie dolne elementy trzymać ok. 96 px nad dołem, bo pasek adresu ma stałą wysokość w px, a nie w vh.
