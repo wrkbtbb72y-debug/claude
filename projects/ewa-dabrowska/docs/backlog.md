@@ -85,7 +85,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - [x] ✅ 2026-12-29 Układ About wybrany i zbudowany na `/about-robocza` (`udbQn9qUn`, `decisions.md`).
 - [x] ✅ 30.12 Nowe About jest oficjalną stroną `/about` (stara usunięta).
 - [ ] About: czy wyśrodkować duże teksty i przenieść Taniec deszczu pod listę także na desktopie (pytanie do Piotra 30.12).
-- [ ] About po publikacji: sprawdzić link Contact (w Preview nie przewija na żadnej stronie).
+- [ ] About po publikacji: sprawdzić link Contact (w Preview nie przewija, na żywej starszej wersji działa; ustawienia poprawne).
 - [ ] About: decyzja o Themes (tekst w decisions.md, 30.12) i o trzech kopiach obok strony (Stado, Kłos, Phone).
 - [ ] About: znaleźć nowe miejsce dla rysunku świni z prosiętami (All-Nourisher, ukryty 29.12: `PS1CJ6KKO` komputer i tablet, `lPtX8rpHc` telefon).
 - [ ] About: Piotr ocenia nowy ruch na próbie w Materials; potem Media, Biography, Recognition (`decisions.md` 29.12).
