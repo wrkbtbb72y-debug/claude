@@ -27,7 +27,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - [ ] Czy All-Nourisher należy do „Nourbody”.
 - [ ] Solar Creature: opis, role partnerów (Organiser / Organiser / Partner), zgoda na logotyp Centrum Myśli Jana Pawła II.
 - [ ] Robocza About: angielskie bio, ENTRY (nagroda czy stypendium), La Forêt Monumentale (udział w konkursie, nie nagroda), zdjęcie z pracowni.
-- [ ] Ear of Grain: miejsce, Zawoja czy Bug Meadow.
+- [x] Ear of Grain: miejsce to Stary Bubel (Piotr, 30.12); „Bug Meadow” zostaje w Locations.
 
 ## Zdjęcia do wszystkich prac (2026-12-29)
 **Jedna lista: `lista-zdjec.md`** (podmienić, dodać, znaleźć, podpisy). Nowe braki dopisywać tam. Wybór zdjęć i grafik: `content/wybor-zdjec-i-grafik.json`.
@@ -644,7 +644,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [x] Rysunki wszystkich prac i zdjęcia, które były w projekcie (28.12). Wybór czeka na ocenę Piotra.
 - [ ] Większe zdjęcia od Ewy: patrz `lista-zdjec.md`.
 - [ ] Piotr: przejrzeć 20 opisów po angielsku (https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD), potem zgoda Ewy na treść. Ewa: czy Wszechkarmicielka to praca z wystawy „Żywiciało”.
-- [ ] Od Ewy: opisy (Description): klos, rzezby-kameralne, szerszy dla panstwo-gabczakowie; Short text: rzezby-kameralne, klos, panstwo-gabczakowie; rok Kłosa; status i partnerzy prac.
-- [ ] Sprzeczność: Kłos ma w CMS Location „Zawoja, Poland”, a na kafelku i mapie „Bug Meadow”. Do potwierdzenia u Ewy. 30.12: tekst od Piotra mówi „Stary Bubel” nad Bugiem, więc Zawoja jest najpewniej błędem; czeka na zgodę Piotra na poprawkę (razem z opisem, Janem Sajdakiem i wysokością, zob. decisions.md).
+- [ ] Od Ewy: opisy (Description): rzezby-kameralne, szerszy dla panstwo-gabczakowie; Short text: rzezby-kameralne, panstwo-gabczakowie; rok Kłosa; status i partnerzy prac.
+- [x] Kłos: miejsce w CMS poprawione z „Zawoja” na „Stary Bubel, Poland” (Piotr, 30.12).
 - [x] ✅ 30.12: robocza 4 i stary szablon `/work-archive` usunięte (decisions.md), nieopublikowane.
 - [ ] Partners przy 2 oraz 4 i więcej partnerach: układ do ustalenia.

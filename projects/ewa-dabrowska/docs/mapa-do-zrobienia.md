@@ -53,8 +53,8 @@ Practice (rysunek do Land Art, śpiewaczki; ✅ 30.12 Piotr: „Zostają, jest o
 | Zakładki Słonecznego Stwora: klient (potwierdzić Centrum Myśli Jana Pawła II), wymiary, artykuły | 31.12, od Ewy |
 | Zleceniodawca do każdej pracy (zakładka Partners, z logotypem) | od Ewy |
 | Sekcja o lokalizacji na 4 stronach (Herd, Słoneczny Stwór, Pełzacze, Kłos) | 31.12 |
-| Opisy prac: 28.12 w CMS propozycje po angielsku w 20 pracach (z portfolio, do 420 znaków), czekają na Piotra i zgodę Ewy; brak: Kłos, Rzeźby kameralne **[K 3]** | 31.12 |
-| Krótkie teksty: brak w 3 pracach (Kłos, Rzeźby kameralne, Państwo Gąbczakowie) **[K 3]** | 31.12 |
+| Opisy prac: 28.12 w CMS propozycje po angielsku w 20 pracach (z portfolio, do 420 znaków), czekają na Piotra i zgodę Ewy; 30.12 doszedł Kłos (zaakceptowany przez Piotra); brak: Rzeźby kameralne **[K 3]** | 31.12 |
+| Krótkie teksty: brak w 2 pracach (Rzeźby kameralne, Państwo Gąbczakowie) **[K 3]** | 31.12 |
 | (st.) 10 widocznych prac bez galerii, większość bez pionowego zdjęcia | 31.12: ukryć puste miejsca; zdjęcia później |
 | (st.) Autorzy zdjęć: podpisani tylko przy Stadzie i Homo Empathicus | zebrać od Ewy |
 | (st.) Filmy na stronach prac, animacja poklatkowa, znaczek kategorii, zdjęcie na hover przy Previous / Next | później |
