@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Home (Phone): skok kafelków w dół przy wjeździe naprawiony; kropka po „sound” usunięta (ED Official) - ✅, NIEOPUBLIKOWANE
+
+- **Piotr (nagranie z iPhone'a, żywa strona):** kafelki na początku ruchu robią nagły ruch w dół. Zastępuje ustawienia triggerów z wpisu niżej.
+- **Przyczyna:** 100vh na iPhonie to wysokość z ukrytym paskiem Safari, a efekt z viewport **end** liczy od aktualnie widocznej wysokości. Różnica (ok. 40 px) sprawiała, że ruch „wjazdowy” trwał jeszcze chwilę po przyklejeniu sceny i kafelki jechały w dół.
+- **Poprawka (tylko Phone):** viewport **start** we wszystkich 11 kafelkach, trigger photos entry `pjIeaPDbK` leży 100vh nad sekcją (centerAnchorY -15,15 %), trigger photos pinned `Gzw5d78js` top 0. Zakresy nie zależą już od paska Safari. Ostatnie y przywrócone (-891 / -1533 / -1125 / -2057 / -2029); działa dopiero, gdy sekcja jest poza ekranem. Back 4 dalej startuje z -662.
+- **Zasada:** na telefonie przy sticky + onScrollTarget używaj viewport start i triggerów w vh, nie viewport end.
+- **Sprawdzone:** symulacja co 20 px scrolla (100vh = 735, widoczne 695 i 735): przed poprawką 16 px w dół, po poprawce 0 px i równe tempo. Preview 390 × 760 dobre. Na prawdziwym iPhonie dopiero po publikacji.
+- **Napis:** „A multidisciplinary art exploring sculpture, ecology, and sound” bez kropki na końcu, wszystkie breakpointy, także `/home-about-proba`.
+
 ## 2026-12-30 - Home (Phone): kafelki w drugiej sekcji ruszają od wjazdu sekcji, jak na innych breakpointach (ED Official) - ✅, NIEOPUBLIKOWANE
 
 - **Piotr:** „moment startu na mobile jak na pozostalych breakpointach”. Wcześniej na Phone kafelki stały, aż góra sekcji doszła do góry ekranu. W notatkach nie było powodu dawnego ustawienia.
