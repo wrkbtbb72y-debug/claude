@@ -5,7 +5,19 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2026-12-30 - Rzeźby kameralne: warianty slajdera z pionowymi zdjęciami - 🟡 czeka na wybór Piotra
+## 2026-12-30 - Rzeźby kameralne: w slajderze ciemne tło, na telefonie pionowe oryginały - NIEOPUBLIKOWANE
+
+Piotr (15:03): „Zrób tak, ale to rozwiązanie na razie zastosujmy tylko na tej stronie Wybranego projektu.” Na inne prace nie rozszerzać bez jego prośby.
+
+- **Komputer i tablet:** pole Project page gallery `LQu8DwI5z` ma 4 pliki 2400×1600, pionowe zdjęcie z dodanym ciemnym tłem po bokach: `QPmaYz19` (głowa olmecka), `qw4ZEqSq` (głowa z kokiem z boku), `hZ8xTht5` (długa twarz na wprost), `JI1qiJJA` (długa twarz z boku). Były: `mH1tqDQ3`, `3MAFYofs`, `2I2RIM4f`, `X8WoxbID`.
+- **Telefon:** nowe pole CMS **Project page gallery (phone)** `zXHYPZnk_` (obrazek `meK_jemcv`), te same ujęcia w pionie: `WUIT3HpG`, `Sg2W9e8H`, `Moq1oWsJ`, `lVVzS1tb`. Wypełnione tylko w tej pracy.
+- **Szablon `U0KYpEZeK`:** w `fKsVgOpXJ` nowa ramka „zdjęcia na telefon (z CMS, tylko Phone)” `Gi3mdWaOd` ze zdjęciem `GELRW_Y1O`. Widoczna tylko na Phone i tylko, gdy pole jest wypełnione; wtedy zwykły „ekran” `Ps2q9cA6s` jest na Phone ukryty. Puste pole = wszystko jak dotąd.
+- Ograniczenie: działa w pracach, które mają w slajderze co najmniej 4 zdjęcia (rząd 1-3 zdjęć `kobXYFhuE` nie ma tej wersji).
+- Sprawdzone w Preview: 1512, 810, 390. Inne prace na 390: The All-Nourisher (slajder, 5 swoich zdjęć) i Planetnik (bez slajdera), bez zmian.
+
+---
+
+## 2026-12-30 - Rzeźby kameralne: warianty slajdera z pionowymi zdjęciami - wybrane i zrobione (wpis wyżej)
 
 Piotr (14:49): prawie wszystkie zdjęcia tej pracy są pionowe, a slajder pokazuje poziome wycinki; prosi o warianty. Strona bez zmian, obrazki: `/mnt/project-files/ewa-dabrowska/slajder-pionowe-warianty/`.
 
