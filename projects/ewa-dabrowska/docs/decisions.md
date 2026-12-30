@@ -6777,3 +6777,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 - Poprawka (Piotr 30.12, 19:04): „nie na tablet i mobile, ale na desktop i tablet”. Kropki: Desktop, Tablet i Tablet landscape wł., Phone S wył. (oba szablony). Uwaga o szerokości przy 320-390 px nieaktualna, bo na telefonie kropek nie ma.
 - Poprawka (Piotr 30.12, 19:05): odstęp kropka-napis 8 px (kropka left -12 px, we wszystkich wariantach Nav link). Warstwa nazywa się teraz „kropka (komputer i tablet)”.
+- Poprawka (Piotr 30.12, 19:05): kropki mają krycie 60% (we wszystkich stanach linku), napisy bez zmian.
