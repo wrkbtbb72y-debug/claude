@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Ikona Facebooka w stopce: „f” dalej od prawej krawędzi ramki - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- Litera „f” przesunięta w lewo o 1 px przy 20 px (1,2 w siatce 24). Kształt i wielkość litery, ramka i kolor bez zmian. Plik: `content/ikony/facebook-stopka.svg`.
+- Podmieniona maska w `vLnP2vZwM` (szablon Navi-Footer, repliki dziedziczą). Ta ikona jest tylko w stopce na telefonie; w hero na Home jest inna (samo „f” bez ramki), bez zmian.
+- Sprawdzone w Preview na 390 px. Powrót: maska `TxrxzflbGLrBFQqmOQ5CV1t0k.svg`.
+
 ## 2026-12-30 - Pasek nawigacji: Work, About i logo otwierają stronę od razu od góry, bez przewijania - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 - **Prośba:** po Contact (przewinięcie do stopki) klik w inny link paska ma po prostu pokazać stronę, bez przesuwania w górę. Zastępuje „płynny powrót na górę” w pasku z 25.12 i „logo płynnie wraca na górę” z 29.12.
 - **Przyczyna:** linki prowadziły do kotwic na górze stron (`/work#work-intro`, `/about#about-intro`, `/#page-top`) z włączonym Smooth Scroll, więc nowa strona otwierała się przewinięta w dół i jechała w górę ok. 1,3 s. Na tej samej stronie przewija dodatkowo Lenis: łapie każdy link zaczynający się od `#`, także przy wyłączonym Smooth Scroll.
