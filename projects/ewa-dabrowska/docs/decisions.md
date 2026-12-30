@@ -6370,3 +6370,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Piotr 30.12, 11:23-11:24:** nos w pozycjach góra-lewo i góra-prawo zmieniony na kształt z jego dwóch zrzutów (mniej spiczasty, zaokrąglony; odczytany z obrazka względem brwi). Linia pod brodą przy głowie zwróconej w górę usunięta. Szkic i komponent na About (nieopublikowane).
 - **Publikacja (Piotr 30.12, 11:30: „opublikuj to na stronie”):** ED Official opublikowane o 11:31 (wersja 329c7e22a, https://heavy-professionals-102233.framer.app). Publikacja objęła wszystkie czekające zmiany (10 pozycji: Navi-Footer, Home, /about, /work, /work/:slug, grafika About, Kłos, Nav link, navi-top, element CMS pelzacze). Bez błędów. Sprawdzone na żywo: Ewa na /about obraca głowę za kursorem. Poprzednia wersja do przywrócenia: 410ebfa81.
 - **Piotr 30.12, 12:21:** nos przy głowie prosto w górę jak na jego grafice („<” z krótką stopką w prawo, od wysokości oczu) zamiast „^” z grzbietem. Pozostałe pozycje bez zmian. Szkic i komponent na About; NIEOPUBLIKOWANE (zgoda z 11:30 dotyczyła poprzedniej wersji).
+
+## 2026-12-30 - Górny pasek: bez stałego podkreślenia linku bieżącej strony
+
+- Piotr: nie robimy stałego podkreślenia linku bieżącej strony (np. Work na /work). Kreska tylko na hover.
+- Instancje Work `KrWWx0PoC` i About `UijgVUvAT` w navi-top `kXt1_NbzS` mają teraz zawsze wariant Zwykły `n4Ke_B5xJ` (wcześniej wariant zależał od zmiennych `mA6kZD9vq` / `ItyQbQ2SQ`: prawda = Podkreślony). Zmienne i wariant Podkreślony `n2Rw9aHSJ` zostały w projekcie, nieużywane (do ewentualnego usunięcia przy porządkach).
+- Sprawdzone w Preview (1200 i 390, /work, /about, strona pracy): brak kreski w spoczynku, hover działa jak wcześniej. Nieopublikowane.
