@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Wszechkarmicielka: ładniejsze zdanie w opisie (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- **Piotr:** zamiast „It was shown at the…” coś ładniejszego, np. „Presented at…”.
+- CMS Works `HyQHTegat`, pole Description. Przed: „It was shown at the Centre of Polish Sculpture in Orońsko in 2024.” Po: „In 2024, it was presented at the Centre of Polish Sculpture in Orońsko.”
+- W opisach innych prac tego zwrotu nie ma. Obejrzane na canvasie na 3 szerokościach.
+
 ## 2026-12-30 - Strona pracy: rysunek linearny 8 px wyżej nad zdjęciem - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 
 - Statement section `pX0dicp1E`: dolny padding 5/5/4 → 13/13/12 px (komputer / tablet / telefon).
