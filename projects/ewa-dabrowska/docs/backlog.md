@@ -638,6 +638,7 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 
 ## Strona projektu z CMS (2026-12-28)
 - [x] ✅ 28.12 Preview nowej strony `/work/:slug` na 3 szerokościach (decisions.md).
+- [ ] Po publikacji: Contact, a potem Work / About / logo: strona ma się pojawić od góry bez przewijania (decisions.md 2026-12-30).
 - [ ] Po publikacji: czy Contact w menu i „Back to Top” przewijają stronę (28.12 wieczorem Back to Top działa w Preview na About; Contact niesprawdzony).
 - [x] Rysunki wszystkich prac i zdjęcia, które były w projekcie (28.12). Wybór czeka na ocenę Piotra.
 - [ ] Większe zdjęcia od Ewy: patrz `lista-zdjec.md`.

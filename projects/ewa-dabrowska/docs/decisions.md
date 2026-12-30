@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Pasek nawigacji: Work, About i logo otwierają stronę od razu od góry, bez przewijania - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- **Prośba:** po Contact (przewinięcie do stopki) klik w inny link paska ma po prostu pokazać stronę, bez przesuwania w górę. Zastępuje „płynny powrót na górę” w pasku z 25.12 i „logo płynnie wraca na górę” z 29.12.
+- **Przyczyna:** linki prowadziły do kotwic na górze stron (`/work#work-intro`, `/about#about-intro`, `/#page-top`) z włączonym Smooth Scroll, więc nowa strona otwierała się przewinięta w dół i jechała w górę ok. 1,3 s. Na tej samej stronie przewija dodatkowo Lenis: łapie każdy link zaczynający się od `#`, także przy wyłączonym Smooth Scroll.
+- **Zmiana (natywnie):** Work → `/work`, About → `/about`, logo → `/` (navi-top `kXt1_NbzS`, wszystkie warianty), Smooth Scroll wyłączony. W `Nav link` `NPrBuaq0c` nowa zmienna „Smooth scroll” `gYJaIDorH` (domyślnie nie; tak tylko w Contact `kZ7U22Yud`).
+- **Zasada:** link paska do strony ma być bez kotwicy, inaczej wróci przewijanie. Contact i Back to Top bez zmian (płynne).
+- **Dotyczy każdego kliknięcia w pasku**, nie tylko po Contact: Framer bez kodu nie rozróżnia, skąd ktoś kliknął. Na bieżącej stronie: natychmiastowy skok na górę, bez ponownego ładowania i animacji wejścia.
+- **Sprawdzone:** pomiar pozycji scrolla na obecnej żywej stronie z podmienionymi w locie linkami (1200 i 390): Work, About i logo, z innej i z tej samej strony, bez animacji. Podgląd Framera (974): About z przewiniętej About oraz Work i logo z innej strony od razu od góry. Telefonu i desktopu w podglądzie nie oglądano (te same ustawienia). Contact działa w podglądzie tylko czasami, także na starych ustawieniach. **Po publikacji:** kliknąć raz Contact, potem Work.
+- **Powrót:** poprzednie adresy z kotwicami i „Smooth scroll” = tak.
+- Kotwica `page-top` `b7Jg4KaC8` na Home nie jest już używana przez logo (zostaje).
+
 ## 2026-12-30 - Work, intro: większa świnka zwraca głowę i macha ogonkiem - ✅ we Framerze, NIEOPUBLIKOWANE, czeka na ocenę Piotra
 - **Prośba Piotra:** osobna animacja większej świnki na Work, taka jak na Home, tylko bez podnoszenia nóg.
 - **Zrobione:** ten sam ruch i rytm co na Home (cykl 6 s: obrót głowy do widza, trzy machnięcia ogonkiem, powrót). Pominięte unoszenie tułowia, bo to ono wydłużało nogi na Home. Tułów i nogi stoją. Pierwszy obrót ok. 2,9 s po wejściu, po pojawieniu się grafik intro. Świnka na Home i mała świnka bez zmian.
