@@ -5,6 +5,18 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Rzeźby kameralne: nowe zdjęcie w Details i pełna szerokość pierwszego zdjęcia
+
+Prośby Piotra (14:34 i 14:35). CMS ED Official, praca `SMqnlHaFC`, nieopublikowane.
+
+- **Details (pionowe):** głowa z kokiem, `9wzKFKXzlPEkhRhMbRi8UnA6w5E.jpg` (KPO_1). Było: `kO6QeKt4iL4fP2UZLUobIFZA.jpg` (bogini od strony głowy), zostaje w Gallery.
+- **Photo 1 (pierwsze duże):** `MXiHKAwDreUwZygQXvpxtuHQs.jpg` (2400×2000). Było: plik o początku nazwy `qqXAad38c5n4JDU2BGvXANqhLA.jpg`, przycięty po bokach o ok. 6% z lewej i 4% z prawej względem oryginału.
+- Oryginał (bogini KPO_1, 3:2) ma pełną szerokość, ale ramka na tablecie i telefonie jest wyższa niż 3:2 i znów cięłaby boki. Dlatego do pliku dodano u góry i u dołu po 200 px ciemnego tła (odbicie lustrzane brzegu zdjęcia). Samo zdjęcie w środku bez zmian.
+- Sprawdzone w Preview: 1512, 810, 390.
+- To samo ujęcie głowy z kokiem (zbliżenie) jest też pierwsze w slajderze. Do decyzji Piotra.
+
+---
+
 ## 2026-12-30 - Rzeźby kameralne: 6 małych zdjęć w polu Gallery podmienionych na duże - NIEOPUBLIKOWANE
 
 - Piotr: „Zobacz, które z tego folderu można podmienić” (folder `wetransfer/images/Rzeźby kameralne`, 10 plików KPO). Praca `SMqnlHaFC`, pole Gallery `FWmJ_rvoi` (niewidoczne na stronie). Kolejność i alty bez zmian.
