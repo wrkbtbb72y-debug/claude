@@ -28,6 +28,9 @@ Kontener nawigacji: 1168px (16px marginesu na 1200). Hero: padding `60px 40px 0 
 Pasek „Explore projects”: wysokość 59px, padding poziomy 100px.
 **Pasek nawigacji (navi-top, ED Official): 60 px na wszystkich breakpointach** (od 2026-12-21, Piotr: niższe tło po zmniejszeniu logo; wcześniej 68 px) (Phone od 2026-12-16, Desktop / Tablet od 2026-12-17; prośby Piotra; wysokość ustawiona na instancji `top-bar` w szablonie Navi-Footer, wszystkie breakpointy). Logo w pasku: 151 × 27 px przy skali 1; od 2026-12-21 zmienna Logo scale na `top-bar` = 0,9 (Desktop, oba Tablety) i 0,86 (Phone), czyli ok. 136 / 130 px (Piotr: mniejsze o ok. 10 %).
 **Boczny margines sekcji:** Desktop 40 px, Tablet 24 px, **Phone 16 px** (od 2026-12-10 wszędzie, było 60 / 32 / 20; 15-16.12 próba z 12 px na Phone, cofnięta).
+**Paddingi są zawsze wielokrotnością 4** (zasada Piotra, 2026-12-30): 4, 8, 12, 16, 20, 24… Nie 13, 17, 21. Wyjątek tylko tam, gdzie
+zaokrąglenie psuje układ (równanie rysunku, wyliczenie efektu przy scrollu); lista wyjątków: `decisions.md` → 2026-12-30 „Paddingi”.
+
 **Kontener `main` nigdy nie ma paddingów** (zasada Piotra, 2026-12-13) - boczne paddingi dostają sekcje w `main`, nie `main`.
 
 **Stała zasada (Piotr, 2026-12-12), oba projekty Framer:** treść każdej podstrony, pasek nawigacji i stopka zaczynają się

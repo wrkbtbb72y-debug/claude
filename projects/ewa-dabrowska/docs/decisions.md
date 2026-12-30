@@ -5,6 +5,44 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Paddingi są wielokrotnością 4 (ED Official) - ✅ (zasada Piotra), NIEOPUBLIKOWANE
+- **Piotr:** paddingi „na tej stronie i innych” bez przypadkowych wartości typu 13, 17, 21; „wszędzie, gdzie się da i nie rozwali to czegoś” wielokrotność 4. Zasada w `design-system.md`.
+- **Zmienione (przed → po; żeby cofnąć, wpisać wartość „przed”):**
+
+| Gdzie | Warstwa | Przed → po |
+|---|---|---|
+| Strona pracy, Desktop i Tablet | Statement section `pX0dicp1E`, dół | 13 → 12 (Phone już 12) |
+| Home, Phone | heading-01 `VmutxADdi`, lewy | 13 → 12 |
+| Home, Phone | wiersze Practice `T72Oxn46J`, `cJC7aZvDb`, `JgaBe5rtS`, `t1gG2KnR5`, góra i dół | 26 → 28 |
+| Work, oba Mobile | Intro `xgvf_nXYu`, dół | 198 → 200 |
+| Work, oba Mobile | work list `Ka5q2LxFK`, góra | 57 → 56 |
+| Work, Mobile small | tło tytułu Locations `Zpxg5FjrB`, dół | 6 → 8 |
+| About, wszystkie | Intro wrapper `DDmSiT2Up`, dół | 81 → 80 |
+| About, Phone | Artist `TmhBGgVWt`, góra | 57 → 56 |
+| About, Phone | Biography `qyoTWdcz_`, dół | 46 → 48 |
+| About, Phone | Recognition `uIxZap3sx`, góra / dół | 135 / 195 → 136 / 196 |
+| Stopka, Phone S | mobile-meta `u_V3Ao59G`, góra | 14 → 16 |
+| Stopka | dymek „copied” `WNLtL7R_V`, góra-dół / boki | 6 / 10 → 8 / 12 |
+| Zakładka (akordeon) `JXG_7P92N` | `quXbfsyEn`, `xNumFbOLY` | 3 / 39 → 4 / 40 |
+| Zakładka (akordeon) | `NhA9lM1Gm`, `p3bJ7u9hN` | 8 / 39 → 8 / 40 |
+| Zakładka (akordeon) | zmienna `ebDJY3oOE`, domyślna (i nieużywane wartości na 3 instancjach) | 23 → 24 |
+| Zakładki pracy `wI8ReI3Da`, Partners | logo `LdSinz7Nu` (D / T / P) | 46 / 19 / 20 → 48 / 20 / 20 |
+| Zakładki pracy, Partners | rola `Ho_IEyzHW` (D / T / P) | 20 / 13 / 13 → 20 / 12 / 12 |
+| Zakładki pracy, Specifications | kolumny `ebDJY3oOE` (D / T / P) | 25 / 16 / 17 → 24 / 16 / 16 |
+| Press - pozycja `QWksBOS9e` | pole źródła `o3B7kdVY3` | 19 / 14 / 14 → 20 / 12 / 12 |
+| Location `WpO_XwqYO`, Phone | tekst i link `DkEtvw9hC`, dół | 6 → 8 |
+
+- **Zostawione celowo (nie zaokrąglać):**
+  - Home: heading-02 `iRHoJAOY3` i podtytuł na tablecie `WBZmTzWqw` (równanie nagłówka), rysunki Practice `DYf_JZBK6`, `jaPxe80yL`, `qFg0hhhyh`, `sDQSi1P2m` (wyśrodkowanie między kreskami).
+  - Work: `f221NCSB3` 114 i `xvrSBsd1Q` 178 (wyliczone z wysokości nagłówka); zakładka Grid / List `FqrLWyQt0` 6 (miejsce na rysowane podkreślenie).
+  - About: `wLhthsokt` 74 / 61 (wyliczenie efektu przy scrollu).
+  - Strzałki przy wierszach `h9NJvw6ak`, `QoT_M69ju`, `yZ59Dx5Si` 6, przycisk maila na tablecie 3,48, hamburger 1, kreska 8,4 (równanie rysunku do tekstu).
+  - Akordeon, wiersz `LsKFh5nZt` 40 / 38 (38 + 2 px zamkniętej treści = 40); ramka mapy na telefonie `lAdKNH005` 10 (kadr i pinezka).
+  - Dymki na mapie `R9mXNEqJ8` i przycisk „See the work” `LYr1HoRY6` 10 / 12 / 10 / 16: Piotr ustawił je równo 21.12, a dymki są wyśrodkowane do pinezki. Możliwe tylko razem z przesunięciem dymków.
+  - Ukryte warstwy zapasowe, nieużywane zmienne i strony Design.
+- **Odstępy (gap) i pozycje bez zmian**, tylko policzone: 70 ustawień gap (najczęściej 10 px × 29 i 6 px × 19) i 89 warstw z pozycją spoza wielokrotności 4.
+- **Sprawdzone:** Preview na 390 px: Home, Work, About i Solar Creature; Solar Creature też na 974 px (cztery zakładki). Desktop 1200 tylko na canvasie (About). Work w Preview nie miał zrzutu „przed” (porównany z canvasem).
+
 ## 2026-12-30 - The All-Nourisher: pięć zdjęć w slajderze, nowe zdjęcie w Details - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 - **Piotr:** do slajdera dodać oba duże zdjęcia ze strony (zostają też na pełnej szerokości) i dwa nowe; nowe pionowe ma też zastąpić zdjęcie w Details section.
 - **CMS `HyQHTegat`:** Project page gallery `LQu8DwI5z`, kolejno: prosięta przy maciorze, Photo 1, siedząca postać z prosiakiem (853 × 1280), cała leżąca maciora (1280 × 853), Photo 2. Portrait `P_XvYd11f` = siedząca postać; w szablonie i na Work to pole zasila tylko Details section.
