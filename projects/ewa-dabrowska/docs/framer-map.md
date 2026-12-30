@@ -1132,20 +1132,22 @@ main x6eNt3Oet
 
 `MKTuKN2Vf`, ramka `nIye_EWX4`: przegląd wszystkich przycisków i linków w 8 sekcjach według wyglądu. Folder komponentów „Buttony” `RZE414gIS`. Szczegóły: decisions.md (2026-12-24).
 
-## `/about-robocza` - nowe About (od 2026-12-29, nieopublikowane)
+## `/about` - oficjalne About (do 30.12 było to `/about-robocza`; nieopublikowane)
+
+**30.12: ta strona jest oficjalnym About.** Stara strona `py5pHOe8e` usunięta (powrót: historia wersji Framera sprzed 30.12, 01:35). Starsze wpisy w dokumentach: „robocza About” = ta strona, „obecne About” (`py5pHOe8e`, breakpointy `wipvX4fZQ` / `PF3Ja7o5P` / `HQkBcs2hP`, kotwica `cS0CZh2Kp`) = usunięta.
 
 Strona `udbQn9qUn`, szablon Navi-Footer `eXZyJj6ik`. Breakpointy: Desktop `LH5uL6AnE`, Tablet `D0sBPJ5bx`, Phone `ZJEvfrc_8`. Main `IKk4Em6J8`.
 
 | Sekcja | Section | Wrapper | Ważne warstwy |
 |---|---|---|---|
 | Intro | `rfnYh_OGL` | `DDmSiT2Up` | jak na `/about` |
-| Artist | `TmhBGgVWt` | `WWy9s1khW` | rząd `gIyXaiMER`, All-Nourisher `PS1CJ6KKO` (D/T, Absolute) |
-| Materials | `GXOezIpH8` | `qIskABzWz` | rząd 1 `qIskABzWz`: zdjęcie `D1FLDcjKU` / `HgzxSUhIL`, tekst sticky `RrauSlQzk` / `DP4MrfdiC`; rząd 2 `p2ZoA4jVL`: Statement `XsMoQjgNR`, Herd `vzXZsQq96` (ukryty na telefonie) |
-| Media | `XsiNztoof` | `Bkr6o7sjy` | tekst `HVFnPLUhp`, zdjęcie `jG6nsee3D`; Singers przeniesiony do Materials (`p2ZoA4jVL`), telefoniczny `b5STRFxDZ` ukryty |
+| Artist | `TmhBGgVWt` | `WWy9s1khW` | rząd `gIyXaiMER` |
+| Materials | `GXOezIpH8` | `qIskABzWz` | rząd 1 `qIskABzWz`: zdjęcie `D1FLDcjKU` / `HgzxSUhIL`, tekst sticky `RrauSlQzk` / `DP4MrfdiC`; rząd 2 `p2ZoA4jVL`: Statement `XsMoQjgNR` (od 29.12 osobna sekcja `JixaDj5Ya`), śpiewacy `a2luhp19d` (jeden SVG `JcLc4l0oa`) |
+| Media | `XsiNztoof` | `Bkr6o7sjy` | tekst `HVFnPLUhp`, zdjęcie `jG6nsee3D`; śpiewacy są w Statement |
 | Biography | `qyoTWdcz_` | `bajpZtFLy` | portret `voa1lqFli`, tekst `f87HaNPbV` |
-| Recognition | `uIxZap3sx` | `JIaeTRUsX` | lista `H3m5PKXNj`, kreska `UNtEZFZsG`, kropka `Kp2DUWdNh`, Rain Dance `aI39HhP0x` (SVG `g4uNx46Q0`); Planetnik `O6CS9WxgA` ukryty |
+| Recognition | `uIxZap3sx` | `JIaeTRUsX` | `Q0YCtspmO` = lista `H3m5PKXNj` + wolne miejsce `a37zWiUcc` z Rain Dance `aI39HhP0x` (SVG `g4uNx46Q0`); kreska `UNtEZFZsG`, kropka `Kp2DUWdNh` |
 
-Triggery intro `eht9duDrU` i kotwica contact `ysBip4qVg` są na końcu main.
+Kotwica contact `ysBip4qVg` jest na końcu main (triggery intro `eht9duDrU` usunięte 30.12, nic ich nie używało).
 
 Paralaksa zdjęć (29.12): ramka z przycinaniem i elementId `photo-<nazwa>`, w środku obraz (fill i alt są na nim, nie na ramce) oraz „trigger holder” z wyzwalaczem 100vh. Efekt: Scroll Transform, viewport end, y: start / pełne wejście / wyjście. Insety to góra/dół w px.
 
@@ -1165,7 +1167,9 @@ Przeliczanie przy Scroll Speed: Top = (prędkość - 100) / 100 × scroll strony
 - **Intro** `DDmSiT2Up`: y koniec -332 / -302 / -63 (było -176 / -158 / -63, stały odstęp). Odstęp kreska-zdjęcie rośnie teraz od ok. 42 do 80 px na komputerze i od 43 do 69 px na tablecie.
 - **The Artist**: sticky top `vdb4HR0K3` 40 / 40 / brak (było 68 / 72); dolny padding kolumny `wLhthsokt` 82 / 67 / 0 (było 80 / 64); trigger słów `cK7eZQPAt` top/bottom -16/216, -20/260, -44/244 (było -44/244, -52/292); `SI7muCe8j` wysokość 236 / 280 / 264 (było 264 / 312). Dolny padding sekcji `TmhBGgVWt` 220 / 132 / 164 (było 160 / 96 / 120). Triggery są we wrapperach, więc paddingu sekcji nie trzeba w nich przeliczać.
 - **Materials** `GXOezIpH8` ma dwa rzędy. Rząd 1 `qIskABzWz`: „Materials photo” `D1FLDcjKU` (padding dolny 0, było 40 / 28) ze zdjęciem `HgzxSUhIL` y 64 → -103 / 64 → -90 / 24 → -37 (było -139 / -120 / -46) i „Kolumna tekstu” `RrauSlQzk` (start, gap 0, padding dolny 49 / 36 / 0; było space-between, gap 188 / 120 / 0) z „Tekst (sticky)” `DP4MrfdiC` (top 40 / 40, telefon Relative). Rząd 2 `p2ZoA4jVL` „Statement wrapper” (nowy; gap 40 / 24, telefon pion 0; padding górny 240 / 205 / 180): Statement `XsMoQjgNR` (jego padding górny teraz 0), ukryty `lPtX8rpHc`, dzik `vzXZsQq96` (szerokość 23,4% / 22,7%, było 73,3% / 60,1% kolumny; telefon ukryty; y 42 → -48 / 40 → -43, było 32 → -69 / 32 → -60) i trigger `sMqtbCHMC` „trigger parallax Statement” (Top i Bottom -800). Dolny padding sekcji na tablecie 208 (było 160).
-- **Taniec deszczu w Recognition (30.12, 02:00):** ramka `aI39HhP0x` „Rain Dance (rysunek, taniec)” w `JIaeTRUsX`, w środku SVGNode `g4uNx46Q0` z animacją zapisaną w SVG (SMIL, bez kodu). Desktop 241×305, right 111, bottom -9; tablet 194×245, right -9, bottom -7; telefon 127×161, right -14, top -128. Generator: `tools/ruch-home/taniec.mjs` (`node taniec.mjs <px na jednostkę> <linia px> > plik.svg`; skale 2.68/1.5, 2.15/1.4, 1.41/1.4). Kopia na „grafiki”: `qk6KEEFnq`. Planetnik `O6CS9WxgA` ukryty na 3 breakpointach.
+- **Taniec deszczu, AKTUALNE położenie (30.12, 01:45):** desktop: na środku wolnego miejsca między końcem listy a prawą krawędzią kolumny (`Q0YCtspmO` poziomo, `a37zWiUcc` 1fr × 1fr, `aI39HhP0x` środek 50 % / 50 %). Tablet i telefon: pod listą, na środku kolumny, odstęp 80 (`Q0YCtspmO` pionowo; `a37zWiUcc` wysokość 245 / 161; sekcja na tablecie ma padding góra/dół 80).
+- **Śpiewacy (30.12):** postacie i usta to jeden SVG `JcLc4l0oa` w `a2luhp19d`; dawny układ z osobnymi ustami `F6cQGiOJt` usunięty. Kopia na „grafiki” `tcFKp_vaZ`.
+- **Taniec deszczu w Recognition (30.12, 02:00), wcześniejszy wpis:** ramka `aI39HhP0x` „Rain Dance (rysunek, taniec)” w `JIaeTRUsX`, w środku SVGNode `g4uNx46Q0` z animacją zapisaną w SVG (SMIL, bez kodu). Desktop 241×305, right 111, bottom -9; tablet 194×245, right -9, bottom -7; telefon 127×161, right -14, top -128. Generator: `tools/ruch-home/taniec.mjs` (`node taniec.mjs <px na jednostkę> <linia px> > plik.svg`; skale 2.68/1.5, 2.15/1.4, 1.41/1.4). Kopia na „grafiki”: `qk6KEEFnq`. Planetnik `O6CS9WxgA` ukryty na 3 breakpointach.
 - **Recognition, kolejność (30.12, 02:00):** w `f71cxANV4` najpierw Award `WgJG2mBrc`, potem ENTRY `Lt0gYiJ7D`; kolumna roku `NLsPgfDBu` (1fr, end): kropka `Kp2DUWdNh` top 11/12/9, kreska `UNtEZFZsG` top 17/18/15 i bottom 37/34/30 (rozciąga się z wierszem), rok `oxHDsXZAD`. Appear: kropka i Award 0 s, kreska, 2018 i ENTRY 0,15 s, dalej 0,3/0,45/0,6. Poprzednio: kropka top 64/62/52, kreska top 37/35/31, wys. 28/27/21, maska `CZxRKNUrSPRSku78qdSsdg0lx0.svg` (nowa: `R3bRQdiYb3ex49ChNx9aD87v9W8.svg`).
 - **Biography, max szerokość tekstu (30.12, 02:00):** nowa ramka `Q8Obp4PzD` „Biography treść” (1fr, max 840, gap 24) w `f87HaNPbV`, w niej nagłówek `TPOuDmwZw` i tekst `KCz99QuOT` (max 840 -> 680, ok. 85-88 znaków w wierszu; telefon bez limitu).
 - **Odstęp kreska intro -> druga sekcja (30.12, 02:00):** padding-top: About `TmhBGgVWt` 0/0/47 -> 20/20/57; Work `Ka5q2LxFK` „work list” (Grid i List) 0/0/47/47 -> 20/20/57/57 (Desktop/Tablet/Mobile small/Mobile large). Widoczny odstęp na desktopie i tablecie ok. 40 -> 60 px.

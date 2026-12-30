@@ -83,7 +83,10 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 **3a. About**
 - [ ] **Dopracować listę podpunktów** (Piotr, 2026-12-27, rozmowa głosowa). Przyjęte: chodzi o wiersze Media / Themes / Materials. Pracuje nad tym Piotr.
 - [x] ✅ 2026-12-29 Układ About wybrany i zbudowany na `/about-robocza` (`udbQn9qUn`, `decisions.md`).
-- [ ] Nowe About: Preview na trzech szerokościach sprawdzone 29.12 (Chrome Piotra), paralaksa zdjęć dodana 29.12; zostaje: ocena Piotra, decyzja o Themes, potem zamiana z obecnym About.
+- [x] ✅ 30.12 Nowe About jest oficjalną stroną `/about` (stara usunięta).
+- [ ] About: czy wyśrodkować duże teksty i przenieść Taniec deszczu pod listę także na desktopie (pytanie do Piotra 30.12).
+- [ ] About po publikacji: sprawdzić link Contact (w Preview nie przewija na żadnej stronie).
+- [ ] About: decyzja o Themes (tekst w decisions.md, 30.12) i o trzech kopiach obok strony (Stado, Kłos, Phone).
 - [ ] About: znaleźć nowe miejsce dla rysunku świni z prosiętami (All-Nourisher, ukryty 29.12: `PS1CJ6KKO` komputer i tablet, `lPtX8rpHc` telefon).
 - [ ] About: Piotr ocenia nowy ruch na próbie w Materials; potem Media, Biography, Recognition (`decisions.md` 29.12).
 - [ ] Kłos: mały rysunek na kafelkach (`sqDUJloxZ`) ma linki wchodzące do środka; zapytać Piotra, czy też poprawić. Makiety w Figmie (`1037:86`, `1037:87`) mają stare linki i brzozy.
