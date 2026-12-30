@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Home, hero: strzałka w dół w kółku porusza się jak w ED robocze, ale o połowę niżej - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- **Piotr:** animacja „tak, jak jest to zrobione” w ED robocze, „ale żeby ta strzałka nie schodziła aż tak nisko”.
+- Ikona `Z_u9WrR25` w kółku `n938il7Qq` (ED Official) ma Loop: y **3 px** (w robocze `fYi_YuEj7`: 6 px), reszta jak we wzorze: mirror, 0,4 s, ease [0.42,0,0.58,1], przerwa 0,6 s, pauza poza ekranem. Kółko stoi. Bez kodu, tablet i telefon dziedziczą z Desktop. ED robocze bez zmian.
+- 3 px to wybór Claude (połowa ruchu); do dolnej krawędzi kółka zostaje ok. 7 px zamiast 4 px. Zmiana: warstwa hero-scroll-arrow-icon → Effects → Loop → Offset Y.
+- Sprawdzone w Preview na 1200, 974 i 390.
+
 ## 2026-12-30 - Linki do Instagrama i Facebooka Ewy - ✅ podpięte w ED Official, NIEOPUBLIKOWANE
 - **Adresy od Piotra:** Instagram https://www.instagram.com/ewa_barylajt/ · Facebook https://www.facebook.com/ewa.dabrowska.3344. Otwierają się w nowej karcie.
 - **Hero na Home:** Facebook `oqScNSEwq`, Instagram w nowej ramce z linkiem `S3IIJtek2` (ikona `aiq7rcXLI` w środku). Wygląd bez zmian.
