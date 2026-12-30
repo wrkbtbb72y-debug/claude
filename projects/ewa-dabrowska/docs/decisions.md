@@ -5,10 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Work: Kłos wyżej tylko w widoku List - ✅ (Piotr), NIEOPUBLIKOWANE
+- **Piotr:** kafelki nie odzwierciedlają chronologii, więc Kłosa przenieść tylko w widoku List, a w układzie kafelkowym zostawić.
+- Lista `uUEzf1run` sortuje teraz po polu CMS **Order** `u1mk5_i6Y` rosnąco (wcześniej brała ręczną kolejność z CMS). Kafelki dalej biorą ręczną kolejność wierszy w CMS i Works column. **Zasada: kolejność na liście = pole Order, kolejność kafelków = kolejność wierszy w CMS.**
+- Order i ukryte Works no.: Kłos 4 (za Herd), prace z dawnych miejsc 4-23 o jeden dalej. `works.csv` tak samo.
+- Previous / Next bez zmian: Kłos dalej między To Myself i Mr and Mrs Sponge (jak w kafelkach).
+- Zrzuty canvasu: lista na komputerze, tablecie i telefonie, kafelki na komputerze bez zmian. Hover wierszy w Preview niesprawdzony.
+- New Species (2018) stoi na końcu listy, za pracami z 2014; niezmienione, Piotr o tym wie.
+
 ## 2026-12-30 - Kłos (Ear of Grain): rok 2026 - ✅ (Piotr), NIEOPUBLIKOWANE
 - **Piotr:** „Przy Kłosie rok 2026”. CMS `pkiJgE0Ya`, Year `M2WFSGrF4` = 2026 (było puste). Rok widoczny na stronie pracy pod miejscem, sprawdzone na zrzutach canvasu w trzech szerokościach.
-- Lista na Work skraca kraje (Poland -> PL) z ręcznej listy miejsc. Dopisane „Stary Bubel, Poland” -> „Stary Bubel, PL” w 5 miejscach (`UhwwNQLsn`, `Vrx8uPONV`, `U4igR1g1e`, `GDnz7L5mr`, `ls3BbgQ4Z`). Każde nowe miejsce w CMS trzeba tam dopisać. Widok listy niesprawdzony w Preview.
-- 🟡 Kolejność bez zmian: Kłos dalej na pozycji 24, między pracami z 2018 i 2014. Zasada z 29.11 (od najnowszych) dałaby mu miejsce 4, za Herd; zmienia to też układ kafelków i Previous / Next. Czeka na decyzję Piotra.
+- Lista na Work skraca kraje (Poland -> PL) z ręcznej listy miejsc. Dopisane „Stary Bubel, Poland” -> „Stary Bubel, PL” w 5 miejscach (`UhwwNQLsn`, `Vrx8uPONV`, `U4igR1g1e`, `GDnz7L5mr`, `ls3BbgQ4Z`). Każde nowe miejsce w CMS trzeba tam dopisać.
 
 ## 2026-12-30 - Strona pracy: paralaksa dużych zdjęć w połowie drogi - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 - **Piotr** po zmniejszeniu o połowę: „jakby w ogóle nie było tej paralaksy”; ma być trochę większa, ale nie taka jak pierwotnie. Zastępuje wartości ruchu z wpisu „mniejsza paralaksa” (niżej), ramka na komputerze zostaje 1.65.
