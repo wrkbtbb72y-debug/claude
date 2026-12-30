@@ -6795,3 +6795,4 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - Poprawka (Piotr 30.12, 19:15): podkreślenie zaczyna się 5 px przed napisem (tor „z ukośnikiem” left 7 px).
 - Poprawka (Piotr 30.12, 19:15): „Links gap” 40 px na Desktop i obu tabletach (oba szablony), telefon 24 px. Przy okazji: kreska podkreślenia w stanach ukrytych odsunięta o 96 px zamiast 64 px (przy Contact wystawał 1 px po wydłużeniu toru).
 - Poprawka (Piotr 30.12, 19:16): ukośnik ma krycie 50%, a po najechaniu (wariant Hover) 100%; płynnie razem z rysowaniem podkreślenia, po zjechaniu wraca do 50%. Link aktywnej strony (Podkreślony) nie ma hovera, zostaje 50%.
+- Poprawka (Piotr 30.12, 19:27): ukośnik zostaje na 50% także po najechaniu (bez 100% na hover).
