@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - The All-Nourisher: pięć zdjęć w slajderze, nowe zdjęcie w Details - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- **Piotr:** do slajdera dodać oba duże zdjęcia ze strony (zostają też na pełnej szerokości) i dwa nowe; nowe pionowe ma też zastąpić zdjęcie w Details section.
+- **CMS `HyQHTegat`:** Project page gallery `LQu8DwI5z`, kolejno: prosięta przy maciorze, Photo 1, siedząca postać z prosiakiem (853 × 1280), cała leżąca maciora (1280 × 853), Photo 2. Portrait `P_XvYd11f` = siedząca postać; w szablonie i na Work to pole zasila tylko Details section.
+- **Poprzednie zdjęcie z Details:** głowa maciory, 740 × 1080, `6zPCU0EtOgW6BaQIHM8A1s481w4.jpg`, zachowane jako ostatnie w polu Gallery `FWmJ_rvoi`.
+- **Szablon:** limit zdjęć w slajderze `fKsVgOpXJ` z 4 na 5 w dwóch miejscach: `zBnjrWXWe` i miara `g3ANCh4hU` (zawsze zmieniać oba). Długość przesuwu i pasek dopasowują się same.
+- **Inne prace bez zmian na stronie:** tylko Animal i New Species miały więcej niż 4 zdjęcia, więc ich niewidoczne (Animal 1, New Species 2) przeniesione z `LQu8DwI5z` do Gallery `FWmJ_rvoi`. Powrót: przenieść z powrotem na koniec galerii strony (pokaże się wtedy piąte).
+- **Preview:** The All-Nourisher na 1249, 850 i 390 px; Animal 1249 px. Ostatnie zdjęcie kończy się ok. 50 px (komputer) i 70 px (tablet) przed prawym marginesem; przy 4 zdjęciach było 10-45 px. New Species nieoglądane, sprawdzone tylko dane.
+
 ## 2026-12-30 - Wszechkarmicielka: ładniejsze zdanie w opisie (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
 - **Piotr:** zamiast „It was shown at the…” coś ładniejszego, np. „Presented at…”.
 - CMS Works `HyQHTegat`, pole Description. Przed: „It was shown at the Centre of Polish Sculpture in Orońsko in 2024.” Po: „In 2024, it was presented at the Centre of Polish Sculpture in Orońsko.”

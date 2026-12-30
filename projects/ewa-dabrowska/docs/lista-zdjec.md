@@ -3,7 +3,7 @@
 Jedna lista dla całej strony (prośba Piotra, 2026-12-29). Uzupełniana na bieżąco: nowe braki dopisywać tutaj, nie w `backlog.md`.
 Stan według CMS w ED Official z 2026-12-29. Kopia do czytania i uzupełniania dla Piotra: https://claude.ai/artifact/29eED2hWcdszTovPqHqPyd (przed pracą nad listą sprawdzić, czy Piotr coś tam dopisał, i przenieść tutaj; nowe pozycje dopisywać w obu miejscach).
 
-**Czego potrzebuje strona pracy:** 2 zdjęcia poziome, 1 pionowe i galeria (4 zdjęcia albo więcej dają slajder, który pokazuje tylko 4 pierwsze; od 29.12 zdjęcia w slajderze mają własną szerokość, więc nie przycinać ich i nie dodawać białych boków; 1-3 zdjęcia dają rząd kadrowany do 3:2).
+**Czego potrzebuje strona pracy:** 2 zdjęcia poziome, 1 pionowe i galeria (4 zdjęcia albo więcej dają slajder, który od 30.12 pokazuje 5 pierwszych; od 29.12 zdjęcia w slajderze mają własną szerokość, więc nie przycinać ich i nie dodawać białych boków; 1-3 zdjęcia dają rząd kadrowany do 3:2).
 **Jakość:** najlepiej oryginały z aparatu, poziome od 2400 px szerokości (minimum 2000). Zdjęcia z Instagrama mają najwyżej 1440 px.
 **Oznaczenia:** „podmienić” = jest, ale za małe lub słabe; „dodać” = tego brakuje; „mamy” = plik jest, trzeba go tylko wstawić lub wybrać.
 
@@ -70,14 +70,14 @@ Puste pole = sekcja się chowa (tak ma działać szablon).
 - **Owl Spirit (Duch Sowy):** dodać drugie poziome. W galerii trzy zdjęcia, **wszystkie do podmiany**: całe drzewo z rzeźbą (1080 × 720, było wcześniej; Piotr przysłał 29.12 to samo ujęcie 1080 × 1350, pominięte) oraz dwa dodane 29.12: sowa i osoba na gałęzi (1080 × 1085, w CMS kadr 1080 × 720), sowa z bliska i nieostra osoba w czapce (1080 × 1350, kadr 1080 × 720).
 - **Kropemann:** dodać drugie poziome; obecne 1440 × 950 podmienić na większe. W galerii od 29.12 trzy zdjęcia od Piotra, **wszystkie do podmiany**: czarno-białe z daleka (1080 × 720), osoba na czworakach w lesie (1080 × 738), rzeźba z boku (1080 × 1080, w CMS kadr 1080 × 720).
 - **Crawlers (Pełzacze):** podmienić pionowe 767 × 1080 i poziome 1471 × 1080. Galeria na stronie pracy pusta.
-- **The All-Nourisher (Wszechkarmicielka):** pionowe to kadr 740 × 1080; mamy lepsze pionowe z całą maciorą (1080 × 1440, w polu Gallery), do decyzji Piotra. Poziome 1471 × 1080 i 1617 × 1080 podmienić na większe. Podpis: Kaja Tarłowska (2 zdjęcia).
+- **The All-Nourisher (Wszechkarmicielka):** podmienić na większe: oba szerokie 1471 × 1080 i 1617 × 1080 (od 30.12 także w slajderze), prosięta przy maciorze 1617 × 1080 oraz dwa zdjęcia od Piotra z 30.12: siedząca postać z prosiakiem 853 × 1280 (Details section i slajder) i cała leżąca maciora 1280 × 853 (slajder). Poprzednie pionowe z Details (głowa maciory, 740 × 1080) oraz pionowe z całą maciorą (1080 × 1440) są w polu Gallery, niewidoczne na stronie. Podpis: Kaja Tarłowska (2 zdjęcia).
 - **Herd:** poziome 1440 × 1080 podmienić na większe. Podpis zdjęcia 1481 × 1080: A. Aubry.
 - **Small-Scale Sculptures (Rzeźby kameralne):** dużo małych: 533 × 800, 598 × 413, 425 × 638, 558 × 800, 3 × 425 × 637, 558 × 801, 432 × 647. Dla 598 × 413 (bogini od tyłu) mamy 2400 × 1600 w folderze Piotra. Bogini od strony głowy jest w galerii dwa razy.
 
 ## Przycięte i całe wersje (stan po 29.12)
 - W slajderze są całe zdjęcia: Trace (ścieżka popiołu, widok pod słońce), Singers from Cered (trzy), New Species (cztery pierwsze). Przycięte wersje 3:2 leżą w plikach projektu: `ewa-dabrowska/slajder-2026-12-29/przyciete-3x2/`.
 - Kropemann i Owl Spirit mają 3 zdjęcia, czyli rząd 3:2; całe pliki pomogą dopiero od 4 zdjęć.
-- Animal ma 5 zdjęć, New Species 6; slajder pokazuje 4 pierwsze.
+- Animal i New Species mają w slajderze po 4 zdjęcia. Niewidoczne wcześniej (Animal: cztery osoby przy rzeźbie; New Species: gałęzie z bliska, mężczyzna z bliska) są od 30.12 w polu Gallery.
 
 ## Zdjęcia wystarczą, drobne sprawy
 - **Solar Creature (Słoneczny Stwór):** duże pliki. Jedno zdjęcie powtarza się (Photo 2 i galeria strony), dwa inne to prawie to samo ujęcie. Do decyzji Piotra.
