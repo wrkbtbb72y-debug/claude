@@ -1,4 +1,5 @@
-// Usta spiewakow (Home i robocza About): elipsa, ktorej wysokosc zmienia sie w SVG, wiec linia ma stala grubosc.
+// Na About (od 30.12) postacie i usta sa w jednym SVG (JcLc4l0oa).
+// Usta spiewakow (Home i About): elipsa, ktorej wysokosc zmienia sie w SVG, wiec linia ma stala grubosc.
 // Uzycie: node usta.mjs <kolor> <grubosc>   np. node usta.mjs "#fff" 0.704  (telefon 0.806); About "#1B1B1B" 0.356 / 0.492 / 0.555
 // Poprzednia wersja (do 30.12): sciezka M0 -2.3C0.94 -2.3 1.7 -1.27 1.7 0C1.7 1.27 0.94 2.3 0 2.3C-0.94 2.3 -1.7 1.27 -1.7 0C-1.7 -1.27 -0.94 -2.3 0 -2.3Z
 // i na ramce ust Loop, Mirror, Rotate X 70, ease .44,0,.56,1, czasy 0.92 / 1.17 / 1.03 s, opoznienia 0 / 0.25 / 0.1 s.
