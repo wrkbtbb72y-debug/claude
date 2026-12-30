@@ -22,6 +22,8 @@
 | Tablet | 810px | 810–1199.98px |
 | Phone | 390px | ≤ 809.98px |
 
+**Wyjątek - Work w ED Official (od 2026-12-28):** zamiast Phone są dwa: **Mobile large** (500-809.98 px) i **Mobile small** (≤ 499.98 px). Różnią się tylko sekcją Locations; zmiany telefonowe rób w obu.
+
 Kontener nawigacji: 1168px (16px marginesu na 1200). Hero: padding `60px 40px 0 40px`.
 Pasek „Explore projects”: wysokość 59px, padding poziomy 100px.
 **Pasek nawigacji (navi-top, ED Official): 60 px na wszystkich breakpointach** (od 2026-12-21, Piotr: niższe tło po zmniejszeniu logo; wcześniej 68 px) (Phone od 2026-12-16, Desktop / Tablet od 2026-12-17; prośby Piotra; wysokość ustawiona na instancji `top-bar` w szablonie Navi-Footer, wszystkie breakpointy). Logo w pasku: 151 × 27 px przy skali 1; od 2026-12-21 zmienna Logo scale na `top-bar` = 0,9 (Desktop, oba Tablety) i 0,86 (Phone), czyli ok. 136 / 130 px (Piotr: mniejsze o ok. 10 %).
@@ -47,17 +49,22 @@ Poniżej 1680 px obowiązują zwykłe paddingi 40 / 24 / 16. Reszta strony (sekc
 
 | Styl | ID | Krój | D / T / P | Interlinia | Tag | Gdzie |
 |---|---|---|---|---|---|---|
-| Serif XL | `M58DMX1xc` | Instrument Serif 400 | 132 / 100 / 56 | 80% | h1 | hero na Home (biały) |
-| Serif L | `SMF_u1Uak` | Instrument Serif 400 | 48 / 40 / 32 | 120% | h1 | tytuł strony (Work, About), nazwa pracy na jej stronie |
-| Serif M | `XPPeAIioJ` | Instrument Serif 400 | 36 / 32 / 24 | 120% (T 140%) | h2 | cytaty, nagłówki sekcji, Media / Themes / Materials, e-mail |
-| Serif S | `Q3bQosXBo` | Instrument Serif 400 | 24 / 24 / 22 | 120% | h3 | lista Practice, nazwy prac na `/work` (List i Grid) i Home, tytuły na kafelkach miejsc |
-| Sans | `hlV5_YYPM` | Instrument Sans 400 | 16 / 16 / 15 | 140% | p | opisy, rok i miejsce, przyciski, linki w stopce, PL i „/” |
-| Sans Medium | `LJseoCv22` | Instrument Sans 500 | 16 / 16 / 15 | 140% | p | menu, numery prac, aktywne Grid / List |
-| Sans Link | `DqNWHRW9F` | Instrument Sans 400 | 16 / 16 / 15 | 140% | p | linki podkreślone (kreska 80%: rgba(27,27,27,0.8); rysowane kreski opacity 0.8), miejsce na mapie i kafelku, aktywny język |
+| **Serif XXL** (do 28.12 Serif XL) | `M58DMX1xc` | Instrument Serif 400 | 132 / 100 / 56 | 80% | h1 | hero na Home (biały) |
+| **Serif XL** (do 28.12 Serif L) | `SMF_u1Uak` | Instrument Serif 400 | 48 / 40 / 36 | 120% | h1 | tytuł strony (Work, About), nazwa pracy na jej stronie |
+| **Serif L** (do 28.12 Serif M) | `XPPeAIioJ` | Instrument Serif 400 | 36 / 32 / 30 | 120% | h2 | cytaty, nagłówki sekcji, Media / Themes / Materials, e-mail, nazwa pracy w Details |
+| **Serif M** (nowy, Piotr 28.12) | `z2K7O_qxH` | Instrument Serif 400 | 28 / 26 / 22 | 130% | h3 | tytuły Practice na Home; lead na About, zdanie na stronie pracy (tag p, na stronie pracy wyśrodkowane na warstwie), nazwa miejsca w Location, nazwy na kafelkach miejsc (Work) |
+| Serif S | `Q3bQosXBo` | Instrument Serif 400 | 24 / 22 / 20 | 120% | h3 | nazwy prac na `/work` (List i Grid) i Home, tytuły na kafelkach miejsc, wartości w Specifications na robocza 4 (tam tag p) |
+| Sans | `hlV5_YYPM` | Instrument Sans 400 | 16 / 16 / 14 | 140% | p | opisy, okruszki, rok i miejsce (też miejsce na kafelku Locations, od 28.12), przyciski, linki w stopce, PL i „/” |
+| Sans Medium | `LJseoCv22` | Instrument Sans 500 | 16 / 16 / 15 | 140% | p | numery prac, aktywne Grid / List |
+| Serif S Link | `ekwNwRWgZ` | Instrument Serif 400 | 24 / 22 / 20 | 120% | p | podkreślenie tytułów na hover w Press i „See on map” (1 px, offset 4 px, kreska 80%) |
+| Sans Link | `DqNWHRW9F` | Instrument Sans 400 | 16 / 16 / 15 | 140% | p | linki podkreślone (kreska 80%: rgba(27,27,27,0.8); rysowane kreski opacity 0.8), miejsce w dymku na mapie, aktywny język |
 | Sans S | `NPt4njGbH` | Instrument Sans 400 | 14 / 14 / 13 | 140% | p | etykiety nad nagłówkami, numery, licznik i materiał, „Get in touch”, Site credits, © |
+| Serif XS | `dF0AvVlI9` | Instrument Serif 400 | 22 / 20 / 18 | 150% | p | opis w Details na robocza 4; odstęp akapitów 12 / 12 / 12 |
 
-- Nowy tekst dostaje jeden z tych 8 stylów. Bez ręcznych rozmiarów, bez wersalików, bez nowych presetów „na jeden raz”.
-- Kolor presetów to Text Black (Serif XL biały). Na ciemnym tle jasny kolor ustawia się na warstwie, **także na Phone / Tablet** (repliki mają własne nadpisania; po zmianie koloru presetu sprawdzić cytat na Home).
+- ⚠ **Nazwy zmienione przez Piotra 28.12.** We wpisach sprzed tej daty „Serif XL” = dziś Serif XXL (132 px, hero; nazwę wybrał Claude, Piotr może zmienić), „Serif L” = dziś Serif XL (48 px), „Serif M” = dziś Serif L (36 px). Pewne jest ID.
+- ⚠ Kolory stylów Serif są tymczasowo zmienione (28.12), oryginały w `decisions.md`.
+- Nowy tekst dostaje jeden z tych 10 stylów. Bez ręcznych rozmiarów, bez wersalików, bez nowych presetów „na jeden raz”.
+- Kolor presetów to Text Black (Serif XXL biały). Na ciemnym tle jasny kolor ustawia się na warstwie, **także na Phone / Tablet** (repliki mają własne nadpisania; po zmianie koloru presetu sprawdzić cytat na Home).
 - Podkreślenia rysowane mają stałą szerokość: „Read more” `uQzebqCsa` 79 / 79 / 74 px, „Get in touch” `gGN8_IW__` 80 / 80 / 74 px. Po zmianie rozmiaru Sans / Sans S sprawdzić, czy pokrywają tekst. Strzałka w hero `FkWyMEgp5`: centerAnchorX 50.65% / 50.95%, Phone left 102 px.
 - Stare presety (Heading 2-4, Body 1-3, Caption…, Button…, Footer…, Links, Work Title, Works List Title) usunięte lub przemianowane; mapowanie w `typografia.md`.
 - Tablica **Fonty** (design page `hGGeRWpBi`, ramka `I5wfzkoxQ`) pokazuje te 8 stylów (21.12). Nie używa presetów (prośba Piotra), więc po zmianie stylu poprawić ją ręcznie.
@@ -73,10 +80,21 @@ Wprowadzone 12.12: 10 presetów (Heading 2, 3, 4, Caption big, Caption small, Fo
 - Ramki (linie z wypełnieniem) - token Text Black: bar-line na Home `D23WtL5gY`, bar-line w Footer Bar `F52GXtHl6`, kreska przełącznika `zY2DMM6gd` (komponent bar-line (switch)).
 - SVG i ikony obrazkowe - **Framer nie pozwala podpiąć tokenu** (warstwa SVG nie ma wypełnienia, a `var(--token…)` wpisany w kod SVG nie działa - sprawdzone 12.12). Dlatego mają kolor
   rgb(27,27,27) (wartość Text Black) wpisany w plik i **bez filtra Invert**. Przy zmianie wartości Text Black trzeba je podmienić ręcznie. Lista: podkreślenia Grid/List
-  `KLzatwPsr` / `m7JJyr3cM` i strzałka ↗ `pdmLnSwik` (Projects, już były 27), w Navi-Footer: hand-underline „Get in touch” `gGN8_IW__`, Arrow-up „Back to top” `gzOj4AB0d`,
+  `KLzatwPsr` / `m7JJyr3cM` i strzałka ↗ `pdmLnSwik` (Projects, już były 27), w Navi-Footer: hand-underline „Get in touch” `gGN8_IW__`, Arrow-up „Back to top” (od 2026-12-28 w komponencie `ymgrea87s`, grot i linia osobno),
   ramka przycisku kopiowania `F94DteMKJ`, linie hand-rule `QY07Geo44` / `vqN5CMJLP`; ikona przy „Explore projects” `v7rRwP7Xs` (Home), koperta w Footer Bar `CiARBw6J_`.
   Wcześniej część z nich była białym SVG odwróconym filtrem Invert 100 %.
-- Bez zmian (białe, przy białym tekście): strzałka works-arrow w Intro Subtext, podkreślenie „Read more”, ikona w pasku About (`hOnyJt4X0`).
+- Bez zmian (białe, przy białym tekście): strzałka works-arrow w Intro Subtext, podkreślenie „Read more” (od 2026-12-28 ukryte), ikona w pasku About (`hOnyJt4X0`).
+
+### Rysowana strzałka - jeden wzór (zasada Piotra, 2026-12-28)
+Wszędzie, gdzie pojawia się rysowana strzałka przy linku, ma być ta sama: 33 × 12 px, kreska 0,728, kolor taki jak tekst.
+Obrót jest wpisany w kształt, nie używać `rotation`. Zmiana wzoru = zmiana we wszystkich miejscach naraz (i w Figmie `1136:5`).
+- **Od 2026-12-28 (wieczór) strzałka to jeden komponent „Strzałka rysowana (kreska)” `E6xhKWwGt`** (Assets → Components → Buttony): warianty Spoczynek `fgMfWanRJ` i Hover `Vc3ybBiw8`, ruch (0,35 s) jest w środku. Zmiana kształtu lub ruchu = zmiana tylko tam.
+- Miejsca na Home: „Explore Works” i „Read more” (oba przez komponent „Link ze strzałką (hover)” `wci2F3QUS`), „View selected works” (Intro Subtext `vTPnZsDE8`). Nowy przycisk z tą strzałką: instancja `wci2F3QUS` (zmienne Label, Link, Kolor napisu, Krycie strzałki).
+- Przykłady na stronie Design „Buttony” (`iVEykJxOl`, `FLONffZ12`) to nadal osobne, statyczne kopie.
+- Położenie, wszędzie takie samo: ramka strzałki 33 × 12, right −19 i bottom −4 względem napisu, czyli liczone od jego prawego dolnego rogu.
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" width="33" height="12" viewBox="0 0 33 12" fill="none"><g stroke="rgb(196,196,196)" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.728"><path d="M 29.286 2.464 C 20.643 7.985 11.407 9.791 5.285 10.344 L 1.301 10.703"/><path d="M 22.833 0.587 C 26.21 2.007 29.569 2.261 31.708 0.868"/><path d="M 31.708 0.868 C 29.569 2.261 28.443 5.436 28.377 9.099"/></g></svg>
+```
 
 Tabela niżej opisuje głównie ED robocze.
 
@@ -157,9 +175,50 @@ duże zdanie po lewej na 404, 2026-12-02). Próg telefonu w tych stylach: 810 px
 
 Link style: `Contact Email Link` (`JrZOvXHMr`).
 
+Link style `Sans Link Underline` (`HRmu0PwHt`, 2026-12-24): podkreślony, bez podkreślenia na hover; szablon robocza 3 usunięty 28.12, został tylko na tablicy Buttony.
+Komponent `Nav link` (`NPrBuaq0c`, 2026-12-25): link w górnej nawigacji (zgodnie z Klika M3 6.02). Warianty: Zwykły `n4Ke_B5xJ`, Podkreślony `n2Rw9aHSJ` (strona, na której jesteś), hover Zwykłego (pokazuje podkreślenie). Podkreślenie: linia 1 px przy dolnej krawędzi pola tekstu (bottom 0, ok. 2-3 px pod literami; do 25.12 było -6 px), zmiana przez opacity (0 → 1, 0,25 s), nie przez Visible. Zmienne: Label, Link, Text color (kolor tekstu i linii). Tekst stylem Sans. W navi-top trzy instancje (Work `KrWWx0PoC`, About `UijgVUvAT`, Contact `kZ7U22Yud`); kolor podawany z wariantu paska; wariant Work/About wybierany przez przełączniki navi-top „Work aktywny” / „About aktywny”, a te przez zmienne szablonu „Navi: Work podkreślony” `Wb1IdLeH5` / „Navi: About podkreślony” `PX3pcWjNG` (true na /work, stronach prac i /about). Linki: Work → /work#work-intro, About → /about#about-intro, logo → /#hero, z płynnym przewijaniem (klik na bieżącej stronie wraca płynnie na górę).
+
+Komponent `Zakładki pracy` (`wI8ReI3Da`, 2026-12-27): cała lista zakładek na stronie pracy, otwarta najwyżej jedna; na stronach używać tego, nie pojedynczych zakładek. Kontrolki: „Szerokość ekranu” (ustawić na każdym breakpoincie) i cała treść; puste pole chowa zakładkę. Location: komponent `Location - miejsce i mapa` (`WpO_XwqYO`), nazwa miejsca w stylu `Serif Place (roboczy)` (`Gb6x2WXFS`, 32 / 28 / 28 px).
+
+Komponent `Zakładka (akordeon)` (`JXG_7P92N`, 2026-12-24): warianty Zamknięta / Otwarta (klik w wiersz przełącza), kontrolki Tytuł, 3 × Etykieta / Wartość (wiersz bez wartości znika), „Układ mobilny” (bez lewej połowy; włączone na Phone), „Logo 1-3” (od 2026-12-27: układ wybiera kontrolka „Układ treści”: Lista / Ramki (partnerzy) / 4 kolumny / Kolumny 2 × 2 (telefon); w Ramkach role to Etykieta 1-3, pod ramkami Etykieta 4 / Wartość 4; szczegóły w decisions.md). Odstępy (2026-12-27): nagłówek ma tyle samo miejsca do górnej i dolnej kreski (24 px paddingu wiersza), pod rozwiniętą treścią ok. 40 px. Rozwijanie płynne tylko z efektem Flow na wszystkich stackach-rodzicach (wrapper, sekcja, main), 0,5 s jak w komponencie. Plus w minus (2026-12-27): kreski 18 × 2 px, pozioma stoi, pionowa znika od góry do dołu (zjeżdża poza przyciętą ramkę ikony), a przy zwijaniu wraca od dołu, 0,5 s, ease.
+
 **Fonty w użyciu:** Instrument Serif i Instrument Sans (Google, licencja OK), Syne, Inter.
 ABC Diatype Trial zastąpiony Instrument Sans 2026-12-09 (wagi 300 → 400, bo Instrument Sans zaczyna się od 400; 500 bez zmian).
 ABC Arizona Mix Condensed usunięty 2026-12-09 (zastąpiony Instrument Serif; zostaje tylko na tablicy „Fonty - propozycje zamienników”).
+
+## Przyciski i linki - zasady (ED Official, przeczytaj przed robieniem przycisków)
+
+Przyjęte przez Piotra 2026-12-24: wszystkie zasady z lekcji Klika 7.07 i 7.08 oraz spójne stany.
+
+**Linki tekstowe (7.07)**
+- Każdy link tekstowy ma styl linku (Assets → Styles → Link). To osobna grupa, inna niż style tekstowe: styl tekstowy daje krój i rozmiar, styl linku kolor, podkreślenie i hover.
+- Trzy stany: domyślny, Hover, Current (strona, na której użytkownik właśnie jest).
+- Prosty przycisk da się zrobić samym stylem linku: Fill, Padding (w lekcji 4 px góra i dół, 10 px boki), Radius. Budować natywnie na warstwie tekstowej, bez dodatkowych frame'ów.
+- Płynny hover: Transition → Add.
+- Podkreślenie: Underline, Thickness 1 px (nie Auto), Offset odsuwa kreskę. Między stanami nie ustawiać None, tylko opacity dekoracji 0, inaczej kreska znika skokowo.
+
+**Napisy przycisków (7.08)**
+- Osobny styl tekstowy na etykiety przycisków (w kursie „Action”, u nas roboczo „Button”).
+- Jak najmniej stylów tekstowych. Prawie takie same łączyć, różnicę (np. kolor) ustawiać na warstwie.
+
+**Stany**
+- Spójne zachowanie na hover i klik; docelowo default, hover, focus, pressed. Styl linku nie ma pressed, więc element, który ma go mieć, musi być komponentem (warianty hover i pressed). Pressed w kursie: M2 4.07. Focus z klawiatury (Tab) daje sama przeglądarka (M4 1.04); własny wygląd focus kurs pokazuje tylko dla pól formularza, więc nic nie robimy, tylko sprawdzamy w podglądzie, czy jest widoczny.
+
+**Menu:** linki w pasku nawigacji to komponenty z hoverem, nie zwykłe linki ze stylem (M3 6.02). Tabela niżej poprawiona 2026-12-24.
+
+**Podział - 🟡 propozycja Claude, czeka na Piotra (24.12: wróci do tego później; stylów na razie nie tworzyć)**
+
+| Co | Elementy | Styl tekstowy |
+|---|---|---|
+| Styl linku | Go Back, okruszek All Works, All works, EN / PL, Instagram, Facebook, Site credits, Grid / List, miejsce z pinezką | Sans (jest) |
+| Styl linku | mail | Serif L, 36 px (jest) |
+| Komponent z etykietą | menu Work / About / Contact, See the work, View selected works, Explore Works, Read more, Back to Top, dymek na mapie, Previous / Next | Button (nowy, 16 px, telefon 15) |
+| Tytuł w Previous / Next | nazwa pracy | Serif XL, 48 px (jest) |
+| Komponent bez zmiany stylu | Zakładka (Serif L, 36 px), kopiowanie maila i ikony social (bez tekstu) | - |
+
+- Reguła podziału: sam tekst = styl linku; tekst ze strzałką, ikoną, ramką albo rysowaną kreską = komponent, bo styl linku zmienia tylko tekst, nie ikonę. Wyjątek: menu to sam tekst, ale też komponent (M3 6.02).
+- Razem 4 style tekstowe zamiast 7: Sans, Button, Serif L, Serif XL (nazwy po 28.12). Style linków: 2 zamiast 5 (bez podkreślenia i podkreślony).
+- Do sprawdzenia przy robieniu: menu na ciemnym tle (kolor idzie ze zmiennej komponentu navi-top), Current przy EN / PL i Grid / List, oraz czy obecny hover „Sans Link Underline” używa opacity 0, a nie None.
 
 ## Komponenty
 
@@ -178,7 +237,7 @@ ABC Arizona Mix Condensed usunięty 2026-12-09 (zastąpiony Instrument Serif; zo
 | bar-line (switch) | `Yn0CURDxK` | Visible `An3_Oc9g0`, Hidden `qoRKgkUG7` | Falista kreska pod przełącznikiem Gallery / List na `/prace` (2026-12-06). Warstwa stroke 3 px, Night, maska SVG (opacity 36% na instancji). Hidden: stroke scale 0 od lewej krawędzi; przejście tween 0,9 s. Przełączana efektem Scroll Variant na instancji (znaczniki w works-main). |
 | Panel button | `B9bIeqbcp` | Primary `g72XsCd8_`, Secondary `jSgQVP0Op`, hover: `nb78UJQ54` / `WSB9wcTpC` | Przyciski w panelach Locations (2026-12-05). Wys. 40, padding 0 20, gap 12, ramka 1 px, bez zaokrągleń; napis preset links. Primary: tło Night, napis biały, strzałka → (hover: tło Ink, strzałka +3 px w prawo). Secondary: tło przezroczyste (od 2026-12-07, było Paper), ramka i napis Night, strzałka ↗, link w nowej karcie (hover: tło Night, napis biały, strzałka ↗ o 2 px). Strzałka = ikona `arrow-right-condensed` z „Icon Set” (to jest ↗; w Primary obrót 45° = →), wys. 18 px - tylko ta ikona ma kolor z kontrolki (`arrow-right` ma kolor wpisany na stałe). Zmienne: Label `SQ1veWOYm`, Link `XVsyHZynd`, **New tab** `OWu0AjEfO` (boolean, domyślnie On; działa tylko w Secondary - Primary zawsze ta sama karta; Off dla linków wewnętrznych, np. „See the work”, 2026-12-09); wariant w instancji przez `$control__variant` |
 | Tile button (pill) | robocze `ek4jHcxpT`; **Official: lokalna kopia `LYr1HoRY6`** (od 2026-12-16, strzałka Lucide Arrow Right) | Default `xXBcw0vsv`, Outline `H02rBKbms`, Filled `kDCMUruHr` (+ gesty hover) | Przycisk „See the work” w kafelkach Works i na /prace. Default = pigułka Night. Outline/Filled (2026-12-12, wzór od Piotra): bez zaokrągleń, ramka 1 px Night, padding 10/16, gap 6, napis preset Meta; Outline bez tła (hover: tło Night, napis biały), Filled tło Night i napis biały (hover: Ink). Strzałka `arrow-right-condensed` obrócona 45° (jedyna strzałka z kolorem z kontrolki). Zmienne: Label `CPTh2UPSM`, Link `MGL6S0tUA`; wariant w instancji przez `$control__variant` (ID wariantu) |
-| Locations tile (Official) | `U5tFslXt5` | **Desktop** `DIpVA1LJK`, **Tablet** `ZjpzlqB7o`, **Phone** `fLsQZm3mo` (od 2026-12-16: wygląd per breakpoint edytuj w wariancie, nie w kafelku na stronie); No border `sOO6Gp3fz` (stary, luźny kafelek) | Kafelek pracy z lokalizacją na `/projects` (2026-12-13), tło Paper, bez ramki: numer i materiał (12 px, wersaliki), tytuł h3 (Instrument Serif 40), pinezka + miejsce z linkiem do Google Maps, przycisk Tile button (Outline), grafika liniowa po prawej. Zmienne: Number, Material, Title, Location, Location link, See the work link, Graphic (SVG 502 × 349). Szczegóły i ID w decisions.md |
+| Locations tile (Official) | `U5tFslXt5` | **Desktop** `DIpVA1LJK`, **Tablet** `ZjpzlqB7o`, **Phone** `fLsQZm3mo` (od 2026-12-16: wygląd per breakpoint edytuj w wariancie, nie w kafelku na stronie) (No border usunięty 2026-12-27). Tło: D/T biel 95 %, P biel 85 % - ustawione w wariantach | Kafelek pracy z lokalizacją na `/projects` (2026-12-13), tło Paper, bez ramki: numer i materiał (12 px, wersaliki), tytuł h3 (Instrument Serif 40), pinezka + miejsce z linkiem do Google Maps, przycisk Tile button (Outline), grafika liniowa po prawej. Zmienne: Number, Material, Title, Location, Location link, See the work link, Graphic (SVG 502 × 349). Szczegóły i ID w decisions.md |
 | work-row curtain | `iZKbp9bW8` | Rest `qEG2XU_CU` (Mouse Enter → Active), Active `yhSqFJbeu` (Mouse Leave → Rest) | Hover wierszy listy prac na `/prace` (widok List, 2026-12-09): tło Night wjeżdża od dołu jak w menu, na całą szerokość ekranu; teksty wiersza w blendzie Difference zmieniają kolor na krawędzi. Zob. framer-map.md |
 
 Zewnętrzne: **Lenis** (smooth scroll), **Video** (np. „wszechkarmicielka-video”),
@@ -193,6 +252,10 @@ Ikony: zestaw z ikonami `Copy`, `Arrow Down`, `Facebook`, `Instagram` (+ własne
 
 ## Zasady przy rozbudowie
 
+- **Z Index Overlayów:** Main ma na stronach Z Index 8, nawigacja 10. Overlay na stronie musi mieć **9**, inaczej otwiera się niewidoczny pod treścią (błąd z 2026-12-25).
+- **Zdjęcia i grafiki na hover w liście prac (stała zasada Piotra, 2026-12-25):** wiersze 1-4 pokazują zdjęcie i grafikę **pod** wierszem, wiersze od 5 **nad** wierszem.
+  Wyjątek: gdy wiersz stoi po przewinięciu tak wysoko, że zdjęcie nie zmieściłoby się w całości pod paskiem nawigacji (ucięłaby je krawędź ekranu albo pasek), pokazuje się **pod** wierszem.
+  Zdjęcie na hover nigdy nie może być ucięte. Budowa: `decisions.md`, wpis z 2026-12-25 „Lista na Work”.
 - Nowe sekcje: tło czarne lub białe, etykieta sekcji presetem **Heading 3** + linia
   pozioma (jak „Explore projects” / „My Journey”).
 - Listy numerowane: wzór Practice (numer 01–04 drobnym groteskiem + tytuł **Practice Title**,

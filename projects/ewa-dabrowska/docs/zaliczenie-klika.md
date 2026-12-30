@@ -27,9 +27,9 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 
 ### Do zrobienia
 
-1. Favicon i Social Image (#17).
+1. Social Image (#17); favicon gotowy 2026-12-25.
 2. Tytuły i opisy podstron (#16).
-3. Hover w menu, na „View selected works” i „Back to top” (#12).
+3. Hover na wszystkich przyciskach (#12): menu, „View selected works” i „Back to top” już mają (28.12).
 4. Teksty: opisy prac, bio (#3).
 5. Na koniec porządki w warstwach: znaczniki (#5, #19), wrappery (#6), kolory (#10), stopka jako komponent (#11), nazwy (#18).
 6. Test szerokości 1920 → 390 (#7).
@@ -61,7 +61,7 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 
 | # | Wymaganie (dosłownie) | Stan | Dowód / gdzie to jest | Co jeszcze zrobić |
 |---|---|---|---|---|
-| 12 | Wszystkie przyciski mają mikrointerakcję na hover. | 🟡 | 2026-12-22: hover mają Explore Works, Go Back, kopiowanie maila | Brak hover: menu Work / About / Contact, View selected works, Back to top |
+| 12 | Wszystkie przyciski mają mikrointerakcję na hover. | 🟡 | 2026-12-22: hover mają Explore Works, Go Back, kopiowanie maila | 2026-12-28: menu, View selected works i Back to top mają już hover; pozostałe przyciski do przejrzenia |
 | 13 | Zastosuj przynajmniej jedną animację typu Appear. | ✅ | 14 × Appear na Home Desktop (`framer-map.md`) | — |
 | 14 | Zastosuj przynajmniej jedną animację typu Scroll Animate lub Scroll Transform. | ✅ | 14 × Scroll Transform + triggery scrolla na Home | — |
 | 15 | Więcej animacji mile widziane. Tylko nie przedawkuj. | ✅ | Efekty scrolla w Projects, nav zmieniający wariant, footer reveal | Opcjonalne — nie dokładać na siłę |
@@ -71,7 +71,7 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 | # | Wymaganie (dosłownie) | Stan | Dowód / gdzie to jest | Co jeszcze zrobić |
 |---|---|---|---|---|
 | 16 | Strona ma wypełnione pole Title i Description w Settings. | 🟡 | 2026-12-22: tytuł i opis całej strony są | Work, About i strona pracy bez własnego tytułu i opisu |
-| 17 | Dodana jest favikona i Social Image. | ⬜ | 2026-12-22: brak obu | Przygotować favicon i Social Image |
+| 17 | Dodana jest favikona i Social Image. | ⬜ | 2026-12-22: brak obu; 2026-12-25: favicon 6b-12 wgrany (jasny i ciemny), Social Image dalej brak | Przygotować Social Image |
 | 18 | Warstwy są ponazywane. | 🟡 | 2026-12-22: większość nazwana | Kilkanaście ramek bez nazwy albo „Image”, „Section 2” (Home, Work, About) |
 | 19 | Ustawione są znaczniki elementów header, nav, main, section, footer. | 🟡 | 2026-12-22: zob. #5 | Home: `main` i `section`; szablon: `header` / `nav`, `footer` |
 | 20 | Wszystkie obrazy mają swój alt-text. | ✅ | 2026-12-22: wszystkie zdjęcia w CMS Works i zdjęcie Ewy | Nowe zdjęcia z opisem; ikony i kreski dekoracyjne bez opisu |

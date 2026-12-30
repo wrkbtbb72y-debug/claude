@@ -5,7 +5,7 @@ Prośba Piotra: inny efekt hover dla kafelków na `/projects` (widok Grid, 4 kol
 podpis przesuwa się o 6 px w lewo (szczegóły w `framer-map.md`). Wzorzec układu: Oraiste „Uneven Portfolio”.
 
 Ocena „natywnie” = da się zrobić wariantem Hover w komponencie (skala, przesunięcie, krycie, filtry, 3D, rozmycie
-tła), bez komponentów kodowych i code overrides (zasada kursu KLIKA).
+tła), bez komponentów kodowych i code overrides (zasada Piotra; kurs Klika kodu nie zabrania, zob. `kurs-klika.md`).
 ✅ natywnie · 🟡 natywnie z ograniczeniem · ❌ wymaga kodu.
 
 ## Gdzie podejrzeć kilka efektów naraz
@@ -33,7 +33,7 @@ tła), bez komponentów kodowych i code overrides (zasada kursu KLIKA).
 | 6 | Drugie zdjęcie / krótki film zamiast okładki | https://further.group (filmik na hover) | ✅ | druga warstwa obrazu (pole CMS, np. Portrait image albo zdjęcie z galerii) krycie 0 → 1; film - natywny Video |
 | 7 | Rozmycie ruchu (directional blur) | https://motionblurportfoliocard.framer.website/ | ✅ | filtr Blur + lekki obrót i powiększenie, żeby nie było pustych rogów |
 | 8 | Pochylenie 3D | Oraiste Info Below Tilt; lekcja https://framer.university/lessons/3d-reveal | 🟡 | stałe pochylenie (Rotate X/Y w 3D) - natywnie; pochylenie podążające za kursorem - ❌ kod |
-| 9 | Napis przy kursorze | Oraiste Tooltip Info; https://velvele.studio (podgląd przy kursorze) | 🟡 | natywny Cursor we Framerze ze stałym napisem (np. „View”) - tak; tytuł konkretnej pracy przy kursorze - raczej ❌ |
+| 9 | Napis przy kursorze | Oraiste Tooltip Info; https://velvele.studio (podgląd przy kursorze) | 🟡 | natywny Cursor we Framerze ze stałym napisem (np. „View”) - tak; tytuł lub zdjęcie konkretnej pracy: dla stałych linków natywnie (Custom Cursor jako zmienna komponentu, kurs M3 4.04 i 4.08), dla kafelków z CMS do sprawdzenia próbą (poprawka 2026-12-24, wcześniej „raczej ❌”) |
 | 10 | Karta rośnie i odpycha sąsiadów | https://dmcg.co | 🟡 | w kolumnie (stack) karta zwiększa wysokość / gap podpisu i spycha karty niżej; przy paralaksie może szarpać - sprawdzić w Preview |
 | 11 | Pozostałe karty bledną, aktywna zostaje | szablon Framera https://imprint-portfolio.framer.website/ | ❌ | przy listach CMS sterowanie sąsiadami wymaga code override |
 | 12 | Atrament, WebGL, zniekształcenia | https://adrienquechon.com, https://productionportugal.com | ❌ | tylko kod |

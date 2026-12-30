@@ -4,6 +4,10 @@ Status: ✅ Piotr wybrał A (nigdzie wielkich liter); 21.12 wdrożone w ED Offic
 Strona dla Piotra (porównanie wersji, style, inspiracje): https://claude.ai/artifact/2BAiJN5K8YMpJvAhDxxKEf
 Pliki strony: `/mnt/project-files/ewa-dabrowska/typografia/`.
 
+> ⚠ **28.12 Piotr przemianował style:** dawny Serif XL (132 px, hero) to dziś Serif XXL, dawny Serif L (48 px) to dziś Serif XL, dawny Serif M (36 px) to Serif L, a Serif M to nowy styl 28 / 26 / 22; Serif Statement usunięty (teksty przeszły na Serif M). Niżej są nazwy sprzed zmiany; aktualne: `design-system.md`.
+
+> Stan z Framera 28.12 (po porządkach): stylów jest 10. Serif M na telefonie ma 30 px (nie 24), Serif Statement interlinię 140% i jest też na About i w Location. Co połączono: `decisions.md` 28.12.
+
 ## Wdrożenie (21.12)
 
 | Było | Jest |
@@ -60,11 +64,12 @@ Dwa kroje: Instrument Serif 400, Instrument Sans 400/500. To zostaje. Presetów:
 | Styl | D / T / P | Gdzie |
 |---|---|---|
 | Serif XL | 132/100/56 | hasło na Home |
-| Serif L | 48/40/32 | główny napis strony, tytuł pracy |
+| Serif L | 48/40/36 | główny napis strony, tytuł pracy |
 | Serif M | 36/32/24 | leady, cytat, e-mail, Media / Themes / Materials |
 | Serif S | 24/24/22 | lista Practice |
-| Sans | 16/16/15 | opisy, przyciski, lokalizacja, rok, linki w stopce |
+| Sans | 16/16/14 | opisy, przyciski, lokalizacja, rok, linki w stopce |
 | Sans Medium | 16/16/15 | nazwy prac, menu, aktywne Grid / List |
+| Serif S Link | 24/22/20 | podkreślenie na hover: tytuły w Press, „See on map” (od 29.12) |
 | Sans Link | 16/16/15 | linki w tekście, podkreślone |
 | Sans S | 14/14/13 | etykieta nad nagłówkiem, numery, materiał, prawa autorskie |
 
@@ -101,4 +106,4 @@ Podstawa: strona główna i jedna podstrona każdego serwisu; w tabeli krój, kt
 
 - Strona Ewy zgadza się z większością. Instrument Serif to font nagłówkowy, u nas od ok. 22 px w górę.
 - ✅ Decyzja Piotra (21.12): nazwy prac na `/work` szeryfem (Serif S), tak samo w List i Grid oraz pod zdjęciami na Home.
-- Menu zostaje w Sans Medium (Piotr, 21.12: „Zostawiamy”).
+- Menu zostaje w Sans Medium (Piotr, 21.12: „Zostawiamy”). Wyjątek od 23.12: linki Work / About / Contact w górnym pasku są w stylu Sans (400, cieńsze), prośba Piotra.

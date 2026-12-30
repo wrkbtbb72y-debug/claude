@@ -1,53 +1,69 @@
 # Mapa: co zostało do zrobienia (ED Official)
 
-> Stan 2026-12-22. Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
+> **Wersja graficzna (2026-12-23): https://claude.ai/artifact/GpWN34QkuKtWvtEXSjPLKx** - naczynia połączone, etapy, najbliższe kroki, 21 warunków kursu.
+> Po zmianie punktu popraw listę niżej oraz dane w `tools/mapa/build.py` (`AREAS`, `STAGES`, `TERAZ`, `KURS`, `STAN`), uruchom `python3 build.py plik.html` (obrazek na telefon: `node obrazek.js plik.html obraz.png`)
+> i zaktualizuj ten sam artefakt (slug `801b21ea-881b-456f-93b8-680f47db03a7`).
+>
+> Stan 2026-12-28. Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
 > Rzeczy zrobione pominięte. Szczegóły punktów są w `backlog.md`. To materiał do wykresu / tabeli, o którą prosił Piotr.
 > Podział na „31.12” i „później” to propozycja Claude tam, gdzie Piotr nie podał terminu.
 > **[K nr]** = warunek zaliczenia KLIKA (`zaliczenie-klika.md`). **(st.)** = temat ze starszej listy, przypomniany 22.12.
 
+## Priorytet na 27.12 (Piotr)
+Kolejność: 1. strona wybranego projektu (robocza 4), 2. Work, 3. About.
+
 ## Home
 | Co | Kiedy |
 |---|---|
-| Sekcja About: tekst sticky ze słowami po kolei + urozmaicone wiersze Practice | 31.12 |
-| **Kluczowe:** grafiki liniowe na Home, bez przeładowania - [trzy szkice](https://claude.ai/artifact/VX7TjHtae4G8rhyjQdVqPf) gotowe 22.12, czeka na wybór Piotra | 31.12 |
+| Sekcja About: obejrzeć w Preview przypięty cytat (animacja słów usunięta 28.12) | 31.12 |
+| ✅ Grafiki liniowe na Home i wiersze Practice: wybrany wariant A, opublikowane 27.12 | 31.12 |
 | Przegląd całej strony i „latających kafelków”, korekta mentorki | 31.12 |
 | „Read more” bez linku → `/about` | 31.12 |
 | Oznaczenia sekcji: przywrócić czy usunąć ukryte paski | decyzja, nie na teraz |
 | (st.) Tablet: „& Sculpture” wchodzi na rzeźbę, „Explore Works” słabo widać | 31.12, sprawdzić w podglądzie |
 | (st.) Sekcja z logotypami instytucji (wybór logotypów od Ewy) | później |
+| ✅ Telefon: ucięta litera w „Drawing & Stop-Motion” poprawiona i opublikowana 29.12 | 31.12 |
 
 ## Work (lista prac)
 | Co | Kiedy |
 |---|---|
-| (st.) Locations na telefonie: grafika nachodzi na tekst, brak układu mobilnego | 31.12 |
+| ✅ Locations na telefonie: układ mobilny gotowy i opublikowany 27.12 | 31.12 |
+| ✅ Nowy ruch stopki (paralaksa) na wszystkich stronach, próby usunięte 28.12; czeka na publikację | 31.12 |
 | (st.) Kłos bez roku: samotna kropka na liście | 31.12, dane od Ewy |
-| Hover w widoku List: obejrzeć w podglądzie, usunąć 9 stron testowych i komponenty „test hover” | 31.12 |
+| ✅ Hover w widoku List: ostateczna wersja opublikowana, komponenty „test hover” usunięte 27.12 | 31.12 |
 | (st.) Hover kafelków w widoku Grid | później |
 | (st.) Dymek obok kursora na kafelku, 1-2 animacje poklatkowe zamiast zdjęć | później |
 
 ## Strona pojedynczej pracy
 | Co | Kiedy |
 |---|---|
-| Galeria z wariantami wierszy, wyśrodkowany tekst między zdjęciami | 31.12 |
-| Tabelka w 3 kolumnach na końcu | 31.12 |
+| ✅ Podpunkty: zakładki Partners, Specifications, Press, Location w układach wybranych przez Piotra (28.12), czeka na publikację | 31.12 |
+| Dopracować do końca **robocza 4**: docelowo wzór (szablon) stron wszystkich prac (Piotr 27.12) (`/sun-creature-robocza-4`: nowy układ na 3 rozmiarach, galeria pozioma, zakładki, Previous / Next odjeżdża z treścią, pełna stopka) | 31.12, decyzja |
+| Szerokie zdjęcia: osobny kadr albo inne zdjęcie na telefon (Piotr: „później wrócimy”) | później |
+| ✅ 28.12, czeka na publikację: Gdy robocza 4 będzie gotowa: przepiąć ją jako wzór podstron wszystkich prac w CMS, `/work/:slug` (Piotr 27.12; od 28.12 wspólny szablon `eXZyJj6ik`) | 31.12, po dopracowaniu |
+| Zakładki Słonecznego Stwora: klient (potwierdzić Centrum Myśli Jana Pawła II), wymiary, artykuły | 31.12, od Ewy |
+| Zleceniodawca do każdej pracy (zakładka Partners, z logotypem) | od Ewy |
 | Sekcja o lokalizacji na 4 stronach (Herd, Słoneczny Stwór, Pełzacze, Kłos) | 31.12 |
-| Opisy prac: w Official puste (teksty są w ED robocze, czekają na akceptację Ewy) **[K 3]** | 31.12 |
-| Krótkie teksty: brak w 4 pracach, Słoneczny Stwór ma tekst Płanetnika **[K 3]** | 31.12 |
+| Opisy prac: 28.12 w CMS propozycje po angielsku w 20 pracach (z portfolio, do 420 znaków), czekają na Piotra i zgodę Ewy; brak: Kłos, Rzeźby kameralne **[K 3]** | 31.12 |
+| Krótkie teksty: brak w 3 pracach (Kłos, Rzeźby kameralne, Państwo Gąbczakowie) **[K 3]** | 31.12 |
 | (st.) 10 widocznych prac bez galerii, większość bez pionowego zdjęcia | 31.12: ukryć puste miejsca; zdjęcia później |
 | (st.) Autorzy zdjęć: podpisani tylko przy Stadzie i Homo Empathicus | zebrać od Ewy |
-| (st.) Filmy na stronach prac, animacja poklatkowa, znaczek kategorii, poprzednia / następna praca | później |
+| (st.) Filmy na stronach prac, animacja poklatkowa, znaczek kategorii, zdjęcie na hover przy Previous / Next, płynne przejście do kolejnej pracy | później |
+| Previous / Next project: po najechaniu zdjęcie pracy w okienku (Piotr 24.12, „może”) | później, do decyzji |
+| Na końcu strony projektu przy scrollu powoli, samo otwiera się kolejny projekt (Piotr 24.12, do przemyślenia jak) | później |
 
 ## About
 | Co | Kiedy |
 |---|---|
-| Media / Themes / Materials i zakończenie strony (pusto pod Materials) | 31.12 |
+| **Dopracować listę podpunktów** (Piotr 27.12): wiersze Media / Themes / Materials. Robi Piotr | 31.12 |
+| Zakończenie strony (pusto pod Materials) | 31.12 |
 | Przegląd wg zasad kursu | 31.12 |
 | (st.) Ostateczny tekst bio i autor zdjęcia Ewy **[K 3]** | 31.12, od Ewy |
 | (st.) Telefon: duży tekst wyśrodkowany, reszta do lewej | 31.12 |
-| (st.) Zamknąć próby: trawa, ikonki, układ drzew, odręczne logo w pasku | decyzja |
+| (st.) Zamknąć próby: trawa, ikonki, układ drzew (logo: zob. Nawigacja) | decyzja |
 | Sekcja Publications (układ do wyboru, potrzebne linki) | termin otwarty |
 | (st.) Oś czasu bio (propozycja w Figmie) | decyzja |
-| Machanie Ewy (C2 do oceny) i animacja grafik w intro | później |
+| Mruganie Ewy zamiast machania (szkic do oceny) i animacja grafik w intro | później |
 
 ## Stopka
 | Co | Kiedy |
@@ -59,25 +75,41 @@
 ## Nawigacja
 | Co | Kiedy |
 |---|---|
-| Hover na linkach Work / About / Contact **[K 12]** | 31.12 |
+| **Dopracować logo Ewy Dąbrowskiej w pasku nawigacji** (Piotr 28.12). Nowe logo wstawione 29.12, czeka na ocenę Piotra | 31.12 |
+| ✅ Hover na linkach Work / About / Contact (komponent `Nav link`, 25.12) **[K 12]** | 31.12 |
+| Najwęższe telefony (320 px): „Contact” ucięte w menu | 31.12 |
 | Układ linków: po prawej, panel czy „talerzyk” na dole; telefon | ważne, nie na teraz |
 | (st.) Ekran menu z hamburgera i blokada przewijania | po decyzji o układzie |
+
+## Przyciski i linki (osobny temat, Piotr 2026-12-24)
+> Zasada Piotra: przyciski i linki w miarę możliwości mają spójny wygląd oraz spójne zachowanie na hover i klik, ze stanami default, hover, focus i pressed. Mało różnych stylów tekstowych.
+> Przegląd wszystkich przycisków: strona Design „Buttony” w ED Official. Kurs i spis stanów: wątek o komponentach (decisions.md, backlog.md).
+| Co | Kiedy |
+|---|---|
+| Wspólny wygląd, także ramka przy Go Back i View selected works | 31.12, decyzja (Piotr chce uporządkować sam) |
+| Previous / Next: co jest klikalne | 31.12, decyzja |
+| Osobny styl tekstowy przycisków | 31.12 |
+| Spójny hover i klik **[K 12]** (kurs wymaga hover) | 31.12 |
+| Komplet stanów: default, hover, focus, pressed | 31.12 (propozycja Claude) |
+| Luźne linki zamienić w komponenty; strzałka przy View selected works (na razie bez zmian) | później |
 
 ## Tematy ogólne
 | Co | Kiedy |
 |---|---|
-| Favicon i obraz do udostępniania **[K 17]** | 31.12 |
+| Publikacja: transfer darmowego planu wyczerpany, plan Basic albo od 1 stycznia (Piotr decyduje) | decyzja, przed 31.12 |
+| **Przed publikacją:** usunąć strony testowe. Robocze 1-3 Solar Creature zniknęły z projektu 27.12. Kopii Home też już nie ma. Została `/sun-creature-robocza-4` (nie draft) | 31.12 |
+| Obraz do udostępniania **[K 17]** (favicon ✅ 25.12, 6b-12) | 31.12 |
 | Tytuły i opisy podstron **[K 16]** | 31.12 |
 | Struktura i nazwy warstw: znaczniki, wrappery, kolory ze stylów, stopka jako komponent **[K 5, 6, 10, 11, 18, 19]** | 31.12, na koniec |
 | Test 1920 → 390 i pełny przegląd w podglądzie **[K 7]** | 31.12, na koniec |
-| Przyciski w ramce (Go Back, View selected works) + hover **[K 12]** | decyzja |
 | Jednolita animacja tekstów przy scrollu | ustalić razem z sekcją About na Home |
 | Domena, publikacja, (st.) sprawdzenie pasków Safari na iPhonie | 31.12, na koniec |
 | (st.) Strona 404: jest w ED robocze, w Official jej nie ma | później |
-| Język polski | na sam koniec |
-| (st.) Własny kursor, przejścia między stronami, wspólna grubość linii grafik | później |
+| Język polski (dodatkowa wersja językowa we Framerze: ok. 78 zł/mies., kurs M4 4.05) | na sam koniec |
+| **Do decyzji:** kiedy przebudować grafiki liniowe na dwie wspólne grubości i jeden kolor, zmieniane w jednym miejscu (opcje w backlog.md, „P2 - później”) | później (Piotr 26.12) |
+| (st.) Własny kursor, przejścia między stronami | później |
 | (st.) Analityka, dane dla wyszukiwarek, szybkość ładowania, press kit | później |
 
 ## Czeka na Ewę
 E-mail, linki Instagram / Facebook, akceptacja opisów prac i bio, rok Kłosa, dane Słonecznego Stwora i Wszechkarmicielki,
-autorzy zdjęć, lista publikacji, animacja poklatkowa, logotypy, (st.) akceptacja podpisu-logo i angielskich tytułów.
+autorzy zdjęć, lista publikacji, potwierdzenie nagród (czy są inne niż Do siebie i Herd; Entry: nagroda czy stypendium; patron: Karol czy Stanisław Stryjeński), animacja poklatkowa, logotypy, (st.) akceptacja podpisu-logo i angielskich tytułów.

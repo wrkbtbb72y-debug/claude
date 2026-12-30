@@ -9,9 +9,23 @@
 
 | Rok | Nazwa |
 |---|---|
-| 2018 | Nagroda Towarzystwa Przyjaciół ASP im. prof. Stanisława Stryjeńskiego |
+| 2018 | Nagroda Towarzystwa Przyjaciół ASP im. prof. Karola Stryjeńskiego (w portfolio: „Stanisława”) |
 | 2018 | Nagroda Inicjatywy Entry |
 | 2018 | Kwalifikacja do najlepszych dyplomów „Coming out” (ASP w Warszawie) |
+
+### Które prace dostały nagrody (sprawdzone w sieci 2026-12-24; do potwierdzenia u Ewy)
+
+| Praca | Co | Rok | Źródło |
+|---|---|---|---|
+| Do siebie | Nagroda im. prof. Karola Stryjeńskiego za najlepszy dyplom artystyczny, rok akad. 2017/2018 (Towarzystwo Przyjaciół ASP w Warszawie) | 2018 | https://asp.waw.pl/towarzystwo-przyjaciol-asp-w-warszawie/tp-asp-nagroda-im-prof-karola-stryjenskiego/ |
+| Herd (Stado) | Laureatka międzynarodowego konkursu La Forêt Monumentale #2: jedna z 9 prac wybranych z 329 zgłoszeń. To wybór do realizacji, nie nagroda za gotową pracę | wystawa 2024 | https://www.onf.fr/vivre-la-foret/evenements-rendez-vous/+/1dfb::la-deuxieme-edition-de-foret-monumentale-connait-ses-laureats.html |
+
+- **Razem: 1 praca z nagrodą + 1 praca wygrana w konkursie.** Przy pozostałych nic nie znaleziono (to nie dowód, że nagród nie ma).
+- „Do siebie” to też dyplom z wyróżnieniem i kwalifikacja do „Coming out” 2018.
+- **Inicjatywa Entry** jest dla Ewy, nie dla jednej pracy: „za całokształt twórczości w czasie studiów” (https://defabryka.pl/nowe-projekty-ewy-dabrowskiej/, https://www.centrumjp2.pl/zmiany-zachodza-w-ciszy-i-swietle/).
+  Orońsko nazywa ją stypendium (https://artysci.rzezba-oronsko.pl/2020/09/21/dabrowska-ewa/), portfolio nagrodą.
+- **Imię patrona:** strona ASP podaje Karola Stryjeńskiego; „Stanisław” z portfolio powtarzają inne strony. Na stronie używać „Karola”, po potwierdzeniu u Ewy.
+- **Uwaga na biogram w DESA Home** (https://desahome.pl/ewa-dabrowska-popiersie-2021-124285.html): miesza Ewę z inną osobą (ASP w Krakowie, Wersal, galeria Atelier Ewa-D). Nie korzystać.
 
 ## Stypendia
 
@@ -86,3 +100,29 @@ Inicjatywa Entry · La Forêt Monumentale · Fundacja Latająca Ryba · Muzeum G
 | Rok | Tytuł | Medium | Link |
 |---|---|---|---|
 | TODO — w portfolio brak; zapytać artystkę | | | |
+
+**Artykuły do stron poszczególnych prac (2026-12-28): `content/press-prace.md`.**
+
+Znalezione przy okazji (2026-12-24), kandydaci do sekcji Publications, wybór Piotra / Ewy:
+- defabryka.pl: „Nowe projekty Ewy Dąbrowskiej” https://defabryka.pl/nowe-projekty-ewy-dabrowskiej/ · „Głowy Ewy” http://defabryka.pl/glowy-ewy/ · „Artefakty zaginionej cywilizacji” https://defabryka.pl/artefakty-zaginionej-cywilizacji-rzezby-jana-sajdaka-i-ewy-dabrowskiej/
+- La Forêt Monumentale, strona pracy „Herd”: https://www.laforetmonumentale.fr/en/les-oeuvres/herd
+- Centrum Myśli Jana Pawła II, „Zmiany zachodzą w ciszy i świetle” (Słoneczny Stwór, 2026): https://www.centrumjp2.pl/zmiany-zachodza-w-ciszy-i-swietle/
+  - Według tej strony: Ewę zaprosiło Centrum Myśli Jana Pawła II, partner Dzielnica Wisła, współfinansowanie m.st. Warszawa; Łąki Golędzinowskie, okolice Pawilonu „Kamień”. Przydatne do zakładki Client, do potwierdzenia u Ewy.
+
+### Słoneczny Stwór (Solar Creature): materiały do zakładki Press (szukane 2026-12-27)
+
+Wszystkie wymieniają Ewę i pracę z nazwy. Wybór należy do Piotra, na stronie nic jeszcze nie zmienione.
+
+| Data | Tytuł | Źródło | Ile o pracy | Link |
+|---|---|---|---|---|
+| 2026-09-10 | Sztuka wkracza nad Wisłę. Sześć opowieści o relacji człowieka z naturą | Polskie Radio, Dwójka, „Kwadrans bez muzyki” (Olga Borzyszkowska) | Ewa wśród 6 artystów, praca w podpisie zdjęcia (link od Piotra) | https://www.polskieradio.pl/8/3669/artykul/3729550,sztuka-wkracza-nad-wisle-szesc-opowiesci-o-relacji-czlowieka-z-natura |
+| 2026-08-13 | Zmiany zachodzą w ciszy i świetle | Centrum Myśli Jana Pawła II (organizator) | opis pracy i biogram (link od Piotra) | https://www.centrumjp2.pl/zmiany-zachodza-w-ciszy-i-swietle/ |
+| 2026 (data filmu niesprawdzona) | Czy natura może być miejscem ukojenia? \| Ewa Dąbrowska | film YouTube osadzony na stronie Centrum | cały o Ewie według tytułu, filmu nie obejrzano | https://www.youtube.com/watch?v=Ecj1ilW5Sr0 |
+| 2026-08 | Katalog prac „Zmiany zachodzą w ciszy i świetle” (PDF) | Centrum Myśli Jana Pawła II | opis, materiały, wymiary | https://www.centrumjp2.pl/wp-content/uploads/2026/08/Zmiany-zachodza-w-ciszy-i-swietle_katalog.pdf |
+| 2026-09-08 | „Zmiany zachodzą w ciszy i świetle. Nowa sztuka nad Wisłą” - sześć wielkoformatowych instalacji odmieni dwa brzegi Wisły | Warszawska Organizacja Turystyczna (partner) | na liście prac + zdjęcie | https://wot.waw.pl/en/project/zmiany-zachodza-w-ciszy-i-swietle-nowa-sztuka-nad-wisla-szesc-wielkoformatowych-instalacji-odmieni-dwa-brzegi-wisly/ |
+| 2026-08-13 | Zmiany zachodzą w ciszy i świetle. Nowa sztuka nad Wisłą | waw4free (patron medialny; tekst Centrum) | na liście prac + zdjęcie | https://waw4free.pl/informacja-2749-zmiany-zachodza-w-ciszy-i-swietle-nowa-sztuka-nad-wisla |
+| 2026-10-19 | Dzielnica Wisła - wyjątkowe, kulturalno-towarzyskie serce Warszawy | WP Kultura (**materiał sponsorowany** przez Dzielnicę Wisła) | jedno zdanie | https://kultura.wp.pl/dzielnica-wisla-wyjatkowe-kulturalno-towarzyskie-serce-warszawy-7337076478704032a |
+
+- Rekomendacja Claude: Polskie Radio, Centrum, film z Ewą, katalog. Pozostałe słabsze (powtórzony tekst organizatora, reklama).
+- Nie znaleziono tekstów o pracy u patronów: Magazyn Szum, NN6T, RDC, TVP3 Warszawa, Życie Śródmieścia. To nie dowód, że ich nie ma.
+- **Dane z katalogu do Specifications (potwierdza Ewa):** ok. 250 cm, długość ok. 300 cm; stelaż ze spawanych prętów i profili metalowych, wiązki słomy i trzciny, maska. Na stronie jest dziś tylko „Reed” i brak wymiarów.

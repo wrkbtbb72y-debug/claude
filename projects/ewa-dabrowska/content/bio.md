@@ -7,8 +7,8 @@
 
 - **Urodzona:** 1989, Warszawa
 - **Edukacja:** dyplom z wyróżnieniem (2018), pracownia prof. A.J. Pastwy, Wydział Rzeźby ASP w Warszawie
-- **Nagrody:** Inicjatywa ENTRY (2018) · Nagroda Towarzystwa Przyjaciół ASP im. prof. Stanisława
-  Stryjeńskiego (2018) · kwalifikacja do najlepszych dyplomów „Coming out” (2018)
+- **Nagrody:** Inicjatywa ENTRY (2018) · Nagroda Towarzystwa Przyjaciół ASP im. prof. Karola
+  Stryjeńskiego (2018; w portfolio „Stanisława”, zob. `awards-press.md`) · kwalifikacja do najlepszych dyplomów „Coming out” (2018)
 - **Stypendia:** MKiDN „Kultura w Sieci” (2020) · KPO dla kultury (2025) · Młoda Polska (2025)
 - **Kraje realizacji:** Polska, Węgry, Niemcy, Armenia, Ukraina, Włochy, Francja, Słowacja
 - **Dziedziny:** instalacje, happeningi, rzeźba tradycyjna, rysunek, land art, muzyka/śpiew, animacja poklatkowa
@@ -35,7 +35,24 @@ materials — paper, old upholstery foam, sticks gathered from the forest floor 
 installations and happenings about the condition of the planet and our relationship with other
 living beings.
 
-## Bio — średnie (EN, do About) — TODO
+## Bio - średnie (EN, do About) - szkic 2026-12-29, do akceptacji Ewy
+
+Pierwsze zdanie podał Piotr po angielsku, reszta to tłumaczenie jego polskiego tekstu (użyte w 6 wariantach About w Figmie).
+
+Ewa Dąbrowska graduated from the Faculty of Sculpture at the Academy of Fine Arts in Warsaw and works across
+installation, sculpture, land art, drawing and performance-based practices.
+She received her diploma with distinction in 2018, in the studio of Prof. A. J. Pastwa.
+She looks for ways to join music and sculpture in one creative process.
+
+Zdanie na środek: Art that asks about the condition of the planet and how people treat other living beings.
+
+Recognition: 2025 Młoda Polska scholarship · 2024 La Forêt Monumentale, international competition, France ·
+2020 “Kultura w Sieci” scholarship, Ministry of Culture and National Heritage · 2018 ENTRY Initiative Award ·
+2018 Award of the Society of Friends of the Academy of Fine Arts in Warsaw
+
+**Do potwierdzenia u Ewy:** ENTRY to nagroda czy stypendium (Orońsko pisze: stypendium); nagroda TP ASP im. Karola czy Stanisława
+Stryjeńskiego (na makiecie bez patrona); „laureatka” La Forêt Monumentale = wybór do realizacji (9 z 329), nie nagroda;
+czy dopisać stypendium KPO 2025 (jest w `awards-press.md`, nie ma go w tekście Piotra).
 
 ## Bio — krótkie / średnie (PL) — TODO (etap wersji polskiej)
 

@@ -5,6 +5,1640 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Pełzacze: rysunek w hoverze listy na Work według zdjęcia - ✅ we Framerze, NIEOPUBLIKOWANE, czeka na ocenę Piotra
+- **Prośba Piotra:** grafika liniowa Pełzaczy ma trochę bardziej przypominać kształt ze zdjęcia (okładka pracy).
+- **Zmiana:** sylwetki obrysowane ze zdjęcia: haczyk w lewo, gruby grzbiet, długi cienki ogon po ziemi w prawo, patyki biegną łukiem od czubka do ogona. Zostają trzy postacie, góry w tle, ramka 376 × 356, szerokość rysunku, kolor, grubości i krycia kresek. Rysunek jest niższy (ok. 125 zamiast 151 j.), bo rzeźby są niskie.
+- **Gdzie:** tylko CMS Works, pole „Graphic centred (list hover)” `bN1VRZ1JI`, praca `jTrgPBpAh`: `PX6btHUKHhW5wa0a97gONsHyp7o.svg`. Powrót: `cHpnRqC8GkTzxSKpNIWb4WuYGr0.svg`.
+- **Strona „grafiki”:** poprzednia wersja `xX_Gun1Fw`, nowa `dWTYnib4y`; Rekonstrukcja drzewa i Homo empathicus przesunięte w prawo (left 1440 i 1600).
+- **Bez zmian, inny rysunek (niskie kopczyki z górą):** strona pracy (Statement graphic, 3 pliki), kafelek w Locations (`tile graphic`), stary szablon `/work-archive` (Graphic). Rycina mapy też bez zmian. Do decyzji Piotra, czy tam też nowe sylwetki.
+- **Sprawdzone w Preview:** Work, List, 1200 px. Przy tej szerokości prawy brzeg rysunku zachodzi na kolumnę z miejscami; szerokość jest taka jak poprzednio, więc to nie skutek zmiany. Tablet nieoglądany.
+- **Pliki:** `content/grafiki/hover-lista/pelzacze.svg` (stary: `pelzacze-stary-2026-12-22.svg`), generator `tools/pelzacze-hover.py`.
+
+## 2026-12-30 - Intro About: pięć szkiców ruchu Kłosa - 🟡 czeka na wybór Piotra, we Framerze nic nie zmienione
+- **Piotr:** kilka rodzajów animacji Kłosa do pokazania; jedna obowiązkowa: Kłos w najszerszym miejscu cyklicznie rozszerza się i zwęża, jakby coś w środku oddychało. Mruganie Ewy wdraża osobny wątek.
+- **Podgląd:** https://claude.ai/artifact/CZyqRj13abGGZjme5cEqMi (kopia: project-files `ewa-dabrowska/klos-ruch/index.html`). Aktualny rysunek `klos-about-na-kresce-v2.svg`, skala 1:1, z drzewami i kreską; u góry całe intro z mrugającą Ewą.
+- **Warianty:** Oddychanie (5,6 s, polecane przez Claude), Fala oddechu (6 s), Wiatr (10 s), Światło (5,6 s), Obrót (16 s). Grubość linii stała, podstawa stoi.
+- **Wykonanie po wyborze:** bez komponentu kodowego, SVG z animacją w środku (SMIL) jako SVGNode w miejsce maski `sOzy0dxTQ`, tak jak Taniec deszczu. Plik: `node tools/klos-ruch/klos.mjs oddech` (też: fala, wiatr, swiatlo, obrot). Zmienić także kopię na „grafiki” (`leVfRECqZ`). Na telefonie Kłos jest w intro ukryty.
+- **Sprawdzone:** klatki ruchu w Chromium. **Niesprawdzone:** Safari i Preview Framera.
+
+## 2026-12-30 - Wirowanie (Whirling): film na stronie pracy i na kafelku Work (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- **Prośba Piotra:** film `WIROWANIE 1.mp4` jako pierwszy szeroki kadr na stronie pracy, na szerokość kolumny; na kafelku Work (Grid) zamiast zdjęcia ok. 20 s od 0:55. Oryginał (164 MB, 4:30, z dźwiękiem) nieruszony.
+- **Strona pracy, natywnie z CMS:** nowe pola Works „Photo 1 video” `nZZrZM2uH`, „Photo 1 video first frame” `oXKCqWxSH`, „Photo 1 video description” `pMaWXsIbt`. Wypełnione wideo przykrywa zdjęcie 1; puste = zdjęcie jak dotąd. Wypełnione tylko w Wirowaniu. Warstwa `HOjc6az9B` (Video `lfcLSHeU3`) leży na zdjęciu w `g4IWnZW93`, więc nie działa z włączonym „show whole bottom” `bHN3myB4c`. Photo 1 musi być wypełnione (od niego zależy widoczność sekcji).
+- **Photo 1 było w Wirowaniu puste** (sekcji nie było widać). Wstawiony kadr z filmu (zwierzę z odwróconą głową, 141,5 s), ten sam jest obrazem zastępczym. Zdjęcie w galerii na dole bez zmian.
+- **Plik:** 1280 × 850, bez dźwięku, 12,6 MB, sekundy 0,95-260,8. Wycięte czarne pasy z boków i napisy końcowe (muzyka i realizacja animacji: Ewa Dąbrowska; ożywianie plasteliny: Jan Sajdak; miks i efekty dźwiękowe: Paweł Kreis; dofinansowanie MKiDN „Kultura w sieci”). Film zaczyna się i kończy czernią, więc pętla nie ma przeskoku.
+- **Kadr:** komputer 16:9 (ucięta głównie podłoga; ok. 3:48 czubki uniesionych dłoni przy samej krawędzi), tablet cały kadr 3:2, telefon 5:4 (lekko ucięte boki). Gra samo, w pętli, bez dźwięku i przycisków (przyjęte domyślnie).
+- **Kafelek Work:** pola `i9vBMSApT` i `OTMlk9dK7`, ten sam mechanizm co Herd. Fragment 0:55-1:15 (głowa z plasteliny), 20 s, 720 × 750, 1 MB, zbliżenie na głowę; koniec przenika w początek przez 0,6 s. Okładka, widok List i Home bez zmian (Home nie używa tego komponentu).
+- **Powrót:** wyczyścić pole wideo w CMS (osobno strona pracy i kafelek).
+- Sprawdzone w Preview (Chrome): strona pracy 1200 / 974 / 390, kafelek 1200 / 1000 / 390; przy 600 widać tylko górę kafelka. Całego filmu w podglądzie, Safari i prawdziwego telefonu nie sprawdzono.
+- **Do decyzji Piotra:** czy film ma mieć dźwięk (np. przyciski odtwarzania) i czy dopisać twórców z napisów końcowych.
+
+## 2026-12-29 - Home: kliknięcie logo płynnie wraca na górę - ✅ naprawione, nieopublikowane
+- **Usterka:** logo prowadziło do `/#hero`, a Hero jest sticky, więc na przewiniętej Home nic się nie działo (na żywo też). Sekcja sticky nie nadaje się na cel przewijania.
+- **Poprawka (natywnie):** na Home w `Main` pusta warstwa 1 × 1 px **anchor page-top** `b7Jg4KaC8` (absolute, góra, id `page-top`, jak istniejąca „anchor contact”); link logo w navi-top (`Nav-logo` `xeSFL77uw`, wszystkie warianty) `/#hero` → `/#page-top`, Smooth Scroll bez zmian. Wygląd bez zmian. Zastępuje ustalenie „logo → /#hero” z 25.12.
+- **Sprawdzone w Preview (1200 i 390):** z przewiniętej Home płynnie na samą górę, z Work na początek Home. Tablet nieoglądany (te same ustawienia).
+- **Powrót:** link z powrotem na `/#hero`, usunąć `b7Jg4KaC8`.
+
+## 2026-12-29 - Nowe logo „Ewa Dąbrowska” w pasku nawigacji - 🟡 zrobione na prośbę Piotra, nieopublikowane, czeka na jego ocenę
+- **Piotr:** przysłał obrazek podpisu: zamienić na SVG i podmienić w górnym pasku „w tych samych rozmiarach, co jest obecnie”.
+- **Zmiana:** komponent navi-top `kXt1_NbzS`, warstwa `logo` `CyqmIFAYB`: tylko nowa maska `SIXiKVQsIL1HaO6msCYYScdXrE.svg`. Wymiary, położenie, kolory wariantów, link i Logo scale bez zmian. Warianty mają własne nadpisania maski, więc podmieniona osobno w Navi white, Navi black, Navi grey (Locations) i Navi footer. Nieużywany „Navi black - logo odręczne” `WyPiokuKx` nietknięty.
+- **Rozmiar:** szerokość napisu identyczna jak poprzednio, wysokość niższa o ok. 1 % (nowy podpis ma minimalnie inne proporcje). Różnica w rysunku: „ą” ma wyraźny ogonek pod literą.
+- **Powrót:** poprzednia maska `EBdQgE6F20IGx6oXJRTSRTfgY.svg` (kopia `content/logo/logo-navi-poprzednie.svg`) w tych samych 4 wariantach.
+- **Pliki:** `content/logo/ewa-dabrowska-logo.svg` (samo logo, przycięte), `content/logo/logo-navi-2026-12-29.svg` (wersja do paska, viewBox 5,5 : 1).
+- **Sprawdzone na zrzutach z canvasu:** 1200 / 900 / 810 / telefon, jasne i ciemne tło. 
+- **Sprawdzone w Preview:** Home 1200 i 390 oraz Work 1200 i 390: logo białe na ciemnej górze Home, ciemne na jasnym, „ą” z ogonkiem, linki obok się mieszczą. Kliknięcie logo na Work prowadzi na Home. Menu na telefonie to te same trzy linki w pasku (osobnego ekranu menu nie ma).
+- **Starsze usterki, niezwiązane z podmianą:** kliknięcie logo na przewiniętej Home nie wracało na górę (naprawione, wpis wyżej; tak samo na żywej stronie z poprzednim logo; link `/#hero`, sekcja hero jest prawdopodobnie przyklejona, więc nie ma dokąd przewinąć). Tuż po zjechaniu z ciemnej góry Home pasek jest jeszcze przez chwilę biały na białym tle.
+
+## 2026-12-29 - Druga sekcja na Work i About: krótszy, spokojniejszy wjazd - ✅ przyjęte przez Piotra, nieopublikowane
+- **Przyjęte wartości (Piotr 29.12: „ta prędkość pojawiania się tych drugich sekcji przy zmianie strony jest ok”):** start 1,1 s, droga 30 px, czas 0,9 s, krzywa [0.33,1,0.68,1]. Nie zmieniać bez prośby.
+- **Piotr:** druga sekcja po wczytaniu strony pokonuje za długą drogę i ruch jest za gwałtowny; skrócić, żeby był bardziej „szlachetny”.
+- **Appear na Work `Ka5q2LxFK`, About `Zl7x1yq0C`, roboczej About `gIyXaiMER` (wszystkie breakpointy):** droga 60 → 30 px, czas 1,6 → 1,8 → **0,9 s** (Piotr o 1,8 s: „strasznie wolny”), krzywa [0.16,1,0.3,1] → [0.33,1,0.68,1] (stara robiła prawie całą drogę w pierwszej chwili, stąd szarpnięcie). Start 1,1 s i kolejność z wariantu B bez zmian.
+- **Przełączanie Grid / List** (`c71iNjLDr`, `uUEzf1run`): od 29.12 (Piotr głosem: „tak”) ten sam wjazd, 60 → 30 px, 1,6 → 0,9 s, ta sama krzywa, **start od razu (delay 0)**, wszystkie 4 breakpointy. Do oceny Piotra. Uwaga: `uUEzf1run` ma własny Appear na każdym breakpoincie, więc zmieniać go osobno na każdym. Sprawdzone w Preview na 1200 i 390.
+- **Sprawdzone w Preview na zrzutach w trakcie ruchu:** Work i About 1200 i 390, robocza About 1200 i 850. Na roboczej 1200 zdjęcie stoi pod linią intro, a tekst dalej się zatrzymuje. **Nieoglądane:** Work i About na tablecie, robocza na telefonie (te same ustawienia). Wersja 0,9 s obejrzana tylko na 1200 (trzy strony).
+
+## 2026-12-29 - Adresy `/work` i `/about` przywrócone, druga publikacja - ✅ wybór Piotra na karcie, opublikowane
+- **Zmiana:** `/2.-work` → `/work`, `/2.-work/:slug` → `/work/:slug`, `/3.-about` → `/about`. Starsze wpisy z adresami `/2.-work` i `/3.-about` dotyczą tych samych stron. Nazwy stron w panelu mogą mieć numer, ale **pola adresu (path) nie numerować**.
+- **Opublikowane ok. 21:42**, wersja `5517cc95d`, 5 zmienionych stron. Razem z tym na żywo: poprawka „Drawing & Stop-Motion” na telefonie i wolniejszy ruch Materials na roboczej About (Piotr go jeszcze nie ocenił).
+- **Sprawdzone na żywo:** `/work`, `/about` i 22 strony prac otwierają się, menu i kafelek pracy prowadzą pod nowe adresy, na telefonie 390 px napis jest cały. Adresy z numerami dają 404 (bez przekierowań, nikt ich nie używał).
+
+## 2026-12-29 - Publikacja ED Official i sprawdzenie zaległości na żywo - ✅ opublikowane (zgoda Piotra na tę jedną publikację)
+- **Piotr:** „możesz spokojnie teraz opublikować i sobie posprawdzać”; „Wszystko możesz publikować, tak? Na tej stronie nikt na razie nie będzie widział.” Zgoda jest jednorazowa, każda następna publikacja wymaga jego „tak”.
+- **Opublikowane ok. 21:32**, wersja `b15d8a637`, 61 zmian, 0 błędów. Wpisy z 28-29.12 z dopiskiem „nieopublikowane” sprzed tej godziny są już na żywo, także `/about-robocza` i `/sun-creature-robocza-4`. Nie są publiczne szkice: archiwum `/work-archive` i prace w Draft (Obsesja, Relief, Olmec Head, Heads and Busts).
+- **Działa (Chromium, zrzuty; 1200 i 390, większość też 1920):** układ stron, brak poziomego przewijania 320-1920, zakładki na stronie pracy (1200 / 810 / 390, jedna otwarta naraz), Contact i Back to Top, slajder na Trace od pierwszego do ostatniego zdjęcia z paskiem postępu, kolejność przejść Work i About, na tablecie (814) drzewo nie zachodzi na nagłówek About.
+- **Slajder, zdjęcia w dwóch rozmiarach:** na Trace jedno zdjęcie pobrało się w dwóch rozmiarach, reszta w jednym. Przyczyna nieustalona.
+- **Poprawione po tej publikacji (na żywo od drugiej publikacji, wpis wyżej):** Home na telefonie, Practice: „Drawing & Stop-Motion” (197 px) miało uciętą ostatnią literę w ramce 190 px. Cztery ramki „text row 01-04” na Phone: 190 → 200 px (rysunki przesunęły się o 5 px, dalej w jednej kolumnie). Komputer i tablet bez zmian. Obejrzane na zrzutach z canvasu, 3 szerokości.
+- **Adresy:** `/work` i `/about` dawały 404, przywrócone (wpis wyżej). **Do zrobienia:** przy 320 px „Contact” wychodzi 27 px poza ekran; od 360 px się mieści.
+- **Wyszukiwarki:** adres framer.app wysyła nagłówek `noindex`, więc strona nie powinna się pokazywać w wyszukiwarce, ale każdy z linkiem ją otworzy. W ustawieniach projektu wyłączenia nie ma: przy własnej domenie sprawdzić ponownie. Niczego nie zmieniano.
+- **Transfer (limit 50 GB, plan Basic):** 29.12 przed publikacją 0,003 GB, po testach 0,013 GB; grudzień razem ok. 5,1 GB. Odczyt Framera może się jeszcze uzupełnić.
+- **Niesprawdzone:** Safari i prawdziwy iPhone, odtwarzanie filmów (zablokowane dla transferu), płynność ruchu, przewijanie stron na tablecie.
+- **Na żywo, ale niepotwierdzone przez Ewę:** lista w `backlog.md`, „Do potwierdzenia przez Ewę”.
+
+## 2026-12-29 - Przejście Work i About: wdrożony wariant B (najpierw tekst, potem cała reszta) - ✅ wybór Piotra, nieopublikowane
+- **Piotr:** „ja bym chciał ten wariant B”. Zastępuje opóźnienia „napisy po rysunkach” z wcześniejszego wpisu z 29.12.
+- **Start (Appear, Work, About `/3.-about`, robocza About, wszystkie breakpointy):** podpis 0,3 s, nagłówek 0,4 s, rysunki i druga sekcja razem 1,1 s. Czasy trwania, droga i krzywe bez zmian. Linia ziemi jest od razu.
+- **Work:** opóźnienie drugiej sekcji jest na ramce `Ka5q2LxFK` „work list” (nowy Appear 1,1 s / 1,6 s / y 60; później 0,9 s / y 30, patrz wpis „krótszy, spokojniejszy wjazd”). `c71iNjLDr` i `uUEzf1run` zostały z delay 0, żeby przełączanie Grid / List nie czekało. **Tych dwóch nie opóźniać.** Przełącznik `zJWrx6eck` ma nowy Appear 1,1 s / 0,6 s (samo opacity) i wchodzi z rysunkami.
+- **Nagłówek:** warianty „(po rysunkach)” w `zZDztY6c6` mają teraz delay 0,4 s. Nazwa wariantów jest myląca (dziś są przed rysunkami), ale nie zmieniana.
+- **Powrót:** podpis 0,6, nagłówek 0,75, rysunki 0,3, druga sekcja About 0; na Work usunąć Appear z `Ka5q2LxFK` i `zJWrx6eck`.
+- **Sprawdzone w Preview na zrzutach w trakcie ruchu:** Work i About 1200, 974 i 390, robocza About 974; na Work także przełączenie Grid na List i obrazek przy hoverze listy (1200). **Nieoglądane w ruchu:** robocza About 1200 i 390, Work Mobile large (te same ustawienia, odczytane), Safari.
+
+## 2026-12-29 - Przejście Work i About: warianty „najpierw tekst” - ✅ Piotr wybrał B (wpis wyżej)
+- **Piotr:** kolejność mu nie pasuje; na Home pierwszy jest napis, a na Work i About odwrotnie. Chce zobaczyć wariant: najpierw podpis i nagłówek, potem cała reszta. To odwraca wcześniejszą zgodę z 29.12 (napisy po rysunkach), ale wdrożenie dopiero po wyborze.
+- **Przyczyna:** nie tylko intro. Druga sekcja (Work `c71iNjLDr` / `uUEzf1run`, About `Zl7x1yq0C`) ma Appear bez opóźnienia, więc rusza jako pierwsza; potem rysunki 0,3 s, podpis 0,6 s, nagłówek 0,75 s.
+- **Podgląd:** https://claude.ai/artifact/6yDwbeg4DRWFDW8VvgZCMv, film i pliki strony: project-files `ewa-dabrowska/przejscie-work-about/`.
+- **Warianty (start, w sekundach):** wspólnie podpis 0,3 i nagłówek 0,4. **A (rekomendacja):** rysunki 0,9, druga sekcja 1,15. **B:** rysunki i druga sekcja 1,1. **C (czasy z Home):** nagłówek 0,4 / 0,52 (trwa 1,4), reszta 1,6 (rysunki trwają 1,5). Page Effect 0,3 s i linia ziemi bez zmian; Grid / List na Work wchodzi z rysunkami.
+- **Przy wdrożeniu (natywnie, efekt Appear):** na Work nie opóźniać `c71iNjLDr` i `uUEzf1run`, bo ten sam efekt działa pewnie przy przełączaniu Grid / List i przełącznik by się opóźnił; opóźnienie dać na ramkę nad nimi, `Ka5q2LxFK` „work list” (sprawdzić w Preview). Nagłówek: warianty „(po rysunkach)” w `zZDztY6c6`. Dotyczy Work, About i roboczej About (tę równolegle zmienia inny wątek).
+
+## 2026-12-29 - Intro na Work i About: te same nazwy warstw, napisy po rysunkach - ✅ prośba Piotra, nieopublikowane
+- **Nazwy (Work, About `/3.-about`, robocza About), wszystkie breakpointy, sam układ bez zmian:** Intro section → Intro hero → Intro text (maska: label → label, statement) oraz Images Absolute (1 - Image Left, 2 - Space Middle, 3 - Image Right); linia ziemi = bar-line. Co jest na rysunku, mówi warstwa w środku kolumny.
+  Dawniej: Work „Intro wrapper”, „1 - Solar Creature”, „3 - Herd”; About „Intro kompozycja”, „Tekst (wrapper)”, „Tekst”, „Eyebrow (About)”, „1 - Ewa i brzoza”, „3 - Kłos”, „bar-line (ziemia)”.
+- **Różnice, które zostały (wynikają z budowy):** na obu About jest dodatkowa ramka „Intro text wrapper” nad „Intro text”; robocza About ma jeszcze „Intro wrapper” (max 1600, struktura Klika) między sekcją a hero; na Work bar-line jest w „view-switch-bar”.
+- **Nowe intro = te same nazwy.**
+- **Opóźnienie napisów (zgoda Piotra: „tak”):** wcześniej napisy (0,2 / 0,28 s) ruszały przed rysunkami (0,3 s). Teraz: rysunki 0,3 s, mały napis 0,6 s, nagłówek 0,75 s. Czas 0,95 s, droga i krzywa bez zmian. Zastępuje opóźnienia z 28.12 na tych trzech stronach.
+- **Jak:** mały napis = delay w Appear; nagłówek = nowe warianty „(po rysunkach)” w komponencie `zZDztY6c6`: Desktop `OJSbvYc0u`, Tablet `bl5a94JA1`, Phone `wvp80YVQB`. Strony prac z CMS dalej na starych wariantach (0,28 s), bo nie mają rysunków w intro. **Zmiana tempa nagłówka: poprawić 4 warstwy „linijka: ruch” w każdym z tych trzech wariantów.**
+- **Powrót:** mały napis delay 0,2 s, w instancjach nagłówka warianty Desktop / Tablet / Phone.
+- **Sprawdzone w Preview klatka po klatce:** robocza About 1200 / 850 / 390, Work 1200 i 390, obecne About 1200. **Nieoglądane w ruchu:** Work na tablecie i dużym telefonie, obecne About na tablecie i telefonie (te same ustawienia, sprawdzone odczytem), Safari.
+
+## 2026-12-29 - Slajder: zdjęcia znów przesuwają się w ramkach - ✅ zrobione, nieopublikowane, Piotr jeszcze nie ocenił
+- **Piotr:** „a nie da sie zrobic tak, by jednak sie przesuwały wewnatrz ramek?”. Da się, bez kodu. W szablonie `U0KYpEZeK` działa teraz sekcja `fKsVgOpXJ`, szerokość ramki dalej wynika ze zdjęcia.
+- **Budowa:** niewidoczne zdjęcie `zBnjrWXWe` (Fit Image, wysokość 86 %) daje szerokość; na nim ramka `NsKfiwQNb` (116,28 % wysokości, Overflow: Clip, nie Hidden, bo Hidden psuje sticky), w niej obraz `zHWXQNwqA` (116,28 % szerokości) z efektem scroll x od -34 do 34 px (tablet od -21 do 21), cel `hZupDg_xH`. Alt ma tylko zdjęcie dające szerokość.
+- **Koszt:** w każdej chwili schowane jest ok. 14 % szerokości zdjęcia (część boków odsłania się przy ruchu), z góry i z dołu nic. Na telefonie zdjęcia stoją całe, jedno pod drugim, bez ruchu.
+- **Zapas:** `dWVOC4Yms` (bez ruchu, całe zdjęcia) ukryty. Powrót: włączyć go warunkiem „Project page gallery > 3” i ukryć `fKsVgOpXJ`.
+- **Sprawdzone w Preview:** 7 prac ze slajderem na 1200 (Trace i Singers na 1440), 850 i 390. **Niesprawdzone:** okna szersze niż 1440 oraz to, czy przeglądarka pobiera to samo zdjęcie w dwóch rozmiarach (w Preview nie da się tego odczytać; sprawdzić po publikacji).
+
+## 2026-12-29 - Nowe About zbudowane we Framerze na stronie roboczej - 🟡 nieopublikowane, Preview sprawdzone, Piotr jeszcze nie ocenił
+- **Zgoda Piotra („ok”, 29.12):** trzy poprawki na makiecie telefonu i budowa na osobnej stronie. Strona `/about-robocza` (`udbQn9qUn`) w ED Official, kopia `/3.-about`. Obecne About `py5pHOe8e` bez zmian (porównane przed i po). Bez kodu.
+- **Poprawki makiety telefonu `1194:361`, w nawiasie poprzednie wartości:** wysokość 5393 (5497, biel pod stopką usunięta); prawa krawędź rysunków 374, czyli margines 16 px (All-Nourisher 351, Singers 358, Planetnik 345); odstęp tekst - zdjęcie w Media 32 px (29).
+- **Przeniesione z obecnego About:** intro z animacjami, tekst Artist zapalany przy scrollu (cele animacji wskazują na nowe triggery), wjazd zdjęcia, kotwice Back to Top i Contact (ustawione na nowy adres). Nowe bloki mają ten sam efekt pojawiania co dawne wiersze Media / Themes / Materials (od dołu 32 px, 1,1 s).
+- **Nie przeniesione, bo nie ma ich na makietach (Piotr decyduje):** Themes z tekstem, ikony i kreski przy wierszach Media / Themes / Materials.
+- **Struktura:** maksymalna szerokość 1600 px na wrapperach (wcześniej 1680 na sekcjach), „About” nad nagłówkiem jest teraz akapitem (było H2), jeden H1. Statement: styl Serif XL, akapit. Nagroda z 2018 to jeden wiersz z dwiema pozycjami, kreska i kropka Absolute w kolumnie roku.
+- **Różnica od ustaleń:** Singers na telefonie to osobna kopia (tak jak All-Nourisher), bo Framer nie zmienia Absolute na Relative w jednym breakpoincie.
+- **Pułapki:** SVG z Figmy (download_assets) ma w środku tło makiety, przed użyciem jako maska usunąć `<rect>`. Procentowe szerokości Framer zaokrągla do pełnych, dlatego kolumny są w fr (9:5, 23:19).
+- **Sprawdzone:** zrzuty z canvasu 1200 / 810 / 390 obok makiet. Preview w Chrome Piotra (zalogowany do Framera) na 1200, 850 i 390: cała strona przewinięta, animacje, przyklejony tekst Artist i stopka działają; linki Contact i Back to Top kliknięte tylko na 1200. **Niesprawdzone:** okna szersze niż 1200, Safari, prawdziwy telefon.
+- **Uwagi z Preview (nic nie zmieniane):** na tablecie brzoza z intro dotyka początku „with the Forest Floor” (tak samo jest w obecnym About, punkt w backlogu); na komputerze i tablecie tekst Artist na końcu przyklejenia staje ok. 20 px nad rysunkiem The All-Nourisher (nie nachodzi).
+- **Biography: tekst sticky względem zdjęcia (prośba Piotra, 29.12, zrobione):** „Biography text” `f87HaNPbV` Sticky, Top 84 px na komputerze i tablecie, na telefonie Relative, tak jak w Artist. Tekst Artist staje na tej samej wysokości (Top 68 + padding 16, tablet 72 + 12); w Biography bez paddingu, żeby nagłówek dalej był równo z górą zdjęcia. Kończy się na dolnej krawędzi zdjęcia. Preview 1200 / 810 / 390 sprawdzone. Nieopublikowane.
+- Paralaksa zdjęć (prośba Piotra 29.12: tam, gdzie ma sens, spójnie ze stroną wybranego projektu). Metoda i kierunek jak w `/work/:slug`, wartości portretu dokładnie jak pionowe zdjęcie obok przyklejonego opisu w szablonie. Mają ją: portret w Biography, pracownia, rzeźba przy Materials (Herd, mniejszy ruch, bo zdjęcie małe) i Ewa w lesie w Artist (słabszy ruch, bo pełny ucinał buty). Bez paralaksy: Rain Dance przy Media (pod stopami rzeźby jest tylko wąski pas śniegu, ruch je ucinał), rysunki. Ukryta część wysokości zdjęcia: Artist ok. 3%, portret ok. 6%, pracownia ok. 8% (telefon 5%), Herd ok. 7%. Preview 1200/810/390 sprawdzone: brak pustych krawędzi, głowy i buty całe, przyklejone teksty bez zmian. Cofnięcie: y i insety na 0 (tabela w framer-map.md). Nieopublikowane.
+- Zdjęcia dzika (Herd, przy Materials) i Rain Dance (przy Media) na `/about-robocza`: ruch robi natywny **Scroll Speed 110** (pomysł i wartość Piotra, 29.12), czyli stałe 1,1× prędkości strony na komputerze i tablecie. Zastąpił Scroll Transform z wyzwalaczami (1,3× / 1,2×): prostszy, bez początku i końca ruchu. Wymaganie Piotra bez zmian: zdjęcie wjeżdża niżej i jest mniej więcej na swoim miejscu, gdy tekst obok dochodzi do góry ekranu. Oba zdjęcia bez efektu pojawiania (Piotr zdjął go z dzika; Rain Dance zrównane). Telefon: dzika nie ma, Rain Dance stoi w miejscu.
+- Scroll Speed liczy przesunięcie od góry strony (10% przewiniętej drogi przy 110), dlatego zdjęcia mają w slocie ustawione Top, które to wyrównuje. Na canvasie stoją przez to niżej niż w Preview (na Tablecie Rain Dance zachodzi na nagłówek Biography tylko na canvasie). To nie błąd, nie poprawiać.
+- Efekt pojawiania (Appear: opacity 0 → 1 i wjazd od dołu) na `/about-robocza` zostaje **tylko** w intro i w ramce „The Artist - tekst + zdjęcie” `gIyXaiMER` (prośba Piotra 29.12; od 29.12 wieczorem: 30 px, 0,9 s, start 1,1 s). Z reszty strony zdjęty na wszystkich breakpointach, także z rysunku All-Nourisher pod The Artist; nie dodawać go do nowych elementów. Paralaksy, Scroll Speed, sticky i zapalający się tekst bez zmian.
+- **Nowy ruch przy scrollu na `/about-robocza`: próba na sekcji Materials (Piotr 29.12, rozmowa głosowa „Okej, to zróbmy tak”), czeka na ocenę Piotra.** Zasada na całą stronę: teksty bez dodatkowego ruchu, zdjęcia lekko (duże 1,08×, mniejsze 1,04×, na telefonie 1,03×). Elementy mijają pozycję z makiety w jednym wspólnym momencie i jadą dalej; początku i końca ruchu nie widać. Jeden trigger na sekcję, bez paralaksy wewnątrz ramek zdjęć, które same się ruszają. Piotr nie chce wielu triggerów i warstw, w których się potem nie połapie. Intro zmienione tego samego wieczoru, patrz niżej. Po akceptacji: Media (Rain Dance ma jeszcze Scroll Speed), Biography, Recognition. Zgodnie z kursem (M2 7.08) efekt ma Transition (spring 0,2 s, bounce 0), jeden trigger na sekcję i umiarkowane przesunięcie; Scroll Speed kurs poleca tylko wysoko na stronie (M2 7.06). **Poprawka po uwadze Piotra (29.12):** tempo i brak widocznego początku mu pasują, ale układ z makiety wypadał dopiero przy górnej krawędzi, bo liczył się od środka całej wysokiej sekcji. **Druga poprawka (Piotr 29.12, 20:19-20:21):** układ z makiety ma wypadać wcześniej, gdy górna krawędź napisu „Materials” dochodzi do środka ekranu, wspólnie dla tekstów i obu zdjęć. Zdjęcie dzika rusza się wolniej niż duże zdjęcie z pracowni (paralaksa między nimi) i startuje z mniejszym przesunięciem (64 zamiast 120 px). Na oknie o wysokości 779 px dzik jest w tym momencie jeszcze pod dolną krawędzią, a gdy się pojawia, układ odbiega od makiety o kilka-kilkanaście px. **Zasada robocza:** większe elementy wydają się bliżej, więc ruszają się szybciej, mniejsze (tekst) wolniej, jak w sekcji 2 na Home. Rysunki dostałyby wtedy tempo między tekstem a zdjęciami (propozycja, do potwierdzenia przy kolejnych sekcjach). Prędkości są wartościami próbnymi dobranymi przez Claude; Scroll Transform ustawia start i koniec przesunięcia, a tempo z nich wynika. **Trzecia poprawka (Piotr 29.12, 20:34-20:36):** ruch był za szybki względem nieruchomych tekstów, więc duże zdjęcie ma 1,08× zamiast 1,15×, a dzik 1,04× zamiast 1,08×, przy tym samym momencie zgodności. Dzik stoi w układzie „troszkę” niżej niż na makiecie (40 px komputer, 28 px tablet). Nie musi równać się z dołem tekstu „Work that examines…”, ale ma być widoczny na ekranie, dopóki widać ten tekst (też w niskim oknie, 700 px).
+- **The Artist na `/about-robocza`: zdjęcie w tempie dużego zdjęcia z Materials (Piotr 29.12, 20:43-20:44, „Tak”), próba, czeka na ocenę.** Tekst dalej się zatrzymuje, zdjęcie jedzie obok 1,08× (telefon 1,03×, bez sticky), bez ruchu wewnątrz ramki. Dolne krawędzie zdjęcia i tekstu zrównują się, gdy tekst znowu rusza; po otwarciu strony zdjęcie stoi tam, gdzie stało. Wartości i powrót: `framer-map.md`.
+- **Intro na `/about-robocza` jedzie razem ze zdjęciem z The Artist (pomysł Piotra 29.12, 20:51), czeka na ocenę.** Szybsze zdjęcie podjeżdżało pod kreskę podłogi (odstęp malał z ok. 42 do 24 px). Całe intro (nagłówek, grafiki, kreska) ma teraz jeden wspólny ruch w tempie zdjęcia, więc odstęp jest stały. Sprawdzone w podglądzie w dół i w górę: Desktop, Tablet, Phone. Nieopublikowane. Wartości i cofnięcie: `framer-map.md`.
+- **Druga runda uwag do ruchu na `/about-robocza` (Piotr 29.12, 21:02-21:16, rozmowa głosowa), zrobione, czeka na ocenę, nieopublikowane.** Wartości i cofnięcie: `framer-map.md`, „Druga runda ruchu”.
+  - Odstęp między kreską intro a zdjęciem The Artist ma lekko **rosnąć** przy scrollu („był w miarę spoko”), nigdy maleć. Zastępuje stały odstęp z 20:51.
+  - Tekst The Artist zatrzymuje się na top 40 (było 68). Biography zostaje na 84, ujednolicenie do decyzji.
+  - Nagłówek i opis Materials są sticky: stoją, aż zdjęcie obok zjedzie z ekranu. Dzik przeniesiony niżej, obok „Work that examines…”.
+  - Opisy w Materials, Media i Biography mają jeden styl: Serif XS.
+  - Dolny padding The Artist 220 na desktopie (najpierw 200, potem „nawet 220”), tablet 132, telefon 164 (×1,375).
+- **Robocza About jest oficjalną stroną About (polecenie Piotra, 30.12).** Strona `udbQn9qUn` ma nazwę „About” i adres `/about`; stara `py5pHOe8e` usunięta. Opisu SEO, obrazu ani efektów przejścia żadna z nich nie miała, szablon i jego ustawienia te same. Link About w menu (`UijgVUvAT`, wszystkie warianty) i „Read more” na Home (`GBFmPrYAV`) ustawione na nową stronę (usunięcie strony kasuje linki, trzeba je wpisać ponownie). Nieopublikowane: na żywo dalej stara. **Powrót do starej:** historia wersji Framera sprzed 30.12, 01:35.
+  - Tylko na starej były: Themes („The condition of the planet. How people treat the environment and other living beings. Music and sculpture as one process.”) i trzy ikonki (Media, Themes, Materials). Ikonki zachowane na „grafiki”: `urciXn05v`, `SdXDtBELV`, `NiJUcs6va`. Kopia strony pracy leżąca obok starej About (`cLRAZWo8c`, desktop) przeniesiona obok strony archiwum `oVFwZQrX5`.
+  - Zdanie „Work that examines…” ma teraz tag h2 (był drugi H1; wygląd bez zmian).
+- **Porządki na About (Piotr, 30.12), usunięte warstwy:** stary układ śpiewaków `F6cQGiOJt`; druga ziemia `fTFaFzdAK` (kopia rysunku na „grafiki” `jVcTaH2ct`); ukryty podpis `zf7y9md1B`; All-Nourisher `PS1CJ6KKO` i `lPtX8rpHc` (oryginał „grafiki” `lC3dER_H1`); zdjęcie Herd `vzXZsQq96` (jest w galerii pracy Herd w CMS); śpiewacy bez ruchu `Q3UAXaJqH` i `b5STRFxDZ` (oryginały `OxMDWX57A`, `q1yub43De`); nieużywane wyzwalacze `s8oI_B36J`, `VsEKkWBe5`, `kKfIklVv3`, `eht9duDrU`. Planetnika usunął wcześniej sam Piotr. **Zostawione, bo nie wiadomo, czy potrzebne** (leżą obok strony, nie są jej częścią): `p1gyit0Pu` „Stado”, `PYMHpTI7A` „Kłos”, `BBmnQHjWT` „Phone” (kopia strony pracy).
+- **Usta śpiewaków na szyjach (telefon, zgłosił Piotr 30.12):** postacie i usta były osobnymi warstwami, a na telefonie postacie miały własne położenie, o 13 px za wysoko. Teraz jeden rysunek, więc usta nie mogą się rozjechać. Na Home położenie jest w procentach jednej ramki i było dobre.
+- **Ewa mruga w intro About (Piotr, 30.12: „dodaj mruganie na stronę”).** Zrobione natywnie, bez komponentu kodowego: ruch zapisany w SVG, jak na Home.
+  - Warstwa „Oczy (mruganie)” `tRXgxf0vr` w komponencie `s6HLGVkdg`, w tym samym układzie co „Ewa” `cjO5Z2q8J` (left +72, bottom +284). Po przesunięciu Ewy w wariancie przesunąć też oczy.
+  - Stare oczy (`M93hiicWN`, `ty5MkDOAw`, `cGRNuViUj`, `xQZs_krGS`) mają krycie 0, nie usunięte. Powrót: krycie 1 i usunięcie `tRXgxf0vr`.
+  - Pętla 22 s, mrugnięcia w 3 / 5,9 / 11,2 / 14 + 14,38 (podwójne) / 18,9 s, jedno trwa 0,26 s. Losowych odstępów SVG nie umie, stąd nierówna pętla. Liczby: `tools/ewa-machanie/mruganie-svg.mjs`.
+  - „Ogranicz ruch”: styl w SVG pokazuje nieruchome, otwarte oczy (sprawdzone w Chromium poza Framerem, nie w Preview).
+  - Preview: mrugnięcie i twarz z bliska na trzech szerokościach, start po animacji wejścia (sprawdzone na tablecie). Kopia na „grafiki”: `WVAlz4jI9` (instancja komponentu). Nieopublikowane.
+- **Link „Contact” nie przewija w Preview: ograniczenie podglądu, nie usterka (sprawdzone 30.12).** Na żywej (starszej) About klik przewija do stopki. We Framerze każda strona ma kotwicę `contact` na dole main i link do niej (Home, Work, About, `/work/:slug`), nic nie zniknęło. Nic nie zmieniano; po publikacji kliknąć raz na nowej wersji.
+- **Recognition: większy odstęp między wierszami (Piotr, 30.12).** Desktop 24 -> 31, tablet 20 -> 26, telefon 19 -> 24 px (`H3m5PKXNj` i `f71cxANV4`, zawsze ta sama wartość). Kreska do 2018 wydłuża się sama.
+- **Śpiewacy na About, tylko desktop: 10 % mniejsi (Piotr, 30.12).** `JcLc4l0oa` 409 -> 368 px szerokości, środek i ramka `a2luhp19d` bez zmian, grubość kreski na ekranie ta sama. Tablet, telefon i Home bez zmian.
+- **Taniec deszczu (Piotr, 30.12):** desktop: środek między końcem listy a prawą krawędzią kolumny. Tablet i telefon: pod listą, na środku.
+- **About, duży tekst Artist i „Work that examines…”: wyśrodkowane tylko na telefonie (Piotr, 30.12).** Na tablecie próba środka cofnięta na jego prośbę, oba teksty stoją przy lewej krawędzi jak wcześniej (kolumny 23fr / 42fr, odstęp 89). Desktop bez zmian, czeka na odpowiedź.
+- **Intro About (Piotr, 30.12):** pierwsze drzewo od prawej przy Ewie (`F3vEgu3Au` w wariancie 10) i pierwsze od lewej przy Kłosie (`vXB33q4DY`, oryginał „grafiki” `ZiLraDgZ1`) krótsze o 20 px od góry, gałązki 20 px niżej. Na tablecie drzewo `vXB33q4DY` ukryte.
+  - ⚠ W wariancie komponentu `s6HLGVkdg` ukrycie (visible: false) nacięć na korze sprawiło, że całe drzewo znikało w Preview, choć canvas je pokazywał. Obejście: krycie 0.
+- **Work, oba telefony: Grid / List na środku między kreską a następną sekcją (Piotr, 30.12).** `p9JAqmb4w` odstęp 25, `uUEzf1run` padding góra 0 (lista zaczyna się teraz na wysokości kafelków). Na desktopie i tablecie przełącznik stoi nad kreską, bez zmian.
+- **`/about-robocza` i `/work`: +20 px od kreski w intro do drugiej sekcji (Piotr, 30.12).** Desktop i tablet ok. 40 -> 60 px, telefony +10 px (miały już większy odstęp). Publiczna `/about` nietknięta. Sprawdzone w Preview: desktop, tablet, telefony, Grid i List.
+- **`/about-robocza`, Recognition: Taniec deszczu zamiast Planetnika (Piotr, 30.12).** Ruch taki jak na 404, ale tam był w komponencie kodowym, więc przeniesiony do natywnego SVG z animacją (bez kodu). Planetnik ukryty, nie usunięty.
+- **`/about-robocza`, Recognition: pierwszy wiersz z kropką (Award of the Society...), pod nim 2018 ENTRY (Piotr, 30.12).** Kreska biegnie od kropki w dół do roku.
+- **`/about-robocza`, Biography: tekst ma maksymalną szerokość 680 px, nie dochodzi do prawej krawędzi na szerokich ekranach (Piotr, 30.12).** Zastępuje ustalenie z 29.12, że wiersze sięgają prawej krawędzi. Propozycja większego kroju (Serif M) odpadła.
+- **`/about-robocza`, Recognition: lata od najstarszego (2018) do najnowszego (2025), większy tekst (Piotr, 30.12).**
+  Serif XS -> Serif S (22 -> 24 px na desktopie), lata tak samo, żeby stały na jednej linii z nazwami. Nieopublikowane.
+- **`/about-robocza`, Biography: odstęp od portretu do tekstu taki sam jak w Materials (Piotr, 30.12).** Tekst poszerzony do
+  max 840 px. Skutek uboczny: na oknach od ok. 1500 px pierwszy wiersz ma ok. 108 znaków (wygodnie do ok. 90).
+  Propozycja dla Piotra: większy styl tekstu (Serif M) w Biography. Nieopublikowane.
+- **`/about-robocza`, Biography: tekst sięga prawej krawędzi treści (Piotr, 30.12).** Padding 32 px z prawej służył tylko temu,
+  żeby „Prof.” nie zostawało samo na końcu wiersza; zastąpiły go twarde spacje. Wielkości portretu nie zmieniał.
+  Na szerokich oknach kolumna tekstu (max 640 px) stoi przy prawej krawędzi, więc odstęp od portretu rośnie. Nieopublikowane.
+- **`/about-robocza`, intro, na próbę: pasek z gradientem w kolorze tła u góry ekranu, pod którym chowa się tylko grafika (pomysł Piotra 30.12, 00:47, wzór: Locations na Work).** Tekst intro i sekcja The Artist nie są przygaszane. Czeka na ocenę, nieopublikowane.
+- **`/about-robocza`, intro: szybszy ruch mają tylko grafiki z kreską, tekst jedzie ze stroną (Piotr 30.12, 00:37).** Powód: całe intro uciekało za szybko (na komputerze ok. 1,15x, nie 1,08x). Nieopublikowane.
+- **`/about-robocza`, The Artist: sticky top 120 zamiast 80 (Piotr 30.12, 00:39).** Nieopublikowane.
+- **`/about-robocza`: odstęp pod The Artist i nad Biography rośnie z wysokością ekranu (Piotr 30.12, 00:35: na dużym monitorze „za mała odległość”).** Cel: przerwa między zdjęciami ok. 35-40% wysokości okna, najmniej ok. 300 px na komputerze. Nieopublikowane.
+- **`/about-robocza`, prędkości tekstu i zdjęcia (Piotr 30.12, 00:22, zmienione 00:40 i 00:44).** Na przemian: Materials wolniejsze zdjęcie i szybszy tekst, Media szybsze zdjęcie i wolniejszy tekst, Biography wolniejszy portret i szybszy tekst. The Artist, Statement i Recognition bez zmian. W Materials, Media i Biography tekst i zdjęcie spotykają się na środku ekranu. Telefon bez zmian (Media i Biography stoją, w Materials zdjęcie ma mały ruch). Nieopublikowane. Wartości: framer-map.md.
+- (Zastąpione wpisem wyżej) **`/about-robocza`, Biography: na próbę odwrócone prędkości, tekst szybszy (1,08x), portret wolniejszy (0,90x) (Piotr 30.12, 00:17).** Oba spotykają się na środku ekranu. Pozostałe sekcje dalej: zdjęcie szybsze, tekst wolniejszy. Czeka na ocenę, nieopublikowane.
+- **`/about-robocza`, The Artist: tekst w Serif L zamiast Serif M (Piotr 30.12: „tak”, na próbę) i sticky top 80 zamiast 40 (Piotr: „40 pikseli to chyba trochę za mało”; 80 wybrał koordynator).** Obecna /about bez zmian. Nieopublikowane.
+- **Śpiewacy na roboczej About mają tę samą animację co na Home (Piotr 30.12).** Stoją w kolumnie zdjęcia Rain Dance, wyśrodkowani, bo Piotr nie chce ich przy prawej krawędzi. Ta pozycja to propozycja, czeka na ocenę. Nieopublikowane.
+- **Usta śpiewaków: 15% mniejsze i o stałej grubości linii, na Home i roboczej About (Piotr 30.12).** Ruch ust jest teraz w SVG, nie w efekcie Loop. Nieopublikowane.
+- **Sekcje mają mieć tę samą szerokość maksymalną co reszta strony (Piotr 30.12):** treść 1600 px, paddingi 40 / 24 / 16. Robocza About już tak miała.
+- **`/about-robocza`: na dużych ekranach zdjęcia mają górną granicę rozmiaru, a sekcje stały minimalny odstęp (Piotr 29.12, 23:01 UTC: „odległość między tymi zdjęciami robi się za mała”).** Powód: zdjęcia rosły z szerokością okna i wypełniały całą sekcję. Portret ma teraz najwyżej 520x650 px. Czeka na ocenę, nieopublikowane. Wartości: framer-map.md.
+- **`/about-robocza`: rysunek śpiewaków w Statement jest niżej (Piotr 29.12, 23:04 UTC: „w górnej części ekranu są już odrobinę za wysoko”).** Świadomy wyjątek od zasady równych środków na środku ekranu.
+- **`/about-robocza`: każda sekcja ma moment, w którym jest sama na ekranie (Piotr 29.12, 22:54-22:55).** Dotyczy Materials, Statement (teraz osobna sekcja), Media, Biography, Recognition. Min. wysokość w vh, treść na środku. W Biography zdjęte sticky (Piotr tego osobno nie potwierdził). Sprawdzone w Preview: desktop 660 i 779 px, tablet 779, telefon; 850 i 1100 px tylko policzone, bo okno podglądu nie było wyższe. Czeka na ocenę, nieopublikowane.
+- **`/about-robocza`: portret Ewy w Biography mniejszy o 15 % na desktopie (Piotr 29.12: „trochę mniejsze?”),** czeka na ocenę. Tablet i telefon bez zmian.
+- **Zasada układu (Piotr 29.12, 22:42):** „sekcje znajdując się na środku ekranu były względem siebie w poziomie w miarę możliwości wyśrodkowane”. Rozumiemy: gdy sekcja jest na środku ekranu, tekst i obraz obok mają środki na jednej poziomej osi. Zastępuje „równo u góry”. Zrobione w Materials, Statement ze śpiewakami i Media (desktop, tablet), Media dostało ten sam ruch co Materials (Scroll Speed 120 zdjęty). Nie dotyczy The Artist i Biography, bo tam tekst jest na sticky. Sprawdzone w Preview: desktop 620 i 779 px wysokości, tablet; telefon bez zmian. Czeka na ocenę, nieopublikowane.
+- **Recognition na `/about-robocza` (Piotr 29.12, 22:40):** wiersze pojawiają się jeden po drugim, ustawienia skopiowane 1:1 z wierszy Media / Themes / Materials na obecnym `/about`.
+- **Śpiewacy zamiast dzika (Piotr 29.12, 22:38):** rysunek liniowy śpiewaków przeniesiony z Media obok „Work that examines…”; dzik ukryty, do ewentualnego powrotu. Na telefonie śpiewacy też są pod tym zdaniem.
+- **`/about-robocza`: sticky tylko w The Artist, dalej różnica prędkości (Piotr 29.12, 21:26-21:28, rozmowa głosowa), zrobione, czeka na ocenę, nieopublikowane.** Wymiana tekstów na sticky „nie jest dobra”. W Materials i przy „Work that examines…” tekst jedzie 0,90×, a zdjęcie obok 1,08×. Liczy się różnica względem zdjęcia, przy którym tekst stoi. Telefon: teksty bez ruchu. Media i niżej bez zmian do akceptacji.
+- **ODRZUCONE 29.12, 21:26: teksty na `/about-robocza` wymieniają się przy scrollu (Piotr 29.12, 21:19-21:20).** Kolejno: The Artist, Materials, „Work that examines…”. Materials i Statement stają mniej więcej w połowie ekranu (top 380), każdy odjeżdża razem ze zdjęciem obok. Sekcje nie są ze sobą powiązane. Dzik ma to samo tempo co pozostałe zdjęcia (1,08×). Zastępuje zatrzymanie Materials na 40 px. Telefon bez sticky.
+- **Testowanie (Piotr 29.12, 20:46-20:47):** Piotr ogląda na razie tylko desktop i jego uwagi dotyczą desktopu, ale każdą zmianę wprowadzać od razu też na tablecie i telefonie, według własnego uznania, żeby breakpointy się nie rozjechały.
+- Rysunek świni z prosiętami (All-Nourisher) ukryty na `/about-robocza` na wszystkich breakpointach (Piotr 29.12): przyklejony tekst The Artist zjeżdżał za blisko niego. Warstwy zostają, nowe miejsce do ustalenia (`backlog.md`). Odstępy po ukryciu: pod The Artist 314 → 240 (komputer), 234 → 160 (tablet); pod Materials na telefonie 56 → 120.
+- **Kłos z brzozami w intro About poprawiony „wszędzie” (Piotr 29.12, rozmowa głosowa):** robocza About, obecna About i oryginał na „grafiki” (`leVfRECqZ`, zmieniony w miejscu, bez kopii starej wersji), wszystkie breakpointy; na telefonie Kłosa nie widać (jak dotąd). Linki kończą się na krawędzi Kłosa: nowa maska `klos-about-na-kresce-v2.svg` (asset `N0OyB9yO2ASOymwm6MRvU5Z2Rxc.svg`, poprzednia `K95NfP1X4PNFXiV1YZsnPzf31L0.svg`). Trzecie drzewo od lewej (Brzoza 3) 4 px w prawo (Right 103 → 99). Skrajne prawe (Brzoza 4) niższe o 12 px, skrajne lewe (Brzoza 1) o 8 px: skrócone od góry, podstawa na linii ziemi, gałązki zeszły o tyle samo. Mały Kłos z kafelków (komponent „Grafika · Kłos” `sqDUJloxZ`) i makiety w Figmie bez zmian.
+- Do wymiany lub potwierdzenia przez Ewę: zdjęcie z pracowni (przerobione w Gemini), angielskie bio (szkic), ENTRY: nagroda czy stypendium, La Forêt Monumentale: udział w konkursie, nie nagroda.
+
+## 2026-12-29 - About: podział makiet na sekcje + telefon Piotra (Figma) - ✅ przyjęty przez Piotra („TAK”), budowa: wpis wyżej
+- **Podział (`1187:2`, `1194:2`, `1194:361`), wygląd identyczny co do piksela:** każda sekcja to teraz „X section” (pełna szerokość, bez tła) → „X wrapper” (dawna ramka Piotra 1120 / 762 / 358) → treść. Sekcje stykają się, odstęp do następnej sekcji to dolny padding. Intro i menu dalej luzem.
+- **Materials + Statement = jedna Materials section:** Materials left (zdjęcie z pracowni + zdanie Statement), Materials right (nagłówek z tekstem + Herd). Pusta ramka „Statement section” i ramka „Frame 8” na telefonie zniknęły, treść została. Na tablecie ramka Artist text skrócona z 716 do 482 px (niewidoczne).
+- **Telefon `1194:361` po zmianach Piotra (obowiązuje, nie cofać):** bez zdjęcia Herd; The All-Nourisher pod zdaniem Statement, z prawej (było pod zdjęciem w Artist); Singers z prawej pod zdjęciem Media; Planetnik z prawej obok nagłówka Recognition (był pod listą); zmienione odstępy między sekcjami.
+- **Grafiki na telefonie (propozycja):** The All-Nourisher i Singers - Relative, do prawej, bo mają własne miejsce w kolumnie. Planetnik - Absolute w Recognition wrapper, bo stoi obok nagłówka; wrapper potrzebuje górnego paddingu 135 px. Na desktopie i tablecie wszystkie Absolute.
+- **Pułapka Framera:** The All-Nourisher na D/T jest w Artist, na telefonie w Materials. Warstwa nie zmienia rodzica między breakpointami, więc potrzebne dwie kopie: jedna ukryta na telefonie, druga widoczna tylko tam. Herd: ukryty na telefonie. Na telefonie w Materials i Biography tekst przed zdjęciem (odwrócona kolejność kolumn).
+- **Do potwierdzenia przez Piotra, nie poprawiane:** 107 px bieli pod stopką (makieta 5497, stopka kończy się na 5390); prawe krawędzie rysunków 23 / 16 / 29 px od marginesu (Nourisher / Singers / Planetnik); tekst - zdjęcie w Media 29 px, w Materials i Biography 32; odstępy między sekcjami: przed Materials 120, przed Media 56, przed Biography 59, nad Planetnikiem 78, przed stopką 195. Style tekstu bez odstępstw.
+
+## 2026-12-29 - About: teksty na makietach zgodne ze stylami Framera (Figma)
+- Pytanie Piotra, czy makiety używają jego stylów. Wartości sprawdzone na `1187:2`, `1194:2`, `1194:361`: zgodne, poza trzema miejscami. W Figmie wpisane ręcznie (plik nie ma stylów tekstowych), style podpinamy przy budowie we Framerze. Nowy styl niepotrzebny.
+- **Przypisanie:** Serif XL - nagłówek intro, Statement; Serif L - nagłówki sekcji, mail; Serif M - tekst Artist; Serif XS - Biography, lista Recognition; Sans Buttons - opisy, menu, linki stopki, „/ PL”; Sans S - About, Get in touch, Site credits, copyright; Sans Link - EN.
+- **Poprawione (decyzja Claude, Piotr jeszcze nie potwierdził), w nawiasie poprzednie wartości do cofnięcia:** lista Recognition interlinia 150 % (130 %), odstęp wierszy 20 / 20 / 16 px (24 / 24 / 20); Biography odstęp akapitów 12 px (16); „/ PL” w stopce na tablecie 15 px (16).
+- Skutek: sekcja Recognition +4 px na desktopie i tablecie, +16 px na telefonie; sekcja Biography na telefonie -4 px; stopka przesunięta o tyle samo.
+
+## 2026-12-29 - Slajder: całe zdjęcia zamiast kadrów 3:2 - 🟡 zrobione, nieopublikowane, Piotr jeszcze nie ocenił
+- Decyzja koordynatora (nie Piotra), łatwa do cofnięcia. Project page gallery `LQu8DwI5z`: Trace 3 i 4, Singers from Cered 2-4, New Species 1-4. Kolejność, alty, kafelki i duże zdjęcia bez zmian (Photo 2 w Trace dalej jest kadrem).
+- **Przycięte wersje:** pliki projektu, `/mnt/project-files/ewa-dabrowska/slajder-2026-12-29/przyciete-3x2/` (9 plików); są też nadal w zasobach Framera.
+- Sprawdzone w Preview 1440 i 390 px: nic nie jest ucięte, pionowe zdjęcie ścieżki w Trace wygląda dobrze, ostatnie zdjęcie kończy równo z marginesem (na 1440 obejrzane w Trace i New Species).
+
+## 2026-12-29 - Slajder na stronie pracy: szerokość ramki ze zdjęcia - ✅ zrobione, nieopublikowane
+- **Piotr:** miejsce na zdjęcie ma się samo dopasować do jego szerokości, bez białych boków. Zrobione natywnie, bez kodu, w szablonie `U0KYpEZeK`: sekcja `dWVOC4Yms`. Wysokość wszystkich zdjęć i odstęp (24 px) są stałe, szerokość wynika ze zdjęcia (Width: Fit Image).
+- **Stary slider** `O0sT1rw3z` (stałe ramki 3:2 z paralaksą) zostaje ukryty jako zapas. Powrót: włączyć go warunkiem „Project page gallery > 3” i ukryć nowy. W nowym nie ma paralaksy wewnątrz zdjęć.
+- **Jak działa:** pasek `HIafirKWq` jest dosunięty do prawej, więc ostatnie zdjęcie zawsze kończy równo z marginesem. Niewidoczna miniatura 1:5 `TSskGp4Si` z tymi samymi zdjęciami ustala długość scrolla. Trigger `fq0bgiuqv` daje stałe tempo. Wysokość sekcji musi być Auto na każdym breakpoincie (sztywne 350vh na tablecie psuło start).
+- **Ograniczenia:** na starcie pierwsze zdjęcie może stać do ok. 35 px obok marginesu, zależnie od szerokości okna (Płomyki, same kwadraty: do ok. 100 px przy 1920). Suma proporcji czterech zdjęć do ok. 6,3; cztery panoramy wymagałyby dłuższego triggera.
+- **Więcej niż 4 zdjęcia:** da się, trzeba podnieść limit w `tDzBDF9OV` i `e3YDM24Qu` oraz wydłużyć trigger. Na razie niewdrożone.
+- **Sprawdzone w Preview:** Trace, Singers, New Species, Little Flames, Animal, Solar Creature, Small-Scale Sculptures przy 1192 px; Trace też w układzie komputerowym (ok. 1230 px) i na telefonie, Little Flames na tablecie 850 i telefonie 390. Szersze ekrany tylko policzone.
+- **Trace:** zdjęcie z białymi bokami zastąpione oryginałem 1080 × 1144.
+
+## 2026-12-29 - Trace: dwa szerokie zdjęcia; Singers from Cered: 3 zdjęcia w galerii - ✅ zrobione, nieopublikowane
+- **Trace (Piotr):** Photo 1 = „Ślad_02” z włączonym „show whole bottom”, Photo 2 = kadr ścieżki popiołu (to samo zdjęcie jest też trzecie w galerii). Oba mają 1067 px, więc są próbne.
+- **Singers from Cered (Piotr):** z czterech dodane trzy: maska z bliska, ciemna głowa, ciemna postać nad stawem; do podmiany. Pominięte trzy postaci na łące, prawie identyczne z dotychczasowym. Nie wiadomo na pewno, czy ciemna postać to ta praca: zapytać Ewę.
+
+## 2026-12-29 - About: główna makieta + tablet i telefon (Figma) - 🟡 tablet i telefon czekają na ocenę Piotra
+- **Główna makieta About: `1187:2` „About - Desktop 1200”.** Piotr sam podzielił ją na sekcje; ramki nazwane: Artist / Materials / Statement / Media / Biography / Recognition section, w nich „... text”, Recognition list, Footer. Układ bez zmian.
+- **Tablet 810 `1194:2`, Phone 390 `1194:361`** (obok, te same nazwy ramek). Padding 24 / 16, style tekstowe z ED Official (Serif XL 40 / 36, L 32 / 30, M 26 / 24, XS 20 / 18, Sans Buttons 15 / 14, Sans S 14 / 13).
+- Tablet: układ jak na desktopie, odstępy ok. 70 %. Phone: jedna kolumna, zawsze nagłówek i tekst nad zdjęciem; Herd w połowie szerokości z prawej.
+- **Grafiki liniowe we Framerze: Absolute (Piotr).** Wyjątek proponowany na Phone: The All-Nourisher, Singers from Cered i Planetnik w zwykłym układzie (Relative), bo w jednej kolumnie nie ma dla nich wolnego miejsca i przy dłuższym tekście Absolute by na niego nachodził.
+- **Do budowy we Framerze (propozycje, czekają na Piotra):** (1) Materials i Statement jako jedna sekcja z dwiema kolumnami, bo zdjęcie Herd wystaje 160 px w górę ponad ramkę Statement; (2) ramki Piotra mają 1120 px, czyli są wrapperami; section dochodzi wokół, na całą szerokość, z paddingiem; (3) wiersze Recognition jako stacki, żeby zawijały się na telefonie, kreska z kropką Absolute.
+- Zrzut: `about-warianty-6-2026-12-29/about-trzy-szerokosci.jpg`. We Framerze nic nie zmieniono.
+
+## 2026-12-29 - Owl Spirit: polska nazwa „Duch Sowy” i 2 zdjęcia w galerii - ✅ zrobione, nieopublikowane
+- **Nazwa (Piotr):** „Nazwę polską tego projektu ustaw na Duch Sowy”. Praca `LoOLLOTyE`: pole Title `W9dTpoMPQ` „Owl Spirit” → „Duch Sowy” (to ono stoi nad angielskim nagłówkiem na stronie pracy), pole Original title `MAbF_B5jn` „Duch sowy” → „Duch Sowy”; tak samo alt okładki, alt zdjęcia w widoku List i alt „Back 6” (`r0up37TxB`). Angielska nazwa „Owl Spirit” i adres `duch-sowy` bez zmian. W plikach źródłowych (`content/sources/`) zostaje stara pisownia, bo to zapis portfolio.
+- **Zdjęcia (Piotr):** z trzech przysłanych dodane dwa do Project page gallery `LQu8DwI5z`: sowa i osoba na gałęzi, sowa z bliska i nieostra osoba w czapce. Oba przycięte przed wgraniem do 3:2 (1080 × 720). Są do podmiany.
+- **Pominięte:** całe drzewo z rzeźbą (1080 × 1350) to to samo ujęcie, które już jest pierwsze w galerii. Zdjęć jest więc 3, czyli rząd, nie slajder (ten działa od 4).
+
+## 2026-12-29 - Trace (Ślad): 3 zdjęcia w galerii - ✅ zrobione, nieopublikowane
+- **Piotr:** z czterech zdjęć dodać te, które się nie powtarzają; są do podmiany. Project page gallery `LQu8DwI5z` w `WcE7DIeyp`: dotychczasowe + obie postaci z bliska, ścieżka popiołu, widok pod słońce = 4, więc działa slajder i widać wszystkie.
+- **Pominięte:** „Ślad_02” (1067 × 575), prawie identyczne z dotychczasowym. Widok pod słońce ma podobny układ, ale inne światło i niebo, więc stoi na końcu, z dala od pierwszego.
+- **Obie postaci z bliska** nie mieszczą się w kadrze 3:2 bez ucięcia nóg, więc plik ma białe boki (1716 × 1144). W slajderze wygląda jak zdjęcie pionowe. Sprawdzone w Preview 1192 i 390 px.
+
+## 2026-12-29 - Kropemann: 3 zdjęcia w galerii; New Species: nowe zdjęcie w widoku List - ✅ zrobione, nieopublikowane
+- **Kropemann (Piotr):** dodać trzy zdjęcia i zapamiętać, że są do podmiany. Project page gallery `LQu8DwI5z` w `PC9Kixkxd` było puste; teraz 3 zdjęcia, więc na stronie pracy jest rząd 3:2 (na telefonie jedno pod drugim), nie slajder (ten działa od 4). Kwadratowe przycięte przed wgraniem do 3:2: rzeźba cała, ucięte tylko końcówki najcieńszych gałązek na górze.
+- **New Species (Piotr):** „Cover for list hover” `owi2IsC9a` = kadr 1338 × 900 z szerokiego zdjęcia, proporcje okienka 1,486, oba ptaki w całości. Sprawdzone w Preview 1192 px; komputer ma te same proporcje okienka.
+
+## 2026-12-29 - Praca nazywa się „Kropemann”, wszędzie tak samo (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- **Piotr:** „Kropemann - to jest oficjalna, poprawna nazwa tego projektu”, „upewnij się, że wszędzie na stronie”. Wcześniej było „Kroppemann” (Title) i „Kroppemaan” (Title EN, opis, alty).
+- **Zmienione w CMS Works `PC9Kixkxd`:** Title, Original title, Title (EN), Description, wszystkie alty (10), pole Key oraz slug `kroppemann` → **`kropemann`**. Zmienione też nazwy warstw `HuUzEpzlF` i `sRNpiAFws`.
+- **Linki:** Work, Previous / Next i tytuł strony w przeglądarce biorą nazwę i adres z CMS, ręcznie wpisanych linków do starego adresu nie ma. Po publikacji stary adres `…/kroppemann` przestanie działać; przekierowania nie dodano.
+- **Przeszukany cały ED Official** (strony ze wszystkimi szerokościami, komponenty, CMS, tytuły stron): stara pisownia została tylko w nazwach 6 plików SVG (`kroppemaan-*.svg`, strona Design), niewidocznych na stronie.
+- **W repo zostaje stara pisownia:** transkrypcja portfolio, stare wpisy w tym pliku i kopia CMS z 28.12. ED robocze bez zmian.
+- Obejrzane na canvasie: strona pracy i Work (Grid) na wszystkich szerokościach, Next project na Owl Spirit na komputerze. Preview niesprawdzone.
+
+## 2026-12-29 - New Species: nowa kolejność slajdera i nowy kafelek Grid - ✅ zrobione, nieopublikowane
+- **Slajder (Piotr):** usunięte pierwsze zdjęcie (dawna okładka), jako ostatnie mężczyzna z rzeźbą na ścieżce. Galeria `LQu8DwI5z` ma 6 zdjęć: obie rzeźby, grzebień, dziób, mężczyzna na ścieżce, dalej niewidoczne: gałęzie, mężczyzna z bliska. Zdjęcie mężczyzny to kadr 3:2 od dołu z pliku już wgranego (nie z nowego załącznika, prośba Piotra).
+- **Kafelek Grid na Work (Piotr):** kadr z pierwszego szerokiego zdjęcia, oba ptaki na środku w poziomie, proporcje jak dotąd (1240 × 1017). Pola Cover image `ENeVKrdEC` oraz Cover image (tablet, phone) `MlbTshKKU` (ten sam plik), bo zwykłe pole ucina 6 px z dołu i na telefonie zniknęłyby stopy.
+- Cover image działa tylko w Grid (i w archiwalnym szablonie). Hover listy prac ma osobne pole `owi2IsC9a` i zostaje ze starym zdjęciem.
+- **Uwaga techniczna:** `tree.patch` nie skraca tablicy w CMS; najpierw ustawić `[]`, potem nową listę.
+
+## 2026-12-29 - New Species: pierwsze szerokie zdjęcie bez ucinania dołu, zgody na zdjęcia - ✅ zrobione, nieopublikowane
+- **Piotr:** nie ucinać tego zdjęcia od dołu; ma zgody na wszystkie zdjęcia. Dopiski o zgodach, autorach i AI usunięte z listy, nie wracać do tego.
+- Nowe pole CMS „Photo 1: show whole bottom (no parallax)” `bHN3myB4c` (domyślnie wyłączone, włączone tylko w New Species). Włączone pokazuje drugi wrapper `Nag6UegRV` ze zdjęciem `rJYAtVS1K` dosuniętym do dołu, bez paralaksy; zwykły wrapper `g4IWnZW93` jest wtedy ukryty. Inne prace bez zmian.
+- Komputer: całe zdjęcie. Tablet i telefon: ucięte tylko boki. Sprawdzone w Preview 1200 / 1000 / 390.
+
+## 2026-12-29 - New Species: pierwsze szerokie zdjęcie od Piotra - ✅ zrobione, nieopublikowane
+- **Piotr:** wstawić załączony obrazek jako pierwszy duży. Photo 1 `zi0ZrPu1i` w `vsIgbPNUX` = `fhvUwTx1t12vWPgJdxyNbH9Zm8.jpg` (2688 × 1512, oryginalny plik bez zmniejszania); zastąpił próbne. Photo 2 i slajder bez zmian.
+- Preview 1200 / 1000 / 390: głowy i boki rzeźb w całości, końce nóg lekko ucięte przez paralaksę szablonu. Szablonu nie zmieniano (dotyczy wszystkich prac); wyjście: plik z ok. 200 px trawy więcej na dole.
+
+## 2026-12-29 - Work (Grid): filmy w kafelkach grają w pętli, bez powrotu do zdjęcia (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- Dotyczy The All-Nourisher i Herd oraz każdej pracy, w której w CMS wypełni się film kafelka. Zastępuje „film raz, potem zdjęcie” z 28.12. Start (połowa kafelka na ekranie), brak dźwięku i kadr bez zmian.
+- **Komponent `mgqTauKA6`:** w Video `U4Fd5Xrt6` Loop włączony, akcja onEnd usunięta. Warianty nazywają się teraz „Video 2: gra w pętli” i „Video 3: zdjęcie, gdy film nie ruszy”; pole CMS `i9vBMSApT`: „Grid video (loops)”.
+- **Zdjęcie zostaje tylko jako zabezpieczenie:** gdy film nie ruszy w 4 s (np. bardzo wolny internet, iPhone w trybie oszczędzania energii).
+- Raz rozpoczęty film gra dalej także poza ekranem.
+- Sprawdzone w Preview (Chrome) na 1242, 1192, 810, 600 i 390 px: pętla wraca do początku. Przy pierwszym otwarciu podglądu Herd raz przeszedł na zdjęcie; w kolejnych próbach, także po twardym odświeżeniu, już nie. Prawdopodobnie podgląd wczytał starą wersję, niepotwierdzone. Safari, prawdziwy telefon i zabezpieczenie 4 s niesprawdzone.
+
+## 2026-12-29 - New Species: dwa szerokie zdjęcia na próbę - ✅ zrobione, nieopublikowane, czeka na ocenę Piotra
+- **Piotr:** na podglądzie nie widzi dwóch szerokich zdjęć. Powód: pola Photo 1 `zi0ZrPu1i` i Photo 2 `Tv8ln7Dgq` były puste, a szablon chowa wtedy sekcje. To nie błąd, szablon bez zmian.
+- Wstawione próbnie: Photo 1 = obie rzeźby w lesie, Photo 2 = zbliżenie na czerwone gałęzie (nie ma go w widocznej części slajdera). Pliki 1416 px, do podmiany. Sprawdzone w Preview 1192 i 390 px.
+- Kolejność i długość slajdera na razie bez zmian. Lista prac bez szerokich zdjęć: `lista-zdjec.md`.
+
+## 2026-12-29 - New Species (Nowy gatunek): 6 zdjęć w galerii - ✅ zrobione, nieopublikowane
+- **Piotr:** dodać sześć zdjęć i zapamiętać, że są do podmiany. Project page gallery `LQu8DwI5z` w `vsIgbPNUX`: dotychczasowe zdjęcie + 6 nowych = 7. Reszta pól bez zmian.
+- **Kolejność:** slajder pokazuje 4 pierwsze: dotychczasowe, obie rzeźby, głowa z grzebieniem, głowa z dziobem. Nie widać: zbliżenia na gałęzie i dwóch zdjęć z mężczyzną (brak zgody).
+- Trzy widoczne nowe zdjęcia przycięte przed wgraniem do 3:2 (1416 × 944), bo środkowy kadr strony uciąłby nogi, grzebień i dziób. Oryginały ma Piotr.
+- **Slajder na więcej niż 4 zdjęcia:** nie zmieniany. Każde zdjęcie to osobna ramka, a droga przesuwu jest stała, na 4. Natywnie do zrobienia jako osobny, dłuższy slajder dla prac z większą liczbą zdjęć (widoczność według liczby zdjęć); niesprawdzone. Czeka na decyzję Piotra.
+- Zapisane w `lista-zdjec.md`; prac z jednym małym zdjęciem zostało 6 (bez ukrytych).
+
+## 2026-12-29 - Little Flames (Płomyki): 3 zdjęcia w galerii - ✅ zrobione, nieopublikowane
+- **Piotr:** dodać trzy zdjęcia i zapamiętać, że są do podmiany. Project page gallery `LQu8DwI5z` w `hi63Mr6_q`: dotychczasowe zdjęcie + 3 nowe = 4, więc na stronie pracy jest slajder i widać wszystkie. Reszta pól bez zmian.
+- Zapisane w `lista-zdjec.md`; prac z jednym małym zdjęciem zostało 7 (bez ukrytych).
+
+## 2026-12-29 - Leaves: 3 zdjęcia w galerii - ✅ zrobione, nieopublikowane
+- **Piotr:** dodać trzy zdjęcia do Leaves i zapamiętać, że są do podmiany. Pole Project page gallery `LQu8DwI5z` w `gGrYOV1x9` było puste; teraz 3 zdjęcia, więc na stronie pracy jest zwykły rząd 3:2 (na telefonie jedno pod drugim). Reszta pól bez zmian.
+- Zapisane w `lista-zdjec.md`; prac z jednym małym zdjęciem zostało 8 (bez ukrytych).
+
+## 2026-12-29 - Animal: 4 zdjęcia w galerii + jedna lista zdjęć dla wszystkich prac - ✅ zrobione, nieopublikowane
+- **Piotr:** dodać cztery zdjęcia do Animal, zapamiętać, że są słabej jakości i do podmiany, i prowadzić jedną listę zdjęć do podmiany, dodania i znalezienia dla wszystkich prac.
+- **CMS:** Animal `yNUF1oKTo`, pole Project page gallery `LQu8DwI5z`, po dotychczasowym zdjęciu; razem 5, więc na stronie pracy działa slajder. Alty po angielsku. Reszta pól bez zmian.
+- **Kolejność:** zdjęcie z czterema osobami jest ostatnie (piąte), bo slajder pokazuje 4 pierwsze, a zgody tych osób jeszcze nie ma. Sprawdzone w Preview (1192 px) i na zrzutach trzech breakpointów.
+- **Lista:** `docs/lista-zdjec.md`; zastępuje rozproszone punkty w `backlog.md`.
+
+## 2026-12-29 - About: Recognition w układzie Piotra + 4 poprawki (Figma) - 🟡 czeka na „tak” Piotra
+- **Piotr** sam ułożył Recognition w `1182:2`: nagłówek i lista z lewej (kolumny 1-7), Planetnik z prawej. To jest kierunek, warianty A-I odpadają.
+- **Kopia z poprawkami `1187:2`** (makieta `1182:2` bez zmian): Planetnik 308 px (było 148), od góry nagłówka do końca listy, na środku kolumny tekstu Biography, kreska 1,3 px bez zmian; lista 24 px pod nagłówkiem (było 49); rok 2018 raz; 140 px do stopki (było 575); pusta ramka pod stopką ucięta.
+- Zrzut: `about-warianty-6-2026-12-29/recognition-przed-i-po.jpg`.
+- **Kreska pod 2018** (pomysł Piotra: ma być widać, że obie ostatnie nagrody są z 2018): w `1187:2` pionowa rysowana kreska w kolorze roku, 1,3 px, od roku do poziomu drugiej nagrody (`1188:19`). Alternatywa z zakrętem do tekstu: `1188:2`. Polecana pionowa. Zrzut: `recognition-kreska-2018.png`.
+- **Kropka na końcu kreski** (Piotr, zostaje kreska pionowa): `1189:2`, 7 px, w kolorze kreski (szarość roku, krycie 50 %, ustawione przez Piotra), na osi kreski, środek na środku liter drugiej nagrody. Kreska kończy się na kropce. Zrzut: `recognition-kropka-2018.png`.
+
+## 2026-12-29 - About: Recognition bez zdjęć, warianty E-I (Figma) - odrzucone, Piotr ułożył sekcję sam
+- **Piotr:** w Recognition żadnych zdjęć i bez łączenia z Biography (A i C odpadają). Do tego wariant, w którym obecna sekcja jest tylko lekko dopracowana.
+- **E `1186:2`** wiersze z rysowanymi kreskami, blok wielkości zdjęcia Rain Dance. **F `1186:43`** nazwy 28 px na całą szerokość. **G `1186:61`** brzozy na linii ziemi, im starsza pozycja, tym wyższe drzewo. **H `1186:178`** schodki co dwie kolumny + Herd. **I `1186:210` (polecany)** obecny układ: nazwy w kolumnie 8, równo z tekstem Biography, lata w 7, rok 2018 raz, rysunek 200 px równo z dołem listy.
+- Stoją pod wariantami A-D; makieta `1182:2` bez zmian. Zrzut: `about-warianty-6-2026-12-29/recognition-warianty-E-I.jpg`.
+
+## 2026-12-29 - About: 4 warianty sekcji Recognition (Figma) - A i C odrzucone, dalej warianty E-I
+- **Piotr:** Recognition nadal nie pasuje do sekcji nad nią. Warianty pokazane razem z Biography, na prawo od makiety `1182:2` (bez zmian).
+- **A `1185:2` (polecany):** układ jak Media, lista z lewej, z prawej zdjęcie Herd w lesie 548 × 411 (Herd to praca z La Forêt Monumentale z listy). **B `1185:21`:** układ jak Biography, z lewej duży rysunek Planetnika. **C `1185:44`:** Recognition pod tekstem Biography, obok portretu, koniec równo z dołem zdjęcia. **D `1185:62`:** lata 48 px w czterech kolumnach.
+- Siatka i odstępy bez zmian (140 między sekcjami, 119 od tekstu do zdjęcia). Zrzut: pliki projektu `about-warianty-6-2026-12-29/recognition-4-warianty.jpg`.
+
+## 2026-12-29 - About: nagłówek zostaje „Recognition” - ✅ decyzja Piotra
+- Piotr rozważał „Awards”. Zostaje „Recognition”, bo lista obejmuje nagrody, stypendia i konkurs, a „Awards” znaczy tylko nagrody (nie wiadomo też jeszcze, czy ENTRY to nagroda, czy stypendium).
+
+## 2026-12-29 - About: propozycja Biography i Recognition `1182:2` (Figma) - 🟡 czeka na wybór Piotra
+- **Piotr:** w kopii jego makiety zdjęcie w Biography do lewej krawędzi, Recognition dopasowane do layoutu. Kopia stoi na prawo od jego `1180:2` (bez zmian), elementy luzem.
+- Portret x 40 (był 135), 548 × 685 bez zmian. Biography (nagłówek i tekst) od kolumny 8, x 707, szerokość 453 (5 kolumn): decyzja Piotra 29.12, świadomie o kolumnę w lewo od Materials (803), żeby odstęp od zdjęcia był taki sam jak w Materials, 119 px. Recognition ma układ Media: nagłówek i rysunek z lewej (rysunek na 134, jak śpiewacy), lata od 517 (lewa krawędź Rain Dance), nagrody od 612, każda w jednym wierszu.
+- Strony zmieniają się na przemian: zdjęcie z lewej (Materials, Biography), nagłówek z lewej (Media, Recognition).
+- Piotr w `1180:2` sam zmienił m.in. zdanie na „Work that examines the state of the biosphere and shared cohabitation.” i usunął rysunek tancerza.
+
+## 2026-12-29 - About: kopia wariantu 6 z luźnymi elementami `1180:2` (Figma)
+- **Piotr:** chce sam dowolnie przestawiać elementy, bez ramek i auto layoutu. Kopia stoi na prawo od `1146:1799`; oryginał bez zmian.
+- Jedna ramka strony, w niej 64 luźne elementy z opisowymi nazwami. Każdy rysunek liniowy to jedna grupa. Piotr będzie ją zmieniał ręcznie, więc przed pracą nad About odczytać jej aktualny stan i zapytać, która makieta obowiązuje.
+
+## 2026-12-29 - About: wysokości zdjęć w pełnych liczbach, wariant 6 na siatce `1146:1799` (Figma)
+- **Piotr:** wysokości zdjęć bez ułamków, szerokości bez zmian, zdjęcia można przycinać.
+- Ewa z dzikiem 716, pracownia 482, Herd 403, Rain Dance 428, portret 685, kadr wideo w stopce 373. Odstępy w pionie też całkowite. We Framerze nic nie zmienione.
+- Odstęp pod portretem Ewy (do Recognition): 140 px (prośba Piotra, było 172). Nad portretem zostaje 160 px, tak jak ustawił Piotr (reguła z siatki mówi 140).
+
+## 2026-12-29 - About: wariant 6 na siatce, kopia Piotra `1146:1799` (Figma) - 🟡 czeka na akceptację Piotra
+- **Piotr:** Materials i Biography zrównać do jednej lewej krawędzi, Recognition dopasować do górnej części strony i ustawić równo z Media, a całość oprzeć na siatce z regułami, z jak najmniejszymi zmianami układu.
+- Siatka jest ustawiona na ramce (12 kolumn, odstęp 24, boki 40). Reguły: `about-inspiracje.md` → „Siatka wariantu 6”. Stan sprzed poprawek: kopia obok.
+- Materials x 803 (było 803), Biography 803 (było 773), Recognition 40, tak samo jak Media (oba były na 40). Nazwy nagród zaczynają się na 803, pod Biography; lista 22 px zamiast 24; dodany rysunek Planetnika pod nagłówkiem, jak śpiewacy w Media.
+- Rain Dance wsunięty w margines (do 1160 zamiast 1200), pracownia 643 zamiast 696 px. We Framerze nic nie zmienione.
+
+## 2026-12-29 - About: nowy wariant 6F „Spacer z marginesami” (Figma) - 🟡 czeka na wybór Piotra
+- **Piotr:** w wariancie 6 podobają mu się bardzo różne rozmiary i wymiary zdjęć. Chce to zachować, ale z paddingami bocznymi, dopracowanymi odstępami i tekstami po lewej i prawej; Materials, Media, Biography i Recognition razem z tekstem zawsze po lewej.
+- **Poprawka Piotra (ten sam dzień):** rozkład zdjęć ma być podobny jak w wariancie 6, bo ten mu się podobał.
+- **6F `1164:2`** (osobna ramka; 6, 6E, 6C2 bez zmian): te same 5 zdjęć co w 6, w tej samej kolejności i prawie tych samych rozmiarach. Pracownia i Rain Dance wsunięte w marginesy 40 px, zdjęcie w The Artist wisi na linii intro (548 × 660). Materials i Biography stoją z lewej nad zdjęciem, Media obok.
+- Po prawej teksty bez nagłówka: „Art that asks…” (36 px zamiast 48, nad Herd) i zdanie o muzyce i rzeźbie. Doszły podpisy Herd i Rain Dance. We Framerze nic nie zmienione.
+
+## 2026-12-29 - About: sekcja „The Artist” dopasowana do reszty w 6E i 6C2 (Figma) - 🟡 czeka na wybór Piotra
+- **Piotr:** druga sekcja nie pasuje do reszty strony pod nią, można ją zmienić.
+- **6E `1156:2`:** zdjęcie wisi na linii ziemi z intro (osobnej kreski nie ma), po lewej tytuł „The Artist” i lead. Kadr 643 × 643 bez butów. **6C2 `1160:2`:** od tej samej linii zaczyna się pień; tytuł i lead z lewej, zdjęcie 453 × 566 z prawej.
+- Intro skończone na linii ziemi: 704 → 663 px (znika 41 px pustego miejsca pod linią). Lead 28 px bez zmian treści, słowa ciemniejące przy scrollu da się zostawić. Dochodzi tytuł H2 „The Artist”.
+- Podgląd ruchu 6C2 zaktualizowany (ten sam link). We Framerze nic nie zmienione.
+
+## 2026-12-29 - About: więcej oddechu w 6E, dopracowana 6C2 i podgląd ruchu (Figma) - 🟡 czeka na wybór Piotra
+- **Piotr o 6E:** rysunki liniowe za blisko linii, sekcje potrzebują oddechu i świadomej pustej przestrzeni (napisał „6N”, odczytane jako 6E). Zmienione w samej 6E `1156:2`: rysunek - linia 0 → 24 px, między sekcjami 140 → 200 px. Pod linią i pod tytułem 24 px bez zmian.
+- **Piotr o 6C:** poprosił o dopracowany wariant; Recognition nie pasowało do reszty. Nowa ramka 6C2 `1160:2`, stara 6C bez zmian. Te same odstępy 24 / 200.
+- **Animacje 6C2:** pomysły i lekcje kursu w `about-inspiracje.md`; podgląd: https://claude.ai/artifact/WgHyQUwGuhwX24qbjMMtp8. We Framerze nic nie zmienione.
+
+## 2026-12-29 - About: wersja 6E, linia nad zdjęciem (prośba Piotra, Figma) - 🟡 czeka na wybór Piotra
+- **Piotr:** na bazie 6B: kreska równo z górną krawędzią zdjęcia, tekst obok zdjęcia pod kreską (z prawej lub z lewej), tytuły do uznania Claude.
+- **Zrobione:** `1156:2`, obok kopii 6B Piotra (`1146:900`, bez zmian). Jedna zasada: tytuł, tekst i rysunek trzymają się razem w kolumnie obok zdjęcia, na zmianę z prawej i z lewej; rysunek stoi na linii, tytuł i tekst są pod nią.
+- **Piotr o 6B:** „super”, ale nagłówki pod obrazkami są kontrintuicyjne, bo nie wiadomo, do której części należą; wszystkie nad obrazkami i z lewej strony byłyby ciężkie.
+- We Framerze nic nie zmienione.
+
+## 2026-12-29 - About: Piotr poszedł w wariant 6, 4 jego wersje 6A-6D (Figma) - 🟡 czeka na wybór Piotra
+- **Piotr:** elementy muszą trzymać boczne paddingi strony, sensowne odległości między sekcjami i wokół grafik liniowych, a rozmieszczenie ma organizować motyw layoutu. Druga sekcja nie musi być identyczna jak obecna, ale może.
+- Opis, siatka i ID: `about-inspiracje.md` → „Wariant 6: wersje 6A-6D”. Druga sekcja została bez zmian. We Framerze nic nie zmienione.
+- **Rekomendacja Claude:** 6B „Linia ziemi” (powtarza zasadę z intro).
+
+## 2026-12-29 - About: 6 wariantów układu pod dwiema pierwszymi sekcjami (Figma) - 🟡 czeka na wybór Piotra
+- **Prośba Piotra:** intro i sekcja z tekstem i zdjęciem bez zmian, pod spodem coś nowego w charakterze strony wybranego projektu; treść z Media / Themes / Materials, nowe zdjęcia i nowy tekst.
+- Figma, strona About `822:2`, Desktop 1200. Opis, ID i zalety / wady: `about-inspiracje.md` → „6 wariantów 2026-12-29”. We Framerze nic nie zmienione.
+- **Rekomendacja Claude:** wariant 1 (te same klocki co strona projektu, najmniej pracy przed 31.12). Ewentualnie z rzędem rysunków z wariantu 2.
+
+## 2026-12-28 - Wystawa „Żywiciało” po angielsku nazywa się „Nourbody” (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- **Piotr:** „Nazwa żywiciało po angielsku zamień wszędzie na Nourbody”.
+- **Zmienione w CMS Works, The All-Nourisher `HyQHTegat`:** opis (The exhibition “Nourbody” speaks about us…) i tytuł pierwszej pozycji Press `IdmqaTfjH`. Przeszukany cały ED Official (strony, komponenty, CMS, alty): więcej wystąpień nie ma.
+- **Bez zmian:** link `rzezba-oronsko.pl/wystawy/zywicialo/`, tytuł artykułu Radia UWM FM i polska nazwa „Żywiciało” w polskich notatkach oraz w portfolio.
+- **Cofnięcie:** w obu miejscach wpisać „Żywiciało”.
+
+## 2026-12-28 - Dodane zdjęcia wybrane przez Piotra i ukryta praca Obsesja w CMS (Piotr) - NIEOPUBLIKOWANE
+- **Piotr:** „c - dodaj, kłos - dodaj, pełzacze - dodaj, herd - dodaj, obsesja - dodaj ale nie robimy na razie tego na widocznej stronie”.
+- **Na koniec Gallery `FWmJ_rvoi`:** Kłos DSC03288, Pełzacze 6, Herd fot. A. Aubry, Wszechkarmicielka fot. Kaja Tarłowska 2 i 6. Alty po angielsku, stare wpisy i kolejność bez zmian.
+- **⚠ Przed publikacją / pokazaniem na stronie:** zgoda i podpis Kai Tarłowskiej do potwierdzenia u Ewy. Podpis A. Aubry przy Herd też (backlog, podpisy zdjęć).
+- **Obsesja** `yaPJS5Fct` (slug `obsesja`, Order 27): **Draft** + Show on Works = Off, bez poprzedniej / następnej pracy; żadna inna praca do niej nie prowadzi. Okładka + 4 zdjęcia w Gallery (wybór okładki: Claude). Kategoria Sculpture, materiał „paper, yarn”, link do Dysku.
+  Brakuje: rok (portfolio 2014, nazwy plików 2015), tytuł angielski, opis, wymiary, miejsce, podpis zdjęć, zdjęcia poziome i grafika. Żeby ją pokazać: uzupełnić, wyłączyć Draft, włączyć Show on Works, ustawić kolumny, Works no. oraz Previous / Next.
+- **Sprawdzone w Preview (1200 px):** nie ma jej w Grid, List ani w Previous / Next przy Billboard; Locations i Home nie korzystają z listy prac CMS. Adresu `/2.-work/obsesja` nie sprawdzono, bo to wymaga publikacji (pozycje Draft nie wchodzą do publikacji).
+- **Sprostowanie:** stare miniatury z Gallery na liście Work są ukryte na wszystkich breakpointach, więc obecnie Gallery nie widać nigdzie na stronie.
+- **Niedodane:** dłoń „Do siebie” i „stwór 1” (grupa A), 2 podobne „Do siebie” (grupa B). Piotr o nich nie napisał.
+
+## 2026-12-28 - Work (Grid): Herd, próba z początkiem `dziki1.MP4` zamiast dziki3 (Piotr) - 🟡 we Framerze, czeka na wybór Piotra, NIEOPUBLIKOWANE
+- **Od 2026-12-29 film gra w pętli i nie zamienia się w zdjęcie** (wpis z 29.12). Opis przejścia na zdjęcie po filmie jest nieaktualny.
+- Teraz w kafelku: sekundy 0-10 z `dziki1.MP4`, kadr pionowy 720 × 968, bez dźwięku, 0,76 MB. Dzik z boku; koniec tułowia i mały dzik poza kadrem. Mechanizm i strona pracy Herd bez zmian.
+- **Powrót do dziki3** (wpis niżej): w CMS Herd wpisać z powrotem film `https://framerusercontent.com/assets/ZirpJXj9CC5vgEK57EP7YzcSMgs.mp4` (`i9vBMSApT`) i pierwszy kadr `https://framerusercontent.com/images/2PhRzGb20leRDuElKBoE2ZL7hk.jpg` (`OTMlk9dK7`, alt „Herd, close-up of the eye of a boar made of branches”).
+- Zdanie Claude: dziki1 lepszy (dzik czytelny od pierwszej klatki, patrzy w tę samą stronę i ma podobne kolory co zdjęcie po filmie); dziki3 ma więcej ruchu, ale zaczyna się nieczytelnym zbliżeniem.
+- Sprawdzone w Preview (Chrome) na 1200, 810, 600 i 390. Safari i prawdziwy telefon nie.
+
+## 2026-12-28 - Work (Grid): Herd najpierw gra film, potem zostaje zdjęcie (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- **Od 2026-12-29 film gra w pętli i nie zamienia się w zdjęcie** (wpis z 29.12). Opis przejścia na zdjęcie po filmie jest nieaktualny.
+- Ten sam mechanizm co The All-Nourisher (wpis niżej); wypełnione tylko pola CMS `i9vBMSApT` i `OTMlk9dK7` w Herd. Komponent bez zmian.
+- Plik Piotra `dziki3 zbliżenie.MP4` (27,8 s, 269 MB) → fragment 6-17 s (**11 s**, od zbliżenia na oko do całej głowy dzika), pionowy kadr 720 × 968 jak zdjęcie okładki, 25 kl./s, bez dźwięku, **0,85 MB**. Kadr przesuwa się lekko za dzikiem. Wybór fragmentu przez Claude, do oceny Piotra.
+- Zmiana okładki Herd na inne proporcje = film będzie przycięty, wtedy przygotować nowy kadr.
+- Jasne niebo filmu zlewa się z białym tłem strony; na brzegu kafelka widać wtedy cienką, jasnoszarą linię.
+- Sprawdzone w Preview (Chrome) na 1200, 810, 600 i 390: film, potem zdjęcie. All-Nourisher dalej działa. Safari i prawdziwy telefon nie.
+
+## 2026-12-28 - Zdjęcia z folderu wetransfer/images porównane z CMS, 12 dopisanych do starego pola Gallery (Piotr) - NIEOPUBLIKOWANE
+- **Prośba:** sprawdzić, czy wszystkie zdjęcia z folderu na komputerze Piotra (78) są w CMS Works przy swoich pracach, bez duplikatów pod inną nazwą lub w innym kadrze.
+- **Wynik:** 52 już są (także inny kadr, rozmiar lub kolor), 12 dodanych, 9 czeka na decyzję Piotra, 5 z pracy Obsesja, której w CMS nie ma.
+- **Dodane na koniec Gallery `FWmJ_rvoi`:** Do siebie 9 (warstwy 1, 2, 3 i profil twarzy), Państwo Gąbczakowie 1 (dłoń), Wszechkarmicielka 1 (cała maciora, pion), Rzeźby kameralne 1 (płaskorzeźba z przodu). Alty po angielsku. Okładki, kolejność i pozostałe pola bez zmian.
+- **Nie widać ich na stronie:** Gallery nie jest dziś nigdzie wyświetlana (miniatury na liście Work są ukryte, patrz wpis wyżej). Strona pracy bierze zdjęcia z Photo 1, Photo 2 i Project page gallery `LQu8DwI5z` (przy 4+ slajder pokazuje tylko 4 pierwsze, kadr 3:2).
+- **Niedodane, zdjęte 09.12 na prośbę Piotra:** Do siebie dłoń, Pełzacze 6, Herd fot. A. Aubry, Kłos DSC03288, Słoneczny Stwór „stwór 1”. Pliki są w zasobach Framera (nazwy: wpis z 09.12).
+- **Niedodane, bardzo podobne do dodanych:** Do siebie „2warstwa…rzeźba” i „3warstwa…całość” (to osobne ujęcia, nie kadry tego samego zdjęcia).
+- **Niedodane, zgoda:** Wszechkarmicielka, fot. Kaja Tarłowska 2 i 6.
+- **Powtórki, które już były w CMS (nieusuwane):** Rzeźby kameralne, bogini od strony głowy dwa razy (`kO6QeKt4`, `UaR431MJ`); Słoneczny Stwór, to samo ujęcie w dwóch kadrach (`32Ajszwd` w Gallery, `phAlVVob` w Photo 1) oraz `upB90nOT` jako Photo 2 i w galerii strony pracy. Państwo Gąbczakowie: `I85fr5xi` w Gallery leży na boku. Bogini od tyłu jest tylko jako mały plik 598 × 413 (w folderze jest 2400 × 1600).
+- **Sprawdzone:** porównanie punktów obrazu (SIFT, też odbicia) i obejrzenie wszystkich zdjęć; po zapisie liczby zdjęć, brak powtórzeń, stare wpisy bez zmian. Podgląd: pliki projektu, `ewa-dabrowska/zdjecia-cms/zdjecia-do-decyzji.jpg`.
+
+## 2026-12-28 - Strona pracy Herd: wideo zamiast drugiego szerokiego zdjęcia (Piotr) - we Framerze, NIEOPUBLIKOWANE
+- Plik Piotra `dziki1.MP4` (1920 × 1080, 50 kl./s, 30 s, 269 MB) zmniejszony do 1600 × 900, 25 kl./s, bez dźwięku, **5,0 MB** (limit transferu). Oryginał na komputerze Piotra nieruszony.
+- **Natywnie, z CMS:** nowe pola Works „Photo 2 video”, „Photo 2 video first frame”, „Photo 2 video description”. Pole wideo wypełnione = wideo zamiast zdjęcia 2; puste = zdjęcie jak dotąd. Wypełnione tylko w Herd. Powrót do zdjęcia: wyczyścić pole wideo (Photo 2 w Herd zostało w CMS).
+- **Przyjęte przez Claude, do oceny Piotra:** gra samo, w pętli, bez dźwięku i przycisków; bez paralaksy (obcinałaby pysk dzika); tablet 16:9 zamiast 3:2, żeby było widać oba dziki. Telefon 5:4 jak zdjęcia, kadr przesunięty w lewo na dużego dzika, mały wychodzi poza kadr.
+- Pętla ma widoczny przeskok (kamera na końcu stoi inaczej niż na początku).
+- Obejrzane w Preview: gra na 1200, 810 (tylko górny pas wideo) i 390 px. Inna praca (zdjęcie 2) na canvasie w 3 szerokościach bez zmian. Prawdziwy telefon i Safari nie.
+
+## 2026-12-28 - Work (Grid): The All-Nourisher najpierw gra film poklatkowy, potem zostaje zdjęcie (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- **Od 2026-12-29 film gra w pętli i nie zamienia się w zdjęcie** (wpis z 29.12). Opis przejścia na zdjęcie po filmie jest nieaktualny.
+- Film ze stopki (ten sam plik, 13 s, 1,26 MB) gra raz, bez dźwięku, gdy połowa kafelka jest na ekranie. Po prawdziwym końcu filmu (zdarzenie onEnd komponentu Video, nie ustawiony czas) zdjęcie wyłania się w 0,6 s. Powtórka dopiero po ponownym wejściu na stronę. Bez kodu.
+- **Komponent work-image-reveal `mgqTauKA6`:** warstwa `FXeLch8X3` (film `U4Fd5Xrt6`, Fit cover, pointer events none) w `zI81K29yG`; warianty Static `lGKF24aRz` → „Video 1: start” `KJi40TZx_` → „Video 2: gra” `zAEnZBKqX` (onPlay) → „Video 3: koniec, zdjęcie” `IVWTj1MoR` (onEnd). Zmienne Video `XlqdPVmz4` i pierwszy kadr `GIQ5HdH0L`.
+- **Zabezpieczenie:** jeśli film nie ruszy w 4 s (np. iPhone w trybie oszczędzania energii), kafelek sam przechodzi na zdjęcie.
+- **CMS Works:** pola „Grid video (plays once, then cover)” `i9vBMSApT` i „Grid video first frame” `OTMlk9dK7`. Inna praca z filmem = wypełnić oba pola; puste = zwykłe zdjęcie. Zmiana filmu = zmień też pierwszy kadr.
+- 4 instancje w kolumnach Work: Scroll Variant onInView (próg 0,5, bez powtórki) Static → Video 1. Nie usuwać, uruchamia film.
+- Film ma proporcje 3:2, więc boki są lekko przycięte do kadru zdjęcia. Widok List i stopka bez zmian.
+- Sprawdzone w Preview (Chrome) na 1200, 810, 600 i 390. Zabezpieczenia i Safari / iPhone nie sprawdzono.
+- **Transfer:** w grudniu ten plik zużył 1,88 GB z 5 GB. Stopka używa tego samego pliku, więc przeglądarka zwykle nie pobiera go drugi raz.
+
+## 2026-12-28 - Home, Practice: świnka po obrocie głowy macha ogonkiem (Piotr)
+- Trzy machnięcia (2,1-3,7 s cyklu 6 s), gdy świnka patrzy na widza; potem głowa wraca do profilu. Do 38 stopni na zewnątrz i tylko 8 w stronę tułowia, żeby ogonek nie wchodził w kontur. Reszta ruchu bez zmian.
+- Ogonek jest osobną ścieżką w SVG (`TAIL`, `WAG` w `tools/ruch-home/generate.mjs`). Wgrane w `ylZjdNRp7` na 3 szerokościach i w kopii `GpyEXcoqz` na „grafiki”. Nieopublikowane.
+
+## 2026-12-28 - Home, Practice: ślimak rysuje się raz przy scrollu i potem się kołysze, uszy głowy olmeckiej się obracają (Piotr)
+- **Ślimak:** nowy komponent „Practice Snail” `gssVUZztv` zamiast warstwy `mARQUQmlg` (usunięta). Warianty: Drawn `xAavMoiL7`, Hidden `a9ZFnsKG6`, Drawn phone `vm3wMcqqA` (grubsza kreska).
+  Na Home instancja `CQOr8PBBg` w `qFg0hhhyh`, Scroll Variant onInView (próg 0, bez powtórki) Hidden -> Drawn; telefon: Hidden -> Drawn phone. Bez kodu.
+  W wariancie Hidden rysunku nie ma, więc zegar animacji w SVG rusza dopiero przy wjeździe na ekran. Sprawdzone w kodzie Framera na opublikowanej stronie i na próbie w Chromium, nie w Preview.
+- Rysowanie raz: 0,4-4,2 s. Potem bez końca kołyszą się różki i ogon (6-8 stopni, cykl 5 s z krótką pauzą), muszla stoi. Ruch wybrał Claude. Wartości: `SNAIL`, `sway` w `tools/ruch-home/generate.mjs`.
+- **Uwaga:** zrzut z Framera łapie początek rysowania, więc ślimaka na nim nie widać. To nie błąd. Kopia na „grafiki”: `aBBoMrC_H`.
+- **Głowa olmecka:** przy obrocie lewe ucho zwęża się o połowę, prawe poszerza o ok. 1/3 (`earL`, `earR`). Czasy bez zmian. Zmieniać osobno na Desktop, Tablet, Phone i w kopii `SdPq97hFE`.
+- Nieopublikowane.
+
+## 2026-12-28 - Home, Practice: ślimak rysuje się kreska po kresce, głowa olmecka lekko się obraca (Piotr)
+- **Ślimak** (`mARQUQmlg`, Drawing & Stop-Motion) nie miał wcześniej animacji. Piotr poprosił o ruch; Claude wybrał rysowanie, bo Piotr mówił wcześniej, że ślimak ma być czytelny jako coś rysowanego (wariant H).
+  Cykl 8 s: cały rysunek, 0,5 s znika, 3,8 s rysuje się od nowa (muszla, łuki w środku, kolce, ogon), potem 3,6 s stoi cały. Kształt i grubość linii bez zmian.
+  Nowa kopia na „grafiki”: `aBBoMrC_H` (svg `eBxG6ZoiF`). Generator: `snail`, czasy w tablicy `SNAIL`.
+- **Głowa olmecka** (`nqnrtfiS9`, kopia `SdPq97hFE`): za spojrzeniem w lewo głowa lekko obraca się w lewo (ok. 8 stopni, 0,6 s), zostaje tak ok. 1,1 s i wraca. Podstawa stoi.
+  Cykl 6,5 s (było 6), oczy zamknięte 2,3 s. Wartości: `ANGLE`, `frames3`, `BLINK`. Zastępuje „Głowa się nie rusza” z wpisu niżej.
+- Wgrane osobno na Desktop, Tablet i Phone. Sprawdzone w Chromium w czasie rzeczywistym, nie w Preview. Nieopublikowane.
+
+## 2026-12-28 - Stopka na telefonie: nowa ikona Facebooka (Piotr) - ✅ we Framerze, NIEOPUBLIKOWANE
+- Ikona z obrazka Piotra przerysowana do SVG (`content/ikony/facebook-stopka.svg`, siatka 24): kwadrat z obrysem, pełne „f” z prawej, sięga dolnej krawędzi.
+- Podmieniona tylko maska w `vLnP2vZwM` (szablon Navi-Footer, widoczne na telefonie, ≤ 809 px). Ramka 20 × 20 px, zewnętrzny wymiar kwadratu (20,6 / 24), kolor (Text Black) i aria-label bez zmian. Linku i hovera nie miała i nie ma.
+- „Mniejsza stopka” = stopka na telefonie: tylko tam jest ikona, na komputerze i tablecie jest napis „Facebook”.
+- Ikona Facebooka w hero na Home (`B3rx02Stn`) i jej kopia na stronie „Buttony” zostały stare. Instagram bez zmian (narożniki kwadratu ma trochę bardziej zaokrąglone).
+- Powrót: poprzednia maska `GMZG2EYOvIIlZFCARfTi6M0KJE.svg`.
+- Sprawdzone na zrzucie z Framera; Preview niesprawdzone.
+
+## 2026-12-28 - Stopka: hover „Back to Top”: strzałka rusza w górę - ✅ wybór Piotra, wdrożone, NIEOPUBLIKOWANE
+- Ruch jak w Explore Works: grot 4 px w górę, ogonek skraca się o tyle samo, 0,35 s, krzywa 0.22, 1, 0.36, 1. Kolor bez zmian (Text Black).
+- Komponent **„Back to Top (hover)” `ymgrea87s`** (Assets → Components → Buttony): Default `aEZqJ0_tR`, hover `UhxLv_1Nk`, zmienne Label i Link. W stopce Navi-Footer instancja `O6Jgony5u` zamiast ramki `axbVNZODY` (usunięta); link dalej ze zmiennej szablonu Back to top link. Płynne przewijanie jest w komponencie.
+- Strzałka to osobne SVG: grot `l2Yb9Fz1K` i linia `VWNgcFS3Y` w masce `aBgcKkF53`. Maska ma przycinać (nie wyłączać). Na telefonie przycisk nadal ukryty.
+- Tablica Design „Buttony”: żywa instancja zamiast kopii.
+- Sprawdzone w Preview (komputer, About): hover, powrót i kliknięcie, które przewija na górę. Tablet tylko na zrzutach.
+- Odrzucone: B kreska pod napisem, C strzałka przelatuje. Podgląd: https://claude.ai/artifact/HnXcdXwRM797fnaLKTsFHu.
+
+## 2026-12-28 - Home, Practice: głowa olmecka patrzy w lewo i krócej ma zamknięte oczy (Piotr)
+- Oczy zamknięte 2,2 s (było 3,4 s), otwarte razem z ruchem powiek 3,8 s (było 2,6 s). Cały cykl dalej 6 s, pierwsze otwarcie dalej 4,6 s po starcie.
+- Po otwarciu 0,5 s patrzy prosto, potem źrenice idą w lewo (lewa strona ekranu) i zostają tam 1 s, wracają na środek i oczy się zamykają. Głowa się nie rusza.
+- Wartości: `LIDS`, `BLINK`, `step(...)` w `tools/ruch-home/generate.mjs`. Wgrane w `nqnrtfiS9` na 3 szerokościach i w kopii `SdPq97hFE` na „grafiki”. Nieopublikowane.
+
+## 2026-12-28 - Home, Practice: świnka częściej rusza głową (Piotr)
+- Zwrot głowy co 6 s zamiast co 12 s, więc przerwa między ruchami to 2,9 s (było 8,9 s). Głowa rusza się teraz przy każdym uniesieniu tułowia (było co drugie).
+- Tempo i zakres ruchu bez zmian. Od wpisu wyżej (spojrzenie w lewo) zwrot częściowo nakłada się na otwarte oczy głowy olmeckiej (też co 6 s).
+- Wartość: `LONG` w `tools/ruch-home/generate.mjs`. Wgrane na 3 szerokościach i w kopii na „grafiki” (`GpyEXcoqz`). Nieopublikowane.
+
+## 2026-12-28 - Przejścia między stronami: najpierw znika stara strona, potem pojawiają się rysunki - ✅ decyzja Piotra („tak jest dobrze”), NIEOPUBLIKOWANE
+- **Prośba:** łagodniejsza zmiana stron; dotąd rysunki dwóch stron (Ewa i lew) przez chwilę nakładały się na siebie.
+- **Jest:** Page Effect na Home (Desktop `WQLkyLRf1`, All Pages): tylko Enter, opacity 0, **0,3 s**, delay 0, krzywa 0.27, 0, 0.51, 1.
+  Do tego nowy efekt Appear (on mount, opacity 0, **0,6 s, delay 0,3 s**, krzywa 0.44, 0, 0.56, 1) na ramkach rysunków: Work `DBzEnhWhR` (komputer, tablet) i `eC6DtYEe1` (telefony), About `tlQJg0rqY`. Linia ziemi bez efektu, więc stoi w miejscu.
+- **Powrót do poprzedniego:** Page Effect Enter opacity 0, **0,2 s**, delay 0, ta sama krzywa, bez Exit; usunąć Appear z trzech ramek powyżej (wcześniej go nie miały).
+- **Dlaczego bez Exit:** Page Effect obejmuje całą stronę razem z paskiem nawigacji. Exit + opóźniony Enter wygasiłby też pasek. Przy samym Enter stara strona leży pod spodem, a pasek jest na obu w tym samym miejscu, więc stoi (zmierzone klatka po klatce na nagraniu Piotra, ten sam mechanizm). Nie dodawać Exit.
+- **Skutek uboczny:** rysunki pojawiają się tak samo przy pierwszym wejściu i odświeżeniu strony.
+- Napisy w intro (delay 0,2 / 0,28 s) i Home bez zmian; strony prac mają tylko nowy czas Page Effect.
+- Sprawdzone w Preview (tablet, Chrome): kolejność na próbie zwolnionej 8 razy (Work, About), a w docelowym tempie stan końcowy Home → Work → About. Samej płynności w docelowym tempie, telefonu, komputera i Safari nie oglądano w ruchu.
+
+## 2026-12-28 - Home, Hero: link „Explore Works” działa (prośba Piotra), hover: wydłuża się strzałka
+- **Link do Work był ustawiony, ale nie dało się w niego kliknąć:** przezroczysta ramka zdjęcia `pGkiHBdZx` „photo wrapper” leży nad napisem i łapała kliknięcia i hover. Ustawione na niej **Pointer events: none** (3 szerokości), wygląd bez zmian. Nie przywracać auto.
+- Sprawdzone na opublikowanej stronie w oknie 1024 px: przed zmianą kursor trafia w „photo wrapper”, po wyłączeniu w tej ramce trafia w link. We Framerze na canvasie; Preview nie. Strzałka sama nie jest klikalna. Nieopublikowane.
+- **Hover, pierwszy wybór Piotra (zastąpiony tego samego dnia, niżej):** A „Strzałka rusza do przodu”, cała strzałka jechała 6 px w prawo i 2 px w górę (z trzech: https://claude.ai/artifact/FDroyuk3hRBwukDTWqPYgB).
+- **Wdrożone:** komponent „Link ze strzałką (hover)” `wci2F3QUS` (Default `oAi0P23FG`, hover `sHfP0nQS_`, zmienne Label i Link), na Home instancja `Fbcd_RtFK` w `SFF_NibSK`, z tą samą animacją wejścia. Cały przycisk ze strzałką jest klikalny (przezroczyste „pole klikania”).
+- Szary strzałki = biały SVG z kryciem 0,74 (daje 196 na tle Night), żeby rozjaśniał się płynnie. Na tablecie strzałka jest 7 px, a na telefonie 5 px bliżej napisu niż wcześniej, bo położenie jest teraz w komponencie (zakładka 14 px jak na komputerze).
+- **Hover - ✅ Piotr wybrał „Wydłuża się strzałka” (jego pomysł, 28.12), wdrożone:** koniec ogonka stoi, grot jedzie do przodu, linia wydłuża się za nim. Piotr: „Może skróć odrobinę wydłużenie”, więc z 8 px (jak w podglądzie https://claude.ai/artifact/7eFtDNkPbQuZHBVvFG9rJf) na ok. 6 px, potem ok. 5 (niżej, ruch po okręgu). Jaśnienie do bieli i 0,35 s bez zmian.
+- **Ogonek skraca się na hover (prośba Piotra, 28.12):** koniec ogonka cofa się w prawo o ok. 6 px (kolejne prośby: 3, +2, +1), równo z ruchem grotu. Strzałka na hover ma więc prawie tę samą długość co w spoczynku. Wcześniej stał w miejscu.
+- **Ruch po okręgu (prośba Piotra, 28.12: „jakby ogonek strzałki szedł po jakimś niewidocznym okręgu”):** linia strzałki to prawie idealny łuk (promień ok. 56 px, środek w układzie strzałki 0.32, −45.53, odchyłka do 0,12 px). Czubek grotu jedzie teraz po tym łuku o 5°: 3,9 px w prawo i 2,9 w górę (było 5 i 3, schodził z łuku o 0,6 px). Grot obraca się przy tym o −5°, a dorysowany odcinek linii jest łukiem, nie prostą.
+- **Budowa bez kodu:** `lcxjbJWuf` „grot” (24 × 17; right −19 → −23, top 7 → 5, rotation 0 → −5), `h0nT_Il5Z` „linia (maska)” z Overflow: Clip (szerokość 30, right −16 → −23; jej lewa krawędź ucina ogonek), w niej `LORRsEgmV` „linia” (left −8 → −15), z dorysowanym łukiem do (33.359, −0.243). Framer zaokrągla pozycje do całych px, dlatego ramka grotu ma taki rozmiar: przy obrocie wokół jej środka całe px trafiają w łuk. Nie zmieniać jej rozmiaru bez przeliczenia.
+- `rotation` jest tu tylko w stanie hover, bo to ruch. W spoczynku kształt bez obrotu, zgodnie z zasadą Piotra.
+- Skrócenie ogonka: maska na hover jedzie dalej w prawo (`right`), a `left` linii o tyle samo w lewo; węziej niż 30 px się nie da, bo utnie ogonek w spoczynku.
+- Sprawdzone: wygenerowany kod komponentu uruchomiony w Chromium (atrapa biblioteki Framera, prawdziwe framer-motion): linia się nie przesuwa, czubek grotu trzyma się łuku. Canvas D / T / P w spoczynku bez zmian. Preview Framera nie.
+- Do decyzji Piotra: na tablecie (810) zdjęcie zasłania „&” i „Explore” (na canvasie; „photo wrapper” leży nad napisami). Nieruszane.
+- Dawne warstwy `eBvZBRowr` i `W74JUWfVp` **ukryte, nie usunięte**. Powrót: pokazać je, ukryć `Fbcd_RtFK`.
+- Wariantu pressed nie ma.
+- ⚠ Adresy stron we Framerze to teraz `/2.-work`, `/2.-work/:slug` i `/3.-about` (było `/work`, `/about`). Nie wiadomo, kto zmienił. Nic nie ruszane; wyjaśnić z Piotrem przed publikacją.
+
+## 2026-12-28 - Home, Hero: ikony social w jednej linii z „Contact” na każdej szerokości desktop (Piotr)
+- Punkt odniesienia: prawa krawędź linku „Contact” w nawigacji (nawigacja bez zmian).
+- Powód błędu: `bottom elements` (`jmG4wNrd5`) miał max width 1520 px, a nawigacja 1600 px, więc od 1600 px szerokości okna ikony zostawały w lewo.
+  Max width usunięty (szerokość ogranicza sam Hero, 1680 px).
+- Desktop: `right` 43 px zamiast 40 (rząd nawigacji ma 4 px paddingu, ikona ok. 1 px pustego brzegu). Strzałka po lewej, tablet i telefon bez zmian.
+- Sprawdzone w Preview: 1200, 1645, 1920, 2560 px. Nieopublikowane.
+
+## 2026-12-28 - Home, Sound: kreski korpusu śpiewaków ok. 10% dłuższe w dół (Piotr)
+- Końce wszystkich kresek 3,5 j. niżej (ok. 4 px na komputerze i tablecie, 3 px na telefonie). Głowy, usta, szerokość ciał i grubość linii bez zmian.
+- Obrót 0,24 -> 0,217 (`ROT`), żeby przy dłuższych kreskach końce rozchylały się tak samo szeroko jak przedtem.
+- Telefon: cały rysunek 3 px wyżej (dolny padding `sDQSi1P2m` 6 -> 9), bo przy pełnym rozchyleniu kreski prawie dotykały linii wiersza.
+- Tablet ma własny SVG śpiewaków (`pQ60RKsXodGTycSu2L`), nie dziedziczy z Desktopu: zmieniać osobno. Kopia na „grafiki” (`tEBWecwoh`) zaktualizowana. Nieopublikowane.
+
+## 2026-12-28 - Home, Practice: poprawiona świnka - ✅ Piotr wybrał B (3 rzędy równych, szerszych falek)
+- **Wdrożone** na 3 szerokościach (`ylZjdNRp7`, telefon ma własny SVG `lMfzssFrBylZjdNRp7`) i w kopii na „grafiki” (`GpyEXcoqz`). Ruch, grubość linii i krycie 50% bez zmian. Nieopublikowane.
+- **Wzór:** mała świnka w intro na Work (`kp_KWRP8Q`, grupa „Dzik mały” `aw61uUq3Y`, 91 px): ucho kończy się na konturze, 7 kresek szczeciny,
+  3 rzędy fal (6 + 10 + 7). Duża (150 px): 9 kresek, 4 rzędy (9 + 11 + 10 + 10). 14.12 obie miały po 24 ścieżki, dziś mała ma 20, duża 23.
+- Świnka na Home (100 px) ma gęstość dużej, 10 kresek (pierwsza wchodzi w ucho), a ucho wchodzi w ciało.
+- **Propozycje:** A = układ małej świnki 1:1; B = 3 rzędy z równymi, szerszymi falkami (6 + 8 + 7), polecana. W obu szczecina zaczyna się na konturze,
+  a kreski na nogach dochodzą do boków. Uszy w ruchu: we wszystkich 120 klatkach na konturze (odstęp do 0,01 j.; obecnie do 1,95 j.).
+- Pliki: `tools/ruch-home/generate.mjs` tworzy `boar-*` (B, na stronie), `propozycja-boar-wzor-*` (A, odrzucona) i `stary-boar-*` (poprzednia).
+
+## 2026-12-28 - Home, Sound: głowy śpiewaków 10% większe (Piotr)
+- Głowy, oczy i usta, skalowane od dołu głowy, więc szyja dalej łączy się z ciałem. Ciała, grubość linii i ruch bez zmian.
+- Usta to osobne warstwy: ramki 6,6% x 12,1% (było 6 x 11), wyżej o ok. 0,75 p.p.; kreska ust 0,704, telefon 0,806 (na ekranie ta sama grubość).
+- Kopia na „grafiki” (`CUKZVg3na`) zaktualizowana. „Singers from Cered” na Work bez zmian. Nieopublikowane.
+
+## 2026-12-28 - Home, Practice: kontur rysunków 1 px (komputer, tablet) i 0,8 px (telefon) (Piotr)
+- Było 1,25 / 1,25 / ok. 1,06 px faktycznej grubości na ekranie. Linie wewnętrzne pocienione w tej samej proporcji.
+  Najcieńsze są kreski w ciałach śpiewaczek: ok. 0,78 px, telefon 0,63 px.
+- Wartości `stroke-width` w SVG różnią się, bo każdy rysunek ma inną skalę (są w `tools/ruch-home/generate.mjs`; ślimak `mARQUQmlg`
+  0,946 / 0,871, telefon 0,976 / 0,9; usta śpiewaczek 0,774, telefon 0,887).
+- Kopie ruchu na „grafiki” (śpiewaczki, dzik, głowa) też pocienione. Oryginały bez zmian. Opacity 50% i animacje bez zmian. Nieopublikowane.
+
+## 2026-12-28 - Home, Practice: rysunki opacity 50% zamiast 70% (Piotr)
+- Wszystkie cztery rysunki na 3 szerokościach. Nieopublikowane.
+
+## 2026-12-28 - Home, About: odstęp między zdjęciem a „Practice” 160 / 160 / 120 px (Piotr)
+- `photo-block` (`c6JZzpI9i`): gap 160 na komputerze i tablecie, 120 na telefonie (było 140 / 80 / 80).
+- Telefon: ramka zdjęcia miała stałe 300 px, więc nad i pod zdjęciem było po ok. 31 px pustego miejsca. Teraz wysokość „fit image”,
+  a gap w `About-wrapper` 47 zamiast 16, żeby odległość cytatu od zdjęcia się nie zmieniła. Nieopublikowane.
+
+## 2026-12-28 - Work: dwa breakpointy na telefon, Mobile large i Mobile small (prośba Piotra) - ✅
+- **Prośba:** strona ma wyglądać tak samo na obu, poza sekcją Locations, która na Mobile large ma być zbudowana jak na tablecie. Powód: przy ok. 804 px kafelki były za długie, a rysunek wychodził za krawędź.
+- **Granica 500 px** (wybór Claude): układ telefonowy jest dobry do ok. 480 px, przy 520 lew dochodzi do górnej krawędzi. Mobile small = dawny Phone `oDR5W1m24` (do 499), Mobile large = nowy `iAPKsH3K5` (500-809), kopia ustawień telefonu.
+- **Odstępstwa od tabletu w Locations:** kafelki stałe 368 px zamiast 76 % kolumny (przy wąskich ekranach przycisk wchodził na rysunek); nagłówek na warstwie nad kafelkami jak na telefonie (przy 500-650 px kafelek przejeżdżał po tytule). Kafelek znika więc miękko pod nagłówkiem na całym Mobile large.
+- Sprawdzone w Preview: 438, 500, 520, 650, 804 px i telefon poziomo 740 × 390 (cały kafelek nie mieści się tam naraz, tytuł nie wchodzi pod nawigację). Tabletu nie zmieniano.
+- Nieopublikowane.
+
+## 2026-12-28 - Assets: nieużywane style tekstu (prośba Piotra) - ✅ wszystkie 10 używane, usunięte tylko resztki
+- Sprawdzone użycie wszystkich 10 stylów tekstu w całym ED Official (strony, szablon, komponenty z wariantami, 3 szerokości, CMS, kod): każdy jest w widocznym tekście na stronach docelowych, a nie tylko na roboczej 4, w archiwum czy na „Buttony”. Żaden styl nie został usunięty.
+- Najrzadsze: Serif XS (tylko opis na stronie pracy, `/work/:slug` i robocza 4), Serif XXL (tylko hasło na Home), Sans Medium (tylko Work).
+- Usunięty pusty wpis po Serif Statement (`entity-ref-rUQ4NsN7M`) w folderze Assets „fonty robocze”. Puste wpisy po trzech usuniętych szablonach (`gPOasLPSY`, `N8_0UP9CT`, `mpHE4oUxu`) zostały.
+- Usunięte też 35 wpisów bez nazwy w Assets: resztki tabletowych i telefonowych rozmiarów po stylach usuniętych dawniej (style główne już nie istniały, nic ich nie używało). Same dane tych rozmiarów zostają ukryte w projekcie, Framer nie pozwala ich usunąć przez API („A text style breakpoint cannot be removed on its own”); nie próbować ponownie. Po zmianie: 1258 przypisań stylu w tekstach, wszystkie poprawne; 10 stylów bez zmian; Home i strona pracy obejrzane na 3 szerokościach. Nieopublikowane.
+  - Zapis (ID stylu głównego: rozmiary px): `IEICTtYkw` 92 / 56, 110% · `tLQzcbNsH` 16, 140% · `kcoxwaSwM` 16 / 16, 100%, 0.02em · `aeeNpzBDf` 40 / 32 · `XuT79LtD0` 12 / 11 · `B1A7GIm58` 28 / 24 · `LGS6bhelZ` 15 / 14 · `fl31KKH4U` 14 / 14 · `YBxvviJTj` 12 / 11 · `OKDL7wDij` 46 / 32 · `dLjCxsBfF` 15 / 15 · `U4oNHXQUs` 15 / 14 · `geEDsquVL` 15 / 14, 140% · `gkI_aML8x` 15 / 14, 140% · `ZqAUi0g_P` 20 / 18, 130% · `QpbxdT3t6` 14 / 14, 140% · `N0e6F5vrK` 36 / 32 · `Gb6x2WXFS` 28 / 28.
+- Folder „fonty robocze” w Assets jest teraz pusty, został.
+- Style linków, nic nie zmienione: „Sans Link Underline” `HRmu0PwHt` jest tylko na „Buttony”, „Back Link” `d0WMtOXWj` tylko na „Buttony” i w archiwum `/work-archive`.
+
+## 2026-12-28 - Home, Practice: poprawki ruchu po obejrzeniu w podglądzie (Piotr)
+- Dzik: nogi stoją nieruchomo (kopytka, boki, kreski na nogach), unosi się tylko tułów, 3 j. zamiast 5. Zwrot głowy bez zmian.
+- Głowa olmecka: oczy co 6 s (pierwszy raz 4,6 s po załadowaniu), otwarte szerzej, 2,7 s razem z ruchem. Poprzednio co 12 s,
+  pierwszy raz po 7 s, i Piotr tego nie zauważył. Pętla działa (sprawdzona w Chromium). Nie nakłada się na zwrot głowy dzika.
+- Śpiewaczki: usta ok. 40% wolniej (0,92 / 1,17 / 1,03 s w jedną stronę zamiast 0,55 / 0,7 / 0,62), ciała bez zmian.
+- Śpiewaczki: kreski wewnątrz ciał 15% cieńsze (0,823; telefon 0,998). Zewnętrzne linie i głowy bez zmian.
+- Nieopublikowane.
+
+## 2026-12-28 - Home, Practice: dzik zwraca głowę do widza, głowa olmecka uchyla oczy (Piotr)
+- Dzik (`ylZjdNRp7`): cykl 12 s, przy co drugim uniesieniu głowa obraca się w 0,6 s w stronę widza (ryj okrągły z dziurkami,
+  drugie oko, drugie ucho), zostaje ok. 2 s i wraca do profilu. Grubość linii i ruch góra-dół bez zmian.
+- Głowa olmecka (`nqnrtfiS9`): cykl 12 s, oczy uchylają się w 7,2-8,1 s i zamykają w 9,6-10,5 s, czyli nie w chwili zwrotu dzika.
+  W spoczynku rysunek identyczny jak wcześniej (porównany piksel w piksel w Chromium).
+- Animacja w samym SVG, bez kodu. Telefon ma osobne SVG (grubsze linie): przy zmianie poprawiać też `lMfzssFrB…`.
+  Generator: `tools/ruch-home/generate.mjs`. Kopie na „grafiki”: `XdNpCODrt` (dzik), `kmPd3qxKY` (głowa).
+- Nieopublikowane. Do obejrzenia w podglądzie Framera i w Safari.
+
+### 2026-12-29 - Press: podkreślenie ze stylu tekstowego i ikona przy pierwszej linijce (ED Official, nieopublikowane)
+- **Piotr:** podkreślenie ma iść ze stylu tekstowego, pod każdą linijką i bliżej liter. Ikona ma stać na wysokości pierwszej linijki tytułu (zastępuje „na środku” z wpisu niżej).
+- Komponent „Link z ikoną (Press)” `qlfkiMeCo`, wspólny dla `/work/:slug`, roboczej 4 i „See on map”.
+- **Podkreślenie:** nowy styl **Serif S Link** `ekwNwRWgZ` (Serif S + underline 1 px, offset 4 px, kreska 80 %). Odległość od linii pisma: było ok. 7 px, jest 4 px. Stara ramka-kreska usunięta.
+- Budowa: warstwa „podkreślenie (styl Serif S Link)” `BRutVjnGo` to ten sam tytuł z tej samej zmiennej, z przezroczystymi literami, leży absolutnie na tytule i na hover ma opacity 0 → 1 (0,25 s). Powód: styl trzyma podkreślenie na sztywno, więc sama zamiana stylu pokazałaby je skokowo. Ukryta dla czytników (aria-hidden).
+- **Ikona:** stack poziomy, wyrównanie do góry, odstęp 8. Ramka ikony `puE1z948i` ma wysokość Fit: trzyma ją pusta linia tekstu w stylu Serif S `EZk93xF0a`, więc sama ma 28,8 / 26,4 / 24 px. Strzałka jest w niej wyśrodkowana; na hover przesuwa się przez transform 2 px w górę i w prawo.
+- Sprawdzone w Preview na Herd: 1, 2 i 3 linie, 1200 / 810 / 390, „See on map” na 810. Robocza 4 używa tego samego komponentu, osobno nieoglądana.
+- Inne przyciski bez zmian: Explore Works, Read more i View selected works mają rysowaną strzałkę zamiast podkreślenia.
+
+### 2026-12-29 - Press: ikona na środku wysokości tytułu (ED Official, nieopublikowane)
+- Prośba Piotra: przy tytułach w kilku liniach strzałka ma stać na środku wysokości całego tytułu, nie przy ostatniej linii.
+- Komponent „Link z ikoną (Press)” `qlfkiMeCo`: wyrównanie stacka end → **center** (oba warianty). Wspólny dla `/work/:slug`, roboczej 4 i linku „See on map”.
+- Tytuły w jednej linii: przesunięcie najwyżej 2 px (telefon), na komputerze niewidoczne.
+- Sprawdzone w Preview na Herd: 1, 2 i 3 linie, 1200 / 810 / 390.
+
+### 2026-12-28 - Solar Creature, Location: pinezka przesunięta w prawo (ED Official, nieopublikowane)
+- Prośba Piotra (zrzut z czerwoną kropką): czubek pinezki z 21,51 % / 44,76 % na **26,17 % / 44,43 %** ryciny. Komputer, tablet i telefon ten sam punkt mapy.
+- W komponencie „Location - miejsce i mapa” `WpO_XwqYO` są teraz dwie pinezki: `hAsfjG4Uq` (tylko Słoneczny Stwór) i `ouHDxOezx`
+  (pozostałe prace, bez zmian). Przełącza je warunek: Miejsce = „Łąki Golędzinowskie”. Działa na stronie z CMS i na roboczej 4.
+- ⚠ Po zmianie tego tekstu w CMS (Location place) lub na roboczej 4 trzeba poprawić warunek przy obu pinezkach, inaczej wróci stare miejsce.
+- Mapa Locations na Work bez zmian (tam nadal 21,51 % / 44,76 %), więc zastępuje to wpis „ten sam punkt co na Work”.
+
+### 2026-12-28 - Krótsza droga napisów w górę (ED Official, nieopublikowane)
+- Decyzja Piotra: „skróć na początek zapas”, bez opacity. Czas, opóźnienie i krzywa bez zmian.
+- Przesunięcie startowe y (Desktop / Tablet / Phone): duży nagłówek (Work, About, strony projektów) 52 / 44 / 40 px (było 60);
+  teksty na Home 39 / 35 / 33 px (było 60); mały napis nad nagłówkiem 20 px (było 40).
+- To prawie minimum: przy 50 px na komputerze wystawał już 1 px czubków liter. Jeszcze krócej tylko razem z opacity 0-100
+  (np. ok. 28 px). Zmiana stylu lub rozmiaru tekstu albo nagłówek z Ś/Ż/Ó: zmierzyć ponownie, zwykle ok. 5 px więcej.
+
+### 2026-12-28 · Napisy w intro: krótszy delay - ✅ decyzja Piotra (NIEOPUBLIKOWANE)
+- Work, About i strony prac, wszystkie szerokości: mały napis delay 0,2 s (było 0,4), ruch 0,95 s (było 1,1); nagłówek (komponent `zZDztY6c6`) delay 0,28 s (było 0,48), ruch 0,95 s. Krzywa bez zmian: 0.22, 1, 0.36, 1. Home bez zmian (start przy scrollu, bez delay).
+- Kurs: tekst 1 s i delay 0,2 s (M2 7.09); przy wjeździe spod krawędzi delay nie może być zerowy, bo animacja się nie odtwarza (M3 2.07). **Nie schodzić poniżej 0,2 s.**
+- Preview (szerokość tabletu): startuje po odświeżeniu i po przejściu z innej strony.
+
+### 2026-12-28 · Próba opacity 0 → 100 w napisach na About - ❌ cofnięta (decyzja Piotra)
+- Zostaje samo wysuwanie linijek, takie jak na pozostałych stronach. Próbne warianty „z opacity” usunięte z komponentu `zZDztY6c6`.
+
+### 2026-12-28 · Duże napisy: każda linijka wyjeżdża osobno, wszystkie naraz - ✅ prośba Piotra (NIEOPUBLIKOWANE)
+- Dotyczy: Work, About, nazwy prac (strona z CMS), Home (Work text i cytat). Czas bez zmian (0,95 s), bez opóźnień między linijkami, bez kodu.
+- Framer nie ma natywnej maski na linijkę, więc zrobione dwoma wspólnymi komponentami: niewidoczny prawdziwy tekst (trzyma wysokość, nagłówek dla czytników) + 4 maski po jednej linijce, w każdej kopia tekstu przesunięta o swoją linijkę.
+  - **Nagłówek po linijkach (przy ładowaniu)** `zZDztY6c6` (Serif XL, H1): Work `OCc_sbdHV`, About `VT5erw5uo`, CMS `s8hbRkuPq` (Text = Title (EN)).
+  - **Napis po linijkach (przy scrollu)** `v_7vbcR4R` (Serif L, p; warianty wyśrodkowane i „do lewej”): Home `gZC7g15ZV` i cytat `F0xroavgI`.
+- **Tekst zmienia się w polu Text instancji.** Wariant Desktop / Tablet / Phone ustawiony na każdym breakpoincie.
+- **Limity:** najwyżej 4 linijki; zmiana rozmiaru lub interlinii Serif XL / L wymaga poprawy wysokości masek w komponencie (XL 57,6 / 48 / 43,2 px; L 43,2 / 38,4 / 36 px).
+- Start na Home: osobne znaczniki, bo scrollMarginTop nie działa, gdy cel idzie przez zmienną komponentu: „trigger main text slide” `va0i3twlJ` (top 0 / 0 / 148), „trigger quote slide” `WX5uCNX1C` (126 / 117 / 148). Cel ustawia pole Start target; przez API wartość `{target: "<id>"}`.
+- Komponenty nie mogą mieć tła (na Home tryb difference zrobiłby czarny prostokąt).
+- Preview obejrzane: Home (komputer, telefon; tablet tylko pierwszy napis), Work (komputer), About (telefon), strona pracy (320 px, dwie linijki). Po zmianie na canvasie Preview potrafi pokazać poprzednią wersję: przeładować kartę dwa razy.
+
+### 2026-12-28 · Ta sama animacja napisów na Work, About i Home co na stronie pracy z CMS - ✅ prośba Piotra (NIEOPUBLIKOWANE)
+- Ruch: napis wysuwa się od dołu zza niewidocznej krawędzi (ramka „maska” z Clip), krzywa 0.22, 1, 0.36, 1. Mały napis 1,1 s (start po 0,4 s), nagłówek 0,95 s (start po 0,48 s). Zmiana tempa = zmienić na wszystkich stronach razem.
+- **Work** (4 breakpointy): „Selected Works” `pgBCekDg0` w nowej masce `ehQPJfg71`, H1 `kmO2Y0n7v` w masce `y8uJX8ltH`. **About** (3): „About” `QsYIyes8a` w dawnej ramce `JLrHYFpNf` (teraz Clip), H1 `ZGuGpUgzZ` w masce `RzUlS57VW`. Start przy ładowaniu. Nagłówki jadą 134 px (na stronie pracy 76), bo mają 2-3 wiersze i muszą się całe schować.
+- **Home**, start przy scrollu, raz, bez opóźnienia, 0,95 s (Section in View, próg 1, ujemny scrollMarginTop = wysokość napisu + 40, żeby ruszało, gdy cały napis jest na ekranie):
+  - „A multidisciplinary art…” `uhIbD45Iz`: maską jest ramka „Main text” `BecTYsL8P`. **Difference i Scroll Transform przeniesione z tekstu na tę ramkę** (wartości bez zmian). Cel: `NIDGqjSho` (#main-text).
+  - Cytat `qt9sZsl_v`: w `about-quote` `Gao9VgtXv` (#about-quote, cel) nowa ramka `quote-sticky` `JQKnxVS5y` (przejęła sticky top 84 i wysokość 76), w niej `maska: quote-text` `B5KRUyucm`. Dwie ramki, bo przy 76 px Clip uciąłby ogonki.
+- Nie zmniejszać wysokości masek: muszą być Fit, inaczej utną ogonki. Sprawdzone w Preview: Home desktop i telefon, Work i About desktop; reszta na canvasie.
+
+### 2026-12-28 · Strona pracy z CMS: krótsza animacja nazwy przy ładowaniu - ✅ prośba Piotra („odrobinę krótsza”; NIEOPUBLIKOWANE)
+- „Work detail” `U0KYpEZeK`, 3 szerokości: polska nazwa `j9Iqb_Eux` 1,4 → 1,1 s, nagłówek H1 `JHTwsyo1K` 1,2 → 0,95 s (ok. 20 %, wartość dobrał Claude). Opóźnienie startu (0,4 i 0,48 s), kierunek i krzywa bez zmian. Robocza 4 bez zmian. Nie oglądane w Preview.
+
+### 2026-12-28 · „Chamber Sculptures” → „Small-Scale Sculptures” - ✅ decyzja Piotra (rozmowa głosowa; w CMS ED Official, NIEOPUBLIKOWANE)
+- Praca „Rzeźby kameralne” `SMqnlHaFC`: Title (EN) i 12 tekstów alternatywnych (zdjęcia, rysunki, galeria strony pracy). Polska nazwa i slug `rzezby-kameralne` bez zmian. Łącznik i wielkie litery dobrał Claude, jak w innych tytułach.
+- Tytuł w przeglądarce, okruszki, nagłówek i Previous / Next biorą nazwę z CMS. Sprawdzone na canvasie: kafelki, lista na Work, strona pracy, Previous / Next (3 szerokości); wszędzie jedna linia, tylko Next na telefonie w dwóch, jak wcześniej.
+
+### 2026-12-28 · Śpiewaczki na Home: linie w ciele równo rozstawione przy pełnym rozchyleniu - 🟡 prośba Piotra, do obejrzenia w Preview (we Framerze, NIEOPUBLIKOWANE)
+- Linie wewnętrzne obracają się mocniej (inaczej niż na 404): przy maksymalnym rozchyleniu ich końce stoją w równych odstępach między zewnętrznymi bokami (`TURN` w `tools/ruch-home/generate.mjs`). Boki dalej ok. 14°, reszta ruchu i pozycja spoczynkowa bez zmian. Kopia `CUKZVg3na` też zmieniona.
+
+### 2026-12-28 · Home, cytat: animacja słów usunięta - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- „Every blade of grass…” jest od razu biały na 3 szerokościach. Jeden zwykły tekst `qt9sZsl_v` w `about-quote` `Gao9VgtXv`; zmiana treści cytatu = tylko ten tekst.
+- **Zostaje (Piotr o tym nie mówił):** na komputerze cytat dalej jest przypięty i jedzie obok zdjęcia. Sticky top 84 i wysokość 76 px (do linii bazowej 2. wiersza, ogonki wystają, nic nie przycina) są teraz na `qt9sZsl_v`, proporcje 1,5 na `about-quote`. Tablet i telefon: relative, wysokość auto.
+- **Usunięte:** stack słów `ag6D4yGhE` (11 instancji), znaczniki `jm6NZqkg5` (11) i `eaTdblo8K`, komponent „Słowo cytatu Home” `P64NhqemE` z wpisem w Assets, Text Effect na tablecie i telefonie. Nic innego ich nie używało. Animacja słów na About (`GaHOswr6g`) bez zmian.
+- **Gdyby przywracać:** znaczniki, tempo i komponent opisują dwa wpisy z 2026-12-22. Każde słowo N miało Scroll Variant (On Scroll Target, replay, threshold 0) na wariant Białe dla znaczników od N do 11 i końcowego; przejście tween 0,35 s. Tablet / telefon: Text Effect po słowach, on in view, threshold 1, opacity 0,25, tween 0,5 s, delay 0,09 s.
+
+### 2026-12-28 · Śpiewaczki na Home: mniejsze rozchylenie, bez dodatkowych linii - 🟡 prośba Piotra, do obejrzenia w Preview (we Framerze, NIEOPUBLIKOWANE)
+- Zmienia wpis niżej: wychylenie boków 0,30 → 0,24 rad (ok. 17° → 14°), łuk w tej samej proporcji. Usunięte cienkie kopie boków, które na 404 wysuwają się z zewnętrznej linii i wypełniają lukę. Drżenie, tempo, usta i dzik bez zmian. Kopia na „grafiki” `CUKZVg3na` też zmieniona.
+
+### 2026-12-28 · Rysunki w Practice: opacity 70% - ✅ prośba Piotra, wartość wybrał koordynator (we Framerze, NIEOPUBLIKOWANE)
+- `ylZjdNRp7`, `nqnrtfiS9`, `mARQUQmlg`, `sjsE845Xr`: 1 → 0,7 na 3 szerokościach. Ustawione na całej warstwie rysunku (u śpiewaczek na ramce z ustami), więc przecięcia linii nie są jaśniejsze ani ciemniejsze.
+
+### 2026-12-28 · Practice na telefonie: numerki 01-04 ukryte - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- Tylko Phone: `o_S4co8OV`, `lcB6cSSaF`, `x6UmL5DiC`, `M3VqiU8j9` mają Visible: No. Stacki z tekstem 222 → 190 px, tytuły od lewej krawędzi, rysunki dalej równo pod sobą, wiersze bez zmian (81 px). Powrót: Visible: Yes i 222 px.
+
+### 2026-12-28 · Style Serif: oryginalne kolory przywrócone, próbne zapisane - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- 6 stylów i 93 pozycje warstw mają oryginalny `textColor`; porównane z plikiem, w całym projekcie nie ma żadnego koloru próbnego. Zrzuty: Home, Work, About, robocza 4 (Desktop), Home i About (Phone).
+- **Piotr chce jeszcze wrócić do kolorów próbnych.** Pełny zestaw: `docs/kolory-serif-probne.json` (`probny` / `oryginal` dla stylów i warstw, w środku instrukcja). Gdy są włączone, nie publikować.
+- Pułapka: `u9xSzeUF_fcweGxiW8` (słowo leadu, wariant Czarne) nie wraca razem z warstwą główną, ustawić osobno.
+
+### 2026-12-28 · Practice na Home: ruch ciał śpiewaczek i unoszenie dzika jak na 404 - 🟡 prośba Piotra, do obejrzenia w Preview (we Framerze, NIEOPUBLIKOWANE)
+- **Bez komponentu kodowego i bez nowych warstw:** ruch jest zapisany w samym pliku SVG (znaczniki `animate`), w tych samych warstwach. Wartości wzięte z `ArtworkMorph404.tsx` w ED robocze (tylko odczyt).
+- **Śpiewaczki `dGTycSu2L`:** cykl 4 s, 10 klatek/s, wachlarz, łuk i wydłużanie linii jak na 404. Na prośbę Piotra spokojniej: wychylenie 0,36 → 0,30 rad (ok. 21° → 17°), łuk w tej samej proporcji, drżenie 75% wartości z 404. Głowy nieruchome, usta bez zmian. Warstwa 125,26% ramki, wyśrodkowana, żeby rozchylone boki nie były ucięte; skala rysunku i grubość linii bez zmian.
+- **Dzik `ylZjdNRp7`:** jak na 404: cykl 6 s, w górę 0,5-1,1 s, w górze do 3,0 s, w dół do 3,6 s, 5 jednostek (ok. 5 px, telefon 4 px). Stopy stoją, wydłużają się nogi. Ogonek i głowa się nie ruszają (na 404 się ruszają; Piotr prosił tylko o górę i dół). Warstwa wyższa u góry (68 → 74, telefon 52 → 57), wysokość wiersza bez zmian.
+- **Zmiana liczb:** `tools/ruch-home/generate.mjs` (`ROT`, `TREMBLE`, `LIFT`, `PERIOD`), wynik wkleić w pole SVG; telefon ma osobny SVG z grubszą kreską. Kopie na „grafiki”: `CUKZVg3na`, `XdNpCODrt`. Nieruchomy oryginał śpiewaczek: `q1yub43De`.
+- **Sprawdzone:** klatki ruchu i odtwarzanie w Chromium poza Framerem, spoczynek na canvasie w 3 szerokościach. **Nie sprawdzone:** Preview Framera (brak logowania w przeglądarce) i Safari. SVG nie reaguje na ustawienie „ogranicz ruch” w systemie.
+
+### 2026-12-28 · Sculpture w Practice: głowa olmecka zamiast leżącej bogini - 🟡 prośba Piotra („może”), do obejrzenia (we Framerze, NIEOPUBLIKOWANE)
+- Gotowy rysunek C ze strony „grafiki” (`KznGilOBN`), wg rzeźby Ewy (lipa, 2024). Podmieniony SVG w tej samej warstwie `nqnrtfiS9` (teraz „rysunek · Głowa olmecka”): 66 × 64 px, telefon 51 × 49. `stroke-width` 1.25 / 1.152, telefon 1.371 / 1.264 (na ekranie 1,25 i 1,05 jak reszta).
+- **Powrót do bogini:** kształt na „grafiki” `V41qJPhtQ` (wersja A), warstwa 118 × 40, telefon 91 × 31, `stroke-width` z tabeli niżej.
+- Dolny padding `graphic row` Piotr ustawia sam (28.12 było 8 / 8 / 16 / 16, telefon 6); nie nadpisywać.
+
+### 2026-12-28 · Rysunki w Practice: cieńsze linie - 🟡 do obejrzenia przez Piotra (we Framerze, NIEOPUBLIKOWANE)
+- **Prośby Piotra:** „mają trochę za grube linie”. Wyśrodkowanie na wysokość wypróbowane i **cofnięte** na prośbę Piotra: rysunki stoją na kreskach.
+- **Grubość na ekranie:** kontur 1,25 px na komputerze i tablecie, 1,05 px na telefonie (wartości wybrał Claude), detale × 0,92. Było ok. 1,53 (śpiewaczki 1,70 po powiększeniu ramki do 113 × 78) i ok. 1,17 na telefonie.
+- Telefon ma **własny SVG** (nadpisanie), bo rysunek jest tam mniejszy. Przy zmianie rysunku podmienić go w obu miejscach, a po zmianie rozmiaru przeliczyć `stroke-width` (px na ekranie : skala).
+
+| `stroke-width` w SVG (kontur / detal) | Było wszędzie | Komputer, tablet | Telefon |
+|---|---|---|---|
+| Dzik `ylZjdNRp7` | 1.544 / 1.423 | 1.262 / 1.163 | 1.383 / 1.275 |
+| Bogini `nqnrtfiS9` | 12.19 / 11.23 | 9.958 / 9.177 | 10.846 / 9.996 |
+| Ślimak `mARQUQmlg` | 1.446 / 1.333 | 1.182 / 1.089 | 1.296 / 1.195 |
+| Śpiewaczki `dGTycSu2L` | 1.432 / 1.319 | 1.051 / 0.968 | 1.274 / 1.174 |
+| Usta `iFqni9z7u`, `af_6UsazU`, `tTD5S6QlW` | 1.319 | 0.968 | 1.174 |
+
+- **Położenie:** `graphic row 01-04`: Distribute Center, Align End, dolny padding według Piotra (patrz wpis wyżej), lewy 40 px (telefon 0). ❌ Nie środkować w pionie. Wysokości wierszy i ruch ust bez zmian.
+- Zrzuty canvasu w 3 szerokościach; Preview nie.
+
+### 2026-12-28 · Nazwy na kafelkach miejsc (Work): Serif M zamiast Serif L - ✅ Piotr (we Framerze, NIEOPUBLIKOWANE)
+- **Powód:** kafelki miały ten sam styl co nagłówek sekcji „Discover the art on site”. Komponent Locations tile, warstwa `Y27yp0ON4` (3 warianty): 36 / 32 / 30 → 28 / 26 / 22 px, tag p bez zmian. Wysokość kafelków stała, bez zmian. Kolor próbny zielony; oryginalny kolor w `kolory-serif-oryginaly.json` bez zmian.
+
+### 2026-12-28 · Numerki 01-04 w Practice: szerokość 20 px - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- `o_S4co8OV`, `lcB6cSSaF`, `x6UmL5DiC`, `M3VqiU8j9`: 32 → 20 px na 3 szerokościach. Tytuły 12 px bliżej numerka; `text row` 280 / 264 / 246 i rysunki bez zmian. Stała szerokość zostaje, bo cyfry mają różną szerokość, a tytuły mają stać w jednej linii.
+
+### 2026-12-28 · Nowa skala Serif i Statement połączony z Serif M - 🟡 próba, Piotr ogląda (we Framerze, NIEOPUBLIKOWANE)
+- **Pomysł Piotra:** teksty z Serif Statement przechodzą na Serif M, Statement zostanie usunięty. Zgoda na próbę („ok”), potem „usun statement”: **styl Statement `rUQ4NsN7M` usunięty 28.12**, po sprawdzeniu, że żaden tekst go nie używa. Jego wartości: Instrument Serif 400, 32 / 28 / 22 px, 140%, tag p, wyśrodkowany, kolor `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)`.
+- Zastępuje rozmiary Statement z propozycji niżej.
+
+| Styl | Było D / T / P | Jest |
+|---|---|---|
+| Serif M `z2K7O_qxH` | 28 / 24 / 20, 120% | 28 / 26 / 22, 130% (telefon 24 → 22 po uwadze Piotra 28.12: „trochę za duży”; 22 wybrał Claude) |
+| Serif S `Q3bQosXBo` | 24 / 24 / 22, 120% (dwa progi: 810 i 0) | 24 / 22 / 20, 120% (trzy progi) |
+| Serif L `XPPeAIioJ` | 36 / 32 / 30, 120 / 140 / 120% | te same rozmiary, 120% wszędzie |
+
+- **Przepięte ze Statement na Serif M** (wszystkie breakpointy / warianty): lead na About `N6gdawDie` i słowa `fcweGxiW8`; zdanie na stronie pracy `uz0uHBhO4` i roboczej 4 `sHMbGknbc`; nazwa miejsca w Location `uELETuAPQ`. Tagi (p, p, p, p, h3) i wyrównanie zostają jak były; Statement był wyśrodkowany w samym stylu, więc na `uz0uHBhO4` i `sHMbGknbc` wyśrodkowanie trafia na warstwę.
+- **Miejsca zależne od wysokości tekstu, poprzednie wartości:** `text row` Practice 280 / 246 / 230 px (telefon ustawiony na 214); `scrollMarginTop` nazwy pracy `ndUCVYkpc` i `gtjOA8qZZ` -83 / -85 / -76; padding-bottom wiersza About `Zl7x1yq0C` 11 / 12 / 0 px.
+- **Nowe wartości:** `text row` 280 / 264 / 222 (telefon 246 przy 24 px); `scrollMarginTop` na tablecie -78 (reszta bez zmian); padding `Zl7x1yq0C` 10 / 9 / 0; odstęp słów leadu `t9yR2kN9M` „0px 6px” (było 8 px na komputerze, 6 px na tablecie, także między wierszami, przez co interlinia była większa niż w stylu). Wysokość wierszy Practice: 116 / 114 / 81.
+- Sprawdzone na zrzutach canvasu: Practice, About, Location i strona pracy w 3 szerokościach, Work na tablecie i telefonie, robocza 4 na telefonie. Ruch przy scrollu niesprawdzony w Preview.
+- Podpisy na Home mają dalej stałą wysokość (22,4 / 21 px), więc zdjęcia się nie przesunęły.
+- **Kolory próbne:** przepięte teksty zielone jak Serif M. Przy przywracaniu kolorów `N6gdawDie` i `fcweGxiW8` wracają do wartości z `kolory-serif-oryginaly.json`, pozostałe biorą kolor ze stylu Serif M.
+
+### 2026-12-28 · Skala stylów Serif na trzech szerokościach - 🟡 propozycja, czeka na Piotra (nic nie zmienione)
+- **Pytanie Piotra:** czy rozmiary są dobre na każdym breakpoincie i proporcjonalne do siebie.
+- Obejrzane na zrzutach canvasu Home, Work, About, `/work/:slug` (Tablet: bez Work). Proponowane rozmiary policzone, nie wypróbowane.
+
+| Styl | Teraz D / T / P | Propozycja |
+|---|---|---|
+| Serif XXL (hero) `M58DMX1xc` | 132 / 100 / 56 | bez zmian |
+| Serif XL `SMF_u1Uak` | 48 / 40 / 36 | bez zmian |
+| Serif L `XPPeAIioJ` | 36 / 32 / 30, tablet 140% | rozmiar bez zmian, tablet 120% (audyt C5) |
+| Serif Statement `rUQ4NsN7M` | 32 / 28 / 22 | 32 / 28 / **24** |
+| Serif M `z2K7O_qxH` | 28 / 24 / 20 | 28 / **26** / **24** |
+| Serif S `Q3bQosXBo` | 24 / 24 / 22 | 24 / **22** / **20** (dochodzi trzeci breakpoint) |
+| Serif XS `dF0AvVlI9` | 22 / 20 / 18 | bez zmian |
+
+- **Błąd w obecnej skali:** Serif M równy Serif S na tablecie i mniejszy od niego na telefonie. Po zmianie kroki S → M → L → XL: tablet 1,18 / 1,23 / 1,25, telefon 1,2 / 1,25 / 1,2 (kurs M1 7.08 proponuje skalę 1,25); komputer 1,17 / 1,29 / 1,33.
+- **Przy wdrożeniu:** `text row` w Practice ok. 262 px na tablecie i 246 px na telefonie; stałe wysokości podpisów na Home (Serif S, decyzja z 21.12) i `scrollMarginTop` nazwy pracy na tablecie (Serif L) przeliczyć.
+
+### 2026-12-28 · Style Serif: tymczasowe kolory do podglądu - przywrócone 28.12 (wpis wyżej)
+- **Prośba Piotra:** każdy styl Serif na próbę w innym kolorze, żeby było widać, który tekst z którego korzysta; potem powrót do poprzednich kolorów.
+- Zmieniony tylko `textColor` stylów (jeden kolor na wszystkie breakpointy), warstwy bez zmian. **Oryginały do przywrócenia, dosłownie:**
+
+| Styl (nazwa z 28.12) | ID | Oryginalny `textColor` | Tymczasowy |
+|---|---|---|---|
+| Serif XXL (132 px, hero) | `M58DMX1xc` | `rgb(255, 255, 255)` | czerwony `rgb(230, 0, 0)` |
+| Serif XL (48 px) | `SMF_u1Uak` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | pomarańczowy `rgb(255, 122, 0)` |
+| Serif L | `XPPeAIioJ` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | niebieski `rgb(0, 80, 255)` |
+| Serif M (nowy) | `z2K7O_qxH` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | zielony `rgb(0, 150, 50)` |
+| Serif S | `Q3bQosXBo` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | fioletowy `rgb(130, 0, 210)` |
+| Serif Statement (USUNIĘTY 28.12, nie przywracać) | `rUQ4NsN7M` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | złoty `rgb(166, 124, 0)` |
+| Serif XS robocze | `dF0AvVlI9` | `var(--token-2f9d9b90-2398-41eb-84b8-65541b7b1da3)` | różowy `rgb(255, 70, 175)` |
+
+- Wdrożone; sprawdzone na zrzutach canvasu Desktop: Home, Work, About, `/work/:slug`, robocza 4.
+- **Zmiana kolorów próbnych (28.12, prośba Piotra: proste, łatwe do nazwania):** kolory w tabeli to już nowa wersja, ta sama na 93 warstwach. Oryginały bez zmian. Zrzuty Desktop: Home, Work, `/work/:slug`.
+- **Nie zmieniają koloru (własny kolor na warstwie):** 48 px: tytuły Work i About, tytuł pracy u góry strony. Serif L: zdanie pod hero i cytat na Home, Media / Themes / Materials, mail w stopce, „Discover the art on site” i nazwy na kafelkach miejsc, nazwa pracy w Details. Serif M: 4 tytuły Practice (jedyne użycie). Serif S: nazwy w widoku List i dymkach. Statement: lead na About. XS: opis na roboczej 4.
+- **Te warstwy też pokolorowane na próbę** (decyzja koordynatora, 28.12). Oryginalne kolory każdej warstwy, breakpointu i wariantu: `docs/kolory-serif-oryginaly.json`. Przywracanie: najpierw wiersz z samym ID warstwy, potem jej wersje breakpointów / wariantów, na końcu porównać wszystkie z plikiem.
+- Wyjątek: zdanie pod hero (`uhIbD45Iz`, tryb Difference) dostało kolor odwrócony `rgb(255, 175, 0)`, żeby na białym tle wyglądało na niebieskie.
+- Wdrożone i sprawdzone: 93 pozycje mają kolor próbny; zrzuty Home, Work, About, `/work/:slug` (Desktop) oraz Home i About (Phone). `wlasne_nadpisanie: true` = wersja miała własny kolor i trzeba ją przywrócić osobno; pozostałe wracają razem z warstwą główną.
+- Opis pracy z CMS (`oj_RvS8MK`) bierze kolor ze stylu XS, więc warstwy nie ruszano.
+- Bez zmian: strona Design „Buttony” (tylko warstwy z własnym kolorem).
+
+### 2026-12-28 · Practice na Home: tytuły w nowym Serif M - 🟡 próba, ocenia Piotr (we Framerze, NIEOPUBLIKOWANE)
+- **Prośba Piotra:** tytuły są za małe; dodał pośredni styl Serif M (`z2K7O_qxH`, 28 / 24 / 20, 120%, h3) i przemianował pozostałe (aktualne nazwy: `design-system.md`).
+- Tytuły `eQnp7iU3E`, `L4WzE34CX`, `Iq9fCk4PE`, `zmFpg1F1q`: Serif S → Serif M, kolor na warstwie bez zmian. Szerokość `text row`: 280 / 246 / 214 px (było 246 / 246 / 230). Wiersze 113-114 / 109 / 76 (było 109 / 109 / 79). Cofnięcie: Serif S `Q3bQosXBo` i dawne szerokości.
+- **Ocena:** na komputerze lepiej, cytat obok (36 px) dalej wyraźnie większy. Na tablecie bez różnicy (24 = 24). Na telefonie tytuły **mniejsze** niż przedtem (20 zamiast 22).
+- **Propozycja, czeka na Piotra:** Serif M 28 / 26 / 24; potem `text row` ok. 262 / 246 na tablecie i telefonie. Stylu sam nie zmieniałem.
+- Zrzuty: `/mnt/project-files/ewa-dabrowska/practice-serif-m/`. Preview niesprawdzone.
+
+### 2026-12-28 · Figma: porównanie trzech sekcji z rzędami - 🟡 do obejrzenia przez Piotra (we Framerze nic nie zmienione)
+- **Prośba Piotra:** porównać w Figmie „about-text” (Home), „Zakładki pracy” (strona pracy) i „Kategorie (wiersze)” (About).
+- Nowa strona „Sekcje z rzędami - porównanie” (`1142:2`) w pliku E.D. Web, plansza `1142:3`: edytowalne makiety 1:1 na 1200 / 810 / 390 z wysokościami wierszy i tabela różnic `1142:457`. Zakładki pokazane zamknięte (treść z roboczej 4).
+- **Główne różnice:** tytuł Serif S (24 / 24 / 22) w about-text, Serif M (36 / 32 / 30) w dwóch pozostałych; wysokość wiersza 109 / 109 / 79, 126 / 128 / 119, 182-204 / 227 / 184-204; trzy różne kreski (prosta biała 20%, rysowana ok. 18%, prosta czarna 100%); Zakładki nie mają kreski nad pierwszym wierszem, Kategorie pod ostatnim.
+- Ujednolicenie: brak decyzji.
+
+### 2026-12-28 · Wiersze Practice na Home: stack tekstu + stack grafiki - ✅ układ Piotra (we Framerze, NIEOPUBLIKOWANE)
+- **Prośba Piotra:** tekst w stacku stałej szerokości (`text row 01-04`, zrobił sam), po prawej stack na resztę szerokości z grafiką na środku, żeby grafiki były równo pod sobą przy każdej szerokości.
+- Nowe `graphic row 01-04`: `DYf_JZBK6`, `jaPxe80yL`, `qFg0hhhyh`, `sDQSi1P2m` (szerokość i wysokość Fill, Distribute Center, Align End). Rysunki są w nich relative, już nie absolute. Odstęp od linii na dole = dolny padding tego stacka (3 / 3 / 3 / 6 px, telefon 0).
+- Szerokość tekstu: 246 px na komputerze i tablecie, **230 px na telefonie** (najdłuższy tytuł zajmuje 228).
+- ⚠ Pionowy padding (40, telefon 26) przeniesiony z `practice-row` na `text row`, bo inaczej grafika podniosłaby wiersz. Wysokości bez zmian: 109 / 109 / 79. Wysokość wiersza zmienia się teraz paddingiem `text row`.
+- Sprawdzone na zrzutach canvasu i w wymiarach w 3 szerokościach. Preview nie. Na ekranach węższych niż ok. 337 px bogini jest szersza niż jej stack i lekko z niego wystaje.
+
+### 2026-12-28 · Śpiewaczki na Home: sam ruch ust, bez kręgów - 🟡 do obejrzenia przez Piotra (we Framerze, NIEOPUBLIKOWANE)
+- **Prośba Piotra:** pokazać na stronie śpiewaczki z samym ruchem ust.
+- Wiersz Sound: ramka `sjsE845Xr` „rysunek · Singers from Cered (usta w ruchu)” w miejscu i rozmiarze dawnego rysunku. W środku `dGTycSu2L` (postacie bez ust) i trzy małe ramki z ustami: `JtAjf1_vO` lewa, `cwv_j9ZBj` środkowa, `f_NbwbtQ8` prawa.
+- Ruch natywny, bez kodu: efekt Loop, Mirror, Rotate X 70 (usta spłaszczają się i otwierają), czasy 0,55 / 0,7 / 0,62 s, opóźnienia 0 / 0,25 / 0,1 s, stop poza ekranem. Tempo zmienia się w Loop → Transition.
+- Cofnięcie do nieruchomych: usunąć Loop z trzech ramek ust.
+- Sprawdzone na zrzutach canvasu w 3 szerokościach (wygląd jak przed zmianą). **Ruch niesprawdzony w Preview** (przeglądarka niezalogowana do Framera).
+
+### 2026-12-28 · Jedna strzałka na całej stronie, dodana też przy „Read more” na Home - ✅ zasada Piotra (we Framerze, NIEOPUBLIKOWANE)
+- **Zasada Piotra:** wszędzie, gdzie pojawia się rysowana strzałka tego typu, ma być jednakowa. Wzór i kod SVG: `design-system.md` → „Rysowana strzałka”.
+- **„Read more” (Home, About):** nowa warstwa SVG `zVbjLx00C` „read-more-arrow” w `rjtIbkVxZ`, 33 × 12, biała jak tekst, left 65 / 65 / 60, top 16. Rysowane podkreślenie `uQzebqCsa` **ukryte, nie usunięte** (nachodziłoby na ogonek; decyzja Claude). Powrót: pokazać `uQzebqCsa`, ukryć `zVbjLx00C`. Link do `/about` nadal niepodpięty.
+- **„View selected works” (Home) - ✅ zamienione, wybór Piotra 28.12** (zmienia ustalenie z 24.12): komponent Intro Subtext `vTPnZsDE8`, SVG `G2iXyB9XD` 33 × 12, wariant 2: right −19, bottom −2, krycie 1. Było: 46 × 15, right −21, bottom −4,5, krycie 0,8. Na telefonie zakładka na tekst 14 px, nie 9 (pozycja jest w komponencie).
+- Strona Design „Buttony”: przykłady Explore Works, View selected works i Read more mają nową strzałkę.
+- **Inny typ, bez zmian:** pionowa „Back to Top” w stopce, proste → w hoverach listy prac, „See the work”, Previous / Next, link zewnętrzny (Press, mapa), strzałka w dół w hero.
+- Sprawdzone na zrzutach canvasu D / T / P; Preview nie.
+
+### 2026-12-28 · Strona pracy `/work/:slug` sprawdzona w Preview, 3 poprawki - ✅ (NIEOPUBLIKOWANE)
+- **Sprawdzone w Preview (okno 782 px):** Słoneczny Stwór 1200 i 390, Herd 820 i 390, Rzeźby kameralne 820. Działa: chowanie menu, galeria przesuwana scrollem, galeria w kolumnie na telefonie, Previous / Next, odsłanianie stopki, otwieranie zakładek (Partners, Specifications, Press, Location). Nowe angielskie opisy mieszczą się; Animal i Kłos sprawdzone tylko na canvasie. Nie sprawdzone: prawdziwy telefon, Safari.
+- **Schowane menu łapało kliknięcia (błąd na wszystkich stronach):** górne 60 px ekranu było niewidoczną, klikalną ramką, np. zakładka Partners pod nią się nie otwierała. Natywnie: szablon Navi-Footer, `top-bar` `k71iw8WZV` → Pointer events: none (widoczne menu włącza klikanie samo, w `withNaviReveal`). Nie przestawiać na auto.
+- **Specifications na telefonie, trzy kolumny:** „Dąbrowska” łamała się na „Dąbrowsk / a”. Wartości w `JXG_7P92N` (`uoic3FcjF`, `zYfmb818p`, `l4gsNcbOQ`, `qAKcfR5Zv`, `rXWgJUHAG`) mają min. szerokość 100 px. Słowo dłuższe niż ok. 100 px znów by się złamało.
+- **Opis pracy** `oj_RvS8MK`: max 880 → 640 px, bo bez pionowego zdjęcia wiersze były za długie.
+- ⚠ **Linki przewijające (Contact, Back to Top) nie ruszają strony w Preview**, także na About i roboczej 4 (Back to Top sprawdzony tylko na stronie pracy). Nie wiadomo, czy to Preview, czy błąd: sprawdzić po publikacji.
+- ⚠ Po zmianie w szablonie lub komponencie odświeżyć całą kartę Framera; samo wyjście i wejście do Preview pokazuje starą wersję.
+
+### 2026-12-28 · Opisy prac po angielsku z portfolio, z limitem długości - 🟡 propozycja, czeka na Piotra i zgodę Ewy (w CMS ED Official, NIEOPUBLIKOWANE)
+- **Prośba Piotra:** wziąć teksty z portfolio, przetłumaczyć i zaproponować na liście CMS i podstronach prac; narzucić im maksymalną wielkość, żeby pasowały do układu strony.
+- **Limit (przyjęty przez Claude):** Description do ok. 420 znaków i 2 akapitów (wzór: Solar Creature, 422), Short text do ok. 115 znaków. Minimum nie ma. Style tekstu bez zmian.
+- **Wpisane:** Description w 20 pracach (w tym ukryta Micro voyagers); Short text nowy w Wszechkarmicielce i Micro voyagers, skrócony w Billboardzie. Polski obok angielskiego: https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD
+- **Skrócone względem portfolio:** herd, liscie, karmiaca, do-siebie, slad, billboard, micro-voyagers, wirowanie, kroppemann.
+- **Bez opisu (portfolio nic nie ma):** klos, rzezby-kameralne i ukryte: panna-z-kokiem, plaskorzezba, glowa-olmecka, glowy-i-popiersia. Panstwo-gabczakowie: tylko materiał, bez Short text.
+- **Do potwierdzenia u Ewy:** Wszechkarmicielka ma tekst wystawy „Żywiciało”; portfolio nie wymienia tam tytułu Wszechkarmicielka.
+- **Cofnięcie:** stare wartości w `content/cms-kopia-2026-12-28.md`.
+- Sprawdzone na zrzutach z canvasu: Karmiąca, Liście i Pełzacze w 3 szerokościach, inne wyrywkowo. **Preview niesprawdzone.**
+
+### 2026-12-28 · Home, Sculpture: nowa leżąca bogini (wersja A, bez stolika) - ✅ decyzja Piotra (we Framerze, NIEOPUBLIKOWANE)
+- `nqnrtfiS9` ma nowy SVG 118 × 40 (telefon 91 × 31), linie 1,53 / 1,41 px. Środek rysunku tam, gdzie był środek starej: left 393 → 383. Stara bogini zostaje na stronie „grafiki” (`pja6E5oR3`).
+- **Piotr sam zmienił układ na Home (komputer i tablet), nie cofać:** rysunki stoją bliżej tytułów (left ok. 387-401 zamiast right 16), trochę nad kreską, śpiewaczki większe (113 × 78), padding wierszy 34 → 40 (wiersz ok. 109 px).
+- **Telefon:** po tym przesunięciu wszystkie cztery rysunki wypadły poza ekran (odziedziczone left). Naprawione: na telefonie left puste, right 4, bottom -1, jak wcześniej.
+- Pozostałe warianty (Land Art, ślimak, animacje) nadal czekają na wybór Piotra.
+
+### 2026-12-28 · Home, wiersze Practice: rysunki pasujące do znaczenia wierszy - 🟡 propozycje, czeka na wybór Piotra (NIEOPUBLIKOWANE)
+- **Prośby Piotra (rozmowa głosowa):** Sculpture dopracować; Sound z otwartymi ustami, a docelowo animacja śpiewu z kręgami dźwięku wokół głów; do Land Art kilka niskich wersji obok dzika („te grafiki nie mogą być za wysokie”), dzik na razie zostaje; ślimak ma być czytelny jako coś rysowanego (rysuje się kreska po kresce); sprawdzić, czy wiersze nie powinny być wyższe.
+- **Zrobione na Home (3 szerokości):** Sound `dGTycSu2L` = kopia śpiewaczek z otwartymi ustami (głowy trochę większe, żeby usta były czytelne na telefonie). Oryginał bez zmian: komponent `OxMDWX57A` na stronie „grafiki”. Pozostałe trzy rysunki na Home bez zmian.
+- **Strona do wyboru:** „Rysunki przy Practice”, link w wątku „Dodaj grafiki liniowe na Home”; pliki na dysku projektu: `ewa-dabrowska/home-grafiki-liniowe/practice-2026-12-28/`.
+- **Warianty:** Sculpture A leżąca bogini wg zdjęcia rzeźby, B ta sama na stoliku, C głowa olmecka. Land Art D Pełzacze (praca Ewy), E spirala z kamieni, F gniazdo, G rząd patyków (E-G to nie prace Ewy). Drawing H rysowanie, I z ołówkiem. Sound J chór, K po kolei, L spokojne fale.
+- **Rekomendacja Claude:** A, D, H, K i wyższe wiersze.
+- **Strona „grafiki” `qrXREeJez`, nowe wektory obok starszych wersji:** A `V41qJPhtQ`, B `zLGwUjwKu`, C `KznGilOBN`, D `CU2UMIHDJ`, E `li9NLqd10`, F `HGL5HSXVd`, G `qpY7tKdn5`, ślimak z ołówkiem `npzJNtlGH`, śpiewaczki z otwartymi ustami `q1yub43De`. Reszta rzędów y 0 i y 320 przesunięta w prawo (także rysunek maski Piotra 1440 → 2560).
+- **Bez kodu:** kręgi i usta efektem Loop (skala, krycie, opóźnienie), rysowanie linii efektem Stroke w Vector Set (M2 7.14-7.15). To z dokumentacji i kursu, nie sprawdzone jeszcze próbą. Ołówek idący dokładnie za linią (I) prawdopodobnie wymaga kodu, a zgoda na kod z 19.12 dotyczy tylko intro About i Work.
+- **Wysokość wierszy (komputer / tablet / telefon):** Practice 97 / 97 / 79; lista na Work 77 / 77 / telefon niezmierzony; zakładki na stronie pracy 126 / 128 / 119; wiersze na About 183 / 228 / 185. Propozycja 120 / 120 / 100. Nic nie zmienione.
+
+### 2026-12-28 · Home, rysunki przy wierszach Practice: grubość linii jak w intro Work i About - ✅ prośba Piotra (rozmowa głosowa; we Framerze, NIEOPUBLIKOWANE)
+- Było na ekranie: kontur ok. 1,60 px (oczy dzika i twarze śpiewaczek 1,83), detale od 1,02 do 1,37. Jest: **kontur 1,53, detale 1,41** (komputer i tablet), jak Stwór, Stado i brzozy.
+- Telefon: SVG skaluje się z ramką, wychodzi ok. 1,17 / 1,08, czyli jak brzozy z About na telefonie (1,15 / 1,06). Stwór na Work na telefonie ma trochę cieńsze: 1,01 / 0,92.
+- Zmienione tylko `stroke-width` w SVG `ylZjdNRp7`, `nqnrtfiS9`, `mARQUQmlg`, `dGTycSu2L`; kształt, rozmiar i położenie bez zmian. Zmiana rozmiaru ramki zmieni też grubość.
+- **Wyrównane potem też krycie i śpiewaczki przy Sound** (decyzja koordynatora, nie Piotra; NIEOPUBLIKOWANE, można cofnąć): wszystkie kreski mają krycie 100 %, a trzy śpiewaczki stoją na kresce wiersza (dół figur na y 74 w SVG).
+- **Cofnięcie, krycie** (`opacity` ścieżek w SVG; reszta miała 1): dzik `ylZjdNRp7` szczecina (ścieżka 6) 0,7, fale i paski na nogach (ścieżka 7) 0,8; bogini `nqnrtfiS9` ścieżka 2: 0,7, ścieżka 3: 0,55; ślimak `mARQUQmlg` ścieżka 2: 0,7; śpiewaczki `dGTycSu2L` linie sukien (ścieżka 3): 0,7.
+- **Cofnięcie, śpiewaczki** `dGTycSu2L`: lewa figura (x < 40) wszystkie y o 4 mniej (głowa wraca z `M24 26` na `M24 22`), prawa (x > 75) o 6 mniej (z `M86.5 20` na `M86.5 14`); środkowa bez zmian.
+- Kolor biały wpisany w SVG, nie z tokenu „Grafiki liniowe” (ten jest ciemny).
+- Obejrzane na canvasie na trzech szerokościach.
+
+### 2026-12-28 · Zdjęcia i rysunki do stron wszystkich prac - 🟡 wybór Claude, czeka na obejrzenie przez Piotra (NIEOPUBLIKOWANE)
+- **Prośba Piotra:** do każdej pracy 2 zdjęcia poziome (początek strony), 1 pionowe (Details) i rysunek liniowy (Statement).
+- **Pełna lista:** `content/wybor-zdjec-i-grafik.json` (plik Framera, alt po angielsku, rysunki na 3 szerokości). Do CMS wpisuje ją wątek „Podepnij stronę projektu pod CMS”. Focal wszędzie 50% 50%.
+- **Komplet:** Słoneczny Stwór, Taniec deszczu, Herd, Rzeźby kameralne, Wszechkarmicielka, Pełzacze, Homo empathicus (karmiaca), Kłos, ukryta Panna z kokiem. Część ujęć to wycinki większych zdjęć z CMS (np. drugie poziome Herd, Homo empathicus i Kłosa z okładek).
+- **Zasada:** zdjęcia za małe na całą szerokość (711-904 px) nie są wstawiane, pole zostaje puste. Braki: `backlog.md`.
+- **Rysunki:** 22 istniejące z CMS przycięte ciasno, kreska 1,4 / 1,4 / 1,3 px jak u Stwora, mieszczą się w 300×215 / 260×188 / 220×160 px; pliki `content/grafiki/statement/<slug>-{desktop,tablet,phone}.svg`. Rzeźby kameralne: rysunek maski (rysunek Piotra).
+- **Nowe rysunki** Micro voyagers `IKmyNbPS3` i Panna z kokiem `wieP4vBDr`, narysowane ze zdjęć prac, są też na stronie „grafiki” `qrXREeJez`.
+- **Dysk Ewy:** 15 zdjęć „Do siebie” wgranych do plików ED Official, nigdzie niewstawione. O użycie 5 zdjęć z Dysku Piotr jest pytany na karcie.
+
+### 2026-12-28 · Robocza 4 przepięta jako strona każdej pracy z CMS - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- **Nowa strona „Work detail” `U0KYpEZeK`, `/work/:slug`**: kopia roboczej 4 z treścią z kolekcji Works. **Robocza 4 zostaje** (prośba Piotra), stary szablon też: `oVFwZQrX5` „Work detail (archive, old template)”, `/work-archive/:slug`, draft. Powrót: zamienić ścieżki. Wszystkie linki do prac w projekcie prowadzą na nową stronę.
+- **Kolekcja Works, nowe pola** (bez nowej kolekcji, bo plan Basic ma dwie): Photo 1 i 2 (horizontal), Statement graphic (komputer / tablet / telefon), Artists, Material (project page), Status, Partner 1-3 (logo, rola) + dopisek, Location (place, description, map), Press 1-4 (tytuł, tytuł w dwóch liniach, link, rodzaj, źródło, data). ID: `framer-map.md`.
+- **Materiał w dwóch polach:** strona pracy bierze „Material (project page)” (Solar Creature: Metal, straw, reed), kafelek na Work dalej „Materials” (Reed).
+- **Puste = ukryte:** Partners, Press, Location, zdjęcia 1 i 2, pionowe, grafika. Location mają tylko Herd, Słoneczny Stwór, Pełzacze, Kłos (decyduje pole Location place). Galeria (nowe pole **Project page gallery** `LQu8DwI5z`): od 4 zdjęć przesuwana, przy 1-3 zwykły rząd (zdjęcie max 800 px), przy 0 znika. **Starego pola Gallery nie ruszać:** pierwsze 2 zdjęcia pokazuje hover listy na Work.
+- **Zdjęcia i rysunki** wpisane według wyboru z wątku „Dobierz zdjęcia i grafiki do prac” (lista: `content/zdjecia-do-prac.json`). Komplet zdjęć: 8 widocznych prac i ukryta Panna z kokiem. Prace z jednym małym zdjęciem mają je w galerii pod zakładkami. Rysunek ma każda praca.
+- **Szerokie rysunki** (niższe niż 213 px przy szerokości 300) mają w CMS włączone „Statement graphic is wide” `W5S7QWtSQ`; bez tego byłyby za duże.
+- **Specifications bez Status:** trzy równe kolumny (zmiana we wspólnym komponencie `JXG_7P92N`; wersja z 4 wartościami bez zmian).
+- **Previous / Next:** pełna pętla 22 widocznych prac według Works no.
+- **Długie tytuły Press** łamane ręcznie w polach CMS (karta nie zawija sama i tytuł wychodził poza ramkę): do 46 znaków w linii na komputerze, do 33 w polu „two-line title” (tablet, telefon). Nowe długie tytuły wpisywać tak samo.
+- **Słoneczny Stwór:** zdjęcia na stronie pracy, alty, opis i artykuły w CMS takie jak na roboczej 4. Stare wartości: `content/cms-kopia-2026-12-28.md`.
+- Dwa szerokie zdjęcia mają na nowej stronie max 1600 px (D4 z audytu), robocza 4 bez zmian. Zdanie pod zdjęciem: łamanie „balance”. Tytuł strony w przeglądarce: „Title (EN) | Ewa Dąbrowska”, opis = Short text.
+- Sprawdzone na zrzutach z canvasu w 3 szerokościach (Słoneczny Stwór, Herd, Pełzacze, Kłos i inne, otwarte zakładki). **Preview niesprawdzone** (komputer Piotra offline).
+
+### 2026-12-28 · Jednolite nazwy triggerów i anchorów w ED Official - ✅ prośba Piotra („ujednolić teraz”) (we Framerze, NIEOPUBLIKOWANE)
+- Home, Work, About, `/work/:slug`, robocza 4: „Trigger · …”, „znacznik …”, „…-marker”, „… range”, „kotwica: …” → „trigger …” (animacja) albo „anchor …” (cel linku). Zasada: `zasady-klika-struktura.md`, lista ze starymi i nowymi nazwami: `framer-map.md`.
+- Zmienione tylko nazwy warstw i Scroll Section triggerów. `contact` i Scroll Section sekcji bez zmian.
+- Sprawdzone: 3938 warstw stron i szablonów porównanych przed / po (wszystkie ustawienia i kolejność poza nazwami), różnic zero; nazwy Scroll Section bez powtórzeń. Preview nieoglądane.
+
+### 2026-12-28 · Białe logo i linki w pasku na roboczej 4 - ✅ naprawione (we Framerze, NIEOPUBLIKOWANE)
+- **Zgłoszenie Piotra:** na roboczej 4 pasek „ustawił się biały” (logo, linki, napisy). Na canvasie to samo było na Work i About, więc usterka była wspólna.
+- **Co się działo:** strony miały dobre ustawienie „Navi variant” (Navi black), ale pokazywała się wartość domyślna szablonu Navi-Footer `eXZyJj6ik`, czyli Navi white. Zaczęło się po dodaniu nowej zmiennej w szablonie; że to ona była przyczyną, to przypuszczenie.
+- **Poprawka natywna:** domyślny „Navi variant” `KHTnUqNBl` w szablonie to teraz **Navi black** `X9aezXAzQ` (wcześniej Navi white). Home ma jawnie Navi white `UM2pca82o`. Wartości stron ustawione na nowo, żeby się odświeżyły.
+- Zmienna szablonu „Navi linia na stopce (krycie)” `EEf_DqcWd` usunięta przy szukaniu przyczyny. Kreska nad stopką ma w `top-bar` na stałe 0,2, tyle co dotąd na każdej stronie. Zmienna komponentu `lekDJrRV0` zostaje.
+- ⚠ Po każdej zmianie zmiennych w tym szablonie sprawdzić pasek na wszystkich stronach. Zmiana wartości domyślnej potrafi przestawić stronę, która miała tę samą wartość (Home zmienił się wtedy na czarny i trzeba go było ustawić ponownie).
+- ⚠ Preview otwierać przyciskiem play z canvasu. Po wejściu linkiem z `view=preview` strony biorą wartości domyślne szablonu, więc teraz Home ma tam ciemny, niewidoczny pasek.
+- Sprawdzone w Preview: robocza 4 na 1200 / 820 / 390 (też powrót w górę i stopka na 820), Home na 1200 / 820 / 390, Work, About i strona pracy z CMS na 1200. Work i About na tablecie i telefonie tylko na canvasie.
+- **Białe napisy w pasku nad ciemnym zdjęciem: na razie nie robimy** (Piotr, 2026-12-28). Pasek zostaje ciemny; wracamy do tego tylko, gdy Piotr sam o to poprosi.
+
+### 2026-12-28 · Robocza 4: porządki i mniej stylów tekstu - ✅ wybór Piotra na karcie (we Framerze, NIEOPUBLIKOWANE)
+- Zakres z `audyt-robocza-4.md`: A1, A3-A7, C1-C4. Zrzuty z canvasu 3 szerokości porównane przed / po: wysokość strony ta sama na Desktop i Tablet, na Phone -4 px. **Preview niesprawdzone** (przeglądarka na komputerze Piotra niezalogowana do Framera).
+- **Warstwy:** usunięty stack „tor napisów” `ZnD2LbTpL`; jego paddingi (160 / 40 / 80, 120 / 24 / 120, 80 / 16 / 96) są na sekcji `RoGdgo7Lo`, wrapper `FFhiuqHjS` leży prosto w sekcji.
+- **„kolumna opisu (tor dla sticky)” musi zostać.** Próba usunięcia zmieniała wygląd: prawy padding opisu liczył się do podziału szerokości i zdjęcie zwężało się z 438 do 398 px. Stack odtworzony z tymi samymi ustawieniami, nowe ID `qRa0o9ZDE` (było `fHQUCRMeU`). Nie usuwać go ponownie.
+- **Style tekstu 14 → 10.** Usunięte: Serif Place `Gb6x2WXFS`, Sans Breadcrumb `geEDsquVL`, Serif L 2 `N0e6F5vrK`, Sans Link 2 `QpbxdT3t6`.
+  - nazwa pracy `ndUCVYkpc`: Serif M (42 / 36 / 32 → 36 / 32 / 30); `scrollMarginTop` -91 / -84 / -79 → -83 / -85 / -76 (wysokość nazwy + 40). Zastępuje zasadę z 27.12, żeby rozmiarów nie ruszać.
+  - nazwa miejsca w Location `uELETuAPQ`: Serif Statement (telefon 28 → 22, interlinia 120 → 140 %). Styl jest wyśrodkowany, więc na warstwie jest ręczne wyrównanie do lewej; tag h3 bez zmian.
+  - okruszki: Sans (15 → 16 px na Desktop i Tablet), także na tablicy Buttony. Rok „2026”: Sans zamiast Sans Medium.
+- „Warsaw, Poland” i „2026” mają token Text Black. Tytuły Previous / Next mają tag p (zostaje jeden H1 i jeden H2 na stronie, bez nagłówków zakładek).
+- **Assets:** usunięte szablony robocza 2 `ZHcRxIssE` i robocza 3 `N_JvsmWJG` oraz pole „Maks. szerokość tytułu” w `qlfkiMeCo`. Przed usunięciem sprawdzone: zero użyć.
+- Niezrobione: C5 (interlinia Serif M na tablecie), bo zmienia też Home, Work i About, a karta tego nie mówiła; B i D czekają.
+
+### 2026-12-28 · Robocza 4: materiał, pinezka i artykuły - ✅ decyzje Piotra (we Framerze, NIEOPUBLIKOWANE)
+- **Materiał:** „Reed” → „Metal, straw, reed” w Specifications (pole Material instancji `sejZ8ScYX`, wpisane na stronie, nie z CMS). Mieści się w jednej linii na 3 szerokościach. W CMS Works (pole Materials, m.in. strona Work) nic nie zmieniane; do uzgodnienia przy przepinaniu szablonu na CMS.
+- **Pinezka w Location** ma wskazywać ten sam punkt ryciny co na Work. Sprawdzone: ta sama rycina i 21,51 % / 44,76 % na komputerze, tablecie i telefonie, tak samo we wszystkich wariantach map frame `R9mXNEqJ8`. Nic nie trzeba było zmieniać; położenie nie jest już otwartym pytaniem.
+- **Press:** cztery artykuły zostają.
+
+### 2026-12-28 · Robocza 4, telefon: niższe zdjęcie pionowe - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- „na mobile chcę, żeby to zdjęcie nie było takie wysokie”. Ramka `eWAghR3bO` tylko na Phone: proporcja 0.57 → 0.71 (ok. 5:7). Przy szerokości 342 px wysokość ok. 600 → 482 px. Komputer i tablet bez zmian. Wysokość zaproponował Claude, Piotr jej nie podał.
+- Obraz `ZV7cdXhVS` na Phone: boki -10 → 0 (mniejsze przybliżenie), kadr w pionie 58 %. Głowa Stwora i stopy Ewy mają po ok. 22 px zapasu, paralaksa ±13 px bez zmian. Niższej ramki nie da się zrobić bez ucinania głowy lub stóp przy tej paralaksie.
+
+### 2026-12-28 · Robocza 4: opis pracy bez zdania o organizatorach - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- Usunięty ostatni akapit „The project is organised by Centrum Myśli Jana Pawła II and Dzielnica Wisła.” w „opis pracy” `rbuJh9V3y` (tekst wpisany na stronie, nie w CMS). Pozostałe dwa akapity i zakładka Partners bez zmian.
+
+### 2026-12-28 · Robocza 4: każda kreska Previous / Next w stacku swojej pracy - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- „lepiej i logicznie byłoby, gdyby każda z tych dwóch kresek była w stacku przynależnym do siebie”. Wrapper `FFhiuqHjS` jest teraz poziomy i ma dwa stacki 1fr: „poprzednia praca (kreska + link)” `k37misFZl` (linia lewa + link `jhXdjN9KJ`) i „następna praca (kreska + link)” `OTJ9j4Spj` (linia prawa + link `Ai4GYPw6G`). W każdym odstęp 24 px między kreską a linkiem.
+- Przerwa między stackami 40 px: taka była na stronie w chwili zmiany (wcześniejszy wpis mówi 24), zostawiona bez zmian.
+- Usunięte puste stacki „dwie kreski” `V2toqUVrd` i „poprzednia / następna” `ecFXZnBlZ`. Wygląd na zrzutach z canvasu 3 szerokości bez zmian, linki na miejscu. Preview niesprawdzone.
+
+### 2026-12-28 · Nowy ruch stopki na wszystkich stronach, robocza 4 na wspólnym szablonie - ✅ prośby Piotra (we Framerze, NIEOPUBLIKOWANE)
+- Piotr o próbie 2: „super to wygląda z tą paralaksą i odkryciem stopki. Chciałbym taki efekt zastosować na wszystkich stronach”. Ostatnia sekcja odjeżdża do góry, stopka jedzie za nią, jej treść z paralaksą i rozjaśnianiem.
+- **Wspólny szablon `eXZyJj6ik`** (Home, Work, About, `/work/:slug`): stopka `Ov5Codofq` sticky → **relative**; nowa warstwa `tOo7MRerk` „footer-content (paralaksa)” wokół footer-top i footer-bottom. Efekt natywny Scroll Transform (onInView, koniec ekranu): krycie 0,3 → 1, Y -140 → 0 (Desktop, Tablet landscape), -80 → 0 (Tablet, Phone). Tło i pasek stopki poza tą warstwą.
+- **Robocza 4** („stopka taka jak na pozostałych stronach, bez previous/next która zostaje na górze ekranu” i „usuń efekt, w którym pasek nawigacji na początku scrolla jest przez chwilę przypięty”): przepięta z `gPOasLPSY` na wspólny `eXZyJj6ik`. Pasek chowa się od razu przy scrollu w dół i wraca przy scrollu w górę. Previous / Next odjeżdża z treścią: wrapper `FFhiuqHjS` relative, sekcja `RoGdgo7Lo` Fit, odstęp `C16vigL5O` usunięty, dolny padding toru `ZnD2LbTpL` 160 / 120 / 96 px (jak górny na Desktop i Tablet).
+- Przy okazji: „Back to Top” na roboczej 4 nie działał (pusty link), ustawiony na `#intro`.
+- Usunięte: strony `/work-proba-stopka` i `/work-proba-stopka-paralaksa` z szablonami `N8_0UP9CT` i `mpHE4oUxu`. Szablon `gPOasLPSY` nieużywany, zostaje.
+- Sprawdzone w Preview (okno 782 px): Work i Home 1200 / 820 / 390 (na Home przy 820 i 390 sam ruch, nie koniec strony), About i robocza 4 1200 / 1024 / 820 / 390. Niesprawdzone: prawdziwy telefon, Safari, `/work/:slug`.
+- ⚠ Pasek bez tła na roboczej 4 przy scrollu w górę nad ciemnym zdjęciem: czarne „Work / About / Contact” prawie niewidoczne. Piotr 2026-12-28: białych napisów na razie nie robimy.
+- Zastępuje: „nie używać wspólnego szablonu na stronie pracy, tylko `gPOasLPSY`” (starsze wpisy).
+
+### 2026-12-28 · Robocza 4: zakładka Location z mapą (wariant 3) - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- „sekcja location - wdróż opcje 3”: tekst z lewej, mapa z prawej, link „See on map”. Na telefonie: tekst, mapa, link pod spodem.
+- **Budowa:** nowy komponent „Location - miejsce i mapa” `WpO_XwqYO` (warianty Komputer `E4NioL1gD`, Tablet `LRoSKMfSy`, Telefon `LxOvHPZ3L`). Siatka 3 kolumn z tym samym odstępem co ramki Partners, mapa zajmuje dwie. W „Zakładka (akordeon)” nowe opcje „Układ treści”: Location (komputer) / (tablet) / (telefon), instancja `iZ5zwG0eE`. Link to ten sam komponent co tytuły w Press (`qlfkiMeCo`).
+- **Treść** w panelu „Zakładki pracy” `sejZ8ScYX`: Location: miejsce / opis / link do mapy / rycina mapy. Puste miejsce chowa zakładkę, pusta rycina chowa ramkę, pusty link chowa „See on map”.
+- **Link od Piotra:** https://maps.app.goo.gl/Db7wt9xoohFNDSPW6 prowadzi do Łąk Golędzinowskich (52,2697625; 21,0106149; sprawdzone po adresie przekierowania). To punkt całych łąk, nie samej pracy.
+- **Pinezka** jest na sztywno w 21,51 % / 44,76 % ryciny, tak jak na Work (wszystkie 4 ryciny są tam zgrane do tego punktu). Położenie wobec pracy umowne.
+- Nowy styl tekstu „Serif Place (roboczy)” `Gb6x2WXFS` (32 / 28 / 28 px).
+- ⚠ Po dodaniu pól do „Zakładki pracy” Tablet i Phone miały wartości z Desktopu („Szerokość ekranu” i link telefonu). Przywrócone. Po każdej zmianie pól tego komponentu sprawdzić: Tablet = Tablet, Phone = Telefon + link `/sun-creature-robocza-4#zakladki`.
+- Sprawdzone: canvas w 3 szerokościach, lokalny test kodu komponentu 360-1600 px (otwieranie, zwijanie Press, hover, nowa karta). Cała strona w Preview niesprawdzona.
+
+### 2026-12-28 · Zakładka Location: 4 układy z mapą na pełnych makietach Desktop w Figmie - ✅ Piotr wybrał układ 3 („wdróż opcje 3”)
+
+- Sekcja `1114:2`, na prawo od aktualnych makiet (sekcję `1096:632` Piotr sam przeniósł wyżej, na y -26741). 1. panorama i trzy kolumny `1114:4`; 2. mapa w rysowanej ramce `1114:285` (polecana); 3. tekst z lewej, mapa z prawej `1114:561`; 4. mapa od krawędzi do krawędzi z kafelkiem `1114:837`.
+- **Mapa:** ta sama rycina i pinezka co w Locations na Work (makieta Work `1025:306`, `1025:307`). Położenie pinezki jest umowne, niepotwierdzone (framer-map.md).
+- **Link „See on map” (od Piotra, 28.12):** https://maps.app.goo.gl/Db7wt9xoohFNDSPW6 - podpięty w trzech aktualnych makietach. Claude go nie otwierał (blokada sieci), cel do kliknięcia przez Piotra.
+- **Układ 3 w aktualnych makietach:** Desktop `1115:2`, Tablet `1115:15`, Mobile `1115:28`. Tekst z lewej, mapa w rysowanej ramce z prawej; na telefonie mapa pod tekstem, powiększona i ucięta z prawej, link pod mapą. Framer wdraża wątek „Zbuduj czystą wersję Sun Creature (robocza 4)”. Przed zmianą: historia wersji Figmy, „Przed wstawieniem układu 3 Location”.
+
+### 2026-12-27 · Robocza 4: Stwór pod cytatem, Press w ramkach, bez „All works”, bez postoju Details - ✅ prośby Piotra (we Framerze, NIEOPUBLIKOWANE)
+- **Postój Details Section cofnięty** („jednak tego nie chcę”). Wyższe zdjęcie, przyklejony opis i animacja tekstów zostają.
+- **„All works” między Previous i Next usunięte** („usun przycisk all works”) we Framerze i w makietach Desktop i Tablet (na telefonie w makiecie go nie było). Okruszek All Works u góry strony zostaje.
+- **Stwór:** „grafika pracy (rysunek liniowy)” `XbMTjqeDm` w wrapperze `AQBBTY9DQ`, wymiary i odstępy z makiety. Trzy pliki SVG z różną grubością kreski: `content/grafiki/statement/`. Bez animacji. Sekcja ma nadal wysokość 76 / 60 / 56 vh, treść stoi teraz przy dole (End, padding dolny 5 / 5 / 4), więc na wyższym ekranie rośnie odstęp nad cytatem, a Stwór zawsze stoi tuż nad zdjęciem.
+- **Press:** komponenty „Link z ikoną (Press)” `qlfkiMeCo` (hover: podkreślenie 1 px i strzałka 2 px w górę i w prawo, klikany tytuł z ikoną) oraz „Press - pozycja (ramka)” `QWksBOS9e` (warianty Ramka A i B różnią się tylko rysunkiem linii). W „Zakładka (akordeon)” nowe opcje kontrolki „Układ treści”: Press (komputer) / (tablet) / (telefon).
+- **Treść Press** wpisuje się w panelu instancji „Zakładki pracy” `sejZ8ScYX`: miejsce na 6 pozycji, po 6 pól (tytuł, tytuł w dwóch liniach, link, rodzaj, źródło, data). Pusty tytuł chowa ramkę, pusty tytuł 1 chowa całą zakładkę. Dawne pola „Press: etykieta / treść” usunięte.
+- **Tytuł nie łamie się sam** (Framer nie umie wtedy trzymać ikony przy tekście). Długie tytuły, od ok. 32 znaków, wpisać z ręcznym podziałem linii w polu „tytuł w dwóch liniach (tablet i telefon)”; na komputerze jedna linia mieści ok. 55 znaków.
+- Wstawione cztery pozycje z makiety z prawdziwymi linkami (`content/awards-press.md`), w nowej karcie. Filmu nikt nie obejrzał, jego daty nie znamy.
+- Sprawdzone: canvas w 3 szerokościach i lokalny test kodu komponentu (360-1600 px: otwieranie, hover, nowa karta, zwijanie). Cała strona w Preview niesprawdzona.
+
+### 2026-12-27 · Robocza 4: dwie kreski nad Previous / Next zamiast jednej - ✅ prośba Piotra (we Framerze i w Figmie, NIEOPUBLIKOWANE)
+- „długą kreskę na całą szerokość kolumny przedziel na dwie kreski, każda po pół szerokości głównej kolumny, z gapem po środku”. Przerwa 24 px, jak między kolumnami w Details section, na komputerze, tablecie i telefonie.
+- Framer: stack „dwie kreski” `V2toqUVrd` (gap 24) → „linia lewa” `qmeMxtMCQ` i „linia prawa” `O8qPhTwOs`. Ten sam rysunek, przyłożony do lewej i do prawej, więc kreski nie są identyczne. Grubość i krycie 40 % bez zmian.
+- Figma, aktualne makiety: Desktop `1096:181` + `1109:62`, Tablet `1096:393` + `1109:65`, Phone `1096:597` + `1109:68`.
+
+### 2026-12-27 · Statement section: Stwór pod cytatem, na środku, nad zdjęciem - ✅ ułożenie Piotra („takie ulozenie grafiki jak zrobilem na wariancie 2”); we Framerze zrobione 2026-12-27 (wpis wyżej)
+
+- Piotr sam przestawił grafikę w wariancie 2 (`1108:265`, grafika `1108:507`). To wzór, nie nadpisywać.
+- **Aktualne makiety:** grafika Desktop `1109:2`, Tablet `1109:22`, Mobile `1109:42`. Wysokość rysunku 215 / 188 / 160 px, kreska 1,4 / 1,4 / 1,3 px, odstęp od tekstu 69 / 60 / 48 px, od zdjęcia 5 / 5 / 4 px (tak ustawił Piotr na komputerze), odstęp nad tekstem 229 / 229 / 168 px.
+- Wysokość sekcji: 608 / 561 / 473 px. Tablet był 648, skrócony, żeby odstępy były jak na komputerze. Tablet i telefon to dopasowanie Claude, do oceny Piotra.
+- Przed zmianą: historia wersji Figmy, „Przed wstawieniem Stwora pod cytatem”.
+
+### 2026-12-27 · Robocza 4: Details Section stoi przez 300 px scrolla po dojechaniu do dołu zdjęcia - ❌ COFNIĘTE tego samego dnia (Piotr: „jednak tego nie chcę”), warstwy usunięte
+- Tylko komputer (od 1200 px), natywnie, bez kodu. Tablet i telefon wyglądają jak wcześniej.
+- Dlaczego nie „sticky na całej sekcji”: wysokość zdjęcia zależy od szerokości okna (768 px przy 1200, 1104 px od 1680), a Top przyjmuje tylko stałe px, więc postój wypadałby w różnych miejscach. Zamiast tego przykleja się dolna krawędź zdjęcia.
+- Budowa w wrapperze `Myy1UPk31`: „kolumna zdjęcia (tor dla sticky)” `pqaCb6Neo` → „rozpórka (wysokość zdjęcia)” `w9gjNrRVU` (proporcja 0,57, musi być taka sama jak ramki zdjęcia) · „zaczep zdjęcia (sticky)” `IQfQRJsHw` (1 px, Top 526, wyrównany do dołu, więc ramka `eWAghR3bO` wystaje z niego w górę) · „postój sekcji (długość scrolla)” `u84tMxtj1` (300 px). Na Tablet i Phone rozpórka i postój ukryte, zaczep zwykły (relative, auto).
+- **Zmiana długości postoju:** tylko wysokość `u84tMxtj1`. **Top 526** = 100 (Top opisu) + 426 (wysokość opisu). Przy innej długości opisu (kolejne prace, CMS) trzeba go przeliczyć.
+- Opis ma 492 px przy 1200, 426 przy 1280-1440 i 393 od 1470. Dlatego równo z dołem tekstu jest przy 1280-1440; od 1470 px zdjęcie staje 33 px niżej niż koniec tekstu, a przy 1200 ok. 66 px wyżej (tam tekst rusza pod koniec postoju). Po postoju wszystko się wyrównuje.
+- Sprawdzone lokalnie na kodzie wygenerowanym przez Framera z kopii samej sekcji (kopia usunięta), okna od 1200 × 900 do 2560 × 1300 oraz niskie 1366 × 650 i 1280 × 560: postój, sticky opisu, trzy teksty po kolei, paralaksa bez pustych krawędzi. Cele animacji podpięte w teście ręcznie. Cała strona w Preview niesprawdzona. Zdjęcie w ramce przesuwa się podczas postoju jeszcze o maks. ok. 8 px (paralaksa).
+
+### 2026-12-27 · Statement section: 5 pomysłów na grafikę Słonecznego Stwora przy cytacie, Desktop w Figmie - ✅ wybrany 2 w ułożeniu Piotra (wpis wyżej)
+
+- Prośba Piotra. Sekcja `1108:2`, na prawo od aktualnych makiet (propozycje Press i Specifications przesunięte dalej w prawo), pełne strony: 1. znak nad cytatem `1108:4`; 2. stoi na zdjęciu `1108:265` (polecany); 3. wschód zza zdjęcia `1108:526`; 4. cytat w grzywie `1108:777`; 5. pasterz chmur `1108:1023` (chmury i deszcz dorysował Claude).
+- Wysokość sekcji: 1 i 2 bez zmian (608), 3: 800, 4: 880, 5: 760. Rysunek z `content/grafiki/kafelki-locations/sloneczny-stwor.svg`, kreska 1,2-1,5 px niezależnie od skali.
+- Wcześniej (24.12) Piotr prosił o inne miejsce rysunku niż pod wyśrodkowanym tekstem; pomysł 3 jest najbliżej tamtego układu.
+- To szablon dla wszystkich prac: 1 i 2 da się powtórzyć z rysunkiem każdej pracy, 3-5 wymagają osobnego rysowania. Aktualne makiety i Framer bez zmian.
+
+### 2026-12-27 · Zakładka Press: układ 2 (ramki), tytuł jest linkiem z ikoną - ✅ decyzja Piotra („press - wariant 2 ale tytuł musi być linkiem i miec przy sobie ikonę”); we Framerze zrobione 2026-12-27 (wpis wyżej)
+
+- **W trzech aktualnych makietach:** Desktop `1106:2`, Tablet `1106:35`, Mobile `1106:72`. Komputer i tablet dwie ramki w rzędzie, telefon jedna pod drugą. Tytuł szeryfem 24 / 24 / 22 px (Serif S), pod kreską źródło, rodzaj i data 14 / 14 / 13 px (na tablecie i telefonie w dwóch liniach).
+- **Ikona (wybór Claude, do oceny Piotra):** jedna dla wszystkich materiałów, strzałka ukośna Lucide arrow-up-right. Piotr: „ikona musi być trochę większa”, więc powiększona z 18 na 24 px (sama strzałka 10,5 px, kreska 1,2 px). Odstęp: auto layout z **gap 8 px** między tytułem a ikoną 24 px, tak jak Piotr sam ustawił w `1106:5` („gap miedzy tytulem a strzałką 8px”); widoczna przerwa to ok. 15 px, bo ikona ma własny margines. Przy tytule w dwóch liniach stoi przy ostatniej.
+- **Hover (propozycja Claude):** podkreślenie tytułu 1 px przez opacity i strzałka 2 px w górę i w prawo. Plansza stanów `1106:109`. We Framerze to komponent, bo styl linku nie zmienia ikony (design-system.md).
+- Artykuły nadal przykładowe, niezatwierdzone. Stary wygląd: historia wersji Figmy, „Przed wstawieniem układu 2 Press”.
+
+### 2026-12-27 · Zakładka Press: 4 układy na pełnych makietach Desktop w Figmie - ✅ wybrany układ 2 (wpis wyżej)
+
+- Sekcja `1104:2`, na prawo od aktualnych makiet (propozycje Specifications przesunięte dalej w prawo). 1. cztery kolumny z pionowymi kreskami `1104:4`; 2. ramki jak w Partners, dwie w rzędzie `1104:233`; 3. lista wierszy na całą szerokość `1104:463` (polecana: długie tytuły i dowolna liczba pozycji); 4. dwie kolumny do lewej `1104:696`.
+- **Treść jest przykładowa**, Piotr jej nie zatwierdził: cztery pozycje z `content/awards-press.md`. Film nie ma daty, bo jej nie znamy. Tytuły zostały po polsku, rodzaj i data po angielsku.
+
+### 2026-12-27 · Nie publikować, dopóki Piotr sam nie poprosi - ✅ decyzja Piotra
+- „no i oczywiscie nie publikuj juz”. Odwołuje stałą zgodę z 2026-12-25 na publikowanie ED Official po każdej zmianie. Dotyczy też ED robocze. Zasada zapisana w `CLAUDE.md` projektu.
+
+### 2026-12-27 · Robocza 4: nowe zdjęcie pionowe obok opisu - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+- `ZV7cdXhVS`: nowy plik „stwór 3 pion dlugi.jpg” (ta sama scena, więcej nieba i trawy), zmniejszony do 2400 × 4213 px. Alt bez zmian.
+- Ramka `eWAghR3bO`: proporcja 0,67 → 0,57 na wszystkich szerokościach. Powód: w ramce 2:3 nowe zdjęcie byłoby przycięte prawie do starego kadru. Wybór Claude, do oceny Piotra; cofnięcie = `aspectRatio` 0.67. Paralaksa i przypięty opis bez zmian w ustawieniach.
+- Stare zdjęcie (`xGfcckXogOhxgWxjRnWInwI0hX4.jpg`) zostało w CMS Works, praca Słoneczny Stwór, pole `P_XvYd11f`. Celowo nie ruszone.
+- Sprawdzone na zrzutach z canvasu (komputer, tablet, telefon); paralaksa nie była oglądana w Preview.
+
+### 2026-12-27 · Otwarcie jednej zakładki zwija poprzednią, robocza 4 - ✅ prośba Piotra („zrób”); 🟡 NIEOPUBLIKOWANE (limit transferu)
+
+- **Nowy komponent „Zakładki pracy” `wI8ReI3Da`**, natywnie, bez kodu. Zawiera cztery instancje „Zakładka (akordeon)” `JXG_7P92N` i dolną kreskę. Na stronie jedna instancja `sejZ8ScYX` w wrapperze `BF7KwJrQK` (Tabs section `xUq0l0Ony`); stare osobne zakładki `hbd3l2Vm0`, `cULFz9ZPK`, `A_hq0hehp`, `WnJSlvMqj` i linia `I_1TuAFNb` usunięte ze strony.
+- **Warianty:** Wszystko zamknięte `FF9KSj0kc`, Otwarte: Partners `XHlmrzfUq`, Specifications `pJnmzSnCE`, Press `IJKoMIEsx`, Location `a55Oc1Xfr`. Klik w nagłówek przełącza cały komponent na wariant tej zakładki, klik w otwartą wraca do zamkniętych. Nowa zakładka = nowa instancja w środku + nowy wariant.
+- W `JXG_7P92N` wiersz ma teraz dwie akcje: własne przełączanie (dla starych stron, np. robocza 3) i zdarzenie „Klik” `AgbZULCpD` dla komponentu nadrzędnego. Nie usuwać żadnej.
+- **Treść (szablon, CMS):** wszystkie logotypy, role i teksty to kontrolki instancji `sejZ8ScYX`, do podpięcia pod CMS. Puste pole chowa zakładkę: Partners bez logo 1, Specifications bez wartości 1, Press / Location bez treści. Loga nie mają wartości domyślnej, bo puste pole pokazywałoby logo z tej pracy.
+- **„Szerokość ekranu” `NLae6c7HO`** (Komputer / Tablet / Telefon) ustawia naraz odstępy ramek i kolumn oraz układ 2 × 2. Na każdym breakpoincie musi być ustawiona właściwa.
+- Bez zmian: pojawianie się zakładek po kolei (Appear), brak kreski nad Partners, przejście 0,5 s, Flow na wrapperze, sekcji i main.
+- **Sprawdzone:** wygląd na zrzutach z Framera (3 szerokości) oraz klikanie w prawdziwym kodzie komponentu uruchomionym lokalnie (bez żywej strony): zawsze najwyżej jedna otwarta, zwijanie i rozwijanie idą równocześnie. Sposób na test bez transferu: `api.components.url(id)` → pobrać moduł, zbudować z paczką `unframer`. Na całej stronie sprawdzić po publikacji.
+- **Kliknięty nagłówek zostaje na ekranie (telefon)** - 🟡 próba, decyzja koordynatora, do oceny Piotra. Bez tego po zwinięciu wyższej zakładki nagłówek uciekał o ok. 670 px do góry (komputer 330, tablet 450; tam zostawione bez zmian). Teraz, tylko gdy zwija się zakładka powyżej klikniętej, strona płynnie przewija się do początku listy zakładek.
+  - Natywnie: zwykły link Framera do sekcji. Wrapper `BF7KwJrQK` ma ID `zakladki` i na telefonie Scroll Margin 60 px (wysokość górnego paska). Link płynie: instancja `sejZ8ScYX` „Telefon: link do początku zakładek” `ng0wVfreN` (ustawiony tylko na Phone) → „Link nagłówka” `WY35qJzI2` w `JXG_7P92N`, podpięty tylko w wariantach, w których otwarta jest zakładka powyżej.
+  - Celem jest początek listy, a nie kliknięty nagłówek, bo ten jest w trakcie animacji i przewijanie trafiałoby w stare miejsce.
+  - Skutki uboczne: adres dostaje końcówkę `#zakladki`; nagłówek w trakcie ruchu najpierw lekko opada, potem wraca do góry.
+  - Cofnięcie: wyczyścić to jedno pole na Phone. **Na nowej stronie (szablon, CMS) ustawić link na jej własną sekcję `zakladki`.**
+  - Sprawdzone lokalnie w kodzie komponentu z routerem Framera (390 x 844, Chromium): otwarty nagłówek był widoczny w każdej próbie. Nie sprawdzone w Safari na iPhonie ani na całej stronie.
+
+### 2026-12-27 · Partners bez górnej kreski, robocza 4 - 🟡 próba na prośbę Piotra („może bez górnej kreski w sekcji partners”), czeka na ocenę; NIEOPUBLIKOWANE
+
+- Zniknęła pozioma kreska na samej górze listy zakładek, nad „Partners”, na trzech szerokościach. Kreski między zakładkami, ramki i kreska nad rolą bez zmian. Rozumienie „górnej kreski” jest nasze, Piotr może mieć na myśli inną.
+- Komponent `JXG_7P92N`: nowa kontrolka „Kreska na górze” `jCHtF_Z0z` (domyślnie włączona), w Partners wyłączona. Powrót: włączyć ją.
+- Aktualne makiety w Figmie: ukryte warstwy `1096:83` / `1096:295` / `1096:506`.
+
+### 2026-12-27 · Specifications w układzie 2 (cztery kolumny) we Framerze, robocza 4 - ✅ prośba Piotra („wdróż propozycję numer 2”); 🟡 NIEOPUBLIKOWANE (limit transferu)
+
+- Komputer i tablet: cztery kolumny z pionowymi, rysowanymi kreskami. Telefon: 2 × 2 (Artists, Material / Year, Status). Makiety w Figmie: `1101:26` / `1101:38` / `1101:53`. Sprawdzone na zrzutach z projektu (otwarta zakładka, 3 szerokości); klik na żywo do sprawdzenia po publikacji.
+- **Świadoma różnica względem makiety:** wartość ma istniejący styl Serif S (24 / 24 / 22) zamiast 26 / 22 / 22, żeby nie dodawać nowego stylu.
+- **Komponent `JXG_7P92N`, natywnie:** nowa kontrolka **„Układ treści”** `Uf71L_j4U`: Lista (domyślnie) / Ramki (partnerzy) / 4 kolumny / Kolumny 2 × 2 (telefon). To ona włącza teraz ramki partnerów, a nie samo Logo 1 (nazwa kontrolki skrócona do „Logo 1”). Partners ma „Ramki”, Press i Location „Lista”.
+- Nowa warstwa „kolumny” `p3bJ7u9hN` w „treść”: „para 1” `ViD27LRaR` i „para 2” `I4kKbopMs`, a między nimi „nowy rząd (tylko 2 × 2)” `OSCMg7xan`, który na telefonie zrzuca drugą parę niżej. Kierunek stacka sterowany zmienną nie działa (sprawdzone znowu), stąd ta warstwa. Mała warstwa „odstęp (centruje wartość)” w każdej kolumnie trzyma jednolinijkową wartość na środku, a etykiety w jednej linii.
+- Liczba „Kolumny: odstęp wokół wartości” `ebDJY3oOE`: 25 / 16 / 17. „Układ mobilny” przy kolumnach włączony na każdej szerokości (chowa pustą lewą połowę). Wartość ma maks. szerokość 160 px; imiona i nazwiska z twardą spacją.
+- Pusta wartość chowa kolumnę. Układ jest pomyślany na cztery informacje; przy trzech ostatnia zajmie połowę szerokości.
+
+### 2026-12-27 · Solar Creature robocza 4, Specifications: Status zamiast Dimensions - ✅ prośba Piotra (we Framerze, NIEOPUBLIKOWANE)
+
+- Wiersz Dimensions usunięty (Piotr: niektóre rzeźby ciężko zmierzyć). W jego miejsce „Status: Permanent installation” (Piotr: „Na stałe”, „dawaj permanent installation”). Kolejność: Artists, Material, Year, Status. Dotyczy też innych prac: bez Dimensions, ze Statusem.
+- Czeka na publikację razem z ramkami Partners (limit transferu w ED Official). Po publikacji sprawdzić zakładkę.
+- Katalog wystawy i strona Centrum nie podają, jak długo praca stoi. Wstęp katalogu mówi jednak o „założonej zmienności i efemeryczności prac” - zgłoszone Piotrowi.
+- Materiał w katalogu: konstrukcja spawana z prętów i profili metalowych, wiązki słomy i trzciny, maska. Na stronie było tylko „Reed”; Piotr 28.12: „Metal, straw, reed”.
+- Zakładka Location (Piotr, 27.12, na rozmowie): na razie tylko dla 4 prac, które mają lokalizację w terenie.
+
+### 2026-12-27 · Figma: aktualne makiety strony projektu osobno na górze i 4 propozycje Specifications - ✅ Piotr wybrał układ 2 (cztery kolumny z pionowymi kreskami)
+- **Aktualne makiety** (prośba Piotra): sekcja „AKTUALNE - strona projektu” `1096:632` na samej górze strony `961:3`, od lewej Desktop `1068:904`, Tablet `1068:1216`, Mobile `1068:1528` (te same ID co wcześniej). Mają układ Partners 10B i w Specifications „Status: Permanent installation” w miejscu Dimensions. Wszystko niżej, pod napisem „STARSZE MAKIETY I PROPOZYCJE (nieaktualne)”, to archiwum; nic nie usunięto.
+- **Propozycje Specifications, Desktop** (sekcja `1096:638`, na prawo od aktualnych), każda z otwartą zakładką Partners u góry i Specifications pod nią (kolejność jak w aktualnych makietach, poprawka Piotra: „partners jest nad specifications”): 1. ramki jak w Partners `1096:703`; 2. cztery kolumny z pionowymi kreskami `1096:764`; 3. trzy kolumny równo pod ramkami Partners `1096:823` (polecana; materiał i rok razem: „Reed, 2026”); 4. cztery kolumny do lewej `1096:885`. Piątą (wiersze na całą szerokość) Piotr kazał usunąć. **Pełne makiety Desktop** obok, od lewej: 1 `1096:1222`, 2 `1098:2`, 3 `1096:953`, 4 `1098:273`.
+- **Kolejność zakładek bez zmian: Partners, Specifications, Press, Location.**
+- **Wybrany układ 2 jest w trzech aktualnych makietach** (treść: Desktop `1101:26`, Tablet `1101:38`, Mobile `1101:53`): komputer i tablet cztery kolumny, telefon 2 × 2 (Artists, Material / Year, Status) z pionową kreską w każdym rzędzie. Wartość szeryfem 26 / 22 / 22 px, etykieta 14 / 14 / 13 px. Framer wdraża wątek „Zbuduj czystą wersję Sun Creature (robocza 4)”. Stary wygląd makiet: historia wersji Figmy, „Przed wstawieniem układu 2 Specifications”.
+
+### 2026-12-27 · Partners z ramkami (10B) we Framerze, robocza 4 - ✅ zgoda Piotra („tak”); 🟡 NIEOPUBLIKOWANE, publikacja zablokowana limitem transferu
+
+- **Blokada publikacji ED Official:** darmowy plan ma 5 GB transferu na miesiąc, zużyte 5,105 GB (3,9 GB tylko 27.12). Ok. 4,8 GB to automatyczne przeglądarki Claude (HeadlessChrome) na żywej stronie, najwięcej film `XiCzw1IX…mp4` (1,9 GB). Odblokowanie: plan Basic (50 GB) albo 1 stycznia. Przekroczenie dwa miesiące z rzędu wyłącza stronę (https://www.framer.com/help/articles/understanding-bandwidth-usage/). Czeka na decyzję Piotra.
+- **Zasada dla wątków:** sprawdzać na screenshotach z Framera; żywą stronę otwierać automatem jak najrzadziej i z zablokowanymi filmami i zdjęciami.
+- **Komponent `JXG_7P92N`, natywnie:** nowa warstwa „partnerzy (ramki)” `NhA9lM1Gm` w „treść”, w niej „ramki” `d7DJvMjAM` (poziomy stack z Wrap) i ramki 1-3 `gPqjULcMQ` / `o867pdhhR` / `OoM9Y2667` (1fr, min. 236 px). Dzięki temu trzy stoją obok siebie na komputerze i tablecie, jedna pod drugą na telefonie, a jedna sama zajmuje całą szerokość. Dwie dzielą szerokość na pół (układ dla 2 nieomówiony z Piotrem).
+- **Ramka:** cztery osobne linie SVG (18 %), które się przycinają, a nie rozciągają, więc grubość jest zawsze ta sama. Kreska nad rolą 0,75 px, 13 %.
+- **Kontrolki:** „Logo 1 (włącza ramki)” `R0N75jbZd`, Logo 2, Logo 3; role = Etykieta 1-3; pod ramkami Etykieta 4 / Wartość 4 („Co-funded by”). Nowe liczby: skala logo `eeOBF8Wak` (1 / 0,79 / 0,86), odstęp wokół logo `LdSinz7Nu` (46 / 19 / 20), wokół roli `Ho_IEyzHW` (20 / 13 / 13), między ramkami `KQpZKR1cl` (24 / 16 / 12). Przy ramkach „Układ mobilny” ma być włączony na każdej szerokości (chowa pustą lewą połowę). Padding i gap przyjmują tylko zmienne typu liczba.
+- **Wysokość logotypów jest stała dla miejsca:** 57 / 66 / 82 px. Przy szablonie CMS trzeba przygotować pliki logo pod te wysokości.
+- Usunięte jako nieużywane: stare warstwy logotypów `Zvsz3fz2i`, `BQJg6CyiA`, `z9lGRHfix` i pole „Logo na telefonie” `A5WIWcCDA`. Specifications, Press i Location bez zmian. Sprawdzone na canvasie (3 szerokości, zamknięte i otwarte, 1, 2 i 3 partnerów); klik na żywo do sprawdzenia po publikacji.
+
+### 2026-12-27 · Zakładka Partners: wybrany układ 10B (rysowane ramki, rola pod logotypem) - ✅ decyzja Piotra
+- Trzy ramki 3:2 kreską jak rysowana ręcznie, w środku logotyp, delikatna kreska i pod nią rola. Bez pisanych nazw instytucji. Figma: `1090:276`, cała strona `1090:312`; szczegóły w `partners-inspiracje.md`.
+- Desktop zaakceptowany (22:26). Tablet (`1094:2`), telefon (`1094:239`) i wersja z jednym partnerem są w Figmie, czekają na ocenę Piotra. Framer jeszcze niezrobiony.
+- **Różna liczba partnerów (Piotr):** jeden partner = jedna ramka na szerokość wszystkich trzech. Czy treść w niej do lewej, czy na środku: do ustalenia.
+
+### 2026-12-27 · Zakładka Partners: układ 10 z rysowanymi ramkami (10A, 10B) - ✅ wybrane 10B (wpis wyżej)
+- Prośba Piotra: lepsze proporcje ramek (3:2), kreska jak rysowana ręcznie, podpis roli w środku nad (10A) lub pod (10B) logotypem. ID: `partners-inspiracje.md`. Framer i aktualna makieta bez zmian.
+
+### 2026-12-27 · Zakładka Partners: druga runda układów (7-11) i podgląd na całej stronie - 🟡 czeka na wybór Piotra
+- Bez pisanych nazw instytucji (są w logotypach), równe pola, pionowe kreski lub ramki. Cztery układy wstawione do kopii całej strony Desktop w Figmie. ID: `partners-inspiracje.md`. Framer i aktualna makieta bez zmian.
+
+### 2026-12-27 · Zakładka Partners: 6 układów na Desktop w Figmie - 🟡 czeka na wybór Piotra
+- Na lewo od makiety Desktop strony projektu; ID, opis i przykłady z sieci: `partners-inspiracje.md`. Framer i aktualne makiety bez zmian. Tablet i telefon dopiero po wyborze.
+
+### 2026-12-27 · Solar Creature robocza 4: nazwa pracy w stylu „Serif L 2” - naprawiony drugi H1 (opublikowane, wersja `11f058965`)
+
+- Nowy styl „Serif L 2” `N0e6F5vrK` (42 / 36 / 32, 120%), najpewniej zrobiony przez Piotra, użyty tylko w „nazwa pracy” `ndUCVYkpc`. Rozmiarów i nazwy nie ruszać.
+- Styl miał tag h1, więc na stronie były dwa H1. Zmienione na h2 w stylu i w warstwie. Na żywo znów jeden H1.
+- Start animacji zależy od wysokości nazwy (wysokość + 40 px): `scrollMarginTop` nazwy -98 / -88 / -84 → -91 / -84 / -79. Przy każdej zmianie rozmiaru nazwy przeliczyć ponownie.
+
+### 2026-12-27 · Solar Creature robocza 4: opis pracy 22 / 20 / 18 px, interlinia 150% - ✅ prośba Piotra (opublikowane, wersja `f1594f952`)
+
+- Styl „Serif XS robocze” `dF0AvVlI9`: komputer 20 → 22, tablet 18 → 20, telefon 18 bez zmian; interlinia 140% → 150% wszędzie. Odstęp akapitów 12 i Max Width 800 / 800 / 340 bez zmian.
+- Piotr zgodził się na 22 px i 150% na komputerze i zapytał o pozostałe rozmiary; tablet i telefon dobrał Claude. Powód: strony z szeryfowym opisem mają 19-30 px i 140-160% (`opis-pracy-inspiracje.md`), a Instrument Serif jest wąski i wygląda na mniejszy.
+
+### 2026-12-27 · Solar Creature robocza 4: pod nazwą miejsce i rok, autorzy w Specifications - ✅ prośba Piotra (opublikowane, wersja `277e1f453`)
+
+- Wzór: przykład 2 (Thomas Dambo). „podpis” `QcP6FOB9v`: linia 1 „lokalizacja” `DL6YheCVv` „Warsaw, Poland” (styl Sans), linia 2 „rok” `DoOJYy2MW` „2026” (styl Sans Medium, grubość 500). Zastępuje układ „2026 · Warsaw, Poland” z tego samego dnia. Miejsce przeszło ze stylu Sans Breadcrumb (15) na Sans (16), żeby obie linie były tej samej wielkości; na telefonie 14 i 15.
+- Warstwa „autorzy” usunięta spod nazwy (Piotr: „nie dawajmy tych autorów”). Autorzy są w zakładce Specifications jako pierwszy wiersz: Artists - Ewa Dąbrowska, Jan Sajdak (Piotr: „Możesz przenieść”). Potem Material, Year, Dimensions jak dotąd.
+- Komponent „Zakładka (akordeon)” `JXG_7P92N` ma teraz 4 wiersze: nowe pola „Etykieta 4” `bfbCuTxDI` i „Wartość 4” `jaNqzwSvc`, warstwa „wiersz 4” `r5UbAshaF`. Pusta wartość = wiersz ukryty, więc inne zakładki bez zmian.
+
+### 2026-12-27 · Robocza 4, zakładka Partners: bez znaku „instytucja kultury m.st. Warszawy” - ✅ decyzja Piotra
+- Zostają tylko trzy logotypy: Centrum Myśli Jana Pawła II, Dzielnica Wisła, Zarząd Zieleni. Zastępuje wcześniejsze „znak zostaje”. Wiersz tekstu „Co-funded by: City of Warsaw…” bez zmian.
+- Nowy plik `content/logo/klienci/cmjp2-black.svg`: ta sama grafika, wycięta tylko część JP2. Stary `cmjp2-warszawa-black.svg` zostaje w repo, na stronie nieużywany.
+- Komponent `JXG_7P92N`: szerokość pierwszego logo 280 → 152 px (`Zvsz3fz2i`), na telefonie 260 → 138 px (`fMN8AWJHm`). Dzięki temu trzy logotypy stoją w jednym rzędzie na komputerze, tablecie i telefonie; dopiero przy 360 px przechodzą do dwóch rzędów.
+
+### 2026-12-27 · Solar Creature robocza 4: w podpisie najpierw rok, potem miejsce - ✅ prośba Piotra (opublikowane, wersja `ad2ad3380`)
+
+- „Warsaw, Poland · 2026” → „2026 · Warsaw, Poland”, wszystkie breakpointy. Warstwa `DL6YheCVv` nazywa się teraz „rok · miejsce”. Ta sama kropka; spacja włosowa (U+200A) przeszła na lewą stronę kropki, żeby odstępy wyglądały równo.
+- **Stan zastany na canvasie (zmienione poza tym wątkiem, najpewniej ręcznie przez Piotra):** „Serif XS robocze” 20 / 18 / 18, odstęp akapitów 12 na wszystkich, Max Width opisu 800 / 800 / 340. Nie przywracać starszych wartości (22 / 20 / 18, 40 / 40 / 24, 560).
+
+### 2026-12-27 · Robocza 4: zakładka „Client” nazywa się „Partners” - ✅ decyzja Piotra
+- Nagłówek i nazwa warstwy: „zakładka: Partners” (`hbd3l2Vm0`), na wszystkich rozmiarach; opublikowane i sprawdzone na żywo. Starsze wpisy mówią jeszcze „zakładka Client”, chodzi o tę samą.
+- **Maila do Zarządu Zieleni o akceptację logotypu nie przygotowujemy** (Piotr: „Nie przygotowuj mi żadnego maila”). Nie wracać do tego bez jego prośby.
+
+### 2026-12-27 · Praca nazywa się po angielsku „Solar Creature” (dawniej „Sun Creature”) i ma nowy opis - ✅ prośba Piotra (opublikowane, wersja `45a53aa49`)
+
+- **Nazwa:** w całym ED Official „Sun Creature” → „Solar Creature”: robocza 4 (H1, breadcrumb, nazwa w Details, alt zdjęcia), Work (Grid, List, dymki na mapie w „map frame”), `/work-proba-stopka`, CMS (Title (EN) i alty rysunków). Polska nazwa „Słoneczny Stwór” bez zmian. Starsze wpisy w tym pliku mówią jeszcze „Sun Creature” - to ta sama praca.
+- **Bez zmian celowo:** adres `/sun-creature-robocza-4` (Piotr go używa; docelowy adres będzie z CMS, slug `sloneczny-stwor`). ED robocze nietknięte.
+- **Opis w Details** (`rbuJh9V3y`, warstwa nazywa się teraz „opis pracy”): trzy akapity w miejsce tekstu roboczego. Styl „Serif XS robocze” bez zmian. Zawijanie „balance” → „pretty” (balance działa tylko na krótkich tekstach), twarde spacje po krótkich słowach. Telefon miał własną kopię tekstu - zdjęta, teraz bierze tekst z desktopu (zostało tylko Max Width 340).
+- **Odstęp akapitów na telefonie:** „Serif XS robocze” 0 → 24 px, bo trzy akapity zlewały się w jeden blok (wybór roboczy Claude, Piotr jeszcze nie potwierdził; wersja `409b75b24`). Komputer i tablet zostają na 40 px.
+
+- **Sprawdzone na żywo:** starej nazwy nie ma nigdzie (Home, Work, About, robocza 4; 4 szerokości), tytuł w 1 linii od 320 px, trzy teksty pojawiają się po kolei i zostają. Sticky: na komputerze opis (ok. 517 px + 100 od góry) mieści się od wysokości okna ok. 620 px; niżej dół widać dopiero pod koniec sekcji. Na tablecie 810 opis (538 px) jest wyższy niż zdjęcie (442 px), więc tam praktycznie się nie przykleja.
+
+Tekst Piotra (oryginał):
+
+> One of six installations created for “Changes Happen in Silence and Light. New Art by the Vistula”. Located at Łąki Golędzinowskie near Pawilon Edukacyjny Kamień.
+>
+> Conceived as a site-specific work, the installation exists in direct relation to the riverside landscape. Within the project, the Vistula is treated not simply as a background but as an active component, while weather and natural processes become part of how the works are experienced.
+>
+> The project is organised by Centrum Myśli Jana Pawła II and Dzielnica Wisła.
+
+Tekst na stronie (wygładzony; ostatnie zdanie usunięte 2026-12-28):
+
+> One of six installations created for “Changes Happen in Silence and Light. New Art by the Vistula”, set in the riverside meadows of Łąki Golędzinowskie, near Pawilon Edukacyjny Kamień.
+>
+> The work was conceived for this site and exists in direct relation to the river landscape. Here the Vistula is not a backdrop but an active part of the project, and weather and natural processes shape how the installation is experienced.
+>
+> The project is organised by Centrum Myśli Jana Pawła II and Dzielnica Wisła.
+
+### 2026-12-27 · Robocza 4, zakładka Client: trzy logotypy - ✅ prośba Piotra; 🟡 role instytucji do potwierdzenia przez Ewę
+- **Piotr:** trzej partnerzy: Centrum Myśli Jana Pawła II, Dzielnica Wisła, Zarząd Zieleni m.st. Warszawy. To jego słowa, Ewa jeszcze nie potwierdziła. Waha się, czy nazwać zakładkę „Partners” zamiast „Client”; na razie bez zmian (później tego dnia zdecydował: Partners, wpis wyżej).
+- **Pliki** w `content/logo/klienci/`, wszystkie #000, bez tła:
+  - `cmjp2-warszawa-black.svg`: ten sam oficjalny wektor co wcześniej, tylko kolor #231F20 → #000, żeby wszystkie trzy były równo czarne. Piotr przysłał PNG 300 x 82 z tym samym znakiem JP2, ale napisał, że lepszy ma zostać. Znak „instytucja kultury m.st. Warszawy” zostaje.
+  - `dzielnica-wisla-black.svg`: przerysowane z PNG Piotra (256 x 256), litery z fontu Ubuntu Bold zamienione na krzywe, ramka jest częścią znaku. Zgodność sprawdzona nakładaniem. To nie jest oficjalny plik.
+  - `zarzad-zieleni-warszawa-black.svg`: wersja 03 (czarna, pełna tarcza, na jasne tło), wycięta z oficjalnej księgi znaku: https://zzw.waw.pl/wp-content/uploads/2025/11/KSIEGA-ZNAKU-ZZW-2025.pdf.
+- **Księga Zarządu Zieleni prosi, żeby materiały partnerów z ich logotypem wysłać wcześniej do akceptacji: grafika@zzw.waw.pl.** Piotr zdecydował, że maila nie przygotowujemy. Zasad dla znaku Dzielnica Wisła księga nie podaje.
+- **Komponent `JXG_7P92N`:** nowe zmienne „Logo 2” `A8nTLQVdX` i „Logo 3” `zjU2kfs3y` (puste = nic się nie pokazuje). Wspólne dla obu układów, ustawia się raz. „lewa połowa (logo)” `quXbfsyEn` i „logo na telefonie” `z9lGRHfix` to teraz poziome stacki z Wrap, gap 24 / 32 px. Logo 2 i 3 są w ramkach `BQJg6CyiA` / `bjlCl6cIJ`, żeby przechodziły do drugiego rzędu razem.
+- **Wielkości:** wysokość na komputerze i tablecie 61 / 56 / 61 px, na telefonie 57 / 52 / 57 px. Tarcze z syrenką mają ten sam rozmiar, Wisła jest niższa, bo gruba ramka optycznie ją powiększa.
+- Wiersze tekstu: „Organisers: The Centre for the Thought of John Paul II, Dzielnica Wisła” i „Partner: Zarząd Zieleni m.st. Warszawy”. Zgodnie z opisem pracy od Piotra (27.12): „organised by Centrum Myśli Jana Pawła II and Dzielnica Wisła”.
+
+### 2026-12-27 · Figma: aktualne makiety strony projektu (robocza 4) na 1200 / 810 / 390 - ✅ prośba Piotra
+- **Gdzie:** plik „E.D. Web”, strona „Strona wybranego projektu” (`961:3`), na samej górze (y -6466), obok siebie: „Solar Creature - Desktop 1200” `1068:904`, „- Tablet 810” `1068:1216`, „- Phone 390” `1068:1528`. Żadna wcześniejsza makieta nie była aktualna (wszystkie tylko Desktop). Starsze zostały niżej, nietknięte.
+- **Źródło:** żywa strona `/sun-creature-robocza-4`, nie notatki. Wszystkie zakładki (Client, Specifications, Press, Location) otwarte. Teksty edytowalne, grafiki wektorowe, zdjęcia jako wypełnienia.
+- **Stan zatrzymany w makiecie:** animacje zakończone, zdjęcia wyśrodkowane w kadrach, galeria na początku i bez drogi scrolla (350vh → jeden ekran), Previous / Next tuż nad stopką, film w stopce jako klatka. Dlatego makieta jest krótsza niż strona.
+- **Aktualizacja 27.12, 21:20:** nowy opis pracy (trzy akapity) i gotowa zakładka Client z logotypami przeniesione z żywej strony do tych samych ramek (ID bez zmian).
+- **Aktualizacja 27.12, 21:30:** makiety zrównane z żywą stroną: Partners z trzema logotypami w jednym rzędzie (bez znaku „Instytucja kultury m.st. Warszawy”), podpis „2026 · Warsaw, Poland”, opis 20 / 18 / 18 px z odstępem akapitów 12 px. ID ramek bez zmian.
+- **Aktualizacja 27.12, 21:40:** podpis pod nazwą to „Warsaw, Poland”, niżej „2026” grubszym fontem (Medium), bez autorów; autorzy w Specifications jako „Artists”. Przeniesione z żywej strony do tych samych ramek.
+- **Aktualizacja 27.12, 21:45:** opis pracy 22 / 20 / 18 px z interlinią 150 %, nazwa pracy w Details 42 / 36 / 32 px, jak na żywej stronie.
+- **Zakładka „Client” nazywa się w makietach „Partners”** (Piotr, 27.12: „Tak, zmieni na Partners”), na wszystkich trzech szerokościach.
+- **Nazwa:** Piotr: „Sun Creature to się jednak nazywa Solar Creature”. W nowych makietach oraz w aktualnych makietach Home (`1058:32` / `181` / `327`) i Work (`1025:8` / `411` / `814` i kafelki Locations 02 `1025:301` / `701` / `1081`) podpis to „Solar Creature” (było „Słoneczny Stwór”). Inne prace mają tam nadal polskie podpisy. Starsze makiety, kopia „Work - Phone 391” i makiety 404 na stronie „grafiki” bez zmian.
+
+### 2026-12-27 · Sun Creature robocza 4: teksty w Details ruszają razem, po kolei - ✅ prośba Piotra (opublikowane, wersja `249419b85`)
+- **Piotr:** gdy zacznie się pojawiać „Sun Creature”, podpis i opis mają iść za nim jeden po drugim, niezależnie od scrolla, i zostać.
+- **Błąd (odtworzony):** każdy tekst miał własny Appear On in View z progiem 1, czyli czekał, aż sam będzie w całości na ekranie. Przy wolnym scrollu na telefonie podpis czasem nie pojawiał się wcale, w niskim oknie to samo działo się z opisem.
+- **Teraz:** nazwa `ndUCVYkpc`, podpis `QcP6FOB9v` i opis `rbuJh9V3y` mają Appear z wyzwalaczem **Section in View**, wszystkie wskazują na nazwę (`#nazwa-pracy`), próg 1, bez Replay, **bez efektu Exit**. Opóźnienia 0 / 0,25 / 0,5 s, czas 1,6 s i ruch 40 px bez zmian.
+- **Uwaga:** przy Section in View efekt Exit musi być usunięty, inaczej teksty znikają po przewinięciu sekcji (tak było na żywo przez kilka minut w wersji `a4c0e7e6b`).
+- Scroll margin top nazwy -98 / -88 / -84 px (Desktop / Tablet / Phone) ustawia start w tym samym miejscu co wcześniej: wysokość jednej linii nazwy + 40 px. **Przy zmianie rozmiaru nazwy przeliczyć.**
+- Sprawdzone na żywo: 6 rozmiarów okna, 6 sposobów (wolno, szybko, skok, stop po starcie nazwy, od dołu, odświeżenie), do tego góra i dół w kółko. Teksty zawsze są i nie znikają. Przy wejściu od dołu animacja kończy się, zanim teksty wjadą na ekran.
+- Ten sam próg 1 ma jeszcze zdanie w Statement `sHMbGknbc` (efekt linia po linii), nie zmieniane.
+- **Nazwa pracy:** Piotr dał jej styl Serif L `SMF_u1Uak` (48 / 40 / 36), który ma tag h1. Tag w warstwie ustawiony na h2, żeby na stronie był jeden H1. Wygląd bez zmian.
+- **Styl „Serif XS robocze” `dF0AvVlI9`:** interlinia 140% wszędzie (Piotr: „Tak”; poprzednio 130 / 130 / 120%), rozmiary Piotra 22 / 20 / 18 px.
+
+### 2026-12-27 · Sun Creature robocza 4: opis pracy jest paragrafem, nie H3 - ✅ prośba Piotra (opublikowane, wersja `59f50d534`)
+- Styl „Serif XS robocze” `dF0AvVlI9`: tag **p** (poprzednio h3). Używa go tylko opis `rbuJh9V3y` w Details; tag zmieniony też w warstwie, bo zmiana w samym stylu do niej nie przeszła. Wygląd bez zmian.
+- Na żywo na 1440 / 810 / 390 opis to P; nagłówki: H1 nazwa, dalej H2.
+- Piotr sam przypiął `dF0AvVlI9` także na Phone (wcześniej był tam `rUQ4NsN7M`, 22 px), więc opis ma jeden styl: 20 / 18 / 16 px. Sprawdzone na żywo.
+
+### 2026-12-27 · Sun Creature robocza 4: dwa szerokie zdjęcia na telefonie 5:4 - ✅ Piotr: „Okay”, zostaje (opublikowane, wersja `f27740094`)
+- Piotr: „Na urządzeniach mobilnych te pierwsze dwa zdjęcia szerokie są trochę za niskie.” Tylko Phone; Tablet 3:2 i Desktop 16:9 bez zmian.
+- Ramki `IxbJJnMId` / `VwVocFS5J` na Phone: **1,25** (poprzednio 1,5). Obrazy `E3NTm2lhV` / `KtEwCtgEr` na Phone: **1,18** (poprzednio 1,4). Ruch paralaksy ±6 px i ostrość 50 % bez zmian. Na 390 px wysokość 286 zamiast 239.
+- Sprawdzone na żywo na 320, 390 i 600 px: bez pustych krawędzi, Stwór cały na obu zdjęciach, po bokach widać ok. 79 % szerokości zdjęcia.
+- Dla wariantu 1:1: ramka 1, obraz ok. 0,95. Porównanie: `/mnt/project-files/sun-creature-robocza-4/telefon-zdjecia-3x2-5x4-1x1.jpg`.
+
+### 2026-12-27 · Sun Creature robocza 4: Statement - nowy tekst, twarde spacje, limit na wrapperze - ✅ prośby Piotra (opublikowane, wersja `73ef6ae69`); treść 🟡 czeka na Ewę
+- **Nowy tekst `sHMbGknbc` (ROBOCZY, do akceptacji Ewy):** „A shepherd of clouds stands in the meadows by the Vistula, calling the rain to dry land.” Piotr chciał tekst bliższy rzeźbie, krótszy, na telefonie najwyżej 4 linie. Napisany przez Claude na podstawie opisu pracy i lokalizacji ze strony.
+- **Poprzedni tekst:** „The sculpture is a homage to agriculture, using red and blue light waves to enhance plant growth and celebrate farming innovation.”
+- **Twarde spacje** po krótkich słowach (a, of, the, to), żeby nie wisiały na końcu linii. **Uwaga:** efekt „linia po linii” Framera przecina w środku słowa grupy sklejone twardymi spacjami, gdy grupa ma ponad 12 znaków, więc grupy muszą mieć najwyżej 12. Dlatego „in” i „by” zostają niesklejone, a „in” na telefonie stoi na końcu pierwszej linii. Zmiana tekstu na Desktop nie przeszła na Tablet i Phone, trzeba ją wpisać na 3 rozmiarach.
+- **Limit szerokości na wrapperze `AQBBTY9DQ`:** Max Width 652 / 572 / 320 px, tekst bez limitu. Poprzednio wrapper 1600 wszędzie, tekst 653 / 572 / 653. Wrappery w innych sekcjach zostają na 1600.
+- **Styl `rUQ4NsN7M`, telefon:** 22 px, zmienione ręcznie przez Piotra (poprzednio 24). Piotr zastanawia się nad rozmiarem; dostał porównanie 24 i 22, decyzja jego.
+- **Sprawdzone na żywo:** 23 szerokości 320-1920, żadne słowo nie jest przecięte; 2 linie od 810 px, 3 linie na telefonie (także przy 24 px na 320). Sekcja nadal 76 / 60 / 56 vh, tekst w połowie między zdjęciami, animacja kończy się poprawnie.
+
+### 2026-12-27 · Zakładki: pionowa kreska plusa znika od góry do dołu - ✅ prośba Piotra (opublikowane, wersja `5d7632d6c`)
+- **Piotr (głosowo):** po kliknięciu plusa pionowa kreska znika od góry do dołu, po kliknięciu minusa pojawia się od dołu do góry. Pozioma stoi. Zastępuje obrót pionowej o 90°.
+- **Wykonanie:** komponent `JXG_7P92N`, natywnie. Ikona `fdw2QEqu0` (18 x 18) ma Overflow Clip, a pionowa kreska `DJ84nyhdZ` (2 x 18, wyśrodkowana w poziomie) zjeżdża w dół poza ramkę: Top 0 w Zamkniętej, 19 px w Otwartej. Wygląda to jak znikanie od góry. 19 zamiast 18, żeby na dole nie został włosek. Przejście bez zmian: 0,5 s, ease [0.25, 0.1, 0.25, 1].
+- **Poprzednio (do powrotu):** ikona bez Clip, kreska wyśrodkowana 50% / 50%, obrót 0° w Zamkniętej i 90° w Otwartej.
+- Rozwijanie treści bez zmian. Komponent jest użyty na roboczej 4 (4 zakładki) i na stronie Design „Buttony”; roboczej 3 już go nie ma.
+- **Sprawdzone** na opublikowanej roboczej 4 (1200 / 810 / 390): otwieranie, zwijanie i szybkie klikanie (kreska zawraca z miejsca, w którym jest, i kończy we właściwym stanie).
+
+### 2026-12-27 · Sun Creature robocza 4: Statement section w vh, rozmiary tekstu, koniec szarego tła - ✅ prośby Piotra (opublikowane, wersja `7020f872a`)
+- **Wysokość Statement `z1TtDPScI`:** 76 / 60 / 56 vh (Desktop / Tablet / Phone; Piotr chciał vh i wielokrotności 4, tablet wizualnie zbliżony do komputera). We Framerze: Height Fit + **Min Height w vh** + równe minimalne paddingi góra i dół 120 / 96 / 72 px, więc dłuższy opis powiększa sekcję, zamiast wyjść na zdjęcia. Tekst dokładnie w połowie między zdjęciami.
+- Poprzednio: Desktop 100vh z paddingiem 0 / 33; Tablet Fit 105 / 144; Phone Fit 47 / 70. Nierówność wyrównywała dolny padding Photo 1 section `keC9I_Bji` (Tablet 40, Phone 24); teraz ma on 0 jak na Desktop.
+- Wychodzi: 1440 x 900 684 px (po 280 px nad i pod tekstem), 810 x 1080 648 (288), 390 x 844 473 (174). Animacja tekstu i paralaksa zdjęć sprawdzone, bez pustych krawędzi.
+- **Styl „Serif Statement (roboczy)” `rUQ4NsN7M`:** 32 / 28 / 24 px, interlinia 130% wszędzie (poprzednio 28 / 32 / 24, Tablet 140%). Użyty tylko w tym zdaniu. Łamie się na 3 / 2 / 4 linie.
+- **Szare tło #F0F0F0 od Details do Previous / Next usunięte** (Piotr: „jednak mi nie pasuje”): `r1aEWvhdK`, `xUq0l0Ony`, `Wm397mmk2`, `RoGdgo7Lo`, `ZnD2LbTpL` mają Paper `qchUt9AVM` jak sekcje wyżej (własne tło jest potrzebne, bo pod treścią leży stopka sticky). Token Background Grey `SZKik_9V3` usunięty, nic innego go nie używało.
+
+### 2026-12-27 · Sun Creature robocza 4: paddingi intro w proporcji 3 : 1 - ✅ zgoda Piotra („Tak”, opublikowane, wersja `9e2c8e3e1`)
+- Piotr chce, żeby proporcja odstępu nad i pod tytułami była na każdym ekranie jak na komputerze. Wrapper `qWMig0Oqw`, góra / dół: Desktop 240 / 80 (bez zmian), Tablet **216 / 72** (poprzednio 216 / 112), Phone **192 / 64** (poprzednio 192 / 88).
+- Strefa menu w szablonie `eq6pxx7GK`: 405.2 / **363.6 / 363.6 / 325.4** px (poprzednio 405.2 / 403.6 / 403.6 / 349.4). Na żywo w 7 rozmiarach okna menu odjeżdża dokładnie ze zdjęciem.
+- Tytuł EN zostaje na Fill z Balance (temat Fit zamknięty; Piotr: „zróbmy po prostu tak, żeby on się dobrze łamał, i tyle”).
+
+### 2026-12-27 · Sun Creature robocza 4: okrągłe paddingi intro - ✅ prośba Piotra („No to dawaj, zmień”, opublikowane, wersja `b29e67ac6`)
+- Wrapper `qWMig0Oqw`, góra / dół: Desktop **240 / 80** (poprzednio 241 / 81), Tablet **216 / 112** (215 / 110), Phone **192 / 88** (190 / 86). Desktop podał Piotr, tablet i telefon to najbliższe wielokrotności 8.
+- Strefa menu w szablonie `eq6pxx7GK`: **405.2 / 403.6 / 403.6 / 349.4** px (poprzednio 407.2 / 400.6 / 400.6 / 345.4). Okruszki bez zmian. Na żywo sprawdzone w 7 rozmiarach okna: menu odjeżdża dokładnie ze zdjęciem.
+
+### 2026-12-27 · Sun Creature robocza 4: tytuły intro na Fit z Max Width 100% - ❌ sprawdzone, nie działa (nic nie zmienione na stronie)
+- Piotr chciał stack „tytuły (PL + EN)” i tytuł EN na Fit z Max Width 100% i bez Balance. Próba na osobnej, usuniętej już tablicy, tytuł „Reconstruction of a Tree”, szerokości jak komputer / 390 / 320.
+- Wszystko Fit + Max Width (100% albo px): tekst łamie się **po każdej literze**, także na komputerze; z Balance po słowie. Rodzic Fit bierze szerokość z tekstu, a tekst z Max Width może się łamać, więc ściskają się nawzajem.
+- Wszystko Fit bez Max Width i Balance: 1 linia, ale przy 320 px tytuł jest ucięty z obu stron.
+- **Działa:** stack i maska Fill, sam tytuł Fit + Max Width 100% bez Balance (1 linia, przy 320 px 2 linie: „Reconstruction of a / Tree”). Obecny stan (wszystko Fill, Balance) łamie równiej. Zostaje obecny stan (wpis wyżej).
+
+### 2026-12-27 · Sun Creature robocza 4: oba tytuły intro w jednym stacku - ✅ prośba Piotra (opublikowane, wersja `c3f082b01`)
+- Piotr chciał, żeby „maska: tytuł PL” i „maska: tytuł EN” były w jednym stacku. Nowy stack „tytuły (PL + EN)” `AyqgTYSqP` we wrapperze `qWMig0Oqw`: szerokość Fill, wysokość Fit, wyśrodkowany, **gap 8 px (odstęp PL - EN zmieniać tutaj)**. Okruszki zostały poza nim. Gap wrappera 0 (poprzednio 8, już nic nie rozdziela).
+- Na żywo 390 / 810 / 1200 / 1920: obraz identyczny co do piksela z wersją sprzed zmiany, animacja wysuwania i odjazd menu działają jak wcześniej.
+- Blokada (Lock) warstwy „Strefa navi” w szablonie, żeby dało się klikać warstwy intro na canvasie: narzędzia Claude nie mają tej opcji, Piotr ma włączyć sam (⌘L). 🟡 Nie wiadomo jeszcze, czy pomaga.
+
+### 2026-12-27 · Serif L na telefonie: 32 → 36 px - ✅ zgoda Piotra („Tak”, opublikowane, wersja `60c50205e`)
+- Powód: Piotr zastanawia się, czy tytuł EN na robocza 4 nie jest „trochę za mały na urządzenia mobilne”. Styl Serif L (`SMF_u1Uak`) ma na telefonie 32 px.
+- Na telefonie na żywo widać go w 4 miejscach: nagłówek Work, nagłówek About, tytuł EN na robocza 4, tytuł na obecnych stronach prac `/work/:slug`. Poza tym: opublikowana próba `/work-proba-stopka`, nieużywany szablon „robocza 3” (Previous / Next, na telefonie ukryte) i tablica „Buttony”.
+- Próba 36 px (podmiana CSS na żywej stronie, 390 i 320 px): Work i About dalej po 2 linie. Wszystkie tytuły prac w 1 linii, wyjątek „Reconstruction of a Tree” przy 320 px (2 linie; ma 293 px, miejsca jest 288).
+- **Zrobione:** styl na telefonie 36 px (poprzednio 32), strefa menu na telefonie `NhdZ2lI5Jeq6pxx7GK` 345.4 px (poprzednio 340.6, bo tytuł jest wyższy o 4,8 px). Sprawdzone na żywo na 320, 390, 810 i 1200: intro i strefa równe, tablet i komputer bez zmian. Tablica „Fonty” poprawiona. Przy 320 px nagłówek Work i About zbliża się do brzozy o ok. 5 px, nie dotyka jej.
+- **Tytuł EN na robocza 4 na Fill** (decyzja Claude, nie Piotra; opublikowane, wersja `f95d1de7e`): maska `gtGj1nKlJ` i tytuł `tQY4eYMKt` mają szerokość 1fr na 3 breakpointach. **Poprzednio:** oba Fit (auto). Powód: przy Fit tytuły ze zwykłą spacją łamały się prawie po każdym słowie („Sun Creature” ma twardą spację, więc nie było tego widać). Na żywo „Sun Creature” stoi w tym samym miejscu, animacja wysuwania działa, dłuższe tytuły w 1 linii (2 tylko „Reconstruction of a Tree” przy 320 px). Szablonu nie ruszano.
+- Porównania: pliki projektu `ewa-dabrowska/serif-l-telefon/`.
+
+### 2026-12-27 · Sun Creature robocza 4: wysokość intro z odstępów nad i pod tytułami (Fit content) - ✅ prośba Piotra (opublikowane, wersja `f45b8dde5`)
+- Piotr: „chciałbym, żeby ta wysokość tej sekcji intro wynikała właśnie z tych ustawionych odstępów nad i pod tym (...) tekstem po polsku i po angielsku”, odległości „bazując na tym, co było przed” (wzór: estudioniksen.com, sekcja bez ustawionej wysokości). Bez vh, bez stałej i minimalnej wysokości.
+- Sekcja `AQnHdzQc2` i wrapper `qWMig0Oqw`: Fit. O wysokości decyduje tylko padding wrappera, góra / dół: Desktop **241 / 81**, Tablet **215 / 110**, Phone **190 / 86** px. Górny liczy się od góry ekranu (okruszki leżą w nim na 92 / 84 / 84 px, absolute). Odstęp okruszki - tytuł PL: 128 / 110 / 86 px. Sekcja nie ma już paddingu dolnego (było 20).
+- Wychodzi 407 / 401 / 341 px, czyli różnica do 1 px względem 408 / 400 / 340. Takie samo w każdej wysokości okna.
+- Strefa menu w szablonie `eq6pxx7GK`: 407.2 / 400.6 / 400.6 / 345.4 px (telefon do 27.12: 340.6). **Zmiana paddingu = zmienić też strefę** (padding góra + dół + teksty 85.2 / 75.6 / 69.4).
+- Tytuł na kilka linii powiększa sekcję, odstępy zostają. Szablon nie zna jednak wysokości tytułu, więc przy takim tytule menu odjeżdża wcześniej, zanim dojedzie do niego zdjęcie (backlog).
+- **Poprzednie wartości:** próba vh = wpis niżej; przed próbami sekcja 408 / 400 / 340 px z paddingiem dolnym 20, wrapper 1fr z paddingiem górnym 180 / 125 / 124.
+
+### 2026-12-27 · Sun Creature robocza 4: wysokość intro w vh, 52 / 40 / 46 - ❌ zastąpiona tego samego dnia przez Fit content (wpis wyżej)
+- Piotr chciał wysokości w vh, podobnych do dotychczasowych. Sekcja `AQnHdzQc2`: Desktop 52vh (min 344 px), Tablet 40vh (min 280), Phone 46vh (min 280). Paddingi, odstępy i wyrównanie tytułów bez zmian. To nie jest ustawienie tytułów jak na Work (tamta próba cofnięta).
+- Strefa menu w szablonie `eq6pxx7GK` ma te same wartości (Tablet landscape jak Tablet). Zmieniać razem.
+- Zmierzone na żywo: 1440×780 = 406 px, 810×1010 = 404, 390×745 = 343; niskie okna 1440×500 = 344, 375×553 = 280; wysokie 1920×1200 = 624, 820×1366 = 546; tablet poziomo 1024×768 = 307. Tytuły nigdzie nie wchodzą na okruszki ani zdjęcie, menu odjeżdża razem ze zdjęciem.
+- **Poprzednie wartości:** 408 / 400 / 340 px, bez minimum (sekcja i strefa menu).
+
+### 2026-12-27 · Sun Creature robocza 4: tytuły w tym samym miejscu co na Work i About - ❌ próba cofnięta tego samego dnia (Piotr: „cofnij na razie te zmiany.”)
+- **Cofnięte 27.12:** intro i strefa menu mają znów „Poprzednie wartości” z listy niżej, „blok tytułów” i odstęp w strefie usunięte. Zostają: maski bez paddingu (gap wrappera 8) i zdjęcia 3:2. Piotr w rozmowie głosowej: zmiana wysokości na vh była niepotrzebna. Opis niżej = próba (wersja `46ed9bc42`).
+- Piotr: „Spróbujmy dać te dwa teksty tak, żeby one stały w identycznym miejscu, co na stronach takich jak About i Work.” Na Work i About miejsce zależy od wysokości okna (intro 88vh / 85vh, środek), więc na roboczej 4 też teraz zależy.
+- Budowa: wrapper `qWMig0Oqw` ma 44vh (Phone 42.5vh; min 232 / 215 / 282 px, żeby tytuł nie wszedł na okruszki), treść do dołu. W nim nowa ramka „blok tytułów” `ib1DE3kCY` o stałej wysokości 95 / 85.5 / 162 px, tytuły od góry, odstęp 12 / 12 / 8. Dzięki temu dłuższy, dwuliniowy tytuł zaczyna się w tym samym miejscu. Sekcja `AQnHdzQc2` auto, padding dolny 76 / 104 / 0.
+- Zmiana intro na Work lub About = policzyć te liczby od nowa.
+- Strefa menu w szablonie (`eq6pxx7GK`) ma tę samą wysokość co Intro: Desktop i Tablet auto = pasek 60 + odstęp 16 / 44 + `DOT1ryJNZ` 44vh; Phone 42.5vh. Zmieniać razem.
+- Zmierzone na żywo na 1920, 1200, 1000, 810, 390: zgodność z Work do 0,5 px (About różni się od Work o 1,2 px na komputerze i tablecie). Style i rozmiary tekstów te same. Przy oknie telefonu niższym niż 664 px tytuł stoi do 10 px niżej niż na Work.
+- **Poprzednie wartości:** sekcja 408 / 400 / 340 px, padding dolny 20; wrapper 1fr, padding górny 180 / 125 / 124, gap 8, treść wyśrodkowana, bez „bloku tytułów”; strefa menu 408 / 400 / 340 px, gap 0.
+- Wcześniej tego dnia: usunięty padding 4 px z masek `yliOdr0UD` i `gtGj1nKlJ` (Piotr: „tak”), animacja bez ucięć, tytuły wtedy nie drgnęły.
+
+### 2026-12-27 · Sun Creature robocza 4: dwa szerokie zdjęcia 3:2 na tablecie i telefonie - 🟡 opublikowane, do oceny Piotra
+- Piotr: „A nie lepiej byłoby zrobić na tej stronie pierwsze 2 szerokie zdjęcia na tablet i mobile ustawione na proporcję 3:2.” Desktop zostaje na 16:9. Powód: szablon dla wszystkich prac, stałe proporcje bez vh, kadr jak w oryginale.
+- Ramki `IxbJJnMId` / `VwVocFS5J`: 1,5. Obrazy `E3NTm2lhV` / `KtEwCtgEr`: 1,4 (zapas na paralaksę), ostrość 50 / 50 %. W każdej chwili widać ok. 93 % szerokości i 93 % wysokości zdjęcia.
+- Paralaksa zmniejszona, żeby mniej ucinać: Tablet Y -17 / 3 / 17, Phone -6 / 2 / 6.
+- **Poprzednie wartości (do cofnięcia):** Tablet ramka 1,78, obraz 1,5, Y -38 / -3 / 21. Phone ramka 0,8, obraz 0,72, ostrość X 33 % (zdjęcie 1) i 55 % (zdjęcie 2), Y -18 / 0 / 8.
+- Sprawdzone na żywo przy przewijaniu na 320, 390, 600, 810, 1100 i 1200: brak pustych krawędzi (najmniejszy zapas 0,9 px przy 320). Desktop bez zmian. Nie dawać na Phone ruchu większego niż ±6 px bez niższej proporcji obrazu.
+
+### 2026-12-27 · Robocza 4 to przyszły szablon stron wszystkich prac - ✅ (Piotr, rozmowa głosowa)
+- Piotr dopracowuje `/sun-creature-robocza-4` do końca, w tym listę podpunktów. Dopiero gotową trzeba przepiąć jako wzór dla podstron CMS (`/work/:slug`).
+- Priorytet na 27.12 (Piotr): 1. strona pracy (robocza 4), 2. Work, 3. About.
+- Podpunkty do dopracowania są też na `/about`. Przyjęte (bez potwierdzenia): na About to Media / Themes / Materials, na roboczej 4 Client / Specifications / Press / Location.
+
+### 2026-12-27 · Brzozy: jeden kolor na wszystkie elementy - ✅ (Piotr; opublikowane, wersja `5e51d2f4c`)
+- Prośba Piotra: każda brzoza w jednym kolorze, jak lewa brzoza przy Ewie (`VxbW3NPY5`). Wzór: token „Grafiki liniowe” + krycie 55 % na całej warstwie drzewa, nacięcia kory to samo wypełnienie bez obrysu.
+- Pozostałe brzozy miały na nacięciach dodatkowy jaśniejszy obrys #AAA. Usunięty z 249 nacięć: About (Ewa i Kłos), Work na telefonie i oryginały na „grafiki”. Przez to nacięcia są o ok. 0,5 px mniejsze z każdej strony (Work na telefonie ok. 0,4), jak we wzorze. Pnie, gałązki i położenie bez zmian.
+- Nieużywane warianty komponentu `s6HLGVkdg` też mają brzozy w kryciu 55 %. Nowa brzoza: bez obrysu na nacięciach. Makiet w Figmie nie zmieniano.
+
+### 2026-12-27 · Sun Creature robocza 4: szare tło #F0F0F0 od Details w dół - ❌ cofnięte tego samego dnia (wpis wyżej)
+- Details, Tabs, Gallery i Project navigation (z torem napisów `ZnD2LbTpL`) mają nowy kolor **Background Grey** `SZKik_9V3` (#F0F0F0) na Desktop, Tablet i Phone. Góra strony zostaje biała, stopka i szablon bez zmian. Koloru #F0F0F0 nie było w Assets.
+- Na szarym wyszła biała kreska 3-4 px nad stopką (tor napisów był niższy od pustego paska w szablonie, 123 z 127 px). Dolny padding toru: Desktop 24 → 28, Tablet 40 → 44. Pozycja napisów bez zmian.
+- Sprawdzone na żywo: 1200, 810 i 390 ze wszystkimi zakładkami otwartymi (logotypy bez białych ramek), koniec strony także na 1920 i 1000.
+- Razem z tym wyszła niepublikowana zmiana na `/work` spoza tego wątku (canvas obejrzany przed publikacją, wyglądał na skończony).
+
+### 2026-12-27 · Assets w ED Official: usunięte nieużywane pozycje - ✅ prośba Piotra
+- Piotr: „usun we framerze wszystkie komponenty i assety ktore nie sa nigdzie juz wykorzystywane na stronie”. Użycie sprawdzone we wszystkich stronach, szablonach, stronach Design, CMS i innych komponentach.
+- Usunięte komponenty (9): „test hover 1” do „test hover 8”, „Home test B - lista z rysunkiem”.
+- Usunięte style tekstu (2): Serif XS `ZqAUi0g_P`, Sans Breadcrumb Medium `gkI_aML8x`. Kolory (2): Muted `QnKzT9KpQ`, drugi Line `Lgw6mIbcg` (zostaje używany Line `grRLMTkH4`, ta sama wartość). Podlinkowany z ED robocze Tile button (pill) `E7fEczoqfDCC5Tpc6Di6` (lokalny `LYr1HoRY6` zostaje).
+- Usunięte puste foldery: Workspace oraz Footer w Text Styles.
+- Zostawione, do decyzji Piotra: szablony „Navi-Footer (robocza 2)” `ZHcRxIssE` i „(robocza 3)” `N_JvsmWJG` (żadna strona ich nie używa).
+- Zostawione celowo: komponenty „Grafika · …” (strona „grafiki”), warianty przycisków widoczne tylko na „Buttony”.
+- Strony obejrzane na canvasie po usunięciu (3 szerokości), bez zmian. Nie opublikowane: na żywej stronie nic by się nie zmieniło, a na robocza 4 były w tym czasie niepublikowane zmiany Piotra. Cofnięcie: historia wersji Framera.
+
+### 2026-12-27 · Home, grafiki liniowe: wariant A na prawdziwej Home - ✅ wybór Piotra (opublikowane, wersja `fff39beeb`)
+- Piotr: „przenies te obrazki do oficjalnej strony home”, ze zrzutem `/home-test-a`. Zamyka wybór A / B / C / D z 22.12 i temat urozmaicenia wierszy Practice.
+- ED Official, Home `augiA20Il`: po jednym SVG w istniejących wierszach `practice-row`, bez innych nowych warstw: dzik `ylZjdNRp7` (`XGAIvuQ9w`), leżąca bogini `nqnrtfiS9` (`ciV6C2k4m`), ślimak `mARQUQmlg` (`ghMBykLox`), Singers from Cered `dGTycSu2L` (`ZdBuDcrn9`).
+- Absolute, bottom -1 (stoją na kresce), right 16; telefon right 4 i rozmiar ok. 77 %. Wartości jak na `/home-test-a`.
+- Pionowy padding wierszy 20 → 34 (telefon 16 → 26), jak na stronie testowej: przy starej wysokości dzik i śpiewaczki dotykałyby górnej kreski. Sekcja About jest przez to wyższa o ok. 112 px (telefon ok. 80). Reszta sekcji bez zmian.
+- Obejrzane na canvasie na trzech szerokościach. Stron `/home-test-b`, `-c`, `-d` i `/sun-creature-robocza`, `-2`, `-3` nie ma już w projekcie (27.12, usunięte poza tym wątkiem). Zniknęła też `/home-test-a`. Zdjęcie roboczych 1-3 z żywej strony potwierdził Piotr na karcie.
+- Sprawdzone na żywej stronie na 1440 / 1200 / 810 / 390 / 320: rysunki stoją na kreskach. Na 320 px dzik i ślimak nachodzą na koniec tytułu (20 i 11 px); od ok. 345 px szerokości już nie (wyliczone).
+
+### 2026-12-27 · Figma: Home (3 breakpointy) i sekcja About z home-test-a / b / c - 🟡 (do obejrzenia przez Piotra)
+- Strona „Strona Główna” (`1047:2310`) w „E.D. Web”: Home Desktop `1058:32`, Tablet `1058:181`, Phone `1058:327` (y 0). Pod spodem 9 makiet samej sekcji About, rzędami: a `1058:470` / `1058:522` / `1058:574`, b `1058:626` / `1058:679` / `1058:732`, c `1058:785` / `1058:836` / `1058:887`.
+- **Litery stron testowych się zmieniły** (Piotr przełożył strony we Framerze): a = rysunek przy wierszach, b = rysunki na wspólnej linii (dawne C), c = cztery kolumny Practice (dawne D). Dawnego B już nie ma. Starsze notatki używają starych liter.
+- Źródło: strona na żywo (Home) i canvas Framera (strony testowe). Warstwy i nazwy jak we Framerze, teksty edytowalne, zdjęcia osobno, rysunki jako wektory. Stopka i menu skopiowane z makiet Work i porównane ze stroną.
+- Zamrożone: zdjęcia w sekcji Work stoją jak na canvasie Framera (bez ruchu przy scrollu), cytat w pełni biały, menu tylko na górze, film w stopce jako kadr. Na telefonie napis „A multidisciplinary art…” leży na zdjęciu Stwora, tak samo jak na canvasie.
+- Makiety nie aktualizują się same po zmianach we Framerze. We Framerze i na stronie „home old” nic nie zmienione.
+
+### 2026-12-27 · Work, telefon: kreska pod Stworem nie znika przy scrollu, lewa brzoza +8 px - ✅ (Piotr; opublikowane, wersja `7ef386565`)
+- Kreska `WFixoUnFc`: na Phone zdjęty efekt zmiany wariantu przy scrollu, więc jest widoczna cały czas (Grid i List). Desktop i Tablet bez zmian, tam nadal się chowa.
+- Lewa brzoza z kępką trawy przy pniu przesunięta o 8 px w prawo w `jDlbP1HIm`, tak samo w oryginale na stronie „grafiki” (`HJQGReFMx`).
+- Sprawdzone na żywo na 390 i 360 px przy kilku pozycjach scrolla.
+
+### 2026-12-27 · Sun Creature robocza 4, galeria: wolniejszy ruch, 250vh → 350vh - ✅ (Piotr: „ok”, opublikowane, wersja `426f5544f`)
+- Desktop i Tablet: sekcja `Wm397mmk2` 350vh, kotwica `kc0g2vWhg` 250vh (zawsze sekcja minus 100vh, zmieniać razem). Ruch około 40 % wolniejszy. Phone bez zmian.
+- Przesuwy w px (rząd, pasek, paralaksa) bez zmian, bo zależą od drogi w bok, nie od wysokości.
+- Sprawdzone na żywo na 1200, 1920 i 810: start po przyklejeniu, koniec na ostatnim zdjęciu, pasek równo z nimi, brak pustych krawędzi.
+- W tej samej publikacji weszła zmiana nie z tego wątku (prawdopodobnie ręczna Piotra): zakładki `JXG_7P92N`, padding wiersza `LsKFh5nZt` 24 / 22 → 28 / 26 px.
+
+### 2026-12-27 · Strona pracy, zakładki: dolna kreska odsłania i zakrywa treść - ✅ (opublikowane, wersja `9da5c6010`)
+- Piotr: dolna kreska ma jechać i odsłaniać treść; teraz znikała i pojawiała się niżej. Jego pomysł („CHYBA”): pierwsza zakładka z kreską górną i dolną, pozostałe tylko z dolną.
+- Przyczyna: komponent animował tylko siebie, a sąsiednie zakładki (z kreskami) i galeria przeskakiwały od razu. Samo przełożenie kresek by tego nie naprawiło, więc układ kresek został: każda zakładka ma górną, na końcu jest „linia (dół)”, dubli nie ma.
+- Rozwiązanie natywne z kursu (M2 7.18): **efekt Flow** na wszystkich stackach-rodzicach: wrapper, Tabs section, main (robocza 3 i 4, wszystkie breakpointy). Przejście musi być takie samo jak w komponencie: 0,5 s [0.65, 0, 0.35, 1]. Kopiując zakładki na nową stronę, dodać tam Flow.
+- Zwijanie: zamknięta „treść” `fL9J8WEIX` ma teraz **2 px zamiast 0**. Przy 0 treść gasła od razu na początku ruchu. Wyrównane tak: wiersz `LsKFh5nZt` padding 24 / 22, „lista” i „lewa połowa (logo)” padding góra 3, dół 39. Odstępy nagłówka od kresek bez zmian (34 / 34, 36 / 37, 32 / 32 px).
+- Sprawdzone na żywo klatka po klatce, w obie strony, 1200 / 1000 / 810 / 390 (robocza 3 bez 1000): kreska i krawędź treści jadą razem (różnica do 1 px), galeria płynie z nimi. Plus i pojawianie się zakładek bez zmian. Niesprawdzone na prawdziwym telefonie.
+- Pusty pasek stopki roboczej 4 (`cuSkggBP_`) dopasowany do nowych napisów Previous / Next (odstęp etykiety od tytułu teraz 20 px): Desktop 129 → **127**, Tablet i Tablet landscape 136 → **144 px**; Phone ukryty. Wzór: wysokość „tor napisów” minus wysokość sekcji (335 / 295). Zmiana odstępu o 1 px = pasek o 1 px.
+
+### 2026-12-27 · Sun Creature robocza 4: paralaksa w pionowym zdjęciu Ewy ze Stworem - ✅ (opublikowane, wersja `c283dfe2d`)
+- Prośba Piotra: „w tym też paralax”. Ruch w pionie jak w dwóch szerokich zdjęciach, na komputerze, tablecie i telefonie. Ramka i układ bez zmian, natywnie.
+- Budowa: ramka `eWAghR3bO` (Clip, bez wypełnienia, proporcja 2:3, od 2026-12-27 0,57) → „obraz (paralaksa)” `ZV7cdXhVS` (zdjęcie i alt tutaj). Kotwice: ramka (`#zdjecie-pionowe`) i `eFfjcQDEM` (`#zdjecie-pionowe-koniec`, 100vh, w zaczepie `Z59CACf92` na dole sekcji).
+- Y: Desktop -21 → -2 → 21, Tablet -13 → -3 → 13, Phone -13 → -2 → 13; zapas góra / dół 22 / 14 / 14 px. Razem 42 / 26 / 26 px. Mocniej się nie da bez ucięcia grzywy (zaczyna się na 6,9 % wysokości zdjęcia, kadr ucina najwyżej 6,1 %).
+- Sprawdzone na żywo na 1200, 1440, 810 i 390: brak pustych krawędzi, głowa Stwora i stopy Ewy całe.
+
+### 2026-12-27 · Strona pracy, zakładki: równe odstępy nagłówka od kresek - ✅ (opublikowane, wersja `c70c45461`)
+- Piotr: odległość od nagłówków zakładek do górnej i dolnej kreski ma być równa. Było ok. 34 px u góry i 74 px na dole.
+- Komponent `JXG_7P92N`: padding dolny 40 px przeniesiony z głównej ramki obu wariantów na „lista” `xNumFbOLY` i „lewa połowa (logo)” `quXbfsyEn` (w środku przycinanej „treści”). Dzięki temu zamknięta zakładka ma tylko 24 px paddingu wiersza z każdej strony, a otwarta nadal 40 px pod treścią. Nie dawać paddingu na „treść” `fL9J8WEIX`: zamknięta nie zeszłaby do 0. Zastępuje ustalenie o paddingu z 24.12.
+- Zmierzone na żywo od liter (bez ogonka „p”) do kreski, góra / dół: komputer 34 / 34, tablet 36 / 37, telefon 32 / 32 px. Rozwijanie i zwijanie płynne, plus bez zmian. Dotyczy roboczej 3 i 4.
+- Razem z tym weszły wcześniejsze zmiany na roboczej 4, nie z tego wątku (prawdopodobnie ręczne Piotra): górny padding Tabs section na komputerze 160 → 120 px; Previous / Next: odstęp etykiety od tytułu 8 → 24 px i mniejszy tytuł.
+
+### 2026-12-27 · Sun Creature, galeria pozioma: paralaksa zdjęć w ramkach - ✅ (Piotr: „wstaw”, opublikowane na roboczej 4)
+- Prośba Piotra: paralaksa w zdjęciach na poziomym scrollu; „ok” na delikatny ruch, zdjęcia większe o ok. 10%, komputer i tablet, telefon bez zmian.
+- Najpierw próba na kopii strony, po „wstaw” przeniesione na robocza 4 z tymi samymi liczbami; strona próbna usunięta. Natywnie, bez kodu.
+- Budowa: „ramka zdjęcia N” (Clip, bez wypełnienia) → „obraz N (paralaksa)” (absolute, wystaje 48 / 32 px Desktop, 30 / 20 px Tablet, 0 Phone; zdjęcie i alt są tutaj). Efekt Scroll Transform z tymi samymi kotwicami co rząd zdjęć.
+- Przesuw X od → do: Desktop 0→195, -50→145, -144→51, -195→0 (7% drogi rzędu); Tablet 0→171, -49→122, -121→50, -171→0 (10%). Phone bez efektu. Duże wartości nie odsłaniają krawędzi, bo przypadają, gdy zdjęcie jest poza ekranem (policzone dla 810-1199 i 1200-2560 px).
+- Sprawdzone w Preview Framera na 1200 i 810. Nagrania (symulacja na opublikowanej stronie z tymi samymi liczbami): `/mnt/project-files/ewa-dabrowska/galeria-paralaksa/`.
+- Węzły: sekcja `Wm397mmk2`, ramki `HJYEKdb6A`, `jnWPeJtYI`, `o9Vq5kwr5`, `QuK5Fu2Lc` → obrazy `K8WJKZOD4`, `MtOgxmy5Z`, `A9I197c3Z`, `Qr5NrqgsO`. Podmiana zdjęcia i altu: na obrazie, nie na ramce. Zmiana przesuwu rzędu D = przeliczyć też przesuwy obrazów.
+- Sprawdzone na żywo (emulacja 1200, 1199, 1920, 810): brak pustych krawędzi; 390 bez ruchu, jak było.
+
+### 2026-12-26 · Work, obrazek Stwora tylko na telefon: brzozy, krzew i trawa z About - ✅ (wybrany wariant 2, opublikowane, wersja `d96824d97`)
+- Piotr (głos): na telefonie obrazek „trochę pusty”; chce zobaczyć wariant z brzozami z rysunku Ewy na About po lewej i prawej stronie Stwora, jedną trochę za nim.
+- **1** trzy brzozy; **2 (polecany)** brzozy, krzew i trawa; **3** sam Stwór z kreskami trzciny; **4** wszystko razem. Drzewa to te same rysunki co na About: szare (krycie 55 %), w tej samej wielkości i grubości. Pień za Stworem zasłania biały podkład pod jego sylwetką i przycięcie nad grzbietem.
+- Tylko symulacja na opublikowanej stronie (390 × 844; wariant 2 także 360 × 800, 375 × 667, 320 × 568), we Framerze nic nie dodano. Bez przewijania w poziomie. Na 320 × 568 najwyższa brzoza jest 8 px pod nagłówkiem, a krzew wychodzi poza kreskę: przy wdrożeniu 1, 2 lub 4 skrócić brzozę albo zmniejszyć grupę.
+- Plansza: `/mnt/project-files/ewa-dabrowska/work-podglad/stwor-telefon-brzozy-warianty-2026-12-26.png`, rysunki SVG: `/mnt/project-files/ewa-dabrowska/work-podglad/svg-brzozy/`.
+- **Wdrożone 26.12 (wariant 2):** jeden wektor za Stworem, tylko na Phone; pień kończy się na linii grzbietu, więc biały podkład nie jest potrzebny. Oryginał na stronie „grafiki”. Żywa strona sprawdzona w emulacji: 390, 360, 320, tablet 810 i komputer 1200 (bez zmian), bez przewijania w poziomie. Niesprawdzone na prawdziwym telefonie.
+- Na 320 px szerokości (najmniejsze telefony) najwyższa brzoza jest tuż pod nagłówkiem, a krzew lekko wychodzi za kreskę; „Contact” w menu jest tam też ucięte (wada wcześniejsza).
+
+### 2026-12-26 · Work, intro na telefonie: wybrany wariant E (Grid / List pod kreską) - ✅ (opublikowane, wersja `69dd8cbba`)
+- Piotr wybrał E: Stwór w zwykłych proporcjach na środku, bez świnki, kreska jak na About, Grid / List na środku pod kreską. Komputer i tablet bez zmian.
+- **Odstępy (Piotr):** od kreski do przycisku tyle samo co od przycisku do listy. Zmierzone na żywej stronie: 24 i 25 px (390 i 360 px). Grid i List przełączają. Niesprawdzone na prawdziwym telefonie.
+- A-D (dłuższy korpus), F, G i H odrzucone; szkice `/work-proba-telefon-1` do `-5` i rysunki A-D usunięte z Framera 26.12. Kopie SVG A-D: `/mnt/project-files/ewa-dabrowska/work-podglad/svg-odrzucone/`.
+
+### 2026-12-26 · Work, intro na telefonie: Grid / List nad kreską, z boku Stwora (próby F, G i H) - ❌ (wybrany E, wpis wyżej)
+- Piotr (głos) o wariantach A-D z dłuższym korpusem: „wyglądają trochę absurdalnie”. W E przeszkadza mu, że na telefonie napis byłby pod kreską, a na komputerze i tablecie jest nad nią. Poprosił o wariant z napisem nad kreską, z boku Stwora w zwykłych proporcjach.
+- **F:** Stwór na środku, napis przy prawej krawędzi treści (margines 16 px). Odstęp od nogi 45 px przy 390, 30 px przy 360.
+- **G:** Stwór 50 px w lewo, napis 28 px za nim; razem wyśrodkowani. Najbliżej About, gdzie Ewa stoi ok. 35 px na lewo od środka, a kadr równoważą brzozy po prawej. Wolne po bokach 83 px przy 390, 68 px przy 360.
+- **H (na prośbę Piotra, 19:04; polecany):** Stwór na środku, napis przy lewej krawędzi treści (margines 16 px), równo z logo i zdjęciami. Odstęp od przedniej nogi 67 px przy 390, 52 px przy 360, czyli luźniej niż w F. Zrzut: `proba-stwor-telefon-napis-z-lewej-2026-12-26.png` w tym samym folderze co niżej.
+- Wszystkie trzy: napis mieści się w jednej linii, Grid i List klikalne (symulacja na opublikowanej stronie, 390 × 844 i 360 × 800, bez zapisu). Kreska jak na About. Kopie we Framerze obejrzane na canvasie (telefon), nie testowane w Preview.
+- Zrzut: `/mnt/project-files/ewa-dabrowska/work-podglad/proba-stwor-telefon-napis-z-boku-2026-12-26.png`.
+
+### 2026-12-26 · Work, intro na telefonie jak na About: 5 prób na kopii - ✅ E, ❌ A-D (wpis wyżej)
+- Prośba Piotra (głos): na telefonie sam Słoneczny Stwór na środku, bez świnki i bez pustej kolumny środkowej, kreska ziemi na tej samej wysokości co na About, Grid / List na środku. Komputer i tablet bez zmian.
+- **Warianty (odstęp nogi od napisu z każdej strony):** A 12 px, grzbiet opada; B 18 px, prosty; **C 24 px, lekkie siodło i uniesiony zad (polecany)**; D 30 px, prosty, najdłuższy; E zwykłe proporcje Stwora, Grid / List 12 px pod kreską, prace zaczynają się ok. 39 px niżej. Odstęp i grzbiet można mieszać.
+- Dlaczego C: na zdjęciu z boku rzeźba jest prawie tak szeroka jak wysoka, a C to ok. 213 × 212 px. Wada A-D: zmiana tekstu lub rozmiaru Grid / List może wymagać poprawki rysunku.
+- We wszystkich próbach nagłówek podniesiony do wysokości z About (y 222,9 zamiast 308,4 przy ekranie 390 × 844); kreska y 694,4 jak dziś na obu stronach. Grubości linii takie, jakie dziś widać na telefonie (1,01 i 0,92 px).
+- Sprawdzone w symulacji na opublikowanej stronie (390 × 844, bez zapisu): Grid i List klikalne we wszystkich pięciu. Kopie we Framerze obejrzane na canvasie, telefon i komputer; nie testowane w Preview.
+- Gdzie: dwie strony-szkice (Draft) w ED Official, ID w `framer-map.md`. Zgoda na publikowanie po każdej zmianie nie obejmuje tej próby. Przed każdą publikacją ED Official sprawdzić, że wszystkie strony `/work-proba-telefon-…` nadal mają status Draft.
+- Zrzuty: `/mnt/project-files/ewa-dabrowska/work-podglad/proba-stwor-telefon-warianty-2026-12-26.png`.
+
+### 2026-12-26 · Wspólna grubość i kolor grafik liniowych: sprawdzenie i propozycja - 🟡 (decyzja odłożona przez Piotra na później, 26.12)
+- Prośba Piotra: wszystkie grafiki na tych samych dwóch grubościach i jednym kolorze, zmiana wszędzie w jednym miejscu. Etap 1: tylko odczyt, we Framerze nic nie zmieniono.
+- **Kolor:** intro na Work, Ewa, Kłos, ikony i komponenty „Grafika · …” biorą go z tokenu „Grafiki liniowe” `nsNStuS4a` (#1B1B1B). Odstają: kreski na korze brzóz (#AAA na sztywno), kafelki Locations (token Night, ten sam odcień, krycie 80 %), rysunki z CMS (kolor w pliku SVG), półprzezroczyste kreski Kłosa i większości rysunków z CMS.
+- **Grubość (px):** Work intro i Ewa 1,53 / 1,41, promienie Stwora 1,79, kora 1; Kłos 1,53 / 0,93 / 0,73; ikony 1,41; kafelki 1,53 / 1,41 (Phone 1,26 / 1,15); linia ziemi na podstronie pracy i linia przełącznika na Work 1. Na Phone warstwy są skalowane (Work 0,8, About 0,75), więc linie chudną.
+- **Rysunki prac z CMS** (22 na podstrony `GrAph1cLn`, 22 do hovera `bN1VRZ1JI`), sprawdzone pliki: 0,9 / 1 / 1,15 / 1,35 / 1,5 / 1,62 / 1,89 / 2,16, każdy ma od 2 do 5 grubości. Hover jest zmniejszany inaczej w wierszach 1-4 (ok. 0,71) niż od 5. (ok. 0,95), więc grubość na ekranie też się różni (wyliczone z rozmiarów).
+- **Jak zrobić wspólne sterowanie bez kodu:** Vector Set ze zmiennymi „Kolor”, „Linia główna”, „Linia cienka” (kurs M2 4.11). Framer nie ma stylu liczbowego na cały projekt, tylko style kolorów. Rysunki muszą być ścieżkami, nie obrazkami SVG; pola obrazkowe w CMS trzeba zamienić na pola z ikoną z zestawu. Linie skalują się razem z rysunkiem, więc inne skale wymagają osobnej wersji rysunku lub wartości.
+- **Niesprawdzone:** czy zmiana wartości domyślnej w zestawie przechodzi na wszystkie wstawione grafiki. Od tego trzeba zacząć (próba na jednej grafice).
+- Propozycja: próba teraz, reszta grafik po 31.12. Piotr (26.12): decyzja na później, zapisana w backlog.md i mapa-do-zrobienia.md. Próby na razie nie robimy.
+
+### 2026-12-26 · Figma: grafiki intro na „About” Desktop i Tablet jak w ED Official - ✅ (czeka na obejrzenie przez Piotra)
+- Zgoda Piotra (rozmowa głosowa). Plik „E.D. Web”: Desktop `1031:242` i Tablet `1031:540`. Grupa „Ewa i brzozy” 3 px wyżej, prawa brzoza krótsza, nowa grupa „Kłos i brzozy” (Desktop `1037:86`, Tablet `1037:87`) z Kłosem i czterema brzozami. Porównane z opublikowaną `/about`.
+- (cd. tego samego dnia) Po zmianie we Framerze naniesione też: Kłos większy o 12 % (grubości linii bez zmian), skrajna lewa brzoza o 16 px niższa, jej gałązki o 26 px niżej. Znów zgodne ze stroną.
+- (cd. tego samego dnia, 2) Naniesione też na Desktop, Tablet, Phone 391 `1032:1711` i Phone 392 `1032:2014`: brzozy, krzew i trawa przy Ewie szare (krycie warstwy 55 %, kolory i grubości linii bez zmian); Ewa, Kłos i linia ziemi czarne. Desktop i Tablet: brzozy przy Kłosie też 55 %, obie lewe o 20 px niższe, nowe odstępy jak na stronie. Zgodne z opublikowaną `/about`; trawa w Figmie zmieniona równolegle ze zmianą we Framerze (wątek „Zbuduj stronę About”).
+- Telefon: „About - Phone 390” `1031:835` już nie istnieje, na jego miejscu stoi „About - Phone 392” `1032:2014`, identyczna z poprawioną wcześniej „Phone 391” `1032:1711`. Bez zmian.
+
+### 2026-12-26 · Figma: grafiki intro na „About - Phone 391” jak w ED Official - ✅ (czeka na obejrzenie przez Piotra)
+- Prośba Piotra. Ramka `1032:1711` (kopia makiety telefonu, plik „E.D. Web”) dopasowana do opublikowanej `/about`; w projekcie nie było niepublikowanych zmian.
+- Grupa „Ewa i brzozy” w skali 0,75 (kreski też cieńsze), x 94,5, y 421,89; linia ziemi 21 px niżej; prawa brzoza krótsza jak na stronie.
+- Pozostałe makiety About: patrz wpis wyżej (zaktualizowane tego samego dnia).
+
+### 2026-12-26 · Work, Grid: szersze zdjęcie „Do siebie” na tablecie i telefonie - ✅ opublikowane (wersja `8b2284d05`)
+- Prośba Piotra: nowe, szersze zdjęcie, na tablecie i telefonie bez przycinania z żadnej strony, na komputerze kadr z taką samą wielkością i pozycją postaci jak dotąd. „Lista na stronie Work” = widok Grid (w widoku List na telefonie nie ma zdjęć).
+- Nowy plik (1364 × 1818) to to samo ujęcie w tej samej skali co stare (1080 × 1920): szerzej o 142 px z każdej strony, ale o 102 px mniej tła u góry. Dlatego na komputerze zostaje dotychczasowy plik: daje dokładnie ten sam kadr, a z nowego zabrakłoby paska tła nad głową.
+- Wykonanie (ED Official): nowe pole CMS Works **„Cover image (tablet, phone)”** `MlbTshKKU` i zmienna **Image (tablet, phone)** `lR_oq7h7a` w komponencie work-image-reveal `mgqTauKA6`, podpięta tylko na Tablet i Phone. Puste pole = zwykła okładka (Cover image), więc innych prac nie trzeba uzupełniać.
+- W komponencie doszły warstwy `sizer (tablet, phone)` `aU8EwlFgO` i `photo (tablet, phone)` `KpMTXZTFZ` (piny 6 / 0 / 6 / 6, żeby okienko nie ucinało 6 px z boków i z dołu).
+- Bez zmian: Home.
+- (cd., prośba Piotra) **Widok List, zdjęcie po najechaniu:** też szersze zdjęcie, poziome okienko bez zmian. Pole CMS „Cover for list hover” `owi2IsC9a` = nowy plik, pozycja 50 % / 3 % (było 50 % / 12 % na starym). Widać więcej tła po bokach i więcej postaci, głowa w całości. Opublikowane, wersja `70eaafd76`.
+
+### 2026-12-25 · Figma: makiety strony About na 1200 / 810 / 390, obok Work - ✅ (czeka na obejrzenie przez Piotra)
+- Prośba Piotra. Plik „E.D. Web”, strona „Work official” (`1020:524`), na prawo od makiet Work: „About - Desktop 1200” `1031:242`, „About - Tablet 810” `1031:540`, „About - Phone 390” `1031:835`. Makiet Work nie zmieniano.
+- Źródło: opublikowana `/about` z ED Official, stan z 25.12 wieczorem. Teksty edytowalne, rysunki jako wektory, bez auto layoutu. We Framerze nic nie zmieniono.
+- Założenia: ekran 800 / 1080 / 844 px; zdanie „Sculptor and land artist…” od razu całe czarne, jako jeden tekst u góry sekcji (na stronie to osobne słowa, które ciemnieją i stoją przy przewijaniu); nawigacja tylko na górze; film w stopce jako kadr.
+
+### 2026-12-25 · Stopka: nieruchomy kadr, gdy telefon nie odtwarza filmu - ✅ wdrożone, 🟡 do sprawdzenia na iPhonie Piotra
+- Zgłoszenie Piotra: na iPhonie w stopce zamiast animacji poklatkowej puste szare tło.
+- Ustalenia: plik (MP4 H.264, 1200×800, 13 s, 1,3 MB) i ustawienia (Muted, Playing, Loop, playsinline) są poprawne, w symulacji telefonu film gra. Najbardziej prawdopodobna przyczyna: tryb niskiego zużycia energii (żółta bateria na zrzucie), w którym iOS wstrzymuje autoodtwarzanie. Niepotwierdzone na iPhonie. Komponent nie miał obrazka zastępczego (Poster), więc nie było widać nic.
+- Wykonanie (ED Official, natywnie): w komponencie Video włączony Poster = pierwszy kadr filmu, w czterech szablonach: Navi-Footer `In3hCanw3`, robocza 2 `yh03K2yEw`, robocza 3 `WNuW6lbC3`, robocza 4 `hP8VFAHyr` (breakpointy dziedziczą). Opublikowane, wersja `3f8054445`.
+- Ograniczenie: poster nie uruchamia filmu w trybie oszczędzania, pokazuje tylko nieruchomy kadr. Gdyby animacja miała grać także wtedy: możliwość do sprawdzenia to animowany obraz (WebP / GIF) zamiast filmu.
+- **Zmiana filmu w stopce = zmień też Poster na pierwszy kadr nowego filmu.**
+
+### 2026-12-25 · Figma: makiety strony Work (Grid) na 1200 / 810 / 390 - ✅ (czeka na obejrzenie przez Piotra)
+- Prośba Piotra: strona `/work` z ED Official przeniesiona do pliku „E.D. Web”, strona „Work official” (`1020:524`). Ramki: „Work - Desktop 1200” `1025:8`, „Work - Tablet 810” `1025:411`, „Work - Phone 390” `1025:814`.
+- Źródło: opublikowana strona, stan z 25.12 wieczorem. Teksty edytowalne, zdjęcia osobno, rysunki jako wektory, bez auto layoutu. Nie synchronizuje się z Framerem; we Framerze nic nie zmieniono.
+- Założenia: ekran 800 / 1080 / 844 px, kolumny prac bez paralaksy (stan przed przewinięciem), pasek nawigacji tylko na górze, film w stopce jako kadr z 8. sekundy.
+- Locations przewija się przez 4 miejsca, więc w makiecie strony jest Herd, a Słoneczny Stwór, Pełzacze i Kłos stoją jako osobne ramki po prawej (po 3 na breakpoint).
+- Widok List nie jest przeniesiony (Piotr nie wskazał widoku, zaczęliśmy od Grid).
+
+### 2026-12-25 · Work, telefon: rysunki nad Grid / List mniejsze o 20% - ✅
+- Prośba Piotra. ED Official, tylko Phone, oba rysunki w skali 0,8 (kreski też są cieńsze o 20%). Stopy, lewa krawędź Słonecznego Stwora i prawa krawędź dzika zostały w miejscu.
+- Wykonanie: `WheF2hMkF` (Słoneczny Stwór) Scale 0,8; ramka ma teraz stały wymiar wektora 159,01 × 246,56, left -34, bottom -6,5 (wcześniej proporcje 0,65 i wysokość w %, przez co na canvasie rysunek stał gdzie indziej niż na stronie). `tXRDEnB9y` (Stado) Scale 0,8, a w krokach efektu scrolla skala zostaje 1 (na stronie obie skale się mnożą, więc 0,8 w obu miejscach daje 0,64).
+- W projekcie zastane i opublikowane razem z tą zmianą (nie robił ich ten wątek, pewnie ręczne zmiany Piotra): `view-switch-bar` na Phone gap 8 i padding dolny 24 (było 12 i 28), styl Sans na telefonie 14 px (było 15), ciaśniejsze menu w szablonie na telefonie.
+
+### 2026-12-25 · Work, telefon: odstęp od kreski do obrazków w Grid 28 px - ✅ (wartość Piotra, zastępuje 40 px)
+- Wykonanie (ED Official, tylko Phone): `view-switch-bar` `p9JAqmb4w` padding dolny 28 (było 40), a `works-list` `uUEzf1run` padding górny 12, żeby widok List miał dalej 40 px. Desktop i Tablet bez zmian.
+- Sekcja Intro ma stałe 85vh, więc przełącznik, kreska i rysunki stoją teraz 12 px niżej, a obrazki zostały w miejscu.
+
+### 2026-12-25 · ED Official: publikacja po każdej zmianie, bez pytania - ✅
+- Piotr: „Publikuj po zmianach”, a na pytanie, czy publikować samemu po każdej kolejnej zmianie bez pytania: „Tak”. Dotyczy tylko ED Official, nie ED robocze. Zasada w `CLAUDE.md` projektu.
+- Opublikowane tego dnia (wersja `5c087dba4`): od poprzedniej publikacji zmieniła się tylko strona Work (kreska pod Grid / List i odstęp do obrazków na telefonie). Sprawdzone na żywo w rozmiarze telefonu, widoki Grid i List: kreska na tej samej wysokości w obu, odstęp od długiej kreski do obrazków 40 px.
+
+### 2026-12-25 · Work, telefon: mniejszy odstęp od kreski do obrazków w widoku Grid - ✅ (obejrzane na canvasie, bez Preview)
+- Prośba Piotra. Wartość dobrał Claude: od długiej kreski pod Grid / List do pierwszych obrazków 40 px (było 60).
+- Wykonanie (ED Official, tylko Phone): `works-columns` `c71iNjLDr` padding górny 0 (było 20). Zostaje 40 px z paddingu dolnego `view-switch-bar` `p9JAqmb4w`, wspólnego z widokiem List, dlatego lista się nie przesunęła. Desktop i Tablet bez zmian.
+
+### 2026-12-25 · Work, telefon: kreska pod Grid / List bliżej napisu - ✅ (obejrzane na canvasie, bez Preview)
+- Prośba Piotra: na telefonie kreska pod aktywnym napisem trochę bliżej. Wartość dobrał Claude.
+- Wykonanie (ED Official, tylko Phone): `active-underline` pod Grid `KLzatwPsr` i pod List `m7JJyr3cM` mają bottom 3 px (było 0), czyli kreska 3 px wyżej: ok. 4,5 px pod literami zamiast ok. 7,5 px. Desktop i Tablet bez zmian.
+
+### 2026-12-25 · Favicona: 6b-12 wgrana do ED Official - ✅ decyzja
+- Piotr wybrał 6b-12: biała zaokrąglona ramka, czarny kontur głowy z większymi falkami (obrys na zewnątrz), czarne rysy.
+- Wgrana w ustawieniach strony ED Official (wersja główna) jako PNG 64 × 64, ten sam plik dla jasnej i ciemnej karty. Wcześniej favicony nie było. Na żywo pojawi się dopiero po publikacji.
+- Źródło: `content/favicona/runda-5/6b-12.svg`. Osobnej ikony na ekran telefonu (Apple Touch Icon) nie ma.
+
+### 2026-12-24 · Framer, robocza 4: zakładka Client z logotypem po lewej - ✅ zbudowana (25.12), 🟡 zleceniodawca do potwierdzenia u Ewy
+- Prośba Piotra: Client to zleceniodawca pracy, po lewej stronie zakładki jego logotyp (najlepiej SVG). To początek dopracowania czterech zakładek (Client, Specifications, Press, Location), mają być atrakcyjne wizualnie.
+- **Słoneczny Stwór:** organizatorem projektu „Zmiany zachodzą w ciszy i świetle. Nowa sztuka nad Wisłą” (2026) jest **Centrum Myśli Jana Pawła II**, a nie miasto. Współfinansowanie: m.st. Warszawa; dofinansowanie: MKiDN, Fundusz Promocji Kultury; Zarząd Zieleni to jeden z partnerów. Źródła: https://www.centrumjp2.pl/zmiany-zachodza-w-ciszy-i-swietle/ i https://waw4free.pl/informacja-2749-zmiany-zachodza-w-ciszy-i-swietle-nowa-sztuka-nad-wisla. Żadne nie mówi wprost „zleceniodawca”, dlatego na stronie jest „Organiser”. Potwierdza Ewa.
+- Wpisane w zakładce: Organiser / Co-funded by / Partner (zamiast „[to be added]”).
+- Komponent `JXG_7P92N`: nowe zmienne obrazka „Logo (po lewej)” `R0N75jbZd` (280 px) i „Logo na telefonie (nad tekstem)” `A5WIWcCDA` (260 px, ustawiać tylko na Phone). Puste = nic się nie pokazuje, więc pozostałe zakładki i robocza 3 wyglądają jak wcześniej. Kierunek układu sterowany zmienną nie działał na Phone, stąd dwie zmienne.
+- Logotyp: czarna wersja SVG `content/logo/klienci/cmjp2-warszawa-black.svg`, wycięta z oficjalnej księgi znaku (paczka „organizator”, https://www.centrumjp2.pl/informacje_prasowe/). Bez dopisku „20 lat”. Księga (2.3) wymaga, żeby przy wydarzeniach organizowanych przez Centrum był obok znak „instytucja kultury m.st. Warszawy” z syrenką, minimum 1 cm wysokości; u nas ok. 61 / 57 px. Centrum udostępnia paczkę do materiałów projektów ze swoim udziałem; zgody na stronę artystki paczka wprost nie opisuje, więc przed publikacją warto, by Ewa zapytała Centrum. Nie brać logo z vectorseek.com: stary znak.
+- Znak promocyjny Warszawy: gdyby był potrzebny, zasady użycia trzeba sprawdzić na um.warszawa.pl/waw/markawarszawa (strony nie dało się odczytać automatycznie).
+
+### 2026-12-24 · Nagrody za prace: nazwa sekcji Publications na razie bez zmian - ✅ (Piotr)
+- Piotr: sprawdzić, ile prac ma nagrody; jeśli dużo, kiedyś zmienić nazwę sekcji na „Awards and Publications” (woli ją od „Publications and Awards”). Na razie nie zmieniać.
+- Wynik: 1 praca z nagrodą (Do siebie) i 1 wygrana w konkursie (Herd), do tego nagroda Entry za całokształt studiów. Źródła: `content/awards-press.md`.
+- 🟡 Propozycja Claude: to za mało na zmianę nazwy. Nagrodę pokazać przy samej pracy, a zbiorczo jako krótką listę w bio na About. Framer bez zmian.
+
+### 2026-12-24 · Favicona 6b z samym konturem (runda 5) - ✅ wybrane 6b-12 (2026-12-25)
+- Piotr: białe tło, czarne rysy, a falki grzywy jako sam obrys tej samej grubości co rysy, na zewnątrz albo na środku krawędzi.
+- Sprawdzone: obrys na środku (6b-11) prawie dotyka brwi i zlewa się z nimi w 16 px, więc lepszy jest obrys na zewnątrz.
+- 6b-10 biała ramka, obrys na zewnątrz · 6b-11 to samo, obrys na środku · 6b-12 większe fale · 6b-13 bez ramki · 6b-14 bez ramki, większe fale · 6b-15 odwrócona (biały kontur na czerni).
+- SVG: `content/favicona/runda-5/`, obrazek i PNG 64 px: folder projektu `ewa-dabrowska/favicona/runda-5-6b-kontur/`. Rekomendacja Claude: 6b-13 z wersji konturowych, 6b-2 ogółem. Nic nie wgrane do Framera.
+
+### 2026-12-24 · Favicona: kierunek 6b, dziewięć wariantów (runda 4) - 🟡 Piotr wybiera
+- Piotr wybrał kierunek 6b (twarz z falbanką grzywy) i poprosił o warianty: odwrócone kolory na czarnym tle, część w ramce z zaokrąglonymi rogami jak w 4a-5c.
+- 6b-1 dotychczasowa bez ramki · 6b-2 biała głowa na czarnej ramce · 6b-3 czarna głowa, biała ramka z czarnym obrysem · 6b-4 czarna głowa na białej ramce · 6b-5 sam kontur · 6b-6 biała grzywa, czarna twarz · 6b-7 większe fale · 6b-8 zbliżenie zza rogu · 6b-9 głowa wschodząca od dołu.
+- SVG: `content/favicona/runda-4/`, obrazek i PNG 64 px: folder projektu `ewa-dabrowska/favicona/runda-4-6b/`. Rekomendacja Claude: 6b-2. Nic nie wgrane do Framera.
+
+### 2026-12-24 · Kurs Klika przeczytany w całości, skrót w `kurs-klika.md` - ✅ (prośba Piotra)
+- Piotr: Claude ma znać cały kurs, żeby nie prostować później swoich odpowiedzi. Przed odpowiedzią „jak to zrobić we Framerze”, „co mówi kurs” albo „nie da się” sprawdzić `kurs-klika.md`, a przy budowaniu otworzyć całą lekcję.
+- **Sprostowanie powodu zasady „bez kodu” (16.12):** kurs nie zabrania kodu (M3 8.06-8.10) i nie ma tego w 21 warunkach zaliczenia. Zasada dalej obowiązuje jako wybór Piotra, dopóki sam jej nie zmieni.
+- Lista różnic między kursem a naszymi ustaleniami: `kurs-klika.md` → „Kurs a nasze ustalenia”. Strona we Framerze bez zmian.
+
+### 2026-12-24 · Przyciski i linki: zasady z lekcji 7.07 i 7.08 obowiązują - ✅ przyjęte (Piotr), podział elementów 🟡 propozycja
+- Piotr: zapamiętać wszystkie zasady z tych lekcji na czas robienia przycisków. Pełna lista i podział: `design-system.md`, sekcja „Przyciski i linki - zasady”.
+- Propozycja: sam tekst dostaje styl linku, a tekst z ikoną, ramką lub kreską jest komponentem ze stylem „Button”. Razem 4 style tekstowe (Sans, Button, Serif M, Serif L); zastępuje propozycję 3 stylów z wpisu niżej. Na stronach nic nie zmienione.
+
+### 2026-12-24 · Favicona tylko czarno-biała (runda 3) - ✅ zasada, 🟡 wybór wersji czeka
+- Piotr: nie chce kolorów w wariantach favicony, ma być monochromatyczna, czarno-biała. Złote wersje z rund 1 i 2 odpadają.
+- Wersje 4a-6c przerobione na czystą czerń i biel, numery te same. 4b i 5b to odwrócone 4a i 5a, 4c ma twarz bez obrysu (wyznaczają ją promienie). 6a, 6b, 6c mają osobny plik na ciemny motyw.
+- SVG: `content/favicona/runda-3/`, PNG 64 px i obrazek: folder projektu `ewa-dabrowska/favicona/runda-3-czarno-biala/`. Rekomendacja Claude: 6b. Nic nie wgrane do Framera.
+
+### 2026-12-24 · Przyciski i linki: spójne stany i mało stylów tekstowych - zasada (Piotr)
+- Przyciski i linki mają w miarę możliwości zachowywać się tak samo na hover i na klik i mieć stany: **default, hover, focus, pressed**. Wygląd ujednolica Piotr sam; brakujących stanów na razie nie dodajemy.
+- Kurs Klika, lekcja **7.08** („AI w pracy z typografią”): osobny styl tekstowy na etykiety przycisków to dobra praktyka (w lekcji nazywa się „Action”), a stylów ma być jak najmniej; różnicę, np. kolor, ustawia się na warstwie. Lekcja **7.07**: styl linku ma stany domyślny, hover i current. **Sprostowanie (24.12):** pressed jest w kursie w M2 4.07 i M3 6.03, focus w M4 1.04 (klawiatura) i M3 7.06 (pola formularza). Wcześniejsze zdanie, że nic o nich nie ma, było błędne.
+- Framer: komponent ma natywnie warianty hover i pressed. Wariantu focus w komponencie nie ma (jest tylko w polach formularza), więc własny wygląd focus trzeba osobno przemyśleć (zasada „bez kodu”).
+- Stan na 24.12: elementy klikalne używają 7 stylów (Sans, Sans Medium, Sans Link, Sans Breadcrumb, Sans S, Serif M, Serif L), żaden nie jest ustawiony ręcznie. **Propozycja, czeka na Piotra:** zejść do 3: nowy „Button” (16 px, telefon 15) na wszystkie etykiety, Serif M (mail, zakładki), Serif L (tytuł w Previous / Next).
+- Hover mają: Explore Works, Go Back, okruszek All Works, All works, Tile button (bez wariantu „Bez ramki”), kopiowanie maila. Pressed ma tylko kopiowanie maila. Własnego focus nie ma nic.
+
+### 2026-12-24 · Framer, ED Official: strona Design „Buttony” ułożona według wyglądu - ✅ zrobione (prośba Piotra)
+- Strona `MKTuKN2Vf`, ramka `nIye_EWX4` (nagłówek „Linki i przyciski”). 8 sekcji: 1 nawigacja, 2 sam tekst, 3 tekst z odręcznym podkreśleniem, 4 tekst i ikona bez ramki, 5 rozwijany wiersz, 6 sama ikona, 7 ramka z samą ikoną, 8 ramka z ikoną i tekstem.
+- Przy każdym elemencie: styl tekstowy, rozmiar, miejsce, stany (ma / brak) i komponent albo czerwony dopisek „Do zrobienia: komponent”. Zastępuje układ z wpisu niżej.
+- Previous / Next: klikalna jest cała ramka (strzałka, napis i tytuł pracy), nie tylko strzałka.
+
+### 2026-12-24 · Framer, ED Official: folder „Buttony” w Assets i strona Design „Buttony” - ✅ zrobione (prośba Piotra)
+- Assets → Components → **Buttony** `RZE414gIS`: Tile button (pill) `LYr1HoRY6` (z folderu Work), Intro Subtext `vTPnZsDE8` (z folderu Home), Copy email button `pbBiJejav` (był luzem). Nowe komponenty przycisków dodawać tam. hamburger i navi-top zostają w Navigation.
+- Strona Design **Buttony** `MKTuKN2Vf` (ramka `nIye_EWX4`, 1200 px, niewidoczna na opublikowanej stronie): wszystkie przyciski i linki. Komponenty to żywe instancje; stany hover to odłączone kopie z ustawionymi kolorami, bo instancja nie pokazuje wariantu hover; linki spoza komponentów (sekcja „Linki i przyciski, które nie są komponentami”) to kopie. Po zmianie na stronie kopie i stany hover trzeba poprawić ręcznie.
+- Bez linku na 24.12: mail, Instagram, Facebook, EN / PL i Site credits w stopce, „Read more” i ikony social na Home.
+- W folderze Assets → Workspace leży podlinkowany z ED robocze Tile button (pill) `E7fEczoqfDCC5Tpc6Di6`, bez żadnego użycia. Nie usunięty, do decyzji Piotra.
+
+### 2026-12-24 · Framer, Home sekcja 2: strzałka przy „View selected works” zostaje bez zmian (decyzja Piotra)
+- Piotr zauważył, że strzałka przesuwa się przy pojawianiu. W ustawieniach: wariant 2 (ze strzałką) włącza się od znacznika `Ll1pKa3l5`, zaraz po starcie, a cała instancja `FmsctfxQ7` jedzie z y 16 px do 0 i z krycia 0 do 1 w trakcie scrolla przez `fCvZbz_QZ` (20vh). Ustalone z ustawień, nieobejrzane w Preview.
+- Propozycja (najpierw napis, potem strzałka w miejscu) odłożona: „na razie nie zmieniajmy nic w tej strzałce”.
+
+### 2026-12-24 · Framer, robocza 4: przybliżenie drugiego zdjęcia na telefonie cofnięte - temat na później (decyzja Piotra)
+- Piotr: „Nie przybliżaj na razie. Później wrócimy.” Phone `KtEwCtgEr` wróciło do 0,72, wyśrodkowane w pionie, ostrość X 55%; kadr 4:5 zostaje. Wpis niżej o przybliżeniu 1,5× nieaktualny. Temat jest w backlog.md.
+
+### 2026-12-24 · Framer, robocza 4: drugie szerokie zdjęcie na telefonie bliżej, stwór wyżej - ✅ zbudowane (uwaga Piotra)
+- Piotr: stwór był za nisko, za dużo nieba. W pliku pod stworem jest tylko wąski pas trawy, więc samo przesunięcie w górę odsłoniłoby pustkę; kadr jest 1,5 raza bliżej i ucina niebo.
+- Tylko Phone, `KtEwCtgEr`: proporcja 0,48, przypięcie do dołu -24 px (zapas na paralaksę, ruch bez zmian), ostrość X 53%. Zastępuje 0,72 / 55% z wpisu niżej.
+- Plik ma 2000×1333 px; na telefonach o ekranie 3x może być lekko miękki. Większy oryginał by pomógł.
+
+### 2026-12-24 · Framer, robocza 4: wyższe kadry (4:5) dwóch szerokich zdjęć na telefonie - ✅ zbudowane (zgoda Piotra)
+- Powód: kadr 16:9 był na telefonie za niski. Różne kadry tego samego zdjęcia na różnych ekranach są OK (art direction), bez nowych plików.
+- Tylko Phone: wrappery `IxbJJnMId` i `VwVocFS5J` proporcja 0,8 (358 × 447 px zamiast 358 × 201). Desktop i Tablet bez zmian (16:9).
+- Zdjęcia w środku mają proporcję 0,72, żeby został zapas na paralaksę (ok. 25 px z góry i z dołu; ruch -18 / 0 / 8 px bez zmian). Punkt ostrości w poziomie: zdjęcie 1 = 33%, zdjęcie 2 = 55%.
+- Pliki we Framerze to pełne 3:2 (4445×2964 i 2000×1333), 16:9 robi tylko ramka. Do sprawdzenia w Preview: ruch paralaksy.
+
+### 2026-12-24 · Framer, robocza 4: galeria na telefonie jedno zdjęcie pod drugim - ✅ zbudowane (decyzja Piotra)
+- Piotr wolał zdjęcia jedno po drugim zamiast powiększania do pionowego kadru. Tylko Phone; Desktop i Tablet bez zmian (przewijanie w bok).
+- Phone: 4 zdjęcia na całą szerokość kolumny (358 px przy ekranie 390), odstęp 16 px, bez przycinania (zdjęcie 4 ma własną proporcję 1,36, reszta 1,5). Odstęp od zakładek 80 px.
+- Na Phone wyłączone: sticky, wysokość 210vh, przesuw w bok, pasek postępu i 2 kotwice (ukryte). Strona jest krótsza o ok. 730 px na canvasie.
+
+### 2026-12-24 · Framer, robocza 4: przegląd Tablet i Phone - ✅ poprawki
+- Zdanie pod pierwszym zdjęciem stało bliżej górnego zdjęcia (Tablet 96 / 193 px, Phone 56 / 85). Teraz równo: Tablet 145 / 144, Phone 71 / 70 (padding `z1TtDPScI` 105 / 144 i 47 / 70). Wysokość sekcji ta sama, więc paralaksa i galeria się nie przesunęły.
+- Phone: napis „Next project” był wcięty względem tytułu; blok `Ai4GYPw6G` ma teraz wyrównanie do lewej jak Previous.
+- Desktop bez zmian (porównany przed i po). Reszta układu na obu rozmiarach w porządku, animacji w Preview nie sprawdzono.
+- Propozycja powiększenia zdjęć galerii do pionowego kadru na Phone odrzucona; Piotr wybrał zdjęcia jedno pod drugim (wpis wyżej).
+
+### 2026-12-24 · Framer, nowy styl „Serif Statement (roboczy)” - ✅ (prośba Piotra)
+- Styl `rUQ4NsN7M` z ustawień zdania pod pierwszym zdjęciem na robocza 4: Instrument Serif 28 / 32 / 24 px, interlinia 130 / 140 / 130%, wyśrodkowany, Text Black, tag p. Przypisany do `sHMbGknbc` na 3 rozmiarach, wygląd bez zmian.
+- Leży w Assets → Text Styles → folder „fonty robocze” `cMbWcaX_C`. Dopisek „(roboczy)” na życzenie Piotra; po akceptacji zmienić nazwę i przenieść do Body.
+
+### 2026-12-24 · Framer, robocza 4: luźniejsza interlinia zdania pod pierwszym zdjęciem - do oceny (prośba Piotra)
+- Zdanie „The sculpture is a homage…” `sHMbGknbc`: Desktop (28 px) i Phone (24 px) 120% → **130%** (najpierw 135%, zmniejszone po porównaniu z innymi systemami: Carbon 1,29, GOV.UK 1,25). Tablet (32 px) miał już 140%, zostaje. Efekt linia po linii i rozmiary bez zmian.
+- Tekst nie miał presetu (ustawienia na warstwie), więc zmiana jest tylko na robocza 4; robocza 2 i 3 mają nadal 120%. Rozmiary Tablet i Phone są jak w Serif M, różni się tylko Desktop (28 zamiast 36). Tekst ma teraz własny styl, patrz niżej.
+
+### 2026-12-24 · Framer, zakładki odsłaniane dolną krawędzią - do oceny w Preview (prośba Piotra)
+- Piotr: treść zakładki nie ma się „pojawiać”; dolna krawędź ma zsuwać się w dół i odsłaniać to, co już tam leży.
+- Komponent „Zakładka (akordeon)” `JXG_7P92N`, natywnie: warianty Zamknięta `ZylExiuru` / Otwarta `iYH6xpwqH`. Ramka „treść” `fL9J8WEIX` ma w obu opacity 100% (było 0 w zamkniętej), Overflow Clip i treść wyrównaną do góry; różni się tylko wysokość: 0 / auto. Padding dolny 40 px przeniesiony z „treści” na główną ramkę wariantów, żeby zamknięta treść miała naprawdę 0 px (inaczej tekst wystawałby w paddingu). **Od 27.12 padding jest wewnątrz treści, patrz „równe odstępy nagłówka od kresek”.**
+- Bez zmian: przejście 0,5 s [0.65, 0, 0.35, 1], ikona plus/minus, efekt wejścia zakładek przy scrollu.
+- Komponent jest wspólny, więc zmiana działa na robocza 3 i robocza 4 (po 4 zakładki). Sprawdzone na screenach zamknięte i otwarte, 3 rozmiary; ruchu w Preview nie sprawdzono.
+
+### 2026-12-24 · ED Official: robocza 4 - jedna para Previous / Next i niższa stopka - ✅ zbudowane, 🟡 ruch do sprawdzenia w Preview
+- Piotr: Previous / Next w Preview się dublują (para ze strony jedzie w górę, spod spodu wychodzi druga ze stopki). Stopka na stronie projektu ma być niższa, ustawienia animacji poklatkowej bez zmian, obrazek ma po prostu mniej urosnąć. Prosił o pomoc w decyzji, czy Previous / Next mają być w stopce.
+- Decyzja (Claude, za zgodą kierunku od koordynatora): Previous / Next tylko raz, w treści strony, nie w stopce. Robocza 3 i jej szablon bez zmian (tam dubel został).
+- Nowy szablon tylko dla robocza 4: „Navi-Footer (robocza 4 - niższa stopka)” `gPOasLPSY` (kopia `N_JvsmWJG`; Desktop `kZmQjiWeq`, Tablet `fbLXgXRjK`, Tablet landscape `u9NLSvYa_`, Phone `NhdZ2lI5J`).
+- Framer nie umie „100vh minus X”. Obejście: stopka `X1L72KaFM` dalej 100vh, ale jej góra to pusty pasek `cuSkggBP_` (145 px Desktop, 136 px Tablety, na telefonie ukryty). Na stronie sekcja `RoGdgo7Lo` ma stałą wysokość 335 / 295 px, a tor `ZnD2LbTpL` w środku jest wyższy i wystaje pod nią dokładnie o wysokość paska. Napisy (sticky) zatrzymują się 20 px od góry, biel dojeżdża do 40 px pod nimi i koniec, szara stopka zajmuje resztę ekranu.
+- **Zależność:** wysokość paska = wysokość napisów (wrapper `FFhiuqHjS`) + 25 px. Zmiana wielkości napisów = poprawić pasek w szablonie. Wysokość sekcji = górny padding toru + 175 px.
+- Obrazek: kontrolki komponentu wideo bez zmian. Ramka `cA9gB67T6` ma na Desktopie wysokość 45vh, a wideo `hP8VFAHyr` proporcje 3:2 i max 100% szerokości, więc w niskim oknie obrazek maleje w całości (bez przycięcia) i trzyma prawą krawędź. Min. wysokość stopki 725 px (Desktop, Tablet landscape), było 820.
+- Telefon: bez zmian (zwykły układ, bez sticky).
+- Sprawdzone: zrzuty szablonu (4 rozmiary) i strony (3), model końca strony w przeglądarce dla 1440×780, 1440×900, 1920×950. W oknie niższym niż 725 px napisy na samym końcu uciekają trochę ponad ekran. Niesprawdzone: Preview Framera (brak dostępu).
+
+### 2026-12-24 · ED Official: Previous / Next przy stopce tylko na stronie pojedynczego projektu - ✅ zasada
+- Piotr (rozmowa głosowa): „chcę mieć te previous i next w stopce, tylko i wyłącznie na tej stronie wybranego projektu”.
+- **Zmiana tego samego dnia:** na robocza 4 Previous / Next są w treści strony, nad stopką, a nie w szablonie (wpis wyżej). Żadna stopka nie powinna ich mieć; zostają jeszcze tylko w szablonie robocza 3.
+- Sprawdzone (stan przed zmianą): Previous / Next ma tylko szablon `N_JvsmWJG` (robocza 3 i 4). Home, About, Work, `/work/:slug`, strony testowe (`eXZyJj6ik`) i robocza 2 (`ZHcRxIssE`) mają stopkę bez nich.
+- Jak pilnować: nie dodawać Previous / Next do wspólnego szablonu `eXZyJj6ik` i nie ustawiać `N_JvsmWJG` na innych stronach. Przy przenoszeniu gotowego układu na docelową stronę projektu (`/work/:slug`) użyć szablonu niższej stopki `gPOasLPSY`, a nie zmieniać wspólnego. Previous / Next są w treści strony, więc można je podpiąć pod CMS.
+
+### 2026-12-24 · ED Official: Sun Creature robocza 4 (ta sama strona, czysta struktura) - ✅ zbudowana, 🟡 ruch do sprawdzenia w Preview
+- Prośba Piotra: spojrzeć na stronę jak na płaski obrazek, zbudować ją logicznie od zera według kursu, bez zbędnych stacków i kolumn; wygląd i wszystkie efekty bez zmian. Nazwa od Piotra: robocza 4.
+- Strona `/sun-creature-robocza-4` (`l1K1vu7_z`; Desktop `GZUDM37Ln`, Tablet `JtWn81hyr`, Phone `DLiWQQWz3`). Powstała z kopii robocza 3, przebudowanej według nowego planu, żeby ustawienia efektów przeszły bez przepisywania. Robocza 3 bez zmian. Drzewo i kotwice: `framer-map.md`.
+- 70 warstw zamiast 176 (82 z nich to ścieżki ukrytej kreski ziemi, bez nich było 94); 0 ukrytych na Desktopie zamiast 87.
+- Usunięte: trzy kolumny intro z ukrytym rysunkiem, rokiem i ziemią; podwójny stack i spacer przy zdaniu; kolumna i sticky wokół pionowego zdjęcia (nie dawały ruchu, bo zdjęcie wyznacza wysokość wiersza); zapasowe zdjęcie; stary licznik i odcinki karuzeli; osobna ramka linii postępu; osobna kotwica paralaksy zdjęcia 1 (celem jest teraz sama sekcja intro).
+- Zostały celowo: kolumna opisu (Framer nie przyjmuje szerokości `fr` na warstwie sticky), 2 maski napisów intro, 3 kotwice scrolla, odstęp 160 px pod Previous / Next (droga sticky; padding by nie zadziałał).
+- Tagi: jeden H1 w treści strony (tytuł EN). Tytuł PL, zdanie, opis i tytuły Previous / Next to P; wygląd bez zmian.
+- Szablon wspólny z robocza 3 (`N_JvsmWJG`). Za zgodą Piotra (2026-12-24) tytuły w kopii Previous / Next w stopce zmienione z H1 na P, wygląd bez zmian: robocza 4 ma razem ze stopką jeden H1. W treści robocza 3 zostały dwa dodatkowe H1 (`Ros4doc1V`, `hKe4oF6Bf`), strona nieruszana jako wersja do porównania. Wysokość intro (408 / 400 / 340) dalej musi się zgadzać ze strefą navi w szablonie.
+- Sprawdzone: zrzuty całej strony na 3 rozmiarach (Desktop identyczny co do piksela, na Tablecie i Phone tylko przesunięcia rzędu 1 px), porównanie ustawień efektów. Niesprawdzone: ruch na żywo i szerokości powyżej 1200.
+
+### 2026-12-24 · ED Official: nowa strona Sun Creature robocza 3 (wariant E z Figmy) - ✅ (Preview do sprawdzenia)
+- Piotr: „Wdróż wariant E do Framera jako osobną nową stronę”. Wzór: Figma E.D. Web, węzeł 981:2 (tylko Desktop 1200).
+- Strona `/sun-creature-robocza-3` (`c71vWsLff`, „Sun Creature (robocza 3, wariant E, bez CMS)”) to kopia robocza 2 z własną kopią szablonu „Navi-Footer (robocza 3 - navi spychany zdjęciem)” (`N_JvsmWJG`). Robocza 1 i 2 bez zmian.
+- Intro / strefa navi (`D8Kj7u6YQ`) / kotwica paralaksy (`K9R3KTZUA`): 80vh Desktop, 70vh Tablet i Phone (równe).
+- Details: nagłówek (tytuł Serif S, h2; metryczka Sans) i opis przeniesione z drugiej sekcji Statement (usunięta) do kolumny informacji (sticky, top 100). Opis nowym stylem **Serif XS** 20/20/18 (Piotr wiedział, że dojdzie jeden styl). Padding sekcji 200 / 120 / 80 u góry.
+- Tabs section `wBsb_Pnyr`: 4 instancje komponentu „Zakładka (akordeon)”: Client, Specifications (otwarta: Material Reed, Year 2026, Dimensions [to be added]), Press, Location (Łąki Golędzinowskie meadows by the Vistula, Warsaw). Brakujące dane jako „[to be added]”, nic nie wymyślone.
+- Gallery `f1mehH7uG`: natywna karuzela (snap, bez pętli), 5 zdjęć 960×640 (T 600×400, P 300×200), wychodzi do prawej krawędzi ekranu. Pasek postępu: odręczna linia + odcinki z `carousel_dots` (aktywny ciemny), licznik `aktywna / wszystkie` ze zmiennych karuzeli. Na canvasie licznik pokazuje „1 /”, a odcinków 3 - liczba stron liczy się dopiero na żywo: sprawdzić w Preview.
+- Project navigation `aOXDFuTbQ`: Previous project „To Myself” (Do siebie), All works (`/work`), Next project „Rain Dance” (Taniec deszczu) - z pól Previous / Next work w CMS, linki do stron prac. Zdjęcie na hover - nie (tylko pomysł).
+- Bez kodu. Tekst opisu nadal roboczy (z Płanetnika), współautorstwo Jana Sajdaka niepotwierdzone.
+
+### 2026-12-24 · Figma, wariant E: odstęp nad zakładkami i pasek postępu - ✅ (prośba Piotra)
+- Tabs section: górny padding 160 zamiast 120 (tyle samo co nad galerią). Pasek postępu pod galerią na całą szerokość kolumny (1120 zamiast 910), licznik „1 / 5” pod paskiem.
+
+### 2026-12-24 · Figma, wariant E: opis pracy szeryfem - 🟡 propozycja (rozmiar do potwierdzenia)
+- Piotr: szeryf służy do opowiadania, więc opis w kolumnie sticky raczej w Instrument Serif. Opis `981:31`: Instrument Serif 20 / 130% zamiast Sans 16. Nazwa (Serif S 24) i metryczka (Sans 16) bez zmian.
+- 24 px (Serif S) Piotr uznał wcześniej za za duże, a 20 px sam ustawił w swojej makiecie `961:366`. We Framerze nie ma stylu 20 px, więc po akceptacji potrzebny byłby nowy (zasada w `typografia.md`: Instrument Serif od ok. 22 px w górę).
+
+### 2026-12-24 · Figma: wariant E strony projektu - 🟡 propozycja (czeka na ocenę Piotra)
+- Prośba Piotra: przy opisie dyskretniejsza nazwa „Sun Creature” (kolejne powtórzenie), odrobinę większa niż tekst; w tej sekcji bez rysunku stwora, bo kolumna z tekstem będzie sticky; pod galerią pasek postępu z B.
+- Ramka **E - Dyskretna nazwa** `981:2`, kopia D (D bez zmian): nazwa Serif S 24 zamiast Serif L 48, rysunek usunięty (nowe miejsce czeka na wybór z 5 pomysłów; pomysły 2 i 3 odpadają, bo są w tej sekcji), pasek postępu z B.
+- **Sprostowanie:** pasek postępu da się zrobić bez kodu. Wbudowany efekt **Carousel** we Framerze udostępnia numer aktywnego zdjęcia i powtarzane znaczniki (przewodnik Framera „Carousel”, sprawdzony 24.12, jeszcze nie zbudowany). Pasek składa się wtedy z odcinków i przeskakuje zdjęcie po zdjęciu, nie płynnie. Wcześniejsza uwaga „wymagałyby kodu” (wariant D) jest nieaktualna co do paska.
+
+### 2026-12-24 · Figma: 5 pomysłów na rysunek stwora na stronie projektu - 🟡 propozycja (Piotr wybiera)
+- Fragmenty pod wariantami na stronie „projekty”, warianty A-D bez zmian: 1 Wschód zza zdjęcia `980:2`, 2 Grzywa w tle `980:19`, 3 Zza pionowego zdjęcia `980:53`, 4 Na linii zakładek `980:87`, 5 Na końcu galerii `980:144`. Zbiorczy zrzut: pliki projektu `ewa-dabrowska/makieta-sun-creature/stwor-5-pomyslow.png`.
+- Rekomendacja Claude: 1. Wszystkie do zrobienia bez kodu; przy innej skali potrzebny osobny plik SVG z dopasowaną grubością kreski (Framer skaluje kreskę razem z grafiką), dla każdej pracy osobno.
+
+### 2026-12-24 · Figma: wariant D strony projektu - 🟡 propozycja (czeka na ocenę Piotra)
+- Prośba Piotra: zakładki oraz previous / next z A, zdjęcia w galerii z B, inne miejsce rysunku stwora niż pod wyśrodkowanym tekstem, mniejszy opis, inny odstęp po drugim szerokim zdjęciu, prostsze strzałki.
+- Ramka **D - Rysunek przy opisie** `974:2` (strona „projekty”), kopia A; A, B, C bez zmian. Rysunek w lewej kolumnie pod opisem, stopy równo z dołem pionowego zdjęcia (skala 1,2). Opis: Sans 16 zamiast Serif S 24. Odstęp szerokie zdjęcie → tytuł: 200 zamiast 140. Galeria bez licznika i paska postępu (wymagałyby kodu). Strzałki z prostym ogonkiem.
+
+### 2026-12-24 · Figma: 3 warianty strony projektu (Sun Creature 1200) - 🟡 propozycja (Piotr wybiera)
+- Prośba Piotra: po drugim szerokim zdjęciu tytuł, autorzy, miejsce, rok i opis, po prawej pionowe zdjęcie; niżej otwierane zakładki Client, Specifications, Press, Location; galeria pozioma ze scrollem w prawo; na końcu poprzedni / następny projekt.
+- Strona „projekty” (`961:3`), kopie ramki `961:366` (oryginał bez zmian), bez auto layoutu: **A - Spokojna lista** `972:2` (akordeon na całą szerokość, równe zdjęcia, duże linki), **B - Zakładki pod zdjęciem** `972:197` (akordeon w prawej kolumnie, tekst sticky, okładki), **C - Zakładki poziome** `972:382` (rząd zakładek, rytm pion-poziom, rysunki prac). Góra strony i stopka wspólne.
+- Rekomendacja Claude: A (najprostszy do zbudowania bez kodu przed 31.12 i na telefonie).
+- Dane z CMS: reed, 2026, Warsaw; poprzednia „To Myself”, następna „Rain Dance”. Brakuje (TODO od Ewy): klient, wymiary, prasa, link do mapy. W makiecie oznaczone szarym „[to be added]”.
+- Screena ze stylem zakładek nie było w wiadomości ani w pliku; użyty akordeon z rysowanymi liniami ze stopki.
+
+### 2026-12-23 · Sun Creature (robocza 2): pasek dopasowany do intro 80vh na Desktopie - ✅
+- Piotr ręcznie zmienił intro `MKz6PLqVY` na Desktopie na 80vh. Strefa paska `d8XO0yf5e` (szablon, Desktop) i kotwica paralaksy `OU1xFvW0F` (Desktop) też 80vh, żeby pasek ruszał w górę dokładnie przy zetknięciu ze zdjęciem. Tablet, Tablet landscape i Phone dalej 70vh wszędzie.
+
+### 2026-12-23 · Figma: statyczna makieta Sun Creature 1200 - ✅ (czeka na obejrzenie przez Piotra)
+- Prośba Piotra: strona „Sun Creature (robocza 2, bez CMS)” z ED Official (`c1PyIzF6U`) przeniesiona do Figmy, strona „projekty” (`961:3`), ramka „Sun Creature - Desktop 1200” (`965:2`, 1200 x 7775). Teksty edytowalne, zdjęcia i rysunki jako osobne warstwy.
+- Założenia: ekran 1200 x 800 (intro 640 = 80vh, Statement i stopka 800), zdjęcia z paralaksą w położeniu neutralnym, film w stopce jako pierwsza klatka.
+- To zdjęcie stanu z 23.12: nie synchronizuje się z Framerem. We Framerze nic nie zmieniono.
+
+### 2026-12-23 · Sun Creature (robocza 2): typografia sekcji Statement - ✅
+- Piotr: nazwa projektu, informacje pod nią i opis mają mieć własne style. Użyte istniejące style, bez nowych: tytuł **Serif L** (48/40/32, tag h2, bo H1 jest w intro), metryczka (autorzy; miejsce · rok) **Sans** (16/16/15, p), opis **Serif M** (36/32/24, bez zmian).
+- Układ w `JQIn93b8t`: nowa ramka „nagłówek (tytuł + metryczka)” `XYQvPjGdL` (odstęp 12, Phone 8) z ramką „metryczka” `bJKxyeW7h` (odstęp 2); odstęp nagłówek → opis 40 (Phone 32). Ręczne rozmiary 20/15 px w metryczce zastąpione stylem. Usunięta pusta ramka `nl8VuCJc3`. Treści i oryginał w Gallery bez zmian.
+
+### 2026-12-23 · Sun Creature (robocza 2): miejsce i rok w Statement - ✅
+- Piotr: w warstwie `hqKpikYJu` (sekcja Statement) po „Warsaw, Poland” kropka, a za nią 2026. Tekst: „Warsaw, Poland · 2026” (kropka w połowie wysokości, na stronie nie było innego separatora). Warstwa nie jest podpięta pod CMS. Tablet i Phone dziedziczą. Rok 2026 z CMS (pole Year).
+- Wyszukane na prośbę Piotra: opis Słonecznego Stwora ze zrzutów to tylko zdanie z Locations „A work on the Łąki Golędzinowskie meadows by the Vistula in Warsaw.” (EN). Description w CMS pusty w Official i robocze. Statement na robocza 2 opiera się na tekście Płanetnika.
+
+### 2026-12-23 · ED Official: pasek nawigacji znów chowa się przy scrollu w dół - ✅ (Preview do sprawdzenia)
+- Piotr (rozmowa głosowa): górny pasek ma się chować w górę przy scrollu w dół i wracać przy scrollu w górę. Cofa decyzję z 2026-12-21.
+- W `Overrides/FooterReveal.tsx` (`withNaviReveal`) przywrócona linia `else if (y > lastY + 1) setShown(false)`. Reszta bez zmian (na stopce pasek widoczny, wariant Navi footer).
+
+### 2026-12-23 · Favicona, runda 2: numery 4, 5 i 6 - 🟡 propozycja (Piotr wybiera)
+- Piotr z 10 propozycji wybrał do dopracowania numery 4, 5 i 6. Każdy ma teraz trzy wersje (a, b, c): mniej promieni, grubsze linie.
+- Plansza: https://claude.ai/artifact/V2gGBTBJqi9c7MEEwUdjoB. SVG: `content/favicona/runda-2/`, PNG 64 px: folder projektu `ewa-dabrowska/favicona/runda-2/`.
+- Rekomendacja Claude: 6b (twarz z pofalowanym brzegiem), a jeśli mają być promienie, to 5a. Nic nie wgrane do Framera.
+
+### 2026-12-23 · Favicona z głową Słonecznego Stwora: 10 propozycji - 🟡 propozycja (Piotr wybiera)
+- Piotr: ciekawie umieszczona głowa stwora, cała albo wycinek, mocno uproszczona, bo favicona jest malutka.
+- Plansza: https://claude.ai/artifact/LFE5eSKwQsLQNX7uEGoxXs. Pliki SVG: `content/favicona/`, skrypty: `tools/favicona/`, PNG 64 px: folder projektu `ewa-dabrowska/favicona/pliki/`.
+- Rekomendacja Claude: nr 6 „Sama twarz” (najczytelniejsza w 16 px), druga nr 5 „Wschód” (z grzywą).
+- Rozmiary: karta przeglądarki 16 px (ostre ekrany 32 px); Framer zaleca PNG 64 × 64, można dodać osobną wersję na jasny i ciemny motyw (Site Settings → General).
+- Nic nie wgrane do Framera. Po wyborze: dopracować jedną wersję i wgrać do ED Official.
+
+### 2026-12-22 · Kopie Home A, B, C: ten sam sticky cytat - ✅ (czeka na obejrzenie w Preview)
+- Piotr: „dodaj ten efekt sticky też na tych kopiach”. Ustawienia takie same jak na Home (dwa wpisy niżej), komponent słów `P64NhqemE` wspólny.
+- Ramka cytatu / słowa (sticky) / znaczniki / koniec: A `b2LnoVrrs` / `x8ailkUv6` / `EOLFUdght` / `rONzhDpJm`; B `mA5aZfrTE` / `aagOv89u2` / `hidiGBOik` / `GZsZ9j26f`; C `vwxiJSX88` / `DoDXCrr78` / `bR4pVeuOx` / `H54u0LelM`.
+- **B: cytat nie nachodzi na duży rysunek.** Przy szerokości 1200 kończy się na dole zdjęcia, do rysunku zostaje ok. 150 px (wyliczone z układu).
+- Rysunki i wiersze bez zmian (zrzuty na trzech szerokościach). Pełnego scrolla w Preview nie sprawdzono, nic nie opublikowane.
+
+### 2026-12-22 · Home, cytat: przypięcie kończy się na dole zdjęcia - ✅ (czeka na obejrzenie w Preview)
+- Piotr: cytat jechał na sam dół całej sekcji, ma zatrzymać się przy zdjęciu. Na końcu dolna krawędź liter bez ogonków ma się zrównać z dolną krawędzią zdjęcia (prośba dotyczyła `/about`, na Home zrobione tak samo). **Zastępuje opis drogi sticky, znaczników i tempa we wpisie niżej.**
+- `about-quote` `Gao9VgtXv` (komputer): już nie sticky, proporcje 1,5 (jak zdjęcie), więc ma zawsze wysokość zdjęcia. **Sticky (top 84) jest teraz stack słów `ag6D4yGhE`**, wysokość **76 px** = od góry tekstu do linii bazowej drugiego wiersza; ogonki wystają poza ramkę (overflow visible, nie przycinać).
+- Znaczniki przeniesione do `about-quote`: `jm6NZqkg5` top -84, bottom 160 (= 76 + 84), ostatni slot 1.76fr, czyli ostatnie słowo startuje na 85 % drogi, jak na /about. Nowy `eaTdblo8K` (`quote-word-end`, bottom -20, wys. 180) trzyma słowa białe do końca.
+- Inna wysokość tekstu lub kadr zdjęcia = poprawić 76 / 160 / 180 albo proporcje `about-quote`. Tablet i telefon bez zmian (proporcje wyłączone, wysokość auto).
+- Odstępy: Piotr miał wrażenie, że urosły. Porównanie z kopiami `/home-test-a` i `-b`: odstępy i paddingi takie same na trzech szerokościach, wysokość sekcji jak przed zmianą (1404 / 1726 / 1106), więc nie było czego przywracać.
+- **Wariant B rysunków:** cytat nie schodzi już poniżej zdjęcia, więc rysunek obok listy Practice (poniżej dołu zdjęcia) nie nachodzi na niego.
+
+### 2026-12-22 · Home, cytat w ciemnej sekcji About: sticky + słowa po kolei - ✅ (czeka na obejrzenie w Preview)
+- Piotr: cytat „Every blade of grass is worth attention. Every love needs courage.” ma zatrzymywać się u góry ekranu, a słowa mają się pojawiać po kolei, jak w drugiej sekcji `/about`. Zrobione na prawdziwej Home w ED Official, natywnie, bez kodu, nic nie opublikowane.
+- **Komputer (od 1200 px):** ramka `about-quote` `Gao9VgtXv` jest sticky, `positionStickyTop` **84 px** (24 px pod paskiem 60 px, jak na /about). Słowa rozjaśniają się z 25 % do pełnej bieli.
+  - Słowa: stack `ag6D4yGhE` „cytat - słowa (rozjaśniają się ze scrollem)” w `about-quote`, 11 instancji komponentu „Słowo cytatu Home (jasne / białe)” `P64NhqemE` (kopia `GaHOswr6g` z białym tekstem; warianty `eS0i3hPM_` / `Y1KOcY6PL`). Gap „0px 6px” = naturalna spacja, maxWidth 500 łamie cytat po „attention.”.
+  - Znaczniki: `jm6NZqkg5` „znaczniki cytatu - droga sticky” w `photo-block` `c6JZzpI9i`, absolute, top **-84**, bottom 0, 11 slotów fr (`quote-word-1…11`), ostatni 18.9fr. Ostatnie słowo rozjaśnia się po ok. 335 px scrolla (okno 1200), gdy zdjęcie wyjeżdża z ekranu; tempo ok. 34 px na słowo.
+  - Zmiana sticky top o X = top `jm6NZqkg5` o -X. Tempo = zmiana fr ostatniego slotu (większe = szybciej).
+- **Gdzie kończy się przypięcie:** cytat odkleja się, gdy jego dół zrówna się z dołem prawej kolumny (dół „Read more”), czyli jedzie obok zdjęcia i całej listy Practice (ok. 800 px drogi przy oknie 1200).
+  **Wariant B rysunków:** duży rysunek pod cytatem w lewej kolumnie nachodziłby na jadący cytat. Trzeba włożyć go do `about-quote` (jedzie razem z cytatem) albo skrócić drogę sticky tak, żeby kończyła się nad rysunkiem.
+- **Tablet i telefon:** bez sticky, bo wszystko jest w jednej kolumnie i cytat wjechałby na zdjęcie. Zwykły tekst `qt9sZsl_v` z natywnym Text Effect (słowa po kolei przy wejściu na ekran), jak na /about na telefonie. Dawne wjeżdżanie całego cytatu od dołu (appear) usunięte, żeby efekty się nie nakładały.
+- Zmiana treści cytatu = zmienić `qt9sZsl_v` (tablet, telefon) i instancje słów (komputer).
+- Układ obejrzany na canvasie na trzech rozmiarach. Zrzut z Framera w pozycji przewiniętej pokazał 3 pierwsze słowa jasne, zgodnie z wyliczeniem. **Pełnego scrolla w Preview nie sprawdzono** (przeglądarka Claude nie jest zalogowana do Framera).
+- Kopie `/home-test-a, -b, -c`: efekt dodany później tego samego dnia (wpis wyżej).
+
 ### 2026-12-22 · Ewa na About: mruganie zamiast machania ręką - 🟡 propozycja
 - Piotr: „zamiast machania ręką zrób, żeby co jakiś czas mrugała naturalnie oczami”.
 - Szkic: `tools/ewa-machanie/mruganie.html` (podgląd: https://claude.ai/artifact/PQ1rkMLywJe3k5TxfFnbKy). Ręka na biodrze jak na stronie.
@@ -20,13 +1654,25 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Bez zmian: strzałki rysowane pod „Explore Works” i „View selected works” oraz strzałka w przycisku „See the work” (6 px, to przycisk).
 
 ### 2026-12-22 · Home, grafiki liniowe w ciemnej sekcji About: trzy szkice - 🟡 (czeka na wybór Piotra)
-- Piotr zgodził się na szkice (pierwszy ekran i latające kafelki bez grafik). We Framerze nic nie zmienione.
+- Piotr zgodził się na szkice (pierwszy ekran i latające kafelki bez grafik).
 - Szkice (komputer, telefon, cała strona Home): https://claude.ai/artifact/VX7TjHtae4G8rhyjQdVqPf; kopia w plikach projektu `ewa-dabrowska/home-grafiki-liniowe/`.
   - **A:** mały biały rysunek przy każdym wierszu Practice, stoi na kresce wiersza. Wiersze 96 px zamiast 69 (telefon 78 zamiast 58). Rekomendacja Claude: bez nowej animacji i załatwia też urozmaicenie wierszy.
   - **B:** jeden duży rysunek w pustej lewej kolumnie pod cytatem, zmienia się po najechaniu na wiersz; na telefonie stały. Sticky cytat musi zatrzymać się nad rysunkiem.
   - **C:** cztery rysunki na wspólnej linii ziemi pod całą treścią, przed stopką. Wiersze bez zmian. Sekcja ok. 110 px dłuższa.
 - Rysunki z `content/ikony/`: herd (Land Art), lezaca-bogini (Sculpture), wirowanie (Drawing & stop-motion), singers-from-cered (Sound). Do Sound brakuje własnego rysunku: Singers from Cered to w bazie Land Art, użyte zastępczo.
 - Przy wdrożeniu: wektory Framera, kreski białe (token Paper), kontur ok. 1,6 px, bez własnej linii ziemi (jest nią kreska wiersza).
+- **Kopie w ED Official (22.12, prośba Piotra „pokaz kazdy na kopii strony home”).** Prawdziwa Home bez zmian, nic nie opublikowane. Trzy strony robocze (draft):
+  - `/home-test-a` `SwS7N2FTV`: rysunki SVG w wierszach, padding wierszy 34 (telefon 26).
+  - `/home-test-b` `tfPoltmG2`: lista Practice jako osobny komponent „Home test B - lista z rysunkiem” `FbCsNSJWn` (6 wariantów: 01-04 zmieniane przez Mouse Enter na wierszu, Tablet, Telefon bez hovera). Ostatni najechany rysunek zostaje. Na tablecie i telefonie stały rysunek nad Practice (`uoPEMGTJy`).
+  - `/home-test-c` `NMd2fVzcP`: ramka „rysunki na linii ziemi” `HVIW5PIrA`, większy dolny padding sekcji.
+  - Obejrzane na canvasie (komputer, tablet, telefon). **Hover i scroll niesprawdzone w Preview** (przeglądarka Claude nie jest zalogowana do Framera). Kopie mają ten sam sticky cytat co prawdziwa Home (dodany później, 22.12). Wdrażać na aktualnej Home, nie podmieniać jej kopią. Cytat kończy przypięcie na dolnej krawędzi zdjęcia, więc rysunek w B (stoi niżej, przy liście Practice) na niego nie nachodzi.
+- **D, czwarty wariant (22.12, prośba Piotra na bazie C):** `/home-test-d` `Z7aw4yPZB`. Practice jako cztery kolumny na całą szerokość: duży numer z kropką (Serif XL), tytuł (Serif S), pod nim rysunek na kresce. Rekomendacja Claude: teraz D zamiast A.
+  - About-wrapper `YfJmDqPhK` jest pionowy: ramka „cytat i zdjęcie” `qUws5Q6lm`, pod nią `practice` `OznDEwoxD` (siatka `rmNy3RFUS`: komputer i tablet 4 kolumny, telefon 2 x 2) i „Read more”.
+  - Kolumny pojawiają się po kolei: Appear Effect na Scroll Target, znaczniki „znacznik kolumny 01…04” w `practice` (co 100 px na komputerze, 90 na tablecie). Większy odstęp znaczników = kolejna kolumna później.
+    Na prośbę Piotra (22.12) kolumny wjeżdżają od dołu ekranu: start y 400 px, bez zanikania, 1,4 s, opóźnienie 0 / 0,15 / 0,3 / 0,45 s. About-wrapper musi mieć przycinanie (clip), bo chowa kolumny przed wjazdem.
+  - Singers from Cered: boczne postacie obniżone w SVG, żeby wszystkie trzy stały na kresce (w C dwie wiszą).
+  - Obejrzane na canvasie, **scroll niesprawdzony w Preview**.
+- Po wyborze: wdrożyć na prawdziwej Home, potem usunąć cztery kopie i komponent testowy.
 
 ### 2026-12-21 · Machanie: kierunek = wariant C, poza jak na szkicu Piotra - ✅
 - Piotr: „C jest chyba najbliżej”, ale moment machania ma wyglądać jak na jego szkicu: ramię (3) przy ciele, łokieć nisko
@@ -3086,12 +4732,12 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Decyzja:** sekcja `Footer` (`Ov5Codofq`, z paskiem `footer-bar` `DzU_jFctR`) przeniesiona z Home do szablonu układu **Navi-Footer** (`eXZyJj6ik`), pod miejsce na treść strony. Efekt odsłaniania (stopka przyklejona do dołu, treść strony przesuwa się nad nią) działa na wszystkich stronach z tym szablonem.
 - **Wyzwalacz paska stopki - uniwersalny:** dwa niewidoczne znaczniki w szablonie: `footer-hide-marker` (`B46I6veIi`, na samej górze strony, absolutny) → wariant Hidden; `footer-reveal-marker` (`xfdIBTeRH`, 1 px tuż nad stopką) → wariant Visible. Na Phone warianty Phone Hidden/Visible. Stary znacznik w About (`joioBQhKQ`) usunięty. Opóźnione chowanie (0,8 s) bez zmian.
 - **Szablon dostał breakpointy** Tablet (`HP104kvZB`) i Phone (`t7lbln2xD`). Nadpisania stopki z Home (paddingi, układ, rozmiary wideo itd.) przeniesione ręcznie. Padding paska górnego: Tablet 18 20, Phone 12.
-- **Kolor paska górnego per strona:** zmienna szablonu **Navi variant** (`KHTnUqNBl`, domyślnie Navi white) podpięta pod `top-bar` w szablonie (`k71iw8WZV`). Na `/projects` ustawione Navi black; zdublowany pasek tej strony (`wKkClCKKJ`) usunięty.
+- **Kolor paska górnego per strona:** zmienna szablonu **Navi variant** (`KHTnUqNBl`, domyślnie Navi black od 2026-12-28, wcześniej Navi white) podpięta pod `top-bar` w szablonie (`k71iw8WZV`). Na `/projects` ustawione Navi black; zdublowany pasek tej strony (`wKkClCKKJ`) usunięty.
 - **Wymóg dla każdej strony z tym szablonem:** główny kontener treści musi mieć pełne tło, `position: relative` i `zIndex` 8 (wyżej niż stopka - 4), inaczej stopka prześwituje. Ustawione: Home `Main` (`s4sW0h3St`) tło Ink, `/projects` `main` (`xOk9Itpre`) tło Paper + zIndex 8. Szablon ma tło Ink, więc strona bez własnego tła treści będzie czarna.
 - **Do sprawdzenia w podglądzie:** na screenshotach stron z canvasu w miejscu stopki widać czarny obszar (canvas nie renderuje przyklejonej stopki z szablonu); sam szablon pokazuje stopkę poprawnie.
 - **Powód:** prośba Piotra - stopka uniwersalna dla wszystkich stron.
 - **Poprawka (tego samego dnia):** w podglądzie pasek stopki się nie wysuwał. 1-px znacznik `footer-reveal-marker` zastąpiony strefą `footer-reveal-zone` (`ynT8ZuSzj`): absolutna, wysokość 100vh, `bottom: 20px` - pokrywa ostatni ekran strony, więc aktywuje się ~20 px przed końcem przewijania. Hipoteza: 1-px znacznik przy maksymalnym scrollu stał dokładnie na krawędzi ekranu i nie łapał się jako „minięty”. Jeśli to nie pomoże, druga możliwość: cele przewijania w szablonie nie działają w opublikowanej stronie - wtedy znaczniki muszą być na każdej stronie.
-- **Rozwiązanie końcowe (tego samego dnia) - pasek stopki przez override kodowy:** strefa/znaczniki nie zadziałały. Ustalone na opublikowanej stronie: węzły w szablonie renderują się bez `id`, a efekt „scroll do celu” w szablonie wskazujący węzeł strony Framer przyjmuje, ale przy publikacji pomija (w kodzie strony brak sekcji). Zmienna szablonu typu scroll section też odrzucana. Dlatego `footer-bar` (`DzU_jFctR`, wszystkie breakpointy) ma teraz **code override `withFooterReveal`** (plik `Overrides/FooterReveal.tsx`) zamiast efektu scrolla: gdy do końca strony zostaje ≤ 120 px, przełącza wariant Hidden → Visible (Desktop i Phone); dalej w górę wraca Hidden. Animacja i opóźnione chowanie (0,8 s) zostają z przejść wariantów komponentu. Nie potrzeba żadnych znaczników na stronach - działa na każdej stronie z szablonem. Znaczniki stron i szablonu usunięte; nieużywana zmienna szablonu „Footer trigger” (`btjw9EtZ_`) do skasowania ręcznie. Sprawdzone Playwrightem na żywej stronie: `/` i `/projects`, 1440/810/390 - wysuwa się na dole, nie chowa przy krótkim powrocie, chowa po dłuższym, wysuwa ponownie.
+- **Rozwiązanie końcowe (tego samego dnia) - pasek stopki przez override kodowy:** strefa/znaczniki nie zadziałały. Ustalone na opublikowanej stronie: węzły w szablonie renderują się bez `id`, a efekt „scroll do celu” w szablonie wskazujący węzeł strony Framer przyjmuje, ale przy publikacji pomija (w kodzie strony brak sekcji). Zmienna szablonu typu scroll section też odrzucana. (Nieaktualne, 24.12: zmienna sekcji w szablonie działa, kurs M3 6.05, u nas „Navi biały od sekcji”.) Dlatego `footer-bar` (`DzU_jFctR`, wszystkie breakpointy) ma teraz **code override `withFooterReveal`** (plik `Overrides/FooterReveal.tsx`) zamiast efektu scrolla: gdy do końca strony zostaje ≤ 120 px, przełącza wariant Hidden → Visible (Desktop i Phone); dalej w górę wraca Hidden. Animacja i opóźnione chowanie (0,8 s) zostają z przejść wariantów komponentu. Nie potrzeba żadnych znaczników na stronach - działa na każdej stronie z szablonem. Znaczniki stron i szablonu usunięte; nieużywana zmienna szablonu „Footer trigger” (`btjw9EtZ_`) do skasowania ręcznie. Sprawdzone Playwrightem na żywej stronie: `/` i `/projects`, 1440/810/390 - wysuwa się na dole, nie chowa przy krótkim powrocie, chowa po dłuższym, wysuwa ponownie.
 - **Publikacja:** Piotr pozwolił publikować Heavy Professionals bez pytania („możesz publikować do woli”, 2026-12-07) - do testów na żywej stronie.
 
 ## 2026-12-07 - Herd: opis miejsca podkreślony i klikalny (Google Maps)
@@ -3876,7 +5522,7 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 
 ## 2026-12-21 - „Leżąca bogini” → „Rzeźby kameralne”
 
-- **Decyzja (Piotr):** praca zmienia nazwę. W CMS: Title i Original title „Rzeźby kameralne”, Title (EN) „Chamber Sculptures”, alt-teksty (Cover, Gallery, rysunek) poprawione. Slug i Key zmienione na `rzezby-kameralne` (adres /projects/rzezby-kameralne; decyzja Piotra na karcie).
+- **Decyzja (Piotr):** praca zmienia nazwę. W CMS: Title i Original title „Rzeźby kameralne”, Title (EN) „Chamber Sculptures” (od 2026-12-28 „Small-Scale Sculptures”), alt-teksty (Cover, Gallery, rysunek) poprawione. Slug i Key zmienione na `rzezby-kameralne` (adres /projects/rzezby-kameralne; decyzja Piotra na karcie).
 
 ## 2026-12-21 - Rzeźby kameralne: galeria z 10 zdjęciami małych rzeźb
 
@@ -3986,8 +5632,643 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   - Budowa: overlay ma 1 px szerokości i jest odsunięty o -20000 px (treść wraca o +20000), żeby jego niewidoczne pole nie blokowało sąsiednich wierszy. Jeden trigger otwiera tylko jeden overlay, więc grafikę otwiera osobna przezroczysta warstwa „graphic trigger” `j4x5AmxFJ`. Treść overlayów widoczna tylko w Active. `onMouseLeave` jest też w Rest, bo inaczej przy szybkim ruchu wiersz potrafił zostać podświetlony (komponent na `/work` ma leave tylko w Active).
   - Pozycja zdjęcia: zmienna „Image shift (px)” od środka wiersza (Desktop 20151, Tablet 20103); na ekranach szerszych niż 1200 zdjęcie stoi do ok. 65 px bardziej w lewo niż na `/work`.
   - Sprawdzone na skompilowanym komponencie z Framera w lokalnej stronie testowej (1200 i 810 px: pod nav, środek, dół, szybki przejazd, scroll bez ruchu myszy, klik). Preview we Framerze NIE sprawdzony. Strona wybrana po najechaniu nie zmienia się w trakcie samego scrolla.
+- (cd., Piotr, 2026-12-22 wieczorem) **Większe zdjęcie i grafika na hover, tylko Desktop:** zdjęcie 240×161 → 320×215, grafika 170×161 → 227×215 (left 216 → 204). Rozmiar dobrał Claude. Zmienione na `/work` (zrzut Piotra był z Work) i tak samo na szkicu `/hover-ostateczny`. Tablet bez zmian (240×161): ma osobne warianty w obu komponentach, `C4xY4LEcY` „Rest tablet” `yyOLI6glY` / „Active tablet” `ngNGxoTqK`, `cAdTYz5rJ` `Lp9qkVX1G` / `HqDjZsrdI`; wybrane w instancji na Tablecie. W oknie węższym niż ok. 1370 px zdjęcie zachodzi na rok w sąsiednich wierszach (do ok. 28 px przy 1200). Szkic „(auto)” sprawdzony po zmianie na stronie testowej (1200, 1650, 810 px): nie wchodzi pod nawigację, mieści się przy dole. Na `/work` nadal chowa się pod nawigacją, do czasu przeniesienia wersji „(auto)”; Piotr jeszcze nie zdecydował.
+- (cd., Piotr, 2026-12-25) **Lista na Work: strona zdjęcia zależy od miejsca na ekranie.** Zasada w `design-system.md` („Zasady przy rozbudowie”). Wdrożone na `/work` i na szkicu `/hover-ostateczny`, zastępuje pytanie o przeniesienie wersji „(auto)”.
+  - Dwa komponenty w wierszu, widoczność według numeru wiersza: 1-4 „hover ostateczny (auto)” `cAdTYz5rJ` (`/work` `GDnz7L5mr`, szkic `jCf8QTKPA`), od 5 „hover ostateczny (auto, nad wierszem)” `lR3o7bmaK` (`/work` `ls3BbgQ4Z`, szkic `d_h3W0AmC`). Na Phone oba ukryte. Stary `U4igR1g1e` na `/work` ukryty, nie usunięty.
+  - **Zmiana wyglądu wiersza (tekst, kolory, tło, strzałka) musi trafić do OBU komponentów.**
+  - Jak działa zapas na nawigację: Overlay przerzuca się dopiero przy krawędzi okna i nie zna paska 60 px. Dlatego w `lR3o7bmaK` overlay jest wyższy (299 px, Tablet 224) i ma Scale 0,72, czyli na ekranie widać 215 / 161 px. Framer skaluje go od strony wiersza, więc odstęp 12 px zostaje, a nad zdjęciem jest niewidoczny zapas ok. 84 / 63 px. Nie zmieniać Scale ani wysokości osobno. „Image shift (px)” jest tu dzielony przez 0,72 (27988, Tablet 27921).
+  - Sprawdzone na skompilowanych komponentach na stronie testowej (1200, 1650, 810 px): pod nav, środek, dół, wiersz częściowo u dołu, szybki przejazd, scroll bez ruchu myszy, klik. Wiersze 1-4 przy samym dole ekranu przeskakują nad wiersz. Preview i opublikowana strona NIE sprawdzone; nic nie opublikowano.
+- **Poprawka 2026-12-25 (obrazki na hover niewidoczne na opublikowanej stronie):** Overlay miał Z Index 3, a ramka Main na `/work` ma Z Index 8 i białe tło, więc obrazki otwierały się pod stroną. Wszystkie 4 Overlaye (`snoMHatzS`, `jDYZtxEAF`, `dxO9FE17P`, `fkxmHZDaW`) mają teraz Z Index **9** (nad Main 8, pod nawigacją 10). Sprawdzone na opublikowanej `/work` z wymuszonym Z Index 9, z prawdziwymi zdjęciami: 1440 i 1024 px. Sama poprawka czeka na publikację Piotra. Wbudowana przeglądarka Claude otwiera opublikowany adres (z listy domen projektu), więc hovery sprawdzać na prawdziwej stronie, nie na stronie testowej.
+- **2026-12-26 (Piotr): większe zdjęcia i grafiki na hover, Desktop i Tablet.** Rozmiar dobrał Claude (+ok. 18 %). Desktop: zdjęcie 320×215 → **376×253**, grafika 227×215 → **267×253**; Tablet: zdjęcie 240×161 → **282×190** (grafiki na tablecie nadal nie ma). Prawa krawędź zdjęcia bez zmian, urosło w lewo i w dół/górę. „Image shift (px)”: `cAdTYz5rJ` 20123 / tablet 20082, `lR3o7bmaK` 26831 / tablet 26776. W `lR3o7bmaK` Scale Overlayów 0,72 → **0,75** (też w efekcie), a wymiary w środku dzielone przez 0,75; dzięki temu zapas na nawigację został jak był. Zmienione na `/work` i szkicu. Sprawdzone: zachowanie na stronie testowej (1200, 1440, 810), wygląd na opublikowanej `/work` z podstawionymi rozmiarami (1440, 834). Przy dolnej krawędzi ekranu wiersze 1-4 pokazują obrazki nad wierszem, gdy pod nim się nie mieszczą (tak samo jak wcześniej). **Opublikowane 2026-12-26 (wersja `3a4951b74`)** i obejrzane na żywo (1440 i 834 px): rozmiary i strony się zgadzają, wszystkie 22 zdjęcia i grafiki się wczytują.
+- **2026-12-26 (Piotr): zdjęcia na hover trochę bardziej na prawo, Desktop i Tablet.** Przesunięcie o **28 px** (wartość Claude), grafika bez zmian. „Image shift (px)”: `cAdTYz5rJ` **20151** / tablet **20110**, `lR3o7bmaK` **26868** / tablet **26813** (zastępuje wartości z wpisu wyżej). Przy oknie 1440 zdjęcie kończy się 11 px przed latami; w węższych oknach i na tablecie zasłania lata w sąsiednich wierszach. Opublikowane (wersja `441705aff`), sprawdzone na żywo 1440 i 834 px.
+- 2026-12-27 (Piotr): **hover listy Work - zdjęcia jeszcze bardziej w prawo, grafiki w lewo.** Zdjęcie: komputer +130 px, tablet +75 px;
+  grafika liniowa: komputer -48 px (na tablecie grafiki nie ma). „Image shift (px)” (`/work` i szkic): A komputer **20281**, A tablet **20185**,
+  B komputer **27041**, B tablet **26913**; pozycja grafiki od lewej: A **20152 px**, B **26869.3 px**. Zastępuje wcześniejsze wartości.
+  Skutek: na komputerze zdjęcie zasłania lata w sąsiednich wierszach, strzałki i lokalizacje zostają widoczne. Zasada wiersze 1-4 pod / 5+ nad bez zmian.
+  Opublikowane (`2e9362c6e`), sprawdzone na żywo: 1200, 1280, 1920 i 834 px.
+- 2026-12-27 (Piotr): **lista Work na telefonie ma górną kreskę nad pierwszym wierszem.** Warstwa `top-line` w wierszu jest na telefonie
+  zawsze widoczna (komputer i tablet: dalej ukryta w pierwszym wierszu), więc kreska zostaje też po zmianie kolejności prac. Opublikowane (`8af6e3d0c`).
+- 2026-12-28 (Piotr: „przesun troche w prawo moze 40px”): **hover listy Work, tylko komputer - zdjęcia 40 px w prawo**, przy wszystkich pracach.
+  „Image shift (px)” na `/work`: A **20321** (było 20281), B **27094** (było 27041, bo skala 0,75: 40 / 0,75 = 53). Tablet (20185 / 26913),
+  telefon i grafiki liniowe bez zmian. Z wyliczenia (pomiary z 27.12): przy oknie 1200 px od zdjęcia do strzałek zostaje ok. 12 px, przy 1440 ok. 130 px;
+  bardziej w prawo przy 1200 już się nie zmieści. **NIEOPUBLIKOWANE**, hover niesprawdzony w Preview (przeglądarka Claude niezalogowana do Framera).
+- 2026-12-28 (Piotr): **hover listy Work - zdjęcia i grafiki 24 px dalej od wiersza**, odstęp 12 → **36 px**, komputer i tablet, pod i nad wierszem.
+  Overlay Offset Y w `cAdTYz5rJ` (`snoMHatzS`, `jDYZtxEAF`): 36, w `lR3o7bmaK` (`dxO9FE17P`, `fkxmHZDaW`): -36. Zasada z 25.12 działa dalej:
+  gdy zdjęcie nad wierszem zaczynałoby się wyżej niż ok. 84 px od góry okna, pokazuje się pod wierszem, też 36 px od niego.
+  Sprawdzone lokalnym testem na komponentach pobranych z Framera (1200, 1920, 810 px). **NIEOPUBLIKOWANE**, w Preview niesprawdzone.
+- 2026-12-28 (Piotr): **hover listy Work - odstęp zdjęć i grafik od wiersza 36 → 28 px**, żeby zdjęcie zasłaniało cały rok w sąsiednim wierszu
+  zamiast go przecinać. Overlay Offset Y: `cAdTYz5rJ` 28, `lR3o7bmaK` -28 (komputer i tablet). Zastępuje 36 px z tego samego dnia.
+  Obie krawędzie zdjęcia mijają cyfry o co najmniej 4 px (tablet 3 px), pod i nad wierszem; test lokalny: 810, 1100, 1200, 1440, 1920 px.
+  Uwaga: przy zmianie wysokości wiersza (Serif S, padding), zdjęcia albo odstępu policzyć to od nowa. W dopuszczalnym zakresie jest ok. 22-32 px.
+  Przy najszerszym tablecie (ok. 1190-1199 px) prawa krawędź zdjęcia wypada równo z końcem roku. **NIEOPUBLIKOWANE**, w Preview niesprawdzone.
+- 2026-12-28 (Piotr, rozmowa głosowa: „trochę w prawo”): **hover listy Work - wszystkie grafiki liniowe 32 px w prawo, tylko komputer.**
+  Left warstwy „line graphic”: `cAdTYz5rJ` `Cneiz70M8` 20152 → **20184**, `lR3o7bmaK` `y0deUq831` 26869,3 → **26912** (32 / 0,75).
+  Uwaga: warianty Active (`mz310D2zu…`, `nEc9giQDr…`) mają własną wartość, zmieniać oba. Wartość dobrał Claude: przy 40 px rysunki dotykałyby
+  kolumny z miejscem w oknie 1200 px. Wyjątek: Herd (najszerszy) w oknach węższych niż ok. 1280 px lekko dotyka tej kolumny nogami ostatniego prosiaka.
+  Zdjęcia i odstęp 28 px bez zmian. Test lokalny na komponentach (1200-1920 px). **NIEOPUBLIKOWANE**, w Preview niesprawdzone.
+- 2026-12-28 (Piotr: „jeszcze 40 px w prawo”): **hover listy Work - grafiki liniowe kolejne 40 px w prawo, tylko komputer** (razem 72 px tego dnia).
+  Left „line graphic” (Rest i Active): `cAdTYz5rJ` **20224**, `lR3o7bmaK` **26965,3**. Tablet i zdjęcia bez zmian.
+  Skutek w wąskich oknach: Herd zachodzi na nazwy miejsc do ok. 1340-1355 px szerokości, a do ok. 1280 px także m.in. Crawlers, Little Flames,
+  Billboard, Singers from Cered. Szerzej nic nie zachodzi. Propozycja (niewdrożona, decyzja Piotra): mniejsze przesunięcie tylko
+  w oknach 1200-1360 px, przez dodatkowy breakpoint i wariant. **NIEOPUBLIKOWANE**, w Preview niesprawdzone.
 - Stan szkicu przed wdrożeniem: `/work` i strony `/test-hover-1` … `8` bez zmian. Sprawdzone na canvasie D/T/P; Preview niesprawdzony (przeglądarka Claude nie jest zalogowana do Framera).
 
+## 2026-12-22 - Home, „Discover the art on site”: ostatnia pineska znika, gdy sekcja wyjeżdża
+- Prośba Piotra: kiedy cała sekcja zaczyna wyjeżdżać do góry, ostatnia pineska (Kłos, „Bug Meadow, Poland”) razem z dymkiem zanika do 0 %. Przy przewijaniu w górę wracają.
+- **Wykonanie (natywnie):** w map frame `R9mXNEqJ8` nowe warianty **„Variant 3 - koniec (bez pinezki)”** `Fbc9OsgnS` (Desktop/Tablet) i **„… (Phone)”** `GCSA5_KtC` = kopie Variant 3 / Variant 3 (Phone), w których pineska Kłos i jej ramka dymka mają opacity 0, przejście tween 0,4 s bez opóźnienia, a dymek ma wyłączone kliknięcia (pointer events: none), żeby niewidoczny link nie działał.
+- Cel scrolla: spacer `Z9WQGTWHJ` w tile 4 (100vh, elementId `locations-koniec`). Jego góra mija górę ekranu dokładnie wtedy, gdy kończy się przypięcie sekcji. W Scroll Variant instancji mapy (Desktop `sfWs_OIYt`, Tablet `eVsIWaTfQsfWs_OIYt`, Phone `oDR5W1m24sfWs_OIYt`) ostatnia pozycja (wcześniej zdublowany tile4 → V3) to teraz spacer → nowy wariant.
+- Do sprawdzenia w Preview: czy moment zanikania zgadza się z początkiem wyjeżdżania sekcji.
+
+## 2026-12-22 - About, sekcja 2: sticky lead kończy na linii bazowej = dół zdjęcia
+
+- **Decyzja (Piotr):** na koniec przypięcia dolna krawędź liter bez ogonków w ostatnim wierszu leadu ma leżeć równo z dolną krawędzią zdjęcia; ogonki (g, p) schodzą niżej. Sposób: „najprościej, najlogiczniej, zgodnie z dobrymi praktykami”.
+- **Wykonanie:** wiersz `Zl7x1yq0C` „The Artist - tekst + zdjęcie” dostał padding-bottom 11 px (Tablet 12 px, Phone 0). Sticky kończy się na dolnej krawędzi wiersza, więc tekst zjeżdża o tyle niżej niż zdjęcie - dokładnie o odstęp między linią bazową a dołem ramki tekstu (zmierzone na zrzutach: Desktop 10,6 px przy 36 px / 120 %, Tablet 12,2 px przy 32 px / 140 %).
+- Bez transformacji, bez stałych wysokości, bez zmian w tekście i w znacznikach animacji (ich piny liczą się od dołu wiersza). Pozycja startowa tekstu bez zmian. Nic nie przycina ogonków (wiersz i kolumna mają overflow visible). Skutek uboczny: odstęp pod zdjęciem do wierszy Media większy o 11 / 12 px.
+- Zmiana wielkości lub interlinii stylu „Serif M” = przeliczyć ten padding.
+- Niesprawdzone w przewijanym Preview.
+
+## 2026-12-22 - Work, widok List: linia ziemi pod grafikami chowa się jak w Grid
+
+- **Decyzja (Piotr):** linia w intro ma się chować przy scrollu tak samo w obu widokach. Zastępuje decyzję z 2026-12-15 („bar-line nie ma znikać w widoku List”).
+- **Wykonanie:** jedna linia dla obu widoków: `WFixoUnFc` widoczna zawsze (D/T/P, wcześniej tylko gdy View ≠ list), jej efekt scrolla bez zmian (znika po 30 px, wraca na górze). Osobna, stała linia listy `om5ycbTjT` ukryta, nieusunięta. Krótkie podkreślenie pod Grid / List bez zmian.
+- Sprawdzone: ustawienia warstw i zrzuty intro w widoku Grid na D/T/P. Ruch w widoku List do sprawdzenia w Preview.
+
+## 2026-12-23 - Robocza strona Sun Creature bez CMS (ED Official)
+- Nowa strona /sun-creature-robocza („Sun Creature (robocza, bez CMS)”, id LW0SfS6lT, layout Navi-Footer): kopia strony Work detail z treścią Słonecznego Stwora wpisaną na sztywno (teksty, grafika, zdjęcia, 4 zdjęcia galerii bez powtórzeń z listy CMS). Breakpointy Desktop/Tablet/Phone z tymi samymi nadpisaniami co szablon. Strona CMS bez zmian. Prośba Piotra - miejsce do eksperymentów z układem strony pracy.
+- Tło sekcji intro: zdjęcie Słonecznego Stwora na tle drzew (9RUMSngN8e8B3glL99Flo5tZ5M.jpg, to samo co na Home), na całą szerokość, także pod paskiem nawigacji (pasek jest fixed). Do decyzji: czytelność tytułu i rysunku na zdjęciu.
+- Pasek nawigacji na tej stronie: nowy roboczy wariant komponentu navi-top „Navi przezroczysty (robocza)” (aGdmyu3q8, kopia „Navi white” z przezroczystym tłem, elementy białe), wybrany tylko na /sun-creature-robocza przez kontrolkę szablonu „Navi variant”. Inne strony bez zmian. Tło strony ustawione jak w szablonie CMS (token qchUt9AVM). Uwaga: biały pasek zniknie nad białymi sekcjami przy scrollu - do decyzji.
+- Zmiana tła intro (prośba Piotra): zamiast zbliżenia zdjęcie całej postaci na łące przed drzewami (32AjszwdfG1kJ9Lik4qM8sN8Vc.jpg, 2. zdjęcie galerii). Lokalizacja „Warsaw, Poland” i tytuł „Sun Creature” na biało (token qchUt9AVM) - tylko na tej stronie.
+
+- 2026-12-23 - Robocza strona Sun Creature: sekcja intro ma wysokość 200vh (2x ekran, wszystkie breakpointy), zdjęcie tła wypełnia całą sekcję. Tytuł i lokalizacja zostają na tej samej wysokości (wrapper ma stałą wysokość 88vh / 85vh na telefonie, sekcja układa od góry). Rysunek stwora z ziemią zostaje przy dolnej krawędzi sekcji. Powód: prośba Piotra.
+- 2026-12-23 - Robocza strona Sun Creature: tło intro podmienione na zdjęcie od Piotra „stwór 6” w pełnej rozdzielczości (4445×2964, poprzednie miało 1500×1000 i było nieostre przy 200vh). Kadr: położenie obrazu 38% / 50%, żeby stwór był na środku także na telefonie. Alt-text dodany.
+- 2026-12-23 - Robocza strona Sun Creature: tło intro jako sticky (wzór: nagranie Piotra). Sekcja intro 200vh bez własnego tła; w niej warstwa „Tło (sticky, robocze)” (absolute, 300vh, sięga 100vh w sekcję Details), a w niej „Zdjęcie tła (sticky)” 100vh, sticky top 0. Efekt natywny Framera (Scroll transform, onScrollTarget, viewport end, cel = sekcja Details `szczegoly`): zdjęcie przesuwa się o -60px, warstwa „Przyciemnienie” (czarna) od 0 do 50% krycia, do chwili gdy Details wjeżdża od dołu. Details ma białe tło, żeby przykrywać zdjęcie. Bez kodu.
+- 2026-12-23 - Robocza strona Sun Creature: stałe lekkie przyciemnienie zdjęcia tła - frame „Przyciemnienie stałe” (czarny, opacity 20%) w „Zdjęcie tła (sticky)”, pod przyciemnieniem przy scrollu.
+- 2026-12-23 - Druga robocza strona Sun Creature: `jhCGEAfr1` „Sun Creature (robocza 2, bez CMS)”, adres /sun-creature-robocza-2 (Desktop `c1PyIzF6U`, Tablet `A6J19mBo4`, Phone `a_ijbPOYL`). Wygląda jak oryginał z CMS (bez zdjęcia w tle, czarny pasek Navi black, ciemne teksty, intro 88vh/85vh). Na prośbę Piotra dalsze poprawki idą na tę kopię; pierwsza robocza (/sun-creature-robocza) i oryginał bez zmian.
+- 2026-12-23 - Robocza 2 Sun Creature: intro 40vh (najpierw 25vh, Piotr: „więcej, jakieś 40”) na wszystkich breakpointach, tytuł z lokalizacją wyśrodkowany w pionie i poziomie (paddingi pionowe sekcji i wrappera wyzerowane). Rysunek stwora („Grafika pracy (absolute)” `gJMUQbZJO`) ukryty (visible: false), bo nie mieścił się i nachodził na tytuł; nie usunięty. „Go Back” i linia ziemi zostały.
+- 2026-12-23 - Robocza 2 Sun Creature: linia ziemi w intro leży na dolnej krawędzi sekcji (odstęp 0). Kontener „Ziemia (kreska podłogi)” `dAp2fmw8C` ma bottom -3px na wszystkich breakpointach, bo sama kreska siedzi ok. 3 px nad dołem swojej ramki.
+- 2026-12-23 - Robocza 2 Sun Creature: nowa sekcja „Zdjęcie na pełną szerokość (robocze)” `CbkOWRd90` między intro a Details. Zdjęcie „stwór 6” (pełna rozdzielczość) na całą szerokość minus paddingi strony (40/24/16 px), wysokość wg proporcji zdjęcia (fit-image), odstęp 40 px nad i pod (24 px na telefonie). Bez przyciemnienia i efektów. Alt-text dodany.
+- 2026-12-23 - Robocza 2 Sun Creature, próba (zgoda Piotra w rozmowie głosowej): zdjęcie w sekcji `CbkOWRd90` rośnie przy scrollu. Sekcja bez paddingów bocznych (zdjęcie docelowo od krawędzi do krawędzi ekranu), na starcie skala 0,93 (wygląda jak szerokość minus marginesy), skala 1 gdy górna krawędź sekcji dojdzie do góry ekranu. Natywny Scroll transform (onScrollTarget, viewport start, cel = ta sekcja, elementId `zdjecie-pelne`). Bez kodu.
+- 2026-12-23 - Robocza 2 Sun Creature: linia ziemi w intro (`dAp2fmw8C`) ukryta (visible: false), nie usunięta. Piotr: zbędna, gdy pod nią jest zdjęcie na pełną szerokość; może do niej wrócić.
+- 2026-12-23 - Robocza 2 Sun Creature, zmiana rosnącego zdjęcia (Piotr): na starcie mniejsze (skala 0,8), rośnie najwyżej do szerokości kolumny, czyli do marginesów strony (sekcja `CbkOWRd90` znów ma paddingi boczne 40/24/16 px). Pełny rozmiar osiąga, gdy górna krawędź sekcji dojdzie do góry ekranu.
+- 2026-12-23 - Robocza 2 Sun Creature: linia ziemi w intro (`dAp2fmw8C`) przywrócona na prośbę Piotra (znów widoczna, na dolnej krawędzi sekcji).
+- 2026-12-23 - Robocza 2 Sun Creature: pod linią ziemi podpis „2026, Warsaw, Poland, reed” (rok, miejsce i materiał z CMS: Year, Location, Materials), styl Sans S (14 px), kolor jak lokalizacja, wyrównany do lewego marginesu. Osobna ramka „Podpis pracy (robocze)” `qbe7903t5` między intro a sekcją zdjęcia, padding górny 8 px (odstęp od kreski). Osobno, a nie w sekcji zdjęcia, żeby nie przesunąć momentu, w którym zdjęcie osiąga pełną szerokość.
+- 2026-12-23 - Robocza 2 Sun Creature: startowa skala rosnącego zdjęcia 0,92 (było 0,8), na prośbę Piotra. Szerokość końcowa i moment jej osiągnięcia bez zmian.
+- 2026-12-23 - Robocza 2 Sun Creature, poprawka momentu pełnej szerokości zdjęcia: Piotr zobaczył w Preview, że zdjęcie dochodzi do pełnej szerokości dopiero, gdy znika za ekranem. Wniosek: Scroll transform (onScrollTarget, viewport start) dochodzi do klatki docelowej, gdy KONIEC sekcji-celu mija górę ekranu, a nie jej początek. Cel zmieniony na sekcję intro `MKz6PLqVY` (elementId `intro`), padding górny sekcji zdjęcia 32 px (wszystkie breakpointy), żeby pełna szerokość wypadła, gdy góra zdjęcia jest 60 px od góry ekranu, czyli przy dolnej krawędzi paska (60 px). Do potwierdzenia w Preview.
+- 2026-12-23 - Robocza 2 Sun Creature: podpis „2026, Warsaw, Poland, reed” (`Y43Jd7jkY`) przeniesiony do Intro section (prośba Piotra): absolute, przy lewym marginesie (40/24/16 px), bottom 0. Linia ziemi podniesiona (bottom 25px), odstęp kreska-podpis 8 px. Pusta ramka „Podpis pracy (robocze)” usunięta. Sekcja zdjęcia ma padding górny 60 px, żeby przy celu efektu = intro pełna szerokość wypadała, gdy góra zdjęcia dotyka dołu paska (60 px).
+- 2026-12-23 - Robocza 2 Sun Creature: intro 50vh. Zamiast podpisu po przecinkach „Metryczka pracy (robocze)” `PIJU2uNmM` (wg screena Piotra): 3 równe kolumny, etykiety nad kreską (Year / Location / Material, Sans Medium), wartości pod kreską (2026 / Warsaw, Poland / reed, Sans), każda para równo do lewej krawędzi kolumny. Linia ziemi przeniesiona do metryczki (między wiersze). Absolute na dole intro, marginesy 40/24/16 px, odstęp między kolumnami 16 px (8 px na telefonie, żeby „Warsaw, Poland” mieściło się w jednej linii). Bez wielkich liter i tylko style z systemu. Moment pełnej szerokości zdjęcia bez zmian (metryczka jest w intro).
+- 2026-12-23 - Robocza 2 Sun Creature, metryczka: 3 kolumny równej szerokości zajmują razem lewą połowę szerokości (wiersze etykiet i wartości width 50% na Desktop i Tablet), tekst do lewej krawędzi kolumny; kreska nadal na całą szerokość. Phone: 100% (w połowie 390 px „Warsaw, Poland” się nie mieści). Prośba Piotra.
+- 2026-12-23 - Robocza 2 Sun Creature: intro 60vh (zamiast 50vh) na wszystkich breakpointach. Prośba Piotra.
+- 2026-12-23 - Robocza 2 Sun Creature: usunięte etykiety Year / Location / Material nad kreską (wiersz kB6RAtjHW). Wartości pod kreską w 3 równych kolumnach zostają. Prośba Piotra.
+- 2026-12-23 - Robocza 2 Sun Creature: nad tytułem zamiast „Warsaw, Poland” polska nazwa „Słoneczny Stwór” (ten sam styl). Pod kreską usunięty materiał „reed”; zostają 2026 i Warsaw, Poland na dotychczasowych miejscach (trzecia kolumna to pusta ramka, żeby szerokość kolumn się nie zmieniła). Prośby Piotra.
+- 2026-12-23 - Robocza 2 Sun Creature: podpis pod kreską bez kolumn. „2026” i „Warsaw, Poland” obok siebie od lewego marginesu, stały odstęp 40 px (wiersz NZ2GocEj2: width auto, gap 40), na wszystkich breakpointach. Prośba Piotra.
+- 2026-12-23 - Robocza 2 Sun Creature: zdjęcie pod intro startuje ze skali 96% (zamiast 92%), koniec 100% i moment (target intro) bez zmian. Prośba Piotra.
+- 2026-12-23 - Robocza 2 Sun Creature: „2026” pod kreską w stylu Sans Medium (grubszy, ten sam rozmiar), „Warsaw, Poland” zostaje Sans. Prośba Piotra. Prośba o usunięcie powiększania zdjęcia na hover: na stronie nie ma żadnego efektu hover, jest tylko rośnięcie przy scrollu (96% → 100%), zostawione do decyzji Piotra.
+- 2026-12-23 - Robocza 2 Sun Creature: usunięty efekt rośnięcia dużego zdjęcia przy scrollu (styleTransformEffect na Ac6Abr6Jo, wszystkie breakpointy). Zdjęcie ma stałą szerokość do marginesów. Odstęp 60 px nad zdjęciem zostawiony (był pod efekt, do ewentualnej zmiany). Prośba Piotra.
+- 2026-12-23 - Robocza 2 Sun Creature: zamiast „Go Back” okruszki „All Works / Sun Creature” (ramka KffbNZeVZ, gap 8). „All Works” to link do /work (styl linku jak Go Back), separator i „Sun Creature” (bieżąca strona, bez linku) w stylu Sans, ciemny token. Prośba Piotra.
+- 2026-12-23 - Robocza 2 Sun Creature: w okruszkach ukośnik zastąpiony ikoną chevron w prawo (SVG 12×12, kreska 1,2, ciemna; S9vnVdEeb), wyśrodkowana w pionie. Prośba Piotra.
+- 2026-12-23 - Nowy preset linku „Breadcrumb Link” (JTNd8ETKs): jak Back Link (szary, na hover ciemny) + podkreślenie na hover. Użyty w „All Works” w okruszkach na robocza 2. Back Link bez zmian (używany na innych stronach). Prośba Piotra.
+- 2026-12-23 - Okruszki robocza 2: kolory odwrócone. „All Works” (preset Breadcrumb Link) ciemne zawsze, na hover tylko podkreślenie; „Sun Creature” szare (token ddd15e2b). Prośba Piotra.
+- 2026-12-23 - Pasek nawigacji: odstęp między linkami Work / About / Contact („Links gap”) zwiększony z 24 do 32 px na desktopie i obu tabletach (jednakowo, prośba Piotra). Telefon bez zmian 24 px. Wariant „Navi przezroczysty (robocza)” korzysta z tej samej zmiennej, więc ma ten sam odstęp.
+- 2026-12-23 - Pasek nawigacji: odstęp między linkami poprawiony z 32 na 36 px na desktopie i obu tabletach (Piotr wybrał 36 z 36/40). Telefon nadal 24 px.
+- 2026-12-23 - Robocza 2 Sun Creature: linia ziemi w intro (dAp2fmw8C) ukryta na wszystkich breakpointach (nie usunięta). Podpis 2026 / Warsaw, Poland na dole intro bez zmian. Prośba Piotra.
+- 2026-12-23 - Robocza 2 Sun Creature: „2026” nad „Warsaw, Poland” (pionowo, gap 4 px), przy lewym marginesie, na dole intro. Górny padding sekcji zdjęcia 60 → 24 px na wszystkich breakpointach, więc od dołu podpisu do górnej krawędzi zdjęcia jest 24 px (od kreski ogonka przecinka ok. 28 px). Prośba Piotra.
+- 2026-12-23 - Robocza 2 Sun Creature: przywrócony rysunek stwora (gJMUQbZJO) w lewym dolnym rogu intro, nad podpisem (bottom 66 px). Rozmiar rysunku: Desktop 212×280, Tablet 270×356, Phone 106×140 (na telefonie wypada pod tytułem, bez nachodzenia).
+- 2026-12-23 - Layout template Navi-Footer: nowa zmienna strony „Navi linia (krycie)” (lineNavOp, domyślnie 0 = bez zmian na innych stronach), podpięta pod „Line opacity” komponentu navi-top we wszystkich breakpointach (wcześniej na sztywno 0). Na robocza 2 ustawiona na 0,2 (domyślna wartość komponentu), więc dolna linia paska nawigacji jest widoczna tylko tam. Canvas jej nie pokazuje; do sprawdzenia w Preview.
+- 2026-12-23 - Linia pod paskiem navi na robocza 2 nie była widoczna: dolna linia (ELZCLCOFm) w wariancie „Navi black” komponentu navi-top nie miała wypełnienia. Dodane wypełnienie token qx5IP1e3g (jak górna linia). Na innych stronach linia dalej niewidoczna, bo zmienna szablonu „Navi linia (krycie)” ma tam 0. Na robocza 2 krycie podniesione z 0,2 do 1, żeby linia była wyraźna.
+- 2026-12-23 - Robocza 2: odstęp od podpisu (2026 / Warsaw, Poland) do zdjęcia 24 → 12 px (górny padding sekcji zdjęcia 12 px na wszystkich breakpointach). Prośba Piotra.
+- 2026-12-23 - Pasek nawigacji: linki Work / About / Contact cieńsze, styl Sans Medium (500) zamieniony na istniejący styl Sans (400, te same rozmiary 16/16/15). Nowy styl niepotrzebny: 400 to najcieńsza grubość Instrument Sans. Zmienione we wszystkich wariantach komponentu navi-top, kolory bez zmian. Prośba Piotra.
+- 2026-12-23 - Robocza 2: rysunek stwora wrócił nad podpis (bottom 66 px na wszystkich breakpointach), po tym jak był przesunięty w dół (bottom ok. -29 px). Prośba Piotra.
+- 2026-12-23 - Robocza 2: rysunek stwora obniżony tak, że dół stóp jest na linii dołu liter „Warsaw, Poland” (bottom: Desktop -5 px, Tablet -8 px, Phone 0 px; zmierzone na zrzutach). Prośba Piotra.
+- 2026-12-23 - Robocza 2: okruszki 40 px pod dolną krawędzią paska navi (60 px), czyli top 100 px na wszystkich breakpointach. Prośba Piotra.
+- 2026-12-23 - Robocza 2: rysunek stwora na Desktop przesunięty 24 px w prawo (ramka left 64, right 16), żeby nie stał tuż przy „Poland”. Tablet i Phone bez zmian (tam odstęp był wystarczający, a na tablecie przesunięcie zbliżało głowę do tytułu).
+- 2026-12-23 - Linia pod paskiem navi na robocza 2: krycie z powrotem 0,2 (przy 1 była za ciemna i za gruba, uwaga Piotra).
+- 2026-12-23 - Robocza 2: rysunek stwora na Tablet w tym samym rozmiarze co Desktop (212×280), bottom -5 px, żeby stopy dalej były na linii dołu „Warsaw, Poland”. Prośba Piotra.
+- 2026-12-23: Sun Creature robocza 2 - ramka „Grafika pracy” `gJMUQbZJO` przebudowana na 5 kolumn (Piotr): 1 metryczka (0.5fr, `JmJIAEgD2`, w środku `PIJU2uNmM` już nie absolute), 2 Słoneczny Stwór (1fr), 3 środkowa pusta (1fr), 4 pusta (1fr), 5 pusta (0.5fr, `EvEewBKdt`). Odczytanie: „boczne” = skrajne. Stwór bez zmiany wielkości, stopy na linii dołu liter „Warsaw, Poland” (bottom -7/-5 + padding dołu metryczki). Telefon: metryczka i stwór po 1fr, kolumny 3-5 ukryte (5 kolumn się nie mieści). Okruszki 24 px pod nawigacją (top 84).
+- 2026-12-23: Sun Creature robocza 2 - szerokości 5 kolumn zmienione (Piotr): kolumna 1 (metryczka) na fit, kolumny 2-4 na fill (1fr, zawsze równe), kolumna 5 zawsze tej samej szerokości co 1. Framer nie umie natywnie powiązać szerokości dwóch kolumn, więc w kolumnie 5 jest niewidoczna kopia metryczki (`x6oFshTUi`, opacity 0), która trzyma szerokość. Przy zmianie tekstu metryczki trzeba zmienić też kopię (albo podpiąć obie pod to samo pole CMS).
+- 2026-12-23: Sun Creature robocza 2 - Słoneczny Stwór 4 px niżej na wszystkich breakpointach (ramka bottom -11/-9/-4, padding dołu kolumn 1 i 5 tyle samo, więc metryczka stoi w miejscu) i wyśrodkowany w swojej kolumnie (Piotr).
+- 2026-12-23: Sun Creature robocza 2 - kolumna 3 (środkowa) na fit, szerokość równa tytułowi „Sun Creature”; kolumny 2 i 4 na fill (Piotr). Bo układ jest symetryczny (1 = 5, 2 = 4), kolumna 3 leży dokładnie pod tytułem. Szerokość trzyma niewidoczna kopia tytułu (`XftRmQMDQ`, opacity 0, tag zmieniony z h1 na p, żeby na stronie był jeden H1). Przy zmianie tytułu zmienić też kopię (albo podpiąć obie pod to samo pole CMS).
+- 2026-12-23: Sun Creature robocza 2 - pierwsza sekcja (Intro `MKz6PLqVY`) ma 70vh zamiast 60vh na wszystkich breakpointach (Piotr).
+- 2026-12-23: Sun Creature robocza 2 - górny padding sekcji „Zdjęcie na pełną szerokość (robocze)” `CbkOWRd90` 20 px (było 12) na wszystkich breakpointach (Piotr).
+- 2026-12-23: Sun Creature robocza 2 - grafika pracy przebudowana na 3 kolumny (Piotr), zastępuje układ 5-kolumnowy: 1 Słoneczny Stwór (fill, wyśrodkowany), 2 środkowa (fit = szerokość tytułu, niewidoczna kopia `XftRmQMDQ`), 3 metryczka (fill, tekst w prawym dolnym rogu, wyrównany do prawej, na tej samej wysokości co wcześniej). Usunięte puste kolumny 4 i 5 razem z niewidoczną kopią metryczki. Ten sam układ na tablecie i telefonie.
+- 2026-12-23: Sun Creature robocza 2 - metryczka w jednej linii: „**2026**, Warsaw, Poland” (Piotr). 2026 dalej Sans Medium, reszta Sans; stack „Wartości” `NZ2GocEj2` poziomy, gap 0, przecinek na początku tekstu `FDza49K21` („, Warsaw, Poland”). Linia stoi tam, gdzie wcześniej „Warsaw, Poland”.
+- 2026-12-23: Sun Creature robocza 2 - prawdziwy tytuł (eyebrow „Słoneczny Stwór” h2 + „Sun Creature” h1) przeniesiony do środkowej kolumny grafiki pracy `cidniBqf3` (Piotr: logiczniejsza konstrukcja). Usunięta niewidoczna kopia tytułu i stary „title block”. Ramka kolumn `gJMUQbZJO` ma teraz wysokość 100% intro (bottom -11), kolumna tytułu wyśrodkowuje go w pionie (padding-top 38, żeby tytuł został na dawnej wysokości). W tytule twarda spacja („Sun Creature” z nbsp), bo Framer w kolumnie „fit” łamał tytuł na dwie linie. Na stronie z CMS trzeba to rozwiązać inaczej. Metryczka zmierzona: dół liter na tej samej wysokości co wcześniej „Warsaw, Poland”.
+- 2026-12-23: Sun Creature robocza 2 - duże zdjęcie `Ac6Abr6Jo` ma maksymalną wysokość ≈ ekran minus pasek nawigacji (60 px) (Piotr). Framer nie przyjmuje calc(), więc przybliżenie per breakpoint: Desktop 93vh, Tablet 94vh, Phone 92vh (dobrane do typowych wysokości ekranów). Po osiągnięciu limitu zdjęcie przycina się od góry: kadr przyczepiony do dołu (fillImagePositionY 100%).
+- 2026-12-23: Nowy, 9. styl tekstu „Sans Breadcrumb” `geEDsquVL` (Instrument Sans 400, 15/15/14 px, interlinia 140%) dla okruszków (Piotr: 15 px na komputerze i tablecie, 14 na telefonie; żaden z 8 stylów nie pasował). Użyty w „All Works” i „Sun Creature” w okruszkach na Sun Creature robocza 2; kolory i link preset bez zmian.
+- 2026-12-23: Metryczka na Sun Creature robocza 2 w tym samym rozmiarze co okruszki (Piotr): „, Warsaw, Poland” = Sans Breadcrumb, „2026” = nowy styl Sans Breadcrumb Medium `gkI_aML8x` (15/15/14, grubość 500), żeby rok został pogrubiony. Stylów jest teraz 10.
+- 2026-12-23: Sun Creature robocza 2 - maks. wysokość dużego zdjęcia `Ac6Abr6Jo` zmieniona na 96vh na wszystkich breakpointach (Piotr; zastępuje 93/94/92vh). Przycinanie od góry bez zmian.
+- 2026-12-23: Sun Creature robocza 2 - stack „Grafika pracy (3 kolumny)” `gJMUQbZJO` przeniesiony do „wrapper” `b91mN6ofa` i już nie jest absolute (Piotr): relative, width 1fr, height 1fr. Absolute zostały tylko okruszki i sama grafika stwora `vxeoBfVmN` (w swojej kolumnie, wyśrodkowana, bottom -11/-9/-4, żeby stopy były jak wcześniej). Kolumna tytułu ma padding-top 0/56/46, żeby tytuł został na tej samej wysokości. Wygląd bez zmian na wszystkich breakpointach.
+- 2026-12-23: Sun Creature robocza 2 - grafika Słonecznego Stwora o ~10% większa (Piotr): 233×308 na komputerze i tablecie, 117×154 na telefonie (było 212×280 / 106×140). Dół grafiki przypięty jak wcześniej (bottom -11/-9/-4), więc stopy zostały w tym samym miejscu, rośnie w górę.
+- 2026-12-23: Strona robocza Sun Creature: kolumny w stacku „Grafika pracy” (stwór, tytuł, metryczka) mają wysokość 100% zamiast 1fr na wszystkich breakpointach. Powód: na desktopie panel Framera pokazywał u kolumny tytułu 115fr i tytuł znikał, choć API zwracało 1fr; przyczyny nie dało się ustalić. Wygląd bez zmian.
+- 2026-12-23: Poprawka do wpisu wyżej: kolumny intro wróciły do 1fr (Fill). Przyczyna 115: w kolumnie tytułu zostawała ukryta liczba 115 (zapewne stara wysokość w px), a zmiana samej jednostki przez API jej nie nadpisywała (1fr dawało 115fr, 100% dawało 11500%). Obejście: najpierw ustawić wysokość w px (1px), potem 1fr.
+- 2026-12-23: Strona robocza Sun Creature: wrapper w intro ma na wszystkich breakpointach padding-top 60 px (wcześniej tylko desktop; tablet i telefon miały 0 i nadrabiały paddingiem 56/46 w kolumnie tytułu, który usunięto). Grafika pracy wszędzie zaczyna się pod paskiem nawigacji. Tytuł na tablecie niżej o ok. 2 px, na telefonie o ok. 7 px. Wysokość kolumny tytułu na desktopie poprawił ręcznie Piotr (problem 115fr).
+- 2026-12-23: Strona robocza Sun Creature: z dużego zdjęcia w drugiej sekcji zdjęty limit 96vh na wszystkich breakpointach (Piotr: zdjęcie ma się nie przycinać). Zdjęcie zawsze w całości, w oryginalnych proporcjach, na szerokość między marginesami; na niskich ekranach może być wyższe niż ekran.
+- 2026-12-23: Strona robocza Sun Creature: pierwsza sekcja (Intro) sticky, top 0, z-index 0; sekcje zdjęcie, Details i Gallery mają z-index 1 i tło (token tła strony), więc przy scrollu zdjęcie wjeżdża na stojącą sekcję intro (Piotr). Natywnie, bez kodu. Ruch do sprawdzenia w Preview.
+- 2026-12-23: Sticky intro na stronie roboczej 2: sticky na samej Intro section (bezpośrednio w main) w Preview nie działało, przyczyny nie ustalono. Przebudowa na wzór pierwszej kopii: Intro section relative 70vh, w niej absolutna ramka „Tło intro (sticky, robocze)” WOoITok99 (200vh, padding 0 40/24/16), a w niej wrapper sticky top 0, 70vh, 100%. Sekcje niżej mają z-index 1 i tło. Do sprawdzenia w Preview.
+- 2026-12-23: Przyczyna niedziałającego sticky na stronie roboczej 2: przez API ustawiałem pin `top`, a Framer bierze odstęp sticky z osobnego pola `positionStickyTop` (wszystkie działające sticky w projekcie mają positionStickyTop). Poprawka: Intro section znowu bezpośrednio w main, sticky z positionStickyTop 0px, z-index 0; ramka „Tło intro (sticky)” 200vh usunięta, wrapper wrócił do relative 1fr. Zasada na przyszłość: sticky przez API = position sticky + positionStickyTop.
+- 2026-12-23: Strona robocza Sun Creature: duże zdjęcie w drugiej sekcji ma ramkę o stałych proporcjach 16:9 (aspectRatio 1.78) na wszystkich breakpointach, fill, kadr przypięty do dołu (przycina się góra), bez Max Height. Wzór: Estudio Niksen (plik 3:2, ramka 16:9). Plik bez zmian; stwór się mieści.
+- 2026-12-23: Duże zdjęcie (ramka 16:9) na stronie roboczej 2: kadr wyśrodkowany w pionie (fillImagePositionY 50%), przycina się po równo góra i dół (Piotr). Stwór ze stopami widoczny na wszystkich breakpointach.
+- 2026-12-23: Paralaksa dużego zdjęcia (strona robocza 2, na prośbę Piotra): ramka Ac6Abr6Jo „Ramka zdjęcia 16:9 (paralaksa)” bez wypełnienia, overflow clip; w niej zdjęcie Pf8PR40D2 (absolute, 100% szerokości, proporcje 3:2, wyśrodkowane w pionie, alt-text przeniesiony). Natywny scroll transform: onScrollTarget, viewport end, od wejścia sekcji ze zdjęciem (y -40) do wejścia Details (y +40); tablet ±27 px, telefon ±13 px, żeby stwór ze stopami zawsze się mieścił. Sticky intro bez zmian.
+- 2026-12-23: Paralaksa dużego zdjęcia, poprawka (Piotr nie widział ruchu): prawdopodobna przyczyna - onScrollTarget dochodzi do klatki, gdy KONIEC sekcji-celu mija krawędź ekranu, więc ruch zaczynał się dopiero przy całym zdjęciu na ekranie i ciągnął się do końca Details (większość poza ekranem). Teraz: viewport start, klatka 1 bez celu (start strony), klatka 2 cel = sekcja zdjęcia CbkOWRd90 (koniec sekcji mija górę ekranu = zdjęcie znika). Ruch asymetryczny, bo stopy stwora są blisko dołu: desktop -56 → +36 px, tablet -39 → +26, telefon -19 → +11. Większy ruch wymagałby ucięcia stóp albo pustych pasków.
+- 2026-12-23: Paralaksa dużego zdjęcia, start od pierwszego piksela scrolla (Piotr): ruch ruszał dopiero, gdy góra zdjęcia doszła do góry ekranu, bo przy onScrollTarget (viewport start) Framer przesuwa wartość, gdy sekcja-cel przejeżdża przez górę ekranu (od jej góry do jej końca), a przed pierwszym celem stoi. Dodana niewidoczna kotwica OU1xFvW0F „Kotwica paralaksy (0-70vh, robocze)” w main (absolute, top 0, 70vh, bez tła, pointer-events none, elementId kotwica-paralaksy) - nie sticky, więc pomiar się nie przesuwa. Klatki: start -56 → kotwica -12 → sekcja zdjęcia +36 (tablet -39/1/26, telefon -19/2/11). Ruch od 0 do ok. 70vh + wysokość sekcji zdjęcia.
+- 2026-12-23: Paralaksa dużego zdjęcia (robocza 2) potwierdzona przez Piotra w Preview, ruch zmniejszony o ok. 1/3. DZIAŁAJĄCY PRZEPIS (natywnie, bez kodu):
+  - Ramka Ac6Abr6Jo: proporcje 16:9 (aspectRatio 1.78), bez tła, overflow clip.
+  - W niej zdjęcie Pf8PR40D2: absolute, left 0, width 100%, centerAnchorY 50%, aspectRatio 1.5 (pełne 3:2), fill obraz, kadr 50%/50%, alt-text.
+  - Kotwica OU1xFvW0F w main: absolute, top 0, 70vh, bez tła, pointer-events none, elementId kotwica-paralaksy (nie może być sticky).
+  - Na zdjęciu styleTransformEffect: trigger onScrollTarget, viewport start, klatki: [bez celu] → [cel kotwica] → [cel sekcja zdjęcia CbkOWRd90]. Wartości y: desktop -40 / -11 / 20 px (60 px łącznie), tablet -28 / -2 / 15, telefon -14 / 0 / 6.
+  - Zasada Framera: przy onScrollTarget + viewport start wartość zmienia się, gdy sekcja-cel przejeżdża przez górę ekranu (od jej góry do jej końca); przed pierwszym celem stoi. Przy zmianie targetów przez API patchuj każde pole klatki osobno (sections.N.target), bo patch całego obiektu nie czyści starych targetów w replikach.
+- 2026-12-23: Robocza 2: 20 px odstępu nad dużym zdjęciem przeniesione z sekcji zdjęcia (padding-top 0) do Intro section (padding-bottom 20) na wszystkich breakpointach (Piotr), żeby przy najeżdżaniu zdjęcia na sticky intro nie było pustego paska tła. Intro dalej 70vh; stwór, metryczka i tytuł podniesione razem z dołem treści (stwór i metryczka o 20 px, tytuł o 10 px), okruszki bez zmian. Odstęp metryczka-zdjęcie nadal 20 px.
+- 2026-12-23: robocza 2 - nowa sekcja „Statement section (robocze)” (bYxqJSElb) między dużym zdjęciem a Details: section (padding boczny jak Gallery 40/24/16, tło token, z-index 1) → wrapper (max 1600, gap 24/16) → kopia „statement (Short text)” z Gallery (FEHytYJUL, oryginał bez zmian; kopia JQIn93b8t). Style identyczne (Serif M, h2, spacer lewej kolumny, na telefonie spacer ukryty), tylko dolny padding: 160/160/85 zamiast 120/120/64 (Piotr: 160; telefon proporcjonalnie). Paralaksa bez zmian (cel końca to sekcja zdjęcia).
+- 2026-12-23: Statement pod zdjęciem (robocza 2, warstwa qBydIqgCI): na prośbę Piotra wymyślony dłuższy TEKST ROBOCZY (6 linijek na desktopie): „A weather spirit from old local beliefs, a shepherd of clouds who brings the rain. Sun Creature watches over the fields, gathering the clouds and leading them to where the earth is dry. Half figure, half weather. Made with Jan Sajdak.” Ewa musi zatwierdzić lub podmienić.
+- 2026-12-23: robocza 2 - kolejność: Intro → „sekcja 2” (nazwa nadana przez Piotra, CbkOWRd90) → Statement → „sekcja 4 - zdjęcie na pełną szerokość (kopia, robocze)” (OKhMpyQTF, elementId zdjecie-pelne-2, to samo zdjęcie/ramka 16:9) → Details → Gallery. Paralaksa kopii (jbVxdLrRZ) ma własny zakres: viewport END, sekcje [start, cel = sama sekcja 4, cel = znacznik ZrJVMxfiT w Details (absolute, top 0, 100vh)], więc ruch trwa od wejścia zdjęcia dołem ekranu do wyjścia górą; wartości y jak w oryginale (D -40/-11/20, T -28/-2/15, P -14/0/6). Paralaksa sekcji 2 bez zmian.
+- 2026-12-23: robocza 2 - blok tytułu (Słoneczny Stwór + Sun Creature) wyśrodkowany w pionie między dołem okruszków a górą dużego zdjęcia: padding-top kolumny tytułu cidniBqf3 65/65/64 (dół 0), wysokość 1fr bez zmian. Wyliczenie: okruszki absolute top 84 + linia 21 px (15 px × 140%; telefon 19,6) = dół 105/105/104; kolumna zaczyna się na 60 (padding wrappera), kończy 20 px nad zdjęciem; środek treści = połowa gdy padTop − padBottom = dół okruszków − 40. Działa przy każdej wysokości ekranu.
+- 2026-12-23: robocza 2 - pasek nawigacji nie chowa się, stoi do chwili, gdy góra zdjęcia z sekcji 2 dojedzie do jego dołu, potem zdjęcie go spycha (natywnie, bez kodu). Zrobione na KOPII szablonu: „Navi-Footer (robocza 2 - navi spychany zdjęciem)” (ZHcRxIssE); tylko ta strona go używa, oryginał Navi-Footer (eXZyJj6ik, z override withNaviReveal) bez zmian dla innych stron. W kopii: top-bar (dDyb4OpbH) w ramce „Strefa navi” (d8XO0yf5e: absolute, top 0, 100% × 70vh = wysokość intro, pointerEvents none, z 10); top-bar sticky + positionStickyTop 0, pointerEvents auto, bez code override (więc też bez zmiany wariantu przy stopce). Wartości zmiennych strony (wariant navi, linia 0.2, kolor tła, link Contact) zachowane. Uwaga: zmiany w Navi-Footer nie przechodzą na tę kopię; przy zmianie wysokości intro zmienić też 70vh w strefie.
+- 2026-12-23: robocza 2 - pasek ruszał za późno, bo Piotr zmienił ręcznie wysokość intro na desktopie na 50vh (tablet/telefon 70vh), a strefa navi w kopii szablonu miała 70vh. Strefa d8XO0yf5e: Desktop 50vh, Tablet/Tablet landscape/Phone 70vh. Framer nie pozwala powiązać wysokości ramki szablonu z sekcją strony, więc przy każdej zmianie wysokości intro trzeba zmienić strefę. Kotwica paralaksy OU1xFvW0F nadal 70vh na desktopie (nie zmieniana, różni się od intro 50vh).
+- 2026-12-23: robocza 2 - Intro na desktopie 60vh (prośba Piotra, zamiast ręcznych 50vh); tablet/telefon 70vh. ZASADA: trzy wartości zawsze równe i zmieniane razem, na każdym breakpoincie: wysokość Intro (MKz6PLqVY), strefa navi w kopii szablonu (d8XO0yf5e) i kotwica paralaksy (OU1xFvW0F). Teraz: D 60/60/60, T i P 70/70/70. Nazwy warstw strefy i kotwicy to przypominają. Wyśrodkowanie tytułu nie zależy od wysokości intro (padding 65/65/64 bez zmian), koniec paralaksy = sekcja 2 (bez zmian).
+- 2026-12-23: robocza 2 - Intro, strefa navi i kotwica paralaksy: 60vh na WSZYSTKICH breakpointach (Piotr: „Tak”). Na telefonie stwór i tytuł blisko siebie (bez nachodzenia na canvasie); na niskich telefonach może się ścisnąć - do sprawdzenia w Preview.
+- 2026-12-23: robocza 2 - stack „Wartości” (NZ2GocEj2: 2026, Warsaw, Poland) przeniesiony z metryczki do kolumny stwora j06EIgvfg, absolute left 0 / bottom 0 (lewy dolny róg). Na tablecie i telefonie tekst nachodzi na nogi stwora (grafika wyśrodkowana) - do decyzji Piotra.
+- 2026-12-23: robocza 2 - Intro, strefa navi i kotwica paralaksy z powrotem na 70vh na wszystkich breakpointach (Piotr: „Intro 70 VH”, odczytane jako 70vh wszędzie).
+- 2026-12-23: robocza 2 - sekcja 4: zdjęcie podmienione na to z warstwy sqJI5MhHm (stwór w trawie pod niebem z chmurami, 2000×1333, proporcje 1,5 jak poprzednie), alt-text skopiowany ze źródła. Ramka 16:9, kadr i paralaksa bez zmian; sekcja 2 bez zmian.
+- 2026-12-23: robocza 2 - „Wartości” (NZ2GocEj2) jednak w środkowej kolumnie „2 - Tytuł (fit)” (cidniBqf3): absolute, bottom 0, centerAnchorX 50% (dół kolumny, wyśrodkowane). Absolute, więc wyśrodkowanie tytułu bez zmian; stwór na miejscu, nic nie nachodzi na żadnym breakpoincie.
+- 2026-12-23: robocza 2 - „Wartości” (NZ2GocEj2) na razie ukryte na wszystkich breakpointach (Piotr). Warstwa zostaje w kolumnie tytułu, gotowa do włączenia.
+
+## 2026-12-24 - Robocza 3: niższe intro bez stwora, animacja zakładek
+- Intro na robocza 3 bez grafiki Słonecznego Stwora (w wariancie E w Figmie go nie ma; grafika tylko ukryta, nie usunięta).
+- Wysokość intro wg Figmy (zdjęcie sekcji 2 zaczyna się na 408 px): Desktop 408 px, Tablet 400 px, Phone 340 px. Strefa navi w szablonie i kotwica parallaxu zmienione razem z intro (te same wartości).
+- Zakładki (komponent Zakładka/akordeon): rozwijanie przez płynną zmianę wysokości treści z 0 do auto i pojawianie się (opacity), plus obraca się o 90° w minus (pionowa kreska kładzie się na poziomą). Przejście 0,5 s, ease-in-out [0.65, 0, 0.35, 1]. Natywnie, bez kodu. Do oceny przez Piotra w Preview. **Od 2026-12-24 (później) bez opacity, patrz „zakładki odsłaniane dolną krawędzią”.**
+- Puste miejsce pod „Next project” na zrzutach to stopka (sticky, 100vh, odsłania się przy scrollu); w edytorze jej nie widać. To nie błąd.
+- Wszystkie zakładki, także Specifications, po załadowaniu strony są zwinięte, na każdym rozmiarze ekranu (Piotr, 2026-12-24).
+
+## 2026-12-24 - Robocza 3: galeria na sticky z poziomym scrollem (Piotr)
+- Zamiast karuzeli: sekcja galerii `f1mehH7uG` ma wysokość 300vh (telefon 250vh), w środku ekran `rY01CVd3e` na sticky (top 0, 100vh). Przy scrollu w dół pasek zdjęć `TChs3RAl7` jedzie w lewo (efekt Scroll Transform, wyzwalany kotwicami `vvO8vQgES` „galeria-start” i `uZlbnzwYZ` „galeria-koniec”). Strona rusza dalej dopiero po pokazaniu ostatniego zdjęcia. Natywnie, bez kodu.
+- Przesunięcie paska w px: Desktop -3776, Tablet -2334, Phone -1238. Przy zmianie liczby albo rozmiaru zdjęć trzeba je przeliczyć. Na ekranach szerszych niż 1200 px po ostatnim zdjęciu zostaje trochę pustego miejsca z prawej.
+- Pasek postępu: odcinek `no18t9cup` (1/5 szerokości) jedzie po linii razem ze scrollem. Linia ma stałą szerokość: 1120 / 762 / 358 px.
+- Licznik „1 / 5” ukryty (`ptAfYpVS8`): bez karuzeli Framer nie daje numeru zdjęcia. Do decyzji Piotra.
+
+## 2026-12-24 - Robocza 3: dopracowana kolumna z opisem (Details)
+- Autorzy i „miejsce · rok” w kolorze Text Grey (jak na liście prac), tytuł i opis zostają czarne. Style bez zmian.
+- Odstępy: tytuł - metryczka 6 px (było 8), nagłówek - opis 40 px (telefon 32).
+- Opis: maxWidth 420 px (było 440) i równoważenie wersów (text wrap: balance), żeby ostatni wers nie był sierotą.
+- Plus w minus (Piotr, 2026-12-24, zamiast obrotu o 90°): pionowa kreska plusa skraca się równo z góry i z dołu do środka (18 px do 1,5 px), aż chowa się za poziomą. Przy zwijaniu odwrotnie. To samo przejście co rozsuwanie treści (0,5 s).
+- Kropka w „Warsaw, Poland · 2026” (Piotr, 2026-12-24): po obu stronach spacja półfiretowa niełamliwa (U+2002), z prawej dodatkowo spacja włosowa (U+200A), żeby odstęp był optycznie równy. Zwykłe spacje przeglądarka zlewała w jedną.
+- Zakładki pojawiają się przy scrollu jedna po drugiej (Piotr, 2026-12-24): efekt Appear (in view, próg 0,3, jednorazowo) na 4 instancjach i dolnej linii: z przezroczystości i 24 px niżej, 0,9 s, ease-out, opóźnienia 0 / 0,12 / 0,24 / 0,36 / 0,48 s. Wszystkie rozmiary ekranu.
+- Poprawka galerii (Piotr zgłosił 2026-12-24, że ruch szedł dopiero po odklejeniu): efekt Scroll Transform „onScrollTarget” liczy ruch w trakcie przewijania przez kotwicę (od jej górnej do dolnej krawędzi przy górze okna), a nie w punkcie. Kotwica końca `uZlbnzwYZ` ma teraz top 0 i wysokość = wysokość sekcji - 100vh (200vh / 200vh / 150vh), czyli dokładnie zakres, w którym ekran galerii jest przyklejony. Przy zmianie wysokości sekcji trzeba zmienić też tę kotwicę.
+
+## 2026-12-24 - Robocza 3: koniec strony - Previous / Next zatrzymuje się nad stopką (eksperyment Piotra)
+- Cel: na końcu scrolla nad stopką zostaje Previous / Next, teksty ok. 20 px od góry ekranu, pod nimi 40 px bieli.
+- Framer nie umie wysokości „100vh minus X”, więc zrobione tak: w kopii szablonu robocza 3 (`N_JvsmWJG`, tylko ta strona) stopka zostaje 100vh, ale na jej górze jest biały pasek z kopią nawigacji projektów `ukt4RJGIz` (padding 20 / 40, linki te same). Na stronie wrapper nawigacji `kqXdgDqTX` jest sticky (top -15 px, czyli teksty 20 px od góry), pod nim odstęp `dQo8r7gg0` 160 px, sekcja ma dolny padding 40. Teksty stoją, biel jedzie w górę i odsłania stopkę, a pod spodem w tym samym miejscu są już identyczne teksty ze stopki.
+- Przy zmianie linków prev/next na stronie trzeba je zmienić też w kopii w stopce.
+- Tablet: tak samo (padding 24). Telefon: zwykły układ (kopia ukryta, bez sticky).
+- Min. wysokość stopki 820 px na komputerze i tablecie (treść musi się zmieścić z białym paskiem), telefon 670 bez zmian.
+
+## 2026-12-24 - Robocza 3: paralaksa drugiego szerokiego zdjęcia (sekcja 4)
+- Zdjęcie `jU4ioutel` miało już efekt jak pierwsze (y -40 / -11 / 20 px, telefon -14 / 0 / 6), ale znacznik końca `am4k2cc3_` nie był włączony jako cel scrolla (brak elementId i scrollTargetEnabled), więc ruch najpewniej nie działał. Włączone (elementId „znacznik-sekcji-4”). Zasada: każdy znacznik użyty jako target efektu scroll musi mieć elementId i scrollTargetEnabled.
+
+## 2026-12-24 - Robocza 3: zdanie na środku wypływa linia po linii (Piotr wybrał efekt „Lines”)
+- Tekst `trcqDWKFi`: natywny efekt tekstu Framera, podział na linie, każda wers wjeżdża 40 px od dołu i z przezroczystości, 1 s, miękkie wyhamowanie, kolejne linie co 0,12 s, start gdy połowa tekstu jest na ekranie, jednorazowo. Wszystkie rozmiary.
+- Różnica względem wzoru: we wzorze wersy wysuwają się zza niewidocznej krawędzi (maska), bez przezroczystości. Natywnie maska per wers wymagałaby ręcznego podziału tekstu na osobne wersy dla każdego rozmiaru ekranu (psuje się przy każdej zmianie tekstu). Do decyzji Piotra.
+- Galeria: usunięte zdjęcie 2 (stwór przodem na tle drzew, Piotr 2026-12-24), zostały 4. Przeliczone przy tym samym tempie: wysokość sekcji 250 / 250 / 210vh, kotwica zakresu 150 / 150 / 110vh, przesuw paska zdjęć -2792 / -1710 / -914 px, odcinek postępu 1/4 linii (280 / 190 / 90 px, przesuw 840 / 572 / 268 px).
+
+## 2026-12-24 - Robocza 3: napisy w intro wysuwają się jak Hero na Home (Piotr)
+- „Słoneczny Stwór” i „Sun Creature” w ramkach-maskach (overflow clip, padding 4 px góra/dół na ogonki i akcenty; gap rodzica 0, więc odstęp bez zmian). Ustawienia skopiowane z „Land-Art & Sculpture” na Home: appear przy wczytaniu, wjazd od dołu bez przezroczystości, tween 1,4 s, krzywa [0.22, 1, 0.36, 1], opóźnienia 0,4 s i 0,52 s. Przesunięcie dopasowane do mniejszego tekstu: 40 px i 100 px (na Home 200 px). Wszystkie rozmiary.
+- Korekta (Piotr, 2026-12-24): „Sun Creature” wysuwał się za długo względem małego napisu. Teraz przesunięcie 76 px (było 100, napis z maską ma ok. 66 px, więc dalej startuje w całości schowany), czas 1,2 s (było 1,4), opóźnienie 0,48 s (było 0,52). Kończy ok. 1,68 s, mały ok. 1,8 s. Mały bez zmian.
+- Korekta (Piotr, 2026-12-24, „za szybko”): czas wjazdu wersu 1,6 s (było 1 s), odstęp między wersami 0,25 s (było 0,12), start dopiero gdy cały tekst jest na ekranie (próg 1, było 0,5). Przesunięcie 40 px i krzywa bez zmian.
+- Kolumna opisu (Details) też wypływa linia po linii (Piotr, 2026-12-24): ten sam efekt co zdanie na środku (40 px, 1,6 s, 0,25 s między wersami, gdy tekst cały na ekranie), po kolei z opóźnieniem startu: nazwa 0 s, autorzy 0,25 s, miejsce · rok 0,45 s, opis 0,7 s. Style i kolory tekstów zmienione wcześniej przez Piotra zostały bez zmian. Uwaga: każdy tekst ma własny wyzwalacz (Framer nie ma jednego wspólnego), więc start zależy od tego, kiedy dany tekst cały wejdzie na ekran.
+- Korekta kolumny opisu (Piotr, 2026-12-24): zamiast linii trzy bloki z efektem Appear (40 px od dołu, z przezroczystości, 1,6 s, gdy blok cały na ekranie, raz): nazwa `v74J2x8wU` 0 s, metryczka `XXtYbeamu` (obie linijki razem) 0,25 s, cały opis `vmQBtxImw` 0,5 s. Efekty tekstu linia po linii zdjęte z tych tekstów.
+- Galeria skaluje się z szerokością ekranu (Piotr, 2026-12-24; pomysł koordynatora). Przesuw scrolla Framer przyjmuje tylko w px, więc rząd ma zawsze szerokość „kolumna + przesuw”: grupa `wAIrd1wKc` jest absolutna w ekranie sticky, przypięta lewa 40 / prawa -2752 px (Tablet 24 / -1686, Phone 16 / -898), wyśrodkowana w pionie. Zdjęcia 1fr, proporcje 3:2, więc rosną z ekranem. Pasek postępu ma prawy padding równy przesuwowi (2792 / 1710 / 914 px), czyli zawsze szerokość kolumny. Odcinek `no18t9cup` przypięty lewa 0 / prawa 840 (572 / 268) px, jedzie o tyle samo, więc zawsze kończy na prawym końcu (na szerszych ekranach jest dłuższy niż 1/4).
+- Przy zmianie liczby zdjęć: przesuw D = 3 × (szer. zdjęcia + 24) przy najmniejszej szerokości breakpointu, i ta sama liczba w: przesuwie rzędu, prawym przypięciu grupy (padding boczny - D), prawym paddingu paska.
+- Paralaksa obu szerokich zdjęć mocniejsza (Piotr, 2026-12-24): y Desktop -56 / -15 / 28 px (było -40 / -11 / 20), Tablet -38 / -3 / 21 (było -28 / -2 / 15), Phone -18 / 0 / 8 (było -14 / 0 / 6). Więcej się nie da bez odsłaniania krawędzi: zapas zdjęcia 3:2 w ramce 16:9 to ok. 5% szerokości na stronę (59 / 40 / 19 px przy najwęższym ekranie).
+- Plus w minus, wersja ostateczna na razie (Piotr, 2026-12-24, wybrał wariant 1 z nagrania 6 wersji): w komponencie „Zakładka (akordeon)” `JXG_7P92N` po otwarciu cała ikona `fdw2QEqu0` obraca się o 180°, pionowa kreska skraca się do 1,5 px (chowa się za poziomą), a pozioma `DoZdwzOHv` lekko się wydłuża z 18 do 21 px (wyraźnie mniej niż w wariancie 2). Ikona i obie kreski mają własne przejście 0,35 s, ease [0.65,0,0.35,1], czyli szybsze niż zmiana wysokości zakładki (0,5 s, bez zmian). Działa na roboczej 3 i 4 (wspólny komponent). Nagranie: project-files ewa-dabrowska/robocza-3/plus-w-minus-wariant-1.mp4. Do sprawdzenia w Preview, czy Framer respektuje osobny czas warstw.
+
+- Podkreślenie bieżącej strony w górnej nawigacji (Piotr, 2026-12-25): natywny styl linku `Nav Link Current` `GAy8YyGbg` ze stanem Current (lekcja Klika 7.07). Linki Work i About przeniesione z ramek `R8FL3377K` / `PahSkIvHN` na teksty `vhC2TL65T` / `NYAiQO8T1`. Styl nie ma koloru, więc kolor tekstu dalej daje wariant paska (biały/czarny/szary). Framer zaznacza tylko dokładną stronę: na /work i /about tak, na stronach pojedynczych prac (/work/...) Work nie jest podkreślony. Do sprawdzenia w Preview.
+
+## 2026-12-25 - ED Official, Locations (Work): zanik dołu ryciny Herd
+- Prośba Piotra: dół mapy Herd ma płynnie zanikać jak u Słonecznego Stwora. Robić **edycją samego pliku grafiki**, nie warstwami / maskami we Framerze, i zachować oryginał.
+- Oryginał (plik z Framera, `vrKVQX9Gy8DXTA19IchyZhnIlD0.webp`): project-files `ewa-dabrowska/mapa-przyciecie/oryginaly/herd-oryginal-przed-zanikiem-2026-12-25.webp`.
+- Nowy plik `1_herd-zanik.webp` (3540 × 1570, ten sam folder): przezroczystość maleje od ok. 850 px do zera przy ok. 1520 px, krzywa zmierzona ze Słonecznego Stwora (ok. 65 % przy 1075, 36 % przy 1275, 15 % przy 1425). Powyżej 790 px bez zmian. Podgląd: `herd-zanik-podglad-2026-12-25.png`.
+- Piotr (po podglądzie): „jest dobrze, tylko odrobinę mocniej, ale nie na większym obszarze”. Ten sam obszar, krzywa podniesiona do potęgi 1,35: plik **`1_herd-zanik2.webp`** (podgląd `herd-zanik2-podglad-2026-12-25.png`).
+- **Podmienione w ED Official** (`2Y5QAMcFC1AfpZezdjMHDwWAZM.webp`): warstwa „1 Herd” `S2VlwTTIX`, wszystkie 12 wariantów map frame `R9mXNEqJ8`. Alt-text, kadr i pinezka bez zmian. Nieopublikowane.
+- Poprawka podkreślenia w nawigacji (Piotr, 2026-12-25): pierwsza wersja (styl linku ze stanem Current na tekście) nie działała w Preview, więc wycofana: linki wróciły na ramki, styl `Nav Link Current` usunięty. Teraz podkreślenie to osobna linia 1 px w komponencie navi-top, włączana zmienną szablonu na danej stronie (Work na /work i stronach prac, About na /about). Nowa strona, która ma podkreślać link, wymaga ustawienia tej zmiennej w ustawieniach strony. Podkreślenia tekstu przez textDecoration nie da się użyć, bo kontroluje je styl tekstu Sans.
+- Link w nawigacji jako komponent z wariantem podkreślonym (Piotr, 2026-12-25): komponent `Nav link` zamiast ramek z linią. Klik w link bieżącej strony: płynny powrót na górę (Piotr wybrał zamiast przeładowania, którego Framer bez kodu nie umie): Work → /work#work-intro, About → /about#about-intro, logo → /#hero.
+
+## 2026-12-25 - ED Official, Locations (Work): zanik dołu rycin Pełzacze i Kłos jak w Herd
+- Prośba Piotra: ten sam efekt co w Herd, też edycją samych plików. Ta sama krzywa co `1_herd-zanik2.webp` (start ok. 850 px, zero przy ok. 1500 px), liczona od rycin bez zaniku (`4_pelzacze-szerokie`, `3_klos-szerokie`); nigdzie nie ciemniej niż przed zmianą.
+- Nowe pliki w project-files `ewa-dabrowska/mapa-przyciecie/`: `4_pelzacze-zanik3.webp`, `3_klos-zanik2.webp`, podgląd `pelzacze-klos-zanik-podglad-2026-12-25.png`. Poprzednie wersje z Framera: `oryginaly/pelzacze-przed-mocniejszym-zanikiem-2026-12-25.webp`, `oryginaly/klos-przed-mocniejszym-zanikiem-2026-12-25.webp`.
+- Podmienione w map frame `R9mXNEqJ8` we wszystkich 12 wariantach: „4 Pełzacze” `J0UKK4bEs` (`0oBOubszcCH9OQhWXt2brKm0eLM.webp`), „3 Kłos” `mjOuugfHX` (`KrJ3Q4Cy0CuBtJhegvIcrP0v2dw.webp`). Pinezki, kadr i alt-teksty bez zmian. Nieopublikowane.
+- (cd.) Piotr: „pełzacze ok, kłos trochę mocniej”. Kłos: ten sam obszar, krzywa bazowa do potęgi 2,0 (było 1,35) - plik `3_klos-zanik3.webp`, podgląd `klos-zanik3-podglad-2026-12-25.png`, w Framerze `PIYJuWcAxlHImZf5ocQI9ySg.webp` (12 wariantów). Pełzacze zaakceptowane.
+
+## 2026-12-25 - ED Official, Locations (Work): przejście między mapami 1 s
+- Prośba Piotra: czas przenikania map 1,2 s → **1 s** na Desktop/Tablet (6 wariantów map frame `R9mXNEqJ8` bez „(Phone)”). Opóźnienie 0,2 s i krzywa 0.45, 0, 0.55, 1 bez zmian. Phone bez zmian: 0,8 s, opóźnienie 0,1 s. Pinezki i dymki bez zmian.
+
+## 2026-12-25 - ED Official, Locations (Work): Tablet - mapy wyższe, przycięte po bokach
+- Prośba Piotra: na tablecie ryciny przycięte z lewej i z prawej, żeby zajmowały więcej wysokości ekranu; pinezka w tym samym miejscu rysunku, ale mniej więcej na środku pierwszej kolumny z works-columns.
+- Tablet: mapa ma **70vh** wysokości (wcześniej ok. 339 px przy szer. 810) i boczne marginesy 24 px (Piotr: „Chce marginesy/paddingi boczne”; pierwsza wersja sięgała do krawędzi ekranu). Pinezka na 10,7 % szerokości treści = **1/3 szerokości kolumny 1** od lewej (Piotr, późniejsza zmiana; wcześniej środek kolumny). Desktop i Phone wyglądają jak dotąd.
+- Budowa: w sticky `xvrSBsd1Q` nowa ramka **„map position”** `f221NCSB3` (100 %) → **„map size”** `NOH91HC_L` (D 100 %, max 1403, proporcje 2,25; P od wpisu niżej: 100 % × 50vh; T 100 % × 70vh, overflow clip) → instancja map frame `sfWs_OIYt` (absolute, 100 % × 100 %; T szer. 114 %, środek X 43,18 %, dzięki czemu pinezka 21,51 % wypada na 10,7 % szerokości). **Rozmiar mapy zmieniaj w „map size”, nie w instancji.**
+- W map frame `R9mXNEqJ8` cztery ryciny (12 wariantów) mają punkt kadru **21,51 % / 44,76 %** = pozycja pinezki. Dzięki temu pinezka trafia w to samo miejsce rysunku przy każdym przycięciu. **Zmiana pozycji pinezki = zmień też punkt kadru.**
+- Sprawdzone na canvasie: 4 mapy na 810, dwie mapy w poziomie 1180. Preview nie sprawdzone. Nieopublikowane.
+
+## 2026-12-25 - ED Official, Locations (Work): Phone - mapy wyższe, przycięte jak na tablecie
+- Prośba Piotra: „na mobile zrób podobnie z obrazkami mapy”. Phone: mapa **50vh** (min. 260 px; wcześniej ok. 284 px przy szer. 390), marginesy boczne 16 px, pinezka w 1/3 szerokości pierwszej z 2 kolumn works-columns (16,1 % szerokości treści).
+- „map size” `NOH91HC_L` na P: 100 % × 50vh, min. wys. 260 px, overflow clip; instancja `sfWs_OIYt`: szer. 108 %, środek X 46,9 %.
+- Żeby nagłówek „Discover the art on site” nie wjeżdżał pod menu na niższych ekranach: sticky `xvrSBsd1Q` na P padding górny **60 px** (było 104), spacer `L8AIoLqmI` ukryty na P. Odstęp nagłówek - mapa dalej 80 px, wysokość sticky dalej 85vh.
+- Sprawdzone na canvasie: 4 mapy na 390, jedna na 360. Preview nie sprawdzone. Nieopublikowane.
+- Dolna linia paska nad stopką (Piotr, 2026-12-25): w wariancie „Navi footer” `dXwdV8c94` (pokazywany nad odsłoniętą stopką przez override withNaviReveal) odręczna linia Navi-line `ELZCLCOFm` ma krycie 0,2 (jak na roboczych stronach Sun Creature 2-4; najpierw 1, Piotr: za ciemna) i kolor Night. W pozostałych wariantach bez zmian (krycie ze zmiennej Line opacity).
+
+## 2026-12-25 - ED Official, Work (Phone): paralaksa kolumn prac włączona - 🟡 do oceny w Preview
+- Prośba Piotra: „włącz paralakse na mobile”. Phone: column 1 `F3hhrDhwL` **92**, column 2 `Akx3aOsV0` **100** (propozycja z czatu). Desktop i Tablet bez zmian (88 / 92 / 96 / 100).
+- Dlaczego wcześniej była wyłączona (2026-12-09): 4 kolumny w siatce 2 × 2 nachodziłyby na siebie. Od 2026-12-15 na telefonie są tylko dwie kolumny obok siebie, więc ten powód odpadł.
+- Kolumna 1 zjeżdża na końcu listy o ok. 230-300 px, więc works-columns `c71iNjLDr` na Phone ma dolny padding **240 px** (było 120, teraz jak D/T), żeby ostatnia praca nie weszła na sekcję Locations.
+- (cd.) Piotr: „może 92 dla I a 98 dla drugiej na mobile” - column 2 **98** (było 100). Szacunek: gdy koniec listy wjeżdża na ekran, kolumna 1 kończy się ok. 20 px niżej niż kolumna 2, potem różnica rośnie do ok. 80 px. Padding 240 wystarcza. Nieopublikowane.
+
+## 2026-12-25 - ED Official, Locations (Work, Phone): pinezka na środku ekranu, dymek nad nią
+- Prośba Piotra: na telefonie pinezka na środku szerokości ekranu, a dymek z lokalizacją nad nią, wycentrowany względem pinezki. Zastępuje pinezkę w 1/3 pierwszej kolumny (tylko Phone; Tablet zostaje w 1/3, Desktop bez zmian).
+- Instancja map frame `sfWs_OIYt` na P: szer. **233 %**, środek X **116,38 %** (pinezka 21,51 % wypada na 50 %). Mniejsza szerokość odsłoniłaby puste miejsce z lewej.
+- Dymki w 6 wariantach „(Phone)” map frame: środek X 50 %, bottom **35 px** (8 px nad pinezką 27 px); wcześniej left 27, bottom -6.
+- „map size” `NOH91HC_L` na P: min. wysokość **370 px** (było 260), żeby na niskich telefonach nie ucinało góry rysunku. Wysokość 50vh i marginesy 16 px bez zmian.
+- Sprawdzone na canvasie: 4 mapy na 390. Preview nie sprawdzone. Nieopublikowane.
+
+## 2026-12-25 - ED Official, Work (iPhone): „strona przesuwa się na boki” - ✅ zamknięte
+- Zgłoszenie (Piotr, nagranie z iPhone'a, opublikowana strona): /work daje się lekko przesunąć w lewo i prawo.
+- Pomiar nagrania: cały widok, razem z przypiętym paskiem nawigacji i przyciskiem edycji, przeskakuje o ok. 1,3 px, a treść jest o ok. 0,3-0,4 % większa niż powinna. To wygląda na minimalnie powiększony widok w Safari (np. po niedokończonym geście dwoma palcami), a nie na element wystający poza ekran.
+- Pomiar opublikowanej strony (Chromium, szer. 390 / 393 / 402 / 430, góra strony i Locations): szerokość strony = szerokość ekranu, przewijanie w bok 0 px. Grafiki Stado i Słoneczny Stwór oraz mapa wychodzą poza swoje ramki, ale są przycinane (clip). W Safari nie sprawdzone.
+- We Framerze nic nie zmienione. Próba: nowa karta prywatna, /work, przesunąć jednym palcem w bok. Jeśli dalej się rusza, szukać dalej po stronie Safari. Nie blokować powiększania strony (dostępność).
+- (cd.) Piotr, 2026-12-25: „Już jest ok”. Bez zmian we Framerze.
+
+## 2026-12-25 - ED Official, Locations (Work, Phone): większa pinezka, nagłówek na środku
+- Prośba Piotra: na telefonie pinezka trochę większa, a „Discover the art on site” wyśrodkowany względem szerokości.
+- Pinezka w 6 wariantach „(Phone)” map frame: **26 × 35 px** (było 20 × 27), przypięta czubkiem, więc wskazuje to samo miejsce. Ramki pinezki i dymka szer. 26, dymek bottom **43 px** (dalej 8 px nad pinezką).
+- Nagłówek: ramka `EmsiUsbHd` na P wyrównanie **center** (D/T dalej do lewej).
+- Opublikowane i sprawdzone na żywo (393 × 745, wszystkie 4 mapy): pinezka, dymek i nagłówek na środku ekranu, brak przewijania w bok.
+- Podkreślenie w Nav link bliżej tekstu (Piotr, 2026-12-25): bottom -6 px → 0 px, na wszystkich breakpointach (jeden komponent), też w hoverze. Opublikowane.
+
+## 2026-12-25 - ED Official, Work, Locations: rozmiar rysunków Herd i Słoneczny Stwór na kafelkach
+- Prośba Piotra: na kafelkach Herd trochę za duży, Słoneczny Stwór trochę za mały. Zmienione na Desktop, Tablet i Phone.
+- **Herd -13 %** (w pliku 274 × 349: 206 × 135 → 179 × 118), **Słoneczny Stwór +15 %** (98 × 166 → 113 × 190, wysokość jak Kłos). Linia nóg, środek w poziomie i grubość linii bez zmian. Pełzacze i Kłos bez zmian.
+- Nowe maski w „tile graphic” `ToV51AwcH`, warstwa `alZ8MvF7n` (4 warianty, pliki `kafelek-*-v3.svg`); źródła w `content/grafiki/kafelki-locations/`, poprzednie wersje w historii repo.
+- Opublikowane i sprawdzone na żywo (1280, 820, 393).
+
+## 2026-12-25 - ED Official, Work, Locations: grafiki na kafelkach do ręcznego przesuwania
+- Prośba Piotra: ramka każdej grafiki w rozmiarze samej grafiki i ręczne ustawianie położenia osobno dla każdego kafelka. Wcześniej ramka była wielkości pola 274 × 349, a miejsce rysunku było zaszyte w pliku SVG.
+- Teraz w komponencie „tile graphic” `ToV51AwcH` warstwa „graphic” `alZ8MvF7n` ma w każdym wariancie rozmiar rysunku i położenie w % (centerAnchorX/Y). Przesunięcie lub zmiana rozmiaru tej warstwy działa od razu na stronie; grubość linii się nie skaluje.
+- 12 niezależnych wariantów: rząd 1 komputer (Herd, Słoneczny Stwór, Kłos, Pełzacze), rząd 2 „(Tablet)” (nowe: `SXE79RHWI`, `G5KbOPbrm`, `F_WwMyFxu`, `VTGWjZds0`), rząd 3 „(Phone)”. Kafelki na Work mają na tablecie ustawione warianty „(Tablet)”.
+- **Nie nadpisywać położeń ani rozmiarów z pamięci** - Piotr ustawia je ręcznie, zawsze najpierw odczytać stan.
+- Herd (komputer) to wariant główny: Tablet i Phone mają celowo wartości różne o 0,01 %, żeby nie dziedziczyły jego przesunięć.
+- Maski przycięte do rysunku: `content/grafiki/kafelki-locations/ramka/` (pliki bez „ramka” to wersje z pełnym polem 274 × 349).
+- Wygląd bez zmian (porównanie na żywo przed/po: 1280, 820, 393). Opublikowane.
+
+## 2026-12-25 - About, intro, Phone: grafika Ewy zmniejszona do 75 %
+
+- **Powód (Piotr, zrzut z iPhone'a):** na telefonie lewa brzoza wchodziła na nagłówek „A Sculptor Working with the Forest Floor”.
+- **Wykonanie:** instancja grafiki na Phone `HQkBcs2hPyW_kYintS` dostała `scale` 0.75 z punktem odniesienia dół-środek (`transformOriginX` 50 %, `transformOriginY` 100 %). Było 230 × 365,5 px, jest na ekranie ok. 173 × 274 px. Stopy zostają na linii ziemi, bo skalowanie idzie od dołu. Kreski grafiki są przez to cieńsze (1,41 → ok. 1,06 px), linia ziemi bez zmian (1,2 px). Desktop i Tablet bez zmian.
+- Najpierw 0.82 - na opublikowanej stronie przy ekranie 390 × 664 brzoza dalej prawie dotykała nagłówka, stąd 0.75 (odstęp ok. 30 px przy 664 px wysokości; na wyższych ekranach większy).
+- Sprawdzone na opublikowanej stronie (emulacja iPhone 14). Opublikowane - stała zgoda Piotra z 2026-12-25 na publikację ED Official po każdej skończonej zmianie.
+- **Znalezione, niezmieniane:** znaczki na korze dwóch prawych brzóz mają na stałe kolor `#AAA` i kreskę 1 px (51 ścieżek w wariancie „Variant 10”), a lewa brzoza używa tokenu „Grafiki liniowe” (czarny). To nie błąd wyświetlania, tylko różnica w rysunku. Do decyzji Piotra, czy ujednolicić.
+
+## 2026-12-26 - Kreska pod grafikami intro: usunięte białe tło komponentu
+- **Decyzja:** w komponencie „bar-line (switch)” (`njZpInVQw`) oba warianty (Visible `bMvGiCha0`, Hidden `Gw1NccVAS`) mają teraz `fill` pusty zamiast `#FFFFFF`.
+- **Powód:** po schowaniu kreski zostawał biały pasek 3 px, który przecinał rysunek (stopy, brzozy, trawa na `/about`) - zgłoszenie Piotra ze screenem z telefonu.
+- **Zakres:** jeden komponent, więc poprawka działa wszędzie, gdzie jest użyty: About (kreska-ziemia) i Work (kreski intro i listy, też strony testowe hover). Home nie ma tego komponentu. W projekcie nie ma innych cienkich białych ramek tego typu.
+- **Sprawdzone:** strona na żywo po publikacji, About po przewinięciu (telefon, tablet, komputer) - rysunek cały, bez białego paska; Work bez zmian w wyglądzie. Opublikowane.
+
+## 2026-12-26 - About, grafika intro: prawa brzoza skrócona od góry o ok. 9%
+- **Decyzja:** w wariancie 10 (`VxbW3NPY5`) komponentu grafiki `s6HLGVkdg` prawa brzoza „Brzoza 3 (mniejsza)” (`VxbW3NPY5F3vEgu3Au`) zaczyna się teraz na y = 30,5 zamiast 2,55 (krótsza o 28 px z 306). Podstawa na linii ziemi bez zmian.
+- **Jak:** zmienione ścieżki obu linii pnia (`…ZLbaFDDys`, `…rAwB6g_oY`); najwyższe znamię kory `…D8omK2rjw` ukryte (`visible:false`, nie usunięte), kolejne `…ZfTgKu6Za` przesunięte o 5 px w dół, żeby nie stało przy samym czubku. Tylko wariant 10, inne warianty grafiki bez zmian.
+- **Powód:** prośba Piotra ze zrzutem (czerwony prostokąt przy czubku prawego drzewa).
+- **Sprawdzone:** opublikowana strona `/about` na telefonie, tablecie i komputerze. Opublikowane.
+
+## 2026-12-26 - About, intro: rysunek Kłosa w kolumnie 3 (Desktop i Tablet)
+- **Decyzja:** w kolumnie 3 intro (`cpFshhLvo`, nazwa zmieniona na „3 - Kłos”) jest ramka `Z1Z0SGa7U` „Kłos (rysunek, maska SVG)”: 365 × 336 px, absolutna, `right: 0`, `bottom: -14` (podstawa Kłosa stoi na linii ziemi), wypełnienie tokenem koloru linii + maska SVG. Tablet: `scale` 0,75 od prawego dolnego rogu, `bottom: -10`. Telefon: kolumna 3 jest ukryta, bez zmian.
+- **Rysunek:** ten sam co komponent „Grafika · Kłos” (`sqDUJloxZ`), ale osobny plik `klos-about.svg` (asset `aMab2Az2TPgBRgRBxWFkqp0GU.svg`): grubość linii przeliczona tak, żeby po powiększeniu 3,2× główna linia miała ok. 1,5 px jak w grafice Ewy; usunięte szare odcinki ziemi z rysunku, bo ziemię robi wspólna kreska intro (która znika przy scrollu).
+- **Wielkość:** Kłos z czubkiem mniej więcej na wysokości lewej brzozy, żeby obie grafiki ważyły podobnie po dwóch stronach nagłówka. To wybór Claude, Piotr nie podał wymiaru.
+- **Ruch:** kolumna 3 ma ten sam scroll transform co kolumna 1 (y 0 → -160 px).
+- **Sprawdzone:** opublikowana strona, komputer 1280 i tablet 810; telefon bez zmian. Opublikowane.
+
+## 2026-12-26 - About, intro: Kłos na tablecie tej samej wielkości co na komputerze
+- **Decyzja:** replika Tablet `PF3Ja7o5PZ1Z0SGa7U` ma `scale` 1 i `bottom: -14` (było 0,75 i -10). Kłos ma 365 × 336 px na obu breakpointach.
+- **Powód:** Piotr: „nie zmniejszaj grafiki kłosa na tablet względem desktopa”.
+- **Sprawdzone:** zrzut sekcji intro na tablecie 810 - Kłos nie dotyka nagłówka ani prawej brzozy. Opublikowane.
+
+## 2026-12-26 - About, intro: osobna grafika Kłosa z brzozami (zamiast świerków)
+- **Decyzja (Piotr):** na About Kłos ma własną wersję rysunku: zamiast świerków brzozy takie jak przy Ewie, w tych samych miejscach co świerki w poprzedniej wersji; bez krótkiej kreski podłogi pod Kłosem. Komponent „Grafika · Kłos” (`sqDUJloxZ`, lista prac) bez zmian.
+- **Budowa w kolumnie 3 (`cpFshhLvo`):**
+  - `Z1Z0SGa7U` „Kłos (rysunek, maska SVG)”: 141 × 336, `right: 112`, `bottom: -17`; maska `klos-about-bez-podlogi.svg` (asset `AwPXHlcrQL2m2uaWiOBnFzQRQ4Q.svg`): sam Kłos z odciągami i trawą, bez kreski podstawy i bez świerków. Łodyga dochodzi do wspólnej linii ziemi.
+  - 4 natywne brzozy (ShapeContainer, skopiowane ścieżki z wariantu 10 grafiki Ewy, edytowalne): `XrYPLI8u0` średnia `right: 294`, `E0pQL3_I9` mała `right: 247`, `yY7wJ2lEm` mała `right: 87`, `qJ2tJQ6Vq` średnia `right: 25`; `bottom` 0 (małe 1).
+- Tablet: te same wymiary i pozycje co Desktop (Piotr: nie zmniejszać). Telefon: kolumna ukryta.
+- Stare pliki SVG z poprzednich prób (`klos-about.svg`, `klos-about-sam.svg`) nie są już używane.
+- **Sprawdzone:** opublikowana strona, komputer 1280 i tablet 810. Opublikowane.
+
+## 2026-12-26 - Strona „grafiki”: oryginał nowego Kłosa (z brzozami) + stała zasada
+- **Zasada (Piotr):** „zawsze jak robisz nowe grafiki tego typu to ich oryginał umieszczaj na tej stronie” - dopisane do `CLAUDE.md` projektu (sekcja o Framerze).
+- **Zrobione:** na stronie `grafiki` (`qrXREeJez`) ramka `leVfRECqZ` „Kłos (About, z brzozami)” 365 × 336 na pozycji 160 / 480, na prawo od starego Kłosa (`mSirYIlcc`). W środku kopia maski Kłosa i 4 natywnych brzóz. To kopia, nie komponent: zmiana na About nie zmienia jej sama (i odwrotnie).
+- **Przesunięte o 400 px w prawo, żeby nic się nie nakładało:** Państwo Gąbczakowie (560), Billboard (720), Nowy gatunek (880), dwie ramki „Rzeźby kameralne” (1040, 1138) oraz duża ramka „Rzeźby kameralne - rysunek Piotra (1:1)” (1440).
+
+## 2026-12-26 - Kłos z brzozami: drzewa w parach różnią się od siebie
+- **Decyzja (Piotr):** dwa niższe drzewa mają się trochę różnić, dwa wyższe też; z niższych lewe ma być trochę niższe od prawego. Miejsca drzew bez zmian.
+- **Zrobione (About `cpFshhLvo` i kopia na stronie „grafiki” `leVfRECqZ`):**
+  - mała lewa (`E0pQL3_I9` / `tovkMb1lT`): krótsza od góry o 24 px, trzy najwyższe znamiona ukryte;
+  - mała prawa (`yY7wJ2lEm` / `YZUJqi1Tg`): pełna wysokość, ukryta dłuższa gałązka (zostaje krótka);
+  - wysoka lewa (`XrYPLI8u0` / `ZiLraDgZ1`): bez zmian;
+  - wysoka prawa (`qJ2tJQ6Vq` / `ZnV7B_HDI`): wyższa o 14 px, ukryta krótka gałązka.
+- Elementy ukryte przez `visible:false`, nie usunięte. Opublikowane.
+
+## 2026-12-26 - Kłos z brzozami: skrajna lewa brzoza niższa, gałązki po lewej
+- **Decyzja (Piotr):** ostatnie drzewo po lewej jeszcze trochę niższe, a gałązki mają wystawać po lewej stronie pnia, nie po prawej.
+- **Zrobione (About `XrYPLI8u0` i kopia na stronie „grafiki” `ZiLraDgZ1`):** czubek obniżony o kolejne 16 px (pień zaczyna się na y = 46,5; teraz jest o 30 px niższa od prawej wysokiej), dwa najwyższe znamiona ukryte, obie gałązki odbite lustrzanie na lewą stronę pnia. Opublikowane.
+
+## 2026-12-26 - Kłos z brzozami: wyższy Kłos, skrajna lewa brzoza jeszcze niższa
+- **Decyzja (Piotr, głosowo):** Kłos odrobinę większy, żeby był wyższy; pierwsza brzoza z lewej jeszcze trochę niższa, jej gałązki niżej na pniu.
+- **Kłos:** ramka `Z1Z0SGa7U` 158 × 376 (było 141 × 336, +12%), `right: 103,5`, `bottom: -19`; środek i podstawa w tym samym miejscu. Sam Kłos ma ok. 340 px od ziemi do czubka (było 304). Nowa maska `klos-about-wyzszy.svg` (asset `ndILaxLTPiai1NKhsFQWEdIMfA.svg`) z przeliczoną grubością linii, żeby została taka sama. Desktop i Tablet jednakowo.
+- **Brzoza `XrYPLI8u0`:** czubek niżej o kolejne 16 px (pień od y = 62,5), gałązki przesunięte o 26 px w dół, jedno znamię ukryte.
+- **Strona „grafiki”:** to samo w kopii (`gnQDWFOka`, `ZiLraDgZ1`); ramka `leVfRECqZ` ma teraz 365 × 376, `top: 440`.
+- **Grubości linii w intro About (stan):** Ewa z drzewami: 1,53 px (pnie, część konturów), 1,41 px (większość rysunku), 1 px (szare znamiona kory). Kłos: 1,53 px (kontur, łodyga), ok. 0,93 px (trawa), ok. 0,73 px (poprzeczki, odciągi; szare przez przezroczystość). Linia ziemi 1 px.
+
+## 2026-12-26 - Kłos z brzozami: obie lewe brzozy niższe o 20 px i 20 px w lewo
+- **Decyzja (Piotr, głosowo):** obie brzozy po lewej stronie Kłosa skrócić mniej więcej o tyle samo; przesunąć je razem trochę w lewo, dalej od Kłosa.
+- **Zrobione (About i kopia na stronie „grafiki”):** wysoka lewa (`XrYPLI8u0` / `ZiLraDgZ1`) pień od y = 82,5, `right: 314` (było 294); mała lewa (`E0pQL3_I9` / `tovkMb1lT`) pień od y = 45,5, `right: 267` (było 247). Gałązki obu przesunięte o 20 px w dół, znamiona przy nowym czubku ukryte. Odstęp między nimi bez zmian. Na tablecie 810 do brzozy przy Ewie zostaje ok. 150 px.
+
+## 2026-12-26 - Kłos z brzozami: skrajna prawa brzoza 8 px w prawo, reszta 16 px w lewo
+- **Decyzja (Piotr, głosowo):** skrajne prawe drzewo ok. 8 px w prawo; dwie lewe brzozy, Kłos i niższa prawa brzoza ok. 16 px w lewo.
+- **Zrobione (About i kopia na stronie „grafiki”), wartości `right`:** wysoka prawa `qJ2tJQ6Vq` 17 (było 25); wysoka lewa `XrYPLI8u0` 330; mała lewa `E0pQL3_I9` 283; Kłos `Z1Z0SGa7U` 119,5; mała prawa `yY7wJ2lEm` 103. Ramka oryginału `leVfRECqZ` poszerzona do 380 px (`left: 145`), żeby mieściła lewą brzozę.
+
+## 2026-12-26 - Kłos z brzozami: próba z szarymi brzozami (tylko kopie, strona bez zmian)
+- **Tło (Piotr, głosowo):** Kłos za mało odróżnia się od brzóz, bo rysowany jest taką samą linią; nie chce nowych rodzajów linii.
+- **Próby na stronie „grafiki” (rząd `top: 880`), opublikowana strona About bez zmian:**
+  - A `jHNLPkTeS` (left 145): brzozy szare (krycie 55%, jak szare linie Kłosa) i cienkie (0,73 px, jak poprzeczki Kłosa);
+  - B `zK6YRJGRc` (left 585): brzozy szare (krycie 55%), grubość bez zmian (1,53 / 1,41 px).
+- **Podglądy całego intro** (wyrenderowane na opublikowanej stronie przez podmianę stylów w przeglądarce, bez zapisu): `about-podglad/proba-klos-A-…` i `proba-klos-B-…` dla 1200 i 810.
+- **Status:** czeka na wybór Piotra (A, B albo zostaje czarne). Po wyborze przenieść na About (`cpFshhLvo`) i do oryginału `leVfRECqZ`, kopie prób usunąć.
+
+## 2026-12-26 - Kłos i Ewa: próba C, wszystkie brzozy szare (tylko podgląd)
+- **Piotr (głosowo):** grubość linii zostaje obecna (wariant A z cienkimi odpada); otwarty jest tylko kolor. Chce zobaczyć wersję, w której brzozy przy Ewie i przy Kłosie mają ten sam kolor.
+- **Podgląd C:** wszystkie 7 brzóz szare (krycie 55%), Ewa, Kłos, krzew i trawa czarne. Pliki `about-podglad/proba-klos-C-wszystkie-brzozy-szare-…` (1200 i 810), wyrenderowane w przeglądarce bez zapisu. Strona i canvas About bez zmian.
+- **Status:** czeka na wybór: B (szare tylko przy Kłosie), C (wszystkie szare) albo czarne jak teraz. Przy wdrożeniu C: krycie 0,55 na kontenerach brzóz w wariancie 10 grafiki Ewy (`VxbW3NPY5uhFr6uOMA`, `…t8KVNsa8A`, `…F3vEgu3Au`; w pierwszym są też 4 kępki trawy, które zszarzeją razem z nim) i na 4 brzozach w `cpFshhLvo`.
+
+## 2026-12-26 - About intro: brzozy i krzew szare (wdrożone, opublikowane)
+- **Piotr (głosowo):** „Wstaw, ale ten taki krzew przy jej prawej nodze to też byś zrób szarym”. Wybrany wariant C: wszystkie brzozy szare, obecna grubość linii.
+- **Wykonanie:** krycie 0,55 na kontenerach brzóz i krzewów w wariancie 10 grafiki Ewy (`VxbW3NPY5` + `uhFr6uOMA`, `t8KVNsa8A`, `GgzfjtINm`, `F3vEgu3Au`, `eupXNC2iK`, `plIUnxd1e`) oraz na 4 brzozach przy Kłosie w `cpFshhLvo`. Ewa, Kłos i trawa czarne. Działa na komputerze, tablecie i telefonie (ten sam wariant).
+- **Strona „grafiki”:** oryginał `leVfRECqZ` ma brzozy z tym samym kryciem; kopie prób A i B usunięte.
+- **Sprawdzone** na opublikowanej stronie (1200 / 810 / 390): zrzuty `about-podglad/about-intro-szare-brzozy-…-2026-12-26.png`.
+- Szarość to krycie, nie osobny kolor: gdyby kiedyś brzozy nachodziły na inne linie, będą przez nie prześwitywać.
+
+## 2026-12-26 - About intro: trawa przy Ewie też szara (opublikowane)
+- **Piotr (głosowo):** „też te liście traw musi być zmienione na szare”. Kontener trawy w wariancie 10 grafiki Ewy (`VxbW3NPY5R50udZi92`) dostał krycie 0,55, jak brzozy i krzew. Linia ziemi czarna.
+- Trawa przy Kłosie jest częścią maski SVG i ma tam już krycie 0,5 - zostawiona bez zmian (różnica niewidoczna).
+- Figmę (makiety About) aktualizuje osobny wątek.
+
+## 2026-12-27 - About intro: kreska ziemi już się nie chowa (opublikowane)
+- **Piotr:** „usuń chowanie kreski w sekcji intro na stronie about”.
+- **Wykonanie:** z instancji `vW3PYzC3E` („bar-line (ziemia)”, wcześniej „…znika ze scrollem”) usunięty efekt przełączania wariantu przy scrollu (Visible → Hidden przy sekcji `RVD9GwAb5`). Kreska zostaje w wariancie Visible na wszystkich breakpointach. Efekt przesuwania przy scrollu (y 0 → -160) bez zmian. Komponent „bar-line (switch)” i strona Work nietknięte.
+- **Sprawdzone** na opublikowanej stronie (1200 / 810 / 390): po przewinięciu o 300 i 1800 px kreska ma pełną szerokość.
+
+## 2026-12-27 - Zakładki na stronie pracy: nowy ruch plusa w minus (opublikowane)
+- **Piotr:** wskazał efekt https://codepen.io/axe312/pen/RNzZXE, po obejrzeniu podglądu: „ok zrobmy tak”. Zastępuje wersję z 2026-12-24 (obrót całej ikony i kurczenie pionowej kreski).
+- **Wykonanie:** komponent „Zakładka (akordeon)” `JXG_7P92N`, natywnie. W wariancie Otwarta pozioma kreska `DoZdwzOHv` obrócona o 180°, pionowa `DJ84nyhdZ` o 90°, obie zostają 18 px; cała ikona `fdw2QEqu0` się nie obraca. Przejście 0,5 s, ease [0.25, 0.1, 0.25, 1].
+- Grubość kresek wpisana jako 2 px (było 1,5): przeglądarka i tak pokazywała 2 px, a przy 1,5 kreski w minusie nie nakładały się idealnie i na tablecie minus był grubszy. Nie wracać do 1,5 px.
+- **Sprawdzone** na opublikowanej stronie robocza 4 (1200 / 810 / 390): kąty w trakcie ruchu i końcowy minus. Podgląd: project-files `ewa-dabrowska/plus-w-minus/plus-w-minus-efekt-z-linku.mp4`.
+- **Zmiana tego samego dnia (Piotr: „animacja plusa bez ruchu poziomej kreski”, opublikowane):** pozioma kreska stoi, obraca się tylko pionowa o 90° i nakłada się na poziomą; przy zwijaniu wraca. W wariancie Otwarta `DoZdwzOHv` ma obrót 0° (było 180°). Czas, krzywa i wymiary bez zmian. Sprawdzone na opublikowanej roboczej 4 (1200 / 810 / 390), otwieranie i zwijanie.
+
+## 2026-12-27 - Sun Creature robocza 4: pusty pasek stopki 129 px na Desktop (opublikowane)
+- **Piotr:** zmienił dolny padding „toru napisów” `ZnD2LbTpL` (Desktop 40 → 24 px) i poprosił o dopasowanie wysokości stopki. Napisał „na about”, ale warstwa o tej nazwie jest tylko na stronie Sun Creature robocza 4 (`l1K1vu7_z`); na About nic nie zmieniono.
+- **Wykonanie:** pusty pasek `cuSkggBP_` w szablonie `gPOasLPSY` (tylko ta strona): Desktop 145 → **129 px** (tor 464 px - sekcja 335 px). Tablet i Tablet landscape bez zmian (padding toru dalej 40 px, pasek 136 px). Phone: pasek ukryty.
+- Zasada: wysokość paska = wysokość toru minus wysokość sekcji `RoGdgo7Lo`. Zmiana paddingu toru = zmienić pasek o tyle samo.
+
+## 2026-12-27 - Work, Locations: w dymkach przy pinezkach nazwa projektu zamiast lokalizacji
+- **NIEAKTUALNE od 2026-12-28** (zob. wpis „w dymkach znów lokalizacja, kafelki bez pineski”).
+- Prośba Piotra: przy pinezkach nie lokalizacja, tylko nazwa projektu (jak tytuł na kafelku): Herd, Słoneczny Stwór, Pełzacze, Kłos. Lokalizacja zostaje na kafelkach.
+- Teksty dymków (`z9hJ2FSrF`, `UuUUIrjkt`, `lTEW9UfPM`, `uOSOnCsP8`, warstwy „project name”) zmienione we wszystkich wariantach map frame `R9mXNEqJ8` (też Phone i „koniec (bez pinezki)”). Link do Google Maps i ikona bez zmian; aria-label np. „Herd - Rouen, France, open in Google Maps”. Dymek ma szerokość auto, więc dopasował się do nazwy.
+- Opublikowane (stała zgoda Piotra z 25.12 na publikowanie ED Official po zmianach).
+
+## 2026-12-27 - ED Official, Work, Locations (telefon): kafelki chowają się pod nagłówkiem - PRÓBA
+- Prośba Piotra: na telefonie kafelki jadące w górę mają chować się za stackiem z nagłówkiem „Discover the art on site” i nie pokazywać się nad nim.
+- Kolejność warstw na telefonie: mapa (z-index 1), kafelki „text” `TaKRtC7tX` (2), nagłówek z tłem (3). Sam z-index nagłówka nie wystarczał, bo leżał w sticky razem z mapą.
+- Nowe w Wrapper `pLJXWn4ta`: „title layer (phone) - over tiles” `lJJI6Vcxt` (absolute, na całą wysokość, top 120 px = górny padding Wrappera na telefonie, pointer-events none) > „sticky (title)” `rzojI16J3` (sticky 0, 85vh jak sticky mapy) > „title + background (hides tiles)” `Zpxg5FjrB` (tło 240, padding 100 / 0 / 16 / 0) > tekst `MqTbS0Dhd`. Widoczne tylko na telefonie.
+- Na telefonie stary stack nagłówka `EmsiUsbHd` jest ukryty, a padding górny „sticky (title + image)” `xvrSBsd1Q` ma 174 px zamiast 100 (100 + nagłówek 34 + odstęp 40), więc mapa stoi tam, gdzie stała.
+- **Uwaga:** tekst nagłówka jest teraz w dwóch warstwach (telefon osobno). Zmiana treści = zmiana w obu. Zmiana wysokości sticky mapy (85vh) lub paddingu Wrappera (120) na telefonie = ta sama zmiana w nowej warstwie.
+- **Cofnięcie:** usunąć `lJJI6Vcxt`, na telefonie pokazać `EmsiUsbHd` i ustawić padding górny `xvrSBsd1Q` na 100 px.
+- Sprawdzone na żywo: 393 i 360 px; tablet 820 i komputer 1280 bez żadnej różnicy względem stanu sprzed zmiany. Opublikowane.
+
+## 2026-12-27 - ED Official, Work, Locations (telefon): nagłówek wyżej, mapa na środku
+- Prośba Piotra: nagłówek trochę wyżej, mapa wyśrodkowana między dolną krawędzią nagłówka a dołem ekranu.
+- Nagłówek 100 → 80 px od góry ekranu (nawigacja ma 60 px): padding „title + background (hides tiles)” `Zpxg5FjrB` 80 / 0 / 16 / 0.
+- „map position” `f221NCSB3` na telefonie: wysokość 100vh, padding górny 114 px (80 + nagłówek 34), rozkład Center; padding „sticky (title + image)” `xvrSBsd1Q` = 0. Sticky dalej ma 85vh, więc droga scrolla i kafelki bez zmian.
+- Na ekranie 393 × 745 nad i pod mapą jest po ok. 119 px (wcześniej 40 nad i 198 pod).
+- **Zmiana wysokości nagłówka na telefonie = ta sama zmiana paddingu w `f221NCSB3`.**
+- **Cofnięcie samej tej zmiany:** `Zpxg5FjrB` padding górny 100, `f221NCSB3` wysokość auto, padding 0, rozkład Start, `xvrSBsd1Q` padding górny 174. Pełne cofnięcie próby z wpisu wyżej: dodatkowo jak opisano tam (`xvrSBsd1Q` = 100).
+- Sprawdzone na żywo 393 i 360 px; tablet i komputer bez zmian. Opublikowane.
+
+## 2026-12-27 - ED Official, Work, Locations (telefon): gradient pod nagłówkiem
+- Prośba Piotra: kafelki mają znikać pod nagłówkiem płynnie, bez ostrej linii.
+- Nowa warstwa „fade (tiles disappear softly)” `Jkcy1xkZL` w „sticky (title)” `rzojI16J3`, zaraz pod nagłówkiem: 60 px, gradient z rgb(240, 240, 240) do tego samego koloru z kryciem 0, pointer-events none (kafelki pod nią są klikalne).
+- Dolny padding `Zpxg5FjrB` 16 → 6 px, gradient zaczyna się tuż pod nagłówkiem (120-180 px od góry ekranu) i kończy nad mapą.
+- **Cofnięcie:** usunąć `Jkcy1xkZL`, dolny padding `Zpxg5FjrB` = 16 px. Zmiana tła sekcji = zmiana koloru także w `Zpxg5FjrB` i w gradiencie.
+- Sprawdzone na żywo 393 i 360 px; na tablecie i komputerze warstwy nie widać. Opublikowane.
+
+### 2026-12-27 · ED Official Home: strzałka „Explore Works” przypięta do tekstu - ✅
+- Zgłoszenie Piotra: strzałka przesuwa się przy skalowaniu okna i znika.
+- Przyczyna: strzałka była przypięta do ramki „subtext” (`WBZmTzWqw`, prawa krawędź 542 px + przesunięcie), a tekst jest wyśrodkowany w tej ramce. Przy innej szerokości okna i na Tablecie strzałka odjeżdżała od napisu (na Tablecie była ok. 120 px na lewo od tekstu), a na Phone miała zniekształconą szerokość (23 px, dwa piny).
+- Poprawka (jedna nowa warstwa): ramka „hero-explore-link” `SFF_NibSK` w „subtext”, stack poziomy, szerokość jak dawniej tekst (498 / 377 / 215 px), overflow visible. W środku tekst `eBvZBRowr` (szerokość auto) i strzałka `FkWyMEgp5` (absolute, left 86 px, top 14 px; Phone left 76, top 13). Strzałka liczy pozycję od początku napisu, więc nie zależy od szerokości okna. Link /work i hover bez zmian.
+- Sprawdzone na opublikowanej stronie: 390, 600, 809, 810, 1000, 1199, 1200, 1440, 1920 px - ogonek zawsze ok. 20 px pod końcem „Works”, strzałka widoczna po animacji. Opublikowane.
+- Uwaga: na canvasie Tablet (810) zdjęcie zasłania początek „Explore Works” i „&” - to stan sprzed zmiany, nie ruszane.
+
+## 2026-12-27 - Locations: mniejsza pinezka na telefonie
+- Prośba Piotra: pinezka na mapach na telefonie szer. **22 px**, wysokość proporcjonalnie (było 26 × 35) → **22 × 30 px**. Zmienione we wszystkich 6 wariantach „(Phone)” map frame `R9mXNEqJ8` (ramka pinezki, SVG, ramka „dymek (bez obrotu)” szer. 22). Czubek w tym samym punkcie mapy. Dymek nad pinezką: bottom 43 → **38 px** (odstęp 8 px bez zmian). Komputer i tablet bez zmian (25 × 34). Opublikowane.
+
+## 2026-12-27 - ED Official, Work, Locations (telefon): mapy z pinezkami 60 px wyżej
+- Prośba Piotra. „map position” `f221NCSB3` na telefonie: padding dolny 0 → **120 px** (mapa jest wyśrodkowana, więc 120 px na dole = 60 px w górę); góra dalej 114 px. Dymki i pinezki jadą razem z mapą. Zastępuje „mapa na środku” z wpisu wyżej.
+- Na ekranie 393 × 745 nic nie zasłania mapy. Na niskich ekranach (360 × 640) gradient pod nagłówkiem rozjaśnia górne ok. 45 px mapy; pinezki i dymki są odsłonięte.
+- **Cofnięcie:** padding dolny `f221NCSB3` = 0.
+- Przed tą publikacją na żywej stronie na telefonie nie było nagłówka „Discover the art on site” (warstwy `lJJI6Vcxt` nie było w opublikowanej wersji, choć we Framerze była włączona). Po publikacji jest. Razem z tym poszła czekająca zmiana na Home (telefon): strzałka przy „Explore Works” ok. 14 px w prawo.
+
+## 2026-12-27 - Locations: angielskie nazwy prac w dymkach i na kafelkach
+- Prośba Piotra: nad pinezkami i na kafelkach angielskie nazwy: Słoneczny Stwór → **Sun Creature**, Pełzacze → **Crawlers**, Kłos → **Ear of Grain** (Herd bez zmian). Zmienione: teksty dymków we wszystkich wariantach map frame `R9mXNEqJ8` + aria-label, tytuł (kontrolka `zY9AxGHVS`) kafelków na /work `Ytv86yZmw`, `dU6cgQFwd`, `WBzJCjg2z` i ich replik Tablet/Phone (miały własne nadpisania). Kopie kafelków na stronach testowych nieruszane.
+- CMS Works: pole **Title** jest po polsku dla wszystkich prac (Herd = „Stado”), angielskie nazwy już są w **Title (EN)**. Lista/siatka/hover na /work pokazują Title, strona pracy pokazuje Title (EN). Slugi (sloneczny-stwor, pelzacze, klos) i Key nie zależą od zmiany. Decyzja Piotra co do CMS - w toku.
+- Opublikowane 27.12 razem z porządkami warstw sekcji Locations (inny wątek).
+
+## 2026-12-27 - ED Official, Work, Locations: porządki w warstwach (zgoda Piotra „ok”)
+- **Błędy:** dymki przy wszystkich pinezkach są klikalne (wcześniej tylko Herd na początku). „See the work” na 4 kafelkach (zmienna `zQJ_q4MXD`) prowadzi do stron prac: herd, sloneczny-stwor, pelzacze, klos. Nagłówek jest H2 i nie jest ukryty przed czytnikami.
+- **Usunięte:** 8 luźnych elementów na canvasie Work, w Locations tile dwie martwe warstwy, wariant No border i zmienne Graphic, Font Size, Gap, Fill, w map frame zmienna Overflow.
+- **Układ:** sekcja ma 5 warstw mniej, aktualna budowa w framer-map.md. Kafelki szersze o 9 px (komputer) i 10 px (tablet), telefon bez zmian.
+- **Wpadka:** usunięcie zmiennej Fill zabrało białe tło kafelków na telefonie; przez kilka minut było to na żywej stronie. Przywrócone (biel 85 %). Wniosek: przed usunięciem zmiennej sprawdzić ją w każdym wariancie, a po zmianie porównywać też obraz, nie tylko położenie.
+- Sprawdzone na opublikowanej stronie przy 1920, 1280, 820 i 393: zmiana map, chowanie kafelków, dymki, linki. Na telefonie zrzuty jak sprzed zmian. Na telefonie dymek nie działa tylko wtedy, gdy zasłania go sam kafelek.
+- Opublikowane razem z angielskimi nazwami prac (wpis wyżej). Strony robocze `/test-hover-1…8` i `/hover-ostateczny` zniknęły z projektu w trakcie prac, nie usuwał ich ten wątek.
+
+## 2026-12-27 - Work: nazwy prac z pola Title (EN)
+- Wybór Piotra (karta): lista, siatka i hover na /work pokazują **Title (EN)** zamiast polskiego Title, dla wszystkich prac. Przełączone powiązania: siatka work-image-reveal (4 kolumny, kontrolka `MFsmkcAJT`), tytuł wiersza listy `hpqjD0NJd`, trzy komponenty hover wiersza (`qwpSe323q`), na Desktop, Tablet i Phone. CMS bez zmian. Opublikowane.
+- **Pole Title (polskie nazwy) zostaje w CMS** (Piotr): na docelowej stronie projektu polska nazwa (Title, mała bezszeryfowa) stoi **nad nagłówkiem**, a nagłówkiem jest Title (EN) szeryfem, np. „Słoneczny Stwór” nad „Sun Creature”. Strona projektu jeszcze nie przebudowana.
+- Braki polskich nazw w Title (stan 27.12): Title = angielska nazwa przy **Singers from Cered** (Original title: „Śpiewacze z Cered”), **Owl Spirit** (od 2026-12-29 w CMS: „Duch Sowy”), **Billboard** („Bilbord”), **Micro Voyagers** („Micro voyagers (Palukańczycy)”); „Homo Empathicus” i „Kroppemann” takie same w obu językach. Do decyzji Piotra/Ewy, nic nie zmienione. W Title (EN): „Kroppemaan” (w Title „Kroppemann”) i „Micro voyagers” małą literą - do sprawdzenia.
+
+## 2026-12-27 - ED Official: próba „stopka nakrywa mapę” na kopii strony Work
+- Pytanie Piotra („na próbę”). Kopia strony `/work-proba-stopka` (`F20MaSfns`) z kopią szablonu (`N8_0UP9CT`): stopka absolute, dół 0, z-index 9 (było sticky, 4); spacer po ostatnim kafelku 200vh (było 100vh). Bez nowych warstw i bez nowego kodu. Decyzja, czy przenieść na /work - Piotr.
+- Szczegóły i sposób wycofania: backlog.md → „stopka najeżdża na nieruchomą sekcję Locations”.
+
+## 2026-12-27 - About: lead „Sculptor and land artist…” w stylu Serif Statement (opublikowane)
+- **Piotr (głosowo):** tekst w sekcji „The Artist - tekst + zdjęcie” jest błędnie w stylu nagłówkowym.
+- **Było:** styl **Serif M** `XPPeAIioJ` (tag stylu h2; 36 / 32 / 28 px, interlinia 120 / 140 / 120 %). **Jest:** **Serif Statement (roboczy)** `rUQ4NsN7M` (32 / 28 / 22 px, interlinia 130 %), rozmiarów stylu nie zmieniano.
+- **Zmienione warstwy:** tekst „słowo” `fcweGxiW8` w komponencie „Słowo leadu (jasne / czarne)” `GaHOswr6g` (oba warianty; 19 instancji tylko na About, Desktop i Tablet) oraz zwykły „lead” `N6gdawDie` (widoczny na Phone) na wszystkich breakpointach. Styl Statement jest wyśrodkowany, więc wyrównanie wpisane ręcznie: Desktop / Tablet do lewej, Phone do środka (jak było). Max width (540 / 440 px), odstępy i znaczniki słów bez zmian.
+- **Sprawdzone** na opublikowanej stronie (1200 / 810 / 390): 3 / 4 / 3 linie (było 3 / 4 / 4), słowa dalej ciemnieją ze scrollem, zdjęcie i wiersze kategorii na miejscu. Zrzuty: `about-podglad/about-lead-styl-przed-po-…-2026-12-27.png`.
+- Tytuły wierszy Media / Themes / Materials dalej używają Serif M (to nagłówki). Nazwa „(roboczy)” przestaje pasować, bo styl jest już na dwóch stronach - propozycja: „Serif Statement”; nazwy nie zmieniono.
+
+## 2026-12-28 - Pasek nawigacji bez tła podczas scrolla w górę
+
+- **Piotr:** „ukryj jakiekolwiek tło w pasku gornym navi podczas scrolla w góre”.
+- **Zrobione** w istniejącym override `withNaviReveal` (`Overrides/FooterReveal.tsx`, na `top-bar` `k71iw8WZV` w szablonie Navi-Footer, wszystkie strony i szerokości). Natywnie się nie da: efekt scrolla na pasku jest już zajęty przez kolor od sekcji, a kierunek scrolla i tak wykrywa ten override (istniejący wyjątek od „bez kodu”).
+- **Jak działa:** gdy pasek wraca przy scrollu w górę, znika kolor tła wariantu (warstwy o nazwie „Navi …”) i odręczna kreska „Navi-line”, z przejściem 0,3 s. Logo, linki i podkreślenie aktywnego linku zostają. Na samej górze strony i nad odsłoniętą stopką tło jak dotąd. Chowanie przy scrollu w dół bez zmian. Hamburgera w pasku nie ma, więc go to nie dotyczy.
+- **Poprzedni stan (do przywrócenia):** tła wariantów navi-top `kXt1_NbzS`: Navi white `UM2pca82o` var(--token-qx5IP1e3g), Navi black `X9aezXAzQ` i Navi black - logo odręczne `WyPiokuKx` var(--token-qchUt9AVM), Navi grey `D3PxXGqkj` rgb(240,240,240), Navi footer `dXwdV8c94` var(--token-grRLMTkH4), Navi przezroczysty `aGdmyu3q8` rgba(0,0,0,0). Bez rozmycia tła i cieni. Kreska `ELZCLCOFm`: krycie ze zmiennej Line opacity (0 / 0,2), w Navi footer 0,2. Komponentu nie zmieniano, zmienił się tylko override: powrót = usunąć `NAVI_CLEAR_CSS` i `setClear` z pliku (albo historia wersji Framera).
+- **Ryzyko czytelności:** bez tła czarne / białe logo i linki leżą bezpośrednio na treści, np. na zdjęciach i kafelkach prac (Home, Work, strona projektu) i na tekstach przewijanych pod paskiem. Do sprawdzenia w Preview przez Piotra; niczego nie publikowano.
+
+## 2026-12-28 - Locations: odstęp pinezka - dymek 12 px
+- Prośba Piotra: odstęp między pinezką a dymkiem 8 → **12 px** na wszystkich mapach i rozmiarach. Desktop/Tablet: dymek left 33 → **37 px** (pinezka 25 + 12). Phone (dymek nad pinezką): bottom 38 → **42 px** (pinezka 30 + 12). Wszystkie warianty map frame `R9mXNEqJ8`, też „koniec (bez pinezki)”. Odstęp tekst - ikona w dymku bez zmian (8 px). Bez publikacji (publikowanie zablokowane limitem transferu, Piotr nie chce teraz publikować).
+
+## 2026-12-29 - Locations: „Solar Creature” w jednej linii na kafelku
+- Piotr: nazwa łamała się na dwie linie (na komputerze i tablecie, mimo wolnego miejsca). Przyczyna: tytuł i ramka „heading” miały szerokość auto w komponencie Locations tile `U5tFslXt5`, a Framer liczył ją za wąsko. Zmiana: „heading” `HRl59oURh` i „title” `Y27yp0ON4` szerokość **100%** (warianty Desktop/Tablet/Phone). Najwęższy kafelek (Mobile small) ma ok. 250 px treści, nazwa przy 22 px ok. 110 px, więc mieści się wszędzie. Bez publikacji.
+
+## 2026-12-28 - Locations: mniejszy odstęp nazwa pracy - lokalizacja na kafelkach
+- Piotr: zmniejszyć odstęp między nazwą pracy a lokalizacją (wartość dobrana przez Claude). Komponent Locations tile `U5tFslXt5`, ramka „heading” `HRl59oURh`: Desktop przez zmienną „Gap title-subtitle” `cklIUYLoy` 12 → **6 px** (ustawione na 16 instancjach kafelków, wszystkie breakpointy); Tablet i Phone (stała wartość w wariancie) 8 → **4 px**. Bez publikacji.
+
+## 2026-12-28 - Locations: w dymkach znów lokalizacja, kafelki bez pineski
+- Piotr: niekonsekwencja - przy pinezce na mapie była nazwa pracy (link do Map), a przy pinezce na kafelku lokalizacja. Wybrał opcję 1: napis mówi, dokąd prowadzi link.
+- **Dymki** (map frame `R9mXNEqJ8`, wszystkie 12 wariantów, też Phone i „koniec”): tekst = lokalizacja, identyczna jak na kafelku: Rouen, France · Warsaw, Poland · Zawoja, Poland · Bug Meadow, Poland. Link do Google Maps, ikona i odstępy bez zmian. Warstwy tekstu nazwane „location”, dymki „dymek: <miejsce>”, aria-label np. „Rouen, France - location of Herd, open in Google Maps”.
+- **Kafelki** (komponent Locations tile `U5tFslXt5`, warianty Desktop/Tablet/Phone): ramka „place” `V91CqfOxK` bez linku i aria-label, pineska `SqbzrApU1` ukryta (nie usunięta), tekst `g_6SbkYc0` presetem Sans `hlV5_YYPM` zamiast Sans Link (bez podkreślenia). Nazwa pracy i „See the work” bez zmian. Kontrolka z adresem Map (`SyrjXMX0W`) została w komponencie, nieużywana.
+- Bez publikacji.
+
+## 2026-12-28 - Locations: odstęp pinezka - dymek 16 px w rzędzie
+- Prośba Piotra: tam, gdzie dymek stoi obok pinezki (Desktop, Tablet i Mobile large 500-809 px, który korzysta z wariantów desktopowych), odstęp 12 → **16 px**: dymek left 37 → **41 px** (pinezka 25 + 16), 24 dymki we wszystkich 6 wariantach desktopowych map frame `R9mXNEqJ8`, też „koniec”. Pinezki bez zmian, więc czubek stoi w tym samym punkcie. Mobile small (dymek nad pinezką): zostaje 12 px (bottom 42). Ear of Grain mieści się też przy 500 px (prawa krawędź dymka ok. 220 px z 468 px widocznej mapy). Bez publikacji.
+
+## 2026-12-28 - Work: próba 2, stopka nakrywa mapę + paralaksa treści stopki (na kopii)
+- **Piotr:** „tak” na próbę paralaksy treści stopki połączonej z nakryciem, bez kodu i bez publikacji. Która wersja trafi na /work (obecna, samo nakrycie, nakrycie + paralaksa): decyzja Piotra.
+- **Gdzie:** ED Official, strona `OACWuIbBf` „Work (PRÓBA 2 - nakrycie + paralaksa)”, `/work-proba-stopka-paralaksa`, **Draft** (nie publikuje się); szablon `mpHE4oUxu` „Navi-Footer (PRÓBA 2 - nakrycie + paralaksa)”. Kopie próby 1 (`F20MaSfns`, `N8_0UP9CT`); /work, próba 1 i wspólny szablon bez zmian.
+- **Budowa:** w stopce `v6UrP3oJK` (Clip) nowa warstwa `aeEc2ioXh` „footer-content (paralaksa)” (1fr × 1fr, z-index 3) obejmuje footer-top i footer-bottom. Tło stopki i footer-bar są poza nią, więc się nie przesuwają. Końcowy układ stopki taki sam jak w próbie 1.
+- **Efekt:** natywny Scroll Transform, trigger `onInView` (Layer in View), viewport end: krycie 0,3 → 1 i y -140 → 0 px (Desktop, Tablet landscape), -80 → 0 px (Tablet, Phone S). Przy -140 na pionowym tablecie górna krawędź stopki ucinała na początku „Get in touch”, stąd -80.
+- **Sprawdzone w Preview** (okno 782 px wysokości; 1200, 1024, 820, 390): ruch działa, na końcu strony treść jest na swoim miejscu i ma pełne krycie. Niesprawdzone: prawdziwy telefon, Safari. Uwaga: po zmianie efektu Preview trzeba odświeżyć, bo pokazuje starą wartość.
+
+## 2026-12-28 - Work: nakrycie odrzucone, próba 2 przerobiona (Locations odjeżdża do góry + paralaksa stopki)
+- **Piotr:** „Chcę nie nakrycie, tylko to, żeby jednak ta sekcja locations odjeżdżała też do góry.” Przyjęte odczytanie: Locations i stopka jadą razem do góry, a treść stopki jedzie wolniej i nabiera krycia (paralaksa zostaje).
+- **Zmiana na próbie 2** (`OACWuIbBf`, `/work-proba-stopka-paralaksa`, Draft; szablon `mpHE4oUxu`): stopka `v6UrP3oJK` z absolute (z 9) na **relative, z 4**, czyli zwykła kolejność za stroną; spacer `uVVtuE6AX` 200vh → **100vh** (jak na /work). Replikom trzeba było ustawić to osobno. Efekt paralaksy `aeEc2ioXh` bez zmian.
+- Różnica od obecnego /work: tam stopka jest sticky i stoi pod stroną (odsłonięcie), tu wjeżdża od dołu razem z ruchem strony.
+- Sprawdzone w Preview: 1200, 1024, 820, 390 (okno 782 px). /work, wspólny szablon i próba 1 bez zmian, nic nie opublikowane. Czeka na ocenę Piotra.
+- **Pułapka Preview:** otwarte bezpośrednio linkiem z `view=preview` pokazuje pasek z domyślnym (ciemnym) wariantem szablonu. Otwierać przyciskiem play z canvasu.
+
+- **Poprawka tego samego dnia (Piotr: „Przecież tu chodzi tylko o ukrycie koloru tła”):** dopisek w override cofnięty, `withNaviReveal` jest jak przed 28.12 (samo chowanie przy scrollu w dół, wariant Navi footer na stopce). Zamiast tego natywnie: **wypełnienie usunięte (fill null) w wariantach navi-top** Navi white, Navi black, Navi black - logo odręczne, Navi grey (Locations) i Navi footer. Pasek jest teraz przezroczysty zawsze, ale widać go tylko na górze strony (tam kolor sekcji = dawny kolor paska), przy scrollu w górę i nad stopką. Kolory logo i linków dalej zmieniają się od sekcji (warianty zostały). Kreska Navi-line bez zmian (0 / 0,2, w Navi footer 0,2). Robocza 4 ma własny szablon (gPOasLPSY, pasek sticky, bez override), ale używa tego samego komponentu navi-top, więc też jest bez tła. Hamburgera nie ma. Canvas Home / Work / About / robocza 4 (Desktop) i Home (Phone): góra strony wygląda tak samo jak przed zmianą. Poprzednie kolory tła - lista wyżej.
+
+## 2026-12-28 - Robocza 4: kreska pod paskiem tylko na górze strony i nad stopką
+
+- **Piotr:** „Żeby na roboczo 4 kreska w pasku nawigacyjnym pojawiała się tylko na samej górze ekranu” + „i na stopce”.
+- **Natywnie:** na stronie /sun-creature-robocza-4 (`l1K1vu7_z`) zmienna szablonu „Navi linia (krycie)” = 0, więc kreska w pasku nie pokazuje się, gdy pasek wraca przy scrollu w górę. Zamiast niej w `main` (`x6eNt3Oet`) ta sama kreska jako warstwa strony: „Navi-line (góra strony, zamiast kreski w pasku)” `fDiMAKcJV` (absolute, top 57 px, left/right 40 / 24 / 16 px jak padding paska, 3 px, Night, krycie 0,2, ta sama maska SVG, z-index 9). Odjeżdża razem z treścią.
+- **Stopka:** kreska nad stopką zostaje (wariant Navi footer). Przy okazji jej krycie jest teraz zmienną: w navi-top „Line opacity (stopka)” `lekDJrRV0` (domyślnie 0,2), wystawioną w szablonie Navi-Footer jako „Navi linia na stopce (krycie)” `EEf_DqcWd` (domyślnie 0,2). Wszystkie strony mają 0,2 jak dotąd. (Zmienna szablonu usunięta tego samego dnia, patrz „Białe logo i linki w pasku”.)
+- Home, Work i About bez zmian. Sprawdzone na canvasie (1200 / 810 / 390): kreska na górze strony na swoim miejscu. Bez publikacji.
+- **Poprawka (Piotr 28.12: „niech się pojawia po dojechaniu do góry ekranu. Po załadowaniu strony natomiast niech się pojawia razem z nawigacją”):** kreska nie jedzie już z treścią. Teraz jest to warstwa **fixed** na breakpoincie: „Navi-line na górze strony (pokazuje się tylko na samej górze)” `zTQKmaoIC` (top 57 px, left/right 40 / 24 / 16 px), z Appear „Scroll target” do kotwicy `LkB2eNS7J` („kotwica: góra strony”, absolute w main, top 0, 10 px, id `gora-strony`), replay, fade 0,3 s. W środku kreska `fDiMAKcJV` z Appear on mount jak pasek (y −60, opacity 0, 1 s, opóźnienie 1,6 s). Natywnie. Ruch do sprawdzenia w Preview.
+- **Poprawka (Piotr 28.12: „Po załadowaniu strony paska nie widać”):** Appear „Scroll target” warstwy `zTQKmaoIC` miał threshold 0,5 (linia na środku ekranu), więc mała kotwica nigdy jej nie przecinała. Teraz threshold 0 (górna krawędź ekranu), kotwica `LkB2eNS7J` top −10 px, wysokość 20 px. Sprawdzone w Preview (1200 / 820 / 390, wątek stopki): po załadowaniu kreska jest razem z paskiem, w środku strony przy powrocie paska jej nie ma, na samej górze wraca, nad stopką kreska z paska jest. Zmienna szablonu „Navi linia na stopce (krycie)” usunięta przez wątek stopki (krycie 0,2 na stałe w top-bar).
+
+## 2026-12-28 - Kreska na roboczej 4: wejście bez opóźnienia, wyjście razem z paskiem; sprzątanie
+
+- **Piotr:** kreska po załadowaniu ma się pojawić na miejscu, bez zjeżdżania i bez opóźnienia względem paska; przy scrollu w dół ma odjechać do góry razem z paskiem. Zrobione natywnie: z kreski `fDiMAKcJV` usunięty Appear on mount (był y −60, 1 s, opóźnienie 1,6 s). Warstwa `zTQKmaoIC`: enter samo krycie 0,05 s bez opóźnienia (najpierw 0,3 s; po wyjściu kreska wracała z y −40 i przecinała logo), exit y −40 + krycie 0, 0,4 s, ease 0.44/0/0.56/1 (jak `withNaviReveal`). Kotwica `LkB2eNS7J` (teraz „trigger page-top”) 12 px wysokości, top −10 px. Preview (wątek stopki): wejście razem z paskiem, scroll w dół - kreska i pasek przesunięte o tyle samo (±1 px), środek strony bez kreski, na górze wraca.
+- **Sprzątanie (Piotr: „usuń pozostałości dawnego zachowania”).** Usunięte, bo nieużywane nigdzie:
+  - zmienna navi-top „Line opacity (stopka)” `lekDJrRV0` (krycie kreski w wariancie Navi footer znów wpisane na stałe 0,2; wartości 0,2 w instancjach usunięte);
+  - wariant navi-top „Navi przezroczysty (robocza)” `aGdmyu3q8` (fill rgba(0,0,0,0), appear on mount y −60 1 s / 1,6 s, left 6500; żadna strona go nie wybierała, a teraz wszystkie warianty są bez tła);
+  - szablon „Navi-Footer (robocza 4)” `gPOasLPSY` (żadna strona go nie używała; miał pasek `PjBPV9tWc` sticky w „Strefa navi” `eq6pxx7GK` absolute, stopkę `X1L72KaFM`, zmienne jak Navi-Footer; robocza 4 jest na wspólnym Navi-Footer);
+  - z `Overrides/FooterReveal.tsx` funkcja `withFooterReveal` i mapa `SHOW` (od dawna nieprzypięte do żadnej warstwy). `withNaviReveal` bez zmian.
+  - Powrót: historia wersji Framera.
+- **Zostawione, do decyzji Piotra:** wariant „Navi black - logo odręczne” `WyPiokuKx` (nieużywany, ale to próba odręcznego logo); ukryta kreska „Navi-line” `nfJXqgJk7` (krycie 0 we wszystkich wariantach); zmienna szablonu „Navi linia (krycie)” (wszystkie strony mają teraz 0, więc kreska w pasku widać tylko nad stopką); dwa egzemplarze paska na stronie Design „Buttony”.
+
+### 2026-12-28 · Figma „E.D. Web”: przycisk „Explore Works” na stronie `buttons` - ✅
+- Prośba Piotra: przenieść przycisk z hero na Home (ED Official) do Figmy, strzałka jako edytowalny wektor.
+- Ramka `1136:2` (ciemne tło #1B1B1B, tylko podkład), w niej przycisk `1136:3`: tekst Instrument Sans Regular 16 px / 140 % i „Strzałka” `1136:5` (jeden wektor, 5 punktów, 34 × 9 px, kreska 0,73 px, left 86, top 14). Kolor obu: 196/196/196 (token Line). Wymiary jak we Framerze na Desktopie. We Framerze nic nie zmieniono.
+
+### 2026-12-28 · ED Official Home: próba nowej strzałki w „Explore Works” - 🟡 czeka na ocenę Piotra
+- Prośba Piotra: wypróbować strzałkę, którą sam poprawił w Figmie (`1136:5` w ramce `1136:2`): krótszy ogonek, 27 × 9 px, lekko obrócona, trochę niżej.
+- Nowa ramka **hero-explore-arrow-v2** `W74JUWfVp` (SVG `pQONyGL_3`, 29 × 11, kolor 196/196/196, ten sam efekt pojawiania) w `SFF_NibSK`: left 92, top 15; Phone left 89, top 14 (ogonek zaczyna się tam, gdzie w starej strzałce).
+- Stara strzałka `FkWyMEgp5` **ukryta na wszystkich breakpointach, nie usunięta**. Powrót: pokazać `FkWyMEgp5`, ukryć `W74JUWfVp`. Po akceptacji: usunąć starą.
+- **Poprawka tego samego dnia:** Piotr sam przesunął strzałkę na Desktopie (left 97, top 14; Tablet dziedziczy). Na jego prośbę ogonek dłuższy o 2 px w lewo, grot bez ruchu: ramka i SVG 31 × 11, left Desktop / Tablet **95**, Phone **87**, top 14.
+- **Druga poprawka (Piotr: „jeszcze 2px”, „uaktualnij w figmie”):** ogonek o kolejne 2 px dłuższy (razem 4), grot bez ruchu: ramka i SVG **33 × 11**, left Desktop / Tablet **93**, Phone **85**, top 14. Strzałka w Figmie `1136:5` ma teraz ten sam kształt i położenie co Desktop we Framerze.
+- **Trzecia poprawka:** Piotr obrócił strzałkę w Figmie (ok. 5°, grot wyżej) i chciał we Framerze nową grafikę, **bez efektu obrotu (rotation)**. SVG w `pQONyGL_3` podmienione na wersję z obrotem wpisanym w kształt; ramka i SVG **33 × 12**, left 93 / 93 / 85 i top 14 bez zmian. Zasada: obrót grafiki = nowy SVG, nie rotation.
+- Hover i link bez zmian. Sprawdzone na zrzutach D / T / P; Preview nie (przeglądarka Claude niezalogowana do Framera). Nieopublikowane.
+
+## 2026-12-28 - Linki w górnej nawigacji: kreska na hover rysuje się i znika w prawo
+
+- Prośba Piotra (nagranie z ekranu): kreska pod Work / About / Contact na hover rysuje się od lewej do prawej, po zjechaniu kursora znika w prawo (lewy koniec dogania prawy). Z klatek nagrania: wejście ok. 0,5 s, wyjście ok. 0,42 s, oba z wygaszeniem na końcu.
+- Zrobione natywnie w komponencie Nav link `NPrBuaq0c` (bez kodu):
+  - Usunięty wariant gestu hover `iHpoWf_4h` (kreska pojawiała się przez opacity).
+  - Zwykły `n4Ke_B5xJ`: kreska `q9oL4CWzb` przypięta do lewej, szerokość 0 px; przejście natychmiastowe; Mouse Enter → wariant „Hover (kreska rysuje się)” `fn0FjvUMJ`, Mouse Leave → „Po hover (kreska znika w prawo)” `y5b5qfElU`.
+  - Hover `fn0FjvUMJ`: kreska na całą szerokość, przejście 0,5 s, ease [0.22,1,0.36,1].
+  - Po hover `y5b5qfElU`: kreska przypięta do prawej, szerokość 0 px, przejście 0,45 s; po 0,5 s (Appear z opóźnieniem) wraca do Zwykły bez animacji, żeby kolejne najechanie znów rysowało od lewej.
+  - Podkreślony `n2Rw9aHSJ` (aktywna strona): bez interakcji, stała kreska, jak dotąd.
+- Styl tekstu linków: „Sans Buttons” `hlV5_YYPM` (dawny „Sans”, przemianowany przez Piotra) - już był używany, bez zmian.
+- Nieopublikowane.
+- Poprawka (28.12, wieczorem): szybkie ponowne najechanie w trakcie znikania rysowało kreskę od prawej. Dodany przejściowy wariant „Start (kreska od lewej, przejściowy)” `OUQ3_yRSh` (kreska z lewej, szerokość 0, przejście Instant, Appear → Hover po 0,05 s); „Po hover” na Mouse Enter przełącza na „Start”. Opóźnienie w akcji Mouse Enter (Zwykły, potem Hover po 0,03 s) nie działa we Framerze: opóźniona akcja przepada przy zmianie wariantu. Sprawdzone w Preview (1200, Home i /work): wejście od lewej, wyjście w prawo, szybki powrót od lewej, aktywna strona ze stałą kreską, kolory bez zmian.
+- Poprawka 2 (28.12, wieczorem): Piotr zauważył, że po zjechaniu kreska znikała nagle. Przyczyna: Framer nie animuje zmiany zaczepienia (lewy → prawy pin) ani zmiany rozmiaru do 0 (także 0,1%). Rozwiązanie: kreska `q9oL4CWzb` w torze „podkreślenie tor” `cWOR593Ul` (absolute, 1 px, Overflow Clip), zawsze pełnej szerokości; zmienia się tylko położenie przez piny: Zwykły i Start lewy -64 / prawy 64 px, Hover i Podkreślony 0 / 0, Po hover 64 / -64 px. Kreska wjeżdża od lewej i ucieka w prawo, a przycięcie daje wygląd rysowania i znikania. Uwaga: 64 px wystarcza dla Work / About / Contact przy obecnym stylu; dłuższy napis lub większy tekst wymaga większej wartości. Sprawdzone w Preview (1200, Home i /work).
+- Poprawka 3 (28.12): Piotr - znikanie za szybkie. „Po hover” ma teraz przejście 0,6 s (było 0,45 s), powrót do „Zwykły” po 0,65 s. Najechanie bez zmian (0,5 s). Sprawdzone w Preview, także szybki powrót kursora.
+- Poprawka 4 (28.12): Piotr - kreska ma odcinać się od koloru tekstu linku. Kreska `q9oL4CWzb` ma opacity 50% we wszystkich wariantach Nav link (także Podkreślony, czyli aktywna strona). Kolor dalej z tej samej zmiennej co tekst.
+
+## 2026-12-28 - About: odstęp kreska → „The Artist - tekst + zdjęcie” jak na Work (nieopublikowane)
+- **Piotr:** odległość sekcji „The Artist - tekst + zdjęcie” od kreski nad nią ma być taka sama jak sekcji „works-columns (parallax)” od kreski na Work. Wzorzec = Work, nie zmieniany.
+- **Work (odczyt z canvasu, od dolnej krawędzi `bar-line` do góry kolumn):** Desktop i Tablet 40 px (dolny padding `view-switch-bar`), Mobile large i Mobile small 67 px (20 px odstępu w pasku + 47 px górnego paddingu `work list`; w tym odstępie stoi Grid / List). Oba mobile mają to samo.
+- **About:** zmieniony tylko górny padding „Section 2” `sO7OTbyM1`: Desktop 24 → 0, Tablet 32 → 0, Phone 40 → 47. Odstęp od kreski: Desktop 64 → 40, Tablet 72 → 40, Phone 60 → 67 px (na D/T dokładnie 40,3, bo kreska stoi 40,3 px nad dołem intro). Kreski, intro i napisów w intro nie ruszano.
+- Liczone z wartości warstw, bez Preview. **Nie opublikowano** (Piotr 28.12: nie publikować).
+- Poprawka 5 (28.12): Piotr - kreska 2 px wyżej, bliżej napisu. Tor `cWOR593Ul` ma bottom 2 px (było 0) we wszystkich wariantach.
+- Poprawka 6 (28.12): Piotr - kreska 1 px niżej. Tor `cWOR593Ul` ma bottom 1 px.
+
+## 2026-12-28 - Przełącznik Grid / List na Work: kreska jak w nawigacji
+
+- Prośba Piotra: taka sama odległość kreski od liter jak w linkach nawigacji i taka sama animacja na hover.
+- Nowy komponent „Zakładka widoku (Grid/List)” `FqrLWyQt0` (zmienna Label `HBWRSVFpk`). Warianty: Nieaktywna `jtF7clgtv` (Sans Buttons), Hover `ezqL3AUZj` (0,5 s), Po hover `H4aZSa2Rg` (0,6 s, po 0,65 s wraca do Nieaktywnej), Start `B9SK8kiGc` (przejściowy, po 0,05 s Hover), Aktywna `Q4SOH3Exo` (Sans Medium, stała kreska, bez interakcji). Mechanika jak w Nav link: rysowana kreska (SVG, opacity 0.8) przesuwana w przyciętym torze (tor bottom 5,5 px, wys. 4 px), piny -34 / 34 px, 0 / 0, 34 / -34 px. 34 px wystarcza dla „Grid” i „List”; dłuższy napis wymaga więcej.
+- Na Work w gallery-tab `w78pDJNZW` i list-tab `klgXCk_om` są po dwie instancje (aktywna i nieaktywna), widoczność ze zmiennej strony `yCNS6gv4T` jak wcześniej; kliknięcie dalej na ramce zakładki. Stare etykiety i SVG usunięte, padding zakładek 0. Kopia na stronie Design „Buttony” bez zmian.
+- Sprawdzone w Preview (1200 / 810 / 390): odległość od liter zgodna z nawigacją do ok. 0,5 px, animacja i przełączanie działają, nic nie przycięte. Nieopublikowane.
+- 28.12, później: kreska pod linkami nawigacji (Nav link) ma opacity 60% (było 50%), we wszystkich stanach (Piotr). Grid / List bez zmian (rysowana kreska, opacity 80%).
+
+## 2026-12-28 - Jedna strzałka-komponent w Explore Works, Read more i View selected works (NIEOPUBLIKOWANE)
+- **Prośba Piotra:** przyciski z „kreską” jak Explore Works mają mieć jednakową odległość kreski od prawego dolnego rogu napisu i to samo zachowanie na hover; najlepiej jeden komponent kreski z animacją w środku. „Kreska” zrozumiana jako rysowana strzałka (te przyciski nie mają podkreślenia).
+- Nowy komponent „Strzałka rysowana (kreska)” `E6xhKWwGt`: Spoczynek `fgMfWanRJ`, Hover `Vc3ybBiw8` (kształt, ruch po łuku i 0,35 s przeniesione bez zmian z `wci2F3QUS`; grot `FyrWjt0pO`, maska `ERrvU2Yaa`, linia `oRCqCBRLi`). ID `lcxjbJWuf`, `h0nT_Il5Z`, `LORRsEgmV`, `G2iXyB9XD` z wcześniejszych wpisów już nie istnieją.
+- **Odległość:** right −19, bottom −4 od napisu we wszystkich trzech i na każdej szerokości. Wcześniej pozycja była liczona od góry napisu, a w Read more od lewej, więc na mniejszych szerokościach odległości się różniły. Desktop: ok. 0,4 px niżej niż było, telefon: ok. 2 px bliżej napisu.
+- **Explore Works** `Fbcd_RtFK`: strzałka `aQYxlQUAo` w komponencie `wci2F3QUS`, nowe zmienne Kolor napisu `OjxjzvJUw` i Krycie strzałki `T3BdNdeFr`. Wygląd i jaśnienie bez zmian.
+- **Read more:** instancja `wci2F3QUS` = `GBFmPrYAV` w `rjtIbkVxZ` (początkowo biała także w spoczynku, tego samego dnia zmienione, patrz wpis „Read more: krycie jak Explore Works”). Stare `dFlKp6nsT` i `zVbjLx00C` ukryte, nie usunięte.
+- **View selected works:** strzałka `ZVB3xz_sG` w Intro Subtext, nowy stan hover `uT3QZEeIO` dla wariantu 2, pole najechania `Z4uU6ZXyj` obejmuje strzałkę.
+- Sprawdzone w Preview: 1200 px hover we wszystkich trzech, powrót w View selected works i Read more (w Explore Works nie uchwycony); 390 px tylko wygląd Read more. Tablet tylko na canvasie (Read more).
+- Linki Read more i View selected works: patrz wpis „Linki Read more i View selected works”.
+
+## 2026-12-28 - About: lead w „The Artist” wyżej na Desktop i Tablet (nieopublikowane)
+- **Piotr:** „desktop i tablet, ten tekst trochę wyżej” (zrzut leadu „Sculptor and land artist…”).
+- **Wykonanie:** „Tekst (sticky)” `ORiib6YUZ`: górny padding Desktop 40 → 16 px, Tablet 32 → 12 px (tekst 24 / 20 px wyżej względem góry zdjęcia). Żeby tekst po przyklejeniu stał w tym samym miejscu ekranu co dotąd (84 px od góry, pod nawigacją), sticky top podniesiony o tyle samo: 44 → 68 i 52 → 72 px. Phone bez zmian. Zdjęcie, odstęp od kreski (40 px) i znaczniki słów nietknięte.
+- Nie sprawdzano w Preview, nie opublikowano.
+
+## 2026-12-28 - Read more: krycie jak Explore Works (NIEOPUBLIKOWANE)
+- **Prośba Piotra:** Read more na Home ma mieć to samo opacity w spoczynku i na hover co Explore Works w hero oraz ten sam styl tekstu.
+- **Zmiana:** `GBFmPrYAV`: Kolor napisu Paper → **Line** `rgb(196,196,196)`, Krycie strzałki 1 → **0,74**. Na hover: napis biały, strzałka 1, 0,35 s. Dotyczy wszystkich szerokości. Explore Works bez zmian.
+- Szarość napisu to kolor, a nie krycie warstwy (krycie warstw w obu = 1).
+- **Styl tekstu** był już wspólny: „Sans Buttons” `hlV5_YYPM` (16 / 15 / 14 px).
+- **View selected works** (bez zmian): ten sam styl, ale pełny kolor i strzałka 1 także w spoczynku, więc na hover rusza się tylko strzałka.
+- Sprawdzone: wartości na Desktop / Tablet / Phone; Preview 1200 px spoczynek, hover i powrót. Tablet i telefon tylko na canvasie.
+
+## 2026-12-28 - Linki Read more i View selected works na Home (NIEOPUBLIKOWANE)
+- **Piotr:** „tak” na pytanie, czy podpiąć Read more do About, a View selected works do Work.
+- Read more `GBFmPrYAV` → `/3.-about`, View selected works `FmsctfxQ7` → `/2.-work` (ten sam adres co Explore Works). Tablet i Phone dziedziczą linki. Otwierają się w tej samej karcie.
+- Sprawdzone kliknięciem w Preview na 1200 px; Tablet i Phone tylko wartości linków.
+
+## 2026-12-28 - About: zdjęcie Ewy na Phone na całą szerokość kolumny (nieopublikowane)
+- **Piotr:** „Na mobile to zdjęcie na całą szerokość kolumny”.
+- **Wykonanie:** ramka zdjęcia `pFjenpbkA` na Phone: szerokość 280 px → Fill (1fr), wysokość 358 px → Auto, bez sztywnej proporcji (jak na Desktop i Tablet; zdjęcie w środku ma wysokość z proporcji pliku). Przy 390 px: 358 × ok. 467 px (było 280 × 358). Desktop i Tablet bez zmian.
+- Uwaga: breakpoint Phone na About sięga do 809 px, więc na szerokich telefonach / małych tabletach zdjęcie rośnie razem z kolumną (do ok. 777 px szerokości).
+- Sprawdzone na zrzucie z canvasu (390 px): wiersze kategorii pod zdjęciem na miejscu. Bez Preview, nie opublikowano.
+
+## 2026-12-28 - Home, Tablet: „Explore Works” równo z „& Sculpture” (NIEOPUBLIKOWANE)
+- **Prośba Piotra:** lewa krawędź „Explore Works” na tablecie ma się zgadzać z „& Sculpture”, jak na desktopie. Było ok. 5,5 px za bardzo w lewo, bo nagłówek ma na Tablecie skalę 0,92, a przycisk nie.
+- **Zmiana:** `subtext` `WBZmTzWqw`, tylko Tablet: lewy padding 239,04 → **250 px** (treść jest wyśrodkowana, więc przesunięcie to połowa różnicy). Zastępuje wartość dla Tabletu z wpisu 2026-12-12. Przesunięcie nagłówka nie zależy od szerokości okna, więc krawędzie zgadzają się na całym zakresie Tabletu.
+- Zmieniając skalę lub tekst heading-02, przelicz ten padding. Desktop i Phone bez zmian.
+- Sprawdzone: Preview 810 × 779. Na wysokim ekranie (canvas 810 × 1080) rzeźba nadal zasłania „&” i słowo „Explore” (znane od 2026-12-12, nieruszane).
+
+## 2026-12-28 - About intro: trawa, odciągi i brzozy przy Kłosie zaczynają się na kresce ziemi (nieopublikowane)
+- **Piotr:** trawa i dwa odciągi Kłosa mają zaczynać się od poziomu kreski ziemi; brzozy wokół Kłosa delikatnie w górę, też od linii ziemi; „Kłos na tablecie źle się spozycjonował”.
+- **Maska Kłosa:** nowy plik `klos-about-na-kresce.svg` (asset `K95NfP1X4PNFXiV1YZsnPzf31L0.svg`) na `Z1Z0SGa7U` (Desktop i Tablet) i na oryginale `gnQDWFOka` na stronie „grafiki”. Źdźbła przesunięte w górę o ok. 4 px (podstawy na wysokości końca masztu), końce odciągów i źdźbeł ścięte płasko; lewa strona 0,5 px wyżej, prawa 0,5 px niżej, bo kreska w tym miejscu lekko opada w prawo. Poprzednia maska: `ndILaxLTPiai1NKhsFQWEdIMfA.svg`.
+- **Brzozy w `cpFshhLvo`:** `bottom` +1 px (wysokie 0 → 1, małe 1 → 2), tak samo kopie na „grafiki” (17 / 18 → 18 / 19).
+- **Pozycja Kłosa:** ramka miała ręcznie `left: 74`, `top: -159` zamiast przypięcia do prawej (zmiana z 28.12, nie z tego wątku) - na komputerze wyglądało to tak samo, na tablecie Kłos lądował przy prawej krawędzi. Przywrócone `right: 119.5`, bez `left` / `top`. `bottom` na Desktop −17 → −19 (jak Tablet), bo przy −17 maszt kończył się 2 px nad kreską.
+- **Sprawdzone:** nową maskę i brzozy +1 px przymierzone w przeglądarce na opublikowanej stronie (tam układ z przypięciem do prawej) przy 810, 1000, 1200 i 1440 px w powiększeniu 4× - wszystko stoi na kresce; zrzuty canvasu Desktop i Tablet po zmianie. Kreska jest odręczna i jej kształt pod Kłosem zależy od szerokości okna, więc dopasowanie jest co do ok. 0,5 px. Bez Preview, nie opublikowano. Zrzut: `about-podglad/about-klos-podstawa-przed-po-2026-12-28.png`.
+
+## 2026-12-29 - ED Official, Work, Locations: gradienty przy górnej i dolnej krawędzi ekranu
+- Prośba Piotra: kafelki mają wyjeżdżać spod miękkiego paska w kolorze tła przy dole ekranu i chować się pod takim samym u góry.
+- Nowa warstwa „edge fades” `kh5kHNXRM` w sekcji `sB2PiVwIF` (absolute 0/0/0/0, z-index 3, pointer-events none, aria-hidden), w niej dwa paski: „fade top” `eLr10pzEb` (sticky, góra 0) i „fade bottom” `Kja2ZdJLe` (sticky, dół 0). Wysokość 12vh, gradient rgb(240, 240, 240) z krycia 100 % do 0. Natywnie, bez kodu. Paski nie wychodzą poza sekcję.
+- Górny pasek ma szerokość kolumny kafelków (Desktop 50 %, Tablet 66,67 %, przy prawej krawędzi), żeby na niskich ekranach nie rozjaśniał nagłówka. Tło ma ten sam kolor, więc różnicy nie widać. Dolny ma 100 %.
+- Mobile large i small: górny pasek ukryty, bo tam kafelki już znikają w gradiencie pod nagłówkiem (`Jkcy1xkZL`). Dolny działa.
+- Zmiana tła sekcji = zmiana koloru także w obu gradientach. **Cofnięcie:** usunąć `kh5kHNXRM`.
+- **Tego samego dnia: wysokość obu pasków 12vh → 20vh** (Piotr: „daj 20”), na wszystkich breakpointach.
+- Sprawdzone: screenshoty 4 breakpointów z Framera oraz próba przewijania: te same paski dołożone tymczasowo do kopii żywej strony otwartej w przeglądarce (1280 × 800, 1280 × 680, 1024 × 768, 820, 600, 390). Preview we Framerze nieobejrzany. Nieopublikowane.
 ## 2026-12-30 - Głowa za kursorem: Ewa (About) i Słoneczny Stwór (Work), szkic 🟡
 - Prośba Piotra: „Pokaż jeszcze animację ruchu głowy Ewy podążającą za pozycją kursora” oraz to samo dla Słonecznego Stwora na Work. Tylko podgląd, we Framerze nic nie zmienione.
 - Szkic: `tools/ewa-machanie/glowa-kursor.html` (+ `glowa.js` wspólny silnik, `stwor-data.js`, tła `tlo-*.jpg` = zrzuty intro z 30.12). Podgląd: https://claude.ai/artifact/EUaWbzFB3Pbo1ESm5Vwhbr, filmy: /mnt/project-files/ewa-dabrowska/glowa-kursor/.
