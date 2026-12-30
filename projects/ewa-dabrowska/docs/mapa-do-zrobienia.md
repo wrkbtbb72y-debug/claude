@@ -4,14 +4,14 @@
 > Po zmianie punktu popraw listę niżej oraz dane w `tools/mapa/build.py` (`AREAS`, `STAGES`, `TERAZ`, `KURS`, `STAN`), uruchom `python3 build.py plik.html` (obrazek na telefon: `node obrazek.js plik.html obraz.png`)
 > i zaktualizuj ten sam artefakt (slug `801b21ea-881b-456f-93b8-680f47db03a7`).
 >
-> Stan 2026-12-30: 58 z 88 gotowe, zostało 30 (13 Piotr, 11 Claude, 6 Ewa). Od 28.12 wykreślone 11 z 35 punktów, doszło 7 nowych.
+> Stan 2026-12-30: 61 z 88 gotowe, zostało 27 (11 Piotr, 10 Claude, 6 Ewa). Od 28.12 wykreślone 12 z 35 punktów, doszło 7 nowych.
 > Zebrane z rozmowy z Piotrem 22.12, `backlog.md`, `decisions.md`, pamięci projektu i planu z 19.12.
 > Rzeczy zrobione pominięte. Szczegóły punktów są w `backlog.md`. To materiał do wykresu / tabeli, o którą prosił Piotr.
 > Podział na „31.12” i „później” to propozycja Claude tam, gdzie Piotr nie podał terminu.
 > **[K nr]** = warunek zaliczenia KLIKA (`zaliczenie-klika.md`). **(st.)** = temat ze starszej listy, przypomniany 22.12.
 
 ## Najważniejsze przed końcem 31.12 (stan 30.12)
-- **Piotr:** obejrzeć w Preview nową About, logo w pasku i intro na Work; zgoda na publikację (zmian z 30.12 nie ma na żywo); potem iPhone.
+- **Piotr:** obejrzeć nową About, logo w pasku i intro na Work (na żywo od 30.12, 11:31); zgoda na ostatnią publikację późniejszych zmian; potem iPhone.
 - **Claude:** tytuły i opisy podstron, struktura i nazwy warstw, hover na pozostałych przyciskach, test 1920-390.
 - **Ewa:** e-mail, zgoda na bio i opisy, rok Kłosa. Wiadomość do Ewy przygotowana 28.12, nie wiadomo, czy wysłana.
 
@@ -19,7 +19,7 @@
 Cytat na Home; „Read more” do About; zdjęcia z Dysku Ewy; animacje strony pracy sprawdzone w Preview; lista podpunktów na About (nowy układ); próby na About; zakończenie About; wyrównanie tekstu na telefonie; Previous / Next klikalne w całości; plan Basic i publikacja (29.12); linki do Instagrama i Facebooka (30.12).
 
 ## Nowe od 28.12
-Practice (rysunek do Land Art, śpiewaczki); ocena Pełzaczy i intro na Work; przegląd 20 opisów; ocena nowej About; tekst Themes; zgoda na kolejną publikację; iPhone / Safari.
+Practice (rysunek do Land Art, śpiewaczki; ✅ 30.12 Piotr: „Zostają, jest ok”); ocena Pełzaczy i intro na Work; przegląd 20 opisów; ocena nowej About; tekst Themes; zgoda na kolejną publikację; iPhone / Safari.
 
 ## Home
 | Co | Kiedy |
@@ -29,7 +29,7 @@ Practice (rysunek do Land Art, śpiewaczki); ocena Pełzaczy i intro na Work; pr
 | Przegląd całej strony i „latających kafelków”, korekta mentorki | 31.12 |
 | ✅ „Read more” → `/about` | 31.12 |
 | Oznaczenia sekcji: przywrócić czy usunąć ukryte paski | decyzja, nie na teraz |
-| Tablet: „Explore Works” wyrównane 28.12; zdjęcie zasłania „&”, zapytać Piotra, czy tak ma być | 31.12, decyzja |
+| ✅ Tablet: „Explore Works” wyrównane 28.12; zdjęcie zasłania „&” i tak zostaje (Piotr 30.12) | 31.12 |
 | (st.) Sekcja z logotypami instytucji (wybór logotypów od Ewy) | później |
 | ✅ Telefon: ucięta litera w „Drawing & Stop-Motion” poprawiona i opublikowana 29.12 | 31.12 |
 
@@ -57,9 +57,8 @@ Practice (rysunek do Land Art, śpiewaczki); ocena Pełzaczy i intro na Work; pr
 | Krótkie teksty: brak w 3 pracach (Kłos, Rzeźby kameralne, Państwo Gąbczakowie) **[K 3]** | 31.12 |
 | (st.) 10 widocznych prac bez galerii, większość bez pionowego zdjęcia | 31.12: ukryć puste miejsca; zdjęcia później |
 | (st.) Autorzy zdjęć: podpisani tylko przy Stadzie i Homo Empathicus | zebrać od Ewy |
-| (st.) Filmy na stronach prac, animacja poklatkowa, znaczek kategorii, zdjęcie na hover przy Previous / Next, płynne przejście do kolejnej pracy | później |
+| (st.) Filmy na stronach prac, animacja poklatkowa, znaczek kategorii, zdjęcie na hover przy Previous / Next | później |
 | Previous / Next project: po najechaniu zdjęcie pracy w okienku (Piotr 24.12, „może”) | później, do decyzji |
-| Na końcu strony projektu przy scrollu powoli, samo otwiera się kolejny projekt (Piotr 24.12, do przemyślenia jak) | później |
 
 ## About
 | Co | Kiedy |
@@ -107,8 +106,8 @@ Practice (rysunek do Land Art, śpiewaczki); ocena Pełzaczy i intro na Work; pr
 | Co | Kiedy |
 |---|---|
 | ✅ Plan Basic, dwie publikacje 29.12 | 31.12 |
-| Kolejna publikacja: zmiany z 30.12 nie są na żywo, potrzebne „tak” Piotra | decyzja, przed 31.12 |
-| **Przed publikacją:** usunąć strony testowe. Robocze 1-3 Solar Creature zniknęły z projektu 27.12. Kopii Home też już nie ma. Została `/sun-creature-robocza-4` (nie draft) | 31.12 |
+| Ostatnia publikacja: na żywo jest wersja z 30.12, 11:31; późniejsze zmiany czekają na „tak” Piotra | decyzja, przed 31.12 |
+| ✅ 30.12, czeka na publikację: strony testowe usunięte (robocze 1-4 Solar Creature, kopie Home, `/work-archive`) | 31.12 |
 | ✅ Obraz do udostępniania **[K 17]** (30.12, złota twarz; favicon 25.12), czeka na publikację | 31.12 |
 | Tytuły i opisy podstron **[K 16]** | 31.12 |
 | Struktura i nazwy warstw: znaczniki, wrappery, kolory ze stylów, stopka jako komponent **[K 5, 6, 10, 11, 18, 19]** | 31.12, na koniec |

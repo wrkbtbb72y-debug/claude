@@ -9,7 +9,7 @@
 - [x] ✅ 29.12 na żywo nie zachodzi (obecne i robocze About). About na tablecie (ok. 814 px): pień drzewa po lewej zachodzi na nagłówek „A Sculptor Working…” (Preview 28.12).
 - [ ] Pasek nawigacji przy szerokości 320 px (najwęższe telefony): „Contact” wychodzi poza ekran (widać w Preview na stronie pracy, 28.12).
 - [x] ✅ 29.12 naprawione, nieopublikowane (link `/#page-top`). Kliknięcie logo na przewiniętej Home nie wraca na górę strony (Preview i żywa strona, 1200 px, 29.12; link `/#hero`).
-- [ ] Practice na Home: obejrzeć w Preview i w Safari ruch śpiewaczek i dzika (animacja w SVG, `decisions.md` 28.12).
+- [ ] (30.12 Piotr przyjął wygląd i ruch, zostaje tylko Safari) Practice na Home: obejrzeć w Preview i w Safari ruch śpiewaczek i dzika (animacja w SVG, `decisions.md` 28.12).
 - [ ] Work, intro: ruch większej świnki - ocena Piotra i sprawdzenie w Safari (`decisions.md` 30.12).
 - [ ] Nowa skala Serif (M, S, L) wprowadzona na próbę: Piotr ogląda. Sprawdzić w Preview ciemniejący lead na About i start animacji nazwy pracy na tablecie.
 - [x] Dwa style miały nazwę „Serif XL”: styl hero (132 px) to od 28.12 Serif XXL.
@@ -22,7 +22,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - [ ] Przy podpinaniu własnej domeny: sprawdzić widoczność w wyszukiwarkach (adres framer.app ma `noindex`).
 
 ### Do potwierdzenia przez Ewę (teksty są już na żywo)
-- [ ] Pełzacze: Piotr wybiera wariant czubków (1-4), potem podmiana w hoverze na Work; wybór uproszczonej, spiczastej wersji na stronę pracy (najnowsze, z obrysów Piotra: `1221:2` (środkowy największy, z kreskami, do akceptacji), `1220:2` (bez kresek), `1219:2` i `1219:36` w Figmie; wcześniej 6 kopii od `1217:79`); decyzja, czy dać ją też na kafelek w Locations (`decisions.md` 30.12).
+- [x] Pełzacze: wersja `1221:2` wstawiona wszędzie we Framerze (hover, strona pracy, Locations, archiwum, „grafiki”), nieopublikowana (`decisions.md` 30.12).
 - [ ] 20 opisów prac: Rain Dance, Herd, All-Nourisher, Planetnik, Little Flames, Animal, Leaves, Crawlers, Reconstruction of a Tree, Nursing Mother, Whirling, Micro voyagers, Singers from Cered, Trace, Owl Spirit, Kropemann, To Myself, Mr and Mrs Sponge, Billboard, New Species. Do przejrzenia PL / EN: https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD
 - [ ] Czy All-Nourisher należy do „Nourbody”.
 - [ ] Solar Creature: opis, role partnerów (Organiser / Organiser / Partner), zgoda na logotyp Centrum Myśli Jana Pawła II.
@@ -39,15 +39,15 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 
 ## Home, wiersze Practice (2026-12-28)
 - [x] ✅ 2026-12-28 Sculpture: wersja A na Home.
-- [ ] Piotr wybiera rysunek do Land Art (D-G); animacja ślimaka zrobiona 28.12 (H, rysowanie); wysokość wierszy na komputerze i tablecie ustawił sam (ok. 109 px); potem wdrożyć i sprawdzić w Preview. Szczegóły: `decisions.md` 2026-12-28.
-- [ ] Śpiewaczki z samym ruchem ust są na Home: Piotr ogląda w Preview i decyduje, czy zostają tak, czy z kręgami (J-L).
+- [x] ✅ 30.12 Piotr: rysunek w wierszu Land Art zostaje taki, jaki jest. Wcześniej: wybór rysunku do Land Art (D-G); animacja ślimaka zrobiona 28.12 (H, rysowanie); wysokość wierszy na komputerze i tablecie ustawił sam (ok. 109 px); potem wdrożyć i sprawdzić w Preview. Szczegóły: `decisions.md` 2026-12-28.
+- [x] ✅ 30.12 Piotr: zostają bez kręgów. Śpiewaczki z samym ruchem ust są na Home: Piotr ogląda w Preview i decyduje, czy zostają tak, czy z kręgami (J-L).
 
 ## Przed publikacją: adresy stron (2026-12-28)
 - [x] ✅ 29.12 `/work` i `/about` przywrócone i opublikowane (`decisions.md`).
 
 ## Jedna rysowana strzałka (2026-12-28)
 - [x] Hover „Explore Works”: grot jedzie do przodu, ogonek lekko się skraca (komponent `wci2F3QUS`).
-- [ ] Home, tablet: zdjęcie w Hero zasłania „&” i „Explore” (zapytać Piotra, czy tak ma być).
+- [x] ✅ 30.12 Piotr: „Jest dobrze, jak jest.” Home, tablet: zdjęcie w Hero zasłania „&”, zostaje bez zmian.
 - [ ] Po obejrzeniu przez Piotra w Preview: usunąć ukryte `eBvZBRowr`, `W74JUWfVp`; podmienić przykład na „Buttony”. Ten sam hover dla „Read more” i „View selected works”: zrobione 2026-12-28.
 - [x] „Explore Works” i „Read more” na Home.
 - [x] „View selected works” i przykłady na stronie Design „Buttony”.
@@ -185,7 +185,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - [x] ✅ 28.12 Zmienna szablonu „Back to top link” i metadata title dla strony projektu
 - [ ] Treść: Short text Słonecznego Stwora to tekst Płanetnika; puste Description w Official
 - [ ] Ewentualnie: link do poprzedniej / następnej pracy
-- [ ] **Na później, do przemyślenia (Piotr, 2026-12-24):** jak zrobić, żeby podczas scrolla, przy dojściu do końca strony projektu, powoli i samoczynnie otwierał się kolejny projekt. Na razie nic nie projektować ani nie zmieniać we Framerze.
+- [x] ❌ Nie robimy (Piotr, 2026-12-30, usunięte z listy). Pomysł z 2026-12-24: jak zrobić, żeby podczas scrolla, przy dojściu do końca strony projektu, powoli i samoczynnie otwierał się kolejny projekt. Na razie nic nie projektować ani nie zmieniać we Framerze.
 - [ ] **Na później, do decyzji (Piotr, 2026-12-24):** sekcja Previous / Next project - po najechaniu pokazuje się zdjęcie danej pracy w wyskakującym okienku (pop-up). Piotr: „może bym chciał”, bez projektu na razie.
 - [ ] **Na później (Piotr, 2026-12-21):** badge kategorii na każdej stronie projektu - jakie kategorie i wygląd do ustalenia (w CMS jest pole Category).
 - [x] Nad tytułem lokalizacja (Location) zamiast materiału (2026-12-20, prośba Piotra)
@@ -646,5 +646,5 @@ i podkreślenia (spójne), interakcja „classy”; 404 bez uwag.
 - [ ] Piotr: przejrzeć 20 opisów po angielsku (https://claude.ai/artifact/Rh3HedY8xfe4oAywHPyiQD), potem zgoda Ewy na treść. Ewa: czy Wszechkarmicielka to praca z wystawy „Żywiciało”.
 - [ ] Od Ewy: opisy (Description): klos, rzezby-kameralne, szerszy dla panstwo-gabczakowie; Short text: rzezby-kameralne, klos, panstwo-gabczakowie; rok Kłosa; status i partnerzy prac.
 - [ ] Sprzeczność: Kłos ma w CMS Location „Zawoja, Poland”, a na kafelku i mapie „Bug Meadow”. Do potwierdzenia u Ewy.
-- [ ] Po akceptacji Piotra: usunąć roboczą 4 i stary szablon `/work-archive`.
+- [x] ✅ 30.12: robocza 4 i stary szablon `/work-archive` usunięte (decisions.md), nieopublikowane.
 - [ ] Partners przy 2 oraz 4 i więcej partnerach: układ do ustalenia.

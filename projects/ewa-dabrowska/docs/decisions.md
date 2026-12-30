@@ -5,6 +5,30 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Decyzje Piotra z mapy, punkt po punkcie
+- **Practice na Home:** rysunek w wierszu Land Art i ruch śpiewaczek (same usta, bez kręgów) zostają. Piotr: „Zostają, jest ok.”
+- **Home, tablet:** zdjęcie na górze zasłania „&” w „Land-Art & Sculpture” i tak zostaje. Piotr: „Jest dobrze, jak jest.” Nie poprawiać.
+
+## 2026-12-30 - Usunięte strony: robocza 4 i `/work-archive` - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- **Piotr:** „stronę sun-creature-robocza-4 chyba już można usunąć”, „Tak samo. work-archive”. Usunięte z ED Official: `l1K1vu7_z` (`/sun-creature-robocza-4`) i `oVFwZQrX5` (`/work-archive/:slug`, stary szablon prac, razem z leżącą obok kopią strony pracy `cLRAZWo8c`).
+- **Sprawdzone przed usunięciem:** teksty, zdjęcia, rysunki, Partners, Specifications, Press i Location z roboczej 4 są we wpisie Słoneczny Stwór w CMS. Żadna z dwóch stron nie miała tekstu, zdjęcia ani komponentu, którego nie ma gdzie indziej. Nie linkowała do nich żadna widoczna strona. Przepadł tylko sam stary układ szablonu.
+- **CMS przed i po bez różnic:** 28 prac, 99 pól, 50 linków do `/work/:slug`. Jedyna strona pracy to teraz „Work detail” `U0KYpEZeK`.
+- Kopia strony pracy leżąca na płótnie obok About (`BBmnQHjWT`, „Phone”) zostaje; miała link do roboczej 4, teraz pusty. Nie jest częścią strony.
+- **Na żywo** `/sun-creature-robocza-4` zniknie dopiero po publikacji. **Powrót:** historia wersji Framera sprzed 30.12, 12:30.
+
+## 2026-12-30 - Home, hero: strzałka w dół w kółku porusza się jak w ED robocze, ale o połowę niżej - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- **Piotr:** animacja „tak, jak jest to zrobione” w ED robocze, „ale żeby ta strzałka nie schodziła aż tak nisko”.
+- Ikona `Z_u9WrR25` w kółku `n938il7Qq` (ED Official) ma Loop: y **3 px** (w robocze `fYi_YuEj7`: 6 px), reszta jak we wzorze: mirror, 0,4 s, ease [0.42,0,0.58,1], przerwa 0,6 s, pauza poza ekranem. Kółko stoi. Bez kodu, tablet i telefon dziedziczą z Desktop. ED robocze bez zmian.
+- 3 px to wybór Claude (połowa ruchu); do dolnej krawędzi kółka zostaje ok. 7 px zamiast 4 px. Zmiana: warstwa hero-scroll-arrow-icon → Effects → Loop → Offset Y.
+- Sprawdzone w Preview na 1200, 974 i 390.
+
+## 2026-12-30 - Ikony social w hero Home robią się białe po najechaniu - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- **Piotr:** „Te ikony na hover niech się robią białe.”
+- Facebook `oqScNSEwq` i Instagram `S3IIJtek2`: natywny Hover, wypełnienie z Text Grey na Paper (biały), tween 0,3 s. Bez kodu, linki bez zmian.
+- Instagram jest teraz ramką z maską, tak jak Facebook (kolor = Fill), bo koloru gotowej ikony nie da się płynnie zmienić hoverem. Ten sam kształt, kreska 1,5 i rozmiar 22 px; plik `content/ikony/instagram-hero.svg`. Dawna ikona `aiq7rcXLI` usunięta.
+- Ikony w stopce na telefonie bez zmian: stoją na jasnoszarym tle, biel byłaby słabo widoczna.
+- Sprawdzone w Preview (974 px): obie ikony bieleją, link do Instagrama działa.
+
 ## 2026-12-30 - Linki do Instagrama i Facebooka Ewy - ✅ podpięte w ED Official, NIEOPUBLIKOWANE
 - **Adresy od Piotra:** Instagram https://www.instagram.com/ewa_barylajt/ · Facebook https://www.facebook.com/ewa.dabrowska.3344. Otwierają się w nowej karcie.
 - **Hero na Home:** Facebook `oqScNSEwq`, Instagram w nowej ramce z linkiem `S3IIJtek2` (ikona `aiq7rcXLI` w środku). Wygląd bez zmian.
@@ -68,7 +92,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Generator:** `node tools/ruch-home/swinka-work.mjs <plik.svg>`.
 - **Sprawdzone w Preview:** 1200, 974 i 390. **Niesprawdzone:** Safari.
 
-## 2026-12-30 - Pełzacze: rysunek w hoverze listy na Work według zdjęcia - ✅ we Framerze, NIEOPUBLIKOWANE, czeka na ocenę Piotra
+## 2026-12-30 - Pełzacze: rysunek w hoverze listy na Work według zdjęcia, od 12:21 nowa wersja wszędzie - ✅ we Framerze, NIEOPUBLIKOWANE
 - **Prośba Piotra:** grafika liniowa Pełzaczy ma trochę bardziej przypominać kształt ze zdjęcia (okładka pracy).
 - **Zmiana:** sylwetki obrysowane ze zdjęcia: haczyk w lewo, gruby grzbiet, długi cienki ogon po ziemi w prawo, patyki biegną łukiem od czubka do ogona. Zostają trzy postacie, góry w tle, ramka 376 × 356, szerokość rysunku, kolor, grubości i krycia kresek. Rysunek jest niższy (ok. 125 zamiast 151 j.), bo rzeźby są niskie.
 - **Gdzie:** tylko CMS Works, pole „Graphic centred (list hover)” `bN1VRZ1JI`, praca `jTrgPBpAh`: `PX6btHUKHhW5wa0a97gONsHyp7o.svg`. Powrót: `cHpnRqC8GkTzxSKpNIWb4WuYGr0.svg`.
@@ -79,8 +103,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **(cd., Piotr 12:13) Obrysy Pełzaczy według jego wzoru:** Piotr obrysował trzy Pełzacze na zdjęciu (Figma `1211:442`) i prosi o przeniesienie tych obrysów na `1211:443` (jego układ: duży w środku). Obok, na prawo, dwie kopie: `1219:2` (ten sam układ i dwie kreski, kształty z jego obrysów) i `1219:36` (rozmiary i odstępy jak na zdjęciu, bez kresek w środku). Każdy Pełzacz to jedna ciągła linia; grubość i kolor jak w górze. Wzór i `1211:443` nietknięte, we Framerze nic. Czeka na wybór. Pliki: `content/grafiki/pelzacze-obrys-piotra/`, generator `tools/pelzacze-obrys-piotra.py`.
 - **(cd., Piotr 12:17) „Fajne, tylko środkowy ma być największy”:** nowa kopia w Figmie `1220:2` (z `1219:36`, bez kresek w środku): środkowy ok. dwa razy wyższy od bocznych, grubość linii bez zmian. Poprzednie wersje zostają, we Framerze nic. Plik `content/grafiki/pelzacze-obrys-piotra/c-srodkowy-najwiekszy.svg`. Czeka na akceptację.
 - **(cd., Piotr 12:19) Kreski w środku:** do wersji `1220:2` dwie szare kreski w środkowym (według jego zrzutu) i po jednej w bocznych. Nowa kopia w Figmie `1221:2`, `1220:2` zostaje. We Framerze nic; pytanie o wstawienie na stronę pracy bez odpowiedzi. Plik `content/grafiki/pelzacze-obrys-piotra/d-srodkowy-najwiekszy-z-kreskami.svg`.
+- **(cd., Piotr 12:21) „Wstaw tę wersję we Framerze wszędzie, w tym na kafelkach w Locations” - ✅ ZROBIONE, NIEOPUBLIKOWANE.** Wersja z Figmy `1221:2`. Podmienione w ED Official (w nawiasie poprzedni plik, do powrotu):
+  - CMS Works, praca `jTrgPBpAh`: hover listy `bN1VRZ1JI` (`S77hDCTVYk7ZUcuI6jkzkb242U.svg`), Statement graphic `mrBOKZsDQ` (`mJWaVDqVvty69u4RfdAHQZgNiM.svg`), tablet `XmcRSkPCC` (`ChDGbWUiNHc7OXSUtAb5aDbJrk.svg`), phone `bEnwfbQAj` (`aWXtYxvW8HQM6cljBEuVviFm8Ok.svg`), Graphic `GrAph1cLn` dla `/work-archive` (`OWBmqurQwGsSDJuXpBHvyI83rpw.svg`).
+  - Kafelek Locations, `tile graphic` `ToV51AwcH`, maska warstwy `alZ8MvF7n`: warianty Pełzacze `RL4Y7lpMY` i Tablet `VTGWjZds0` (`pDROsbIKYM9G4Kuif8KT59KuUw.svg`), Phone `mE9oewmsA` (`HtgIFvac3ZNCdqOTIjpgIoWUkM.svg`). Ramka i miejsce bez zmian.
+  - Strona „grafiki”: oryginał 320 × 195 w `Qy0dYlfPe` (left 1700, top 112); starsze wersje zostają.
+  - Grubości kresek jak u sąsiednich grafik w każdym miejscu. Pliki w `content/grafiki/` (stare z dopiskiem `-stary-2026-12-30`), generator `tools/pelzacze-do-framera.py`.
+  - Preview: hover na 1200 px; kafelek Locations i strona Crawlers na 1200, 810 i 390 px. Nieoglądane w Preview: `/work-archive`. Bez zmian: rycina mapy, stara ikona w komponencie „Grafika · Pełzacze” (używana tylko na „grafiki”).
 - **Strona „grafiki”:** poprzednia wersja `xX_Gun1Fw`, nowa `dWTYnib4y`; Rekonstrukcja drzewa i Homo empathicus przesunięte w prawo (left 1440 i 1600).
-- **Bez zmian, inny rysunek (niskie kopczyki z górą):** strona pracy (Statement graphic, 3 pliki), kafelek w Locations (`tile graphic`), stary szablon `/work-archive` (Graphic). Rycina mapy też bez zmian. Do decyzji Piotra, czy tam też nowe sylwetki.
+- **(Nieaktualne od 12:21, patrz wyżej) Bez zmian, inny rysunek (niskie kopczyki z górą):** strona pracy (Statement graphic, 3 pliki), kafelek w Locations (`tile graphic`), stary szablon `/work-archive` (Graphic). Rycina mapy też bez zmian. Do decyzji Piotra, czy tam też nowe sylwetki.
 - **Sprawdzone w Preview:** Work, List, 1200 px. Przy tej szerokości prawy brzeg rysunku zachodzi na kolumnę z miejscami; szerokość jest taka jak poprzednio, więc to nie skutek zmiany. Tablet nieoglądany.
 - **Pliki:** `content/grafiki/hover-lista/pelzacze.svg` (stary: `pelzacze-stary-2026-12-22.svg`), generator `tools/pelzacze-hover.py`.
 
@@ -6371,3 +6401,9 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
 - **Publikacja (Piotr 30.12, 11:30: „opublikuj to na stronie”):** ED Official opublikowane o 11:31 (wersja 329c7e22a, https://heavy-professionals-102233.framer.app). Publikacja objęła wszystkie czekające zmiany (10 pozycji: Navi-Footer, Home, /about, /work, /work/:slug, grafika About, Kłos, Nav link, navi-top, element CMS pelzacze). Bez błędów. Sprawdzone na żywo: Ewa na /about obraca głowę za kursorem. Poprzednia wersja do przywrócenia: 410ebfa81.
 - **Piotr 30.12, 12:21:** nos przy głowie prosto w górę jak na jego grafice („<” z krótką stopką w prawo, od wysokości oczu) zamiast „^” z grzbietem. Pozostałe pozycje bez zmian. Szkic i komponent na About; NIEOPUBLIKOWANE (zgoda z 11:30 dotyczyła poprzedniej wersji).
 - **Stwór na Work, obrót w prawo słabszy (Piotr 30.12, 12:43, rozmowa: przy „Contact” i świnkach głowa szła za bardzo w prawo):** w `Intro/SlonecznyStworKursor.tsx` stała `RIGHT = 0.72`, mnożona przez obrót, gdy kursor jest po prawej. Przy „Contact” obrót spada z ok. 96% do ok. 70% maksimum, przy świnkach z ok. 90% do ok. 65%. W lewo i tempo bez zmian. Nieopublikowane.
+
+## 2026-12-30 - Górny pasek: bez stałego podkreślenia linku bieżącej strony
+
+- Piotr: nie robimy stałego podkreślenia linku bieżącej strony (np. Work na /work). Kreska tylko na hover.
+- Instancje Work `KrWWx0PoC` i About `UijgVUvAT` w navi-top `kXt1_NbzS` mają teraz zawsze wariant Zwykły `n4Ke_B5xJ` (wcześniej wariant zależał od zmiennych `mA6kZD9vq` / `ItyQbQ2SQ`: prawda = Podkreślony). Zmienne i wariant Podkreślony `n2Rw9aHSJ` zostały w projekcie, nieużywane (do ewentualnego usunięcia przy porządkach).
+- Sprawdzone w Preview (1200 i 390, /work, /about, strona pracy): brak kreski w spoczynku, hover działa jak wcześniej. Nieopublikowane.

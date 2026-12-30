@@ -13,9 +13,8 @@ WHO = {P: 'Ty', C: 'Claude', E: 'Ewa'}
 AREAS = [
  ('Home', 'nowy-gatunek',
   ['Pierwszy ekran z przyciskiem Explore Works', 'Rozsypane zdjęcia prac ruszające się przy scrollu',
-   'Cytat, który się zatrzymuje obok zdjęcia', 'Układ na komputer, tablet i telefon', 'Rysunki przy wierszach Practice', 'Ruch rysunków w Practice', 'Cytat bez animacji słów, zatrzymuje się i nic więcej', '„Read more” prowadzi do About'],
-  [('Practice: rysunek do Land Art i ruch śpiewaczek', P), ('Tablet: zdjęcie na górze zasłania „&”, czy tak ma być', P),
-   ('Przegląd „latających kafelków” i uwag mentorki', C)],
+   'Cytat, który się zatrzymuje obok zdjęcia', 'Układ na komputer, tablet i telefon', 'Rysunki przy wierszach Practice', 'Ruch rysunków w Practice', 'Practice: rysunek Land Art i śpiewaczki przyjęte', 'Tablet: zdjęcie na górze strony przyjęte', 'Cytat bez animacji słów, zatrzymuje się i nic więcej', '„Read more” prowadzi do About'],
+  [('Przegląd „latających kafelków” i uwag mentorki', C)],
   ['Oznaczenia sekcji: przywrócić czy usunąć', 'Logotypy instytucji']),
  ('Work', 'herd',
   ['Widok Grid i widok List', 'Zdjęcie i rysunek po najechaniu na wiersz listy', 'Sekcja Locations z mapami i pineskami, także na telefonie',
@@ -29,7 +28,7 @@ AREAS = [
   [('Obejrzeć strony prac w Preview i na telefonie', P), ('Przejrzeć 20 angielskich opisów', P),
    ('Krótkie teksty w 3 pracach, w których ich brakuje', C),
    ('Większe zdjęcia do części prac', E), ('Zgoda na opisy i brakujące: Kłos, Rzeźby kameralne', E), ('Partnerzy i status prac', E)],
-  ['Szerokie zdjęcia: osobny kadr albo zdjęcie na telefon', 'Autorzy zdjęć', 'Więcej filmów', 'Znaczek kategorii', 'Zdjęcie po najechaniu na Previous i Next', 'Płynne przejście do kolejnej pracy']),
+  ['Szerokie zdjęcia: osobny kadr albo zdjęcie na telefon', 'Autorzy zdjęć', 'Więcej filmów', 'Znaczek kategorii', 'Zdjęcie po najechaniu na Previous i Next']),
  ('About', 'karmiaca',
   ['Intro z rysunkami', 'Tekst, którego słowa ciemnieją po kolei', 'Nowy układ na trzech ekranach', 'Materials, Media, Biography i Recognition zamiast listy podpunktów', 'Zakończenie strony z Tańcem deszczu', 'Telefon: wyrównanie dużego tekstu', 'Ewa porusza głową, Kłos oddycha'],
   [('Ocenić nową stronę w Preview', P), ('Zdecydować, czy wraca tekst Themes', P),
@@ -50,10 +49,10 @@ AREAS = [
    ('Komplet stanów: default, hover, focus, pressed', C)],
   ['Zamienić luźne linki w komponenty']),
  ('Cała strona', 'rekonstrukcja-drzewa',
-  ['10 stylów tekstu', 'Animacje wymagane w kursie', 'Opisy zdjęć i linków', 'Favicon (głowa Słonecznego Stwora)', 'Strona opublikowana pod adresem roboczym', 'Plan Basic i publikacja 29 grudnia', 'Przejścia między stronami', 'Obrazek do udostępniania (złota twarz)'],
-  [('Zgoda na kolejną publikację: zmiany z 30 grudnia nie są na żywo', P), ('Sprawdzić stronę na iPhonie', P), ('Własna domena', P),
+  ['10 stylów tekstu', 'Animacje wymagane w kursie', 'Opisy zdjęć i linków', 'Favicon (głowa Słonecznego Stwora)', 'Strona opublikowana pod adresem roboczym', 'Plan Basic, publikacje 29 i 30 grudnia', 'Przejścia między stronami', 'Strony testowe i robocze usunięte', 'Obrazek do udostępniania (złota twarz)'],
+  [('Zgoda na ostatnią publikację: zmiany po 11:31 z 30 grudnia', P), ('Sprawdzić stronę na iPhonie', P), ('Własna domena', P),
    ('Tytuły i opisy podstron', C), ('Struktura i nazwy warstw według kursu', C),
-   ('Usunąć strony testowe i robocze', C), ('Test od 1920 do 390 px', C)],
+   ('Test od 1920 do 390 px', C)],
   ['Język polski (na sam koniec)', 'Strona 404', 'Własny kursor',
    'Decyzja: kiedy przebudować rysunki na dwie wspólne grubości linii i jeden kolor', 'Analityka i dane dla wyszukiwarek']),
 ]
@@ -63,7 +62,7 @@ STAGES = [('Budowa stron', 'Home, Work, strona pracy i About stoją', 'done'),
  ('Porządki pod kurs', 'Tytuły, warstwy, przyciski', ''),
  ('Test i wysłanie', 'Test na ekranach, domena, zaliczenie', '')]
 TERAZ = [
- ('1. Ty: obejrzyj i daj zgodę', 'Obejrzyj w Preview nową About, logo w pasku i ruch w intro na Work. Potem zdecyduj o publikacji, bo zmian z 30 grudnia nie ma jeszcze na żywo.', []),
+ ('1. Ty: obejrzyj i daj zgodę', 'Obejrzyj nową About, logo w pasku i ruch w intro na Work, są już na żywo. Na koniec potrzebna jest zgoda na ostatnią publikację, bo na żywo jest wersja z 30 grudnia, 11:31.', []),
  ('2. Ewa: cztery odpowiedzi', 'Prawdziwy e-mail, zgoda na bio i opisy prac, rok Kłosa. Większe zdjęcia mogą dojść po terminie.', []),
  ('3. Claude: porządki pod kurs', 'Tytuły i opisy podstron, struktura i nazwy warstw, hover na pozostałych przyciskach.', []),
  ('4. Na koniec: test', 'Claude sprawdza szerokości od 1920 do 390 px, a Ty otwierasz stronę na iPhonie. Potem można wysyłać na zaliczenie.', []),
@@ -98,7 +97,7 @@ for i, (n, ic, done, now, later) in enumerate(AREAS):
             f'<span class="k">{len(done)} z {len(done)+len(now)}</span></button>')
     lat = f'<div><h4>Może poczekać</h4><ul class="z">{items(later)}</ul></div>' if later else ''
     pan += (f'<section class="p" id="p{i}" aria-labelledby="v{i}"{"" if sel else " hidden"}><h3>{n}</h3><div class="c3">'
-            f'<div><h4>Do 31 grudnia</h4><ul>{items(now)}</ul></div><div><h4>Gotowe</h4><ul class="g">{items(done)}</ul></div>{lat}</div></section>')
+            f'<div><h4>Do 31 grudnia</h4><ul>{items(now) or "<li>Wszystko gotowe</li>"}</ul></div><div><h4>Gotowe</h4><ul class="g">{items(done)}</ul></div>{lat}</div></section>')
 def by(w): return ''.join(f'<li>{e(t)} <small>{a[0]}</small></li>' for a in AREAS for t, k in a[3] if k == w)
 def cnt(w): return sum(k == w for a in AREAS for _, k in a[3])
 def odm(n):
