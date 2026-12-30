@@ -101,6 +101,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
   - Nagłówek i opis Materials są sticky: stoją, aż zdjęcie obok zjedzie z ekranu. Dzik przeniesiony niżej, obok „Work that examines…”.
   - Opisy w Materials, Media i Biography mają jeden styl: Serif XS.
   - Dolny padding The Artist 220 na desktopie (najpierw 200, potem „nawet 220”), tablet 132, telefon 164 (×1,375).
+- **`/about-robocza`, Recognition: lata od najstarszego (2018) do najnowszego (2025), większy tekst (Piotr, 30.12).**
+  Serif XS -> Serif S (22 -> 24 px na desktopie), lata tak samo, żeby stały na jednej linii z nazwami. Nieopublikowane.
+- **`/about-robocza`, Biography: odstęp od portretu do tekstu taki sam jak w Materials (Piotr, 30.12).** Tekst poszerzony do
+  max 840 px. Skutek uboczny: na oknach od ok. 1500 px pierwszy wiersz ma ok. 108 znaków (wygodnie do ok. 90).
+  Propozycja dla Piotra: większy styl tekstu (Serif M) w Biography. Nieopublikowane.
 - **`/about-robocza`, Biography: tekst sięga prawej krawędzi treści (Piotr, 30.12).** Padding 32 px z prawej służył tylko temu,
   żeby „Prof.” nie zostawało samo na końcu wiersza; zastąpiły go twarde spacje. Wielkości portretu nie zmieniał.
   Na szerokich oknach kolumna tekstu (max 640 px) stoi przy prawej krawędzi, więc odstęp od portretu rośnie. Nieopublikowane.

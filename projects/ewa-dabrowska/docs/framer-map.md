@@ -1164,6 +1164,17 @@ Przeliczanie przy Scroll Speed: Top = (prędkość - 100) / 100 × scroll strony
 - **Intro** `DDmSiT2Up`: y koniec -332 / -302 / -63 (było -176 / -158 / -63, stały odstęp). Odstęp kreska-zdjęcie rośnie teraz od ok. 42 do 80 px na komputerze i od 43 do 69 px na tablecie.
 - **The Artist**: sticky top `vdb4HR0K3` 40 / 40 / brak (było 68 / 72); dolny padding kolumny `wLhthsokt` 82 / 67 / 0 (było 80 / 64); trigger słów `cK7eZQPAt` top/bottom -16/216, -20/260, -44/244 (było -44/244, -52/292); `SI7muCe8j` wysokość 236 / 280 / 264 (było 264 / 312). Dolny padding sekcji `TmhBGgVWt` 220 / 132 / 164 (było 160 / 96 / 120). Triggery są we wrapperach, więc paddingu sekcji nie trzeba w nich przeliczać.
 - **Materials** `GXOezIpH8` ma dwa rzędy. Rząd 1 `qIskABzWz`: „Materials photo” `D1FLDcjKU` (padding dolny 0, było 40 / 28) ze zdjęciem `HgzxSUhIL` y 64 → -103 / 64 → -90 / 24 → -37 (było -139 / -120 / -46) i „Kolumna tekstu” `RrauSlQzk` (start, gap 0, padding dolny 49 / 36 / 0; było space-between, gap 188 / 120 / 0) z „Tekst (sticky)” `DP4MrfdiC` (top 40 / 40, telefon Relative). Rząd 2 `p2ZoA4jVL` „Statement wrapper” (nowy; gap 40 / 24, telefon pion 0; padding górny 240 / 205 / 180): Statement `XsMoQjgNR` (jego padding górny teraz 0), ukryty `lPtX8rpHc`, dzik `vzXZsQq96` (szerokość 23,4% / 22,7%, było 73,3% / 60,1% kolumny; telefon ukryty; y 42 → -48 / 40 → -43, było 32 → -69 / 32 → -60) i trigger `sMqtbCHMC` „trigger parallax Statement” (Top i Bottom -800). Dolny padding sekcji na tablecie 208 (było 160).
+- **Biography, odstęp jak w Materials (30.12, 01:05):** max szerokość `TPOuDmwZw` i `KCz99QuOT` 840 px (było 640; telefon bez
+  limitu). 840 = max szerokość zdjęcia w Materials, więc odstęp obraz-tekst jest ten sam na każdej szerokości: 119 px do okna
+  ok. 1560, 160 przy 1600, 240 od 1680 (1920 wyliczone, bo podgląd kończy się na 1687; tam zmierzone 231 i 232). Tablet 40.
+  Zmieniając max w jednej sekcji (840 / 520 w Materials, 520 / 840 w Biography), trzeba poprawić drugą.
+- **Recognition od najstarszego i większy tekst (30.12, 01:10):** kolejność w `H3m5PKXNj`: 2018 `HDa59U9W_`, 2020 `A9wQKNyp8`,
+  2024 `DDBOlwDf5`, 2025 `FNt8hFkhM` (było odwrotnie). Lata i nazwy: Serif S `Q3bQosXBo` (tag p) na Desktop i Phone, było
+  Serif XS `dF0AvVlI9`; Tablet zostaje Serif XS, żeby najdłuższy wiersz mieścił się w jednej linii obok Planetnika.
+  Odstępy listy i `f71cxANV4`: 24 / 20 / 19 (było 20 / 20 / 16), szerokość listy Desktop 64% (było 57,44%).
+  Kreska `UNtEZFZsG` left/top 17/37, 14/35, 14/31 (było 16/39, 14/35, 12/32); kropka `Kp2DUWdNh` 15/64, 12/62, 12/52
+  (było 14/66, 12/62, 10/53). Opóźnienia Appear: 2018 + ENTRY 0, druga nagroda + kreska + kropka 0,15, 2020 0,3, 2024 0,45,
+  2025 0,6 s (było: 2025 0, 2024 0,15, 2020 0,3, 2018 0,45, druga nagroda 0,6). Sprawdzone w podglądzie: 1200, 1600, 810, 390.
 - **Biography, tekst do prawej krawędzi (30.12, 01:00):** `f87HaNPbV` padding-right 0 (było 32), bez max szerokości
   (było 556), wyrównanie warstw do prawej (`end`; telefon `start`); max 640 px mają teraz same teksty `TPOuDmwZw`
   i `KCz99QuOT` (telefon bez limitu). `bajpZtFLy` dystrybucja `start` jak wcześniej (`space-between` psuło 1200: portret
