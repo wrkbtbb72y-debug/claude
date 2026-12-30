@@ -579,6 +579,11 @@ Prośby Piotra (14:34 i 14:35). CMS ED Official, praca `SMqnlHaFC`, nieopublikow
   Zdjęcia siedzą teraz wprost na ramkach `sVOemVdl1`, `HgzxSUhIL`, `jG6nsee3D`, `voa1lqFli` (fill i alt przeniesione; warstwy „obraz” `WAdpcFniF`, `E5lbcwQlH`, `k0TAt8zc8`, `t8WX41IOm` usunięte). Podmiana zdjęcia = fill na tej ramce.
   Wygląd bez zmian, sprawdzone w Preview na trzech szerokościach. Powrót: historia wersji Framera sprzed 30.12, 14:44.
   Komponent `s6HLGVkdg` (14:50): usunięte warianty A1a-A7b oraz ukryte „Brzoza 4” i „Krzew 2”. Zostały „Obecny” (główny) i Variant 10 (używany). Ruch głowy sprawdzony w Preview.
+- **About, telefon bez różnych prędkości scrolla (Piotr, 30.12, 21:06, nieopublikowane):** na Phone `ZJEvfrc_8` wszystkie
+  Scroll Transform mają y 0 → 0, całość jedzie zwykłym tempem. Wyzerowane 30.12: rysunki intro `ILvxsWMIU` i kreska
+  `gLHIqee8O` (było 0 → -63), zdjęcie Ewy `sVOemVdl1` (12 → -51), zdjęcie z pracowni `HgzxSUhIL` (24 → -37); reszta miała 0
+  już wcześniej. Desktop i tablet bez zmian (różne prędkości zostają). Appear, sticky gradient i zapalanie słów zostają.
+  Sprawdzone w Preview: kreska - zdjęcie Ewy stale 79 px przy scrollu, bez nakładania i dziur.
 - **About, tekst w Media (Piotr, 30.12, 15:21, nieopublikowane):** „Installations, happenings, sculpture, drawing, land-art, music and stop-motion animation.” (było „…land art, music and singing, stop-motion animation.”).
   Max width `JFeYLx4xP` na komputerze 432 px (było 520), żeby pierwszy wiersz kończył się na „land-art,”; działa od okna ok. 1360 px. Po myślniku w „land-art” jest niewidoczny znak U+2060, który nie pozwala rozdzielić słowa.
 - **About, łamanie Biography (Piotr, 30.12, 15:22, nieopublikowane):** „in” przechodzi do drugiego wiersza razem z „Warsaw” (twarda spacja, wszystkie szerokości). Max width `KCz99QuOT` na komputerze 636 px (było 660), żeby „performance-based” też nie dzieliło się na końcu wiersza. Lewa krawędź bez zmian.
