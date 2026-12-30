@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Home, Practice: ślimak ma pierwszą kreskę (muszlę) gotową od razu (ED Official) - ✅, NIEOPUBLIKOWANE
+
+- Prośba Piotra: gdy ślimak pojawia się na ekranie, część, od której zaczyna się rysowanie, ma być już narysowana.
+- Komponent „Practice Snail” `gssVUZztv`: nowa warstwa `x0wiVv9zX` „muszla (widoczna od razu)” (sama spirala, bez animacji) widoczna we wszystkich wariantach, też w Hidden.
+  Warstwy `cGzJvxqdu` (komputer, tablet) i `uNpbj8ZU6` (telefon) rysują już tylko resztę.
+- Czasy: reszta rysuje się 0,8-3,1 s, kołysanie od 3,5 s. Kolejność i długość kresek bez zmian. Start 0,8 s, bo wiersz sam wjeżdża i rozjaśnia się od 0,3 s; przy 0,4 s kreski ginęły w rozjaśnianiu.
+- To samo na próbnej `/home-about-proba` (ten sam komponent) i w oryginale na „grafiki” (`eBxG6ZoiF`). Generator: `tools/ruch-home/generate.mjs`.
+- Sprawdzone w Preview na Home: 1200, 810, 390. Zastępuje czasy i opis wariantu Hidden z wpisu 2026-12-28.
+
 ## 2026-12-30 - Home (Phone): skok kafelków w dół przy wjeździe naprawiony; kropka po „sound” usunięta (ED Official) - ✅, NIEOPUBLIKOWANE
 
 - **Piotr (nagranie z iPhone'a, żywa strona):** kafelki na początku ruchu robią nagły ruch w dół. Zastępuje ustawienia triggerów z wpisu niżej.
@@ -929,7 +938,7 @@ Prośby Piotra (14:34 i 14:35). CMS ED Official, praca `SMqnlHaFC`, nieopublikow
 - **Ślimak:** nowy komponent „Practice Snail” `gssVUZztv` zamiast warstwy `mARQUQmlg` (usunięta). Warianty: Drawn `xAavMoiL7`, Hidden `a9ZFnsKG6`, Drawn phone `vm3wMcqqA` (grubsza kreska).
   Na Home instancja `CQOr8PBBg` w `qFg0hhhyh`, Scroll Variant onInView (próg 0, bez powtórki) Hidden -> Drawn; telefon: Hidden -> Drawn phone. Bez kodu.
   W wariancie Hidden rysunku nie ma, więc zegar animacji w SVG rusza dopiero przy wjeździe na ekran. Sprawdzone w kodzie Framera na opublikowanej stronie i na próbie w Chromium, nie w Preview.
-- Rysowanie raz: 0,4-4,2 s. Potem bez końca kołyszą się różki i ogon (6-8 stopni, cykl 5 s z krótką pauzą), muszla stoi. Ruch wybrał Claude. Wartości: `SNAIL`, `sway` w `tools/ruch-home/generate.mjs`.
+- (Czasy i Hidden zmienione 2026-12-30.) Rysowanie raz: 0,4-4,2 s. Potem bez końca kołyszą się różki i ogon (6-8 stopni, cykl 5 s z krótką pauzą), muszla stoi. Ruch wybrał Claude. Wartości: `SNAIL`, `sway` w `tools/ruch-home/generate.mjs`.
 - **Uwaga:** zrzut z Framera łapie początek rysowania, więc ślimaka na nim nie widać. To nie błąd. Kopia na „grafiki”: `aBBoMrC_H`.
 - **Głowa olmecka:** przy obrocie lewe ucho zwęża się o połowę, prawe poszerza o ok. 1/3 (`earL`, `earR`). Czasy bez zmian. Zmieniać osobno na Desktop, Tablet, Phone i w kopii `SdPq97hFE`.
 - Nieopublikowane.

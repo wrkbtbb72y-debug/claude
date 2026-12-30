@@ -177,23 +177,24 @@ const boarNew = (a, b, rows) => {
   return boar(a, b).replace(LEGS, LEGS_NEW).replace(UPPER_THIN, upper).replace(head(a, b), tail(b) + head(a, b, HEAD_NEW))
 }
 // ---- slimak "Wirowanie" (Drawing & Stop-Motion): rysuje sie raz, potem kolysze rozkami i ogonem (Piotr 28.12) ----
-// We Framerze siedzi w komponencie "Practice Snail": wariant Hidden nie ma rysunku, Drawn ma; Scroll Variant przelacza je, gdy wiersz wjezdza na ekran.
-// Rysunek trafia wtedy na strone od nowa, wiec jego zegar (SMIL) startuje dokladnie w tej chwili.
+// We Framerze siedzi w komponencie "Practice Snail": muszla (pierwsza kreska) to osobna, nieruchoma warstwa widoczna w kazdym wariancie (Piotr 30.12: "pierwsza jej czesc ... byla narysowana"); reszta kresek jest tylko w Drawn. Scroll Variant przelacza warianty, gdy wiersz wjezdza na ekran.
+// Reszta trafia wtedy na strone od nowa, wiec jego zegar (SMIL) startuje dokladnie w tej chwili.
 // [czy cienka, sciezka, poczatek, koniec rysowania, obrot: [x, y nasady, kat, opoznienie]]; pathLength 1, zeby kazda kreska miala te sama skale
 const SNAIL = [
-  [0, "M30 66C20 50 30 34 46 34 62 34 70 48 62 62 56 70 44 70 40 62 36 54 44 46 52 50", 0.4, 2],
-  [1, "M36 60C30 50 36 40 46 39", 1.9, 2.2],
-  [1, "M50 62C56 58 58 50 54 44", 2.1, 2.4],
-  [0, "M32 52C24 42 16 30 9 13 15 26 24 38 34 46", 2.4, 3, [33, 49, 6, 0]],
-  [0, "M44 35C42 28 44 20 47 15 48 22 48 29 49 35", 2.9, 3.3, [46.5, 35, 8, 0.2]],
-  [0, "M56 39C60 31 61 25 58 19 63 24 64 32 61 41", 3.25, 3.65, [58.5, 40, 8, 0.35]],
-  [0, "M62 60C70 64 78 66 86 63 79 68 70 68 60 64", 3.6, 4.2, [61, 62, -7, 0.5]],
+  [0, "M30 66C20 50 30 34 46 34 62 34 70 48 62 62 56 70 44 70 40 62 36 54 44 46 52 50"], // bez czasow: od razu gotowa; reszta rusza po 0,8 s, bo wiersz wjezdza i rozjasnia sie od 0,3 s
+  [1, "M36 60C30 50 36 40 46 39", 0.8, 1.1],
+  [1, "M50 62C56 58 58 50 54 44", 1, 1.3],
+  [0, "M32 52C24 42 16 30 9 13 15 26 24 38 34 46", 1.3, 1.9, [33, 49, 6, 0]],
+  [0, "M44 35C42 28 44 20 47 15 48 22 48 29 49 35", 1.8, 2.2, [46.5, 35, 8, 0.2]],
+  [0, "M56 39C60 31 61 25 58 19 63 24 64 32 61 41", 2.15, 2.55, [58.5, 40, 8, 0.35]],
+  [0, "M62 60C70 64 78 66 86 63 79 68 70 68 60 64", 2.5, 3.1, [61, 62, -7, 0.5]],
 ]
 // kolysanie: 5 s cyklu, z czego ostatnie 1,2 s bez ruchu
-const SWAY = 5, SWAY_AT = 4.6
+const SWAY = 5, SWAY_AT = 3.5
 const sway = ([x, y, deg, wait]) => `<animateTransform attributeName="transform" type="rotate" begin="${f(SWAY_AT + wait)}s" dur="${SWAY}s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.24;0.54;0.76;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;0 0 1 1" values="${[0, deg, -0.6 * deg, 0, 0].map((v) => `${f(v)} ${x} ${y}`).join(";")}"/>`
 // viewBox wiekszy o 8 px z kazdej strony niz ramka 88 x 64, zeby rozki sie nie obcinaly; skala rysunku bez zmian
-const snail = (a, b) => svg("-2.155 1.94 98.31 75.62", 104, 80, SNAIL.map(([thin, d, t0, t1, move]) => `<path stroke-width="${thin ? b : a}" pathLength="1" stroke-dasharray="1.02 2" d="${d}"><animate attributeName="opacity" dur="${t0}s" values="0;0" /><animate attributeName="stroke-dashoffset" begin="${t0}s" dur="${f(t1 - t0)}s" calcMode="spline" keyTimes="0;1" keySplines=".4 0 .4 1" values="1.02;0"/>${move ? sway(move) : ""}</path>`).join(""))
+// czesc: "muszla" (sama pierwsza kreska), "reszta" (animowane kreski) albo "calosc" (kopia na stronie "grafiki")
+const snail = (a, b, part = "calosc") => svg("-2.155 1.94 98.31 75.62", 104, 80, SNAIL.filter((_, i) => part === "calosc" || (i === 0) === (part === "muszla")).map(([thin, d, t0, t1, move]) => t0 === undefined ? `<path stroke-width="${thin ? b : a}" d="${d}"/>` : `<path stroke-width="${thin ? b : a}" pathLength="1" stroke-dasharray="1.02 2" d="${d}"><animate attributeName="opacity" dur="${t0}s" values="0;0" /><animate attributeName="stroke-dashoffset" begin="${t0}s" dur="${f(t1 - t0)}s" calcMode="spline" keyTimes="0;1" keySplines=".4 0 .4 1" values="1.02;0"/>${move ? sway(move) : ""}</path>`).join(""))
 
-const files = { "snail-desktop": snail(0.946, 0.871), "snail-phone": snail(0.976, 0.9), "singers-desktop": singers(0.841, 0.774, 0.658), "singers-phone": singers(0.962, 0.887, 0.754), "boar-desktop": boarNew(1.01, 0.93, "rzadsze"), "boar-phone": boarNew(1.044, 0.962, "rzadsze"), "stary-boar-desktop": boar(1.01, 0.93), "stary-boar-phone": boar(1.044, 0.962), "olmec-desktop": olmec(1, 0.922), "olmec-phone": olmec(1.035, 0.954), "propozycja-boar-wzor-desktop": boarNew(1.01, 0.93, "wzor"), "propozycja-boar-wzor-phone": boarNew(1.044, 0.962, "wzor") }
+const files = { "snail-muszla": snail(0.946, 0.871, "muszla"), "snail-desktop": snail(0.946, 0.871, "reszta"), "snail-phone": snail(0.976, 0.9, "reszta"), "snail-grafiki": snail(0.946, 0.871), "singers-desktop": singers(0.841, 0.774, 0.658), "singers-phone": singers(0.962, 0.887, 0.754), "boar-desktop": boarNew(1.01, 0.93, "rzadsze"), "boar-phone": boarNew(1.044, 0.962, "rzadsze"), "stary-boar-desktop": boar(1.01, 0.93), "stary-boar-phone": boar(1.044, 0.962), "olmec-desktop": olmec(1, 0.922), "olmec-phone": olmec(1.035, 0.954), "propozycja-boar-wzor-desktop": boarNew(1.01, 0.93, "wzor"), "propozycja-boar-wzor-phone": boarNew(1.044, 0.962, "wzor") }
 for (const [n, s] of Object.entries(files)) { fs.writeFileSync(`${out}/${n}.svg`, s); console.log(n, s.length) }
