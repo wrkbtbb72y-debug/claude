@@ -221,6 +221,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Link „Contact” nie przewija w Preview: ograniczenie podglądu, nie usterka (sprawdzone 30.12).** Na żywej (starszej) About klik przewija do stopki. We Framerze każda strona ma kotwicę `contact` na dole main i link do niej (Home, Work, About, `/work/:slug`), nic nie zniknęło. Nic nie zmieniano; po publikacji kliknąć raz na nowej wersji.
 - **Recognition: większy odstęp między wierszami (Piotr, 30.12).** Desktop 24 -> 31, tablet 20 -> 26, telefon 19 -> 24 px (`H3m5PKXNj` i `f71cxANV4`, zawsze ta sama wartość). Kreska do 2018 wydłuża się sama.
 - **Śpiewacy na About, tylko desktop: 10 % mniejsi (Piotr, 30.12).** `JcLc4l0oa` 409 -> 368 px szerokości, środek i ramka `a2luhp19d` bez zmian, grubość kreski na ekranie ta sama. Tablet, telefon i Home bez zmian.
+- **Recognition: kreska „ciąg dalszy” pod 2025 (Piotr, 30.12, nieopublikowane).** Symbolizuje, że lista będzie miała dalszy ciąg.
+  Odtworzona z jego zrzutu: linia ciągła 16 px + trzy kreseczki po 2 px, razem 28 px (telefon: 10 px + trzy, razem 22 px);
+  grubość, kolor i krycie jak kreska nad 2018. Ramka `nvaqTuC8n` w „year” `zZ_jIWQqn` (absolute, układ listy bez zmian).
+  Gdy dojdzie nowszy rok, przenieść kreskę do ostatniego wiersza. Preview sprawdzone na trzech szerokościach.
 - **Taniec deszczu większy o 18% (Piotr, 30.12: „możesz trochę powiększyć”).** Ramka `aI39HhP0x` i rysunek `g4uNx46Q0`: desktop 241 × 305 → 284 × 360, tablet 194 × 245 → 229 × 290, telefon 127 × 161 → 150 × 190. Grubości w SVG podzielone przez tę samą skalę, więc kreska na ekranie bez zmian (kontur 1,5 / 1,4 / 1,4 px). Położenie według zasady niżej. Sprawdzone w Preview na trzech szerokościach, nieopublikowane.
 - **Taniec deszczu (Piotr, 30.12):** desktop: środek między końcem listy a prawą krawędzią kolumny. Tablet i telefon: pod listą, na środku.
 - **About, duży tekst Artist i „Work that examines…”: wyśrodkowane tylko na telefonie (Piotr, 30.12).** Na tablecie próba środka cofnięta na jego prośbę, oba teksty stoją przy lewej krawędzi jak wcześniej (kolumny 23fr / 42fr, odstęp 89). Desktop bez zmian, czeka na odpowiedź.
