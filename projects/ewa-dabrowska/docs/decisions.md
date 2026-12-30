@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Strona pracy: rysunek linearny 8 px wyżej nad zdjęciem - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+
+- Statement section `pX0dicp1E`: dolny padding 5/5/4 → 13/13/12 px (komputer / tablet / telefon).
+- Padding zostaje na sekcji, nie na wrapperze: sekcja trzyma marginesy, wrapper tylko szerokość i treść (kurs), a odstęp do zdjęcia już tam był.
+- Sprawdzone: Solar Creature w Preview na 3 szerokościach, Herd w Preview na komputerze; na canvasie Pełzacze (tablet), Herd (telefon), Kłos (komputer).
+
 ## 2026-12-30 - Decyzje Piotra z mapy, punkt po punkcie
 - **Practice na Home:** rysunek w wierszu Land Art i ruch śpiewaczek (same usta, bez kręgów) zostają. Piotr: „Zostają, jest ok.”
 - **Home, tablet:** zdjęcie na górze zasłania „&” w „Land-Art & Sculpture” i tak zostaje. Piotr: „Jest dobrze, jak jest.” Nie poprawiać.
