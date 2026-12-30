@@ -23,13 +23,24 @@ function gkSpring(w){return {x:0,v:0,w,step(target,dt){const a=this.w*this.w*(ta
 // obrót punktu wokół osi
 function gkRot(x,y,px,py,a){const c=Math.cos(a),s=Math.sin(a),dx=x-px,dy=y-py;return [px+dx*c-dy*s,py+dx*s+dy*c];}
 
+// punkt na kuli (środek C, promienie R) obrócony o yaw i pitch; depth = dodatkowe wysunięcie (np. czubek nosa)
+function gkSphere(x,y,C,R,s,P,depth){
+  const u=(x-C[0])/R[0],v=(y-C[1])/R[1];const z=Math.sqrt(Math.max(0.02,1-u*u-v*v))+depth;
+  const a=s.yaw*P.yawDeg*Math.PI/180,b=s.pitch*P.pitchDeg*Math.PI/180;
+  const u1=u*Math.cos(a)+z*Math.sin(a),z1=-u*Math.sin(a)+z*Math.cos(a);
+  const v1=v*Math.cos(b)+z1*Math.sin(b);
+  return [C[0]+R[0]*(u1-P.comp*Math.sin(a)),C[1]+R[1]*(v1-P.comp*Math.sin(b))];
+}
 // ---------- EWA ----------
 // indeksy z BODY (data.js): 0 owal twarzy, 2 obrys czubka głowy, 1 grzywka, 3-6 pasma, 7-8 boki włosów,
 // 9-10 kucyk/kok, 11-12 uszy, 13-14 kolczyki, 15-16 brwi, 17-18 oczy (zastąpione mruganiem), 19 nos, 20 usta, 21-22 szyja
 const EWA_RIG={
   C:[82.7,28],R:[16,19],pivot:[82.7,46],
   yawPx:2.4,pitchPx:1.3,shift:[0.5,0.35],rollDeg:2.5,
-  kinds:{0:'shell',2:'shell',1:'surf',3:'surf',4:'surf',5:'surf',6:'surf',7:'surf',8:'surf',9:'bun',10:'bun',11:'ear',12:'ear',13:'ring',14:'ring',15:'surf',16:'surf',19:'surf',20:'surf',21:'neck',22:'neck'},
+  kinds:{0:'shell',2:'shell',1:'hair',3:'hair',4:'hair',5:'hair',6:'hair',7:'hair',8:'hair',9:'bun',10:'bun',11:'ear',12:'ear',13:'ring',14:'ring',15:'surf',16:'surf',19:'nose',20:'surf',21:'neck',22:'neck'},
+  // perspektywa rysów: punkty leżą na kuli i obracają się o kąt (yaw w poziomie, pitch w pionie);
+  // dzięki temu oko po dalszej stronie się zwęża, a nos i usta wyginają się. comp zmniejsza samo przesunięcie.
+  sphere:{yawDeg:22,pitchDeg:14,comp:0.6,noseDepth:0.25},
   eyeYawPx:0.45,eyePitchPx:0.3, eyesOnlyYawPx:0.75,eyesOnlyPitchPx:0.45,
 };
 // st = {yaw,pitch} głowy, lag = {yaw,pitch} spóźnionych części (kok, kolczyki)
@@ -39,7 +50,12 @@ function ewaPoint(x,y,kind,st,lag){
     const kk=k(x,y);let X=x+s.yaw*(R.yawPx*kk+R.shift[0]),Y=y+s.pitch*(R.pitchPx*kk+R.shift[1]);
     return gkRot(X,Y,R.pivot[0],R.pivot[1],s.yaw*R.rollDeg*Math.PI/180);};
   const front=(x,y)=>{const u=(x-R.C[0])/R.R[0],v=(y-R.C[1])/R.R[1];return 0.12+0.88*Math.sqrt(Math.max(0,1-u*u-v*v));};
-  if(kind==='surf'||kind==='shell')return base(x,y,st,front);
+  if(kind==='shell')return base(x,y,st,front);
+  if(kind==='hair'){ // włosy: przy obrysie trzymają się obrysu, bliżej środka idą za perspektywą
+    const u=(x-R.C[0])/R.R[0],v=(y-R.C[1])/R.R[1],z=Math.sqrt(Math.max(0,1-u*u-v*v)),w=Math.pow(z,1.6);
+    const a=base(x,y,st,front),b=ewaPoint(x,y,'surf',st,lag);return [a[0]+(b[0]-a[0])*w,a[1]+(b[1]-a[1])*w];}
+  if(kind==='surf'||kind==='nose'){const q=gkSphere(x,y,R.C,R.R,st,R.sphere,kind==='nose'?R.sphere.noseDepth:0);
+    return gkRot(q[0]+st.yaw*R.shift[0],q[1]+st.pitch*R.shift[1],R.pivot[0],R.pivot[1],st.yaw*R.rollDeg*Math.PI/180);}
   if(kind==='ear')return base(x,y,st,()=>-0.15);
   if(kind==='ring'){const p=base(x,y,st,()=>-0.15);return [p[0]+(lag.yaw-st.yaw)*1.6,p[1]+Math.abs(lag.yaw-st.yaw)*0.3];}
   if(kind==='bun'){const w=gkSmooth((50.2-y)/(50.2-30));const p=base(x,y,lag,()=>-0.4);return [x+(p[0]-x)*w,y+(p[1]-y)*w];}
@@ -52,14 +68,31 @@ const STWOR_RIG={
   C:[93,87],pivot:[100,150],
   yawPx:9,pitchPx:5,shift:[2,1.2],rollDeg:4,
   k:{face:1,feat:1.12,ring:0.55,rayIn:0.5,rayOut:0.22,mane:0.2},
+  sphereR:[40,40],sphere:{yawDeg:22,pitchDeg:14,comp:0.35,noseDepth:0.3},
   neckFrom:147,neckTo:195,
 };
 function stworPoint(x,y,k,s){
   const R=STWOR_RIG;let X=x+s.yaw*(R.yawPx*k+R.shift[0]),Y=y+s.pitch*(R.pitchPx*k+R.shift[1]);
   return gkRot(X,Y,R.pivot[0],R.pivot[1],s.yaw*R.rollDeg*Math.PI/180);
 }
+// Cała głowa Stwora (twarz, okrąg, promienie, falowany obrys) to jedno pole przesunięć: im bliżej środka,
+// tym mocniej punkt jedzie za kursorem, więc okręgi po stronie obrotu się ściskają, a po drugiej rozciągają.
+// Do tego mała „kula twarzy” dodaje perspektywę rysom (oczy, nos, usta), a czubek nosa jest wysunięty.
+const STWOR_FIELD={R:75,S:[11,6.5],faceR:34,S2:[4,2.6],lagFrom:50,lagTo:75,lagMix:0.6};
+function stworHead(x,y,st,lag,depth){
+  const R=STWOR_RIG,F=STWOR_FIELD;const dx=x-R.C[0],dy=y-R.C[1],r=Math.hypot(dx,dy);
+  const w=gkSmooth((r-F.lagFrom)/(F.lagTo-F.lagFrom))*F.lagMix;const s={yaw:st.yaw+(lag.yaw-st.yaw)*w,pitch:st.pitch+(lag.pitch-st.pitch)*w};
+  const zb=Math.max(0,1-(r/F.R)**2);                      // z^2 dużej kuli
+  const zl=r<F.faceR?Math.sqrt(1-(r/F.faceR)**2):0;      // kula twarzy
+  const k=zb,k2=zl+(depth||0);
+  let X=x+s.yaw*(F.S[0]*k+F.S2[0]*k2+R.shift[0]),Y=y+s.pitch*(F.S[1]*k+F.S2[1]*k2+R.shift[1]);
+  return gkRot(X,Y,R.pivot[0],R.pivot[1],s.yaw*R.rollDeg*Math.PI/180);
+}
+// oko Stwora: dolna powieka = oryginalna kreska; górna odbija się nad linią kącików, gdy oko się otwiera (o = 0..1)
+function stworEyeUpper(d,o){const n=d.match(/-?\d*\.?\d+/g).map(Number);const x0=n[0],y0=n[1],x1=n[n.length-2],y1=n[n.length-1];
+  return mapPath(d,(x,y)=>{const yl=y0+(y1-y0)*(x-x0)/(x1-x0);return [x,y-(y-yl)*(1+o*1.1)];});}
 // tułów i fale: górny fragment (przy grzywie) idzie za grzywą, niżej stoi
-function stworBody(x,y,mane){const R=STWOR_RIG;const w=1-gkSmooth((y-R.neckFrom)/(R.neckTo-R.neckFrom));if(w<=0)return [x,y];const p=stworPoint(x,y,R.k.mane,mane);return [x+(p[0]-x)*w,y+(p[1]-y)*w];}
+function stworBody(x,y,st,lag){const R=STWOR_RIG;const w=1-gkSmooth((y-R.neckFrom)/(R.neckTo-R.neckFrom));if(w<=0)return [x,y];const p=stworHead(x,y,st,lag,0);return [x+(p[0]-x)*w,y+(p[1]-y)*w];}
 
 // ---------- śledzenie kursora ----------
 // Zwraca cel {yaw,pitch} dla głowy w punkcie (hx,hy) ekranu; scale = px ekranu na 1 px strony 1200.

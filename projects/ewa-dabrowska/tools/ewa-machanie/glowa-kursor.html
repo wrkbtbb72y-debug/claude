@@ -25,9 +25,9 @@ button.on,button:hover{background:#1b1b1b;color:#fff}
 <div class="bar"><button id="eHead" class="on">Głowa i oczy</button><button id="eEyes">Same oczy (głowa stoi)</button><button id="eDemo">Pokaz bez myszy</button></div></section>
 
 <section><h2>Słoneczny Stwór, intro na Work</h2>
-<p>Ta sama zasada i to samo tempo co u Ewy. Twarz skręca najmocniej, grzywa (promienie i obrys) idzie za nią z lekkim opóźnieniem, a górna część tułowia płynnie dochodzi do grzywy, więc połączenie się nie rozrywa. Nogi i reszta tułowia stoją.</p>
+<p>Ta sama zasada i to samo tempo co u Ewy. Cała głowa skręca jako jedna bryła: twarz najmocniej, a okrąg, promienie i falowany obrys odkształcają się razem z nią (po stronie obrotu się ściskają, po drugiej rozciągają). Brzeg grzywy lekko się spóźnia, a górna część tułowia płynnie dochodzi do grzywy, więc połączenie się nie rozrywa. Nogi i reszta tułowia stoją. W drugim wariancie Stwór otwiera oczy, gdy kursor jest na stronie (i czasem mrugnie), a zamyka je, gdy kursor wyjdzie.</p>
 <div class="card"><svg id="sceneS" viewBox="0 0 1200 748"></svg></div>
-<div class="bar"><button id="sDemo">Pokaz bez myszy</button></div></section>
+<div class="bar"><button id="sClosed" class="on">Oczy zamknięte (jak teraz)</button><button id="sOpen">Otwiera oczy, gdy jest kursor</button><button id="sDemo">Pokaz bez myszy</button></div></section>
 
 <script src="data.js"></script>
 <script src="engine.js"></script>
@@ -102,7 +102,7 @@ function drawEwa(time){
   eye.ll.setAttribute('d',mapPath(lid(74.4,76.9,c),f));eye.lr.setAttribute('d',mapPath(lid(86,88.5,c),f));
   const ex=E.eyes.y.x*(eMode==='eyes'?EWA_RIG.eyesOnlyYawPx:EWA_RIG.eyeYawPx),ey=E.eyes.p.x*(eMode==='eyes'?EWA_RIG.eyesOnlyPitchPx:EWA_RIG.eyePitchPx);
   const ry=Math.max(0,1-c*1.15);
-  for(const [p,cx] of [[eye.pl,76.9],[eye.pr,88.5]]){const q=f(cx,27.2+.5*c);p.setAttribute('cx',(q[0]+ex*(1-c)).toFixed(2));p.setAttribute('cy',(q[1]+ey*(1-c)).toFixed(2));p.setAttribute('ry',ry.toFixed(2));}
+  for(const [p,cx] of [[eye.pl,76.9],[eye.pr,88.5]]){const q=f(cx,27.2+.5*c);const sx=Math.max(.55,Math.min(1.2,f(cx+.5,27.2)[0]-f(cx-.5,27.2)[0]));p.setAttribute('rx',sx.toFixed(2));p.setAttribute('cx',(q[0]+ex*(1-c)).toFixed(2));p.setAttribute('cy',(q[1]+ey*(1-c)).toFixed(2));p.setAttribute('ry',ry.toFixed(2));}
 }
 
 // ---------- SŁONECZNY STWÓR ----------
@@ -116,23 +116,35 @@ mk('mane',STWOR.w1);const rayEls=STWOR.rays.map(()=>el('path',stroke('',STWOR.ra
 ['ring','face','eyeL','eyeR','nose','mouth','torso'].forEach(k=>mk(k,STWOR.w1));
 const waveEls=STWOR.waves.map(()=>el('path',stroke('',STWOR.w1),gS));
 const S={head:{y:gkSpring(GK.W_HEAD),p:gkSpring(GK.W_HEAD)},lag:{y:gkSpring(GK.W_LAG),p:gkSpring(GK.W_LAG)}};
-function drawStwor(){
-  const st={yaw:S.head.y.x,pitch:S.head.p.x},mn={yaw:S.lag.y.x,pitch:S.lag.p.x},k=STWOR_RIG.k;
-  sEl.mane.setAttribute('d',mapPath(STWOR.mane,(x,y)=>stworPoint(x,y,k.mane,mn)));
-  STWOR.rays.forEach((r,i)=>{const a=stworPoint(r[0],r[1],k.rayIn,mn),b=stworPoint(r[2],r[3],k.rayOut,mn);rayEls[i].setAttribute('d',`M ${a[0].toFixed(2)} ${a[1].toFixed(2)} L ${b[0].toFixed(2)} ${b[1].toFixed(2)}`);});
-  sEl.ring.setAttribute('d',mapPath(STWOR.ring,(x,y)=>stworPoint(x,y,k.ring,mn)));
-  sEl.face.setAttribute('d',mapPath(STWOR.face,(x,y)=>stworPoint(x,y,k.face,st)));
-  for(const f of ['eyeL','eyeR','nose','mouth'])sEl[f].setAttribute('d',mapPath(STWOR[f],(x,y)=>stworPoint(x,y,k.feat,st)));
-  sEl.torso.setAttribute('d',mapPath(STWOR.torso,(x,y)=>stworBody(x,y,mn)));
-  STWOR.waves.forEach((d,i)=>waveEls[i].setAttribute('d',mapPath(d,(x,y)=>stworBody(x,y,mn))));
+const sEye={uL:el('path',stroke('',STWOR.w1),gS),uR:el('path',stroke('',STWOR.w1),gS),pL:el('ellipse',{rx:1.9,ry:0,fill:K},gS),pR:el('ellipse',{rx:1.9,ry:0,fill:K},gS)};
+const SOPEN=gkSpring(5);let sMode='closed';
+function drawStwor(time){
+  const st={yaw:S.head.y.x,pitch:S.head.p.x},lg={yaw:S.lag.y.x,pitch:S.lag.p.x};
+  const H=(d,depth)=>mapPath(d,(x,y)=>stworHead(x,y,st,lg,depth));
+  sEl.mane.setAttribute('d',H(STWOR.mane));
+  STWOR.rays.forEach((r,i)=>{const a=stworHead(r[0],r[1],st,lg),b=stworHead(r[2],r[3],st,lg);rayEls[i].setAttribute('d',`M ${a[0].toFixed(2)} ${a[1].toFixed(2)} L ${b[0].toFixed(2)} ${b[1].toFixed(2)}`);});
+  sEl.ring.setAttribute('d',H(STWOR.ring));sEl.face.setAttribute('d',H(STWOR.face));
+  sEl.mouth.setAttribute('d',H(STWOR.mouth,0.05));
+  sEl.nose.setAttribute('d',mapPath(STWOR.nose,(x,y)=>stworHead(x,y,st,lg,0.35*gkClamp((y-79)/14,0,1))));
+  // oczy: zamknięte (jak teraz) albo otwierają się, gdy kursor jest na stronie
+  const o=sMode==='open'?Math.max(0,SOPEN.x)*(1-closed(time+1.7)):0;
+  for(const [k,u,p,cx] of [['eyeL','uL','pL',82.7],['eyeR','uR','pR',104]]){
+    sEl[k].setAttribute('d',H(STWOR[k],0.05));
+    sEye[u].setAttribute('d',o>0.01?H(stworEyeUpper(STWOR[k],o),0.05):'');
+    const c=stworHead(cx+st.yaw*1.2,80.2+st.pitch*0.9,st,lg,0.08);sEye[p].setAttribute('cx',c[0].toFixed(2));sEye[p].setAttribute('cy',c[1].toFixed(2));sEye[p].setAttribute('ry',(1.9*gkClamp((o-.25)/.75,0,1)).toFixed(2));
+  }
+  sEl.torso.setAttribute('d',mapPath(STWOR.torso,(x,y)=>stworBody(x,y,st,lg)));
+  STWOR.waves.forEach((d,i)=>waveEls[i].setAttribute('d',mapPath(d,(x,y)=>stworBody(x,y,st,lg))));
 }
 
 // ---------- pętla ----------
-let demoE=false,demoS=false;const t0=performance.now()/1000;let last=t0;
+let demoE=false,demoS=false,sTargetActive=false;const t0=performance.now()/1000;let last=t0;
 const btn=(id,fn)=>document.getElementById(id).onclick=fn;
 btn('eHead',()=>{eMode='head';eHead.classList.add('on');eEyes.classList.remove('on');});
 btn('eEyes',()=>{eMode='eyes';eEyes.classList.add('on');eHead.classList.remove('on');});
 btn('eDemo',()=>{demoE=!demoE;eDemo.classList.toggle('on',demoE);});
+btn('sClosed',()=>{sMode='closed';sClosed.classList.add('on');sOpen.classList.remove('on');});
+btn('sOpen',()=>{sMode='open';sOpen.classList.add('on');sClosed.classList.remove('on');});
 btn('sDemo',()=>{demoS=!demoS;sDemo.classList.toggle('on',demoS);});
 function targetFor(svg,H,demo,cur,time){
   if(demo){const p=demoAt(time);cur.setAttribute('opacity',p?1:0);if(!p)return {yaw:0,pitch:0};cur.setAttribute('cx',p[0]);cur.setAttribute('cy',p[1]);const dx=p[0]-H[0],dy=p[1]-H[1];return {yaw:dx/Math.hypot(dx,GK.REACH_X),pitch:dy/Math.hypot(dy,GK.REACH_Y)};}
@@ -142,14 +154,14 @@ function stepAll(time,dt){
   const te=targetFor(sE,HE,demoE,curE,time);
   const th=eMode==='eyes'?{yaw:0,pitch:0}:te;
   E.head.y.step(th.yaw,dt);E.head.p.step(th.pitch,dt);E.lag.y.step(th.yaw,dt);E.lag.p.step(th.pitch,dt);E.eyes.y.step(te.yaw,dt);E.eyes.p.step(te.pitch,dt);
-  const ts=targetFor(sS,HS,demoS,curS,time);
+  const ts=targetFor(sS,HS,demoS,curS,time);sTargetActive=demoS?!!demoAt(time):pointer.active;
   S.head.y.step(ts.yaw,dt);S.head.p.step(ts.pitch,dt);S.lag.y.step(ts.yaw,dt);S.lag.p.step(ts.pitch,dt);
-  drawEwa(time);drawStwor();
+  SOPEN.step(sTargetActive?1:0,dt);drawEwa(time);drawStwor(time);
 }
 // do nagrań: renderAt(t) z ustawionym pokazem
 window.__manual=false;
-window.renderAt=(t,opts={})=>{if(opts.mode)eMode=opts.mode;demoE=demoS=true;let tt=opts.from??0;for(const s of [E,S])for(const k in s){s[k].y.x=s[k].y.v=0;if(s[k].p){s[k].p.x=s[k].p.v=0;}}while(tt<t){stepAll(tt,1/120);tt+=1/120;}};
+window.renderAt=(t,opts={})=>{if(opts.mode)eMode=opts.mode;demoE=demoS=true;let tt=opts.from??0;for(const s of [E,S])for(const k in s){s[k].y.x=s[k].y.v=0;if(s[k].p){s[k].p.x=s[k].p.v=0;}}SOPEN.x=SOPEN.v=0;if(opts.smode)sMode=opts.smode;while(tt<t){stepAll(tt,1/120);tt+=1/120;}};
 function loop(){const now=performance.now()/1000;const dt=Math.min(.05,now-last);last=now;if(!window.__manual)stepAll(now-t0,dt);requestAnimationFrame(loop);}
-drawEwa(0);drawStwor();loop();
+drawEwa(0);drawStwor(0);loop();
 }
 </script></body></html>
