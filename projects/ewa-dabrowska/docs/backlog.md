@@ -355,7 +355,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 - [ ] **Filmy i animacje poklatkowe (Piotr, 2026-12-19):**
   - Filmy (YouTube lub pliki od Ewy) osadzić na wybranych stronach projektów (zamiast strony Film). YouTube = cookies → wiąże się z pytaniem o Privacy Policy.
   - Animacja poklatkowa (ma przyjść od Ewy) na stronie projektu, którego dotyczy.
-  - 1-2 animacje poklatkowe zamiast zdjęć w kafelkach listy projektów (widok Grid na `/projects`). Pierwsza zrobiona 2026-12-28: The All-Nourisher, druga: Herd (od 2026-12-29 oba filmy w pętli), nieopublikowane. Trzecia: Whirling (2026-12-30), razem z całym filmem na stronie pracy.
+  - 1-2 animacje poklatkowe zamiast zdjęć w kafelkach listy projektów (widok Grid na `/projects`). Pierwsza zrobiona 2026-12-28: The All-Nourisher, druga: Herd (od 2026-12-29 oba filmy w pętli; od 2026-12-30 All-Nourisher bez pierwszej sceny), nieopublikowane. Trzecia: Whirling (2026-12-30), razem z całym filmem na stronie pracy.
   - [ ] Wirowanie: decyzja Piotra o dźwięku filmu i o dopisaniu twórców (Jan Sajdak, Paweł Kreis).
   - **Przypomnieć Ewie**, żeby wysłała jeszcze jedną animację poklatkową (czeka na artystkę).
 - [ ] **Publikacje o Ewie - gdzie je umieścić? (Piotr, 2026-12-19, na później):** są artykuły o Ewie, część ciekawa i jest ich sporo.
