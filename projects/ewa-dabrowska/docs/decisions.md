@@ -6810,3 +6810,10 @@ Zapisane w `docs/ustalenia/ustalenia-strony-v3.pdf` (pkt 7 i 8).
   - navi-top: zmienna „Menu telefonu” (EcFvwC9hi). Gdy wł.: zwykłe logo i linki ukryte, widoczne menu telefonu (absolute, na górze, z-index 10). Kolor ikony: Navi white = Bar color, Navi black / grey = ciemny. Overflow wariantów navi-top i ramki navi zmieniony na visible, żeby otwarte menu nie było ucięte.
   - Szablon Navi-Footer: „Menu telefonu” wł. tylko na Phone S. Szablon próbny: wył. (tam na telefonie jest próbny pasek).
 - Do sprawdzenia w Preview na telefonie: czy menu zostaje otwarte przy przewijaniu, gdy pasek zmienia kolor na granicy sekcji (stan menu jest w osobnym komponencie, więc powinien zostać, ale niesprawdzone), oraz jak zachowuje się kod `withNaviReveal` (chowanie paska przy przewijaniu w dół).
+
+## 2026-12-30 - Menu na telefonie: tempo i sposób wysuwania jak na nagraniu Piotra
+
+Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce takiej samej prędkości i sposobu animacji.
+- Pomiar z klatek nagrania (znaczniki czasu, 2 próby): wysuwanie ok. 0,30 s, szybki start i łagodne hamowanie; wsuwanie ok. 0,19 s, szybciej, przyspiesza do końca. Cały pasek z linkami zjeżdża z góry jak jedna płachta (linki jadą razem z tłem, dolny link widać pierwszy).
+- We Framerze (ED Official, komponent „menu telefonu” zhZCbbdVq, nieopublikowane): przejście do Otwarte (LX6DbSTkl) tween 0,35 s ease [0.33,1,0.68,1]; do Zamknięte (z77y0FS7R) tween 0,2 s ease [0.4,0,0.9,1]. Ramka „linki” (Zg0L9qdXM) ma białe tło i rozkład „end”, więc treść jest przyklejona do dolnej krawędzi i zjeżdża razem z nią. Tło (ednvte8S0) tylko pod górnym rzędem, 60 px. Ikona plus/minus ma te same czasy.
+- Nie da się 1:1: ikona na wzorcu to inna, animowana grafika; zostaje nasz rysowany plus/minus.
