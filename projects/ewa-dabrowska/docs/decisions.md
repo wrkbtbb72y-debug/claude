@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-30 - Kłos: dwa duże zdjęcia zamienione miejscami - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+- CMS `pkiJgE0Ya`: Photo 1 `zi0ZrPu1i` = Kłos na środku, łąka i drzewa (`eJLY6YFVRzUIEnZsu7JZDkFckQ.jpg`); Photo 2 `Tv8ln7Dgq` = Kłos z bliska na tle nieba (`FT5xTgR3GBAfD5PfWsywb9Vb0g.jpg`, 1528 × 1025). Szablon i slajder bez zmian. Zastępuje układ Photo 2 z wpisu niżej.
+- Preview 1514 / 1200 / 850 / 390: Photo 1 pokazuje całego Kłosa. Photo 2 na komputerze (kadr 16:9) ucina kawałek cienkiego czubka u góry; na tablecie czubek widoczny w całości, na telefonie też.
+
 ## 2026-12-30 - Kłos: drugie duże zdjęcie z całym Kłosem - ✅ (Piotr: „Ono jest super, ja bym je zostawił”), NIEOPUBLIKOWANE
 - **Piotr:** Kłos na drugim dużym zdjęciu był ucięty; wolał inne zdjęcie niż zmianę kadru. Ucięty był już w samym pliku, więc kadr by nie pomógł.
 - CMS `pkiJgE0Ya`, Photo 2 `Tv8ln7Dgq` = Kłos na środku, łąka i drzewa (`klos-meadow-trees.jpg`, 2048 × 1365). To samo zdjęcie jest też drugie w slajderze (slajder działa od 4 zdjęć).
