@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Ikony social mediów w stopce: krycie 60% (ED Official) - ✅ (Piotr), NIEOPUBLIKOWANE
+
+- Social Icon `fi0m2xv3L` ma nową zmienną **Icon Opacity** `mwsDfPOw8` (domyślnie 1). W Site Footer `pMQ_N0CpX` ustawiona na 0,6 (`wjCCAiVLd`, `LOfXUoSyt`); Home bez zmian (1).
+- Hover w stopce: Hover Color zmieniony z Text Grey na Night, krycie 100%, czyli ikona ciemnieje. Powód (wybór Claude): szary hover byłby prawie nie do odróżnienia od Night 60%. Pressed: to samo z kryciem 0,8.
+- Ikony widać tylko w wariancie Phone S; na większych szerokościach są napisy Instagram i Facebook, bez zmian. Hover i pressed NIE sprawdzone w Preview.
+
 ## 2026-12-31 - Poprawki pod warunki kursu: stopka jako komponent, znaczniki, wrappery, kolory (ED Official) - ✅ (Piotr wybrał „Tak, zrób wszystkie cztery”), NIEOPUBLIKOWANE
 
 - **Stopka:** ramka `Ov5Codofq` zamieniona w komponent **Site Footer** `pMQ_N0CpX`, instancja w szablonie Navi-Footer `cabHCxLth` (100vh, min 670, z-index 4). Warianty: Desktop `ivgnwifXs`, Tablet landscape `rb4EM_uaR`, Tablet `JO_2ZYh9I`, Phone S `LAA4NYKzf`. **Stopkę edytować teraz w komponencie; dawne ID warstw stopki w starszych notatkach nie działają.** Back to top: zmienna `vxmkm4H8T` podpięta do zmiennej szablonu `FBzsbSnLS`.
