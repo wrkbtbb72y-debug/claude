@@ -78,6 +78,45 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 | 20 | Wszystkie obrazy mają swój alt-text. | ✅ | 2026-12-22: wszystkie zdjęcia w CMS Works i zdjęcie Ewy | Nowe zdjęcia z opisem; ikony i kreski dekoracyjne bez opisu |
 | 21 | Wszystkie elementy linkujące bez etykiety tekstowej mają swój aria-label. | ✅ | 2026-12-22: logo, mapy i kopiowanie maila mają etykiety; brak linków bez etykiety | Ikony Instagram / Facebook mają etykiety i linki (30.12) |
 
+## Lista sprawdzająca instruktora (Kamil Leśniak) - stosować przy każdej zmianie
+
+Źródło: jego pierwszy komentarz pod https://portal.klika.digital/c/zadanie-koncowe/surplus-magazine (23 czerwca), przepisany 2026-12-31 na prośbę Piotra. Tę samą listę wkleja pod innymi projektami. Stan Ewy: ED Official i żywa strona, 2026-12-31, tylko odczyt, **18 z 21** (ocena Claude). Nic nie poprawiano.
+
+| Warunek (dosłownie) | Ewa | Uwagi |
+|---|---|---|
+| Content wizualny i tekstowy dobrany odpowiednio do tematyki projektu. | ✔ | |
+| Projekt posiada przynajmniej jedną dodatkową podstronę | ✔ | |
+| Poprawna struktura: header / main / section / footer. | ✔ | żadna sekcja nie leży poza main |
+| Sekcje mają wrappery z max-width. | ✔ | |
+| Prawidłowa struktura semantyczna (H1, H2, p, itd.). | ❌ | H1 na Home tylko „Land-Art” (`tzLoNX_Bq`), „& Sculpture” (`vpPlstIgh`) to p. Nagłówki bez treści pod spodem: External Link `L7BjRWJ99` (tytuły Press, „See on map”), Project Link `gJBLC1LKu`, Footer Bar `sFTQG3eDi`, Row Hover `j4dMI19VL` / `DIYty73hC` |
+| Pełna responsywność 1920 → 390 px. | ✔ | 11 szerokości bez przewijania w bok; iPhone / Safari niesprawdzone |
+| Zaaplikowane responsywne style tekstowe. | ✔ | każdy tekst ma styl |
+| Zaaplikowane style kolorystyczne. | ❌ | 54 teksty bez nadpisanego koloru: Tab 24, Press Item 9, Site Footer 7, Home 6, strona pracy 2, Location 2, External Link 2, Location Tile 1, Work Tile 1. Poza paletą: Locations `rgb(240,240,240)`, Location Tile biel 95 %, biel w stylu Serif XXL, gradient na About |
+| Komponenty top-bar i footer w Layout template. | ✔ | |
+| Mikrointerakcje na hover dla buttonów. | ✔ | warianty hover w komponentach |
+| Min. 1 animacja Appear. | ✔ | |
+| Min. 1 animacja Scroll Animate / Scroll Transform. | ✔ | |
+| Dodatkowe animacje. | ✔ | |
+| Uzupełnione Title + Description. | ❌ | Work i About dziedziczą ogólne; „Mr and Mrs Sponge” bez Short text, więc bez opisu |
+| Dodana favicon + social image. | ✔ | |
+| Warstwy sensownie nazwane. | ✔ | |
+| Poprawne znaczniki: header/nav/main/section/footer. | ✔ | |
+| Wszystkie obrazy mają alt-text. | ✔ | bez opisu tylko ozdobne kreski i ikony |
+| Linki bez tekstu mają zaaplikowany aria-label. | ✔ | ryzyko: Copy Clipboard ma etykietę na ramce, wewnętrzny button pustą |
+| Content nie jest blokowany przed interakcją przez inne elementy | ✔ | test automatyczny linków, 1920 / 1200 / 390 |
+| Warstwy tekstowe jeśli nie są ozdobnikami, są prawdziwym tekstem, nie płaskim obrazem | ✔ | |
+
+**Nowe względem 21 warunków wyżej:** semantyka nagłówków, content nieblokowany, prawdziwy tekst.
+
+**Jak Kamil ocenia:**
+- H1 jest jeden i pierwszy, sekcje H2, podtytuły H3. Tekst bez treści pod spodem nie jest nagłówkiem.
+- Kolor tekstu nadpisuje się na każdej warstwie, nawet gdy zgadza się ze stylem tekstowym. Kolory spoza palety: zaznacz breakpoint, lista kolorów jest na dole prawego panelu.
+- Każda podstrona ma własny tytuł. Akapity mają max-width (ok. 10 słów w linii, 600-800 px przy 16 px).
+- Listy elementów jako stack z wysokością Fit. Linki w menu telefonu na Fill, nie Fit.
+- Punkty z ❌ poprawia się i wkleja nowy remix w komentarzu.
+
+**Poza listą (31.12):** strona próbna `/robocza-pasek-telefon` jest publiczna i trafi do remixu; brak własnej strony 404 na żywo.
+
 ## Zasady aktualizacji
 
 - Status zmieniaj tylko po **sprawdzeniu** (Framer, pliki w repo), nie z pamięci.
