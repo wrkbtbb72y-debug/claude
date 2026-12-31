@@ -271,6 +271,8 @@ Ikony: zestaw z ikonami `Copy`, `Arrow Down`, `Facebook`, `Instagram` (+ własne
 
 ## Zasady przy rozbudowie
 
+- **Assets (2026-12-31):** każdy nowy komponent, styl i kolor od razu do folderu swojego typu (grafiki liniowe: Components / „Grafiki”; style tekstu: „Text Styles”, w kolejności od największego). Nic luzem w głównym poziomie. Układ folderów: decisions.md, „Assets: porządek w folderach”.
+
 - **Z Index Overlayów:** Main ma na stronach Z Index 8, nawigacja 10. Overlay na stronie musi mieć **9**, inaczej otwiera się niewidoczny pod treścią (błąd z 2026-12-25).
 - **Zdjęcia i grafiki na hover w liście prac (stała zasada Piotra, 2026-12-25):** wiersze 1-4 pokazują zdjęcie i grafikę **pod** wierszem, wiersze od 5 **nad** wierszem.
   Wyjątek: gdy wiersz stoi po przewinięciu tak wysoko, że zdjęcie nie zmieściłoby się w całości pod paskiem nawigacji (ucięłaby je krawędź ekranu albo pasek), pokazuje się **pod** wierszem.
