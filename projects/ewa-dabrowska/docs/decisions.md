@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Strona Design „Buttony” bez dodatkowych ramek (ED Official) - ✅ (Piotr)
+
+- Przyciski leżą luzem w rzędach (siatka 5 kolumn, odstęp 20, między rzędami 48), wyrównane do lewej kolumny. 17 ramek „… tile” usuniętych, komponenty bez zmian.
+- Ciemna ramka (Night, 72 px zamiast 136) zostaje tylko przy trzech jasnych przyciskach: Explore Works i dwa View selected works. Nowy przycisk dodawać bez ramki, chyba że jest jasny.
+
 ## 2026-12-31 - Socials: każda ikona w osobnym stacku z paddingiem 3 px (ED Official) - ✅ (prośba Piotra 17:05), NIEOPUBLIKOWANE
 
 - W komponencie Socials `dQ5kgrlkj` nowe stacki `facebook wrapper` `t0pXuB1jE` i `instagram wrapper` `kKpevIQAY`, padding 3 px z każdej strony. Odstęp między stackami: Hero 14 px (20 - 6), Footer 18 px (24 - 6). 3, 14 i 18 px to wyjątek od wielokrotności 4 (prośba Piotra).
