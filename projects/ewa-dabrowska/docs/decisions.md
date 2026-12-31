@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Socials: każda ikona w osobnym stacku z paddingiem 3 px (ED Official) - ✅ (prośba Piotra 17:05), NIEOPUBLIKOWANE
+
+- W komponencie Socials `dQ5kgrlkj` nowe stacki `facebook wrapper` `t0pXuB1jE` i `instagram wrapper` `kKpevIQAY`, padding 3 px z każdej strony. Odstęp między stackami: Hero 14 px (20 - 6), Footer 18 px (24 - 6). 3, 14 i 18 px to wyjątek od wielokrotności 4 (prośba Piotra).
+- Wygląd bez zmian: warianty mają stały rozmiar równy samym ikonom (Hero 64 × 22, Footer 68 × 22), wyśrodkowane, więc padding wystaje poza nie i ikona dalej stoi równo z paddingiem strony. **Po zmianie rozmiaru ikon, odstępu lub liczby ikon poprawić ten rozmiar** (szerokość = ikony + widoczne odstępy).
+- Link został w Social Icon `fi0m2xv3L` (nie na stacku): jego pole kliknięcia ma już 38 × 38 px, stack miałby 28 × 28, czyli mniej.
+- Podgląd 1200 / 834 / 390 i stopka na 390: jak przed zmianą.
+
 ## 2026-12-31 - Home, hero: większe ikony social (ED Official) - ✅ (prośba Piotra 16:59: „trochę powiększyć” i „zwiększyć odrobinę odległość”; wartości dobrał Claude), NIEOPUBLIKOWANE
 
 - Komponent Socials `dQ5kgrlkj`, wariant Hero `B61GYMF1U`: ikony 22 px (było 18), odstęp 20 px (było 16). Wariant Footer bez zmian. Podgląd 1200 / 834 / 390 sprawdzony.
