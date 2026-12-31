@@ -7,7 +7,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ## 2026-12-31 - Nagłówki według listy instruktora (ED Official) - ✅ (Piotr: „Zróbmy to wszystko po kolei razem”, punkt 1), NIEOPUBLIKOWANE
 
-- **Home, H1:** jeden pełny „Land-Art & Sculpture”: niewidoczny tekst `heading full` `fvh4HicdX` w `text group` `tDQIwBjha` (absolute, krycie 0, bez klikania), ten sam sposób co w Heading Lines Load. Widoczne linie `tzLoNX_Bq` i `vpPlstIgh` to teraz p z ariaHidden, bo mają osobne maski i animacje. Przy zmianie tekstu w hero zmienić też `heading full`.
+- **Home, hero - WYJĄTEK od zasady jednego H1** (Piotr 16:20: „chciałbym, żeby to było podobnie jak na tej stronie”, czyli Portfolio 2026): „Land-Art” `tzLoNX_Bq` i „& Sculpture” `vpPlstIgh` to dwa osobne teksty, oba H1. Wyjątek tylko dla hero na Home, na pozostałych stronach dalej jeden H1. Pierwsza wersja (niewidoczny pełny H1 `heading full`, linijki jako p) usunięta. Kurs mówi o jednym H1, więc instruktor może zwrócić na to uwagę.
 - **Nagłówek → p** (nie mają treści pod spodem), we wszystkich wariantach: External Link `L7BjRWJ99`, Project Link `gJBLC1LKu`, Footer Bar `sFTQG3eDi`, Row Hover Above `j4dMI19VL` i Below `DIYty73hC`, zdanie na About `AlfZE11Gg`.
 - Stopka „Get in touch” `UBb9ke2Vq`: h3 → h2 (osobna sekcja). Practice na Home bez zmian (h2 + 4 × h3).
 - Style tekstu bez zmian. Zrzuty hero przed i po na 1200 / 810 / 390 bez różnic; animacja wejścia obejrzana w podglądzie na telefonie, na komputerze obejrzany stan końcowy.
