@@ -91,9 +91,8 @@ Wprowadzone 12.12: 10 presetów (Heading 2, 3, 4, Caption big, Caption small, Fo
 ### Rysowana strzałka - jeden wzór (zasada Piotra, 2026-12-28)
 Wszędzie, gdzie pojawia się rysowana strzałka przy linku, ma być ta sama: 33 × 12 px, kreska 0,728, kolor taki jak tekst.
 Obrót jest wpisany w kształt, nie używać `rotation`. Zmiana wzoru = zmiana we wszystkich miejscach naraz (i w Figmie `1136:5`).
-- **Od 2026-12-28 (wieczór) strzałka to jeden komponent „Strzałka rysowana (kreska)” `E6xhKWwGt`** (Assets → Components → Buttony): warianty Spoczynek `fgMfWanRJ` i Hover `Vc3ybBiw8`, ruch (0,35 s) jest w środku. Zmiana kształtu lub ruchu = zmiana tylko tam.
-- Miejsca na Home: „Explore Works” i „Read more” (oba przez komponent „Link ze strzałką (hover)” `wci2F3QUS`), „View selected works” (Intro Subtext `vTPnZsDE8`). Nowy przycisk z tą strzałką: instancja `wci2F3QUS` (zmienne Label, Link, Kolor napisu, Krycie strzałki).
-- Przykłady na stronie Design „Buttony” (`iVEykJxOl`, `FLONffZ12`) to nadal osobne, statyczne kopie.
+- **Od 2026-12-28 (wieczór) strzałka to jeden komponent Drawn Arrow `E6xhKWwGt`** (do 31.12 „Strzałka rysowana (kreska)”) (Assets → Components → Buttony): warianty Spoczynek `fgMfWanRJ` i Hover `Vc3ybBiw8`, ruch (0,35 s) jest w środku. Zmiana kształtu lub ruchu = zmiana tylko tam.
+- Miejsca na Home: „Explore Works”, „Read more” i „View selected works”, wszystkie przez komponent Arrow Button `wci2F3QUS` (od 2026-12-31). Nowy przycisk z tą strzałką: instancja `wci2F3QUS` (zmienne Label, Link, Text Color, Arrow Opacity).
 - Położenie, wszędzie takie samo: ramka strzałki 33 × 12, right −19 i bottom −4 względem napisu, czyli liczone od jego prawego dolnego rogu.
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="33" height="12" viewBox="0 0 33 12" fill="none"><g stroke="rgb(196,196,196)" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.728"><path d="M 29.286 2.464 C 20.643 7.985 11.407 9.791 5.285 10.344 L 1.301 10.703"/><path d="M 22.833 0.587 C 26.21 2.007 29.569 2.261 31.708 0.868"/><path d="M 31.708 0.868 C 29.569 2.261 28.443 5.436 28.377 9.099"/></g></svg>
@@ -209,7 +208,20 @@ Przyjęte przez Piotra 2026-12-24: wszystkie zasady z lekcji Klika 7.07 i 7.08 o
 
 **Menu:** linki w pasku nawigacji to komponenty z hoverem, nie zwykłe linki ze stylem (M3 6.02). Tabela niżej poprawiona 2026-12-24.
 
-**Podział - 🟡 propozycja Claude, czeka na Piotra (24.12: wróci do tego później; stylów na razie nie tworzyć)**
+**Stan od 2026-12-31 (obowiązuje):** przyciski to komponenty z folderu „Buttony” `RZE414gIS`; podobne = jeden komponent z wariantami. Nowy przycisk: najpierw wariant istniejącego komponentu, dopiero potem nowy komponent. Pressed = wygląd hover + krycie 0,8. Zwykły link tekstowy = styl linku.
+
+| Komponent | ID | Warianty |
+|---|---|---|
+| Arrow Button | `wci2F3QUS` | Drawn Arrow, Outline, Plain, Scroll Start, Scroll End |
+| External Link | `qlfkiMeCo` | Title, Map Bubble |
+| Project Link | `at6uL9wEd` | Previous, Next |
+| Back to Top | `ymgrea87s` | Default |
+| Social Icon | `fi0m2xv3L` | Facebook, Instagram |
+| Copy Email Button | `pbBiJejav` | Default, Copied (+ dotyk) |
+| View Tab | `FqrLWyQt0` | Inactive, Active (+ stany przejściowe) |
+| Nav Link, pozycja menu | `NPrBuaq0c`, `nbbRP38xG` | wątek o pasku nawigacji |
+
+**Wcześniejszy podział (24.12, zastąpiony tabelą wyżej) - propozycja Claude, czeka na Piotra (24.12: wróci do tego później; stylów na razie nie tworzyć)**
 
 | Co | Elementy | Styl tekstowy |
 |---|---|---|
@@ -239,8 +251,8 @@ Przyjęte przez Piotra 2026-12-24: wszystkie zasady z lekcji Klika 7.07 i 7.08 o
 | See on Map button | `M68gw_bsx` | Rest `doaRjGe1r`, Hover `hd3UgTN7H` | Przycisk w wierszu tytułu paneli Locations: od 2026-12-05 (późno) **bez ramki i bez paddingu, tło przezroczyste**, gap 8, napis preset links (`sAkSZeyYk`, jak „See more”) w Night + strzałka `pXDEcAPEF` (ikona `arrow-right` z „Icon Set” `Myjo9Q9bj`, wys. 10 px, kolor przez kontrolkę color); hover: opacity 0,6 (bez tła), 0,3 s. Uwaga: przycisk nie może być wyższy niż ok. 29 px, inaczej title row DL urośnie ponad 53 px i rozjedzie dokowanie kreska na kresce. Zmienne: Label `xrc2Id0qp` (domyślnie „See on Map”), Link `HDSdN7Gq_` (nowa karta). Link ustawia się w instancji - Framer nie przyjmuje `link` na samej instancji (2026-12-05). **Od 2026-12-05 (najpóźniej) nieużywany w panelach** - zastąpiony przez Panel button |
 | bar-line (switch) | `Yn0CURDxK` | Visible `An3_Oc9g0`, Hidden `qoRKgkUG7` | Falista kreska pod przełącznikiem Gallery / List na `/prace` (2026-12-06). Warstwa stroke 3 px, Night, maska SVG (opacity 36% na instancji). Hidden: stroke scale 0 od lewej krawędzi; przejście tween 0,9 s. Przełączana efektem Scroll Variant na instancji (znaczniki w works-main). |
 | Panel button | `B9bIeqbcp` | Primary `g72XsCd8_`, Secondary `jSgQVP0Op`, hover: `nb78UJQ54` / `WSB9wcTpC` | Przyciski w panelach Locations (2026-12-05). Wys. 40, padding 0 20, gap 12, ramka 1 px, bez zaokrągleń; napis preset links. Primary: tło Night, napis biały, strzałka → (hover: tło Ink, strzałka +3 px w prawo). Secondary: tło przezroczyste (od 2026-12-07, było Paper), ramka i napis Night, strzałka ↗, link w nowej karcie (hover: tło Night, napis biały, strzałka ↗ o 2 px). Strzałka = ikona `arrow-right-condensed` z „Icon Set” (to jest ↗; w Primary obrót 45° = →), wys. 18 px - tylko ta ikona ma kolor z kontrolki (`arrow-right` ma kolor wpisany na stałe). Zmienne: Label `SQ1veWOYm`, Link `XVsyHZynd`, **New tab** `OWu0AjEfO` (boolean, domyślnie On; działa tylko w Secondary - Primary zawsze ta sama karta; Off dla linków wewnętrznych, np. „See the work”, 2026-12-09); wariant w instancji przez `$control__variant` |
-| Tile button (pill) | robocze `ek4jHcxpT`; **Official: lokalna kopia `LYr1HoRY6`** (od 2026-12-16, strzałka Lucide Arrow Right) | Default `xXBcw0vsv`, Outline `H02rBKbms`, Filled `kDCMUruHr` (+ gesty hover) | Przycisk „See the work” w kafelkach Works i na /prace. Default = pigułka Night. Outline/Filled (2026-12-12, wzór od Piotra): bez zaokrągleń, ramka 1 px Night, padding 10/16, gap 6, napis preset Meta; Outline bez tła (hover: tło Night, napis biały), Filled tło Night i napis biały (hover: Ink). Strzałka `arrow-right-condensed` obrócona 45° (jedyna strzałka z kolorem z kontrolki). Zmienne: Label `CPTh2UPSM`, Link `MGL6S0tUA`; wariant w instancji przez `$control__variant` (ID wariantu) |
-| Locations tile (Official) | `U5tFslXt5` | **Desktop** `DIpVA1LJK`, **Tablet** `ZjpzlqB7o`, **Phone** `fLsQZm3mo` (od 2026-12-16: wygląd per breakpoint edytuj w wariancie, nie w kafelku na stronie) (No border usunięty 2026-12-27). Tło: D/T biel 95 %, P biel 85 % - ustawione w wariantach | Kafelek pracy z lokalizacją na `/projects` (2026-12-13), tło Paper, bez ramki: numer i materiał (12 px, wersaliki), tytuł h3 (Instrument Serif 40), pinezka + miejsce z linkiem do Google Maps, przycisk Tile button (Outline), grafika liniowa po prawej. Zmienne: Number, Material, Title, Location, Location link, See the work link, Graphic (SVG 502 × 349). Szczegóły i ID w decisions.md |
+| Tile button (pill) | robocze `ek4jHcxpT`; w Official usunięty 2026-12-31, zastąpił go Arrow Button `wci2F3QUS` | Default `xXBcw0vsv`, Outline `H02rBKbms`, Filled `kDCMUruHr` (+ gesty hover) | Przycisk „See the work” w kafelkach Works i na /prace. Default = pigułka Night. Outline/Filled (2026-12-12, wzór od Piotra): bez zaokrągleń, ramka 1 px Night, padding 10/16, gap 6, napis preset Meta; Outline bez tła (hover: tło Night, napis biały), Filled tło Night i napis biały (hover: Ink). Strzałka `arrow-right-condensed` obrócona 45° (jedyna strzałka z kolorem z kontrolki). Zmienne: Label `CPTh2UPSM`, Link `MGL6S0tUA`; wariant w instancji przez `$control__variant` (ID wariantu) |
+| Locations tile (Official) | `U5tFslXt5` | **Desktop** `DIpVA1LJK`, **Tablet** `ZjpzlqB7o`, **Phone** `fLsQZm3mo` (od 2026-12-16: wygląd per breakpoint edytuj w wariancie, nie w kafelku na stronie) (No border usunięty 2026-12-27). Tło: D/T biel 95 %, P biel 85 % - ustawione w wariantach | Kafelek pracy z lokalizacją na `/projects` (2026-12-13), tło Paper, bez ramki: numer i materiał (12 px, wersaliki), tytuł h3 (Instrument Serif 40), pinezka + miejsce z linkiem do Google Maps, przycisk Arrow Button (Outline, telefon Plain), grafika liniowa po prawej. Zmienne: Number, Material, Title, Location, Location link, See the work link, Graphic (SVG 502 × 349). Szczegóły i ID w decisions.md |
 | work-row curtain | `iZKbp9bW8` | Rest `qEG2XU_CU` (Mouse Enter → Active), Active `yhSqFJbeu` (Mouse Leave → Rest) | Hover wierszy listy prac na `/prace` (widok List, 2026-12-09): tło Night wjeżdża od dołu jak w menu, na całą szerokość ekranu; teksty wiersza w blendzie Difference zmieniają kolor na krawędzi. Zob. framer-map.md |
 
 Zewnętrzne: **Lenis** (smooth scroll), **Video** (np. „wszechkarmicielka-video”),

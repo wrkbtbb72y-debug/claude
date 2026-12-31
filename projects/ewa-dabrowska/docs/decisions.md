@@ -5,6 +5,25 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Przyciski: komponenty z wariantami i nowa strona Design „Buttony” (ED Official) - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+
+- **Prośba Piotra:** na stronie „Buttony” same aktualne przyciski, podobne w jednym rzędzie; wszystkie przyciski jako komponenty, podobne (np. ze strzałką po prawej) jako jeden komponent z wariantami, zgodnie z kursem Klika.
+- **Kurs:** kilka wyglądów = jeden komponent z wariantami, napis i link jako zmienne (M2 4.02, 4.06); hover i pressed (M2 4.07); Cursor Pointer, User Select None (M4 1.03-1.04). Zwykły link tekstowy zostaje stylem linku (M1 7.07), więc nie jest komponentem i nie ma go na stronie „Buttony”.
+- **Arrow Button `wci2F3QUS`** (dawny „Link ze strzałką (hover)”): Drawn Arrow `oAi0P23FG`, Outline `Jlves4PR2`, Plain `YM9D_nwjr`, Scroll Start `UwSi7SZoz`, Scroll End `thoKRQq2X`. Zastąpił **usunięte** Tile button (pill) `LYr1HoRY6` i Intro Subtext `vTPnZsDE8`.
+  - Home: Explore Works `Fbcd_RtFK` i Read more `GBFmPrYAV` bez podmiany; View selected works = `IdQFKSQ0A` (było `FmsctfxQ7`, te same efekty przy scrollu, difference, brak przejścia między stanami).
+  - Locations tile: przycisk `MzBjedRGz` (było `rnow3FHeK`), D/T Outline, P Plain. Kontrolka „Przycisk” `qUaq2T2Sv` usunięta (wszędzie miała tę samą wartość).
+- **External Link `qlfkiMeCo`** (dawny „Link z ikoną (Press)”): Title `qhure9P4v`, nowy Map Bubble `r1X4VKvkF`. Dymki na mapie to teraz instancje: Zawoja `Y00jwgeKq`, Bug Meadow `CC2kotc8x`, Warsaw `rTv1GENv5`, Rouen `v1T0Ce432`. Zmienna Aria Label `KWCqfBChc` działa tylko w dymku.
+- **Social Icon `fi0m2xv3L`** (nowy): Facebook `H7YX7NLvj`, Instagram `UIkEH7Vex`; zmienne Link, Color, Hover Color; pole klikania 8 px większe z każdej strony. Home 22 px, stopka 20 px (w stopce doszedł hover).
+- **Project Link `at6uL9wEd`** (nowy): Previous `EtzROp0c_`, Next `vdclWMZMd`; na stronie pracy `wOE4Ovgjz` i `cWYX39TNK` (tytuł i link z CMS). Doszedł hover: Text Grey i strzałka 4 px w bok.
+- **Pressed** = wygląd hover + krycie 0,8 (tak samo jak pozycja menu na telefonie). Dodane w powyższych i w Back to Top `ymgrea87s`.
+- **Paddingi** „See the work” i dymka: 10 / 12 / 10 / 16 → **12 / 12 / 12 / 16**, odstęp do ikony 8 (zasada wielokrotności 4 z 30.12). Oba dalej równe, dymek przesunięty (bottom −6), żeby był na środku pinezki.
+- **Strona „Buttony”** `MKTuKN2Vf`: 5 rzędów samych instancji, bez opisów. Lista w `framer-map.md`.
+- Nazwy komponentów i wariantów po angielsku Wielkimi Literami, warstwy w środku małymi.
+- **Sprawdzone na canvasie:** Home, strona pracy (D/T/P), stopka na telefonie, Locations tile (D/P), mapa (2 warianty). **NIE sprawdzone w Preview** (komputer Piotra niepodłączony): hover, pressed, pojawianie się strzałki przy View selected works, klikalność dymków.
+- **Do rozważenia:** podkreślenie w stylach linków pojawia się skokowo (kurs: opacity 0 zamiast None); View Tab `FqrLWyQt0` nie ma pressed; stopka na telefonie: EN / PL bez linku.
+
+---
+
 ## 2026-12-31 - Porządki: luźne elementy i nieużywane warianty komponentów usunięte - ✅ (Piotr 12:50), NIEOPUBLIKOWANE
 
 - **ED Official, luźne elementy:** „Słoneczny Stwór” `LnW444ghN`, `email-row` `N8m2Nod0b` i ich kopie próbne `t5pum2rBm`, `IJDE5QuUP`. **ED robocze:** `H89ijNDE8`, `bFp6mQRqK`, `OfiiurSL_`.
