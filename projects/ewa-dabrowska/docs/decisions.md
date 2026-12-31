@@ -21,6 +21,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Home, Practice: grafiki na telefonie 10 % mniejsze (ED Official) - ✅ (prośba Piotra 15:49), NIEOPUBLIKOWANE
+
+- Tylko telefon: świnka 82×57 → 74×51, głowa 51×49 → 46×44, ślimak 68×49 → 61×44, śpiewacy 79×54 → 71×49. Oś, wysokość wierszy i odstępy bez zmian.
+- Grubość kreski na ekranie ta sama jak wcześniej: w SVG telefonu kreski pogrubione o ok. 11 % (świnka, głowa, śpiewacy z ustami, w komponencie Practice Snail warstwa „body phone” i muszla w wariancie „Drawn Phone”). Wartości telefonu w `tools/ruch-home/generate.mjs` i `usta.mjs` zaktualizowane; muszla na telefonie ma 1.088.
+- Preview 390 i 320 px.
+
 ## 2026-12-31 - Home, Practice: grafiki oddalają się od prawej krawędzi, gdy ekran rośnie (ED Official) - ✅ (prośba Piotra 14:36), NIEOPUBLIKOWANE
 
 - Położenie przy 810 i 390 px bez zmian. Wspólna oś i ramki „graphic” zostają.
