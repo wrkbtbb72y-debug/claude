@@ -7223,3 +7223,12 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
 - Litery ok. 147 × 23 px (poprzednie 147 × 23). Odstępy pasków i menu bez zmian. Ramki logo w Navi Top nie przycinają już zawartości. Link logo na telefonie dostał aria-label „Ewa Dąbrowska, home”.
 - Preview (play): 1200, 974, 810, 809, 393; białe na ciemnym hero, czarne na jasnym tle i w otwartym menu, bez skoku 809/810.
 - Powrót do poprzedniego: maska `SIXiKVQsIL1HaO6msCYYScdXrE.svg` (repo `content/logo/logo-navi-2026-12-29.svg`).
+
+## 2026-12-31 - Hero na Home: drżenie i znikanie napisu przy zmianie rozmiaru okna
+
+- **Piotr:** przy skalowaniu napis i stwór „cały czas drgają”, coś „znika, pojawia się”.
+- **Ciągłe drżenie = podgląd Framera.** Na nagraniu z 17:03 cała zawartość (napis i stwór razem) przeskakuje na pojedyncze klatki o 3-6 px, bo Preview środkuje okno, a strona w środku dogania je klatkę później. Na opublikowanej stronie pomiar klatka po klatce (szerokość 1500-1410, wysokość 800-710, u góry i po przewinięciu) nie pokazał drgań ani zmian krycia. Mierzone w Chromium, nie w Safari.
+- **Znikanie „& Sculpture” = prawdziwy błąd, także na żywo:** przy przejściu przez 1200 i 810 px Framer budował ten napis od nowa i na klatkę ustawiał go 200 px niżej, pod maską. Powód: Tablet miał osobną wartość animacji wejścia (y 217,39 zamiast 200).
+- **Poprawka:** `resetOverrides` na `pQ60RKsXovpPlstIgh`, czyli y 200 wszędzie. Skala 0,92 na Tablecie i układ bez zmian. Różnica w animacji wejścia: start o 16 px bliżej, i tak schowany pod maską.
+- **Zasada:** nie dawać innych wartości Appear na poszczególnych breakpointach, bo element jest budowany od nowa przy zmianie szerokości.
+- **Do sprawdzenia po publikacji:** czy „& Sculpture” nie znika przy 1200 i 810 px (w Preview nie da się tego zmierzyć klatka po klatce; na 10 zrzutach napis był zawsze widoczny).
