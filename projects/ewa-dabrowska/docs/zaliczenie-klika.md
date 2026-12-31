@@ -88,7 +88,7 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 | Projekt posiada przynajmniej jedną dodatkową podstronę | ✔ | |
 | Poprawna struktura: header / main / section / footer. | ✔ | żadna sekcja nie leży poza main |
 | Sekcje mają wrappery z max-width. | ✔ | |
-| Prawidłowa struktura semantyczna (H1, H2, p, itd.). | ✅ | Poprawione 31.12, nieopublikowane (decisions.md): pełny H1 na Home, teksty bez treści pod spodem to p |
+| Prawidłowa struktura semantyczna (H1, H2, p, itd.). | ✅ | Poprawione 31.12, nieopublikowane (decisions.md): teksty bez treści pod spodem to p. Hero na Home ma dwa H1 („Land-Art”, „& Sculpture”): wyjątek na życzenie Piotra |
 | Pełna responsywność 1920 → 390 px. | ✔ | 11 szerokości bez przewijania w bok; iPhone / Safari niesprawdzone |
 | Zaaplikowane responsywne style tekstowe. | ✔ | każdy tekst ma styl |
 | Zaaplikowane style kolorystyczne. | ❌ | 54 teksty bez nadpisanego koloru: Tab 24, Press Item 9, Site Footer 7, Home 6, strona pracy 2, Location 2, External Link 2, Location Tile 1, Work Tile 1. Poza paletą: Locations `rgb(240,240,240)`, Location Tile biel 95 %, biel w stylu Serif XXL, gradient na About |
