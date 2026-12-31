@@ -11,6 +11,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Ramki `graphic` (`DYf_JZBK6`, `jaPxe80yL`, `qFg0hhhyh`, `sDQSi1P2m`): Absolute, góra / prawa / dół 0, lewa = szerokość `text`: 280 / 264 / 200. Zmiana szerokości `text` = zmienić też lewą.
   Paddingi wyrównujące w `graphic` (wpis 2026-12-30) bez zmian. Dlaczego absolute: rysunki (64-78 px) są wyższe od napisu i rozepchnęłyby wiersze.
 - Wygląd bez zmian: wymiary i pozycje przed i po identyczne na 3 szerokościach. Preview: 1200 (sticky cytatu, ruch rysunków), 810, 390.
+- **Ramki `graphic` zostają (Piotr, 14:21: „niech zostana”).** Dają rysunkom wspólną oś na każdej szerokości i trzymają korektę w pionie oraz Aria Hidden. Nie usuwać przy porządkach w warstwach.
 - Strona próbna `/home-about-proba` nietknięta.
 
 ## 2026-12-31 - ED Official opublikowane o 14:03 (nie przez Claude z wątku kursu); sprawdzenie na żywo
