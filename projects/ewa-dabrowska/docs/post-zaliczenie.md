@@ -17,4 +17,6 @@ Kilka smaczków do znalezienia:
 
 Każda praca ma własną podstronę z CMS. Przy animacjach postaci pomagał mi Claude.
 
+Część tekstów na stronach projektów jest jeszcze robocza. Niektóre zdjęcia na tych podstronach podmienię na docelowe, w lepszej jakości, a do części prac dodam ich więcej. Dlatego niektóre strony projektów są jeszcze trochę niekompletne.
+
 Wielkie dzięki dla całej ekipy Kliki za wiedzę i feedback! 🙌

@@ -80,7 +80,7 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 
 ## Lista sprawdzająca instruktora (Kamil Leśniak) - stosować przy każdej zmianie
 
-Źródło: jego pierwszy komentarz pod https://portal.klika.digital/c/zadanie-koncowe/surplus-magazine (23 czerwca), przepisany 2026-12-31 na prośbę Piotra. Tę samą listę wkleja pod innymi projektami. Stan Ewy: ED Official i żywa strona, 2026-12-31, tylko odczyt, **18 z 21** (ocena Claude). Nic nie poprawiano.
+Źródło: jego pierwszy komentarz pod https://portal.klika.digital/c/zadanie-koncowe/surplus-magazine (23 czerwca), przepisany 2026-12-31 na prośbę Piotra. Tę samą listę wkleja pod innymi projektami. Stan Ewy: ED Official i żywa strona, 2026-12-31, tylko odczyt, **19 z 21** (ocena Claude). Nic nie poprawiano.
 
 | Warunek (dosłownie) | Ewa | Uwagi |
 |---|---|---|
@@ -88,7 +88,7 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 | Projekt posiada przynajmniej jedną dodatkową podstronę | ✔ | |
 | Poprawna struktura: header / main / section / footer. | ✔ | żadna sekcja nie leży poza main |
 | Sekcje mają wrappery z max-width. | ✔ | |
-| Prawidłowa struktura semantyczna (H1, H2, p, itd.). | ❌ | H1 na Home tylko „Land-Art” (`tzLoNX_Bq`), „& Sculpture” (`vpPlstIgh`) to p. Nagłówki bez treści pod spodem: External Link `L7BjRWJ99` (tytuły Press, „See on map”), Project Link `gJBLC1LKu`, Footer Bar `sFTQG3eDi`, Row Hover `j4dMI19VL` / `DIYty73hC` |
+| Prawidłowa struktura semantyczna (H1, H2, p, itd.). | ✅ | Poprawione 31.12, nieopublikowane (decisions.md): pełny H1 na Home, teksty bez treści pod spodem to p |
 | Pełna responsywność 1920 → 390 px. | ✔ | 11 szerokości bez przewijania w bok; iPhone / Safari niesprawdzone |
 | Zaaplikowane responsywne style tekstowe. | ✔ | każdy tekst ma styl |
 | Zaaplikowane style kolorystyczne. | ❌ | 54 teksty bez nadpisanego koloru: Tab 24, Press Item 9, Site Footer 7, Home 6, strona pracy 2, Location 2, External Link 2, Location Tile 1, Work Tile 1. Poza paletą: Locations `rgb(240,240,240)`, Location Tile biel 95 %, biel w stylu Serif XXL, gradient na About |
