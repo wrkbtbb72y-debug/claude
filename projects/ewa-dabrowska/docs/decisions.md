@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Home, Practice: paddingi na wierszach, grafiki na absolute (ED Official) - ✅ (pomysł Piotra, „zrób” 14:13), NIEOPUBLIKOWANE
+
+- Wiersze `row 1-4` (`XGAIvuQ9w`, `ciV6C2k4m`, `ghMBykLox`, `ZdBuDcrn9`): padding góra/dół 40 (komputer, tablet) / 28 (telefon). Ramki `text` mają teraz padding 0.
+- Ramki `graphic` (`DYf_JZBK6`, `jaPxe80yL`, `qFg0hhhyh`, `sDQSi1P2m`): Absolute, góra / prawa / dół 0, lewa = szerokość `text`: 280 / 264 / 200. Zmiana szerokości `text` = zmienić też lewą.
+  Paddingi wyrównujące w `graphic` (wpis 2026-12-30) bez zmian. Dlaczego absolute: rysunki (64-78 px) są wyższe od napisu i rozepchnęłyby wiersze.
+- Wygląd bez zmian: wymiary i pozycje przed i po identyczne na 3 szerokościach. Preview: 1200 (sticky cytatu, ruch rysunków), 810, 390.
+- Strona próbna `/home-about-proba` nietknięta.
+
 ## 2026-12-31 - ED Official opublikowane o 14:03 (nie przez Claude z wątku kursu); sprawdzenie na żywo
 
 - Znacznik na stronie: „Published Dec 31, 2026, 1:03 PM UTC”. Kto opublikował: nieustalone (komunikat edytora „A collaborator published this project”). Wersja zawiera dzisiejsze poprawki pod kurs.
