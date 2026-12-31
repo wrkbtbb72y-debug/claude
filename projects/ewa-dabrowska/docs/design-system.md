@@ -105,7 +105,7 @@ Tabela niżej opisuje głównie ED robocze.
 | `Black` token — `rgb(31,31,31)` (ID `0397fb76-20a8-4fdc-ba50-854349caca2b`) | tekst na jasnym tle | starszy token |
 | **Ink** `dLrIqbBXT` — `#000000` | tło strony, hero, About, logo w wariantach Black | token (2026-11-15) |
 | **Paper** `y2ty1fQ3X` — `#FFFFFF` | tekst/elementy na ciemnym, tło Projects | token |
-| **ED Official, pełna lista stylów (31.12):** Text Black, Text Grey, Night `qx5IP1e3g`, Paper `qchUt9AVM`, Line `grRLMTkH4`, Light Grey `UQKPpH2Zd` (240,240,240), Paper 20 `RVedph5zL`, Grafiki liniowe `nsNStuS4a` | innych stylów nie dodawać bez potrzeby | usunięte i stare wartości: decisions.md 2026-12-31 |
+| **ED Official, pełna lista stylów (31.12):** Text Black, Text Grey, Night `qx5IP1e3g`, Paper `qchUt9AVM`, Line `grRLMTkH4`, Light Grey `UQKPpH2Zd` (240,240,240), Paper 20 `RVedph5zL`, Paper 92 `h6jN6fWj3` (kafelek Locations na telefonie), Grafiki liniowe `nsNStuS4a` | innych stylów nie dodawać bez potrzeby | usunięte i stare wartości: decisions.md 2026-12-31 |
 | **Line** `Lgw6mIbcg` — `rgb(196,196,196)` | stopka, linie | token |
 | **Muted** `NidFX33fI` — `rgb(122,121,121)` | podpisy (preset Caption) | token |
 | `rgba(255,255,255,0.6)` | podtytuł hero | w presecie |

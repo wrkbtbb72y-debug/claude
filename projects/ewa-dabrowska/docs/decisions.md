@@ -25,7 +25,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 **Kolory wpisane ręcznie → style:** Serif XXL biel → Paper; tło Locations `sB2PiVwIF`, `Zpxg5FjrB` i pierwszy kolor gradientów `Jkcy1xkZL`, `eLr10pzEb`, `Kja2ZdJLe` → Light Grey; Location Tile Desktop i Tablet biel 95 % → Paper (pełna biel); linie Practice `XGAIvuQ9w`, `ciV6C2k4m`, `ghMBykLox`, `ZdBuDcrn9` → Paper 20; brzozy na About #FFF i gradient `Gn7tYIMXb` → Paper.
 
 - **54 teksty „bez koloru” to nie był błąd:** biorą kolor ze stylu tekstu, a style tekstu mają podpięte style kolorów.
-- **Ręcznie zostają:** Location Tile Phone `fLsQZm3mo` biel 85 % (pytanie do Piotra), ramka zdjęcia w Work Tile (czerń 6 %), podkreślenia linków (czerń 80 %) i kolory całkiem przezroczyste.
+- **Kafelek Locations na telefonie (Piotr: „daj mu 92%”):** Location Tile Phone `fLsQZm3mo` biel 85 % → 92 %, nowy styl **Paper 92** `h6jN6fWj3` (razem 9 stylów). Sprawdzone w Preview na 390: styl działa. Mobile large (500-809) używa wariantu z pełną bielą, bez zmian. Tablet (Home, Work, About) obejrzany po zmianie kolorów na zrzutach: OK.
+- **Ręcznie zostają:** ramka zdjęcia w Work Tile (czerń 6 %), podkreślenia linków (czerń 80 %) i kolory całkiem przezroczyste.
 - Sprawdzone: brak użyć usuniętych stylów na stronach, w komponentach, szablonach, CMS, stylach tekstu i linków oraz w kodzie. Preview 1200: Locations z kafelkiem, lista z hoverem, hero, Practice, stopka. Telefon i tablet tylko na zrzutach (część sekcji).
 
 ---

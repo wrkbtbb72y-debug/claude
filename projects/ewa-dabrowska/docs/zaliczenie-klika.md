@@ -91,7 +91,7 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 | Prawidłowa struktura semantyczna (H1, H2, p, itd.). | ✅ | Poprawione 31.12, nieopublikowane (decisions.md): teksty bez treści pod spodem to p. Hero na Home ma dwa H1 („Land-Art”, „& Sculpture”): wyjątek na życzenie Piotra |
 | Pełna responsywność 1920 → 390 px. | ✔ | 11 szerokości bez przewijania w bok; iPhone / Safari niesprawdzone |
 | Zaaplikowane responsywne style tekstowe. | ✔ | każdy tekst ma styl |
-| Zaaplikowane style kolorystyczne. | ✅ | Poprawione 31.12, nieopublikowane: 8 stylów, szczegóły w decisions.md |
+| Zaaplikowane style kolorystyczne. | ✅ | Poprawione 31.12, nieopublikowane: 9 stylów, szczegóły w decisions.md |
 | Komponenty top-bar i footer w Layout template. | ✔ | |
 | Mikrointerakcje na hover dla buttonów. | ✔ | warianty hover w komponentach |
 | Min. 1 animacja Appear. | ✔ | |
