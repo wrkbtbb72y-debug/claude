@@ -11,7 +11,7 @@
 - [x] ✅ 31.12 Preview, komputer: animacje przy scrollu na Home, Work, stronie pracy i About działają.
 - [ ] Po publikacji, telefon, strona pracy: otworzyć Specifications, potem Press. Strona ma wrócić do początku zakładek, nie na samą górę (w Preview skacze na górę, linki do sekcji tam nie działają).
 - [x] Ukryte pozostałości listy na Work usunięte 31.12.
-- [ ] Usunąć komponenty Row Hover Old i Row Curtain razem ze stroną Mobile Bar Test.
+- [x] Usunąć komponenty Row Hover Old i Row Curtain razem ze stroną Mobile Bar Test.
 
 ## About: przegląd zbędnych warstw i układu (30.12; Piotr 14:44 „Tak” na A, zdjęcia i nazwy; reszta C po 31.12)
 

@@ -71,7 +71,7 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 
 | # | Wymaganie (dosłownie) | Stan | Dowód / gdzie to jest | Co jeszcze zrobić |
 |---|---|---|---|---|
-| 16 | Strona ma wypełnione pole Title i Description w Settings. | ✅ | 2026-12-31: tytuł i opis całej strony są, strona pracy ma własne z CMS | Zalecane: własny tytuł i opis Work i About. Na żywo strona Kropemann miała opis ogólny, sprawdzić po publikacji |
+| 16 | Strona ma wypełnione pole Title i Description w Settings. | ✅ | 2026-12-31: tytuł i opis całej strony są, strona pracy ma własne z CMS | Work i About celowo ze wspólnym opisem (Piotr 31.12). Na żywo strona Kropemann miała opis ogólny, sprawdzić po publikacji |
 | 17 | Dodana jest favikona i Social Image. | ✅ | 2026-12-22: brak obu; 2026-12-25: favicon 6b-12 wgrany (jasny i ciemny), Social Image dalej brak; 2026-12-30: Social Image wgrany (złota twarz) | Pojawi się po publikacji |
 | 18 | Warstwy są ponazywane. | ✅ | 2026-12-31: strony, komponenty i szablony nazwane po angielsku (decisions.md) | Bez nazw tylko pojedyncze kreski w rysunkach i pola tekstowe |
 | 19 | Ustawione są znaczniki elementów header, nav, main, section, footer. | ✅ | 2026-12-31: `header` i `nav` w Navi Top, `nav` w Mobile Menu, `footer` w Site Footer | - |
@@ -97,7 +97,7 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 | Min. 1 animacja Appear. | ✔ | |
 | Min. 1 animacja Scroll Animate / Scroll Transform. | ✔ | |
 | Dodatkowe animacje. | ✔ | |
-| Uzupełnione Title + Description. | ❌ | Work i About dziedziczą ogólne; „Mr and Mrs Sponge” bez Short text, więc bez opisu |
+| Uzupełnione Title + Description. | ✅ | Decyzja Piotra 31.12: jeden wspólny opis dla Home, Work i About; strony prac mają własne z CMS; „Mr and Mrs Sponge” bez Short text, więc bez opisu |
 | Dodana favicon + social image. | ✔ | |
 | Warstwy sensownie nazwane. | ✔ | |
 | Poprawne znaczniki: header/nav/main/section/footer. | ✔ | |
@@ -115,7 +115,7 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 - Listy elementów jako stack z wysokością Fit. Linki w menu telefonu na Fill, nie Fit.
 - Punkty z ❌ poprawia się i wkleja nowy remix w komentarzu.
 
-**Poza listą (31.12):** strona próbna `/robocza-pasek-telefon` jest publiczna i trafi do remixu; brak własnej strony 404 na żywo.
+**Poza listą (31.12):** strona próbna `/robocza-pasek-telefon` usunięta z projektu 31.12; brak własnej strony 404 na żywo.
 
 ## Zasady aktualizacji
 
