@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Porządki: usunięte obce screeny (ED Official i ED robocze) - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+
+- Prośba Piotra: usunąć screeny z innych projektów i zdjęcia niezwiązane ze stroną, sprawdzić też komponenty w Assets.
+- **ED Official, usunięte (leżały luzem obok breakpointów, nie były widoczne na stronie):** screen Estudio Niksen przy Work `FI82JidVu` i jego kopia na próbnej stronie paska `aCXYc7gYA`; screen cudzej stopki „Drop me an email” przy szablonie Navi-Footer `eQNx0giAM` i jego kopia w szablonie próbnym `ZI5AohJEf`.
+- **ED robocze, usunięte ze strony projektowej „Robocze”:** screen d-act.org `nKvtD4rTl` i screen Tux Creative House `qKWTAcos3`.
+- **Sprawdzone, bez obcych rzeczy:** wszystkie komponenty i szablony ED Official oraz zdjęcia prac w CMS.
+- **Zostawione (związane z projektem, czekają na decyzję Piotra):** ED Official: luźny „Słoneczny Stwór” `LnW444ghN` przy Work i luźny `email-row` `N8m2Nod0b` przy Navi-Footer (oraz ich kopie próbne `t5pum2rBm`, `IJDE5QuUP`); ED robocze: screeny własnych kafelków `H89ijNDE8` (Works) i `bFp6mQRqK` (Prace), niebieski wzór `OfiiurSL_` obok jednej z kopii Home, komponent „Sticky Scroll” `p8DPn7ZwE` z przykładowymi tekstami i obrazkami (używany na Works i Prace).
+
+---
+
 ## 2026-12-30 - Home, sekcja About: dłuższy sticky cytatu przeniesiony na Home (ED Official) - ✅ (Piotr 21:49), NIEOPUBLIKOWANE
 
 - **Efekt (tylko Desktop, od 1200 px):** cytat „Every blade of grass…” jedzie przyklejony dalej niż zdjęcie i zatrzymuje się wyśrodkowany w pionie na napisie „Land Art & Happenings”. Tablet i telefon bez zmian.
