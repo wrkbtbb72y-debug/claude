@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Home, hero: większe ikony social (ED Official) - ✅ (prośba Piotra 16:59: „trochę powiększyć” i „zwiększyć odrobinę odległość”; wartości dobrał Claude), NIEOPUBLIKOWANE
+
+- Komponent Socials `dQ5kgrlkj`, wariant Hero `B61GYMF1U`: ikony 22 px (było 18), odstęp 20 px (było 16). Wariant Footer bez zmian. Podgląd 1200 / 834 / 390 sprawdzony.
+
 ## 2026-12-31 - Work: Grid / List w jednej linii na telefonie i tablecie - ✅ (prośba Piotra 16:51), NIEOPUBLIKOWANE
 
 - **Przyczyna:** aktywny napis miał styl Sans Medium (telefon 15 px, tablet 16), nieaktywny Sans Buttons (14 / 15), więc aktywny stał ok. 1 px niżej. To nie skutek odległości zmienionych przez Piotra; zostały bez zmian (odstępy w „switch” `zJWrx6eck`: 8 / 12 / 6 / 6).
