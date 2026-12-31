@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Work: Grid / List w jednej linii na telefonie i tablecie - ✅ (prośba Piotra 16:51), NIEOPUBLIKOWANE
+
+- **Przyczyna:** aktywny napis miał styl Sans Medium (telefon 15 px, tablet 16), nieaktywny Sans Buttons (14 / 15), więc aktywny stał ok. 1 px niżej. To nie skutek odległości zmienionych przez Piotra; zostały bez zmian (odstępy w „switch” `zJWrx6eck`: 8 / 12 / 6 / 6).
+- **Zmiana:** nowy styl tekstu **Sans Buttons Medium** `Nt26rFPlU` (Instrument Sans 500, 16 / 15 / 14, 140 %, czyli jak Sans Buttons, tylko grubszy). Podpięty tylko pod napis w wariancie Active komponentu View Tab (`Q4SOH3ExoLkGPu5xBp`). Osobny styl, bo Framer nie pozwala zmienić samej grubości przy podpiętym stylu. Sans Medium i Sans Buttons bez zmian.
+- **Zasada:** gdy zmieniasz rozmiar Sans Buttons, zmień tak samo Sans Buttons Medium.
+- Sprawdzone w Preview: Mobile small, Mobile large i tablet, oba stany (Grid i List). Komputer bez różnicy, bo oba style miały i mają 16 px (nie oglądany w Preview).
+
 ## 2026-12-31 - Mniej stylów kolorów: 15 → 8 (ED Official) - ✅ (Piotr 16:22: „ujednolicić trochę kolory”, podobne połączyć, zmniejszyć liczbę), NIEOPUBLIKOWANE
 
 **Zostały:** Text Black, Text Grey, Night (ciemne tła, menu, logo), Paper `qchUt9AVM`, Line (stopka, linie), Light Grey `UQKPpH2Zd` (240,240,240), Paper 20 `RVedph5zL` (linie Practice), Grafiki liniowe. Text Black, Night i Grafiki liniowe mają ten sam kolor #1B1B1B, ale zostają osobno: tekst, tła i rysunki można zmieniać niezależnie.
