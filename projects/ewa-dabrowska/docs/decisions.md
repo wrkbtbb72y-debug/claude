@@ -5,13 +5,24 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Porządki: luźne elementy i nieużywane warianty komponentów usunięte - ✅ (Piotr 12:50), NIEOPUBLIKOWANE
+
+- **ED Official, luźne elementy:** „Słoneczny Stwór” `LnW444ghN`, `email-row` `N8m2Nod0b` i ich kopie próbne `t5pum2rBm`, `IJDE5QuUP`. **ED robocze:** `H89ijNDE8`, `bFp6mQRqK`, `OfiiurSL_`.
+- **ED Official, usunięte warianty (bez odwołań w warstwach i kodzie):** Footer Bar „Desktop / Phone / Tablet Visible” (`dqX1DMs5T`, `PzX4lRlh6`, `qH4bm73LU`; dawny pasek „Form follows words”), Słowo leadu „Czarne” `u9xSzeUF_` (stary rozmiar, strona używa „Jasne L / Czarne L”), work-image-reveal stary hover `QId4wbNB4`.
+- **NIE usuwać:** navi-top „Navi footer” `ruXG2MEsM`: w warstwach wygląda na nieużywany, ale wywołuje go kod `Overrides/FooterReveal.tsx`.
+- **Zostawione:** warianty grubości linii w „Grafika · …” (celowy przełącznik), warianty główne (nie da się ich usunąć bez przebudowy). Pasek i menu oraz przyciski: kandydaci przekazani do ich wątków.
+- Footer Bar ma już tylko puste warianty „Hidden”, ale jego instancja (68 px) stoi w stopce, więc komponent zostaje.
+- Sprawdzone na zrzutach: Work, About i szablon stopki, wszystkie breakpointy (canvas, nie Preview).
+
+---
+
 ## 2026-12-31 - Porządki: usunięte obce screeny (ED Official i ED robocze) - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 
 - Prośba Piotra: usunąć screeny z innych projektów i zdjęcia niezwiązane ze stroną, sprawdzić też komponenty w Assets.
 - **ED Official, usunięte (leżały luzem obok breakpointów, nie były widoczne na stronie):** screen Estudio Niksen przy Work `FI82JidVu` i jego kopia na próbnej stronie paska `aCXYc7gYA`; screen cudzej stopki „Drop me an email” przy szablonie Navi-Footer `eQNx0giAM` i jego kopia w szablonie próbnym `ZI5AohJEf`.
 - **ED robocze, usunięte ze strony projektowej „Robocze”:** screen d-act.org `nKvtD4rTl` i screen Tux Creative House `qKWTAcos3`.
 - **Sprawdzone, bez obcych rzeczy:** wszystkie komponenty i szablony ED Official oraz zdjęcia prac w CMS.
-- **Zostawione (związane z projektem, czekają na decyzję Piotra):** ED Official: luźny „Słoneczny Stwór” `LnW444ghN` przy Work i luźny `email-row` `N8m2Nod0b` przy Navi-Footer (oraz ich kopie próbne `t5pum2rBm`, `IJDE5QuUP`); ED robocze: screeny własnych kafelków `H89ijNDE8` (Works) i `bFp6mQRqK` (Prace), niebieski wzór `OfiiurSL_` obok jednej z kopii Home, komponent „Sticky Scroll” `p8DPn7ZwE` z przykładowymi tekstami i obrazkami (używany na Works i Prace).
+- **Zostawione w pierwszym przeglądzie (luźne elementy usunięte tego samego dnia, wpis „nieużywane warianty”; „Sticky Scroll” zostaje):** ED Official: luźny „Słoneczny Stwór” `LnW444ghN` przy Work i luźny `email-row` `N8m2Nod0b` przy Navi-Footer (oraz ich kopie próbne `t5pum2rBm`, `IJDE5QuUP`); ED robocze: screeny własnych kafelków `H89ijNDE8` (Works) i `bFp6mQRqK` (Prace), niebieski wzór `OfiiurSL_` obok jednej z kopii Home, komponent „Sticky Scroll” `p8DPn7ZwE` z przykładowymi tekstami i obrazkami (używany na Works i Prace).
 
 ---
 
