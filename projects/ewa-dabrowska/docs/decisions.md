@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Home, Practice: grafiki oddalają się od prawej krawędzi, gdy ekran rośnie (ED Official) - ✅ (prośba Piotra 14:36), NIEOPUBLIKOWANE
+
+- Położenie przy 810 i 390 px bez zmian. Wspólna oś i ramki „graphic” zostają.
+- **Tablet:** ramka 50 % wiersza (było stałe 376 px), lewy padding 4. Środek grafiki od prawej krawędzi wiersza: 188 px przy 810, ok. 283 px przy 1190.
+- **Telefon:** bez zmian, 66 % i padding 104 już dawały ten efekt: ok. 43 px przy 320, 66 przy 390, 135 przy 600, 201 przy 800. Przejście 809/810 px bez skoku.
+- **Przypięcie do prawej zostało.** Piotr proponował odpięte krawędzie, ale narzędzie Claude nie umie wpisać pozycji w procentach (`left: 67%` i `centerX` odrzucone; po odpięciu ramka ląduje przy lewej krawędzi). Szerokość ramki w % z grafiką na środku daje ten sam efekt.
+- Preview 320, 390, 600, 800, 810, 1190 px.
+
 ## 2026-12-31 - Home, Practice: przesunięcie grafik w prawo zmniejszone o połowę (ED Official) - ✅ (Piotr 14:32: „za bardzo poszły w prawo”; wartość dobrał Claude), NIEOPUBLIKOWANE
 
 - Zastępuje wartości z wpisu niżej. Dalej liczone od prawej krawędzi, wspólna oś czterech grafik.
