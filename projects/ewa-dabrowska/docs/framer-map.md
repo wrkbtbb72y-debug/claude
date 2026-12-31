@@ -1067,7 +1067,6 @@ Zasada nazw: `zasady-klika-struktura.md`. Scroll Section triggera = nazwa warstw
 |---|---|---|
 | Home | trigger main-text drift start `nrVv4bzW4` | `intro-drift-start` |
 | Home | trigger main-text drift `AEFttPwao` | `intro-drift-range` |
-| Home | trigger main-text drift start (phone) `EPV5gjzSB` (w Scroll runway, nie w sticky scenie) | `intro-drift-start-phone` |
 | Home | trigger subtext start `dVDQYPoId` / switch `Ll1pKa3l5` / slide `fCvZbz_QZ` | `outro-text-start` / `subtext-switch-2` / `outro-text-range` |
 | Home | trigger photos entry `pjIeaPDbK` (na Phone 100vh nad sekcją, pinned od góry) / pinned `Gzw5d78js` / exit `v2ApLIm7d` | `depth-entry-range` / `depth-pin-range` / `depth-exit-range` |
 | Work | trigger group switch-line `OiIJwYL_Y` → show `y8qrb77MH` (0-30 px) / hide `hZT1YmLMo` (30 px - koniec) | `switch-line-show` / `switch-line-hide` |
@@ -1078,8 +1077,11 @@ Zasada nazw: `zasady-klika-struktura.md`. Scroll Section triggera = nazwa warstw
 | Robocza 4 | trigger gallery start `voN8_Vboh` / scroll `kc0g2vWhg` (sekcja - 100vh) | `galeria-start` / `galeria-koniec` |
 | Robocza 4 | trigger page-top `LkB2eNS7J` (dla kreski navi) | `gora-strony` |
 | wszystkie poza szablonem | anchor contact (link Contact): Home `tFoOI9hw4`, Work `PjL7zTIxE`, About `cS0CZh2Kp`, `/work/:slug` `kPkqzIkCu`, robocza 4 `y_gQ_TwQZ` | `contact` (bez zmian) |
+| strona pracy | trigger gallery slide `bS76MTkLI` / end `kGPzSZPU7` / length `KvSSCYqji` | `gallery-przesuw` / `gallery-koniec` / `gallery2-dlugosc` |
+| strona pracy | trigger photo-2 end `r1XXUA7xj` / photo-vertical end `LjOkdrxbz` / page-top `DNn2wBhQ_` | |
+| Work | trigger locations end `Z9WQGTWHJ` | `locations-koniec` |
 
-Bez zmian, choć też sterują animacją: prawdziwe sekcje i elementy (np. `hero`, `work`, `intro`, `zdjecie-pelne`, `nazwa-pracy`, `tile1…4`) oraz odstęp w Locations na Work `Z9WQGTWHJ` (`locations-koniec`).
+Animacją sterują też prawdziwe sekcje i elementy (np. `hero`, `work`, `intro`, `photo-1`, `photo-2`, `photo-vertical`, `title`, `tile1…4`). Od 31.12 wszystkie nazwy po angielsku; usunięte i zmienione: `decisions.md` 2026-12-31. W mapie poniżej mogą zostać dawne nazwy, ID są aktualne.
 
 ## Kotwice i triggery scrolla, starsza tabela (głównie ED robocze; nie usuwać / nie zmieniać `elementId` bez potrzeby!)
 
@@ -1279,18 +1281,18 @@ Przeliczanie przy Scroll Speed: Top = (prędkość - 100) / 100 × scroll strony
 
 ## Nazwy warstw intro (ED Official, 2026-12-29)
 
-Na wszystkich trzech stronach te same nazwy; przy nowym intro użyć ich ponownie.
+Na obu stronach te same nazwy; przy nowym intro użyć ich ponownie.
 
-| Warstwa | Work | About `/about` | About robocza |
-|---|---|---|---|
-| Intro section | `S26bLNKJM` | `fNRC4CKvW` | `rfnYh_OGL` |
-| Intro wrapper (max 1600) | brak | brak | `DDmSiT2Up` |
-| Intro hero | `xgvf_nXYu` | `QA6Kweq5F` | `IEzvABuTe` |
-| Intro text wrapper | brak | `Rx4SJMEK8` | `L0FGva3Pn` |
-| Intro text | `KeeLMyGQQ` | `xh5ieXUgA` | `zO2OSY8DD` |
-| maska: label | `ehQPJfg71` | `JLrHYFpNf` | `bX615DCdk` |
-| statement | `OCc_sbdHV` | `VT5erw5uo` | `HZQY2OrNg` |
-| Images Absolute | `DBzEnhWhR` | `tlQJg0rqY` | `ILvxsWMIU` |
-| 1 - Image Left | `tbakCbl6v` | `FXZCkmLaG` | `emtnUZrVK` |
-| 3 - Image Right | `SwOJwnbpp` | `cpFshhLvo` | `qN7UJLmn6` |
-| bar-line | `WFixoUnFc` | `vW3PYzC3E` | `gLHIqee8O` |
+| Warstwa | Work | About `/about` |
+|---|---|---|
+| intro section | `S26bLNKJM` | `rfnYh_OGL` |
+| wrapper (max 1600) | brak | `DDmSiT2Up` |
+| intro hero | `xgvf_nXYu` | `IEzvABuTe` |
+| text wrapper | brak | `L0FGva3Pn` |
+| intro text | `KeeLMyGQQ` | `zO2OSY8DD` |
+| mask | `ehQPJfg71` | `bX615DCdk` |
+| statement | `OCc_sbdHV` | `HZQY2OrNg` |
+| images | `DBzEnhWhR` | `ILvxsWMIU` |
+| image left | `tbakCbl6v` | `emtnUZrVK` |
+| image right | `SwOJwnbpp` | `qN7UJLmn6` |
+| bar line | `WFixoUnFc` | `gLHIqee8O` |

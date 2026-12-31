@@ -5,6 +5,12 @@
 >
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
+## Po porządkach w nazwach (31.12)
+
+- [x] Nazwy warstw po angielsku, zbędne triggery i Scroll Section usunięte (decisions.md 2026-12-31).
+- [ ] Preview: animacje przy scrollu na Home, Work, stronie pracy i About; link do zakładek na telefonie.
+- [ ] Piotr: czy usunąć warstwy listy na Work ukryte na wszystkich szerokościach (ID w decisions.md).
+
 ## About: przegląd zbędnych warstw i układu (30.12; Piotr 14:44 „Tak” na A, zdjęcia i nazwy; reszta C po 31.12)
 
 **A. Do usunięcia (nic z tego nie korzysta, sprawdzone w całym projekcie):**

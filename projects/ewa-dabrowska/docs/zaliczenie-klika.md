@@ -32,7 +32,7 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 3. Wrapper z max width: Work, `Intro section` `S26bLNKJM`, oraz `footer-top` i `footer-bottom [B]` w stopce (#6).
 4. Kolory ręczne pod style (#10).
 5. Hover na ikonach social w stopce i przegląd reszty (#12), wątek o przyciskach.
-6. Nazwy warstw (#18), osobny wątek 31.12.
+6. ~~Nazwy warstw (#18)~~ zrobione 31.12.
 7. Na koniec: publikacja (tylko na polecenie Piotra; na żywo wersja z 30.12, 22:32) i oddanie. Sposób i godzina oddania nieznane, sprawdza Piotr.
 
 Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i About, mail w stopce (e.dabrowska@mail.com).
@@ -75,7 +75,7 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 |---|---|---|---|---|
 | 16 | Strona ma wypełnione pole Title i Description w Settings. | ✅ | 2026-12-31: tytuł i opis całej strony są, strona pracy ma własne z CMS | Zalecane: własny tytuł i opis Work i About. Na żywo strona Kropemann miała opis ogólny, sprawdzić po publikacji |
 | 17 | Dodana jest favikona i Social Image. | ✅ | 2026-12-22: brak obu; 2026-12-25: favicon 6b-12 wgrany (jasny i ciemny), Social Image dalej brak; 2026-12-30: Social Image wgrany (złota twarz) | Pojawi się po publikacji |
-| 18 | Warstwy są ponazywane. | 🟡 | 2026-12-31: na stronach prawie wszystkie nazwane (Work: 1 ukryta bez nazwy) | Kilka ramek bez nazwy w komponentach (Footer Bar, hover ostateczny); osobny wątek 31.12 |
+| 18 | Warstwy są ponazywane. | ✅ | 2026-12-31: strony, komponenty i szablony nazwane po angielsku (decisions.md) | Bez nazw tylko pojedyncze kreski w rysunkach i pola tekstowe |
 | 19 | Ustawione są znaczniki elementów header, nav, main, section, footer. | 🟡 | 2026-12-31: zob. #5 | Szablon: `header` / `nav`, `footer` |
 | 20 | Wszystkie obrazy mają swój alt-text. | ✅ | 2026-12-22: wszystkie zdjęcia w CMS Works i zdjęcie Ewy | Nowe zdjęcia z opisem; ikony i kreski dekoracyjne bez opisu |
 | 21 | Wszystkie elementy linkujące bez etykiety tekstowej mają swój aria-label. | ✅ | 2026-12-22: logo, mapy i kopiowanie maila mają etykiety; brak linków bez etykiety | Ikony Instagram / Facebook mają etykiety i linki (30.12) |
