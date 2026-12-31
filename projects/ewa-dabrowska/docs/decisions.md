@@ -7197,3 +7197,4 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
 - Dlaczego połowa: tytuł jest wyśrodkowany, więc przesuwa się o połowę zmiany wysokości; góra dolnej połowy ruszy się tak samo. Uwaga: wysokość w % razem z górą i dołem nie działa (Framer pomija górę), musi być px.
 - Przy 800 wygląda jak wcześniej; przy 734 stwór ok. 20 px wyżej i 3% większy; powyżej 800 rośnie dalej (932: ok. 10%).
 - Preview: 390 × 932, 844, 800, 600, 500; 320 i 430 × 844; Tablet i Desktop × 844 bez zmian.
+- **Poprawka (Piotr: „zmniejsz go trochę”, za bardzo poszedł w górę):** `photo` Phone góra -86 → **-60 px**, wysokość na canvasie 608 px, dół -148 bez zmian. Stwór 26 px niżej i ok. 4% mniejszy; przy 734 prawie dokładnie jak przed przypięciem z dwóch stron. Grzywa nie dotyka strzałki. Preview: 390 × 932, 734, 500; 320 × 844.
