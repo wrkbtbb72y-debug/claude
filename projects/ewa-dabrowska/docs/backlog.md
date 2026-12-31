@@ -178,7 +178,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - ✅ „Read more” na Home (teraz `GBFmPrYAV`) prowadzi do About (2026-12-28).
 - Strzałka przy „View selected works” (Home, sekcja 2): Piotr 2026-12-24 „na razie nie zmieniajmy”. Pomysł na później: najpierw napis, potem strzałka bez przesuwania (decisions.md).
 - [x] (31.12: komponenty z wariantami i strona „Buttony” gotowe, zob. decisions.md) Przyciski i linki (osobny temat): Piotr ujednolica wygląd; styl tekstowy „Button”, 7 stylów do 4 (propozycja; zasady i podział: design-system.md „Przyciski i linki - zasady”), stany default / hover / focus / pressed, komponenty z elementów z czerwonym dopiskiem na stronie Design „Buttony”. Zob. decisions.md 2026-12-24, lekcja Klika 7.08.
-- [ ] Przyciski, do sprawdzenia w Preview: hover, pressed, strzałka przy View selected works po scrollu, klikalność dymków na mapie. Do rozważenia: płynne podkreślenie w stylach linków, pressed w View Tab, link pod EN / PL.
+- [ ] Przyciski, do sprawdzenia w Preview: hover, pressed, strzałka przy View selected works po scrollu, klikalność dymków na mapie. Także: płynne podkreślenie linków (All Works, Instagram i Facebook w stopce) i pressed w Grid / List (zrobione 31.12). Do rozważenia: link pod EN / PL.
 - Do decyzji: usunąć nieużywany, podlinkowany Tile button (pill) z Assets → Workspace.
 
 **3ad. Tematy ogólne, cała strona (Piotr, 2026-12-22, rozmowa głosowa) - nic nie wdrożone**

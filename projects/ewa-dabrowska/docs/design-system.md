@@ -208,7 +208,7 @@ Przyjęte przez Piotra 2026-12-24: wszystkie zasady z lekcji Klika 7.07 i 7.08 o
 
 **Menu:** linki w pasku nawigacji to komponenty z hoverem, nie zwykłe linki ze stylem (M3 6.02). Tabela niżej poprawiona 2026-12-24.
 
-**Stan od 2026-12-31 (obowiązuje):** przyciski to komponenty z folderu „Buttony” `RZE414gIS`; podobne = jeden komponent z wariantami. Nowy przycisk: najpierw wariant istniejącego komponentu, dopiero potem nowy komponent. Pressed = wygląd hover + krycie 0,8. Zwykły link tekstowy = styl linku.
+**Stan od 2026-12-31 (obowiązuje):** przyciski to komponenty z folderu „Buttony” `RZE414gIS`; podobne = jeden komponent z wariantami. Nowy przycisk: najpierw wariant istniejącego komponentu, dopiero potem nowy komponent. Pressed = wygląd hover + krycie 0,8. Zwykły link tekstowy = styl linku; podkreślenie zawsze włączone, w spoczynku kolor z kryciem 0, na hover pełny (nigdy None).
 
 | Komponent | ID | Warianty |
 |---|---|---|
@@ -218,7 +218,7 @@ Przyjęte przez Piotra 2026-12-24: wszystkie zasady z lekcji Klika 7.07 i 7.08 o
 | Back to Top | `ymgrea87s` | Default |
 | Social Icon | `fi0m2xv3L` | Facebook, Instagram |
 | Copy Email Button | `pbBiJejav` | Default, Copied (+ dotyk) |
-| View Tab | `FqrLWyQt0` | Inactive, Active (+ stany przejściowe) |
+| View Tab | `FqrLWyQt0` | Inactive, Active (+ stany przejściowe; pressed na Inactive i Hover) |
 | Nav Link, pozycja menu | `NPrBuaq0c`, `nbbRP38xG` | wątek o pasku nawigacji |
 
 **Wcześniejszy podział (24.12, zastąpiony tabelą wyżej) - propozycja Claude, czeka na Piotra (24.12: wróci do tego później; stylów na razie nie tworzyć)**
