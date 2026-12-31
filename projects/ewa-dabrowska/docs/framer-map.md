@@ -1147,7 +1147,7 @@ main x6eNt3Oet
 
 ## ED Official: strona Design „Buttony” (2026-12-31)
 
-`MKTuKN2Vf`, ramka „Buttons” `nIye_EWX4`: same żywe instancje, 5 rzędów po maks. 5 kafelków:
+`MKTuKN2Vf`, ramka „Buttons” `nIye_EWX4`: same żywe instancje bez ramek (ciemna ramka tylko przy 3 jasnych przyciskach), 5 rzędów po maks. 5:
 - Arrow Buttons `l2r5qafYs`: Drawn Arrow, Scroll Start, Scroll End, Outline, Plain
 - External Links `OlZdq2c1g`: Title, Map Bubble
 - Project Links `CA4rFhqXS`: Previous, Next, Back to Top
