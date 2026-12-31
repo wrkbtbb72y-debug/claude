@@ -80,7 +80,7 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 
 ## Lista sprawdzająca instruktora (Kamil Leśniak) - stosować przy każdej zmianie
 
-Źródło: jego pierwszy komentarz pod https://portal.klika.digital/c/zadanie-koncowe/surplus-magazine (23 czerwca), przepisany 2026-12-31 na prośbę Piotra. Tę samą listę wkleja pod innymi projektami. Stan Ewy: ED Official i żywa strona, 2026-12-31, tylko odczyt, **19 z 21** (ocena Claude). Nic nie poprawiano.
+Źródło: jego pierwszy komentarz pod https://portal.klika.digital/c/zadanie-koncowe/surplus-magazine (23 czerwca), przepisany 2026-12-31 na prośbę Piotra. Tę samą listę wkleja pod innymi projektami. Stan Ewy: ED Official i żywa strona, 2026-12-31, tylko odczyt, **20 z 21** (ocena Claude). Nic nie poprawiano.
 
 | Warunek (dosłownie) | Ewa | Uwagi |
 |---|---|---|
@@ -91,7 +91,7 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 | Prawidłowa struktura semantyczna (H1, H2, p, itd.). | ✅ | Poprawione 31.12, nieopublikowane (decisions.md): teksty bez treści pod spodem to p. Hero na Home ma dwa H1 („Land-Art”, „& Sculpture”): wyjątek na życzenie Piotra |
 | Pełna responsywność 1920 → 390 px. | ✔ | 11 szerokości bez przewijania w bok; iPhone / Safari niesprawdzone |
 | Zaaplikowane responsywne style tekstowe. | ✔ | każdy tekst ma styl |
-| Zaaplikowane style kolorystyczne. | ❌ | 54 teksty bez nadpisanego koloru: Tab 24, Press Item 9, Site Footer 7, Home 6, strona pracy 2, Location 2, External Link 2, Location Tile 1, Work Tile 1. Poza paletą: Locations `rgb(240,240,240)`, Location Tile biel 95 %, biel w stylu Serif XXL, gradient na About |
+| Zaaplikowane style kolorystyczne. | ✅ | Poprawione 31.12, nieopublikowane: 8 stylów, szczegóły w decisions.md |
 | Komponenty top-bar i footer w Layout template. | ✔ | |
 | Mikrointerakcje na hover dla buttonów. | ✔ | warianty hover w komponentach |
 | Min. 1 animacja Appear. | ✔ | |
