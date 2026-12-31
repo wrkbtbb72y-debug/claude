@@ -4,7 +4,7 @@ Poziom w naczyniu = gotowe / (gotowe + do 31 grudnia), liczone punktami."""
 import re, sys, html
 from pathlib import Path
 IK = Path(__file__).resolve().parents[2] / 'content' / 'ikony'
-STAN = '30 grudnia 2026'
+STAN = '31 grudnia 2026'
 F = 'https://framer.com/projects/ED-Official--1pgu05VffCG4txkvvbcD?node='
 P, C, E = 'p', 'c', 'e'
 WHO = {P: 'Ty', C: 'Claude', E: 'Ewa'}
@@ -62,16 +62,15 @@ STAGES = [('Budowa stron', 'Home, Work, strona pracy i About stoją', 'done'),
  ('Porządki pod kurs', 'Tytuły, warstwy, przyciski', ''),
  ('Test i wysłanie', 'Test na ekranach, domena, zaliczenie', '')]
 TERAZ = [
- ('1. Ty: obejrzyj i daj zgodę', 'Obejrzyj nową About i logo w pasku, są już na żywo. Na koniec potrzebna jest zgoda na ostatnią publikację, bo na żywo jest wersja z 30 grudnia, 11:31.', []),
+ ('1. Ty: obejrzyj i daj zgodę', 'Obejrzyj nową About i logo w pasku, są już na żywo. Na koniec potrzebna jest zgoda na ostatnią publikację, bo na żywo jest wersja z 30 grudnia, 22:32.', []),
  ('2. Ewa: trzy odpowiedzi', 'Prawdziwy e-mail, zgoda na bio i opisy prac. Większe zdjęcia mogą dojść po terminie.', []),
- ('3. Claude: porządki pod kurs', 'Tytuły i opisy podstron, struktura i nazwy warstw, hover na pozostałych przyciskach.', []),
- ('4. Na koniec: test', 'Claude sprawdza szerokości od 1920 do 390 px, a Ty otwierasz stronę na iPhonie. Potem można wysyłać na zaliczenie.', []),
+ ('3. Claude: porządki pod kurs', 'Znaczniki paska i stopki, stopka jako komponent, wrappery, ostatnie kolory, nazwy warstw i hover.', []),
+ ('4. Na koniec: test', 'Szerokości od 1920 do 390 px sprawdzone automatycznie. Po publikacji obejrzyj stronę na komputerze i iPhonie, potem wyślij na zaliczenie.', []),
 ]
 # 21 warunków: 2 = spełniony, 1 = częściowo, 0 = brak
-KURS = {3: 'Teksty: opisy prac i bio czekają na zgodę', 5: 'Header, main, section i footer na każdej stronie', 6: 'Wrappery z maksymalną szerokością',
- 7: 'Test od 1920 do 390 px', 10: 'Wszystkie kolory ze stylów', 11: 'Stopka jako komponent', 12: 'Hover na pozostałych przyciskach',
- 16: 'Tytuły i opisy podstron', 18: 'Nazwy wszystkich warstw', 19: 'Znaczniki elementów'}
-KZERO = {7}
+KURS = {5: 'Znaczniki paska i stopki', 6: 'Wrapper na Work i w stopce', 10: 'Ostatnie kolory pod style', 11: 'Stopka jako komponent',
+ 12: 'Hover na pozostałych przyciskach', 18: 'Nazwy wszystkich warstw', 19: 'Header, nav i footer w szablonie'}
+KZERO = set()
 
 e = html.escape
 def icon(n):
