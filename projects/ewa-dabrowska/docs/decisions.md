@@ -5,6 +5,23 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Nazwy warstw po angielsku i przegląd triggerów (ED Official) - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+
+- **Prośba Piotra:** wszystkie nazwy warstw po angielsku, jak najkrótsze, terminy z kursu, bez opisów w nawiasach; usunąć niepotrzebne triggery, Scroll Section i małe puste warstwy.
+- **Zasada nazw:** `zasady-klika-struktura.md` → „Nazwy warstw”. Zmienione ok. 2000 nazw (strony, komponenty, szablony, strony próbne, „grafiki”, „Fonty”, „Buttony”, linie w rysunkach). **ID bez zmian.** Starsze wpisy w docs mają dawne nazwy: szukać po ID.
+- **Nie zmienione celowo:** nazwy stron „Buttony”, „grafiki”, „Fonty” (odwołują się do nich zasady), adresy stron, nazwy zmiennych w komponentach (część po polsku), pojedyncze kreski bez nazw w rysunkach.
+- **Komponenty, dawniej → teraz:** navi-top → Navi Top; menu telefonu → Mobile Menu; pozycja menu (telefon) → Menu Item; ikona plus-minus → Plus Minus Icon; bar-line (switch) → Bar Line; work-row curtain → Row Curtain; work-image-reveal → Work Tile; Locations tile → Location Tile; map frame → Map; tile graphic → Tile Graphic; About - grafika (Ewa i drzewa) → Ewa and Trees; Słowo leadu → Lead Word; hover ostateczny → Row Hover Old; (auto) → Row Hover Below; (auto, nad wierszem) → Row Hover Above; Zakładka (akordeon) → Tab; Zakładki pracy → Tabs; Press - pozycja → Press Item; Location - miejsce i mapa → Location; Nagłówek po linijkach → Heading Lines Load; Napis po linijkach → Heading Lines Scroll; Kłos → Ear of Grain; „Grafika · …” → „Graphic …”; navi-top telefon (próba) → Navi Top Mobile Test. Strony próbne: Mobile Bar Test, Home About Test; szablon Navi-Footer Test.
+- **Menu telefonu, warstwy:** góra → top bar; góra (czarna kopia) → top bar black; płachta → sheet; linki → links; przycisk menu → menu button; logo (kopia) → logo; ikona (kopia) → menu icon.
+- **Stopka:** footer-bg → background; footer-content (paralaksa) → content; footer-top → top; footer top → columns; footer-bottom [B] → bottom; mobile-links (Phone) → mobile links; mobile-meta (Phone) → mobile meta.
+- **Usunięte (0 odwołań):** na Home „trigger main-text drift start (phone)” `EPV5gjzSB` i „anchor page-top” `b7Jg4KaC8`, na Home About Test `nKiQZkmF6`.
+- **Zdjęty nieużywany Scroll Section (warstwy zostają):** `NIDGqjSho`, `rcotfbjpO`, `Gao9VgtXv`, `sVOemVdl1`, `HgzxSUhIL`, `jAZaYrdzh`, `jG6nsee3D`, `voa1lqFli` oraz kopie `yivHBGuOE`, `xtJvwfkDP`, `V4o9i3HtP`.
+- **Nowe nazwy Scroll Section:** zdjecie-pelne → photo-1 `hVlrURCLM`; zdjecie-pelne-2 → photo-2 `SUDQMp8ga`; zdjecie-pionowe → photo-vertical `yyrt9uIiW`; nazwa-pracy → title `gtjOA8qZZ`; gallery-przesuw → trigger-gallery-slide `bS76MTkLI`; gallery-koniec → trigger-gallery-end `kGPzSZPU7`; gallery2-dlugosc → trigger-gallery-length `KvSSCYqji`; locations-koniec → trigger-locations-end `Z9WQGTWHJ`; zakladki → tabs `s1nmhMSyG` (link na telefonie poprawiony).
+- Pozostałe triggery sterują animacją i zostają. Kod nie zależy od nazw (FooterReveal używa ID `ruXG2MEsM`).
+- **Do decyzji Piotra:** na liście prac na Work są warstwy ukryte na wszystkich szerokościach: curtain `VQeNYxDrF`, side `cq4sXRKa4`, photos `rARqY8Wli`, arrow `b1nz9_4Fn`, row hover old `U4igR1g1e`, bar line list `om5ycbTjT`.
+- **Sprawdzone:** cele efektów przed i po usunięciu triggerów bez różnic; zrzuty canvasu Home, Work (4 szerokości), strony pracy i About. **NIE sprawdzone w Preview** (brak przeglądarki): animacje przy scrollu i link do zakładek na telefonie.
+
+---
+
 ## 2026-12-31 - Przyciski: komponenty z wariantami i nowa strona Design „Buttony” (ED Official) - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 
 - **Prośba Piotra:** na stronie „Buttony” same aktualne przyciski, podobne w jednym rzędzie; wszystkie przyciski jako komponenty, podobne (np. ze strzałką po prawej) jako jeden komponent z wariantami, zgodnie z kursem Klika.

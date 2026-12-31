@@ -28,6 +28,13 @@ Desktop (breakpoint, stack pionowy)
 - Warstwy i sekcje nazywać opisowo (np. „hero”, „details”, „gallery”, „wrapper”).
 - Nagłówki: jeden H1 na stronę, bez przeskoków poziomów; ozdobne teksty jako P.
 
+## Nazwy warstw (Piotr, 2026-12-31)
+
+- Po angielsku, jak najkrócej, terminy z kursu (main, section, wrapper, trigger, anchor). Bez opisów w nawiasach i bez dopisków, co warstwa robi.
+- **Warstwy:** małe litery i spacje („hero section”, „photo wrapper”). **Komponenty i warianty:** Wielkie Litery („Work Tile”, „Default”). Breakpointy zostają (Desktop, Tablet, Phone).
+- „sticky” w nazwie tylko, gdy warstwa naprawdę się przykleja.
+- Scroll Section tylko tam, gdzie używa go efekt albo link; nazwa z łącznikami.
+
 ## Nazwy triggerów i anchorów (Piotr, 2026-12-28: „ujednolić teraz”)
 
 Zawsze po angielsku i małymi literami, na każdej stronie ED Official.
