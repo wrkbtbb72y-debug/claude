@@ -6955,3 +6955,6 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
 - Do wyrzucenia: ukryta instancja starego komponentu „hamburger” (M6zZu2sto, nazwa „null”) w navi-top; górna Navi-line (nfJXqgJk7, krycie 0 we wszystkich wariantach); nieużywane zmienne navi-top: Navi-main-padding, Line inset, Line padding, Padding, Links padding, Work aktywny, About aktywny; komponent „hamburger” (nK1yvWkfg), jeśli nigdzie indziej nieużywany.
 - Świadome odstępstwa od kursu (decyzje Piotra): menu tylko na wysokość linków (kurs: min. 100vh), bez blokady przewijania.
 - Czeka na decyzję Piotra.
+
+- 2026-12-31 (Piotr: „to zrób to”): 4 linki w menu telefonu (teksty fghWcklGk, SkLW3aObA, IyolojPS6, eKamnyEb1) mają znacznik p zamiast h1; wygląd bez zmian (Serif XL). Na stronie zostaje jeden H1.
+- 2026-12-31, styl linku a menu (sprawdzone w pełnych notatkach kursu): styl linku (M1 7.07, 7.12) jest do linków w tekście. Linki nawigacji kurs robi jako komponent „top nav element” z hoverem (M3 6.02), a na telefonie ten sam komponent dostaje wariant mobile: duży tekst bez responsywnego stylu, wysokość fit, zamiast hovera wariant pressed z kryciem 0,8 (M3 6.03). U nas pozycje menu telefonu to zwykłe ramki z linkiem, bez stanu pressed. Propozycja dla Piotra: jeden komponent „pozycja menu” (zmienne: napis, link) z wariantem pressed. Czeka na decyzję.
