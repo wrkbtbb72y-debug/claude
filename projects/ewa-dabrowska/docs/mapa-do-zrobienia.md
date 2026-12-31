@@ -10,9 +10,9 @@
 > Podział na „31.12” i „później” to propozycja Claude tam, gdzie Piotr nie podał terminu.
 > **[K nr]** = warunek zaliczenia KLIKA (`zaliczenie-klika.md`). **(st.)** = temat ze starszej listy, przypomniany 22.12.
 
-## Najważniejsze przed końcem 31.12 (stan 30.12)
-- **Piotr:** obejrzeć nową About i logo w pasku (na żywo od 30.12, 11:31); zgoda na ostatnią publikację późniejszych zmian; potem iPhone.
-- **Claude:** tytuły i opisy podstron, struktura i nazwy warstw, hover na pozostałych przyciskach, test 1920-390.
+## Najważniejsze przed końcem 31.12 (stan 31.12)
+- **Piotr:** obejrzeć nową About i logo w pasku (na żywo wersja z 30.12, 22:32); zgoda na ostatnią publikację późniejszych zmian; potem iPhone.
+- **Claude:** znaczniki paska i stopki, stopka jako komponent, wrappery, ostatnie kolory, nazwy warstw, hover na pozostałych przyciskach (warunki: `zaliczenie-klika.md`, 14 z 21 spełnione). Test 1920-390 zrobiony automatycznie 31.12.
 - **Ewa:** e-mail, zgoda na bio i opisy. Wiadomość do Ewy przygotowana 28.12, nie wiadomo, czy wysłana.
 
 ## Wykreślone od 28.12
