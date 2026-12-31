@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Work, Locations: pionowa krawędź na mapie na końcu sekcji (ED Official) - ✅ (decyzja koordynatora), NIEOPUBLIKOWANE
+
+- **Błąd:** gdy sekcja odjeżdżała, prawa połowa ostatniej mapy była rozjaśniona. „fade top” `eLr10pzEb` miał 20vh, więc trzymał się góry ekranu dłużej niż mapa (100vh).
+- **Zmiana:** `eLr10pzEb` wysokość 20vh → **100vh**, gradient kończy się na **20 %** zamiast 100 %. Wygląd paska ten sam, ale odjeżdża razem z mapą. Zmieniając wysokość paska, zmieniać teraz procent w gradiencie, nie wysokość warstwy.
+- **Cofnięcie:** wysokość 20vh, koniec gradientu 100 %.
+- **Sprawdzone w Preview:** 1200 i 810 px: krawędzi nie ma, kafelki gasną u góry jak wcześniej. Na telefonie pasek jest ukryty.
+- **Kolory po cofnięciu stylów (wpis niżej), Preview:** kafelki białe, tło szare i ciągłe, linie Practice na Home widoczne.
+
 ## 2026-12-31 - Ikony social mediów w stopce: krycie 60% (ED Official) - ✅ (Piotr), NIEOPUBLIKOWANE
 
 - Social Icon `fi0m2xv3L` ma nową zmienną **Icon Opacity** `mwsDfPOw8` (domyślnie 1). W Site Footer `pMQ_N0CpX` ustawiona na 0,6 (`wjCCAiVLd`, `LOfXUoSyt`); Home bez zmian (1).
