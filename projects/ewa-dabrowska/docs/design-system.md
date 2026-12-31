@@ -105,7 +105,7 @@ Tabela niżej opisuje głównie ED robocze.
 | `Black` token — `rgb(31,31,31)` (ID `0397fb76-20a8-4fdc-ba50-854349caca2b`) | tekst na jasnym tle | starszy token |
 | **Ink** `dLrIqbBXT` — `#000000` | tło strony, hero, About, logo w wariantach Black | token (2026-11-15) |
 | **Paper** `y2ty1fQ3X` — `#FFFFFF` | tekst/elementy na ciemnym, tło Projects | token |
-| **ED Official (31.12):** Paper `qchUt9AVM`, Paper 95 `k233EBzNw`, Paper 85 `bkqofWcnN`, Paper 20 `RVedph5zL`, Light Grey `R0erPbHMl` (240) | kafelki Locations, linie Practice, tło Locations | style |
+| **ED Official (31.12):** Paper `qchUt9AVM`, Paper 95 `k233EBzNw`, Paper 85 `bkqofWcnN`, Paper 20 `RVedph5zL`, Light Grey `R0erPbHMl` (240) | tylko Paper w użyciu; pozostałe cztery nie działały w Preview 31.12, nie podpinać bez sprawdzenia | style |
 | **Line** `Lgw6mIbcg` — `rgb(196,196,196)` | stopka, linie | token |
 | **Muted** `NidFX33fI` — `rgb(122,121,121)` | podpisy (preset Caption) | token |
 | `rgba(255,255,255,0.6)` | podtytuł hero | w presecie |

@@ -63,11 +63,11 @@ STAGES = [('Budowa stron', 'Home, Work, strona pracy i About stoją', 'done'),
 TERAZ = [
  ('1. Ty: obejrzyj i daj zgodę', 'Obejrzyj nową About i logo w pasku, są już na żywo. Na koniec potrzebna jest zgoda na ostatnią publikację, bo na żywo jest wersja z 30 grudnia, 22:32.', []),
  ('2. Ewa: trzy odpowiedzi', 'Prawdziwy e-mail, zgoda na bio i opisy prac. Większe zdjęcia mogą dojść po terminie.', []),
- ('3. Kurs: warunki spełnione', 'Wszystkie 21 warunków jest zrobionych w projekcie. Na żywo pojawią się po publikacji.', []),
+ ('3. Kurs: prawie komplet', '20 z 21 warunków jest zrobionych, a kolory prawie w całości. Na żywo pojawią się po publikacji.', []),
  ('4. Na koniec: test', 'Najpierw podgląd: stopka, pasek i przyciski. Szerokości od 1920 do 390 px sprawdzone automatycznie. Po publikacji obejrzyj stronę na komputerze i iPhonie, potem wyślij na zaliczenie.', []),
 ]
 # 21 warunków: 2 = spełniony, 1 = częściowo, 0 = brak
-KURS = {}
+KURS = {10: 'Kilka kolorów poza stylami'}
 KZERO = set()
 
 e = html.escape

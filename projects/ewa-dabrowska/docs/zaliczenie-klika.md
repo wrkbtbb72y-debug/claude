@@ -20,7 +20,7 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 
 | ✅ Spełnione | 🟡 Częściowo | ⬜ Nie zaczęte | ❓ Do sprawdzenia | Razem |
 |---|---|---|---|---|
-| 21 | 0 | 0 | 0 | 21 |
+| 20 | 1 | 0 | 0 | 21 |
 
 > Sprawdzony układ warstw i ustawienia, nie wygląd w podglądzie. Lista warunków pochodzi ze screena z 2026-11-15;
 > 22.12 nie dało się otworzyć strony Notion, żeby sprawdzić, czy coś się zmieniło.
@@ -53,7 +53,7 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 | 7 | Strona jest w pełni responsywna, przetestowana na rozdzielczości od 1920px do 390px. | ✅ | 2026-12-31: automatyczny test na żywej wersji z 30.12: Home, Work, About w 12 szerokościach, strona Kropemann w 8, od 1920 do 390 px, bez przewijania w bok | Wyglądu nie oceniano; po publikacji obejrzeć na komputerze i iPhonie (Safari niesprawdzone) |
 | 8 | Strona zawiera conajmniej 3 breakpointy. | ✅ | Desktop 1200 · Tablet 810 · Phone 390 (`framer-map.md`) | Nowe podstrony też z 3 breakpointami |
 | 9 | Utworzone są responsywne style tekstowe, pod które podpięte są warstwy tekstowe. | ✅ | ED Official: 8 stylów z rozmiarami D / T / P, wszystkie teksty podpięte (21.12, `design-system.md`) | Nowe teksty tylko z tych 8 stylów |
-| 10 | Utworzone są style kolorystyczne, pod które podpięte są warstwy wykorzystujące kolor. | ✅ | 2026-12-31: ręczne kolory ramek podpięte: Paper, Paper 95 / 85 / 20, Light Grey | Poza stylami celowo: rysunki SVG (w tym białe pnie brzóz na About) i przezroczyste gradienty (Locations, About) |
+| 10 | Utworzone są style kolorystyczne, pod które podpięte są warstwy wykorzystujące kolor. | 🟡 | 2026-12-31: większość pod stylami, biel w komponentach = Paper | Ręcznie: tło Locations, kafelki Locations, linie Practice (nowe style nie działały w Preview, cofnięte), gradienty, rysunki SVG |
 | 11 | Projekt musi zawierać komponenty – top-bar i footer, ujęte w Layout template. Więcej komponentów jest mile widziane. | ✅ | 2026-12-31: pasek `kXt1_NbzS` i stopka „Site Footer” `pMQ_N0CpX` w szablonie Navi-Footer | - |
 
 ### Efekty i animacje
