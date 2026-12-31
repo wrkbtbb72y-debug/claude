@@ -5,12 +5,6 @@
 >
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
-## Po oddaniu kursu: wiersze Practice na Home (pytanie Piotra 31.12, nic nie zmienione)
-
-- [ ] Do decyzji Piotra: padding góra/dół przenieść z ramek `text` na wiersze `row 1-4` (40 komputer i tablet, 28 telefon), a ramki `graphic` dać na Absolute (góra 0, dół 0, prawa 0, lewa = szerokość `text`: 280 / 264 / 200).
-  Obie zmiany razem: rysunki mają 64-78 px, napis ok. 37 px, więc przy samym paddingu na wierszu wiersze by urosły i każdy inaczej. Wysokość wiersza musi zostać taka sama, bo od niej zależy sticky cytatu (gap 207).
-  Zostawić wyrównujące paddingi w `graphic` (6 / 1 / 1 / 8). Polecenie Claude: tak, ale po oddaniu; kurs tego nie wymaga.
-
 ## Po porządkach w nazwach (31.12)
 
 - [x] Nazwy warstw po angielsku, zbędne triggery i Scroll Section usunięte (decisions.md 2026-12-31).
