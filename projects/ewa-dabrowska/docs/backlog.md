@@ -9,7 +9,8 @@
 
 - [x] Nazwy warstw po angielsku, zbędne triggery i Scroll Section usunięte (decisions.md 2026-12-31).
 - [ ] Preview: animacje przy scrollu na Home, Work, stronie pracy i About; link do zakładek na telefonie.
-- [ ] Piotr: czy usunąć warstwy listy na Work ukryte na wszystkich szerokościach (ID w decisions.md).
+- [x] Ukryte pozostałości listy na Work usunięte 31.12.
+- [ ] Usunąć komponenty Row Hover Old i Row Curtain razem ze stroną Mobile Bar Test.
 
 ## About: przegląd zbędnych warstw i układu (30.12; Piotr 14:44 „Tak” na A, zdjęcia i nazwy; reszta C po 31.12)
 

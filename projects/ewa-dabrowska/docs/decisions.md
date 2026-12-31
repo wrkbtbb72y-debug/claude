@@ -17,7 +17,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Zdjęty nieużywany Scroll Section (warstwy zostają):** `NIDGqjSho`, `rcotfbjpO`, `Gao9VgtXv`, `sVOemVdl1`, `HgzxSUhIL`, `jAZaYrdzh`, `jG6nsee3D`, `voa1lqFli` oraz kopie `yivHBGuOE`, `xtJvwfkDP`, `V4o9i3HtP`.
 - **Nowe nazwy Scroll Section:** zdjecie-pelne → photo-1 `hVlrURCLM`; zdjecie-pelne-2 → photo-2 `SUDQMp8ga`; zdjecie-pionowe → photo-vertical `yyrt9uIiW`; nazwa-pracy → title `gtjOA8qZZ`; gallery-przesuw → trigger-gallery-slide `bS76MTkLI`; gallery-koniec → trigger-gallery-end `kGPzSZPU7`; gallery2-dlugosc → trigger-gallery-length `KvSSCYqji`; locations-koniec → trigger-locations-end `Z9WQGTWHJ`; zakladki → tabs `s1nmhMSyG` (link na telefonie poprawiony).
 - Pozostałe triggery sterują animacją i zostają. Kod nie zależy od nazw (FooterReveal używa ID `ruXG2MEsM`).
-- **Do decyzji Piotra:** na liście prac na Work są warstwy ukryte na wszystkich szerokościach: curtain `VQeNYxDrF`, side `cq4sXRKa4`, photos `rARqY8Wli`, arrow `b1nz9_4Fn`, row hover old `U4igR1g1e`, bar line list `om5ycbTjT`.
+- **Usunięte z Work tego samego dnia** (ukryte na wszystkich szerokościach, 0 odwołań; Piotr: usuwać pozostałości): curtain `VQeNYxDrF`, side `cq4sXRKa4`, photos `rARqY8Wli`, arrow `b1nz9_4Fn`, row hover old `U4igR1g1e`, bar line list `om5ycbTjT`. Działający hover (Row Hover Below / Above) bez zmian. Komponenty Row Hover Old i Row Curtain są już tylko na stronie Mobile Bar Test; można je usunąć razem z nią.
 - **Sprawdzone:** cele efektów przed i po usunięciu triggerów bez różnic; zrzuty canvasu Home, Work (4 szerokości), strony pracy i About. **NIE sprawdzone w Preview** (brak przeglądarki): animacje przy scrollu i link do zakładek na telefonie.
 
 ---
