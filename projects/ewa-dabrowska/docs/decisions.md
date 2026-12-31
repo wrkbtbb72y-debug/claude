@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Stopka: wspólne paddingi na jednej warstwie (Site Footer, ED Official) - ✅ (pomysł Piotra), NIEOPUBLIKOWANE
+
+- **Układ:** Site Footer `pMQ_N0CpX` → `section` `gS_fWUptH` (dawniej „content”; tag section, tło, parallax, paddingi) → jeden `wrapper` `l0zS6JNJ7` (max 1600) → `top` `yFbuQXO8N` i `bottom` `cGUTeyn6G` bez paddingów, tła, przycinania i tagu section. Dawne dwa wrappery to teraz `columns` `vMbOkgHs1` i `rows` `gnzbteBvV`, bez max width.
+- **Paddingi (tylko na `section`):** Desktop 0/40/20, Tablet landscape 0/24/20, Tablet 0/24/16, Phone S 0/16/20 (góra / boki / dół). Górnego nie ma, bo `top` wypełnia wysokość i ustawia treść na środku.
+- Zrzuty 4 wariantów przed i po bez różnic. Ruch w Preview: sprawdza wątek o nazwach warstw.
+
+---
+
 ## 2026-12-31 - Work, Locations: pionowa krawędź na mapie na końcu sekcji (ED Official) - ✅ (decyzja koordynatora), NIEOPUBLIKOWANE
 
 - **Błąd:** gdy sekcja odjeżdżała, prawa połowa ostatniej mapy była rozjaśniona. „fade top” `eLr10pzEb` miał 20vh, więc trzymał się góry ekranu dłużej niż mapa (100vh).
