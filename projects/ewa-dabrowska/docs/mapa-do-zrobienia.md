@@ -12,7 +12,7 @@
 
 ## Najważniejsze przed końcem 31.12 (stan 31.12)
 - **Piotr:** obejrzeć nową About i logo w pasku (na żywo wersja z 30.12, 22:32); zgoda na ostatnią publikację późniejszych zmian; potem iPhone.
-- **Claude:** warunki kursu zrobione w projekcie 31.12, 20 z 21, kolory częściowo (`zaliczenie-klika.md`), do obejrzenia w Preview; Work i About mają własny tytuł i opis (31.12, nieopublikowane).
+- **Claude:** warunki kursu zrobione w projekcie 31.12, 20 z 21, kolory częściowo (`zaliczenie-klika.md`), do obejrzenia w Preview; Work i About mają własny tytuł i opis (31.12, opublikowane).
 - **Ewa:** e-mail, zgoda na bio i opisy. Wiadomość do Ewy przygotowana 28.12, nie wiadomo, czy wysłana.
 
 ## Wykreślone od 28.12

@@ -71,7 +71,7 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 
 | # | Wymaganie (dosłownie) | Stan | Dowód / gdzie to jest | Co jeszcze zrobić |
 |---|---|---|---|---|
-| 16 | Strona ma wypełnione pole Title i Description w Settings. | ✅ | 2026-12-31: tytuł i opis całej strony są, strona pracy ma własne z CMS | Work i About mają własne od 31.12 (nieopublikowane). Na żywo strona Kropemann miała opis ogólny, sprawdzić po publikacji |
+| 16 | Strona ma wypełnione pole Title i Description w Settings. | ✅ | 2026-12-31: tytuł i opis całej strony są, strona pracy ma własne z CMS | Work i About mają własne od 31.12 (opublikowane). Na żywo strona Kropemann miała opis ogólny, sprawdzić po publikacji |
 | 17 | Dodana jest favikona i Social Image. | ✅ | 2026-12-22: brak obu; 2026-12-25: favicon 6b-12 wgrany (jasny i ciemny), Social Image dalej brak; 2026-12-30: Social Image wgrany (złota twarz) | Pojawi się po publikacji |
 | 18 | Warstwy są ponazywane. | ✅ | 2026-12-31: strony, komponenty i szablony nazwane po angielsku (decisions.md) | Bez nazw tylko pojedyncze kreski w rysunkach i pola tekstowe |
 | 19 | Ustawione są znaczniki elementów header, nav, main, section, footer. | ✅ | 2026-12-31: `header` i `nav` w Navi Top, `nav` w Mobile Menu, `footer` w Site Footer | - |
@@ -80,7 +80,7 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 
 ## Lista sprawdzająca instruktora (Kamil Leśniak) - stosować przy każdej zmianie
 
-Źródło: jego pierwszy komentarz pod https://portal.klika.digital/c/zadanie-koncowe/surplus-magazine (23 czerwca), przepisany 2026-12-31 na prośbę Piotra. Tę samą listę wkleja pod innymi projektami. Stan Ewy: ED Official i żywa strona, 2026-12-31, tylko odczyt, **21 z 21** po poprawkach z 31.12 (ocena Claude; poprawki czekają na publikację). Nic nie poprawiano.
+Źródło: jego pierwszy komentarz pod https://portal.klika.digital/c/zadanie-koncowe/surplus-magazine (23 czerwca), przepisany 2026-12-31 na prośbę Piotra. Tę samą listę wkleja pod innymi projektami. Stan Ewy: ED Official i żywa strona, 2026-12-31, tylko odczyt, **21 z 21** po poprawkach z 31.12 (ocena Claude; poprawki opublikowane). Nic nie poprawiano.
 
 | Warunek (dosłownie) | Ewa | Uwagi |
 |---|---|---|
@@ -88,16 +88,16 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 | Projekt posiada przynajmniej jedną dodatkową podstronę | ✔ | |
 | Poprawna struktura: header / main / section / footer. | ✔ | żadna sekcja nie leży poza main |
 | Sekcje mają wrappery z max-width. | ✔ | |
-| Prawidłowa struktura semantyczna (H1, H2, p, itd.). | ✅ | Poprawione 31.12, nieopublikowane (decisions.md): teksty bez treści pod spodem to p. Hero na Home ma dwa H1 („Land-Art”, „& Sculpture”): wyjątek na życzenie Piotra |
+| Prawidłowa struktura semantyczna (H1, H2, p, itd.). | ✅ | Poprawione 31.12 (decisions.md): teksty bez treści pod spodem to p. Hero na Home ma dwa H1 („Land-Art”, „& Sculpture”): wyjątek na życzenie Piotra |
 | Pełna responsywność 1920 → 390 px. | ✔ | 11 szerokości bez przewijania w bok; iPhone / Safari niesprawdzone |
 | Zaaplikowane responsywne style tekstowe. | ✔ | każdy tekst ma styl |
-| Zaaplikowane style kolorystyczne. | ✅ | Poprawione 31.12, nieopublikowane: 9 stylów, szczegóły w decisions.md |
+| Zaaplikowane style kolorystyczne. | ✅ | Poprawione 31.12: 9 stylów, szczegóły w decisions.md |
 | Komponenty top-bar i footer w Layout template. | ✔ | |
 | Mikrointerakcje na hover dla buttonów. | ✔ | warianty hover w komponentach |
 | Min. 1 animacja Appear. | ✔ | |
 | Min. 1 animacja Scroll Animate / Scroll Transform. | ✔ | |
 | Dodatkowe animacje. | ✔ | |
-| Uzupełnione Title + Description. | ✅ | Work i About mają własne od 31.12 (nieopublikowane), strony prac z CMS; „Mr and Mrs Sponge” uzupełnione |
+| Uzupełnione Title + Description. | ✅ | Work i About mają własne od 31.12 (opublikowane), strony prac z CMS; „Mr and Mrs Sponge” uzupełnione |
 | Dodana favicon + social image. | ✔ | |
 | Warstwy sensownie nazwane. | ✔ | |
 | Poprawne znaczniki: header/nav/main/section/footer. | ✔ | |
