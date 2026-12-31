@@ -5,9 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2026-12-31 - Title i Description: jeden wspólny opis dla Home, Work i About (ED Official) - ✅ (Piotr 18:23: „chciałbym jednakowy opis do wszystkich podstron”)
-- Bez zmian we Framerze: Home, Work i About nie mają własnych pól, więc biorą tytuł i opis z ustawień całej strony. Osobnych tekstów dla Work i About nie proponować bez nowej prośby.
-- Strony prac: bez zmian, tytuł i opis z CMS (`Title (EN)`, `Short text`). **Otwarte:** czy one też mają mieć wspólny opis (Piotr zapytany). „Mr and Mrs Sponge” nie ma `Short text`.
+## 2026-12-31 - Title i Description: osobne dla Work i About (ED Official) - ✅ (Piotr 18:28: „dopisz, tylko powiedz mi potem jakie”), NIEOPUBLIKOWANE
+- Zastępuje decyzję z 18:23 (jeden wspólny opis). Zmienione tylko pola strony, wygląd bez zmian.
+- **Work:** „Selected Works | Ewa Dąbrowska” / „Selected works by Ewa Dąbrowska: land art, sculptures and installations made from alder branches, reed, willow and old upholstery foam, with a map of works on site.”
+- **About:** „About | Ewa Dąbrowska” / „Ewa Dąbrowska is a sculptor and land artist, a graduate of the Academy of Fine Arts in Warsaw. Read about her materials, media, biography and recognition.”
+- Home: bez zmian (tytuł i opis z ustawień strony). Strony prac: dalej z CMS (Piotr 18:26: zostają).
+- **„Mr and Mrs Sponge” - 🟡 propozycja, NIEWPISANA:** opis idzie z pola `Short text`, które widać też na stronie pracy (warstwa `statement`), więc czeka na „tak” Piotra: „A seated woman and a standing man holding hands, both stitched from old upholstery foam.”
 
 ## 2026-12-31 - Okładka 2800 x 1000 (osobna od obrazka do udostępniania) - gotowa, do oceny Piotra
 - Prośba Piotra: strona, na którą wrzuca okładkę, przyjmuje tylko szeroki kadr ze screena (ramka ok. 1217 x 433 px, czyli ok. 2,8:1). Której strony dotyczy, nie potwierdził (przypuszczenie: post na portalu kursu).
