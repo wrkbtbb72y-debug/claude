@@ -7248,3 +7248,18 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
 - **Do sprawdzenia po publikacji:** czy „& Sculpture” nie znika przy 1200 i 810 px (w Preview nie da się tego zmierzyć klatka po klatce; na 10 zrzutach napis był zawsze widoczny).
 - 2026-12-31 (Piotr, głosowo, po wstawieniu nowego logo 160 px): logo i plus na telefonie na tej samej wysokości co na tablecie. Pomiar w Preview: telefon i tablet portretowy miały litery ok. 2,5 px niżej niż tablet landscape (900-1199) i komputer. Wyrównane do nich: top bar EOswnJHp0 i top bar black nv0FQV2dH padding 8 8 0 16; Tablet (HP104kvZBk71iw8WZV, iujMKOJjeOql3zzsY8) ryD_p_NYA 8 24 0 24 (jak landscape). Teraz od góry ekranu do liter logo ok. 26 px na wszystkich szerokościach (zastępuje 28), brak skoku przy 809/810, 899/900 i 1200. W menu dalej ok. 24 px od liter logo do pierwszej kreski: links Zg0L9qdXM top 70, sheet xIuV4CSs1 -419 / 419 (otwarte translateY 419), top bar black top 419 (otwarte -419).
 - 2026-12-31 (Piotr): odstęp między linkami w Navi Top (VyGydYDfE) 44 px na komputerze i obu tabletach, we wszystkich szablonach (było 40).
+
+## 2026-12-31 - Logo jako maska SVG, jak w kursie (ED Official, nieopublikowane)
+
+- **Piotr:** logo jest ustalone; wrzucić je tak, jak każe kurs: ramka wielkości pliku SVG z maską, ta sama wielkość, identyczna grubość linii, dalej zmienia kolor (białe / czarne).
+- Kurs to potwierdza: lekcja 6.09, sposób 2 (ramka wielkości SVG, Fill w kolorze, Styles → Mask → Image, zablokowane proporcje).
+- Plik `content/logo/logo-navi-maska-2026-12-31.svg` (160 × 26, linie zamienione na kontur). Ramki `CyqmIFAYB`, `pd_YS2gVy`, `qbA_QVJUr`. Repliki wariantów nie dziedziczyły maski i Fill, trzeba je ustawiać w każdym wariancie osobno.
+- **Grubość linii:** porównanie z wersją z linii w Framerze, 1x / 2x / 3x, jasne i ciemne tło: ilość „tuszu” różni się o 0,2-1,5 %, czyli w granicach wygładzania krawędzi. Pliki porównane w powiększeniu 10x: różnica 0,8 %.
+- Preview: 1200, 810, 393 (także otwarte menu), 320; białe na ciemnym hero, czarne na jasnej sekcji i w menu.
+- **Nieużywane rzeczy, czekają na „tak” Piotra (sprawdzone po ID):**
+  - tylko na stronie testowej: strona Mobile Bar Test `COw38zaPa`, szablon Navi-Footer Test `Jsc7TjAjk`, komponenty Navi Top Mobile Test `UmvXYLdqL`, Row Hover Old `C4xY4LEcY`, Row Curtain `y1tAX1jJE`;
+  - Hamburger `nK1yvWkfg` (ukryty we wszystkich wariantach Navi Top, `M6zZu2sto`);
+  - style linków: Hero CTA Link `yoqWV7iY_`, Back Link `d0WMtOXWj`, Sans Link Underline `HRmu0PwHt`;
+  - 7 niepodpiętych zmiennych w Navi Top: `iPVVI4H7j`, `dw49snJXC`, `nsIY3j0Ak`, `rMo2Oetwo`, `XYVWdtE4n`, `mA6kZD9vq`, `ItyQbQ2SQ`;
+  - ukryte wszędzie: logo w Footer Bar `vhhT3cajJ`, back to top w Site Footer `EFNkdmJSR`, pin w Location Tile `SqbzrApU1`, na About numery 01-04 (`XU2WFKWBL`, `JZGdABt9v`, `kIQE0tRx2`, `AEC8kvZit`) i pusty quote track `LD6cr7yb8`.
+- Osobne pytanie: komponent Logo `iJ6aoOfi7` z linii. Nie do usunięcia: komponenty Graphic (oryginały na „grafiki”, zasada z 26.12), warianty „Variant” w przyciskach (hover / pressed), `nav line` `nfJXqgJk7` (niewidoczna, ale trzyma wyśrodkowanie paska).
