@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - ED Official opublikowane 18:32 UTC na polecenie Piotra („No super, opublikuj”, jednorazowo) - ✅
+- W tej publikacji nowe były tylko: tytuł i opis Work i About oraz opis „Mr and Mrs Sponge”. Pozostałe dzisiejsze zmiany były już na żywo (lista zmian Framera przed publikacją miała 3 pozycje), więc dopiski NIEOPUBLIKOWANE przy wpisach z 31.12 poniżej są nieaktualne.
+- Sprawdzone na żywo, 1200 i 390: Home, Work, About, strona Sponge; tytuły, opisy, obrazek do udostępniania 1200 x 630 z makiety Piotra; „& Sculpture” widoczne przy zmianie szerokości 1200 → 390 → 1200 (też 811 / 809). Safari i iPhone niesprawdzone.
+- Tuż po publikacji strona pracy przy pierwszym wejściu oddaje przez chwilę ogólny tytuł i opis, potem własny (stąd wcześniejsza uwaga o Kropemann). To nie błąd.
+
 ## 2026-12-31 - Title i Description: osobne dla Work i About (ED Official) - ✅ (Piotr 18:28: „dopisz, tylko powiedz mi potem jakie”), NIEOPUBLIKOWANE
 - Zastępuje decyzję z 18:23 (jeden wspólny opis). Zmienione tylko pola strony, wygląd bez zmian.
 - **Work:** „Selected Works | Ewa Dąbrowska” / „Selected works by Ewa Dąbrowska: land art, sculptures and installations made from alder branches, reed, willow and old upholstery foam, with a map of works on site.”
