@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Home, hero: tytuł wrócił na dawną wysokość (ED Official) - ✅ (zgłoszenie Piotra 15:02: „Tekst główny na Home, na sekcji Intro, poszedł sporo w górę”), NIEOPUBLIKOWANE
+
+- **Przyczyna:** w hero doszła dziś ramka `text` `FgAUdcAL9` wokół `text group` `tDQIwBjha`, ze stałą wysokością 306 px i treścią przy górnej krawędzi. Na telefonie tytuł ma tylko 158 px, więc stał ok. 74 px za wysoko, na tablecie ok. 25 px, na komputerze 4 px. Kto dodał ramkę: nieustalone (brak wpisu w notatkach). Błąd był też na opublikowanej stronie.
+- **Naprawa:** wysokość ramki `FgAUdcAL9` 306 px → **auto (Fit)**. Ramka zostaje. Stwór, odstępy i animacje bez zmian. Cofnięcie: 306 px.
+- **Zasada:** ramki z tekstem w hero mają wysokość Fit, bo tytuł jest wyśrodkowany w pionie i ma inną wysokość na każdej szerokości.
+- Napis „A multidisciplinary art…” w sekcji z kafelkami sprawdzony na żywej stronie na 6 rozmiarach ekranu: stoi na środku, bez zmian.
+
+---
+
 ## 2026-12-31 - Usunięta próbna kopia Home `/home-about-proba` (ED Official) - ✅ (Piotr 15:01), NIEOPUBLIKOWANE
 
 - Usunięta strona `XSTs4AZ7j` i komponent „Read More Underline” `PKoVxxhqI`, używany już tylko na niej (na Home jest „Arrow Button” `wci2F3QUS`).
