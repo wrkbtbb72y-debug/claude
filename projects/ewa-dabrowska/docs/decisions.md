@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Nagłówki według listy instruktora (ED Official) - ✅ (Piotr: „Zróbmy to wszystko po kolei razem”, punkt 1), NIEOPUBLIKOWANE
+
+- **Home, H1:** jeden pełny „Land-Art & Sculpture”: niewidoczny tekst `heading full` `fvh4HicdX` w `text group` `tDQIwBjha` (absolute, krycie 0, bez klikania), ten sam sposób co w Heading Lines Load. Widoczne linie `tzLoNX_Bq` i `vpPlstIgh` to teraz p z ariaHidden, bo mają osobne maski i animacje. Przy zmianie tekstu w hero zmienić też `heading full`.
+- **Nagłówek → p** (nie mają treści pod spodem), we wszystkich wariantach: External Link `L7BjRWJ99`, Project Link `gJBLC1LKu`, Footer Bar `sFTQG3eDi`, Row Hover Above `j4dMI19VL` i Below `DIYty73hC`, zdanie na About `AlfZE11Gg`.
+- Stopka „Get in touch” `UBb9ke2Vq`: h3 → h2 (osobna sekcja). Practice na Home bez zmian (h2 + 4 × h3).
+- Style tekstu bez zmian. Zrzuty hero przed i po na 1200 / 810 / 390 bez różnic; animacja wejścia obejrzana w podglądzie na telefonie, na komputerze obejrzany stan końcowy.
+- Zauważone, było już wcześniej (też na żywej stronie): w bardzo wysokim oknie od 1200 px (np. 1200 × 1577) Stwór zasłania „&” i część „Explore Works”. Nie ruszane.
+
+---
+
 ## 2026-12-31 - Home, hero: tytuł wrócił na dawną wysokość (ED Official) - ✅ (zgłoszenie Piotra 15:02: „Tekst główny na Home, na sekcji Intro, poszedł sporo w górę”), NIEOPUBLIKOWANE
 
 - **Przyczyna:** w hero doszła dziś ramka `text` `FgAUdcAL9` wokół `text group` `tDQIwBjha`, ze stałą wysokością 306 px i treścią przy górnej krawędzi. Na telefonie tytuł ma tylko 158 px, więc stał ok. 74 px za wysoko, na tablecie ok. 25 px, na komputerze 4 px. Kto dodał ramkę: nieustalone (brak wpisu w notatkach). Błąd był też na opublikowanej stronie.
