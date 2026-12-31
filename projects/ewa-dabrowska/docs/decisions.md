@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Assets: porządek w folderach, style tekstu w jednym miejscu (ED Official) - ✅ (prośby Piotra 17:34-17:35), NIEOPUBLIKOWANE
+- Zmienione tylko położenie w folderach. Wygląd, nazwy komponentów i przypisania stylów bez zmian (671 przypisań poprawnych; 4 strony obejrzane na zrzutach z canvasu, komputer i telefon; nie w Preview).
+- **Stylów tekstu jest 12 i wszystkie są używane.** Żaden nie ma w nazwie „roboczy”, żadnego nie usunięto. Leżą w „Text Styles” `IbsTOZFdo` w kolejności: Serif XXL, XL, L, M, S, S Link, XS, Sans Medium, Sans S, Sans Buttons, Sans Buttons Medium, Sans Link. Puste podfoldery „Headings” i „Body” usunięte.
+- **„fonty robocze”** `cMbWcaX_C` (teraz na końcu Assets) trzyma 35 wpisów bez nazwy: tabletowe i telefonowe rozmiary po 19 dawno usuniętych stylach. Nic ich nie używa. API nie pozwala ich usunąć; wpisy skasowane 28.12 z Assets wróciły, więc zamiast kasować są schowane w folderze. Odtworzenie stylu głównego o tym samym ID też nie działa (Framer nadaje nowe ID). Zapis rozmiarów: wpis „2026-12-28 - Assets: nieużywane style tekstu”.
+- **Components:** Navigation (z szablonem Navi-Footer), Text Animations (dawny pusty „Home” `ti5szkHL7`: Heading Lines Load / Scroll, Lead Word), Footer, Smooth scroll & Video, Work, Buttony, **Grafiki** `Xi_YK8YKz` (22 „Graphic …”, Ear of Grain, Ewa and Trees, Practice Snail, Tile Graphic). Link Styles: 3. Colors: 9.
+- Pliki kodu (FooterReveal, SlonecznyStworKursor, EwaGlowaKursor) nieruszone, bo zmiana ścieżki może zerwać powiązanie.
+- **Gdzie są style:** XXL Home (hasło) · XL About, tytuły stron (Heading Lines Load), menu telefonu · L About, Work, strona pracy, stopka, Tab, Project Link · M Home, About, strona pracy, Location · S Home, About, Work, zakładki, External Link · S Link External Link · XS About, strona pracy (opisy) · Sans Medium Work · Sans S podpisy i drobny tekst wszędzie · Sans Buttons przyciski, menu, stopka · Sans Buttons Medium View Tab (aktywna Grid / List) · Sans Link stopka, External Link.
+- **Propozycja, NIEZROBIONE (czeka na Piotra), 12 → 9:** Sans Buttons Medium → Sans Medium (Grid / List o 1 px większe na tablecie i telefonie); Serif S Link → Serif S + styl linku (wygląd bez zmian, do sprawdzenia); Sans Link → Sans Buttons + styl linku (te linki o 1 px mniejsze na tablecie i telefonie).
+
+---
 ## 2026-12-31 - Strona Design „Buttony” bez dodatkowych ramek (ED Official) - ✅ (Piotr)
 
 - Przyciski leżą luzem w rzędach (siatka 5 kolumn, odstęp 20, między rzędami 48), wyrównane do lewej kolumny. 17 ramek „… tile” usuniętych, komponenty bez zmian.
