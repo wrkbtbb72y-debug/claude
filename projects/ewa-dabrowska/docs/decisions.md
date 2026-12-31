@@ -7215,3 +7215,12 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
   - Menu Item, wariant Zwykły DXMfKpOYX: padding 20 0 16 0 (było 16 0 16 0; nad napisem było wizualnie ok. 24 px, pod ok. 26,5, przez zapas fontu; teraz ok. 28 nad, 26,5 pod);
   - pod ostatnią kreską 12 px białego tła (było 16);
   - links Zg0L9qdXM top 69, wys. 349, padding 0 16 12 16; sheet xIuV4CSs1 top -418 / wys. 418 (otwarte translateY 418); top bar black top 418 (otwarte translateY -418). Wszystko też w replikach Open. Sprawdzone w Preview 393 i 809/810.
+
+## 2026-12-31 - Hero na Home: drżenie i znikanie napisu przy zmianie rozmiaru okna
+
+- **Piotr:** przy skalowaniu napis i stwór „cały czas drgają”, coś „znika, pojawia się”.
+- **Ciągłe drżenie = podgląd Framera.** Na nagraniu z 17:03 cała zawartość (napis i stwór razem) przeskakuje na pojedyncze klatki o 3-6 px, bo Preview środkuje okno, a strona w środku dogania je klatkę później. Na opublikowanej stronie pomiar klatka po klatce (szerokość 1500-1410, wysokość 800-710, u góry i po przewinięciu) nie pokazał drgań ani zmian krycia. Mierzone w Chromium, nie w Safari.
+- **Znikanie „& Sculpture” = prawdziwy błąd, także na żywo:** przy przejściu przez 1200 i 810 px Framer budował ten napis od nowa i na klatkę ustawiał go 200 px niżej, pod maską. Powód: Tablet miał osobną wartość animacji wejścia (y 217,39 zamiast 200).
+- **Poprawka:** `resetOverrides` na `pQ60RKsXovpPlstIgh`, czyli y 200 wszędzie. Skala 0,92 na Tablecie i układ bez zmian. Różnica w animacji wejścia: start o 16 px bliżej, i tak schowany pod maską.
+- **Zasada:** nie dawać innych wartości Appear na poszczególnych breakpointach, bo element jest budowany od nowa przy zmianie szerokości.
+- **Do sprawdzenia po publikacji:** czy „& Sculpture” nie znika przy 1200 i 810 px (w Preview nie da się tego zmierzyć klatka po klatce; na 10 zrzutach napis był zawsze widoczny).
