@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Okładka 2800 x 1000 (osobna od obrazka do udostępniania) - gotowa, do oceny Piotra
+- Prośba Piotra: strona, na którą wrzuca okładkę, przyjmuje tylko szeroki kadr ze screena (ramka ok. 1217 x 433 px, czyli ok. 2,8:1). Której strony dotyczy, nie potwierdził (przypuszczenie: post na portalu kursu).
+- Figma „E.D. Web”, strona `1211:32`, ramka `1233:2`: zdjęcie `1233:3`, przyciemnienie `1233:4` (zablokowane), teksty `1233:5` i `1233:6`. Plik: folder projektu `ewa-dabrowska/okladka-2026-12-31/okladka-2800x1000.jpg` (eksport ramki 1:1).
+- Zdjęcie było za wąskie: tło z lewej poszerzone drzewami z prawej strony tego samego zdjęcia (bez AI), skrypt `tools/social-image/okladka-tlo.py`.
+
 ## 2026-12-31 - Assets: porządek w folderach, style tekstu w jednym miejscu (ED Official) - ✅ (prośby Piotra 17:34-17:35), NIEOPUBLIKOWANE
 - Zmienione tylko położenie w folderach. Wygląd, nazwy komponentów i przypisania stylów bez zmian (671 przypisań poprawnych; 4 strony obejrzane na zrzutach z canvasu, komputer i telefon; nie w Preview).
 - **Stylów tekstu jest 12 i wszystkie są używane.** Żaden nie ma w nazwie „roboczy”, żadnego nie usunięto. Leżą w „Text Styles” `IbsTOZFdo` w kolejności: Serif XXL, XL, L, M, S, S Link, XS, Sans Medium, Sans S, Sans Buttons, Sans Buttons Medium, Sans Link. Puste podfoldery „Headings” i „Body” usunięte.
