@@ -28,7 +28,7 @@ Albo otwórz ten plik — **Podsumowanie** i **Do zrobienia** są na górze.
 ### Do zrobienia
 
 1. Obejrzeć w Preview: stopka, pasek nad stopką, Contact, Back to top, hover przycisków, menu telefonu (31.12 niesprawdzone w Preview).
-2. Publikacja, tylko na polecenie Piotra (na żywo wersja z 30.12, 22:32, bez tych poprawek).
+2. Opublikowane 31.12 o 14:03; Contact, Back to top, pasek i Locations sprawdzone na żywo na 1200 px.
 3. Oddanie: sposób i godzina nieznane, sprawdza Piotr.
 
 Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i About, mail w stopce (e.dabrowska@mail.com).

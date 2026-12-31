@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - ED Official opublikowane o 14:03 (nie przez Claude z wątku kursu); sprawdzenie na żywo
+
+- Znacznik na stronie: „Published Dec 31, 2026, 1:03 PM UTC”. Kto opublikował: nieustalone (komunikat edytora „A collaborator published this project”). Wersja zawiera dzisiejsze poprawki pod kurs.
+- **Sprawdzone automatycznie na żywo, 1200 px, Chromium:** Home, Work, About mają `header`, `nav`, `main`, `section`, `footer`; Contact przewija do stopki, Back to top wraca na górę; w hero Home pasek jest biały; tło i kafelek Locations na Work poprawne. Telefon, tablet, Safari i strony prac po tej publikacji: niesprawdzone.
+- „Ciemny pasek na ciemnych sekcjach Home” to fałszywy alarm: Preview otwarte linkiem z `view=preview` bierze domyślne wartości szablonu. Preview otwierać przyciskiem play z canvasu.
+- Nowe style kolorów (Light Grey, Paper 95 / 85 / 20) są poprawnie zdefiniowane na żywej stronie, więc błąd w Locations dotyczył raczej samego Preview.
+
+---
+
 ## 2026-12-31 - Stopka: wspólne paddingi na jednej warstwie (Site Footer, ED Official) - ✅ (pomysł Piotra), NIEOPUBLIKOWANE
 
 - **Układ:** Site Footer `pMQ_N0CpX` → `section` `gS_fWUptH` (dawniej „content”; tag section, tło, parallax, paddingi) → jeden `wrapper` `l0zS6JNJ7` (max 1600) → `top` `yFbuQXO8N` i `bottom` `cGUTeyn6G` bez paddingów, tła, przycinania i tagu section. Dawne dwa wrappery to teraz `columns` `vMbOkgHs1` i `rows` `gnzbteBvV`, bez max width.
