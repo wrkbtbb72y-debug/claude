@@ -217,7 +217,7 @@ Przyjęte przez Piotra 2026-12-24: wszystkie zasady z lekcji Klika 7.07 i 7.08 o
 | External Link | `qlfkiMeCo` | Title, Map Bubble |
 | Project Link | `at6uL9wEd` | Previous, Next |
 | Back to Top | `ymgrea87s` | Default |
-| Social Icon | `fi0m2xv3L` | Facebook, Instagram (zmienna Icon Opacity: stopka 0,6, Home 1) |
+| Social Icon | `fi0m2xv3L` | Facebook, Instagram (zmienna Icon Opacity: stopka 0,8, Home 1) |
 | Copy Email Button | `pbBiJejav` | Default, Copied (+ dotyk) |
 | View Tab | `FqrLWyQt0` | Inactive, Active (+ stany przejściowe; pressed na Inactive i Hover) |
 | Nav Link, pozycja menu | `NPrBuaq0c`, `nbbRP38xG` | wątek o pasku nawigacji |

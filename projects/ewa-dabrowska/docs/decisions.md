@@ -13,10 +13,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Sprawdzone w Preview:** 1200 i 810 px: krawędzi nie ma, kafelki gasną u góry jak wcześniej. Na telefonie pasek jest ukryty.
 - **Kolory po cofnięciu stylów (wpis niżej), Preview:** kafelki białe, tło szare i ciągłe, linie Practice na Home widoczne.
 
-## 2026-12-31 - Ikony social mediów w stopce: krycie 60% (ED Official) - ✅ (Piotr), NIEOPUBLIKOWANE
+## 2026-12-31 - Ikony social mediów w stopce: krycie 80% (najpierw 60%) (ED Official) - ✅ (Piotr), NIEOPUBLIKOWANE
 
-- Social Icon `fi0m2xv3L` ma nową zmienną **Icon Opacity** `mwsDfPOw8` (domyślnie 1). W Site Footer `pMQ_N0CpX` ustawiona na 0,6 (`wjCCAiVLd`, `LOfXUoSyt`); Home bez zmian (1).
-- Hover w stopce: Hover Color zmieniony z Text Grey na Night, krycie 100%, czyli ikona ciemnieje. Powód (wybór Claude): szary hover byłby prawie nie do odróżnienia od Night 60%. Pressed: to samo z kryciem 0,8.
+- Social Icon `fi0m2xv3L` ma nową zmienną **Icon Opacity** `mwsDfPOw8` (domyślnie 1). W Site Footer `pMQ_N0CpX` ustawiona na 0,8 (Piotr 12:46: „daj 80%”, wcześniej 0,6) (`wjCCAiVLd`, `LOfXUoSyt`); Home bez zmian (1).
+- Hover w stopce: Text Grey, krycie 100% (ikona szarzeje, jak przed zmianą krycia); pressed: to samo z kryciem 0,8. Ciemniejący hover (Night), ustawiony na chwilę przy 60%, wycofany: przy 80% wciśnięcie wyglądałoby tak samo jak spoczynek.
 - Ikony widać tylko w wariancie Phone S; na większych szerokościach są napisy Instagram i Facebook, bez zmian. Hover i pressed NIE sprawdzone w Preview.
 
 ## 2026-12-31 - Poprawki pod warunki kursu: stopka jako komponent, znaczniki, wrappery, kolory (ED Official) - ✅ (Piotr wybrał „Tak, zrób wszystkie cztery”), NIEOPUBLIKOWANE
