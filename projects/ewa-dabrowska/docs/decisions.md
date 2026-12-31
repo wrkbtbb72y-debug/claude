@@ -7,12 +7,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ## 2026-12-31 - Home, Practice: paddingi na wierszach, grafiki na absolute (ED Official) - ✅ (pomysł Piotra, „zrób” 14:13), NIEOPUBLIKOWANE
 
-- Wiersze `row 1-4` (`XGAIvuQ9w`, `ciV6C2k4m`, `ghMBykLox`, `ZdBuDcrn9`): padding góra/dół 40 na wszystkich szerokościach (telefon był 28; Piotr 14:21: „na mobile … tez 40px”; wiersz na telefonie ma teraz ok. 111 px zamiast 87). Ramki `text` mają teraz padding 0.
+- Wiersze `row 1-4` (`XGAIvuQ9w`, `ciV6C2k4m`, `ghMBykLox`, `ZdBuDcrn9`): padding góra/dół **60 na komputerze i tablecie (Piotr 14:26), 40 na telefonie** (wcześniej 40 / 40 / 28; Piotr 14:21: „na mobile … tez 40px”; wiersz na telefonie ma teraz ok. 111 px zamiast 87). Ramki `text` mają teraz padding 0.
 - Ramki `graphic` (`DYf_JZBK6`, `jaPxe80yL`, `qFg0hhhyh`, `sDQSi1P2m`): Absolute, góra / prawa / dół 0, lewa = szerokość `text`: 280 / 264 / 200. Zmiana szerokości `text` = zmienić też lewą.
   Paddingi wyrównujące w `graphic` (wpis 2026-12-30) bez zmian. Dlaczego absolute: rysunki (64-78 px) są wyższe od napisu i rozepchnęłyby wiersze.
 - Wygląd bez zmian: wymiary i pozycje przed i po identyczne na 3 szerokościach. Preview: 1200 (sticky cytatu, ruch rysunków), 810, 390.
 - **Ramki `graphic` zostają (Piotr, 14:21: „niech zostana”).** Dają rysunkom wspólną oś na każdej szerokości i trzymają korektę w pionie oraz Aria Hidden. Nie usuwać przy porządkach w warstwach.
 - Preview po otwarciu może pokazać poprzednią wersję: po zmianie kliknąć odświeżenie. Po odświeżeniu sprawdzone 1200, 810 i 390.
+- Razem z paddingiem 60 zmieniony gap w `Gao9VgtXv` (sticky cytatu, tylko Desktop): 207 → **227**, bo środek napisu „Land Art & Happenings” zszedł o 20 px. Reguła: padding wiersza +/- X = gap +/- X. Wiersz ma teraz ok. 156 px.
 - Strona próbna `/home-about-proba` nietknięta.
 
 ## 2026-12-31 - ED Official opublikowane o 14:03 (nie przez Claude z wątku kursu); sprawdzenie na żywo
