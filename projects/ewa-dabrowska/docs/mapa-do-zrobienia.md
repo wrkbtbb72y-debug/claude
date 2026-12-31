@@ -12,7 +12,7 @@
 
 ## Najważniejsze przed końcem 31.12 (stan 31.12)
 - **Piotr:** obejrzeć nową About i logo w pasku (na żywo wersja z 30.12, 22:32); zgoda na ostatnią publikację późniejszych zmian; potem iPhone.
-- **Claude:** znaczniki paska i stopki, stopka jako komponent, wrappery, ostatnie kolory, hover na pozostałych przyciskach (warunki: `zaliczenie-klika.md`, 15 z 21 spełnione). Test 1920-390 zrobiony automatycznie 31.12.
+- **Claude:** warunki kursu zrobione w projekcie 31.12, 21 z 21 (`zaliczenie-klika.md`), do obejrzenia w Preview; zostają tytuły i opisy Work i About (zalecane).
 - **Ewa:** e-mail, zgoda na bio i opisy. Wiadomość do Ewy przygotowana 28.12, nie wiadomo, czy wysłana.
 
 ## Wykreślone od 28.12

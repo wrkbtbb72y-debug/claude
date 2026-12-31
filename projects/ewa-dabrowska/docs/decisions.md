@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Poprawki pod warunki kursu: stopka jako komponent, znaczniki, wrappery, kolory (ED Official) - ✅ (Piotr wybrał „Tak, zrób wszystkie cztery”), NIEOPUBLIKOWANE
+
+- **Stopka:** ramka `Ov5Codofq` zamieniona w komponent **Site Footer** `pMQ_N0CpX`, instancja w szablonie Navi-Footer `cabHCxLth` (100vh, min 670, z-index 4). Warianty: Desktop `ivgnwifXs`, Tablet landscape `rb4EM_uaR`, Tablet `JO_2ZYh9I`, Phone S `LAA4NYKzf`. **Stopkę edytować teraz w komponencie; dawne ID warstw stopki w starszych notatkach nie działają.** Back to top: zmienna `vxmkm4H8T` podpięta do zmiennej szablonu `FBzsbSnLS`.
+- **Znaczniki:** `header` na Navi Top (warianty dziedziczą), `nav` na `PP8shdn4Z` i na links w Mobile Menu `Zg0L9qdXM`, `footer` na Site Footer.
+- **Wrappery:** max width 1600 na wrapperach zamiast 1680 na sekcjach: Work `qAQdiN2pn` (w środku intro hero i view switch), stopka `vMbOkgHs1` i `gnzbteBvV`. Szerokość treści bez zmian.
+- **Nowe style kolorów:** Paper 95 `k233EBzNw`, Paper 85 `bkqofWcnN` (kafelki Locations), Paper 20 `RVedph5zL` (linie Practice), Light Grey `R0erPbHMl` (tło Locations). Biel w komponentach = Paper `qchUt9AVM`.
+- **Sprawdzone na zrzutach:** stopka na 4 szerokościach i intro Work bez zmian wyglądu, Home (telefon), About i strona pracy (komputer) poprawne. **Niesprawdzone w Preview:** ruch stopki, pasek nad stopką, klik Contact i Back to top. Cele Contact to „anchor contact” na stronach, nie w stopce, więc zostały.
+- Próbne szablony i strony (pasek telefon, home-about-proba) bez poprawek kolorów.
+
+---
+
 ## 2026-12-31 - Nazwy warstw po angielsku i przegląd triggerów (ED Official) - ✅ (prośba Piotra), NIEOPUBLIKOWANE
 
 - **Prośba Piotra:** wszystkie nazwy warstw po angielsku, jak najkrótsze, terminy z kursu, bez opisów w nawiasach; usunąć niepotrzebne triggery, Scroll Section i małe puste warstwy.

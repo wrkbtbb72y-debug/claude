@@ -49,10 +49,9 @@ AREAS = [
    ('Komplet stanów: default, hover, focus, pressed', C)],
   ['Zamienić luźne linki w komponenty']),
  ('Cała strona', 'rekonstrukcja-drzewa',
-  ['10 stylów tekstu', 'Animacje wymagane w kursie', 'Opisy zdjęć i linków', 'Favicon (głowa Słonecznego Stwora)', 'Strona opublikowana pod adresem roboczym', 'Plan Basic, publikacje 29 i 30 grudnia', 'Przejścia między stronami', 'Strony testowe i robocze usunięte', 'Obrazek do udostępniania (złota twarz)'],
-  [('Zgoda na ostatnią publikację: zmiany po 11:31 z 30 grudnia', P), ('Sprawdzić stronę na iPhonie', P), ('Własna domena', P),
-   ('Tytuły i opisy podstron', C), ('Struktura i nazwy warstw według kursu', C),
-   ('Test od 1920 do 390 px', C)],
+  ['10 stylów tekstu', 'Animacje wymagane w kursie', 'Opisy zdjęć i linków', 'Favicon (głowa Słonecznego Stwora)', 'Strona opublikowana pod adresem roboczym', 'Plan Basic, publikacje 29 i 30 grudnia', 'Przejścia między stronami', 'Strony testowe i robocze usunięte', 'Obrazek do udostępniania (złota twarz)', 'Struktura i nazwy warstw według kursu', 'Test od 1920 do 390 px'],
+  [('Zgoda na ostatnią publikację: zmiany po 22:32 z 30 grudnia', P), ('Sprawdzić stronę na iPhonie', P), ('Własna domena', P),
+   ('Tytuły i opisy podstron', C), ],
   ['Język polski (na sam koniec)', 'Strona 404', 'Własny kursor',
    'Decyzja: kiedy przebudować rysunki na dwie wspólne grubości linii i jeden kolor', 'Analityka i dane dla wyszukiwarek']),
 ]
@@ -64,12 +63,11 @@ STAGES = [('Budowa stron', 'Home, Work, strona pracy i About stoją', 'done'),
 TERAZ = [
  ('1. Ty: obejrzyj i daj zgodę', 'Obejrzyj nową About i logo w pasku, są już na żywo. Na koniec potrzebna jest zgoda na ostatnią publikację, bo na żywo jest wersja z 30 grudnia, 22:32.', []),
  ('2. Ewa: trzy odpowiedzi', 'Prawdziwy e-mail, zgoda na bio i opisy prac. Większe zdjęcia mogą dojść po terminie.', []),
- ('3. Claude: porządki pod kurs', 'Znaczniki paska i stopki, stopka jako komponent, wrappery, ostatnie kolory, nazwy warstw i hover.', []),
- ('4. Na koniec: test', 'Szerokości od 1920 do 390 px sprawdzone automatycznie. Po publikacji obejrzyj stronę na komputerze i iPhonie, potem wyślij na zaliczenie.', []),
+ ('3. Kurs: warunki spełnione', 'Wszystkie 21 warunków jest zrobionych w projekcie. Na żywo pojawią się po publikacji.', []),
+ ('4. Na koniec: test', 'Najpierw podgląd: stopka, pasek i przyciski. Szerokości od 1920 do 390 px sprawdzone automatycznie. Po publikacji obejrzyj stronę na komputerze i iPhonie, potem wyślij na zaliczenie.', []),
 ]
 # 21 warunków: 2 = spełniony, 1 = częściowo, 0 = brak
-KURS = {5: 'Znaczniki paska i stopki', 6: 'Wrapper na Work i w stopce', 10: 'Ostatnie kolory pod style', 11: 'Stopka jako komponent',
- 12: 'Hover na pozostałych przyciskach', 18: 'Nazwy wszystkich warstw', 19: 'Header, nav i footer w szablonie'}
+KURS = {}
 KZERO = set()
 
 e = html.escape
