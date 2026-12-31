@@ -220,7 +220,7 @@ Przyjęte przez Piotra 2026-12-24: wszystkie zasady z lekcji Klika 7.07 i 7.08 o
 | Project Link | `at6uL9wEd` | Previous, Next |
 | Back to Top | `ymgrea87s` | Default |
 | Social Icon | `fi0m2xv3L` | Facebook, Instagram (zmienna Icon Opacity: stopka 0,8, Home 1) |
-| Socials | `dQ5kgrlkj` | Hero `B61GYMF1U` (22 px, gap 14 + padding 3), Footer `M1qJQmw6T` (22 px, gap 18 + padding 3, krycie 0,8); w środku dwa stacki wrapper z Social Icon, stały rozmiar wariantu (decisions.md, 2026-12-31) |
+| Socials | `dQ5kgrlkj` | Hero `B61GYMF1U` (22 px, gap 14 + padding 3), Footer `M1qJQmw6T` (22 px, gap 14 + padding 3, krycie 0,7); w środku dwa stacki wrapper z Social Icon, stały rozmiar wariantu (decisions.md, 2026-12-31) |
 | Copy Email Button | `pbBiJejav` | Default, Copied (+ dotyk) |
 | View Tab | `FqrLWyQt0` | Inactive, Active (+ stany przejściowe; pressed na Inactive i Hover) |
 | Nav Link, pozycja menu | `NPrBuaq0c`, `nbbRP38xG` | wątek o pasku nawigacji |
