@@ -922,6 +922,8 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
   Wobble, Line boil, Autoplay (tymczasowo wyłączony), Hover pause, zdarzenia Next / Previous.
 - Linter: kontrast „404 (tło)” - celowo (dekoracja).
 
+> **Logo w paskach (od 2026-12-31):** komponent Logo `iJ6aoOfi7` zamiast maski SVG; egzemplarze `dOK3Y8Qra` (Navi Top), `W7oA3Fb4z` i `lLvyvmp8F` (Mobile Menu), `OIlT5pA5K` (strona „grafiki”).
+
 > **ED Official, navi-top `kXt1_NbzS` (2026-12-19):** warianty Navi white `UM2pca82o`, Navi black `X9aezXAzQ` i próbny **Navi black - logo odręczne** `WyPiokuKx` (odręczny napis, od 2026-12-20 nieużywany - `/projects` i `/about` wróciły na Navi black).
 
 ## navi-top `TResx8GqO` — nowy pasek z menu „roletą” (2026-11-21)
