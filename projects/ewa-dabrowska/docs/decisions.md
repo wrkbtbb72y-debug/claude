@@ -10,7 +10,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Work:** „Selected Works | Ewa Dąbrowska” / „Selected works by Ewa Dąbrowska: land art, sculptures and installations made from alder branches, reed, willow and old upholstery foam, with a map of works on site.”
 - **About:** „About | Ewa Dąbrowska” / „Ewa Dąbrowska is a sculptor and land artist, a graduate of the Academy of Fine Arts in Warsaw. Read about her materials, media, biography and recognition.”
 - Home: bez zmian (tytuł i opis z ustawień strony). Strony prac: dalej z CMS (Piotr 18:26: zostają).
-- **„Mr and Mrs Sponge” - 🟡 propozycja, NIEWPISANA:** opis idzie z pola `Short text`, które widać też na stronie pracy (warstwa `statement`), więc czeka na „tak” Piotra: „A seated woman and a standing man holding hands, both stitched from old upholstery foam.”
+- **„Mr and Mrs Sponge” - ✅ (Piotr 18:30: „Tak”), NIEOPUBLIKOWANE:** w CMS `Short text` = „A seated woman and a standing man holding hands, both stitched from old upholstery foam.” Widać je też na stronie pracy (warstwa `statement`). Strona tej pracy nieobejrzana (przeglądarka niedostępna); Solar Creature ma zdanie tej samej długości (88 znaków) i na komputerze i telefonie mieści się dobrze.
 
 ## 2026-12-31 - Okładka 2800 x 1000 (osobna od obrazka do udostępniania) - gotowa, do oceny Piotra
 - Prośba Piotra: strona, na którą wrzuca okładkę, przyjmuje tylko szeroki kadr ze screena (ramka ok. 1217 x 433 px, czyli ok. 2,8:1). Której strony dotyczy, nie potwierdził (przypuszczenie: post na portalu kursu).

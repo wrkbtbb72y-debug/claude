@@ -80,7 +80,7 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 
 ## Lista sprawdzająca instruktora (Kamil Leśniak) - stosować przy każdej zmianie
 
-Źródło: jego pierwszy komentarz pod https://portal.klika.digital/c/zadanie-koncowe/surplus-magazine (23 czerwca), przepisany 2026-12-31 na prośbę Piotra. Tę samą listę wkleja pod innymi projektami. Stan Ewy: ED Official i żywa strona, 2026-12-31, tylko odczyt, **20 z 21** (ocena Claude). Nic nie poprawiano.
+Źródło: jego pierwszy komentarz pod https://portal.klika.digital/c/zadanie-koncowe/surplus-magazine (23 czerwca), przepisany 2026-12-31 na prośbę Piotra. Tę samą listę wkleja pod innymi projektami. Stan Ewy: ED Official i żywa strona, 2026-12-31, tylko odczyt, **21 z 21** po poprawkach z 31.12 (ocena Claude; poprawki czekają na publikację). Nic nie poprawiano.
 
 | Warunek (dosłownie) | Ewa | Uwagi |
 |---|---|---|
@@ -97,7 +97,7 @@ Nie blokuje: akceptacja tekstów przez Ewę, własne tytuły i opisy Work i Abou
 | Min. 1 animacja Appear. | ✔ | |
 | Min. 1 animacja Scroll Animate / Scroll Transform. | ✔ | |
 | Dodatkowe animacje. | ✔ | |
-| Uzupełnione Title + Description. | ✅ | Work i About mają własne od 31.12 (nieopublikowane), strony prac z CMS; „Mr and Mrs Sponge” bez Short text, więc bez opisu |
+| Uzupełnione Title + Description. | ✅ | Work i About mają własne od 31.12 (nieopublikowane), strony prac z CMS; „Mr and Mrs Sponge” uzupełnione |
 | Dodana favicon + social image. | ✔ | |
 | Warstwy sensownie nazwane. | ✔ | |
 | Poprawne znaczniki: header/nav/main/section/footer. | ✔ | |
