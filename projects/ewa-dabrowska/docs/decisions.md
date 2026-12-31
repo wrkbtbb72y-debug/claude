@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Home, Practice: przesunięcie grafik w prawo zmniejszone o połowę (ED Official) - ✅ (Piotr 14:32: „za bardzo poszły w prawo”; wartość dobrał Claude), NIEOPUBLIKOWANE
+
+- Zastępuje wartości z wpisu niżej. Dalej liczone od prawej krawędzi, wspólna oś czterech grafik.
+- **Tablet:** ramka 376 px (było 288). Oś 41 px w prawo od położenia wyjściowego (było 85).
+- **Telefon:** ramka 66 % wiersza z lewym paddingiem 104 (było 30 % i 0). Oś przy 390 px: 13 px w prawo (było 25). Przy 320 px grafiki stoją jak poprzednio, bo bliżej tytułów nie ma miejsca.
+- Preview 320, 390, 810 px: nic nie nachodzi na tytuły.
+
 ## 2026-12-31 - Home, Practice: grafiki na tablecie i telefonie bardziej w prawo (ED Official) - ✅ (prośba Piotra 14:27; zasadę dobrał Claude), NIEOPUBLIKOWANE
 
 - Zasada: na tablecie i telefonie ramka `graphic` jest przypięta do prawej krawędzi wiersza (prawa 0, bez lewej), a rysunki stoją na jej środku, więc mają wspólną oś. Komputer bez zmian (lewa 280, wspólna oś na środku wolnego miejsca).
