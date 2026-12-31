@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Usunięta próbna kopia Home `/home-about-proba` (ED Official) - ✅ (Piotr 15:01), NIEOPUBLIKOWANE
+
+- Usunięta strona `XSTs4AZ7j` i komponent „Read More Underline” `PKoVxxhqI`, używany już tylko na niej (na Home jest „Arrow Button” `wci2F3QUS`).
+- Przed usunięciem: żaden link, komponent ani kod nie prowadził do tej strony. Home po usunięciu sprawdzona na zrzutach 1200 / 810 / 390 (canvas).
+
+---
+
 ## 2026-12-31 - Home, Practice: grafiki oddalają się od prawej krawędzi, gdy ekran rośnie (ED Official) - ✅ (prośba Piotra 14:36), NIEOPUBLIKOWANE
 
 - Położenie przy 810 i 390 px bez zmian. Wspólna oś i ramki „graphic” zostają.
