@@ -105,7 +105,7 @@ Tabela niżej opisuje głównie ED robocze.
 | `Black` token — `rgb(31,31,31)` (ID `0397fb76-20a8-4fdc-ba50-854349caca2b`) | tekst na jasnym tle | starszy token |
 | **Ink** `dLrIqbBXT` — `#000000` | tło strony, hero, About, logo w wariantach Black | token (2026-11-15) |
 | **Paper** `y2ty1fQ3X` — `#FFFFFF` | tekst/elementy na ciemnym, tło Projects | token |
-| **ED Official (31.12):** Paper `qchUt9AVM`, Paper 95 `k233EBzNw`, Paper 85 `bkqofWcnN`, Paper 20 `RVedph5zL`, Light Grey `R0erPbHMl` (240) | tylko Paper w użyciu; pozostałe cztery nie działały w Preview 31.12, nie podpinać bez sprawdzenia | style |
+| **ED Official, pełna lista stylów (31.12):** Text Black, Text Grey, Night `qx5IP1e3g`, Paper `qchUt9AVM`, Line `grRLMTkH4`, Light Grey `UQKPpH2Zd` (240,240,240), Paper 20 `RVedph5zL`, Grafiki liniowe `nsNStuS4a` | innych stylów nie dodawać bez potrzeby | usunięte i stare wartości: decisions.md 2026-12-31 |
 | **Line** `Lgw6mIbcg` — `rgb(196,196,196)` | stopka, linie | token |
 | **Muted** `NidFX33fI` — `rgb(122,121,121)` | podpisy (preset Caption) | token |
 | `rgba(255,255,255,0.6)` | podtytuł hero | w presecie |
@@ -115,8 +115,7 @@ Tabela niżej opisuje głównie ED robocze.
 | **Card Lichen** `rTRAQlZzz` - `#D8DBD3` | tło karty 3 IN SITU | token (2026-12-01); porost / szałwia |
 | **Card Clay** `TACQiqhiP` - `#DFD8D3` | tło karty 4 IN SITU | token (2026-12-01); glina / kamień |
 | **Grafiki liniowe** `nsNStuS4a` (ED Official) - `#1B1B1B` | kreski wszystkich grafik liniowych: Ewa z brzozą (About), wektory Intro (Projects), komponenty „Grafika · …” (domyślny Kolor) i ich instancje | token (2026-12-18), osobny kolor tylko dla grafik; ta sama wartość co Night |
-| **Row Hover** `s0h658AY7` (ED Official) - `#F0EFEB` | jasne tło wiersza listy prac (widok List na `/work`) po najechaniu - kurtyna `work-row curtain`, ramka wipe | token (2026-12-21), teksty wiersza zostają w kolorach Text Black / Text Grey |
-| **Row Hover Grey** `UQKPpH2Zd` (ED Official) - `#F5F5F5` | jasnoszare tło wiersza po najechaniu w komponencie „hover ostateczny” (`/work`, widok List, i szkic `/hover-ostateczny`) | token (2026-12-22), neutralna szarość, jaśniejsza niż Row Hover |
+| **Light Grey** `UQKPpH2Zd` (ED Official) - rgb(240,240,240) | tło Locations i wiersza listy na `/work` po najechaniu | dawniej Row Hover Grey #F5F5F5 (do 31.12) |
 
 Karty IN SITU: karta 1 = **Card Stone** (jaśniejsza szarość stopki; Line zostaje dla stopki), karty 2-4 = tokeny Card *. To przygaszone powierzchnie z materiałów prac,
 nie kolory akcentowe - nie używać do tekstu ani przycisków. Kreski między faktami na kartach: Night 20% (`rgba(27,27,27,0.2)`).

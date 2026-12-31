@@ -5,6 +5,31 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Mniej stylów kolorów: 15 → 8 (ED Official) - ✅ (Piotr 16:22: „ujednolicić trochę kolory”, podobne połączyć, zmniejszyć liczbę), NIEOPUBLIKOWANE
+
+**Zostały:** Text Black, Text Grey, Night (ciemne tła, menu, logo), Paper `qchUt9AVM`, Line (stopka, linie), Light Grey `UQKPpH2Zd` (240,240,240), Paper 20 `RVedph5zL` (linie Practice), Grafiki liniowe. Text Black, Night i Grafiki liniowe mają ten sam kolor #1B1B1B, ale zostają osobno: tekst, tła i rysunki można zmieniać niezależnie.
+
+**Usunięte, stare wartości (do odtworzenia):**
+
+| Styl (ID) | Wartość | Gdzie był | Teraz |
+|---|---|---|---|
+| Ink `Zf6kqTyB0` | rgb(0,0,0) | tło breakpointów Home `WQLkyLRf1` i About `LH5uL6AnE` | Night |
+| Night, duplikat `y6um7al0w` | #1B1B1B | teksty: `tBi7njlhK`, `MqTbS0Dhd` (Work), `Y27yp0ON4` (Location Tile), `BeQc1mzZ9` (About), `fcweGxiW8` (Lead Word) | Text Black |
+| Paper, duplikat `y2ty1fQ3X` | rgb(255,255,255) | nieużywany | - |
+| Row Hover `s0h658AY7` | #F0EFEB | Row Curtain `FuZYSfLNQ` (tylko strona próbna) | Light Grey |
+| Light Grey, stary `R0erPbHMl` | rgb(240,240,240) | nieużywany | - |
+| Paper 95 `k233EBzNw`, Paper 85 `bkqofWcnN` | biel 95 % / 85 % | nieużywane | - |
+
+**Zmienione wartości:** Row Hover Grey `UQKPpH2Zd` #F5F5F5 → rgb(240,240,240), nowa nazwa Light Grey (tło wiersza listy po najechaniu; teksty są wtedy czarne). Kolor linku Contact Email Link `BYfHDCUEa` rgb(0,0,0) → Text Black.
+
+**Kolory wpisane ręcznie → style:** Serif XXL biel → Paper; tło Locations `sB2PiVwIF`, `Zpxg5FjrB` i pierwszy kolor gradientów `Jkcy1xkZL`, `eLr10pzEb`, `Kja2ZdJLe` → Light Grey; Location Tile Desktop i Tablet biel 95 % → Paper (pełna biel); linie Practice `XGAIvuQ9w`, `ciV6C2k4m`, `ghMBykLox`, `ZdBuDcrn9` → Paper 20; brzozy na About #FFF i gradient `Gn7tYIMXb` → Paper.
+
+- **54 teksty „bez koloru” to nie był błąd:** biorą kolor ze stylu tekstu, a style tekstu mają podpięte style kolorów.
+- **Ręcznie zostają:** Location Tile Phone `fLsQZm3mo` biel 85 % (pytanie do Piotra), ramka zdjęcia w Work Tile (czerń 6 %), podkreślenia linków (czerń 80 %) i kolory całkiem przezroczyste.
+- Sprawdzone: brak użyć usuniętych stylów na stronach, w komponentach, szablonach, CMS, stylach tekstu i linków oraz w kodzie. Preview 1200: Locations z kafelkiem, lista z hoverem, hero, Practice, stopka. Telefon i tablet tylko na zrzutach (część sekcji).
+
+---
+
 ## 2026-12-31 - Nagłówki według listy instruktora (ED Official) - ✅ (Piotr: „Zróbmy to wszystko po kolei razem”, punkt 1), NIEOPUBLIKOWANE
 
 - **Home, hero - WYJĄTEK od zasady jednego H1** (Piotr 16:20: „chciałbym, żeby to było podobnie jak na tej stronie”, czyli Portfolio 2026): „Land-Art” `tzLoNX_Bq` i „& Sculpture” `vpPlstIgh` to dwa osobne teksty, oba H1. Wyjątek tylko dla hero na Home, na pozostałych stronach dalej jeden H1. Pierwsza wersja (niewidoczny pełny H1 `heading full`, linijki jako p) usunięta. Kurs mówi o jednym H1, więc instruktor może zwrócić na to uwagę.
