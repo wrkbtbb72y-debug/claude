@@ -7263,10 +7263,10 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
 - Plik `content/logo/logo-navi-maska-2026-12-31.svg` (160 × 26, linie zamienione na kontur). Ramki `CyqmIFAYB`, `pd_YS2gVy`, `qbA_QVJUr`. Repliki wariantów nie dziedziczyły maski i Fill, trzeba je ustawiać w każdym wariancie osobno.
 - **Grubość linii:** porównanie z wersją z linii w Framerze, 1x / 2x / 3x, jasne i ciemne tło: ilość „tuszu” różni się o 0,2-1,5 %, czyli w granicach wygładzania krawędzi. Pliki porównane w powiększeniu 10x: różnica 0,8 %.
 - Preview: 1200, 810, 393 (także otwarte menu), 320; białe na ciemnym hero, czarne na jasnej sekcji i w menu.
-- **Nieużywane rzeczy, czekają na „tak” Piotra (sprawdzone po ID):**
+- **Nieużywane rzeczy, usunięte 31.12 (Piotr na karcie: „Usuń wszystko, też Logo”):**
   - tylko na stronie testowej: strona Mobile Bar Test `COw38zaPa`, szablon Navi-Footer Test `Jsc7TjAjk`, komponenty Navi Top Mobile Test `UmvXYLdqL`, Row Hover Old `C4xY4LEcY`, Row Curtain `y1tAX1jJE`;
   - Hamburger `nK1yvWkfg` (ukryty we wszystkich wariantach Navi Top, `M6zZu2sto`);
   - style linków: Hero CTA Link `yoqWV7iY_`, Back Link `d0WMtOXWj`, Sans Link Underline `HRmu0PwHt`;
   - 7 niepodpiętych zmiennych w Navi Top: `iPVVI4H7j`, `dw49snJXC`, `nsIY3j0Ak`, `rMo2Oetwo`, `XYVWdtE4n`, `mA6kZD9vq`, `ItyQbQ2SQ`;
   - ukryte wszędzie: logo w Footer Bar `vhhT3cajJ`, back to top w Site Footer `EFNkdmJSR`, pin w Location Tile `SqbzrApU1`, na About numery 01-04 (`XU2WFKWBL`, `JZGdABt9v`, `kIQE0tRx2`, `AEC8kvZit`) i pusty quote track `LD6cr7yb8`.
-- Osobne pytanie: komponent Logo `iJ6aoOfi7` z linii. Nie do usunięcia: komponenty Graphic (oryginały na „grafiki”, zasada z 26.12), warianty „Variant” w przyciskach (hover / pressed), `nav line` `nfJXqgJk7` (niewidoczna, ale trzyma wyśrodkowanie paska).
+- Usunięty też komponent Logo `iJ6aoOfi7` z linii, `Logo Vector` `TVoMLGcL5` i egzemplarz na „grafiki” `OIlT5pA5K` (wyjątek od zasady z 26.12). Po usunięciu nic nie wskazuje na te ID; Preview Home, About, Work bez zmian. Zostają: komponenty Graphic (oryginały na „grafiki”, zasada z 26.12), warianty „Variant” w przyciskach (hover / pressed), `nav line` `nfJXqgJk7` (niewidoczna, ale trzyma wyśrodkowanie paska).
