@@ -15,6 +15,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Propozycja, NIEZROBIONE (czeka na Piotra), 12 → 9:** Sans Buttons Medium → Sans Medium (Grid / List o 1 px większe na tablecie i telefonie); Serif S Link → Serif S + styl linku (wygląd bez zmian, do sprawdzenia); Sans Link → Sans Buttons + styl linku (te linki o 1 px mniejsze na tablecie i telefonie).
 
 ---
+## 2026-12-31 - Strona Design „Buttony” bez dodatkowych ramek (ED Official) - ✅ (Piotr)
+
+- Przyciski leżą luzem w rzędach (siatka 5 kolumn, odstęp 20, między rzędami 48), wyrównane do lewej kolumny. 17 ramek „… tile” usuniętych, komponenty bez zmian.
+- Ciemna ramka (Night, 72 px zamiast 136) zostaje tylko przy trzech jasnych przyciskach: Explore Works i dwa View selected works. Nowy przycisk dodawać bez ramki, chyba że jest jasny.
 
 ## 2026-12-31 - Socials: każda ikona w osobnym stacku z paddingiem 3 px (ED Official) - ✅ (prośba Piotra 17:05), NIEOPUBLIKOWANE
 
