@@ -20,7 +20,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Strona „Buttony”** `MKTuKN2Vf`: 5 rzędów samych instancji, bez opisów. Lista w `framer-map.md`.
 - Nazwy komponentów i wariantów po angielsku Wielkimi Literami, warstwy w środku małymi.
 - **Sprawdzone na canvasie:** Home, strona pracy (D/T/P), stopka na telefonie, Locations tile (D/P), mapa (2 warianty). **NIE sprawdzone w Preview** (komputer Piotra niepodłączony): hover, pressed, pojawianie się strzałki przy View selected works, klikalność dymków.
-- **Do rozważenia:** podkreślenie w stylach linków pojawia się skokowo (kurs: opacity 0 zamiast None); View Tab `FqrLWyQt0` nie ma pressed; stopka na telefonie: EN / PL bez linku.
+- **Do rozważenia:** stopka na telefonie: EN / PL bez linku (zostaje bez zmian).
+- **Dodane później 31.12 (decyzja koordynatora w ramach prośby Piotra o dostosowanie przycisków do kursu):** style linków Breadcrumb Link `JTNd8ETKs` i Footer Social Link `KtRbtOFk8` mają podkreślenie zawsze włączone, w spoczynku w kolorze przezroczystym (27, 27, 27, 0), na hover Night, odstęp 2 px, przejście 0,2 s. View Tab `FqrLWyQt0`: pressed dla Inactive `m8GUlUQE3` i Hover `tc1Q3vdyC` (narysowana kreska + krycie 0,8, 0,15 s); Active bez pressed, bo nic nie przełącza. Spoczynek na canvasie wygląda jak dotąd; hover i pressed NIE sprawdzone w Preview.
 
 ---
 
