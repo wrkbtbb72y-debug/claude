@@ -7223,6 +7223,9 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
 - Litery ok. 147 × 23 px (poprzednie 147 × 23). Odstępy pasków i menu bez zmian. Ramki logo w Navi Top nie przycinają już zawartości. Link logo na telefonie dostał aria-label „Ewa Dąbrowska, home”.
 - Preview (play): 1200, 974, 810, 809, 393; białe na ciemnym hero, czarne na jasnym tle i w otwartym menu, bez skoku 809/810.
 - Powrót do poprzedniego: maska `SIXiKVQsIL1HaO6msCYYScdXrE.svg` (repo `content/logo/logo-navi-2026-12-29.svg`).
+- **Poprawka (Piotr, głosowo 31.12): logo 160 px szerokości wszędzie** (telefon, tablet, komputer), wysokość 29 px. Wcześniej szerokość liter nie była równa: telefon ok. 147, tablet ok. 151, komputer ok. 139 px (skala logo 0,98 / 0,9). Teraz skala 1 na Desktop, Tablet i Tablet landscape w obu szablonach; ramki `pd_YS2gVy`, `qbA_QVJUr`, `CyqmIFAYB` 160 × 29, `logo link` `xeSFL77uw` 156 × 29 (logo jest przesunięte o -4 px).
+  - Żeby zostało 28 px nad literami i 24 px pod nimi: paski `EOswnJHp0` i `nv0FQV2dH` 70 px (było 68), pasek na Tablecie i telefonie w szablonie 70 px, links `Zg0L9qdXM` top 71, sheet `xIuV4CSs1` top -420 / wys. 420 (otwarte translateY 420), top bar black top 420 (otwarte -420). Replika Open ma własne wartości top i wysokości, trzeba ją zmieniać osobno.
+  - Preview 1200, 810, 809, 393, 320: litery ok. 159 px na każdej szerokości, bez skoku 809/810, przy 320 logo nie dotyka plusa. Linie są cieńsze lub grubsze razem z logo (12,3 w rysunku = teraz ok. 1,15 px).
 
 ## 2026-12-31 - Hero na Home: drżenie i znikanie napisu przy zmianie rozmiaru okna
 
