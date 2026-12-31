@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2026-12-31 - Home, Practice: grafiki na tablecie i telefonie bardziej w prawo (ED Official) - ✅ (prośba Piotra 14:27; zasadę dobrał Claude), NIEOPUBLIKOWANE
+
+- Zasada: na tablecie i telefonie ramka `graphic` jest przypięta do prawej krawędzi wiersza (prawa 0, bez lewej), a rysunki stoją na jej środku, więc mają wspólną oś. Komputer bez zmian (lewa 280, wspólna oś na środku wolnego miejsca).
+- **Tablet:** szerokość ramki 288 px, lewy padding 0 (był 40). Oś 85 px w prawo; najszerszy rysunek kończy się 88 px przed prawą krawędzią (przed: 172), też na szerszych tabletach.
+- **Telefon:** szerokość ramki 30 % wiersza. Oś 25 px w prawo przy 390 px; do krawędzi ok. 13 px (przed: 38). Procent, a nie stała szerokość, bo przy 320 px stała (106 px) nasuwała świnkę i ślimaka na napisy.
+- Zastępuje wartości „lewa 264 / 200” z wpisu niżej. Sprawdzone w Preview: 810, 390, 320.
+
 ## 2026-12-31 - Home, Practice: paddingi na wierszach, grafiki na absolute (ED Official) - ✅ (pomysł Piotra, „zrób” 14:13), NIEOPUBLIKOWANE
 
 - Wiersze `row 1-4` (`XGAIvuQ9w`, `ciV6C2k4m`, `ghMBykLox`, `ZdBuDcrn9`): padding góra/dół **60 na komputerze i tablecie (Piotr 14:26), 40 na telefonie** (wcześniej 40 / 40 / 28; Piotr 14:21: „na mobile … tez 40px”; wiersz na telefonie ma teraz ok. 111 px zamiast 87). Ramki `text` mają teraz padding 0.
