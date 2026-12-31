@@ -79,6 +79,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Sprawdzone w Preview:** 1200 i 810 px: krawędzi nie ma, kafelki gasną u góry jak wcześniej. Na telefonie pasek jest ukryty.
 - **Kolory po cofnięciu stylów (wpis niżej), Preview:** kafelki białe, tło szare i ciągłe, linie Practice na Home widoczne.
 
+## 2026-12-31 - Ikony social jako jeden komponent „Socials” (ED Official) - ✅ (prośba Piotra), NIEOPUBLIKOWANE
+
+- Piotr: ikony w hero na Home podobnej wielkości i w podobnych odstępach jak w jego Portfolio 2026, razem w zestawie będącym komponentem, a ikony w stopce jako wariant tego samego komponentu.
+- Wzór (Portfolio, tylko odczyt): komponent z ikonami, każda ikona 18 px w polu 24 px, odstęp pól 6 px, czyli 12 px między ikonami; tak samo na każdej szerokości.
+- Nowy komponent **Socials** `dQ5kgrlkj`: wariant **Hero** `B61GYMF1U` (18 px, odstęp 12; było 22 i 28), wariant **Footer** `M1qJQmw6T` (wartości dawnej stopki: 22 px, odstęp 24, krycie 0,8, kolejność Instagram, Facebook). W środku Social Icon. Linki i kolory ustawia się w komponencie Socials.
+- Bez pól 24 px jak w Portfolio: Social Icon ma już własne pole klikania, a pola odsunęłyby ikonę 3 px od paddingu.
+- Warstwy nazywają się „socials”: hero `Dpsp8cUIY` (wejście 1,6 s przeniesione na instancję), stopka `wnSVYrODk`. Dawne `BPIYdvKE_`, `G7fMD4Ms8`, `S5TlF2FbZ`, `yjZ9zq0i6`, `wjCCAiVLd`, `LOfXUoSyt` nie istnieją.
+- Preview: 1200, 810, 393 i stopka na 393; hover w hero działa. Zrzut stopki przed i po identyczny. Linki nieklikane.
+
 ## 2026-12-31 - Ikony social mediów w stopce: krycie 80% (najpierw 60%) (ED Official) - ✅ (Piotr), NIEOPUBLIKOWANE
 
 - Social Icon `fi0m2xv3L` ma nową zmienną **Icon Opacity** `mwsDfPOw8` (domyślnie 1). W Site Footer `pMQ_N0CpX` ustawiona na 0,8 (Piotr 12:46: „daj 80%”, wcześniej 0,6) (`wjCCAiVLd`, `LOfXUoSyt`); Home bez zmian (1).

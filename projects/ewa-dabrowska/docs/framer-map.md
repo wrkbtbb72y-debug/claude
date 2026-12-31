@@ -1014,7 +1014,7 @@ jKwXMbO36  Desktop Large Primary (fill #000, stack vertical)
    │    scroll-arrow (od 2026-12-09): ramka i ikona `fYi_YuEj7` biel 50% (`rgba(255,255,255,0.5)`, nadpisane też w
    │    replikach T/P); ikona ma Loop wg karolinahess.com (od 2026-12-09): y 6 px, mirror, 0,4 s, ease [0.42,0,0.58,1],
    │    przerwa 0,6 s na obu końcach (cykl ok. 2 s), pauza poza ekranem.
-   │    Ikony socials w hero (`yHGi8N2BH` Facebook, `VbGICyBgM` Instagram) też biel 50% od 2026-12-09, jak strzałka. Stan na 2026-12-30: socials `BPIYdvKE_` (od 31.12 instancje Social Icon: Facebook `G7fMD4Ms8`, Instagram `S5TlF2FbZ`), dawniej Facebook `oqScNSEwq` (ramka z maską, kolor = Fill), Instagram `S3IIJtek2` (tak samo); hover obu: Fill na biały.
+   │    Ikony socials w hero (`yHGi8N2BH` Facebook, `VbGICyBgM` Instagram) też biel 50% od 2026-12-09, jak strzałka. Stan na 2026-12-30: socials `BPIYdvKE_` (od 31.12 po południu zastąpione instancją komponentu Socials `Dpsp8cUIY`, wariant Hero; w stopce `wnSVYrODk`, wariant Footer), dawniej Facebook `oqScNSEwq` (ramka z maską, kolor = Fill), Instagram `S3IIJtek2` (tak samo); hover obu: Fill na biały.
    │    (ED Official, 2026-12-28: `bottom elements` `jmG4wNrd5` → strzałka `n938il7Qq` (ikona `Z_u9WrR25`, od 2026-12-30 Loop y 3 px) + socials `BPIYdvKE_`; od 2026-12-30 środek 50 %, max width 1680, padding 0 44 0 40,
    │    żeby ikony trzymały prawą krawędź „Contact”.)
    │    Odstęp między nimi (gap `FxENfZO11`) 40 px od 2026-12-09 (wcześniej 28 px); repliki T/P dziedziczą.
