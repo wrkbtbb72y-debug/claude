@@ -11,6 +11,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Wygląd bez zmian: warianty mają stały rozmiar równy samym ikonom (Hero 64 × 22, Footer 68 × 22), wyśrodkowane, więc padding wystaje poza nie i ikona dalej stoi równo z paddingiem strony. **Po zmianie rozmiaru ikon, odstępu lub liczby ikon poprawić ten rozmiar** (szerokość = ikony + widoczne odstępy).
 - Link został w Social Icon `fi0m2xv3L` (nie na stacku): jego pole kliknięcia ma już 38 × 38 px, stack miałby 28 × 28, czyli mniej.
 - Podgląd 1200 / 834 / 390 i stopka na 390: jak przed zmianą.
+- 17:08 Piotr: kolejność w Hero jak w stopce, najpierw Instagram, potem Facebook - ✅. Poza tym stopki nie ujednolicać z Hero (jego „nie”): zostaje jej odstęp, kolor i krycie. Ikony w obu miejscach mają 22 px.
 
 ## 2026-12-31 - Home, hero: większe ikony social (ED Official) - ✅ (prośba Piotra 16:59: „trochę powiększyć” i „zwiększyć odrobinę odległość”; wartości dobrał Claude), NIEOPUBLIKOWANE
 
