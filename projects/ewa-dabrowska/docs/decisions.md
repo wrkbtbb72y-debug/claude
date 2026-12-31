@@ -7215,3 +7215,11 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
   - Menu Item, wariant Zwykły DXMfKpOYX: padding 20 0 16 0 (było 16 0 16 0; nad napisem było wizualnie ok. 24 px, pod ok. 26,5, przez zapas fontu; teraz ok. 28 nad, 26,5 pod);
   - pod ostatnią kreską 12 px białego tła (było 16);
   - links Zg0L9qdXM top 69, wys. 349, padding 0 16 12 16; sheet xIuV4CSs1 top -418 / wys. 418 (otwarte translateY 418); top bar black top 418 (otwarte translateY -418). Wszystko też w replikach Open. Sprawdzone w Preview 393 i 809/810.
+
+## 2026-12-31 - Nowe logo w nawigacji, z linii (ED Official, nieopublikowane)
+- Prośba Piotra: logo z Figmy `1227:2` w pasku nawigacji, mniej więcej w rozmiarze poprzedniego, z linii, żeby można było zmieniać grubość.
+- Jeden komponent **Logo** `iJ6aoOfi7` (folder Navigation, 148 × 27) zamiast maski SVG: Navi Top (`dOK3Y8Qra` w `CyqmIFAYB`), Mobile Menu (`W7oA3Fb4z` w `pd_YS2gVy`, `lLvyvmp8F` w `qbA_QVJUr`). Oryginał na stronie „grafiki” `OIlT5pA5K`. Rysunek: Vector Set „Logo Vector” `TVoMLGcL5`, ikona `EsrKUdLIX`.
+- Grubość 12,3 (jak w Figmie), ustawiana na warstwie `logo lines` w komponencie. Zmiana domyślnej wartości w samym Vector Set nie odświeżała pasków, dlatego jest komponent.
+- Litery ok. 147 × 23 px (poprzednie 147 × 23). Odstępy pasków i menu bez zmian. Ramki logo w Navi Top nie przycinają już zawartości. Link logo na telefonie dostał aria-label „Ewa Dąbrowska, home”.
+- Preview (play): 1200, 974, 810, 809, 393; białe na ciemnym hero, czarne na jasnym tle i w otwartym menu, bez skoku 809/810.
+- Powrót do poprzedniego: maska `SIXiKVQsIL1HaO6msCYYScdXrE.svg` (repo `content/logo/logo-navi-2026-12-29.svg`).
