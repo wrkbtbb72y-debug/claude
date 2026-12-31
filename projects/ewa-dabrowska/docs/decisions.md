@@ -6934,3 +6934,14 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
   - Ikona plus-minus (QhCkBhsaZ), wariant Minus: pionowa kreska krycie 1 (wcześniej 0), sam obrót.
 - Czasy bez zmian: otwieranie 0,35 s, zamykanie 0,3 s. Sprawdzone w Preview na 390 px (na próbę spowolnione do 3 s): otwieranie i zamykanie nad ciemnym Hero i nad jasną sekcją; nad jasną bez mignięcia. Nieopublikowane.
 - Tego samego dnia (Piotr): na stopce bez dolnej kreski paska - w wariancie „Navi footer” (ruXG2MEsM) kreska ELZCLCOFm ma krycie 0. Wariant zostaje (używa go chowanie paska).
+
+## 2026-12-31 - Pasek nad stopką: bez białego mignięcia przy lekkim scrollu w górę
+
+- Zgłoszenie Piotra: po lekkim przewinięciu w górę ze stopki pasek na chwilę robi się biały. Potwierdzone na żywej stronie (Playwright, 390 i 1200 px): stopka ma wysokość ekranu, a override `withNaviReveal` włączał wariant „Navi footer” tylko w ostatnich 4 px strony. Już 10 px wyżej pasek wracał do wariantu sekcji nad stopką (białe logo i plus nad szarą stopką).
+- Naprawa: w Overrides/FooterReveal.tsx zmieniona tylko stała OFFSET z 4 na 32 px - wariant stopki działa, dopóki stopka sięga pod środek paska. Logika bez zmian. Niesprawdzone w Preview (brak dostępu do przeglądarki w tej sesji); nieopublikowane.
+
+## 2026-12-31 - Przegląd paska i menu na telefonie (kurs Klika) - wyniki, bez zmian
+- Do poprawy: 4 linki w menu telefonu mają tag H1 (na stronie ma być jeden H1, M1 7.06); czarna kopia paska bez aria-hidden; ikona kopii w wariancie Otwarte ma zbędne onTap; przycisk plus/minus bez etykiety dla czytników i z podwójną rolą przycisku.
+- Do wyrzucenia: ukryta instancja starego komponentu „hamburger” (M6zZu2sto, nazwa „null”) w navi-top; górna Navi-line (nfJXqgJk7, krycie 0 we wszystkich wariantach); nieużywane zmienne navi-top: Navi-main-padding, Line inset, Line padding, Padding, Links padding, Work aktywny, About aktywny; komponent „hamburger” (nK1yvWkfg), jeśli nigdzie indziej nieużywany.
+- Świadome odstępstwa od kursu (decyzje Piotra): menu tylko na wysokość linków (kurs: min. 100vh), bez blokady przewijania.
+- Czeka na decyzję Piotra.
