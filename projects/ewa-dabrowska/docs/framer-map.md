@@ -85,7 +85,7 @@ Desktop `KIhFrM5WH`, Tablet `qcYuQF3lf`, Phone `DODnGYGhz`; main `TWN1HTWJ4`:
   - wideo zamiast zdjęcia 2 (28.12, na razie tylko Herd): „wrapper wideo (kadr)” `G5hJMhtbc` → komponent Video `VpwICvg4r`; widoczny, gdy pole „Photo 2 video” `sqsmKJ1Wm` jest ustawione, wtedy znika „wrapper (kadr zdjęcia)” `dSj3dUK7Z`. Pierwszy kadr `CPmFZ_cN7`, opis (aria-label) `HLRxnAMeC`. Pole Photo 2 musi zostać wypełnione, bo od niego zależy widoczność całej sekcji.
 - Details `qxC3OLUpN`: nazwa `gtjOA8qZZ`, miejsce `FNfikV01i`, rok `RLCV1w6Xy`, opis `oj_RvS8MK`, zdjęcie pionowe `psCqPlqDm`
 - Tabs `uBq4RiHcs` → instancja `ReMN2ngNj`; galeria przesuwana `fKsVgOpXJ` (Project page gallery > 3, szerokość ze zdjęcia, ruch w ramkach, od 29.12; budowa w `decisions.md`) (stare ukryte slajdery usunięte 30.12), w niej „ekran” `Ps2q9cA6s` i wersja na telefon `Gi3mdWaOd` (tylko Phone, gdy pole `zXHYPZnk_` jest wypełnione), „miejsce na zdjęcie” `zBnjrWXWe` ma Min Height 520 / 320 px (nie usuwać: bez tego zdjęcia w slajderze są nieostre), rząd 1-3 zdjęć `kobXYFhuE`
-- Project nav `MJzU5rcIv`: `ffsZGDT8p` / `TvAdgjlGz`; Lenis `AJr8ftj97`; anchor contact `txldDjhxz`
+- Project nav `MJzU5rcIv`: `wOE4Ovgjz` / `cWYX39TNK` (Project Link, od 31.12); Lenis `AJr8ftj97`; anchor contact `txldDjhxz`
 
 **Nowe pola kolekcji Works `FFbJUpHDa`:** Photo 1 `zi0ZrPu1i`, Photo 1 show whole bottom `bHN3myB4c`, Photo 2 `Tv8ln7Dgq`; Statement graphic `mrBOKZsDQ` / tablet `XmcRSkPCC` / phone `bEnwfbQAj`; graphic is wide `W5S7QWtSQ`; Project page gallery `LQu8DwI5z`; Project page gallery (phone) `zXHYPZnk_` (pionowe zdjęcia tylko na telefon; na razie tylko Rzeźby kameralne); Artists `MiU5QQD22`; Material (project page) `D2xbNH4Jq`; Status `dtFe0ItLP`; Partner 1 `WJRVbwFzW` / `D3uPaFLDx`, 2 `CI0npfeuQ` / `giCnzt3XZ`, 3 `XOeT80sxB` / `AFpEMQGaD`, dopisek `bhG8TkaVM` / `cCNQhOYUf`; Location place `LJyjw28Cp`, description `SM_3U0RsT`, map `bp6xPWjnD`; Press (tytuł, dwie linie, link, rodzaj, źródło, data): 1 `IdmqaTfjH` `fTR_TDTgC` `FS7raNaXz` `EBmGk2oRL` `fnsMS5Vcz` `w_6U7zHfo`; 2 `yxgOhuCKh` `swGTVRrja` `rKMLgh1Ir` `hE8JXFZLI` `iQHXxRwpt` `XrMTBOulz`; 3 `EolMhpiD1` `cLabhaaKb` `nkV3qCnzX` `MiudV48kF` `we3FkMuJj` `HcNmLnKPu`; 4 `AJkKDcDgX` `wov2Jhwle` `KjaeRfErA` `y2ZvsVy5N` `yWeoUwgzB` `UatO3FtuH`.
 
@@ -1012,7 +1012,7 @@ jKwXMbO36  Desktop Large Primary (fill #000, stack vertical)
    │    scroll-arrow (od 2026-12-09): ramka i ikona `fYi_YuEj7` biel 50% (`rgba(255,255,255,0.5)`, nadpisane też w
    │    replikach T/P); ikona ma Loop wg karolinahess.com (od 2026-12-09): y 6 px, mirror, 0,4 s, ease [0.42,0,0.58,1],
    │    przerwa 0,6 s na obu końcach (cykl ok. 2 s), pauza poza ekranem.
-   │    Ikony socials w hero (`yHGi8N2BH` Facebook, `VbGICyBgM` Instagram) też biel 50% od 2026-12-09, jak strzałka. Stan na 2026-12-30: socials `BPIYdvKE_`, Facebook `oqScNSEwq` (ramka z maską, kolor = Fill), Instagram `S3IIJtek2` (tak samo); hover obu: Fill na biały.
+   │    Ikony socials w hero (`yHGi8N2BH` Facebook, `VbGICyBgM` Instagram) też biel 50% od 2026-12-09, jak strzałka. Stan na 2026-12-30: socials `BPIYdvKE_` (od 31.12 instancje Social Icon: Facebook `G7fMD4Ms8`, Instagram `S5TlF2FbZ`), dawniej Facebook `oqScNSEwq` (ramka z maską, kolor = Fill), Instagram `S3IIJtek2` (tak samo); hover obu: Fill na biały.
    │    (ED Official, 2026-12-28: `bottom elements` `jmG4wNrd5` → strzałka `n938il7Qq` (ikona `Z_u9WrR25`, od 2026-12-30 Loop y 3 px) + socials `BPIYdvKE_`; od 2026-12-30 środek 50 %, max width 1680, padding 0 44 0 40,
    │    żeby ikony trzymały prawą krawędź „Contact”.)
    │    Odstęp między nimi (gap `FxENfZO11`) 40 px od 2026-12-09 (wcześniej 28 px); repliki T/P dziedziczą.
@@ -1136,9 +1136,16 @@ main x6eNt3Oet
 - Galeria: przesuw zdjęć D = 2792 / 1710 px (Desktop / Tablet; na Phone bez przesuwu od 2026-12-24). Zmiana D = zmienić razem: przesuw `Pw23bivpv`, `right` wrappera (D - padding boczny ze znakiem minus), prawy padding paska postępu (D).
 - Czarny odcinek `DpDqV0MEy`: `right` = D + jego przesuw (840 / 572), czyli 3632 / 2282.
 
-## ED Official: strona Design „Buttony” (2026-12-24)
+## ED Official: strona Design „Buttony” (2026-12-31)
 
-`MKTuKN2Vf`, ramka `nIye_EWX4`: przegląd wszystkich przycisków i linków w 8 sekcjach według wyglądu. Folder komponentów „Buttony” `RZE414gIS`. Szczegóły: decisions.md (2026-12-24).
+`MKTuKN2Vf`, ramka „Buttons” `nIye_EWX4`: same żywe instancje, 5 rzędów po maks. 5 kafelków:
+- Arrow Buttons `l2r5qafYs`: Drawn Arrow, Scroll Start, Scroll End, Outline, Plain
+- External Links `OlZdq2c1g`: Title, Map Bubble
+- Project Links `CA4rFhqXS`: Previous, Next, Back to Top
+- Text Links `KkCaj7Z9B`: Nav Link × 2, pozycja menu, View Tab × 2
+- Icon Buttons `yOCmEibgL`: Facebook, Instagram, Copy Email, menu plus i minus
+
+Folder komponentów „Buttony” `RZE414gIS`. Szczegóły: decisions.md (2026-12-31).
 
 ## `/about` - oficjalne About (do 30.12 było to `/about-robocza`; nieopublikowane)
 
