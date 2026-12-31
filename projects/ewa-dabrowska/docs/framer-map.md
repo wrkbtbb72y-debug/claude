@@ -922,7 +922,8 @@ Main `ixUD3GWNC` (<main>, 100vh, maxWidth 1600, padding 0)
   Wobble, Line boil, Autoplay (tymczasowo wyłączony), Hover pause, zdarzenia Next / Previous.
 - Linter: kontrast „404 (tło)” - celowo (dekoracja).
 
-> **Logo w paskach (od 2026-12-31):** ramka 160 × 26 z maską SVG (plik `s1zDAhu97G3WEkJQqUVAzJ2iQJc.svg`), bez warstw w środku. Navi Top `CyqmIFAYB` (4 warianty), Mobile Menu `pd_YS2gVy` i `qbA_QVJUr` (po 2 warianty). Komponent Logo `iJ6aoOfi7` jest już tylko na stronie „grafiki” (`OIlT5pA5K`).
+> **Logo w paskach (od 2026-12-31):** ramka 160 × 26 z maską SVG (plik `s1zDAhu97G3WEkJQqUVAzJ2iQJc.svg`), bez warstw w środku. Navi Top `CyqmIFAYB` (4 warianty), Mobile Menu `pd_YS2gVy` i `qbA_QVJUr` (po 2 warianty). Komponent Logo `iJ6aoOfi7` usunięty 31.12.
+> **Usunięte 31.12 (starsze wpisy o nich są nieaktualne):** Mobile Bar Test, Navi-Footer Test, Navi Top Mobile Test, Row Hover Old, Row Curtain, Hamburger, Logo / Logo Vector. Lista ID: `decisions.md`, 2026-12-31, „Logo jako maska”.
 
 > **ED Official, navi-top `kXt1_NbzS` (2026-12-19):** warianty Navi white `UM2pca82o`, Navi black `X9aezXAzQ` i próbny **Navi black - logo odręczne** `WyPiokuKx` (odręczny napis, od 2026-12-20 nieużywany - `/projects` i `/about` wróciły na Navi black).
 

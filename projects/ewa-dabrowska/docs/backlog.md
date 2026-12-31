@@ -126,7 +126,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
   - 2026-12-31, 16:37 (Piotr): podmiana logo w nawigacji na jego wersję `1222:12` **zatrzymana i cofnięta** („zatrzymaj to, co robisz i usuń”). W ED Official jest poprzednie logo (maska SVG), nic nie opublikowane.
   - 2026-12-31 (prośba Piotra): **nowy napis z obrazka** `1222:35` przerysowany na linie: ramka „logo Ewa Dąbrowska - linie z obrazka” `1227:2` na prawo od obrazka (strona `buttons`), 18 linii, stroke 12,3, zaokrąglone końce; różnica od obrazka do ok. 1 px przy szerokości 1813 px. Kopia: `content/logo/ewa-dabrowska-logo-linie-z-obrazka-2026-12-31.svg`. ✅ 31.12 wstawione do nawigacji na prośbę Piotra (nieopublikowane, czeka na jego ocenę; `decisions.md`).
   - Logo ustalone (Piotr 31.12), w pasku jako maska SVG. Zmiana grubości linii: opis w `docs/design-system.md`.
-  - [ ] Porządki w ED Official: lista nieużywanych rzeczy czeka na „tak” Piotra (`docs/decisions.md`, 2026-12-31, „Logo jako maska”).
+  - [x] Porządki w ED Official: nieużywane rzeczy usunięte 31.12 za zgodą Piotra (`docs/decisions.md`, 2026-12-31, „Logo jako maska”).
 - Ekran menu po kliknięciu w hamburgera - 3 pozycje: Projects (lub Work) · About · Contact (→ stopka bieżącej strony).
 - Przy menu: blokada przewijania strony, gdy menu jest otwarte.
 - Uwagi mentorki KLIKA: nawigacja dostępna przez cały scroll; pasek „Explore projects” nie może wyglądać jak nieklikalny przycisk.
