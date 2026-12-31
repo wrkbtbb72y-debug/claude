@@ -7082,3 +7082,9 @@ Piotr przysłał nagranie menu wzorcowej strony (Annie Downing Interiors) i chce
 - Zrobione (ED Official, tylko Phone; decyzja koordynatora, Piotr poinformowany): lewy padding 0 w `heading 1` (`lMfzssFrBVmutxADdi`), `heading 2` (`lMfzssFrBiRHoJAOY3`) i `subtext` (`lMfzssFrBWBZmTzWqw`). Teksty zaczynają się równo z logo i strzałką w dół. Cofnięcie: 12 / 16 / 16 px.
 - Desktop i Tablet bez zmian. Work, About i strona pracy były poprawne (padding tylko na sekcji, tytuły wyśrodkowane). `/home-about-proba` nieruszona (nadal 12 / 16 / 16).
 - Sprawdzone w Preview przy 390 x 800 i 320 x 640 razem z animacją wejścia. Nieopublikowane.
+
+## 2026-12-31 - Home, hero: strzałka w dół i ikony social w stylu Line (ED Official)
+- Piotr: elementy na dole hero są „za ciemne”, bez dodawania nowego koloru. Miały Text Grey (#707070), ten sam co napis „Practice”. Kreski w Practice to biel 20%, bez stylu.
+- Zrobione na wszystkich szerokościach (decyzja koordynatora, Piotr poinformowany): styl **Line** (`grRLMTkH4`, #C4C4C4), ten sam co „Explore Works”. Okrąg `n938il7Qq`, grot `Z_u9WrR25` (na tablecie i telefonie osobne nadpisanie koloru), Color w ikonach `G7fMD4Ms8` i `S5TlF2FbZ`. Hover ikon bez zmian: biały (Paper).
+- „Practice” i kreski bez zmian. `/home-about-proba` nieruszona. Cofnięcie: Text Grey.
+- Sprawdzone w Preview: 1200, 810, 390. Nieopublikowane.
