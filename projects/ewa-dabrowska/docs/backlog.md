@@ -8,7 +8,8 @@
 ## Po porządkach w nazwach (31.12)
 
 - [x] Nazwy warstw po angielsku, zbędne triggery i Scroll Section usunięte (decisions.md 2026-12-31).
-- [ ] Preview: animacje przy scrollu na Home, Work, stronie pracy i About; link do zakładek na telefonie.
+- [x] ✅ 31.12 Preview, komputer: animacje przy scrollu na Home, Work, stronie pracy i About działają.
+- [ ] Po publikacji, telefon, strona pracy: otworzyć Specifications, potem Press. Strona ma wrócić do początku zakładek, nie na samą górę (w Preview skacze na górę, linki do sekcji tam nie działają).
 - [x] Ukryte pozostałości listy na Work usunięte 31.12.
 - [ ] Usunąć komponenty Row Hover Old i Row Curtain razem ze stroną Mobile Bar Test.
 
