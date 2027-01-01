@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Home, PRÓBA NA CHWILĘ: cytat biały i kursywą na komputerze (ED nowy roboczy) - 🟡 (Piotr 20:56 UTC: „na nowym roboczym zrób to na chwile białe w pełni”, „i kursywą”), NIEOPUBLIKOWANE
+- Tylko ED nowy roboczy i tylko komputer. Tablet, telefon, podpis i ED Official bez zmian.
+- Zrobione osobną warstwą `quote italic` `u6fcDEWKb` w `sticky` `JQKnxVS5y`: zwykły tekst, od razu biały, Instrument Serif Italic 36 px, interlinia 120 %, własne ustawienia zamiast presetu (Serif L nie ma kursywy, wspólnego stylu nie zmieniano). Na tablecie i telefonie ukryta.
+- Dotychczasowy cytat z zapalaniem słów `quote words` `imQeTSGLk` tylko ukryty na komputerze; słowa, warianty i triggery nietknięte.
+- **Powrót:** usunąć `u6fcDEWKb` i ustawić `imQeTSGLk` Visible Yes na Desktop (na tablecie i telefonie ma zostać ukryty).
+
 ## 2027-01-01 - Home, hero na tablecie wyżej (ED Official) - ✅ (zgłoszenie Piotra 20:10: na tablecie „zostaje praktycznie wyzsza polowa ekranu pusta”), NIEOPUBLIKOWANE
 
 - **Przyczyna:** tytuł był wyśrodkowany w całej wysokości ekranu, a stwór stał na 78 % tej wysokości, więc na wysokim iPadzie w pionie wszystko zjeżdżało w dół.
