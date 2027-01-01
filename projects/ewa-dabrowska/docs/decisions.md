@@ -5,7 +5,18 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2027-01-01 - Home, Practice: numerki 01-04 wyłączone wszędzie (ED Official) - ✅ (Piotr 15:33 UTC: „wyłącz te numerki wszędzie”), NIEOPUBLIKOWANE
+## 2027-01-01 - Home: nowy cytat i słowa zapalane przy scrollu (ED Official) - ✅ (Piotr 15:51-15:54 UTC: „zrób dla tego taki efekt na scroll jak dla tekstu na screenie”, „i potem opublikuj”), OPUBLIKOWANE 15:57 UTC (wersja `bb51e6e0e`)
+- **Treść:** „Every blade of grass is worth attention. Looking closely is where the work begins.” (dwa zdania, dwa osobne wiersze). Zastępuje „Every love needs courage”. Drugie zdanie to wybór Piotra z propozycji, nie cytat z wiersza ani słowa Ewy. Cytat występował tylko na Home.
+- **Efekt jak w leadzie About:** słowa 10 % → 100 % bieli, po kolei, 0,35 s, cofa się przy scrollu w górę. Komponent Lead Word `GaHOswr6g`, nowe warianty „White Light L” `JV7R0GJZe` i „White L” `krxNhwzaM`.
+- **Desktop i Tablet:** `quote words` `imQeTSGLk` w sticky `JQKnxVS5y`: `line 1` `dCEETIsLL` i `line 2` `XIQXzNdG3`, 14 instancji, odstęp słów 6 / 5 px (na About 8 / 7, tu ciaśniej, bliżej zwykłego tekstu).
+- **Telefon:** zwykły biały tekst `quote text` `pcE_i_oS5`, bez efektu, bo lead About na telefonie też go nie ma (Piotr, 30.12). **Zmiana treści = dwa miejsca:** słowa w instancjach i ten tekst.
+- **Triggery:** `trigger group quote words` `hybEHHZvm` z 14 triggerami (`trigger-quote-word-1…14`), ok. 27 px scrolla na słowo; ostatni jest długi, żeby całość została biała. Desktop: top -60, bottom 0, threshold 0 (górna krawędź ekranu, tekst jest przyklejony). Tablet: top -190, bottom -1200, threshold 0,5 (środek ekranu), bo układ jest jednokolumnowy i bez sticky; przyklejania nie dodano.
+- **Usunięte:** instancja `F0xroavgI` (napis po linijkach) i trigger `WX5uCNX1C`; nic na nie nie wskazywało. Komponent `v_7vbcR4R` zostaje, używa go `gZC7g15ZV`.
+- **Sprawdzone:** Preview 1200, 974 i 390; na żywo tylko szerokość 1024: Home (pełny przebieg efektu), góra Work i góra About. Hover kafelków na Work, Safari i iPhone niesprawdzone.
+- W tej publikacji lista zmian Framera miała 3 pozycje (Home, About, Lead Word). Hover na Work był już na żywo wcześniej. Numerki Practice (wpis niżej) są teraz na żywo wyłączone.
+- Poprawka łamania pierwszego zdania na About była w chwili publikacji jeszcze w toku, więc kolejna jej wersja nie jest na żywo.
+
+## 2027-01-01 - Home, Practice: numerki 01-04 wyłączone wszędzie (ED Official) - ✅ (Piotr 15:33 UTC: „wyłącz te numerki wszędzie”), OPUBLIKOWANE tego dnia
 - `o_S4co8OV`, `lcB6cSSaF`, `x6UmL5DiC`, `M3VqiU8j9`: Visible No na Desktop i Tablet (telefon miał tak od 28.12). Warstwy zostają. Nagłówki od lewej krawędzi; wysokość wierszy, kreski i rysunki bez zmian.
 - Przeszukany cały projekt: innych widocznych numerków nie ma. Warstwy `number` na Work i w Work Tile były ukryte już wcześniej.
 - Obejrzane na canvasie w 3 szerokościach; w Preview komputer 1200 (początek listy).
