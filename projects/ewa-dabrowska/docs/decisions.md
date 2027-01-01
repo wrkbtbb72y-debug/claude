@@ -7,6 +7,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ## 2027-01-02 - Home, hero na telefonie: nagłówek 56 px, „Explore Works” 4 px niżej (ED Official) - ✅ (Piotr 1.01, 22:59-23:01 UTC), NIEOPUBLIKOWANE
 
+- **Stwór 12 px w lewo** (Piotr 23:03 UTC): `photo frame` `tDG6GJvz0` (Phone) lewo/prawo 20/-20 → **8/-8**.
 - **Styl Serif XXL `M58DMX1xc` na telefonie 60 → 56 px** (132 i 112 bez zmian). Używa go tylko ten nagłówek.
 - **Odstęp między wierszami w tej samej proporcji:** `heading 2` `iRHoJAOY3` (Phone) padding górny 16 → **15** px (celowo nie wielokrotność 4).
 - **„Explore Works” 4 px dalej od nagłówka:** `subtext` `WBZmTzWqw` (Phone) padding górny 16 → **20** px.
