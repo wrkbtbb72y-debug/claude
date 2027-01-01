@@ -5,6 +5,28 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Work i About: intro bez „intro hero”, wszystko prosto w „wrapper” (ED nowy roboczy) - ✅ (Piotr 21:50-21:57 UTC), NIEOPUBLIKOWANE
+
+- **Tylko ED nowy roboczy.** Wygląd i animacje bez zmian. Uzupełnia wpis niżej (wysokości sekcji bez zmian).
+- **Usunięte stacki** `xgvf_nXYu` (Work) i `IEzvABuTe` (About), oba „intro hero”: były jedyną warstwą we wrapperze, nic na nie nie wskazywało. Ich padding i gap przejął `wrapper`: Work `qAQdiN2pn` 40 / 0 / 44 / 0, gap 16 (telefony 0 / 0 / 204 / 0); About `DDmSiT2Up` 40 / 0 / 40 / 0 (telefon 0 / 0 / 200 / 0).
+- **Work, kolejność w `wrapper`:** `images` `DBzEnhWhR`, `intro text` `KeeLMyGQQ`, `switch` `zJWrx6eck`, `bar line` `WFixoUnFc`. Przełącznik i kreska na **absolute**: kreska bottom 0, przełącznik bottom 15 (3 kreska + 12 odstępu), środek X. Padding dolny chroni tekst przed wejściem na przełącznik. Stack `p9JAqmb4w` „view switch” usunięty.
+- **About, kolejność w `wrapper`:** `text wrapper` `L0FGva3Pn` (z-index 1, żeby był nad gradientem), `images` `ILvxsWMIU`, `bar line` `gLHIqee8O`, `gradient bar` `tUPDRXbMx`. Te trzy muszą być razem w tej kolejności, bo gradient zakrywa grafiki i kreskę przy scrollu.
+- **Stwór na telefony** `eC6DtYEe1` „solar creature phone” jest teraz w `solar creature` `WheF2hMkF` obok `solar creature cursor` `QnIgMiySr`. Telefony: `images` widoczne (bottom 0), `image right` i cursor ukryte, `WheF2hMkF` środek X, bottom -24, 168,02 x 246,56, skala 1. Komputer i tablet: wersja phone ukryta. Jego własny Appear usunięty, bo `images` ma identyczny (inaczej działałyby dwa naraz).
+- **`images` na Work:** bottom 43 (komputer), 42 (tablet), 0 (telefony).
+- **Usunięte „herd phone”** `OtSxet19v` (ukryte na wszystkich breakpointach). Odtworzenie: absolute, 346 x 260, środek Y 97,35%, right 0, Overflow Clip, Scroll Transform onScroll (viewport start, spring 500 / 60 / 1, y 0 -> -200), w środku instancja Graphic Herd `w9ssB21Sv`, wariant `i8kErINRo`, kolor token `nsNStuS4a`, przypięta do wszystkich krawędzi.
+- **Sprawdzone w Preview po ostatniej zmianie:** Work 1200, 390 i 600 (Grid i List na telefonie), About 1200 (też scroll) i 390. Niskie okno 1200 x 600 (Work) i 1300 x 600 (About) sprawdzone przed usunięciem „intro hero”.
+
+### 🟡 Propozycje dalszych uproszczeń (Piotr 21:57 prosił o przegląd; NIC z tego nie zmienione, czeka na jego wybór)
+
+1. Work: usunąć `drawing` `FsIqu9jCc` w `solar creature` (stara wersja, ukryta wszędzie).
+2. Work, wiersze listy: usunąć ukryte wszędzie `number` `eXFwda7xu`, `separator` `fLwEHBEw7`, `year` `hUJD5oSux`; potem zbędny też stack `meta` `xs1PkgvUY` (zostaje w nim sama lokalizacja).
+3. Work, telefony: `view switch mobile` `DeFsKPSSh` i `switch mobile` `Q8ifX6Prw` połączyć w jeden stack.
+4. About: `text wrapper` `L0FGva3Pn` i `intro text` `zO2OSY8DD` połączyć w jeden (z-index 1 zostaje).
+- **Zostawić:** dwa przełączniki Grid / List i dwie wersje tekstu The Artist (`lead` na telefon, `lead words` na resztę), każda działa na innym breakpoincie; `text wrapper` + `content` w Biography (max szerokość 840 i wyrównanie do prawej, połączenie mogłoby przesunąć tekst na szerokich ekranach). Wszystkie triggery parallaxu, słów i kreski są w użyciu.
+- **Uwaga do kursu:** `work section` `Ka5q2LxFK` nie ma wrappera (max szerokość 1680 jest na samej sekcji).
+
+---
+
 ## 2027-01-01 - Work i About: intro kończy się na kresce, odstęp pod nią należy do sekcji niżej (ED nowy roboczy) - ✅ (Piotr 21:40 UTC), NIEOPUBLIKOWANE
 
 - **Tylko ED nowy roboczy.** ED Official bez zmian (tam intro dalej zawiera 40 px pod kreską).
