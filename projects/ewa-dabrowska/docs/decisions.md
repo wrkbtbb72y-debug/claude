@@ -5,12 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2027-01-01 - Home, Practice: numerki 01-04 nad nagłówkami (ED Official) - 🟡 próba, ocenia Piotr, NIEOPUBLIKOWANE
-- Prośba Piotra: „zróbmy na próbę numerki nad nagłówkami”. Komputer i tablet; nagłówki stoją teraz przy lewej krawędzi, pod numerkiem. Wysokość wierszy, kreski i rysunki bez zmian.
-- Ramki `text` (`T72Oxn46J`, `cJC7aZvDb`, `JgaBe5rtS`, `t1gG2KnR5`): Direction Vertical, Align Start, Gap 4. Wiersze (`XGAIvuQ9w`, `ciV6C2k4m`, `ghMBykLox`, `ZdBuDcrn9`): padding góra / dół 48 (Desktop i Tablet, tablet ma osobne nadpisanie).
-- Telefon wygląda jak przedtem: numerki dalej ukryte (decyzja z 28.12), padding 40.
-- Sprawdzone w Preview na komputerze (1200) i tablecie; telefon na zrzucie z canvasu.
-- **Cofnięcie:** ramki `text` Horizontal, Align Center, Gap 20; padding wierszy 60 na Desktop i Tablet. Telefon: Gap 12 i padding 40, bez zmian.
+## 2027-01-01 - Home, Practice: numerki 01-04 wyłączone wszędzie (ED Official) - ✅ (Piotr 15:33 UTC: „wyłącz te numerki wszędzie”), NIEOPUBLIKOWANE
+- `o_S4co8OV`, `lcB6cSSaF`, `x6UmL5DiC`, `M3VqiU8j9`: Visible No na Desktop i Tablet (telefon miał tak od 28.12). Warstwy zostają. Nagłówki od lewej krawędzi; wysokość wierszy, kreski i rysunki bez zmian.
+- Przeszukany cały projekt: innych widocznych numerków nie ma. Warstwy `number` na Work i w Work Tile były ukryte już wcześniej.
+- Obejrzane na canvasie w 3 szerokościach; w Preview komputer 1200 (początek listy).
+- **Powrót:** Visible Yes na Desktop i Tablet, numerek wraca na lewo od nagłówka (Gap 20, padding wierszy 60).
+- **Odrzucona próba z tego dnia, numerki nad nagłówkami:** ramki `text` (`T72Oxn46J`, `cJC7aZvDb`, `JgaBe5rtS`, `t1gG2KnR5`) Vertical, Align Start, Gap 4; wiersze padding góra / dół 48 na Desktop i Tablet. Cofnięta.
 
 ## 2026-12-31 - ED Official opublikowane 18:32 UTC na polecenie Piotra („No super, opublikuj”, jednorazowo) - ✅
 - W tej publikacji nowe były tylko: tytuł i opis Work i About oraz opis „Mr and Mrs Sponge”. Pozostałe dzisiejsze zmiany były już na żywo (lista zmian Framera przed publikacją miała 3 pozycje), więc dopiski NIEOPUBLIKOWANE przy wpisach z 31.12 poniżej są nieaktualne.

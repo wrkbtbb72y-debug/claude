@@ -93,7 +93,7 @@ publikacją, **`/add-work`** — dodanie nowej pracy do bazy (i do CMS, gdy pows
   (Instrument Sans, do 2026-12-09 ABC Diatype) do UI.
 - **Struktura Home:** Hero „Land-Art & Sculpture” → pasek „Explore projects” (sticky) →
   Projects (rozsypane zdjęcia z efektami scrolla) → My Journey / About (cytat, portret,
-  Practice 01–04) → footer reveal (kontakt, e-mail).
+  Practice, 4 obszary bez numerków) → footer reveal (kontakt, e-mail).
 - **Practice (4 obszary = kategorie prac):** Land Art & Happenings · Sculpture ·
   Drawing & stop-motion · Sound.
 - **Zewnętrzne moduły:** Lenis (smooth scroll), Video, override `withLinksAfterSection`.

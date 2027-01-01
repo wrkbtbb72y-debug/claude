@@ -280,7 +280,7 @@ Ikony: zestaw z ikonami `Copy`, `Arrow Down`, `Facebook`, `Instagram` (+ własne
 - Nowe sekcje: tło czarne lub białe, etykieta sekcji presetem **Heading 3** + linia
   pozioma (jak „Explore projects” / „My Journey”).
 - Listy numerowane: wzór Practice (numer 01–04 drobnym groteskiem + tytuł **Practice Title**,
-  separator linią).
+  separator linią). Numerki na Home są wyłączone od 2027-01-01.
 - Podpisy zdjęć: zawsze **Caption**, oryginalny tytuł pracy.
 - Brak zaokrągleń, brak cieni — estetyka płaska, drukowa.
 - Nawigacja i stopka powinny trafić do **Layout Template** zanim powstaną kolejne strony.
