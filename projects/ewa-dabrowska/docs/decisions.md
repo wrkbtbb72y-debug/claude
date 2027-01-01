@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Home, Practice: numerki 01-04 nad nagłówkami (ED Official) - 🟡 próba, ocenia Piotr, NIEOPUBLIKOWANE
+- Prośba Piotra: „zróbmy na próbę numerki nad nagłówkami”. Komputer i tablet; nagłówki stoją teraz przy lewej krawędzi, pod numerkiem. Wysokość wierszy, kreski i rysunki bez zmian.
+- Ramki `text` (`T72Oxn46J`, `cJC7aZvDb`, `JgaBe5rtS`, `t1gG2KnR5`): Direction Vertical, Align Start, Gap 4. Wiersze (`XGAIvuQ9w`, `ciV6C2k4m`, `ghMBykLox`, `ZdBuDcrn9`): padding góra / dół 48 (Desktop i Tablet, tablet ma osobne nadpisanie).
+- Telefon wygląda jak przedtem: numerki dalej ukryte (decyzja z 28.12), padding 40.
+- Sprawdzone w Preview na komputerze (1200) i tablecie; telefon na zrzucie z canvasu.
+- **Cofnięcie:** ramki `text` Horizontal, Align Center, Gap 20; padding wierszy 60 na Desktop i Tablet. Telefon: Gap 12 i padding 40, bez zmian.
+
 ## 2026-12-31 - ED Official opublikowane 18:32 UTC na polecenie Piotra („No super, opublikuj”, jednorazowo) - ✅
 - W tej publikacji nowe były tylko: tytuł i opis Work i About oraz opis „Mr and Mrs Sponge”. Pozostałe dzisiejsze zmiany były już na żywo (lista zmian Framera przed publikacją miała 3 pozycje), więc dopiski NIEOPUBLIKOWANE przy wpisach z 31.12 poniżej są nieaktualne.
 - Sprawdzone na żywo, 1200 i 390: Home, Work, About, strona Sponge; tytuły, opisy, obrazek do udostępniania 1200 x 630 z makiety Piotra; „& Sculpture” widoczne przy zmianie szerokości 1200 → 390 → 1200 (też 811 / 809). Safari i iPhone niesprawdzone.
