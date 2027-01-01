@@ -21,6 +21,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - ED nowy roboczy: dawne birch 3 `HfGbEw9aN` usunięte, dawne birch 4 `MeCt7yK6e` nazywa się teraz „birch 3”, Right -3 -> 17. Lewe drzewa i Kłos na komputerze bez zmian.
 - Tablet `D0sBPJ5bx`: ten sam układ drzew; ramka `V37Vj0n76` i min. szerokość „image right” `qN7UJLmn6` mają 327 px (szerokość rysunku), wszystkie Right o 20 mniejsze niż na komputerze (birch 1 290, birch 2 243, Kłos 79,5, birch 3 -3).
 - Preview 1200, 810 x 673, 390 (na telefonie Kłos ukryty jak dotąd): drzewa nie wchodzą na Kłosa. Przy 810 x 673 lewe drzewo przy Kłosie jest na starcie pod nagłówkiem, a po przewinięciu prawie go dotyka; prawe drzewo przy Ewie wchodzi na nagłówek (znane wcześniej).
+- Piotr (22:20 UTC): „skroc to pierwsze z prawej drzewo do wysokosci wystajacej galazki a sama galazke przesun w dol o tyle o ile skrociles drzewo”. „birch 3” `MeCt7yK6e` przycięte od góry o 47 px (linie pnia `s3tpw2PTu`, `MPkKwYVA2` zaczynają się na y 75,5, było 28,5), gałązka `m6MqODCXi` 47 px niżej, trzy nacięcia kory nad nową górą usunięte. Podstawa i grubość linii bez zmian, wszystkie breakpointy. Preview 1200 i 810.
 - Oryginał na stronie „grafiki” niezmieniony.
 - Otwarty Preview nie zawsze pokazuje świeże zmiany: przed sprawdzaniem kliknąć odświeżenie na górnym pasku.
 
