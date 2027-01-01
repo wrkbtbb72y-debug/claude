@@ -5,8 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Home: cytat Whitmana z podpisem także w ED Official - ✅ (Piotr 20:03 UTC: „podmien na ten cytat na official”), NIEOPUBLIKOWANE
+- “I believe a leaf of grass is no less than the journey-work of the stars.” + podpis „Walt Whitman” zamiast „Every blade of grass… Looking closely…”. Dawnego tekstu nie ma już nigdzie w ED Official (na żywo zostaje do publikacji).
+- Komputer: „…is no less / than the journey-work of the stars.”, 9 + 5 instancji Lead Word jak w ED nowy roboczy, zapalanie słów i triggery bez zmian.
+- Tablet: układ sekcji bez zmian (cytat na środku, nad zdjęciem; układu z ED nowy roboczy nie przenoszono), te same dwa wiersze co na komputerze. Telefon: 3 wiersze (…leaf of grass / is no less than the / journey-work of the stars.). `quote text` `pcE_i_oS5` ma więc osobny tekst na telefonie: **zmiana treści = słowa na komputerze + tekst na tablecie + tekst na telefonie**.
+- Podpis `quote author` `ok0OHL77X` (w ED nowy roboczy `czX7LCdF9`, inne ID) w `sticky` `JQKnxVS5y`, gap 0 → 16; styl, kolor i Appear jak w ED nowy roboczy; na tablecie i telefonie wyśrodkowany.
+- Obejrzane: canvas 1200 / 810 / 390, Preview w ruchu na komputerze i telefonie; na tablecie w Preview tylko stan końcowy (ok. 900 px), nie samo wejście tekstu.
+
 ## 2027-01-01 - Home: nowy cytat z podpisem „Walt Whitman” (ED nowy roboczy) - ✅ (Piotr: „wstaw 1. na nowe robocze zamiast tego”, podpis: „tak”), NIEOPUBLIKOWANE
-- **Tylko w ED nowy roboczy**, w ED Official zostaje „Every blade of grass…”. Nowy tekst: “I believe a leaf of grass is no less than the journey-work of the stars.” (Walt Whitman, „Song of Myself”; w oryginale po „stars” jest przecinek, na stronie kropka). Zastępuje oba dawne zdania.
+- **Tylko w ED nowy roboczy**, w ED Official było wtedy jeszcze „Every blade of grass…” (podmienione później, wpis wyżej). Nowy tekst: “I believe a leaf of grass is no less than the journey-work of the stars.” (Walt Whitman, „Song of Myself”; w oryginale po „stars” jest przecinek, na stronie kropka). Zastępuje oba dawne zdania.
 - Komputer: łamanie od Piotra (19:53 UTC: „na desktop chce zeby sie tak lamalo”): „I believe a leaf of grass is no less / than the journey-work of the stars.” Te same 14 × Lead Word, 9 w `line 1` i 5 w `line 2` (słowa `g2SwjtNpi` i `nCyQbx7lK` przeniesione, kolejność i triggery bez zmian); ostatni (`Ej7ExZSEP`) trzyma dwa słowa „the stars.”, więc nie trzeba było zmieniać triggerów.
 - Tablet i telefon: `quote text` `pcE_i_oS5`, 3 wiersze ze stałymi łamaniami (…leaf of grass / is no less than the / journey-work of the stars.), żeby nie łamało na łączniku.
 - Podpis: `quote author` `czX7LCdF9` w `sticky` `JQKnxVS5y`, styl jak etykieta „Practice” (`NPt4njGbH`), Text Grey, 16 px pod cytatem. Animacja: Appear (When in view, próg 1, raz, y 40, 1,6 s, delay 0,75 s), ten sam ruch co w cytacie. Nie Text Effect, bo jego „delay” to odstęp między wierszami i przy jednym wierszu nic nie opóźnia (podpis wchodził razem z pierwszym wierszem).
