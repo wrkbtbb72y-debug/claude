@@ -914,6 +914,9 @@ Prośby Piotra (14:34 i 14:35). CMS ED Official, praca `SMqnlHaFC`, nieopublikow
   Zdjęcia siedzą teraz wprost na ramkach `sVOemVdl1`, `HgzxSUhIL`, `jG6nsee3D`, `voa1lqFli` (fill i alt przeniesione; warstwy „obraz” `WAdpcFniF`, `E5lbcwQlH`, `k0TAt8zc8`, `t8WX41IOm` usunięte). Podmiana zdjęcia = fill na tej ramce.
   Wygląd bez zmian, sprawdzone w Preview na trzech szerokościach. Powrót: historia wersji Framera sprzed 30.12, 14:44.
   Komponent `s6HLGVkdg` (14:50): usunięte warianty A1a-A7b oraz ukryte „Brzoza 4” i „Krzew 2”. Zostały „Obecny” (główny) i Variant 10 (używany). Ruch głowy sprawdzony w Preview.
+- **About, Materials, nowy tekst (Piotr, 01.01.2027, 17:13, nieopublikowane):** `U1JQNmXSh` na trzech breakpointach: **„Everyday, salvaged and natural materials: stacked wood, reed, wicker, hay, foam and more.”**
+  Piotr podał „…foam and other”; końcówka poprawiona na „and more” (błąd językowy). Zastępuje „Paper, old upholstery foam, sticks from the forest floor. Also lime, ash and pine wood, wicker, reed, hay, moss, resin and plaster.”
+  Między „and” i „more” jest twarda spacja, żeby „more.” nie zostało samo w ostatnim wierszu. Styl i układ bez zmian. Sprawdzone w Preview: desktop, tablet, telefon.
 - **About, pierwsze zdanie, wersja obowiązująca (Piotr, 01.01.2027, 17:09, nieopublikowane przez ten wątek):** **„Sculptor and land artist shaping humble materials into reflections on nature, closeness and care.”**
   Powód: nie wymieniać materiałów, tylko napisać ogólniej. Zastępuje wersję „wood, paper and foam” (wpis niżej). Zmienione w `BeQc1mzZ9` lead (telefon; tablet ma tam własną, ukrytą kopię tekstu)
   i w słowach `GdtsBTEi_` (desktop, tablet). Słów i triggerów jest teraz 14, ponumerowanych od nowa; usunięte słowa `UUFpBusJG`, `S5C8i0NyP` i triggery `HMz5MzBIw`, `yuvOfJYpU`; ostatni trigger `hXCLKM0Ch` 2,3fr.
