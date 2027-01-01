@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Home, tablet pokazywał układ telefonu: breakpoint Tablet miał 865 zamiast 810 px (ED Official) - ✅ naprawione i OPUBLIKOWANE przez Piotra (22:47 UTC)
+
+- **Przyczyna:** szerokość ramki Tablet `pQ60RKsXo` na canvasie wynosiła 865 px. To ona wyznacza dolną granicę breakpointu, więc iPad w pionie (820, 834 px) dostawał układ telefonu. Skąd wzięło się 865: nieustalone (nie z poprawek hero; prawdopodobnie przypadkowe przeciągnięcie krawędzi ramki).
+- **Stan:** 810 px. Sprawdzone w Preview (810 i 834) i na żywo (820): układ tabletu jest z powrotem. Na Work i About granica była prawidłowa (810).
+- **Gdy tablet nagle wygląda jak telefon:** najpierw sprawdzić szerokość ramki Tablet.
+
+---
+
 ## 2027-01-01 - Work i About: zmiany z ED nowy roboczy przeniesione do ED Official + dziki o 8 % mniejsze - ✅, NIEOPUBLIKOWANE
 
 ### Przeniesienie do ED Official (Piotr 22:37 UTC: „przenies te zmiany na stronach work i about na official”)
