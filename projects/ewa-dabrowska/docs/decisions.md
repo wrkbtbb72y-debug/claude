@@ -914,10 +914,11 @@ Prośby Piotra (14:34 i 14:35). CMS ED Official, praca `SMqnlHaFC`, nieopublikow
   Zdjęcia siedzą teraz wprost na ramkach `sVOemVdl1`, `HgzxSUhIL`, `jG6nsee3D`, `voa1lqFli` (fill i alt przeniesione; warstwy „obraz” `WAdpcFniF`, `E5lbcwQlH`, `k0TAt8zc8`, `t8WX41IOm` usunięte). Podmiana zdjęcia = fill na tej ramce.
   Wygląd bez zmian, sprawdzone w Preview na trzech szerokościach. Powrót: historia wersji Framera sprzed 30.12, 14:44.
   Komponent `s6HLGVkdg` (14:50): usunięte warianty A1a-A7b oraz ukryte „Brzoza 4” i „Krzew 2”. Zostały „Obecny” (główny) i Variant 10 (używany). Ruch głowy sprawdzony w Preview.
-- **About, pierwsze zdanie, podział wierszy na szerokich ekranach (Piotr, 01.01.2027, 16:54):** „and” w drugim wierszu: „…wood, paper / and foam into reflections on nature, /
-  closeness and care.” Max Width `GdtsBTEi_` na desktopie 564 px (było 646, wcześniej 694); tablet 540 bez zmian. Działa tylko 561-565 px: węziej „paper” spada niżej,
-  szerzej samo „and care.” zostaje w trzecim wierszu. Od ok. 1230 px szerokości okna; przy 1200 kolumna ma 548 px i „paper” jest w drugim wierszu. Dwa wiersze
-  z „and” w drugim wymagałyby ok. 690 px i wymuszonego podziału. Po zmianie zdania lub kroju dobrać od nowa.
+- **About, pierwsze zdanie, podział wierszy na szerokich ekranach (Piotr, 01.01.2027, 16:54):** mają być **dwa wiersze**: „Sculptor and land artist shaping wood, paper /
+  and foam into reflections on nature, closeness and care.” Max Width `GdtsBTEi_` na desktopie znów 694 px (próba 564 dawała trzy wiersze, odrzucona); tablet 540 bez zmian.
+  Podział robią dwie grupy słów bez zawijania: `zyiLi9sM7` „words 8-10” (and foam into) i `ECVYn6Jd5` „words 15-16” (and care.), odstęp 8 / 7 px jak między słowami.
+  Nie rozgrupowywać. Dwa wiersze od ok. 1480 px szerokości okna (trzeba ok. 690 px kolumny), węziej trzy, zwykle z „and” na początku drugiego; przy ok. 1200 px drugi zaczyna „paper”.
+  Tablet i telefon wyglądają jak wcześniej. Sprawdzone w Preview przy 1617 px: słowa ciemnieją po kolei do końca. Po zmianie zdania dobrać grupy od nowa.
 - **About, pierwsze zdanie (Piotr, 01.01.2027, nieopublikowane):** **„Sculptor and land artist shaping wood, paper and foam into reflections on nature, closeness and care.”**
   Zastępuje „…drawing on light materials: paper, old upholstery foam and sticks gathered from the forest floor.” Zmienione w `BeQc1mzZ9` lead
   (telefon) i w słowach `GdtsBTEi_` (desktop, tablet). Słów jest teraz 16 (było 19), więc usunięte 3 słowa i ich triggery (`Jt1DwCkIA`, `s9EgZBkJB`,
