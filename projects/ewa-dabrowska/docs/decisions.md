@@ -903,6 +903,11 @@ Prośby Piotra (14:34 i 14:35). CMS ED Official, praca `SMqnlHaFC`, nieopublikow
   Zdjęcia siedzą teraz wprost na ramkach `sVOemVdl1`, `HgzxSUhIL`, `jG6nsee3D`, `voa1lqFli` (fill i alt przeniesione; warstwy „obraz” `WAdpcFniF`, `E5lbcwQlH`, `k0TAt8zc8`, `t8WX41IOm` usunięte). Podmiana zdjęcia = fill na tej ramce.
   Wygląd bez zmian, sprawdzone w Preview na trzech szerokościach. Powrót: historia wersji Framera sprzed 30.12, 14:44.
   Komponent `s6HLGVkdg` (14:50): usunięte warianty A1a-A7b oraz ukryte „Brzoza 4” i „Krzew 2”. Zostały „Obecny” (główny) i Variant 10 (używany). Ruch głowy sprawdzony w Preview.
+- **About, pierwsze zdanie (Piotr, 01.01.2027, nieopublikowane):** **„Sculptor and land artist shaping wood, paper and foam into reflections on nature, closeness and care.”**
+  Zastępuje „…drawing on light materials: paper, old upholstery foam and sticks gathered from the forest floor.” Zmienione w `BeQc1mzZ9` lead
+  (telefon) i w słowach `GdtsBTEi_` (desktop, tablet). Słów jest teraz 16 (było 19), więc usunięte 3 słowa i ich triggery (`Jt1DwCkIA`, `s9EgZBkJB`,
+  `LsqfJlaqn`); ostatni trigger `hXCLKM0Ch` ma 2,65fr (było 3,18), żeby ciemnienie zaczynało i kończyło się w tym samym miejscu scrolla.
+  Uwaga: patch `scrollVariantEffect` z krótszą listą dokleja stare sekcje; najpierw ustawić null, potem nową listę. Opis dla Google bez zmian.
 - **About, telefon bez animacji słów (Piotr, 30.12, 21:12, nieopublikowane):** w The Artist tekst `BeQc1mzZ9` „lead” na Phone nie
   ma już Text Effect (był wyraz po wyrazie, 10% krycia) i jest od razu w pełnym kolorze. Był to jedyny Text Effect na telefonie.
   Desktop i tablet bez zmian: tam widać `GdtsBTEi_` (słowa ciemnieją ze scrollem). Piotr sam przestawił na telefonie ten tekst
