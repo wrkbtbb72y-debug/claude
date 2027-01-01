@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - Home, druga sekcja na tablecie: wygładzony ruch zdjęć (ED Official) - ✅ (Piotr 1.01, 23:30 UTC, wybór „Wygładzić ruch zdjęć”), NIEOPUBLIKOWANE
+- Tylko Tablet, 11 warstw zdjęć w galerii (back 1-7, middle 2-3, front 1-2): w Scroll Transform dodany Transition: sprężyna 0,2 s, bounce 0, delay 0. Pozycje, rozmiary i zakres ruchu bez zmian. Komputer i telefon bez zmian.
+- Preview Tablet 810 × 775 na komputerze: zdjęcia dojeżdżają płynnie za scrollem i po powrocie w górę stają w tym samym miejscu. **Prawdziwy iPad niesprawdzony.** Zmiana wygładza ruch, ale nie zmniejsza pracy procesora.
+- Jeśli na iPadzie dalej się tnie: następna opcja to ukrycie bladych zdjęć back na tablecie (w pomiarze największy zysk).
+
 ## 2027-01-02 - Home: podpis „Walt Whitman” dopiero po ostatnim słowie cytatu (ED Official, komputer) - ✅ (Piotr 1.01, 23:28 UTC), NIEOPUBLIKOWANE
 - `quote author` `ok0OHL77X` na Desktop: Appear z „On Scroll Target” na `trigger quote word 14` `WYgaFm7VB` (ten sam trigger, który zapala „the stars.”), threshold 0, delay 0,35 s (tyle trwa zapalanie słowa), replay włączony. Przy scrollu w górę podpis gaśnie razem ze słowami.
 - Tablet i telefon bez zmian (Appear in view, delay 0,75 s), bo cytat nie zapala się tam słowo po słowie. ED nowy roboczy bez zmian.
