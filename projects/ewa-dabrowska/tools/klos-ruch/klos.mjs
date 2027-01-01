@@ -34,9 +34,10 @@ export const V={
  // dwa oddechy w pętli 12,8 s, drugie pochylenie trochę słabsze, żeby ruch nie był mechaniczny
  // 30.12, 02:34, prośba Piotra: rozszerzenie 19 % (było 27 %), start 1,5 s po wejściu grafik.
  // 30.12, 21:54, prośba Piotra: każdy ruch o 15 % mocniejszy: rozszerzenie 19 -> 21,85 %, czubek 2,9 / 2,4 -> 3,335 / 2,76; tempo bez zmian
+ // 1.01.2027, prośba Piotra: wiatr i oddech o kolejne 10 %: rozszerzenie -> 24 %, czubek -> 3,67 / 3,04; tempo bez zmian
  // We Framerze start odlicza komponent „Kłos (wdech z wiatrem)” (wariant Start -> Ruch po 3,2 s), więc plik do Framera nie ma begin.
  // Na stronie podglądu nie ma komponentu, dlatego strona.mjs podaje start 1,5.
- razem:(start=0)=>{const b=bulge(.2185,51,26),r=shape(id),w=A=>shape((x,y)=>bend(A)(...b(x,y))),a=w(3.335),c=w(2.76);return draw([r,a,a,r,r,c,c,r,r],12.8,[0,.2,.22,.45,.5,.7,.72,.95,1],true).replaceAll('<animate ',start?`<animate begin="${start}s" `:'<animate ')},
+ razem:(start=0)=>{const b=bulge(.2404,51,26),r=shape(id),w=A=>shape((x,y)=>bend(A)(...b(x,y))),a=w(3.67),c=w(3.04);return draw([r,a,a,r,r,c,c,r,r],12.8,[0,.2,.22,.45,.5,.7,.72,.95,1],true).replaceAll('<animate ',start?`<animate begin="${start}s" `:'<animate ')},
  // to samo rozszerzenie, ale wędruje od podstawy do czubka
  fala:()=>{const F=28,fr=[],t=[];for(let i=0;i<=F;i++){const u=i/F,c=94-u*86,e=Math.sin(Math.PI*u)**.8;fr.push(shape(bulge(.5*e,c,13)));t.push(n(u*.8))}fr.push(fr[0]);t.push(1);return draw(fr,6,t)},
  wiatr:()=>draw([0,2.1,.8,1.7,-.5,.3,0].map(a=>shape(bend(a))),10,[0,.2,.36,.52,.74,.89,1],true),
