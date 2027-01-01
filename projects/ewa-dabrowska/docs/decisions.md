@@ -5,10 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Home: cytat na tablecie i telefonie pojawia się linijka po linijce (ED Official) - ✅ (Piotr 17:39 UTC: „linijka po linijce, wysuwanie od góry, tak jak tekst ze strony wybranego projektu”), NIEOPUBLIKOWANE
+- Na `quote text` `pcE_i_oS5` ten sam Text Effect co na `statement` `uz0uHBhO4` (strona pracy): Line, przy wejściu na ekran, próg 1, raz, opacity 0 → 1, y 40 → 0, tween 0,22 / 1 / 0,36 / 1, 1,6 s, delay 0,25 s. Zmiana tempa = zmienić w obu miejscach.
+- Kierunek jak we wzorze: wiersze idą po kolei od góry, ale każdy unosi się o 40 px od dołu. „Z góry w dół” wymagałoby y -40.
+- **Tablet:** zamiast zapalania słów; `quote words` `imQeTSGLk` ukryte, widoczny `quote text` (max szerokość 100 %, Align Center). Triggery `hybEHHZvm` ukryte na tablecie i telefonie, działają tylko na komputerze.
+- **Telefon:** max szerokość 273 px ustawił Piotr ręcznie; wiersze: „Every blade of grass is / worth attention. / Looking closely is where / the work begins.”
+- Komputer bez zmian (zapalanie słów). Obejrzane w Preview w ruchu: 974 i 390.
+
 ## 2027-01-01 - Home: cytat wyśrodkowany w poziomie na tablecie i telefonie (ED Official) - ✅ (Piotr 17:33 UTC: „na tablet i mobile ten tekst wysrodkowany”), NIEOPUBLIKOWANE
 - Tablet: `line 1` `dCEETIsLL` i `line 2` `XIQXzNdG3` Distribute Center. Telefon: `quote text` `pcE_i_oS5` Align Center. Komputer dalej do lewej, zapalanie słów bez zmian.
 - Obejrzane w Preview: telefon 390 i tablet 810; komputer na canvasie.
-- Telefon: w każdym zdaniu ostatnie słowo spada do osobnego wiersza („attention.”, „begins.”), tak jak przed wyśrodkowaniem.
+- Tablet: od 17:39 zamiast słów zwykły tekst, patrz wpis wyżej.
 
 ## 2027-01-01 - Home: nowy cytat i słowa zapalane przy scrollu (ED Official) - ✅ (Piotr 15:51-15:54 UTC: „zrób dla tego taki efekt na scroll jak dla tekstu na screenie”, „i potem opublikuj”), OPUBLIKOWANE 15:57 UTC (wersja `bb51e6e0e`)
 - **Treść:** „Every blade of grass is worth attention. Looking closely is where the work begins.” (dwa zdania, dwa osobne wiersze). Zastępuje „Every love needs courage”. Drugie zdanie to wybór Piotra z propozycji, nie cytat z wiersza ani słowa Ewy. Cytat występował tylko na Home.
