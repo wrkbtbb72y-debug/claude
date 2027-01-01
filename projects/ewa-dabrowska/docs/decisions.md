@@ -5,7 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2027-01-02 - Home, druga sekcja na tablecie: wygładzony ruch zdjęć (ED Official) - ✅ (Piotr 1.01, 23:30 UTC, wybór „Wygładzić ruch zdjęć”), NIEOPUBLIKOWANE
+## 2027-01-02 - Home, druga sekcja na tablecie: wygładzenie ruchu zdjęć cofnięte (ED Official) - ✅ (po uwadze Piotra 1.01, 23:33 UTC: „zdjęcia znowu pojawiają się w dziwnych miejscach”), cofnięcie NIEOPUBLIKOWANE
+- Przyczyna: Transition (sprężyna 0,2 s) spóźnia zdjęcia za scrollem, każdą warstwę inaczej. Zmierzone na żywej stronie (publikacja 23:33 UTC), 820 × 1180: przy 1000 px/s back 42, middle 73, front 1 110 px; przy 3000 px/s back 125, middle 217, front 1 328 px. Układ rozjeżdża się więc w trakcie przewijania i wraca po zatrzymaniu. Na Desktop (bez Transition) opóźnienie 0.
+- Po zatrzymaniu pozycje są zawsze te same (3 rozmiary ekranu, w dół, w górę, po odświeżeniu w środku sekcji). Sprawdzone w Chromium, nie na iPadzie.
+- Cofnięte na wszystkich 11 warstwach Tablet; reszta ustawień bez zmian. **Nie dodawać Transition do Scroll Transform w tej galerii.**
+- Ułożenie zmieniło się też ręcznie (nie Claude): middle 2 góra 454 → 434, front 1 góra 1209 → 1169. Nie cofać.
+- Cięcie animacji na iPadzie zostaje nierozwiązane; następna opcja: ukryć blade zdjęcia back na tablecie.
+
+## 2027-01-02 - Home, druga sekcja na tablecie: wygładzony ruch zdjęć (ED Official) - ❌ COFNIĘTE (Piotr 1.01, 23:30 UTC, wybór „Wygładzić ruch zdjęć”), NIEOPUBLIKOWANE
 - Tylko Tablet, 11 warstw zdjęć w galerii (back 1-7, middle 2-3, front 1-2): w Scroll Transform dodany Transition: sprężyna 0,2 s, bounce 0, delay 0. Pozycje, rozmiary i zakres ruchu bez zmian. Komputer i telefon bez zmian.
 - Preview Tablet 810 × 775 na komputerze: zdjęcia dojeżdżają płynnie za scrollem i po powrocie w górę stają w tym samym miejscu. **Prawdziwy iPad niesprawdzony.** Zmiana wygładza ruch, ale nie zmniejsza pracy procesora.
 - Jeśli na iPadzie dalej się tnie: następna opcja to ukrycie bladych zdjęć back na tablecie (w pomiarze największy zysk).
