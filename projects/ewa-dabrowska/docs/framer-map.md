@@ -3,6 +3,10 @@
 > Snapshot: 2026-11-14 (gałąź `main`). ID węzłów pozwalają Claude od razu trafić w
 > właściwe miejsce bez przeszukiwania całego drzewa. Aktualizuj po zmianach struktury.
 
+**Nowy projekt roboczy od 2027-01-01: [ED nowy roboczy](https://framer.com/projects/ED-nowy-roboczy--iZU1nJWS9HImTmXLK83g)** `iZU1nJWS9HImTmXLK83g`. ID stron są takie jak w opisach „ED Official” niżej:
+Home `augiA20Il`, Work `Fpug2BJ7t`, Work detail `U0KYpEZeK`, About `udbQn9qUn`, grafiki `qrXREeJez`, szablon Navi-Footer `eXZyJj6ik`, Works `FFbJUpHDa` (28 prac).
+Kolekcji Exhibitions tam nie ma. Opisy „ED robocze” niżej dotyczą poprzedniego projektu roboczego `gMKkn1ektXgFZXROgJCy`.
+
 ## Strony
 
 | Strona | ID | Ścieżka | Status | Layout Template |

@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Nowy projekt Framera na robocze zmiany: „ED nowy roboczy” - ✅ (Piotr 19:13 UTC: „to jest nowy projekt na robocze zmiany dla tego projektu”)
+- Link: https://framer.com/projects/ED-nowy-roboczy--iZU1nJWS9HImTmXLK83g (project ID `iZU1nJWS9HImTmXLK83g`). Robocze zmiany i próby robimy tam; ED Official bez zmian jako projekt oficjalny.
+- „ED robocze” `gMKkn1ektXgFZXROgJCy` to odtąd poprzedni projekt roboczy. Zostaje, nie usuwać. Że nowy go zastępuje, to nasze odczytanie słów Piotra.
+- Sprawdzone odczytem: otwiera się, ma Home, Work, Work detail i About, kolekcję Works (28 prac) i te same ID co ED Official. Nic w nim nie zmieniono.
+- **Uwaga:** przez te same ID łatwo pomylić projekty, więc przed zmianą sprawdzić nazwę (`api.tree.title`).
+
 ## 2027-01-01 - About, głowa Ewy: krótszy nos przy spojrzeniu w dół-lewo i dół-prawo (ED Official) - ✅ (Piotr 19:09 UTC: „jak patrzy w prawy dolny i lewy dolny róg miała trochę odrobinę krótszy nos”), NIEOPUBLIKOWANE
 - `Intro/EwaGlowaKursor.tsx`: kształty nosa nr 7 i 9 w `NOSE_KEYS` (dół-lewo, dół-prawo) ściśnięte w pionie do 90% od nasady, czubek ok. 0,8 px wyżej (y 35,13 → 34,36). Pozostałe 7 kształtów bez zmian, przejścia płynne jak dotąd. To samo w szkicu `tools/ewa-machanie/glowa.js`.
 - Porównanie przed/po: /mnt/project-files/ewa-dabrowska/glowa-kursor/ewa-nos-dol-krotszy.png (góra przed, dół po).
