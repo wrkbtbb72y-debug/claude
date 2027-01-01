@@ -9,6 +9,7 @@
 
 - [ ] **Home, hero na tablecie (ED Official): „Explore Works” wchodzi na grzywę stwora** (ok. 30 px na iPadzie w pionie). Nic nie zmieniać bez wyboru Piotra. Opcje: sam napis ok. 76 px w prawo, pod literę „S” (polecane); stwór ok. 36 px w lewo; cały tekst ok. 36 px w prawo. Symulacje: folder projektu `ewa-dabrowska/hero-tablet/`.
 - [ ] **Home, druga sekcja na iPadzie: obrazy skaczą przy scrollu (ED Official).** Piotr sprawdza najpierw po wyłączeniu trybu niskiego zużycia energii. Jeśli dalej skacze, wybór poprawki A lub B; przyczyna i opis: decisions.md 2027-01-01. Nic nie zmieniać bez wyboru Piotra.
+- [ ] **Home, druga sekcja na tablecie wydaje się dłuższa (pytanie Piotra 1.01, 23:10), nic nie zmienione.** `scroll track` `KWZ3Trn6Y` ma wszędzie 330vh, ale iPad w pionie jest wysoki: ok. 3890 px scrolla (ekran 1180) wobec 2640 (komputer 800) i 2430 (telefon 735). Droga zdjęć jest stała w px, więc przednie jadą ok. 0,9 px na 1 px scrolla (komputer 1,33, telefon 1,22). Propozycja: ok. 280vh tylko na Tablet; razem z tym przeliczyć `trigger photos pinned` `Gzw5d78js` (230vh → 180vh) i `trigger photos exit` `v2ApLIm7d` (115,15 %), sprawdzić też iPada poziomo.
 
 ## Po porządkach w nazwach (31.12)
 
