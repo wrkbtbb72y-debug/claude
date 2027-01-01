@@ -16,6 +16,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Usunięte „herd phone”** `OtSxet19v` (ukryte na wszystkich breakpointach). Odtworzenie: absolute, 346 x 260, środek Y 97,35%, right 0, Overflow Clip, Scroll Transform onScroll (viewport start, spring 500 / 60 / 1, y 0 -> -200), w środku instancja Graphic Herd `w9ssB21Sv`, wariant `i8kErINRo`, kolor token `nsNStuS4a`, przypięta do wszystkich krawędzi.
 - **Sprawdzone w Preview po ostatniej zmianie:** Work 1200, 390 i 600 (Grid i List na telefonie), About 1200 (też scroll) i 390. Niskie okno 1200 x 600 (Work) i 1300 x 600 (About) sprawdzone przed usunięciem „intro hero”.
 
+### Intro About, tablet: widoczne lewe drzewo przy Kłosie - ✅
+- Piotr (22:15 UTC): „moze w grafice klosa na tablet niech nie znika to lewe drzewo tylko pierwsze z prawej?”. Zmienia wcześniejsze ukrycie birch 1 na tablecie.
+- Tylko Tablet `D0sBPJ5bx` w ED nowy roboczy: birch 1 `vXB33q4DY` widoczne, birch 4 `MeCt7yK6e` ukryte. Żeby grupa dalej stała na środku „image right”, „ear and birches” `V37Vj0n76` ma 268 px (było 282), a Right zawartości jest o 80 px mniejsze: birch 1 230, birch 2 183, Kłos 19,5, birch 3 -1. Układ wewnątrz grupy bez zmian. Min. szerokość „image right” dalej 282.
+- Preview 810 x 900 i 810 x 673: lewe drzewo przy Kłosie nie dotyka nagłówka. Przy 810 x 673 dotyka go prawe drzewo przy Ewie (znane wcześniej, niezmieniane).
+
 ### Dalsze uproszczenia na Work - ✅ (Piotr 22:06 UTC: „Ok” na cztery punkty), NIEOPUBLIKOWANE
 
 1. Usunięty `drawing` `FsIqu9jCc` w `solar creature` (stara wersja stwora, ukryta wszędzie).
