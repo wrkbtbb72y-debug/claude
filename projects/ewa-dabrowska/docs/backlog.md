@@ -89,7 +89,7 @@ Opublikowane za zgodą Piotra, wyniki w `decisions.md` (2026-12-29).
 - [ ] Obsesja (ukryta, Draft): rok 2014 czy 2015, tytuł angielski, opis, wymiary, miejsce, podpis zdjęć.
 
 ## Home, wiersze Practice (2026-12-28)
-- [ ] (2027-01-01, próba) numerki nad nagłówkami na komputerze i tablecie: Piotr ocenia, zostaje czy cofnąć (`decisions.md` 2027-01-01).
+- [x] (2027-01-01) numerki 01-04 wyłączone na wszystkich szerokościach (`decisions.md` 2027-01-01).
 - [x] ✅ 2026-12-28 Sculpture: wersja A na Home.
 - [x] ✅ 30.12 Piotr: rysunek w wierszu Land Art zostaje taki, jaki jest. Wcześniej: wybór rysunku do Land Art (D-G); animacja ślimaka zrobiona 28.12 (H, rysowanie); wysokość wierszy na komputerze i tablecie ustawił sam (ok. 109 px); potem wdrożyć i sprawdzić w Preview. Szczegóły: `decisions.md` 2026-12-28.
 - [x] ✅ 30.12 Piotr: zostają bez kręgów. Śpiewaczki z samym ruchem ust są na Home: Piotr ogląda w Preview i decyduje, czy zostają tak, czy z kręgami (J-L).
