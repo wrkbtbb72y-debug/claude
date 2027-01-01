@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - Home: podpis „Walt Whitman” dopiero po ostatnim słowie cytatu (ED Official, komputer) - ✅ (Piotr 1.01, 23:28 UTC), NIEOPUBLIKOWANE
+- `quote author` `ok0OHL77X` na Desktop: Appear z „On Scroll Target” na `trigger quote word 14` `WYgaFm7VB` (ten sam trigger, który zapala „the stars.”), threshold 0, delay 0,35 s (tyle trwa zapalanie słowa), replay włączony. Przy scrollu w górę podpis gaśnie razem ze słowami.
+- Tablet i telefon bez zmian (Appear in view, delay 0,75 s), bo cytat nie zapala się tam słowo po słowie. ED nowy roboczy bez zmian.
+- **Gdy zmieni się liczba słów cytatu,** cel efektu podpisu musi wskazywać trigger ostatniego słowa.
+
 ## 2027-01-02 - Home, druga sekcja: dlaczego „middle 3” zmieniało miejsce i co obciąża animację na tablecie (ED Official) - zbadane, Claude nic nie zmieniał
 
 **middle 3 (Piotr 1.01, 23:26 UTC):**
