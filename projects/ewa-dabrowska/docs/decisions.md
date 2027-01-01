@@ -16,12 +16,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Usunięte „herd phone”** `OtSxet19v` (ukryte na wszystkich breakpointach). Odtworzenie: absolute, 346 x 260, środek Y 97,35%, right 0, Overflow Clip, Scroll Transform onScroll (viewport start, spring 500 / 60 / 1, y 0 -> -200), w środku instancja Graphic Herd `w9ssB21Sv`, wariant `i8kErINRo`, kolor token `nsNStuS4a`, przypięta do wszystkich krawędzi.
 - **Sprawdzone w Preview po ostatniej zmianie:** Work 1200, 390 i 600 (Grid i List na telefonie), About 1200 (też scroll) i 390. Niskie okno 1200 x 600 (Work) i 1300 x 600 (About) sprawdzone przed usunięciem „intro hero”.
 
-### Nagłówek intro na Work i About: zwykły H1 z Text Effect - PRÓBA, czeka na ocenę Piotra
-- Piotr: „a czy statement musi byc komponenetem i miec az tyle instancji? jak to zrobic jak najefektywniej i zgodnie z kursem” (22:25 UTC), „ok” na próbę na Work (22:26), „analogicznie chce na about” (22:27). Tylko ED nowy roboczy.
-- Nowe warstwy „statement”: Work `ZjeJduZC2`, About `ubR6vKrbM`. H1, Serif XL `SMF_u1Uak` (rozmiary z breakpointów stylu), środek, balance, 1fr, max 417. Text Effect: Line, przy wejściu na stronę (onMount), bez powtarzania, start 0,4 s, druga linijka 0,1 s po pierwszej, opacity 0 -> 1, y 40 -> 0, 0,95 s, krzywa 0.22, 1, 0.36, 1.
-- Stare instancje ukryte jako „statement old”: Work `OCc_sbdHV`, About `HZQY2OrNg`. Komponent `zZDztY6c6` i strona pracy bez zmian.
-- Porównanie w Preview: stary - obie linijki naraz wysuwają się zza krawędzi, od razu czarne; nowy - linijki wypływają od dołu i się rozjaśniają, druga chwilę po pierwszej. Łamanie i położenie to samo, napis szerszy o ok. 2-3 px. Ruch obejrzany na 1200 i 810; na telefonach tylko stan końcowy (390 obie strony, 600 Work).
-- **Po akceptacji:** usunąć obie „statement old”, zrobić to samo na stronie pracy (`s8hbRkuPq`, start 0,28 s, tekst z CMS), potem usunąć komponent. **Po odrzuceniu:** pokazać „statement old”, usunąć nowe warstwy.
+### Nagłówek intro: stara animacja, komponent z jednym wariantem - ✅ (ED nowy roboczy)
+- Piotr: „a czy statement musi byc komponenetem i miec az tyle instancji? jak to zrobic jak najefektywniej i zgodnie z kursem” (22:25 UTC). Próba ze zwykłym H1 i Text Effect na Work i About odrzucona: „wczesniejsza animacja byla ladniejsza” (22:31), próbne warstwy usunięte. Potem „zrobmy ja najefektywniej jaks ie da” (22:31): zostaje animacja linijek zza krawędzi, budowa uproszczona.
+- **Komponent „Heading Lines Load” `zZDztY6c6` ma teraz 1 wariant „Default” `QmKjkA4Hn` (było 6) i 2 maski (było 4).** Używają go Work `OCc_sbdHV`, About `HZQY2OrNg` i strona pracy `s8hbRkuPq`, na wszystkich breakpointach. W ED Official nadal 6 wariantów.
+- **Jak działa jeden wariant:** ramka „lines” ma wysokość jednej linijki, bo w środku jest niewidoczna litera „A” w stylu Serif XL (warstwa „line height” `p5BLQvWu1`, tag p, cała ramka aria-hidden). Maski mają 100 % tej wysokości, więc same pasują do 48 / 40 / 36 px. Nie usuwać tej litery.
+- Ruch: start 0,4 s wszędzie (strona pracy miała 0,28 s), y 52 wszędzie (tablet miał 44, telefon 40), 0,95 s, krzywa bez zmian.
+- **Ograniczenie: najwyżej 2 linijki, trzecia się nie pokaże.** Dziś wszystkie 27 tytułów EN mieści się w jednej (sprawdzone dwa najdłuższe, „Reconstruction of a Tree” i „Small-Scale Sculptures”, na telefonie 390). Dłuższy tekst: skopiować „line 2 mask”, przesunąć ją o 100 % w dół, a tekst w środku o 100 % w górę.
+- Sprawdzone w Preview: ruch zza krawędzi na About (974) i na stronie pracy (390), stan końcowy na Work i About (1200, 390) i stronie pracy (1200, 390).
 
 ### Intro About: trzy drzewa przy Kłosie na każdym breakpoincie - ✅
 - Piotr (22:18 UTC): „usun na wszystkich breakpointach drzewo drugie z prawej i przesun duze drzewo pierwsze z prawej o 20px w lewo”. Zastępuje ustawienie z 22:15 (na tablecie ukryte skrajne prawe); na tablecie nic już nie jest ukryte.
