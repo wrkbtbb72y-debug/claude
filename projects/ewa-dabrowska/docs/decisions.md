@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Work i About, intro na tablecie 84vh (ED Official) - ✅ (Piotr 21:38 UTC: „zmien na 84”), NIEOPUBLIKOWANE
+
+- Zastępuje 80vh z wpisu niżej. Tablet: Work `S26bLNKJM` **84vh**, About `DDmSiT2Up` **84vh**, pasek gradientu `tUPDRXbMx` **104vh** (intro + 20vh). Komputer i telefon bez zmian.
+- Sprawdzone w Preview: 820 x 1100 i 1180 x 750.
+
+---
+
 ## 2027-01-01 - Work i About, intro na tablecie 80vh (ED Official) - ✅ (Piotr 21:32 UTC), NIEOPUBLIKOWANE
 
 - Work: Piotr sam zmienił intro `S26bLNKJM` na tablecie z 88vh na **80vh**. About dostosowane tak samo: `DDmSiT2Up` na tablecie 88vh → **80vh**, pasek gradientu `tUPDRXbMx` 108vh → **100vh** (zawsze intro + 20vh). Komputer i telefon bez zmian (88vh / 85vh). ED nowy roboczy bez zmian (88vh).
