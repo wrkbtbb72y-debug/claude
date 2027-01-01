@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - About, głowa Ewy: krótszy nos przy spojrzeniu w dół-lewo i dół-prawo (ED Official) - ✅ (Piotr 19:09 UTC: „jak patrzy w prawy dolny i lewy dolny róg miała trochę odrobinę krótszy nos”), NIEOPUBLIKOWANE
+- `Intro/EwaGlowaKursor.tsx`: kształty nosa nr 7 i 9 w `NOSE_KEYS` (dół-lewo, dół-prawo) ściśnięte w pionie do 90% od nasady, czubek ok. 0,8 px wyżej (y 35,13 → 34,36). Pozostałe 7 kształtów bez zmian, przejścia płynne jak dotąd. To samo w szkicu `tools/ewa-machanie/glowa.js`.
+- Porównanie przed/po: /mnt/project-files/ewa-dabrowska/glowa-kursor/ewa-nos-dol-krotszy.png (góra przed, dół po).
+
 ## 2027-01-01 - Home: cytat na tablecie i telefonie pojawia się linijka po linijce (ED Official) - ✅ (Piotr 17:39 UTC: „linijka po linijce, wysuwanie od góry, tak jak tekst ze strony wybranego projektu”), NIEOPUBLIKOWANE
 - Na `quote text` `pcE_i_oS5` ten sam Text Effect co na `statement` `uz0uHBhO4` (strona pracy): Line, przy wejściu na ekran, próg 1, raz, opacity 0 → 1, y 40 → 0, tween 0,22 / 1 / 0,36 / 1, 1,6 s, delay 0,25 s. Zmiana tempa = zmienić w obu miejscach.
 - Kierunek jak we wzorze: wiersze idą po kolei od góry, ale każdy unosi się o 40 px od dołu. „Z góry w dół” wymagałoby y -40.
