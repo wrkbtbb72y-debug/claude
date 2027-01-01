@@ -16,6 +16,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Usunięte „herd phone”** `OtSxet19v` (ukryte na wszystkich breakpointach). Odtworzenie: absolute, 346 x 260, środek Y 97,35%, right 0, Overflow Clip, Scroll Transform onScroll (viewport start, spring 500 / 60 / 1, y 0 -> -200), w środku instancja Graphic Herd `w9ssB21Sv`, wariant `i8kErINRo`, kolor token `nsNStuS4a`, przypięta do wszystkich krawędzi.
 - **Sprawdzone w Preview po ostatniej zmianie:** Work 1200, 390 i 600 (Grid i List na telefonie), About 1200 (też scroll) i 390. Niskie okno 1200 x 600 (Work) i 1300 x 600 (About) sprawdzone przed usunięciem „intro hero”.
 
+### Nagłówek intro na Work i About: zwykły H1 z Text Effect - PRÓBA, czeka na ocenę Piotra
+- Piotr: „a czy statement musi byc komponenetem i miec az tyle instancji? jak to zrobic jak najefektywniej i zgodnie z kursem” (22:25 UTC), „ok” na próbę na Work (22:26), „analogicznie chce na about” (22:27). Tylko ED nowy roboczy.
+- Nowe warstwy „statement”: Work `ZjeJduZC2`, About `ubR6vKrbM`. H1, Serif XL `SMF_u1Uak` (rozmiary z breakpointów stylu), środek, balance, 1fr, max 417. Text Effect: Line, przy wejściu na stronę (onMount), bez powtarzania, start 0,4 s, druga linijka 0,1 s po pierwszej, opacity 0 -> 1, y 40 -> 0, 0,95 s, krzywa 0.22, 1, 0.36, 1.
+- Stare instancje ukryte jako „statement old”: Work `OCc_sbdHV`, About `HZQY2OrNg`. Komponent `zZDztY6c6` i strona pracy bez zmian.
+- Porównanie w Preview: stary - obie linijki naraz wysuwają się zza krawędzi, od razu czarne; nowy - linijki wypływają od dołu i się rozjaśniają, druga chwilę po pierwszej. Łamanie i położenie to samo, napis szerszy o ok. 2-3 px. Ruch obejrzany na 1200 i 810; na telefonach tylko stan końcowy (390 obie strony, 600 Work).
+- **Po akceptacji:** usunąć obie „statement old”, zrobić to samo na stronie pracy (`s8hbRkuPq`, start 0,28 s, tekst z CMS), potem usunąć komponent. **Po odrzuceniu:** pokazać „statement old”, usunąć nowe warstwy.
+
 ### Intro About: trzy drzewa przy Kłosie na każdym breakpoincie - ✅
 - Piotr (22:18 UTC): „usun na wszystkich breakpointach drzewo drugie z prawej i przesun duze drzewo pierwsze z prawej o 20px w lewo”. Zastępuje ustawienie z 22:15 (na tablecie ukryte skrajne prawe); na tablecie nic już nie jest ukryte.
 - ED nowy roboczy: dawne birch 3 `HfGbEw9aN` usunięte, dawne birch 4 `MeCt7yK6e` nazywa się teraz „birch 3”, Right -3 -> 17. Lewe drzewa i Kłos na komputerze bez zmian.
