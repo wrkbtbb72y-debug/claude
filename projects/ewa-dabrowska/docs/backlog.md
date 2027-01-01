@@ -363,7 +363,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
 - [x] Lista prac z robocze (Grid / List, CMS Works) w miejsce „next section” (2026-12-12).
 - [x] Phone: lista projektów bez efektu hover (wariant Static work-image-reveal, 2026-12-15) - sprawdzić w Preview.
 - [ ] Obecny hover kafelków Grid usunięty 2026-12-17 (wariant Static na D/T/P). Nowy efekt hover kafelków w widoku Grid - inspiracje i ocena „natywnie / kod” w `docs/hover-inspiracje.md` (2026-12-17). Decyzja Piotra - TODO.
-- [ ] ED robocze `/prace`: przechył 3D z 9 strefami zrobiony 2026-12-17 (decisions.md) - Piotr sprawdza w Preview; jeśli OK, przenieść do ED Official.
+- [x] ED robocze `/prace`: przechył 3D z 9 strefami - przeniesiony do ED Official 2027-01-01 (Work Tile, warianty Tilt; decisions.md).
 - [ ] **PRIORYTET NR 1 (Piotr, 2026-12-19):** strona pojedynczego projektu `/prace/:slug` (lub `/projects/:slug`) w Official i linki z kafelków / wierszy listy.
   - Układ (2026-12-19): zdjęcie pionowe po prawej, opis i fakty po lewej (decisions.md). ❓ **Otwarte:** jaka galeria pod sekcją z dwiema kolumnami - Piotr jeszcze nie wie. Przykłady i propozycja (2026-12-20): `docs/galeria-inspiracje.md`.
     Pewne: w galerii duży cytat (Short text) między zdjęciami, jak w ED robocze.
