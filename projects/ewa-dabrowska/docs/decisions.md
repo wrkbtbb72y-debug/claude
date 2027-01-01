@@ -13,6 +13,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Sprawdzone w Preview ED Official: Work 820 x 1048, 1180 x 600, 844 x 390; About 820 x 1048 (też scroll) i 844 x 390. ED nowy roboczy: te same wartości, sprawdzony na canvasie.
 - Zauważone, nieruszone: telefon obrócony poziomo (844 x 390) dostaje układ tabletu i grafiki nachodzą na logo (Work i About), a na About też drzewa na nagłówek. Tak było też wcześniej.
 
+## 2027-01-01 - Home, druga sekcja na iPadzie: obrazy skaczą przy scrollu (ED Official) - 🟡 przyczyna znaleziona, NIC NIE ZMIENIONE, czeka na Piotra
+
+- **Zgłoszenie i nagranie Piotra (23:53, iPad w pionie, Safari, żywa strona).** Zmierzone klatka po klatce: strona przewija się płynnie, ok. 60 razy na sekundę, a obrazy `gallery` `w7vXCw1jK` dostają nową pozycję najczęściej co 4. klatkę, czyli ok. 15 razy na sekundę.
+- **Przyczyna:** Scroll Transform liczy skrypt, a scroll rysuje sam system. Na nagraniu iPad ma 6 % baterii i żółtą ikonę (tryb niskiego zużycia energii); Safari zwalnia wtedy skrypty do 30 klatek. Przy wjeździe sekcji obrazy mają ruch przeciwny do strony (np. Back -1182 → -687), więc między aktualizacjami jadą ze stroną, a potem cofają się jednym skokiem. Po przyklejeniu cały ruch robi skrypt, więc idzie skokami. Scroll Transform nie ma tu Transition, więc nic tego nie wygładza.
+- **Nie są przyczyną na tym nagraniu:** dzisiejszy cytat, układ tabletu, breakpoint 865 i pasek Safari (przez cały czas zwinięty).
+- **Następny krok:** Piotr sprawdza po wyłączeniu trybu niskiego zużycia energii. Jeśli dalej skacze: (A) krótka Transition (spring 0,2 s, bounce 0, jak na About) na obrazach na tablecie; (B) bez ruchu przeciwnego przy wjeździe, obrazy jadą ze stroną. Skuteczność A i B na iPadzie niesprawdzona.
+- **Przy okazji (osobna sprawa):** tablet ma dalej viewport **end**, który na iPhonie dawał skok przy zmianie paska Safari (wpis 2026-12-30). W symulacji zmiana widocznej wysokości o 50 px przesuwa obrazy o ok. 20-50 px.
+
+---
+
 ## 2027-01-01 - Home, tablet pokazywał układ telefonu: breakpoint Tablet miał 865 zamiast 810 px (ED Official) - ✅ naprawione i OPUBLIKOWANE przez Piotra (22:47 UTC)
 
 - **Przyczyna:** szerokość ramki Tablet `pQ60RKsXo` na canvasie wynosiła 865 px. To ona wyznacza dolną granicę breakpointu, więc iPad w pionie (820, 834 px) dostawał układ telefonu. Skąd wzięło się 865: nieustalone (nie z poprawek hero; prawdopodobnie przypadkowe przeciągnięcie krawędzi ramki).
