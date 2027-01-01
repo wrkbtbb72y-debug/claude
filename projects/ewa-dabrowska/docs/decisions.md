@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Home, hero na telefonie: stwór i tekst przesunięte o 20 px (ED Official) - ✅ (Piotr 22:57-22:58 UTC), NIEOPUBLIKOWANE
+
+- **Stwór 20 px w prawo i 20 px w dół:** `photo frame` `tDG6GJvz0` (Phone) lewo/prawo 0/0 → **20/-20**, góra/dół -60/-148 → **-40/-168**.
+- **Nagłówek z „Explore Works” 20 px w dół:** `text` `FgAUdcAL9` (Phone) padding góra/dół 60/320 → **80/300**.
+- Strzałka i ikony social bez zmian, komputer i tablet też. Grzbiet stwora dochodzi teraz do prawej krawędzi i lekko się za nią chowa. Podgląd 390 × 800 i 390 × 664.
+
+---
+
 ## 2027-01-01 - Work i About, tablet: nagłówek intro wyżej (ED Official i ED nowy roboczy) - ✅, NIEOPUBLIKOWANE
 
 - Piotr (22:51 UTC, głosem, zrzuty z iPada w pionie): „nagłówek sekcji intro tych 2 stron mógłby być trochę wyżej”. Wartość dobrana przez Claude.
