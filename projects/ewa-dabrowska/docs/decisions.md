@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Home, sekcja About na tablecie: układ jak na komputerze (ED nowy roboczy) - ✅ (Piotr 19:15 UTC: „zrób układ sekcji tej na tablet taki sam jak na desktop”), NIEOPUBLIKOWANE
+- **Tylko w ED nowy roboczy**, w ED Official tablet bez zmian (cytat na środku, pod nim zdjęcie).
+- Tablet: `wrapper` `rcotfbjpO` Horizontal, gap 16; `about section` `cMqXr8Vbj` padding 260 24 220 24 (góra i dół jak na komputerze); cytat do lewej i przyklejony (`sticky` `JQKnxVS5y`, top 84), `quote track` `yhglMoB73` widoczny, kadr zdjęcia Center / Center.
+- Cytat zatrzymuje się środkiem na wysokości „Land Art & Happenings”: gap w `quote` `Gao9VgtXv` = 192 (cytat ma 4 wiersze; zmiana liczby wierszy lub paddingu wiersza listy = policzyć gap od nowa).
+- `quote text` `pcE_i_oS5`: max szerokość 292, więc na całym zakresie 810-1199 są 4 wiersze, łamane tak jak na telefonie. Animacja linijka po linijce została (decyzja z 17:39), zapalania słów nie przywrócono.
+- Ramki `graphic` w wierszach Practice: lewy padding 4 → 32, rysunki stoją proporcjonalnie tam, gdzie na komputerze.
+- Obejrzane: canvas 1200 / 810 / 390, Preview w ruchu 810 i 1100. Komputer i telefon bez zmian.
+
 ## 2027-01-01 - Nowy projekt Framera na robocze zmiany: „ED nowy roboczy” - ✅ (Piotr 19:13 UTC: „to jest nowy projekt na robocze zmiany dla tego projektu”)
 - Link: https://framer.com/projects/ED-nowy-roboczy--iZU1nJWS9HImTmXLK83g (project ID `iZU1nJWS9HImTmXLK83g`). Robocze zmiany i próby robimy tam; ED Official bez zmian jako projekt oficjalny.
 - „ED robocze” `gMKkn1ektXgFZXROgJCy` to odtąd poprzedni projekt roboczy. Zostaje, nie usuwać. Że nowy go zastępuje, to nasze odczytanie słów Piotra.
