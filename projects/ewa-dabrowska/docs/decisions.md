@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Home, hero na tablecie: cały tekst 20 px w lewo (ED Official) - ✅ (Piotr 21:13), NIEOPUBLIKOWANE
+
+- Tylko Tablet, na każdej szerokości: lewy padding `heading 1` `VmutxADdi` 116 → **76**, `heading 2` `iRHoJAOY3` 284 → **244**, `subtext` `WBZmTzWqw` 252 → **212** px. Treść jest wyśrodkowana, więc 40 px mniej paddingu daje 20 px przesunięcia. Stwór bez zmian.
+- Przy 810 px „L” wchodzi na słomianą grzywę, ale nie na twarz.
+- Uwaga do podglądu: po zmianie odświeżyć Preview (ikona obok Back), bo bez tego potrafi pokazać poprzedni stan.
+
+---
+
 ## 2027-01-01 - Home, PRÓBA NA CHWILĘ: cytat biały i kursywą na komputerze (ED nowy roboczy) - 🟡 (Piotr 20:56 UTC: „na nowym roboczym zrób to na chwile białe w pełni”, „i kursywą”), NIEOPUBLIKOWANE
 - Tylko ED nowy roboczy i tylko komputer. Tablet, telefon, podpis i ED Official bez zmian.
 - Zrobione osobną warstwą `quote italic` `u6fcDEWKb` w `sticky` `JQKnxVS5y`: zwykły tekst, od razu biały, Instrument Serif Italic 36 px, interlinia 120 %, własne ustawienia zamiast presetu (Serif L nie ma kursywy, wspólnego stylu nie zmieniano). Na tablecie i telefonie ukryta.
