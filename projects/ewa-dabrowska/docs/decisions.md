@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - Home, zdjęcie w About section na telefonie: kwadrat 1:1 zamiast 3:2 (ED Official) - ✅ (Piotr 1.01, 23:08 UTC: „trochę wyższe, poprzez ucięcie boków”; proporcję zostawił do dobrania)
+- Telefon: 358 × 239 → **358 × 358 px** (Height z proporcją 1:1, więc skaluje się do 809 px), pozycja kadru X 37 %. W kadrze zostają dłoń w rękawiczce, twarz i szalik. 4:5 odrzucone: ucięłoby dłoń albo twarz, bo kompozycja jest szeroka.
+- Komputer i tablet bez zmian (Fit Image, 3:2).
+- **Warstwa `photo` ma nowe ID `UKSdP1eTg`** (dawna `OsP7wja7C` usunięta). Stara miała obraz w trybie Fit i w wyższej ramce zostawiała puste pasy, a przez MCP tego trybu nie da się zmienić. Alt, Appear i miejsce w `photo block` `c6JZzpI9i` takie same. ED nowy roboczy bez zmian.
+- Obejrzane: canvas 1200 / 810 / 390 i Preview na telefonie.
+
 ## 2027-01-02 - Home, hero na telefonie: nagłówek 56 px, „Explore Works” 4 px niżej (ED Official) - ✅ (Piotr 1.01, 22:59-23:01 UTC), NIEOPUBLIKOWANE
 
 - **Stwór 12 px w lewo** (Piotr 23:03 UTC): `photo frame` `tDG6GJvz0` (Phone) lewo/prawo 20/-20 → **8/-8**.
