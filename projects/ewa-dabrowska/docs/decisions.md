@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Work i About, intro na tablecie 80vh (ED Official) - ✅ (Piotr 21:32 UTC), NIEOPUBLIKOWANE
+
+- Work: Piotr sam zmienił intro `S26bLNKJM` na tablecie z 88vh na **80vh**. About dostosowane tak samo: `DDmSiT2Up` na tablecie 88vh → **80vh**, pasek gradientu `tUPDRXbMx` 108vh → **100vh** (zawsze intro + 20vh). Komputer i telefon bez zmian (88vh / 85vh). ED nowy roboczy bez zmian (88vh).
+- Sprawdzone w Preview: 820 x 1100, 974 x 668, 1180 x 750. Nagłówek i linia podłoża są na obu stronach na tej samej wysokości.
+- Ograniczenie na About: w wąskim i niskim oknie (np. 820 x 668, nie jest to ekran iPada) pień brzozy dotyka nagłówka.
+
+---
+
 ## 2027-01-01 - Home, hero na tablecie: cały tekst 20 px w lewo (ED Official) - ✅ (Piotr 21:13), NIEOPUBLIKOWANE
 
 - Tylko Tablet, na każdej szerokości: lewy padding `heading 1` `VmutxADdi` 116 → **76**, `heading 2` `iRHoJAOY3` 284 → **244**, `subtext` `WBZmTzWqw` 252 → **212** px. Treść jest wyśrodkowana, więc 40 px mniej paddingu daje 20 px przesunięcia. Stwór bez zmian.
