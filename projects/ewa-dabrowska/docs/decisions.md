@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - Home, druga sekcja na tablecie: proporcje „middle 2” i „front 1” jak na telefonie (ED Official) - ✅ (Piotr 1.01, 23:12-23:15 UTC), NIEOPUBLIKOWANE
+
+Tylko Tablet; komputer i telefon bez zmian.
+- **middle 2 (Słoneczny Stwór), „jak na mobile, może delikatnie szersze”:** zdjęcie `A0349sym6` 479 × 319 (3:2) → **375 × 408 px** (0,92; telefon 0,87), kadr na środku. Ramkę `Us4hnHVYo` Claude ustawił na lewo 469 / góra 207, a potem ktoś ją przesunął ręcznie na canvasie (ostatni odczyt: lewo 661 / góra 454). Nie cofać.
+- **front 1 (Państwo Gąbczakowie), „do szerokości ekranu jak na mobile”:** proporcja pliku była już ta sama (0,67), ale lewa krawędź ekranu ucinała ok. 130 px zdjęcia i podpis. Ramka `GI3Bz6Oe1` szerokość 484 → **475 px** (ok. 59% ekranu 810, na telefonie 229 z 390, też 59%), lewo 99 → **235**, góra 1073 → **1079**; `gxQbwAPtN` wysokość 722 → **710 px**. Zdjęcie i podpis widać teraz w całości.
+- **Skutek uboczny:** front 1 sięga dalej w prawo, więc zachodzi ok. 19 px na middle 3 (Płaskorzeźba) i zasłania początek jej podpisu. Przy przewijaniu przykrywa też część middle 2 i jej podpisu.
+- **front 2 (dziki)** jest na telefonie ukryte (Visible: wyłączone), na tablecie i komputerze widoczne. Nic nie zmieniane.
+- Obejrzane: canvas i Preview 820 × 1180. W Preview middle 2 stało już na pozycji zbliżonej do nowej (lewo ok. 653) i zachodziło na górę Płaskorzeźby. Prawdziwy iPad niesprawdzony.
+
 ## 2027-01-02 - Home, zdjęcie w About section na telefonie: kwadrat 1:1 zamiast 3:2 (ED Official) - ✅ (Piotr 1.01, 23:08 UTC: „trochę wyższe, poprzez ucięcie boków”; proporcję zostawił do dobrania)
 - Telefon: 358 × 239 → **358 × 358 px** (Height z proporcją 1:1, więc skaluje się do 809 px), pozycja kadru X 37 %. W kadrze zostają dłoń w rękawiczce, twarz i szalik. 4:5 odrzucone: ucięłoby dłoń albo twarz, bo kompozycja jest szeroka.
 - Komputer i tablet bez zmian (Fit Image, 3:2).
