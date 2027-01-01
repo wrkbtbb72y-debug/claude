@@ -8,6 +8,7 @@
 ## Na 2 stycznia 2027 (odłożone przez Piotra 1.01 wieczorem)
 
 - [ ] **Home, hero na tablecie (ED Official): „Explore Works” wchodzi na grzywę stwora** (ok. 30 px na iPadzie w pionie). Nic nie zmieniać bez wyboru Piotra. Opcje: sam napis ok. 76 px w prawo, pod literę „S” (polecane); stwór ok. 36 px w lewo; cały tekst ok. 36 px w prawo. Symulacje: folder projektu `ewa-dabrowska/hero-tablet/`.
+- [ ] **Home, druga sekcja na iPadzie: obrazy skaczą przy scrollu (ED Official).** Piotr sprawdza najpierw po wyłączeniu trybu niskiego zużycia energii. Jeśli dalej skacze, wybór poprawki A lub B; przyczyna i opis: decisions.md 2027-01-01. Nic nie zmieniać bez wyboru Piotra.
 
 ## Po porządkach w nazwach (31.12)
 
