@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - About, The Artist na tablecie: tekst jedzie w tempie zdjęcia, a potem się zatrzymuje (ED Official) - ✅ (Piotr 1.01, 23:49 UTC: „Teraz ten tekst na tablecie nie działa na sticky”), NIEOPUBLIKOWANE
+- Zastępuje wpis niżej (wersja bez sticky odrzucona). Tylko Tablet; komputer i telefon bez zmian.
+- `text sticky` `vdb4HR0K3`: znów **Sticky, top 146**, bez Scroll Transform. Ruch w tempie zdjęcia ma teraz `lead words` `GdtsBTEi_`: Scroll Transform y 0 → -50, sprężyna 0,2 s, cel: nowa warstwa `trigger text artist` `mlgmMWRUL` (w `WWy9s1khW`, top -2146, wysokość 2000, widoczna tylko na tablecie). Po dojechaniu do góry ruch się kończy i tekst stoi ok. 100 px od góry ekranu.
+- `text column` `wLhthsokt` padding dolny 11 (było 61). Znaczniki słów: `cK7eZQPAt` top -126 / bottom 311, `SI7muCe8j` bottom 0 / wysokość 331. Słowa ciemnieją, gdy tekst stoi, i są ciemne, zanim ruszy dalej.
+- Zmieniasz tempo zdjęcia `sVOemVdl1` na tablecie = przelicz też ruch `lead words`.
+- Sprawdzone w Preview 820x1180 i 1180x820; nie na prawdziwym iPadzie.
+
 ## 2027-01-02 - About, The Artist na tablecie: tekst jedzie w tempie zdjęcia, bez zatrzymywania (ED Official) - ✅ (Piotr 1.01, 23:38 UTC: „niech ten tekst na tablet przesuwa sie w tym samym tempie co obrazek obok”), NIEOPUBLIKOWANE
 - Tylko Tablet. `text sticky` `vdb4HR0K3`: Sticky (top 96) → **Relative** + ten sam Scroll Transform co zdjęcie `sVOemVdl1` (cel `fWjlf7qBE`, y 0 → -158, sprężyna 0,2 s). **Zmieniasz tempo zdjęcia na tablecie = zmień też tekst.**
 - Słowa ciemnieją teraz w ruchu, gdy tekst jest mniej więcej od 610 do 300 px od góry ekranu. Znaczniki na tablecie: `cK7eZQPAt` top -600, wysokość 360, bez bottom (było top -76 / bottom 311); `SI7muCe8j` top -260 / bottom 0 (było wysokość 331). Przy starych wartościach słowa ciemniałyby dopiero, gdy tekst znika pod górną krawędzią.
