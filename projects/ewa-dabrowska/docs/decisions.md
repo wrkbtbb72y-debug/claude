@@ -5,9 +5,24 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Work i About: zmiany z ED nowy roboczy przeniesione do ED Official + dziki o 8 % mniejsze - ✅, NIEOPUBLIKOWANE
+
+### Przeniesienie do ED Official (Piotr 22:37 UTC: „przenies te zmiany na stronach work i about na official”)
+- Work i About w ED Official mają teraz **taką samą budowę i wygląd jak w ED nowy roboczy** (wszystkie wpisy z 2027-01-01 niżej: intro do kreski, switch, wrapper, drzewa przy Kłosie, prosty komponent nagłówka). Home nie przenoszony. ED Official nie ma brancha, zmiany są w głównej wersji.
+- Przed zmianą porównane oba projekty: w Official nic nowszego na tych stronach poza tabletem 84vh.
+- **Wysokość intro w Official:** tablet 84vh (z 40 px pod kreską) -> **80vh do kreski**, czyli kreska w tym samym miejscu. Komputer 88 -> **84vh**, telefony 85 -> **82vh**. Pasek gradientu na About `tUPDRXbMx` 104 / 100 / 102vh.
+- **Nowe ID tylko w Official** (w nawiasie odpowiednik w ED nowy roboczy): wrapper w work section `NKvZSmf2K` (`rFMmt14qf`), „switch mobile” `q9XDYDKID` (`Q8ifX6Prw`), ramka „lines” w komponencie nagłówka `k9Y5pHw8F`, litera „line height” `jhRqL5yFQ` (`p5BLQvWu1`). Reszta ID taka sama w obu projektach.
+- **Pułapka:** po zmianie kształtu ścieżek (`d`) programem Framer dalej rysował starą, wyższą brzozę, choć dane były dobre. Pomogła ponowna, minimalna zmiana `d`. Po edycji ścieżek zawsze patrzeć na screenshot, nie tylko na dane.
+- Sprawdzone w Preview ED Official: Work 1200, 810, 600, 390 (Grid i List na 1200 i 390), About 1200 (też scroll), 810, 390, strona pracy 810 i 390.
+
+### Dziki w intro Work o 8 % mniejsze (oba projekty)
+- Piotr (22:41-22:42 UTC): „zmniejsz dziki na intro na works o 8% na wszystkich breakpointach”, „byle nogi byly na tej samej wysokosci”.
+- `herd` `tXRDEnB9y`: skala **0,92**, punkt zaczepienia 50 % / 91,98 % (stopy), więc stopy zostają na tej samej wysokości. Grubość linii bez zmian na ekranie: w rysunku 1,53 -> 1,66 i 1,41 -> 1,53 (`kp_KWRP8Q`, `PdV0Rkkmu`).
+- Na telefonach dzików nie widać („image right” ukryte); dla porządku skala 0,8 -> 0,736.
+
 ## 2027-01-01 - Work i About: intro bez „intro hero”, wszystko prosto w „wrapper” (ED nowy roboczy) - ✅ (Piotr 21:50-21:57 UTC), NIEOPUBLIKOWANE
 
-- **Tylko ED nowy roboczy.** Wygląd i animacje bez zmian. Uzupełnia wpis niżej (wysokości sekcji bez zmian).
+- Zrobione najpierw w ED nowy roboczy, **potem przeniesione do ED Official (wpis wyżej)**. Wygląd i animacje bez zmian. Uzupełnia wpis niżej (wysokości sekcji bez zmian).
 - **Usunięte stacki** `xgvf_nXYu` (Work) i `IEzvABuTe` (About), oba „intro hero”: były jedyną warstwą we wrapperze, nic na nie nie wskazywało. Ich padding i gap przejął `wrapper`: Work `qAQdiN2pn` 40 / 0 / 44 / 0, gap 16 (telefony 0 / 0 / 204 / 0); About `DDmSiT2Up` 40 / 0 / 40 / 0 (telefon 0 / 0 / 200 / 0).
 - **Work, kolejność w `wrapper`:** `images` `DBzEnhWhR`, `intro text` `KeeLMyGQQ`, `switch` `zJWrx6eck`, `bar line` `WFixoUnFc`. Przełącznik i kreska na **absolute**: kreska bottom 0, przełącznik bottom 15 (3 kreska + 12 odstępu), środek X. Padding dolny chroni tekst przed wejściem na przełącznik. Stack `p9JAqmb4w` „view switch” usunięty.
 - **About, kolejność w `wrapper`:** `intro text` `zO2OSY8DD` (z-index 1, żeby był nad gradientem), `images` `ILvxsWMIU`, `bar line` `gLHIqee8O`, `gradient bar` `tUPDRXbMx`. Te trzy muszą być razem w tej kolejności, bo gradient zakrywa grafiki i kreskę przy scrollu.
@@ -18,7 +33,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ### Nagłówek intro: stara animacja, komponent z jednym wariantem - ✅ (ED nowy roboczy)
 - Piotr: „a czy statement musi byc komponenetem i miec az tyle instancji? jak to zrobic jak najefektywniej i zgodnie z kursem” (22:25 UTC). Próba ze zwykłym H1 i Text Effect na Work i About odrzucona: „wczesniejsza animacja byla ladniejsza” (22:31), próbne warstwy usunięte. Potem „zrobmy ja najefektywniej jaks ie da” (22:31): zostaje animacja linijek zza krawędzi, budowa uproszczona.
-- **Komponent „Heading Lines Load” `zZDztY6c6` ma teraz 1 wariant „Default” `QmKjkA4Hn` (było 6) i 2 maski (było 4).** Używają go Work `OCc_sbdHV`, About `HZQY2OrNg` i strona pracy `s8hbRkuPq`, na wszystkich breakpointach. W ED Official nadal 6 wariantów.
+- **Komponent „Heading Lines Load” `zZDztY6c6` ma teraz 1 wariant „Default” `QmKjkA4Hn` (było 6) i 2 maski (było 4).** Używają go Work `OCc_sbdHV`, About `HZQY2OrNg` i strona pracy `s8hbRkuPq`, na wszystkich breakpointach. W ED Official od 22:40 UTC to samo.
 - **Jak działa jeden wariant:** ramka „lines” ma wysokość jednej linijki, bo w środku jest niewidoczna litera „A” w stylu Serif XL (warstwa „line height” `p5BLQvWu1`, tag p, cała ramka aria-hidden). Maski mają 100 % tej wysokości, więc same pasują do 48 / 40 / 36 px. Nie usuwać tej litery.
 - Ruch: start 0,4 s wszędzie (strona pracy miała 0,28 s), y 52 wszędzie (tablet miał 44, telefon 40), 0,95 s, krzywa bez zmian.
 - **Ograniczenie: najwyżej 2 linijki, trzecia się nie pokaże.** Dziś wszystkie 27 tytułów EN mieści się w jednej (sprawdzone dwa najdłuższe, „Reconstruction of a Tree” i „Small-Scale Sculptures”, na telefonie 390). Dłuższy tekst: skopiować „line 2 mask”, przesunąć ją o 100 % w dół, a tekst w środku o 100 % w górę.
@@ -49,7 +64,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ## 2027-01-01 - Work i About: intro kończy się na kresce, odstęp pod nią należy do sekcji niżej (ED nowy roboczy) - ✅ (Piotr 21:40 UTC), NIEOPUBLIKOWANE
 
-- **Tylko ED nowy roboczy.** ED Official bez zmian (tam intro dalej zawiera 40 px pod kreską).
+- Najpierw ED nowy roboczy, **potem przeniesione do ED Official (wpis wyżej)**.
 - **Zasada:** wysokość intro liczy się teraz do kreski (dół ramki `bar line` = dół sekcji; narysowana linia jest 2-3 px wyżej). Komputer **84vh** (było 88), tablet **80vh** (było 88; tak jak w ED Official po zmianie na 84vh, bo 84vh minus 40 px to ok. 80vh), telefony **82vh** (było 85). Work i About zawsze te same wartości.
 - **Work:** `S26bLNKJM` nowe wysokości; `p9JAqmb4w` padding dolny 40 -> 0, na telefonach wysokość auto i gap 0. Sekcja niżej `Ka5q2LxFK` padding górny: komputer i tablet 20 -> **60**, telefony 52 / 56 -> **24** (reszta odstępu jest pod przełącznikiem).
 - **Przełącznik Grid / List w dwóch miejscach:** komputer i tablet `zJWrx6eck` w intro (na telefonach ukryty); telefony `switch mobile` `Q8ifX6Prw` w `view switch mobile` `DeFsKPSSh`, pierwsza warstwa sekcji `Ka5q2LxFK` (na komputerze i tablecie ukryta; padding dolny Mobile small 24, Mobile large 28). Oba zmieniają tę samą zmienną strony `yCNS6gv4T`, więc wybór zostaje po zmianie szerokości. **Zmiana wyglądu przełącznika = zmienić w obu.** Nowy nie ma własnego Appear, wjeżdża razem z sekcją.
@@ -62,6 +77,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ## 2027-01-01 - Work i About, intro na tablecie 84vh (ED Official) - ✅ (Piotr 21:38 UTC: „zmien na 84”), NIEOPUBLIKOWANE
 
+- **Zastąpione tego samego dnia:** 80vh do kreski (wpis na górze), kreska w tym samym miejscu.
 - Zastępuje 80vh z wpisu niżej. Tablet: Work `S26bLNKJM` **84vh**, About `DDmSiT2Up` **84vh**, pasek gradientu `tUPDRXbMx` **104vh** (intro + 20vh). Komputer i telefon bez zmian.
 - Sprawdzone w Preview: 820 x 1100 i 1180 x 750.
 

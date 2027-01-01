@@ -33,7 +33,7 @@ Szablon Navi-Footer `eXZyJj6ik` (nawigacja i stopka na Mobile large = Phone S, b
 **Hero na Home, stwór (2026-12-31):** `photo wrapper` `pGkiHBdZx` → **photo frame** `tDG6GJvz0` (odsunięcia góra/dół na każdym breakpoincie) → `photo` `MFrVu5cTi` (zawsze centrowane X i Y, 100%). Nie zmieniać na przypięcie do krawędzi, bo wróci skok przy zmianie szerokości; szczegóły w decisions.md. Na tablecie (od 2027-01-01) `wrapper` `bcnbz8vnR` ma 79% wysokości (min. 640 px) i stoi przy górze, a stwór ma środek Y 110%.
 **Układ górnej części stopki na Desktop (2026-12-16, prośba Piotra):** footer top `HUZXPjT5m` i kolumna wideo `Q0Moqf32B` mają wys. auto (= wys. zdjęcia), lewa kolumna `lXZEmJOCT` wys. 100 % bez paddingu, więc ma wysokość zdjęcia: przełącznik PL / EN `thkIGN7KD` stoi na dole kolumny, równo z dolną krawędzią zdjęcia, a stack z mailem (info-center `LHJP0gpAl`, padding górny 32 px = wys. przełącznika + gap 12) jest wyśrodkowany pionowo względem zdjęcia. Pozostałe breakpointy mają nadpisane stare wartości (Tablet landscape: kolumny na pełną wysokość, PL / EN na dole stopki; tam mail wyśrodkowany względem zdjęcia paddingiem górnym `LHJP0gpAl` 56 px = padding dolny kolumny 24 + przełącznik 20 + gap 12, prośba Piotra 2026-12-16). Zmiana wysokości przełącznika = zmienić padding górny `LHJP0gpAl`.
 **Dolny pas stopki na Phone S (2026-12-16, wg makiety Figma E.D. Web, node 826:79):** w bottom-wrap `OskdUEqA5` dwa nowe wiersze widoczne tylko na Phone S (w Desktop i tabletach ukryte): **mobile-links** `jeUm22ALF` (EN / PL `x8KD5hdTw` po lewej + ikony social `XfZKHVaOd` po prawej, space-between; od 2026-12-16 kopia Back to top `luGec0hKl` ukryta) → hand-rule-2 → **mobile-meta** `u_V3Ao59G` (©2026 `hMh3E6UUh` po lewej · Site credits `x77lVkD0y` po prawej, preset Caption small; ikony przeniesione 2026-12-16 do mobile-links: Instagram `Ql98d2pri` / Facebook `vLnP2vZwM` 20×20, gap 16 - od 2026-12-16 w stylu outlined (obrys: zaokrąglony kwadrat + wzór kreską, nie pełne wypełnienie); to ramki z wypełnieniem = token Text Black i maską z kształtem ikony (mask mode alpha), więc kolor zmienia się w panelu w polu Fill; zwykłe węzły SVG nie dawały zmienić koloru); od 2026-12-28 Facebook ma nowy kształt, plik `content/ikony/facebook-stopka.svg` („f” przesunięte w lewo 2026-12-30). Na Phone S ukryte: bottom-links `GMJK6Polv`, meta `eyHgapk5I`, footer-language `thkIGN7KD`. Linki do profili Ewy od 2026-12-30. Zmiany w Back to top / EN-PL trzeba powtarzać w kopiach. Breakpoint Phone L usunięty (Phone S = ≤ 809 px).
-**Animacja dużych napisów po linijkach (2026-12-28):** komponenty `zZDztY6c6` (przy ładowaniu; Work `OCc_sbdHV`, About `VT5erw5uo`, CMS `s8hbRkuPq`) i `v_7vbcR4R` (przy scrollu; Home `gZC7g15ZV` w `BecTYsL8P`). Znacznik na Home: `va0i3twlJ`. Małe napisy nad nimi mają maski Work `ehQPJfg71`, About `JLrHYFpNf`, CMS `HGad7IUx0`. Szczegóły: decisions.md 2026-12-28. W ED nowy roboczy `zZDztY6c6` ma od 1.01.2027 jeden wariant i 2 maski (najwyżej 2 linijki), About to `HZQY2OrNg`: decisions.md 2027-01-01.
+**Animacja dużych napisów po linijkach (2026-12-28):** komponenty `zZDztY6c6` (przy ładowaniu; Work `OCc_sbdHV`, About `VT5erw5uo`, CMS `s8hbRkuPq`) i `v_7vbcR4R` (przy scrollu; Home `gZC7g15ZV` w `BecTYsL8P`). Znacznik na Home: `va0i3twlJ`. Małe napisy nad nimi mają maski Work `ehQPJfg71`, About `JLrHYFpNf`, CMS `HGad7IUx0`. Szczegóły: decisions.md 2026-12-28. W obu projektach (ED Official i ED nowy roboczy) `zZDztY6c6` ma od 1.01.2027 jeden wariant i 2 maski (najwyżej 2 linijki), About to `HZQY2OrNg`: decisions.md 2027-01-01.
 
 **Home, cytat w sekcji About (ED Official, 2027-01-01):** `quote` `Gao9VgtXv` (Desktop: proporcje 1,5 = wysokość zdjęcia) → sticky `JQKnxVS5y` → Desktop `quote words` `imQeTSGLk` (14 × Lead Word `GaHOswr6g`, `line 1` `dCEETIsLL`, `line 2` `XIQXzNdG3`), tablet i telefon `quote text` `pcE_i_oS5` (Text Effect linijkami). Triggery (tylko Desktop): `hybEHHZvm`. Desktop sticky top 84, wys. 76. W ED nowy roboczy tablet ma ten sam układ dwóch kolumn i sticky co Desktop. Cytat Whitmana z podpisem `quote author` pod nim w `JQKnxVS5y` jest w obu projektach (ED Official `ok0OHL77X`, ED nowy roboczy `czX7LCdF9`). Szczegóły: decisions.md, 2027-01-01.
 
@@ -84,7 +84,7 @@ Zmiany tylko na Phone `oDR5W1m24` (ID w replice = `oDR5W1m24<węzeł>`). Szkice 
 - Hero: padding dolny 198. Pasek `p9JAqmb4w`: kreska `WFixoUnFc` przed `switch` `zJWrx6eck`, gap 20, wysokość 23. Lista prac `Ka5q2LxFK`: padding górny 47. Sekcja `S26bLNKJM`: zIndex 1.
 
 ### ED Official: Work, intro - większa świnka (2026-12-30)
-Stado `tXRDEnB9y`: ruch `PdV0Rkkmu` (SVGNode), stary nieruchomy `I3BnvmrSE` (ukryty, zapas), mała świnka `aw61uUq3Y`. „grafiki”: `OrC3a9AqG` (stara), `Tw08poh5C` (nowa).
+Stado `tXRDEnB9y` (od 2027-01-01 skala 0,92 od stóp): ruch `PdV0Rkkmu` (SVGNode), stary nieruchomy `I3BnvmrSE` (ukryty, zapas), mała świnka `aw61uUq3Y`. „grafiki”: `OrC3a9AqG` (stara), `Tw08poh5C` (nowa).
 
 ### ED Official: strona projektu z CMS „Work detail” `/work/:FFbJUpHDa` `U0KYpEZeK` (2026-12-28, kopia roboczej 4)
 Desktop `KIhFrM5WH`, Tablet `qcYuQF3lf`, Phone `DODnGYGhz`; main `TWN1HTWJ4`:
@@ -1222,7 +1222,7 @@ Przeliczanie przy Scroll Speed: Top = (prędkość - 100) / 100 × scroll strony
   i `KCz99QuOT` (telefon bez limitu). `bajpZtFLy` dystrybucja `start` jak wcześniej (`space-between` psuło 1200: portret
   rósł do 520 i tekst się z nim stykał). Portret `voa1lqFli` bez zmian (17.6fr, max 520/460). Twarde spacje w „Prof. A. J. Pastwa”.
   Odstęp portret-tekst: 1200 ok. 119 px, 1603 ok. 350 px. Sprawdzone w podglądzie: 1200, 1440, 1603, 810, 390.
-- **Intro, pasek gradientu (30.12, 00:50-01:00, próba):** w `DDmSiT2Up` na końcu listy warstw „pasek gradientu (chowa tylko grafiki)” `tUPDRXbMx` (absolute, góra 0, wysokość 108vh / 104vh / 105vh = intro + 20vh; od 2027-01-01 intro na tablecie ma 84vh, na Work `S26bLNKJM` też, pointer events none), w nim „gradient (sticky)” `Gn7tYIMXb` (sticky top 0, 100% x 20vh, biel 100% -> 0%; tło tej strony to Paper = biały, nie 240 jak w Locations). Bez z-index: leży nad grafikami `ILvxsWMIU` i kreską, a pod `IEzvABuTe` (podpis i nagłówek, z 1); sekcja The Artist jest później w kolejności, więc rysuje się nad paskiem. Nie dawać mu z-index ani Overflow Hidden na intro. Cofnięcie: usunąć `tUPDRXbMx`.
+- **Intro, pasek gradientu (30.12, 00:50-01:00, próba):** w `DDmSiT2Up` na końcu listy warstw „pasek gradientu (chowa tylko grafiki)” `tUPDRXbMx` (absolute, góra 0, wysokość od 2027-01-01 104vh / 100vh / 102vh = intro + 20vh; intro na Work `S26bLNKJM` i About do kreski: 84 / 80 / 82vh, pointer events none), w nim „gradient (sticky)” `Gn7tYIMXb` (sticky top 0, 100% x 20vh, biel 100% -> 0%; tło tej strony to Paper = biały, nie 240 jak w Locations). Bez z-index: leży nad grafikami `ILvxsWMIU` i kreską, a pod `IEzvABuTe` (podpis i nagłówek, z 1); sekcja The Artist jest później w kolejności, więc rysuje się nad paskiem. Nie dawać mu z-index ani Overflow Hidden na intro. Cofnięcie: usunąć `tUPDRXbMx`.
 - **Biography odwrócona (30.12, 00:45-00:55), NAJNOWSZE dla Biography:** Desktop / Tablet, Phone bez zmian (0).
   - Portret `voa1lqFli` -109 -> 109 / -103 -> 103 (0,90x; było 87 -> -87 / 82 -> -82), tekst `f87HaNPbV` 87 -> -87 / 82 -> -82 (1,08x; było -109 -> 109 / -103 -> 103).
   - Padding `qyoTWdcz_` góra / dół 160 / 120 Desktop, 200 / 104 Tablet (było 80 / 80 i 80 / 56), bo wolniejszy portret wjeżdża wcześniej i zjeżdża później. Ramka 10vh / 5vh nad Biography bez zmian.
@@ -1293,14 +1293,13 @@ Przeliczanie przy Scroll Speed: Top = (prędkość - 100) / 100 × scroll strony
 
 ## Nazwy warstw intro (ED Official, 2026-12-29)
 
-Na obu stronach te same nazwy; przy nowym intro użyć ich ponownie.
+Na obu stronach te same nazwy; przy nowym intro użyć ich ponownie. Od 2027-01-01 bez „intro hero” i „text wrapper”; na Work sekcja pod intro `Ka5q2LxFK` ma wrapper `NKvZSmf2K`, a w nim `switch mobile` `q9XDYDKID` (tylko telefony).
 
 | Warstwa | Work | About `/about` |
 |---|---|---|
 | intro section | `S26bLNKJM` | `rfnYh_OGL` |
-| wrapper (max 1600) | brak | `DDmSiT2Up` |
-| intro hero | `xgvf_nXYu` | `IEzvABuTe` |
-| text wrapper | brak | `L0FGva3Pn` |
+| wrapper (max 1600) | `qAQdiN2pn` | `DDmSiT2Up` |
+| switch (komputer, tablet) | `zJWrx6eck` | brak |
 | intro text | `KeeLMyGQQ` | `zO2OSY8DD` |
 | mask | `ehQPJfg71` | `bX615DCdk` |
 | statement | `OCc_sbdHV` | `HZQY2OrNg` |
