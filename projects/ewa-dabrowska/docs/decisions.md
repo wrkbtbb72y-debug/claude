@@ -16,14 +16,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Usunięte „herd phone”** `OtSxet19v` (ukryte na wszystkich breakpointach). Odtworzenie: absolute, 346 x 260, środek Y 97,35%, right 0, Overflow Clip, Scroll Transform onScroll (viewport start, spring 500 / 60 / 1, y 0 -> -200), w środku instancja Graphic Herd `w9ssB21Sv`, wariant `i8kErINRo`, kolor token `nsNStuS4a`, przypięta do wszystkich krawędzi.
 - **Sprawdzone w Preview po ostatniej zmianie:** Work 1200, 390 i 600 (Grid i List na telefonie), About 1200 (też scroll) i 390. Niskie okno 1200 x 600 (Work) i 1300 x 600 (About) sprawdzone przed usunięciem „intro hero”.
 
-### 🟡 Propozycje dalszych uproszczeń (Piotr 21:57 prosił o przegląd; NIC z tego nie zmienione, czeka na jego wybór)
+### Dalsze uproszczenia na Work - ✅ (Piotr 22:06 UTC: „Ok” na cztery punkty), NIEOPUBLIKOWANE
 
-1. Work: usunąć `drawing` `FsIqu9jCc` w `solar creature` (stara wersja, ukryta wszędzie).
-2. Work, wiersze listy: usunąć ukryte wszędzie `number` `eXFwda7xu`, `separator` `fLwEHBEw7`, `year` `hUJD5oSux`; potem zbędny też stack `meta` `xs1PkgvUY` (zostaje w nim sama lokalizacja).
-3. Work, telefony: `view switch mobile` `DeFsKPSSh` i `switch mobile` `Q8ifX6Prw` połączyć w jeden stack.
-4. About: `text wrapper` `L0FGva3Pn` i `intro text` `zO2OSY8DD` połączyć w jeden (z-index 1 zostaje).
-- **Zostawić:** dwa przełączniki Grid / List i dwie wersje tekstu The Artist (`lead` na telefon, `lead words` na resztę), każda działa na innym breakpoincie; `text wrapper` + `content` w Biography (max szerokość 840 i wyrównanie do prawej, połączenie mogłoby przesunąć tekst na szerokich ekranach). Wszystkie triggery parallaxu, słów i kreski są w użyciu.
-- **Uwaga do kursu:** `work section` `Ka5q2LxFK` nie ma wrappera (max szerokość 1680 jest na samej sekcji).
+1. Usunięty `drawing` `FsIqu9jCc` w `solar creature` (stara wersja stwora, ukryta wszędzie).
+2. Lista: usunięte ukryte wszędzie `number` `eXFwda7xu` (numer z CMS `rfM9YyBvb`, 2 cyfry + kropka), `separator` `fLwEHBEw7`, `year` `hUJD5oSux` i stack `meta` `xs1PkgvUY`. `location` `UhwwNQLsn` jest teraz prosto w `info` `QwMIvc487`. Rok na telefonie (`Joc0JAvEg`) zostaje.
+3. Telefony: `view switch mobile` `DeFsKPSSh` usunięty, jego rolę przejął `switch mobile` `Q8ifX6Prw` (szerokość 1fr, środek, padding dolny 24 / 28, ukryty na komputerze i tablecie).
+4. `work section` `Ka5q2LxFK` ma wrapper `rFMmt14qf` (max 1600), w nim `switch mobile`, `columns`, `list`. Sekcja: szerokość 1fr bez max (było 1680), wyrównanie na środek, tag `section` (wcześniej bez tagu).
+- **Sprawdzone w Preview:** 390 Grid i List, 1450 i 1920 List z hoverem wiersza; Grid na wszystkich breakpointach na zrzutach z canvasu.
+- 🟡 **Czeka na decyzję Piotra:** About, połączyć `text wrapper` `L0FGva3Pn` i `intro text` `zO2OSY8DD` w jeden stack (z-index 1 zostaje).
+- **Zostawić:** dwa przełączniki Grid / List i dwie wersje tekstu The Artist (`lead` na telefon, `lead words` na resztę), każda działa na innym breakpoincie; `text wrapper` + `content` w Biography (połączenie mogłoby przesunąć tekst na szerokich ekranach). Wszystkie triggery są w użyciu.
 
 ---
 
