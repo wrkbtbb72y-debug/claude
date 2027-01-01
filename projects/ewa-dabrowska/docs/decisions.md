@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - About, The Artist na tablecie: tekst jedzie w tempie zdjęcia, bez zatrzymywania (ED Official) - ✅ (Piotr 1.01, 23:38 UTC: „niech ten tekst na tablet przesuwa sie w tym samym tempie co obrazek obok”), NIEOPUBLIKOWANE
+- Tylko Tablet. `text sticky` `vdb4HR0K3`: Sticky (top 96) → **Relative** + ten sam Scroll Transform co zdjęcie `sVOemVdl1` (cel `fWjlf7qBE`, y 0 → -158, sprężyna 0,2 s). **Zmieniasz tempo zdjęcia na tablecie = zmień też tekst.**
+- Słowa ciemnieją teraz w ruchu, gdy tekst jest mniej więcej od 610 do 300 px od góry ekranu. Znaczniki na tablecie: `cK7eZQPAt` top -600, wysokość 360, bez bottom (było top -76 / bottom 311); `SI7muCe8j` top -260 / bottom 0 (było wysokość 331). Przy starych wartościach słowa ciemniałyby dopiero, gdy tekst znika pod górną krawędzią.
+- Komputer (sticky 120) i telefon bez zmian. Zastępuje sticky 96 na tablecie z 1.01, 18:35.
+- Powrót: Sticky top 96, zdjąć Scroll Transform z tekstu, przywrócić stare wartości znaczników.
+
 ## 2027-01-02 - Home, druga sekcja na tablecie: wygładzenie ruchu zdjęć cofnięte (ED Official) - ✅ (po uwadze Piotra 1.01, 23:33 UTC: „zdjęcia znowu pojawiają się w dziwnych miejscach”), cofnięcie NIEOPUBLIKOWANE
 - Przyczyna: Transition (sprężyna 0,2 s) spóźnia zdjęcia za scrollem, każdą warstwę inaczej. Zmierzone na żywej stronie (publikacja 23:33 UTC), 820 × 1180: przy 1000 px/s back 42, middle 73, front 1 110 px; przy 3000 px/s back 125, middle 217, front 1 328 px. Układ rozjeżdża się więc w trakcie przewijania i wraca po zatrzymaniu. Na Desktop (bez Transition) opóźnienie 0.
 - Po zatrzymaniu pozycje są zawsze te same (3 rozmiary ekranu, w dół, w górę, po odświeżeniu w środku sekcji). Sprawdzone w Chromium, nie na iPadzie.
