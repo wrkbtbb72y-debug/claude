@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Work i About, tablet: nagłówek intro wyżej (ED Official i ED nowy roboczy) - ✅, NIEOPUBLIKOWANE
+
+- Piotr (22:51 UTC, głosem, zrzuty z iPada w pionie): „nagłówek sekcji intro tych 2 stron mógłby być trochę wyżej”. Wartość dobrana przez Claude.
+- Tylko tablet: `intro text` Work `KeeLMyGQQ` i About `zO2OSY8DD` na **absolute, środek Y 42 %**, środek X 50 %, szerokość 100 %. Na iPadzie w pionie to ok. **65 px wyżej**. Grafiki i kreska bez zmian, komputer i telefon bez zmian (relative).
+- Procent zamiast większego paddingu, bo przesunięcie maleje razem z wysokością okna i nagłówek nie wchodzi pod nawigację.
+- Sprawdzone w Preview ED Official: Work 820 x 1048, 1180 x 600, 844 x 390; About 820 x 1048 (też scroll) i 844 x 390. ED nowy roboczy: te same wartości, sprawdzony na canvasie.
+- Zauważone, nieruszone: telefon obrócony poziomo (844 x 390) dostaje układ tabletu i grafiki nachodzą na logo (Work i About), a na About też drzewa na nagłówek. Tak było też wcześniej.
+
 ## 2027-01-01 - Home, tablet pokazywał układ telefonu: breakpoint Tablet miał 865 zamiast 810 px (ED Official) - ✅ naprawione i OPUBLIKOWANE przez Piotra (22:47 UTC)
 
 - **Przyczyna:** szerokość ramki Tablet `pQ60RKsXo` na canvasie wynosiła 865 px. To ona wyznacza dolną granicę breakpointu, więc iPad w pionie (820, 834 px) dostawał układ telefonu. Skąd wzięło się 865: nieustalone (nie z poprawek hero; prawdopodobnie przypadkowe przeciągnięcie krawędzi ramki).
