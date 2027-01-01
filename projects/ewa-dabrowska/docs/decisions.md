@@ -916,6 +916,9 @@ Prośby Piotra (14:34 i 14:35). CMS ED Official, praca `SMqnlHaFC`, nieopublikow
   Zdjęcia siedzą teraz wprost na ramkach `sVOemVdl1`, `HgzxSUhIL`, `jG6nsee3D`, `voa1lqFli` (fill i alt przeniesione; warstwy „obraz” `WAdpcFniF`, `E5lbcwQlH`, `k0TAt8zc8`, `t8WX41IOm` usunięte). Podmiana zdjęcia = fill na tej ramce.
   Wygląd bez zmian, sprawdzone w Preview na trzech szerokościach. Powrót: historia wersji Framera sprzed 30.12, 14:44.
   Komponent `s6HLGVkdg` (14:50): usunięte warianty A1a-A7b oraz ukryte „Brzoza 4” i „Krzew 2”. Zostały „Obecny” (główny) i Variant 10 (używany). Ruch głowy sprawdzony w Preview.
+- **About, The Artist, tablet: tekst staje wyżej (Piotr, 01.01.2027, 18:35, nieopublikowane):** sticky top `vdb4HR0K3` na tablecie **96 px** (było 120), czyli 24 px wyżej. Razem z nim o 24 px znaczniki słów na tablecie:
+  `cK7eZQPAt` top -76 / bottom 311 (było -100 / 335), `SI7muCe8j` wysokość 331 (było 355). Desktop (120) i telefon bez zmian.
+  Sprawdzone w Preview na tablecie (810 px): wszystkie słowa ciemne, zanim tekst ruszy; pasek nawigacji nie zachodzi na tekst.
 - **About, nagłówek intro (Piotr, 01.01.2027, 18:30, nieopublikowane):** `HZQY2OrNg` statement na trzech breakpointach: **„Land Artist Working with the Forest Floor”** (bez „A” na początku).
   Zastępuje „A Sculptor Working with the Forest Floor”; powód: współbrzmienie Sculptor / Floor. Dwa wiersze jak wcześniej, „with the Forest Floor” w drugim. Tytuł i opis strony dla Google nie zawierały tego tekstu, bez zmian.
   Sprawdzone w Preview: desktop, tablet, telefon.
