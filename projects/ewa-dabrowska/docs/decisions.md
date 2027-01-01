@@ -16,10 +16,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - **Usunięte „herd phone”** `OtSxet19v` (ukryte na wszystkich breakpointach). Odtworzenie: absolute, 346 x 260, środek Y 97,35%, right 0, Overflow Clip, Scroll Transform onScroll (viewport start, spring 500 / 60 / 1, y 0 -> -200), w środku instancja Graphic Herd `w9ssB21Sv`, wariant `i8kErINRo`, kolor token `nsNStuS4a`, przypięta do wszystkich krawędzi.
 - **Sprawdzone w Preview po ostatniej zmianie:** Work 1200, 390 i 600 (Grid i List na telefonie), About 1200 (też scroll) i 390. Niskie okno 1200 x 600 (Work) i 1300 x 600 (About) sprawdzone przed usunięciem „intro hero”.
 
-### Intro About, tablet: widoczne lewe drzewo przy Kłosie - ✅
-- Piotr (22:15 UTC): „moze w grafice klosa na tablet niech nie znika to lewe drzewo tylko pierwsze z prawej?”. Zmienia wcześniejsze ukrycie birch 1 na tablecie.
-- Tylko Tablet `D0sBPJ5bx` w ED nowy roboczy: birch 1 `vXB33q4DY` widoczne, birch 4 `MeCt7yK6e` ukryte. Żeby grupa dalej stała na środku „image right”, „ear and birches” `V37Vj0n76` ma 268 px (było 282), a Right zawartości jest o 80 px mniejsze: birch 1 230, birch 2 183, Kłos 19,5, birch 3 -1. Układ wewnątrz grupy bez zmian. Min. szerokość „image right” dalej 282.
-- Preview 810 x 900 i 810 x 673: lewe drzewo przy Kłosie nie dotyka nagłówka. Przy 810 x 673 dotyka go prawe drzewo przy Ewie (znane wcześniej, niezmieniane).
+### Intro About: trzy drzewa przy Kłosie na każdym breakpoincie - ✅
+- Piotr (22:18 UTC): „usun na wszystkich breakpointach drzewo drugie z prawej i przesun duze drzewo pierwsze z prawej o 20px w lewo”. Zastępuje ustawienie z 22:15 (na tablecie ukryte skrajne prawe); na tablecie nic już nie jest ukryte.
+- ED nowy roboczy: dawne birch 3 `HfGbEw9aN` usunięte, dawne birch 4 `MeCt7yK6e` nazywa się teraz „birch 3”, Right -3 -> 17. Lewe drzewa i Kłos na komputerze bez zmian.
+- Tablet `D0sBPJ5bx`: ten sam układ drzew; ramka `V37Vj0n76` i min. szerokość „image right” `qN7UJLmn6` mają 327 px (szerokość rysunku), wszystkie Right o 20 mniejsze niż na komputerze (birch 1 290, birch 2 243, Kłos 79,5, birch 3 -3).
+- Preview 1200, 810 x 673, 390 (na telefonie Kłos ukryty jak dotąd): drzewa nie wchodzą na Kłosa. Przy 810 x 673 lewe drzewo przy Kłosie jest na starcie pod nagłówkiem, a po przewinięciu prawie go dotyka; prawe drzewo przy Ewie wchodzi na nagłówek (znane wcześniej).
+- Oryginał na stronie „grafiki” niezmieniony.
+- Otwarty Preview nie zawsze pokazuje świeże zmiany: przed sprawdzaniem kliknąć odświeżenie na górnym pasku.
 
 ### Dalsze uproszczenia na Work - ✅ (Piotr 22:06 UTC: „Ok” na cztery punkty), NIEOPUBLIKOWANE
 
