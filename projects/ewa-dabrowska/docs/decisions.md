@@ -5,6 +5,19 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - Home, druga sekcja: dlaczego „middle 3” zmieniało miejsce i co obciąża animację na tablecie (ED Official) - zbadane, Claude nic nie zmieniał
+
+**middle 3 (Piotr 1.01, 23:26 UTC):**
+- Przyczyna: na Tablet `YtgxInlFG` było zakotwiczone do środka galerii (`centerAnchorY` 50,93%), a galeria `w7vXCw1jK` ma 350vh, więc jej środek zależy od wysokości ekranu. Pozostałe duże zdjęcia są przypięte do góry w px. Pozycja od góry galerii: 820 × 1180 → 1862, 820 × 1106 → 1730, 1180 × 820 → 1220, canvas (800) → 1185 px.
+- Ok. 23:25 UTC zdjęcie miało już na canvasie i na opublikowanej stronie pin od góry (`top` 1482 px; zmiana ręczna, nie Claude). Zmierzone na żywej stronie w Chromium: to samo miejsce przy 5 rozmiarach ekranu i po odświeżeniu w środku sekcji.
+- **Zasada:** zdjęcia w galerii przypinać do GÓRY (px), nie do środka ani do dołu. Nadal od wysokości ekranu zależą: Tablet back 6 (dół; na iPadzie w pionie w ogóle nie wjeżdża na ekran, najwyżej 1398 px przy ekranie 1180), Desktop middle 3, back 6, front 2 (dół), Phone front 1 (środek), middle 3, back 5 (dół).
+
+**Cięcie animacji (Piotr 23:27 UTC: po naładowaniu iPada dalej się tnie):**
+- Nie waga zdjęć: widoczne pliki w sekcji na tablecie mają razem ok. 0,6 MB i są podawane zmniejszone (do 1024 px).
+- 9 zdjęć dostaje nową pozycję z JavaScriptu w każdej klatce. Pomiar w Chromium z 4 × spowolnionym procesorem: ok. 22-24 ms pracy na klatkę (budżet 60 kl./s to 16,7). Bez mieszania kolorów tekstu (difference) ok. 21, bez bladych zdjęć w tle (back 2-7) ok. 17,5, bez samych obrazków bez poprawy. Karty graficznej i Safari ten pomiar nie obejmuje, więc koszt difference na iPadzie jest nieznany.
+- Tryb oszczędzania energii po naładowaniu niepotwierdzony.
+- Możliwe zmiany (niesprawdzone na iPadzie): Transition na zdjęciach (sprężyna 0,2 s, bounce 0), ukrycie zdjęć back na tablecie, wyłączenie difference na tekście.
+
 ## 2027-01-02 - Home, druga sekcja na tablecie: „front 2” (dziki) ukryte (ED Official) - ✅ (Piotr 1.01, 23:22 UTC), NIEOPUBLIKOWANE
 
 - `v6ihzv4kH` na Tablet: Visible wyłączone (na telefonie było już ukryte). Na komputerze widoczne.
