@@ -5,6 +5,17 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Home, hero na tablecie wyżej (ED Official) - ✅ (zgłoszenie Piotra 20:10: na tablecie „zostaje praktycznie wyzsza polowa ekranu pusta”), NIEOPUBLIKOWANE
+
+- **Przyczyna:** tytuł był wyśrodkowany w całej wysokości ekranu, a stwór stał na 78 % tej wysokości, więc na wysokim iPadzie w pionie wszystko zjeżdżało w dół.
+- **Zmiana (tylko Tablet, repliki `pQ60RKsXo…`):** `hero section` `m7co9cwAL` układ od góry (Start); `wrapper` `bcnbz8vnR` wysokość 79 %, min. 640 px; `photo wrapper` `pGkiHBdZx` Overflow Visible (przycina `hero section`); `photo frame` `tDG6GJvz0` góra -204, dół 204; `photo` `MFrVu5cTi` środek w pionie 110 %.
+- **Cofnięcie:** Center; 100 % bez minimum; Clip; 0 / 0; 78 %.
+- **Efekt:** na 820 × 1049 (iPad w pionie) całość ok. 105 px wyżej, na 1180 × 700 (poziomo) bez zmian. Stwór dochodzi do dolnej krawędzi: w podglądzie do 1024 × 1220, z obliczeń także na 1024 × 1366. Komputer i telefon bez zmian.
+- Zrzut Piotra pochodził z opublikowanego ED Official (`heavy-professionals-102233`), nie z „ED nowy roboczy”.
+- Na żywo sprawdzone: „& Sculpture” przy przejściu przez 1200 i 810 px nie jest już budowane od nowa (poprawka z 31.12 działa).
+
+---
+
 ## 2027-01-01 - Home: cytat Whitmana z podpisem także w ED Official - ✅ (Piotr 20:03 UTC: „podmien na ten cytat na official”), NIEOPUBLIKOWANE
 - “I believe a leaf of grass is no less than the journey-work of the stars.” + podpis „Walt Whitman” zamiast „Every blade of grass… Looking closely…”. Dawnego tekstu nie ma już nigdzie w ED Official (na żywo zostaje do publikacji).
 - Komputer: „…is no less / than the journey-work of the stars.”, 9 + 5 instancji Lead Word jak w ED nowy roboczy, zapalanie słów i triggery bez zmian.
