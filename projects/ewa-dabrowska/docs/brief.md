@@ -13,7 +13,7 @@
   4. Sound
 - **Główny temat (z hero):** „Land-Art & Sculpture on Humans, Animals and the Earth” (podtytuł usunięty z hero 2026-12-10, temat zostaje)
 - **Opis jednym zdaniem (z intro):** „A multidisciplinary art exploring sculpture, ecology, and sound.”
-- **Motto / cytat (z About):** „Every blade of grass is worth attention. Every love needs courage.”
+- **Motto / cytat (na Home, od 2027-01-01):** „Every blade of grass is worth attention. Looking closely is where the work begins.” (wcześniej drugie zdanie: „Every love needs courage.”)
 - **Źródło cytatu z About:** pieśń/wiersz z filmu „Micro voyagers” (2020): „każde źdźbło warte jest
   uwagi / każda miłość potrzebuje odwagi”.
 - **Materiały / techniki (z portfolio):** głównie lekkie — papier, stara gąbka tapicerska, patyki z
