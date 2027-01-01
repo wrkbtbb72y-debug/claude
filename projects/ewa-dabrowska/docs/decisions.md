@@ -5,6 +5,19 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Work i About: intro kończy się na kresce, odstęp pod nią należy do sekcji niżej (ED nowy roboczy) - ✅ (Piotr 21:40 UTC), NIEOPUBLIKOWANE
+
+- **Tylko ED nowy roboczy.** ED Official bez zmian (tam intro dalej zawiera 40 px pod kreską).
+- **Zasada:** wysokość intro liczy się teraz do kreski (dół ramki `bar line` = dół sekcji; narysowana linia jest 2-3 px wyżej). Komputer **84vh** (było 88), tablet **80vh** (było 88; tak jak w ED Official po zmianie na 84vh, bo 84vh minus 40 px to ok. 80vh), telefony **82vh** (było 85). Work i About zawsze te same wartości.
+- **Work:** `S26bLNKJM` nowe wysokości; `p9JAqmb4w` padding dolny 40 -> 0, na telefonach wysokość auto i gap 0. Sekcja niżej `Ka5q2LxFK` padding górny: komputer i tablet 20 -> **60**, telefony 52 / 56 -> **24** (reszta odstępu jest pod przełącznikiem).
+- **Przełącznik Grid / List w dwóch miejscach:** komputer i tablet `zJWrx6eck` w intro (na telefonach ukryty); telefony `switch mobile` `Q8ifX6Prw` w `view switch mobile` `DeFsKPSSh`, pierwsza warstwa sekcji `Ka5q2LxFK` (na komputerze i tablecie ukryta; padding dolny Mobile small 24, Mobile large 28). Oba zmieniają tę samą zmienną strony `yCNS6gv4T`, więc wybór zostaje po zmianie szerokości. **Zmiana wyglądu przełącznika = zmienić w obu.** Nowy nie ma własnego Appear, wjeżdża razem z sekcją.
+- **About:** wrapper intro `DDmSiT2Up` nowe wysokości, padding dolny 80 -> 40 (telefon 60); kreska `gLHIqee8O` bottom 0; `images` `ILvxsWMIU` bottom -1,8; pasek gradientu `tUPDRXbMx` 104 / 100 / 102vh (dalej intro + 20vh). Sekcja The Artist `TmhBGgVWt` padding górny 20 -> **60**, telefon 80 -> **100**.
+- **Triggery i linki bez zmian:** żaden nie zależy od dolnej krawędzi intro.
+- **Sprawdzone w Preview:** Work 390, 600, 974, 1440 (także przełączenie na List na telefonie); About 390, 820, 1440 i scroll na komputerze.
+- **Cofnięcie:** wartości „było” z tego wpisu, `zJWrx6eck` widoczny na telefonach, usunąć `DeFsKPSSh`.
+
+---
+
 ## 2027-01-01 - Work i About, intro na tablecie 84vh (ED Official) - ✅ (Piotr 21:38 UTC: „zmien na 84”), NIEOPUBLIKOWANE
 
 - Zastępuje 80vh z wpisu niżej. Tablet: Work `S26bLNKJM` **84vh**, About `DDmSiT2Up` **84vh**, pasek gradientu `tUPDRXbMx` **104vh** (intro + 20vh). Komputer i telefon bez zmian.
