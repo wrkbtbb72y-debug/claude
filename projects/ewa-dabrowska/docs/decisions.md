@@ -919,9 +919,9 @@ Prośby Piotra (14:34 i 14:35). CMS ED Official, praca `SMqnlHaFC`, nieopublikow
 - **About, Biography, drugi akapit (Piotr, 01.01.2027, 17:36, nieopublikowane):** `KCz99QuOT` na trzech breakpointach: **„Graduated with honors in 2018 from Prof. A. J. Pastwa’s studio.”**
   Bez „She” na początku, tak chce Piotr. Zastępuje „She received her diploma with distinction in 2018, in the studio of Prof. A. J. Pastwa.” Twarde spacje od „Prof.” do „studio.”.
   Sprawdzone w Preview na desktopie, tablet i telefon na renderach.
-- **About, Materials, nowy tekst (Piotr, 01.01.2027, 17:13, nieopublikowane):** `U1JQNmXSh` na trzech breakpointach: **„Everyday, salvaged and natural materials: stacked wood, reed, wicker, hay, foam and more.”**
-  Piotr podał „…foam and other”; końcówka poprawiona na „and more” (błąd językowy). Zastępuje „Paper, old upholstery foam, sticks from the forest floor. Also lime, ash and pine wood, wicker, reed, hay, moss, resin and plaster.”
-  Między „and” i „more” jest twarda spacja, żeby „more.” nie zostało samo w ostatnim wierszu. Styl i układ bez zmian. Sprawdzone w Preview: desktop, tablet, telefon.
+- **About, Materials, wersja obowiązująca (Piotr, 01.01.2027, 18:27, nieopublikowane):** `U1JQNmXSh` na trzech breakpointach: **„Everyday, salvaged and found in nature: stacked wood, reed, hay, foam and more.”**
+  Powód: „materials” powtarzało nagłówek; „wicker” usunięte na prośbę Piotra. Zastępuje „Everyday, salvaged and natural materials: stacked wood, reed, wicker, hay, foam and more.” (17:13) i wcześniejszą listę od „Paper, old upholstery foam…”.
+  Twarde spacje w „stacked wood” (pierwszy wiersz kończy się na „nature:” na desktopie i tablecie) i „and more”. Na telefonie „stacked wood,” mieści się w pierwszym wierszu. Styl, układ i max 366 px bez zmian. Sprawdzone w Preview: desktop, tablet, telefon.
 - **About, pierwsze zdanie, wersja obowiązująca (Piotr, 01.01.2027, 17:09, nieopublikowane przez ten wątek):** **„Sculptor and land artist shaping humble materials into reflections on nature, closeness and care.”**
   Powód: nie wymieniać materiałów, tylko napisać ogólniej. Zastępuje wersję „wood, paper and foam” (wpis niżej). Zmienione w `BeQc1mzZ9` lead (telefon; tablet ma tam własną, ukrytą kopię tekstu)
   i w słowach `GdtsBTEi_` (desktop, tablet). Słów i triggerów jest teraz 14, ponumerowanych od nowa; usunięte słowa `UUFpBusJG`, `S5C8i0NyP` i triggery `HMz5MzBIw`, `yuvOfJYpU`; ostatni trigger `hXCLKM0Ch` 2,3fr.
