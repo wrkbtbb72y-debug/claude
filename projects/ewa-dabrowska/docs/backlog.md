@@ -5,6 +5,10 @@
 >
 > **[KLIKA]** = punkt wymagany do zaliczenia kursu KLIKA — pełna lista i statusy: `docs/zaliczenie-klika.md`.
 
+## Na 2 stycznia 2027 (odłożone przez Piotra 1.01 wieczorem)
+
+- [ ] **Home, hero na tablecie (ED Official): „Explore Works” wchodzi na grzywę stwora** (ok. 30 px na iPadzie w pionie). Nic nie zmieniać bez wyboru Piotra. Opcje: sam napis ok. 76 px w prawo, pod literę „S” (polecane); stwór ok. 36 px w lewo; cały tekst ok. 36 px w prawo. Symulacje: folder projektu `ewa-dabrowska/hero-tablet/`.
+
 ## Po porządkach w nazwach (31.12)
 
 - [x] Nazwy warstw po angielsku, zbędne triggery i Scroll Section usunięte (decisions.md 2026-12-31).
