@@ -5,6 +5,14 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-01 - Home: nowy cytat z podpisem „Walt Whitman” (ED nowy roboczy) - ✅ (Piotr: „wstaw 1. na nowe robocze zamiast tego”, podpis: „tak”), NIEOPUBLIKOWANE
+- **Tylko w ED nowy roboczy**, w ED Official zostaje „Every blade of grass…”. Nowy tekst: “I believe a leaf of grass is no less than the journey-work of the stars.” (Walt Whitman, „Song of Myself”; w oryginale po „stars” jest przecinek, na stronie kropka). Zastępuje oba dawne zdania.
+- Komputer: te same 14 × Lead Word, linie po 7; ostatni (`Ej7ExZSEP`) trzyma dwa słowa „the stars.”, więc nie trzeba było zmieniać triggerów.
+- Tablet i telefon: `quote text` `pcE_i_oS5`, 3 wiersze ze stałymi łamaniami (…leaf of grass / is no less than the / journey-work of the stars.), żeby nie łamało na łączniku.
+- Podpis: `quote author` `czX7LCdF9` w `sticky` `JQKnxVS5y`, styl jak etykieta „Practice” (`NPt4njGbH`), Text Grey, 16 px pod cytatem, Text Effect jak cytat z delay 1 s.
+- Tablet: gap w `quote` `Gao9VgtXv` 192 → **212** (wzór: 269 minus połowa wysokości cytatu; 3 wiersze = 115 px). Zastępuje wartości „192 / 4 wiersze” z wpisu o układzie tabletu niżej.
+- Obejrzane: canvas 1200 / 810 / 390, Preview w ruchu na komputerze i tablecie. Nie sprawdzone w ruchu: telefon oraz tempo podpisu po zmianie delay na 1 s.
+
 ## 2027-01-01 - Home, sekcja About na tablecie: układ jak na komputerze (ED nowy roboczy) - ✅ (Piotr 19:15 UTC: „zrób układ sekcji tej na tablet taki sam jak na desktop”), NIEOPUBLIKOWANE
 - **Tylko w ED nowy roboczy**, w ED Official tablet bez zmian (cytat na środku, pod nim zdjęcie).
 - Tablet: `wrapper` `rcotfbjpO` Horizontal, gap 16; `about section` `cMqXr8Vbj` padding 260 24 220 24 (góra i dół jak na komputerze); cytat do lewej i przyklejony (`sticky` `JQKnxVS5y`, top 84), `quote track` `yhglMoB73` widoczny, kadr zdjęcia Center / Center.
