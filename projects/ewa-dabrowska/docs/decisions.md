@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - Home: cytat Whitmana kursywą - ✅ ED Official, prośba Piotra, NIEOPUBLIKOWANE
+- Nowy preset „Serif L Italic” `t9TDF07k7`: kopia Serif L `XPPeAIioJ` z kursywą (36 / 32 / 28, interlinia 130 %). Serif L bez zmian.
+- Użyty w białych wariantach Lead Word (`JV7R0GJZe`, `krxNhwzaM`, tylko Home) i w `quote text` `pcE_i_oS5` (tablet, telefon). Podpis „Walt Whitman” zostaje prosty, słowa na About bez zmian.
+- Sprawdzone w Preview 1280, 820 i 390 px: łamanie wierszy jak było, ogonki całe. Podpis obejrzany na komputerze i telefonie.
+- Powrót: w tych warstwach preset Serif L i biały kolor `qchUt9AVM`.
+
 ## 2027-01-02 - Work, Locations: pomiar czasów animacji i nowe czasy - 🟡 wprowadzone w ED nowy roboczy, czeka na ocenę Piotra; ED Official bez zmian, NIEOPUBLIKOWANE
 - Zmierzone klatka po klatce na opublikowanej stronie (1440 i 390 px), te same czasy co w ED Official (map frame `R9mXNEqJ8`).
 - **Problem:** pinezka siedzi w warstwie ryciny, więc jej widoczność = krycie ryciny × krycie pinezki. Rycina: 1 s po 0,2 s; pinezka i dymek: 0,6 s po 0,2 s. W połowie obrotu pinezki rycina ma na komputerze ok. 6 % krycia (telefon ok. 24 %), więc obrotu prawie nie widać na rycinach 2-4 (widać tylko na Herd). Stara pinezka znika od razu, a nowa jest czytelna dopiero po ok. 1 s.
