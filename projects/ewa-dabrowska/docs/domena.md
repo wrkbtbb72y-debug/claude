@@ -1,6 +1,6 @@
 # Domena dla strony Ewy (sprawdzone 2027-01-02)
 
-**Wybór Piotra (2027-01-02): `ewadabrowska.art`.** Jeszcze niekupiona; kupuje Piotr. Kolejność: najpierw oferta w zakładce Domains we Framerze, a jeśli jej nie ma, OVH.
+**Wybór Piotra (2027-01-02): `ewadabrowska.art`.** Jeszcze niekupiona; kupuje Piotr. Polecany sprzedawca po porównaniu cen: Hostinger (po polsku, w złotówkach). Oferta gratis przez Framera się nie opłaca: odnowienie w Hover to 39,99 USD rocznie.
 
 | Adres | Stan 2.01.2027 | Źródło |
 |---|---|---|
@@ -18,3 +18,18 @@
 - **Podłączenie własnej domeny:** Site Settings → Hosting → Domains; rekordy DNS podaje Framer, zmiana trwa do 48 h.
 - Właścicielką domeny powinna być Ewa (kurs Klika, M4 5.05).
 - Wyszukiwarka: pod tym samym nazwiskiem dominuje dr Ewa Dąbrowska od diety, więc w Title warto mieć słowo typu „artist / sculptor”.
+
+## Porównanie cen .art (2027-01-02, zł brutto)
+
+| Sprzedawca | 1. rok | Kolejny rok | Razem 3 lata |
+|---|---|---|---|
+| Spaceship* | 18 | 108 | 233 |
+| Porkbun* | 19 | 109 | 236 |
+| Hostinger | 6 | 126 | 259 |
+| OVH | 18 | 165 | 348 |
+| Namecheap* | 22 | 171 | 363 |
+| home.pl | 123 | 159 | 440 |
+| LH.pl | 171 | 171 | 513 |
+| Hover (sprzedawca domen Framera)* | 206 | 206 | 618 |
+
+*Przeliczone z USD po 4,1874 zł (NBP 31.12.2026) + założony VAT 23 %. cyber_Folks: 97 zł za 1. rok, odnowienia nie podaje. nazwa.pl: brak ceny .art w cenniku.
