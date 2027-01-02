@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - Faktura pogniecionego papieru na tle intro (ED nowy roboczy) - 🟡 PNG gotowy, NIENAŁOŻONY, czeka na wybór strony (Piotr 2.01, 02:34 UTC: „bardzo subtelne, biała z opacity”)
+- Plik: /mnt/project-files/ewa-dabrowska/faktura-papieru/faktura-papieru.png (2400 x 1500, biel, alfa 0-13 %), planowane krycie warstwy 70 %. Skrypt: `tools/faktura-papieru.py 3`.
+- Tła intro: Home `m7co9cwAL` bez własnego wypełnienia, pod spodem `main` Night #1B1B1B; Work `S26bLNKJM` i About `rfnYh_OGL` na białym Paper. Biała faktura jest widoczna tylko na Home; na białych stronach trzeba by ciemnej wersji albo ciemniejszego tła.
+- Podglądy Home w tym samym folderze to fotomontaż na zrzucie, nie Framer.
+
 ## 2027-01-02 - About, głowa Ewy: co jakiś czas spojrzenie w prawo, w stronę Kłosa (ED Official) - ✅ (Piotr 02:30 UTC: „jak nie rusza się myszka to niech Ewa spojrzy w prawo w stronę Kłosa a potem wróci”; 02:31: „a na tablet i mobile niech też zrobi ten ruch”), NIEOPUBLIKOWANE
 - `Intro/EwaGlowaKursor.tsx`: po 4 s bez ruchu myszy Ewa obraca głowę w prawo (yaw 0,75, lekko w górę), trzyma ok. 1,6 s i wraca tam, gdzie patrzyła (za kursorem); powtarza co 10 s, dopóki mysz stoi. Na dotyku (tablet, telefon) to samo od wczytania strony: pierwszy raz po 4 s, potem co 10 s. „Ogranicz ruch” i canvas bez zmian (nieruchomo). Stałe: `GLANCE`, `IDLE`, `EVERY`, `LOOK`.
 - Podgląd klatek: /mnt/project-files/ewa-dabrowska/glowa-kursor/ewa-spojrzenie-na-klos.png (za kursorem, w stronę Kłosa, powrót).
