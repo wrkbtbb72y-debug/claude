@@ -13,7 +13,8 @@
 - [x] ✅ 2.01 Piotr „Ok”: About, komputer, dwa mniejsze odstępy w ED nowy roboczy (decisions.md, 2027-01-02). Do przewinięcia w Preview.
 - [ ] **Home, hero na tablecie (ED Official): „Explore Works” wchodzi na grzywę stwora** (ok. 30 px na iPadzie w pionie). Nic nie zmieniać bez wyboru Piotra. Opcje: sam napis ok. 76 px w prawo, pod literę „S” (polecane); stwór ok. 36 px w lewo; cały tekst ok. 36 px w prawo. Symulacje: folder projektu `ewa-dabrowska/hero-tablet/`.
 - [ ] **Home, druga sekcja na iPadzie: obrazy skaczą przy scrollu (ED Official).** Piotr sprawdza najpierw po wyłączeniu trybu niskiego zużycia energii. Jeśli dalej skacze, wybór poprawki A lub B; przyczyna i opis: decisions.md 2027-01-01. 2.01: wygładzenie ruchu wypróbowane i cofnięte (rozjeżdżało układ przy scrollu). Następna opcja, do decyzji Piotra: ukryć blade zdjęcia w tle na tablecie.
-- [ ] **Home, druga sekcja na tablecie wydaje się dłuższa (pytanie Piotra 1.01).** Piotr 2.01, 00:12: skrócić na tablecie „jutro”, czyli 2.01 w ciągu dnia. `scroll track` `KWZ3Trn6Y` ma wszędzie 330vh, ale iPad w pionie jest wysoki: ok. 3890 px scrolla (ekran 1180) wobec 2640 (komputer 800) i 2430 (telefon 735). Droga zdjęć jest stała w px, więc przednie jadą ok. 0,9 px na 1 px scrolla (komputer 1,33, telefon 1,22). Propozycja: ok. 280vh tylko na Tablet; razem z tym przeliczyć `trigger photos pinned` `Gzw5d78js` (230vh → 180vh) i `trigger photos exit` `v2ApLIm7d` (115,15 %), sprawdzić też iPada poziomo. Od 2.01 front 2 jest na tablecie ukryte, więc końcówka sekcji jest prawie pusta: sprawdzić, czy 280vh wystarczy.
+- [x] ✅ 2.01 Home, druga sekcja na tablecie skrócona do 280vh (ED Official, nieopublikowane; decisions.md 2027-01-02).
+- [ ] Home, skrócona druga sekcja na tablecie: obejrzeć w Preview Framera (2.01 przeglądarka była niedostępna).
 
 ## Po porządkach w nazwach (31.12)
 

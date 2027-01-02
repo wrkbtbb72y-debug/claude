@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - Home, druga sekcja krótsza na tablecie (ED Official) - ✅ (Piotr 2.01, 00:12: „jutro”), NIEOPUBLIKOWANE
+- Tylko Tablet: `scroll track` `KWZ3Trn6Y` 330 → **280vh**, `trigger photos pinned` `Gzw5d78js` 230 → **180vh**, `trigger photos exit` `v2ApLIm7d` centerAnchorY 115,15 → **117,86 %**. Komputer i telefon bez zmian (odczyt).
+- iPad w pionie (820 × 1180): cała sekcja 3894 → 3304 px, zdjęcia mijają się na odcinku 2124 px zamiast 2714 (ok. 28 % szybciej). Układ zdjęć i kolejność w każdym momencie sekcji takie same jak przedtem.
+- Sprawdzone w Chromium na kopii żywej strony z podmienionymi trzema wartościami, 820 × 1180 i 1180 × 820. **Preview Framera niesprawdzone** (przeglądarka Piotra była niedostępna), prawdziwy iPad też nie.
+- Powrót: te trzy wartości na Tablet z powrotem. Zmiana wysokości tracka = pinned to track minus 100vh, exit = 100 % + 50 / track.
+- Pozycje zmienione ręcznie w nocy (nie Claude w tym wątku), nie cofać: middle 3 góra 1792, back 3 ukryte, back 4 lewo 261 / góra 746, back 7 lewo 271 i przypięte do dołu (1031, więc zależy od wysokości ekranu).
+
 ## 2027-01-02 - Stopka: treść pojawia się łagodnie, po kolei (ED nowy roboczy) - ✅ do oceny Piotra (2.01, 02:58 UTC: „by ta tranzycja do stopki po kliknieciu w contact byla bardziej delikatna i szlachetna”; „tak”, „na roboczym”), NIEOPUBLIKOWANE
 - Komponent Site Footer `pMQ_N0CpX`, więc działa na wszystkich stronach. Bez kodu. ED Official bez zmian. Kolor tła i dotychczasowy ruch całej sekcji (`gS_fWUptH`) bez zmian.
 - Efekt Appear, **When in view**, raz, krzywa 0.22, 1, 0.36, 1, 1,1 s (film 1,2 s), opacity 0 → 1 i y → 0. Kolejność (delay): „Get in touch” `UBb9ke2Vq` 0,15 (y 16) i kreska `aZ6wAeG85` 0,35 (bez ruchu), mail `S4CdU5ouP` 0,27 (y 28), film `XUe4EUJqm` 0,3 (y 24), EN / PL `MWlsDAsAf` 0,39, social `ClJtLo0SQ` `GknhDepHT` `wnSVYrODk`, Back to Top `oP3a8pSfS` i telefon EN / PL 0,4, dolny pas `VM43bNFx3` `GpQFdLTgh` `M_JGV8jm7` `Tpg_xGJgs` 0,5 (wszystkie y 14).
