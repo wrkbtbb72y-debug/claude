@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - About, układ na tablet: zdjęcia najwyżej na 75 % ekranu (ED nowy roboczy) - 🟡 decyzja koordynatora, nie Piotra; Piotr ogląda (2.01, 00:59 UTC: „Pokaż”), NIEOPUBLIKOWANE
+- Tylko Tablet: max height 75vh na `sVOemVdl1`, `HgzxSUhIL`, `jAZaYrdzh`, `voa1lqFli`. Powód: iPad w poziomie ma w Safari ok. 750 px wysokości i zdjęcia 640-720 px z tekstem się nie mieściły. W pionie bez zmian.
+- Ekran niższy niż 960 px: The Artist niższy, więc sticky krótszy (przy 750 px ok. 400 px przewijania). Powrót: zdjąć max height z 4 warstw.
+- Preview 974x750: słowa ciemne, tekst stoi w The Artist. Całej strony 1180x750 i 820x1106 w Preview nie udało się przewinąć (rwie się połączenie z komputerem).
+
 ## 2027-01-02 - About, układ na tablet: zdjęcia na przemian z tekstem (ED nowy roboczy) - 🟡 wersja 2, czeka na ocenę Piotra (2.01, 00:31 UTC: „układ jest ciekawy”, ale w pionie zdjęcia mają być przedzielone tekstami), NIEOPUBLIKOWANE
 - **Zasada Piotra:** zdjęcie z jednej sekcji nie stoi bezpośrednio nad ani pod zdjęciem z drugiej, a teksty z różnych sekcji nie grupują się jeden nad drugim.
 - Tylko Tablet, zmiana względem wpisu niżej. Materials: tekst nad zdjęciem, po prawej, pod zdjęciem The Artist (`DP4MrfdiC` szerokość 57 %, tak samo jak zdjęcie `sVOemVdl1`, więc równa się z jego lewą krawędzią). Media: tekst pod zdjęciem, po lewej, nad portretem z Biography (`HVFnPLUhp` 47 %). W obu nagłówek nad tekstem, odstęp 24.
