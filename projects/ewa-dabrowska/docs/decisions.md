@@ -5,7 +5,7 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2027-01-02 - About na telefonie: mniejsze odstępy, kwadratowe zdjęcia Materials i Media (ED nowy roboczy) - 🟡 decyzja koordynatora, nie Piotra; czeka na jego ocenę (2.01, 01:09 UTC: „A mobile?”), NIEOPUBLIKOWANE
+## 2027-01-02 - About na telefonie: mniejsze odstępy, kwadratowe zdjęcia Materials i Media (ED nowy roboczy) - ✅ (decyzja koordynatora, Piotr 2.01, 01:15 UTC: „Ok a desktop jak?”), NIEOPUBLIKOWANE
 - Tylko Phone `ZJEvfrc_8`. Między sekcjami 120 (było 160, wokół Statement 220): paddingi `TmhBGgVWt` 100/120 (było 100/160), `JixaDj5Ya` 120/120 (220/220), `XsiNztoof` 0/120 (0/160), `uIxZap3sx` 120/80 (160/80).
 - Od tekstu do jego zdjęcia 32: gap `gIyXaiMER` (było 120), `qIskABzWz`, `Bkr6o7sjy`, `bajpZtFLy` (było 80).
 - Zdjęcia Materials `HgzxSUhIL` i Media `jAZaYrdzh` + `jG6nsee3D` proporcje 1:1 (było 1,33 i 1,5), czyli 358 px zamiast 269 i 239. Strona krótsza o 343 px. Powrót: wartości w nawiasach.
