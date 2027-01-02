@@ -459,7 +459,7 @@ Pełny dokument: `docs/analiza-i-plan-2026-12-19.md` (kopia w plikach projektu `
       ze stroną Contact). Do sprawdzenia: czy prawo UE / RODO wymaga jej na tej stronie (np. przy analityce, cookies, osadzonych
       filmach YouTube - planowane na stronach projektów, mapach). Wcześniej: podstrona `/privacy` uznana za wymaganą przez formularz.
 - [x] **Usunięto draft `/home`** (`PkrJvvJdu`, 2026-11-15) — w razie potrzeby do odzyskania z historii wersji Framera.
-- [ ] Domena i pierwsza publikacja. Domena: rekomendacja `ewadabrowska.art`, czeka na decyzję Piotra (`docs/domena.md`).
+- [ ] Domena i pierwsza publikacja. Domena wybrana: `ewadabrowska.art`; zostaje zakup (Piotr) i podłączenie do Framera (`docs/domena.md`).
 - [x] **Footer Bar nie pojawiał się przy stopce** — warianty *Desktop Visible* / *Phone Visible*
       (`CZImlwXQG`) miały opacity 0 jak *Hidden*; ustawiono 1 i przywrócono wysuwanie z góry
       (szczegóły w decisions.md, 2026-11-14).

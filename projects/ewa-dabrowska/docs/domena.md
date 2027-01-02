@@ -1,6 +1,6 @@
 # Domena dla strony Ewy (sprawdzone 2027-01-02)
 
-**Rekomendacja Claude: `ewadabrowska.art`.** Wybór Piotra: _czeka na decyzję_. Nic nie kupiono.
+**Wybór Piotra (2027-01-02): `ewadabrowska.art`.** Jeszcze niekupiona; kupuje Piotr. Kolejność: najpierw oferta w zakładce Domains we Framerze, a jeśli jej nie ma, OVH.
 
 | Adres | Stan 2.01.2027 | Źródło |
 |---|---|---|
