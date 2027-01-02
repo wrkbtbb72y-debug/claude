@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - Home: podpis „Walt Whitman” wysuwa się spod ramki (ED Official) - ✅ (Piotr 2.01, 02:40 UTC: „Niech też się pojawia tak jak inne napisy, które się pojawiają jakby spod swojej ramki”), NIEOPUBLIKOWANE
+- Wszystkie breakpointy. Podpis `quote author` `ok0OHL77X` jest w nowej ramce `mask` `WXYkTMcAU` (Overflow: Clip, Fill / Fit). Ruch jak w napisie „Selected Works” na Work (`pgBCekDg0`): y 20 → 0, opacity cały czas 1, 0,95 s, krzywa 0.22, 1, 0.36, 1. Było: y 40, 1,6 s, z pojawianiem się od zera i bez maski.
+- Komputer: start bez zmian, po ostatnim słowie (`WYgaFm7VB`, delay 0,35 s). Przy scrollu w górę podpis chowa się w dół pod ramkę (0,35 s).
+- Tablet i telefon: start po wejściu podpisu na ekran, delay 0,75 s, raz. Cel: nowy `trigger quote author` `Fd17_IXRY` (w `JQKnxVS5y`, absolute, bottom -1500, wysokość 1500, tylko tablet i telefon).
+- **Pułapki:** „When in view” nie działa na tekście schowanym pod maską. Sama maska jako cel jest za niska (19 px), szybki scroll ją przeskakuje i podpis się nie pokazuje, stąd wysoki trigger. Exit na tablecie i telefonie ma y 0, bo inaczej podpis znika po minięciu triggera.
+- ED nowy roboczy bez zmian.
+
 ## 2027-01-02 - Stopka: jaśniejsze tło #DCDCDC (ED nowy roboczy) - ✅ na próbę (Piotr 2.01, 02:38 UTC: „Spróbujmy jasną szarość.”), NIEOPUBLIKOWANE
 - **Zrobione:** nowy styl koloru **Footer Grey** `SIAOT2N4H` podpięty w komponencie Site Footer `pMQ_N0CpX` (`nuQ7aoqvB`, `gS_fWUptH`), wszystkie 4 warianty obejrzane na zrzutach, bez Preview (sam kolor, ruch bez zmian). Powrót: podpiąć z powrotem Line `grRLMTkH4`. ED Official bez zmian (tam dalej Line), przeniesienie dopiero na prośbę Piotra.
 - **Odcień:** najpierw #E4E4E4, potem Piotr (2.01, 02:41 UTC): „delikatnie odrobine ciemniejsza” → #DCDCDC (220,220,220). Kolejne poprawki: tylko wartość stylu Footer Grey.
