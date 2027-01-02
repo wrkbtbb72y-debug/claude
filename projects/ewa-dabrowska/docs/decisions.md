@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - About, układ na tablet: zdjęcia na przemian z tekstem (ED nowy roboczy) - 🟡 wersja 2, czeka na ocenę Piotra (2.01, 00:31 UTC: „układ jest ciekawy”, ale w pionie zdjęcia mają być przedzielone tekstami), NIEOPUBLIKOWANE
+- **Zasada Piotra:** zdjęcie z jednej sekcji nie stoi bezpośrednio nad ani pod zdjęciem z drugiej, a teksty z różnych sekcji nie grupują się jeden nad drugim.
+- Tylko Tablet, zmiana względem wpisu niżej. Materials: tekst nad zdjęciem, po prawej, pod zdjęciem The Artist (`DP4MrfdiC` szerokość 57 %, tak samo jak zdjęcie `sVOemVdl1`, więc równa się z jego lewą krawędzią). Media: tekst pod zdjęciem, po lewej, nad portretem z Biography (`HVFnPLUhp` 47 %). W obu nagłówek nad tekstem, odstęp 24.
+- Kolejność zmieniona tylko w replice Tablet (`RrauSlQzk` i `jAZaYrdzh` na pierwszym miejscu). Komputer i telefon bez zmian.
+- Zrzuty 810, 1180, 1200, 390 sprawdzone; Preview dalej niesprawdzone.
+
 ## 2027-01-02 - About, układ na tablet z większymi zdjęciami (ED nowy roboczy) - 🟡 propozycja, czeka na ocenę Piotra (2.01, 00:08 UTC: „zdjęcia są bardzo niskie a odległości między sekcjami za duże”), NIEOPUBLIKOWANE
 - Tylko Tablet `D0sBPJ5bx` strony About `udbQn9qUn` w ED nowy roboczy. Komputer, telefon i ED Official bez zmian.
 - Zdjęcia mają stałą wysokość w px, więc układ jest taki sam w pionie i poziomie: The Artist `sVOemVdl1` 720 (szerokość 1.4fr), Materials `HgzxSUhIL` i Media `jG6nsee3D` na całą szerokość, 640, Biography `voa1lqFli` 560 (kolumny 1:1). W poziomie kadr trzyma dół zdjęcia (pozycja Y 80 % / 100 %), żeby nie ucinać świnek i nóg rzeźby.
