@@ -5,6 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - About, układ na tablet z większymi zdjęciami (ED nowy roboczy) - 🟡 propozycja, czeka na ocenę Piotra (2.01, 00:08 UTC: „zdjęcia są bardzo niskie a odległości między sekcjami za duże”), NIEOPUBLIKOWANE
+- Tylko Tablet `D0sBPJ5bx` strony About `udbQn9qUn` w ED nowy roboczy. Komputer, telefon i ED Official bez zmian.
+- Zdjęcia mają stałą wysokość w px, więc układ jest taki sam w pionie i poziomie: The Artist `sVOemVdl1` 720 (szerokość 1.4fr), Materials `HgzxSUhIL` i Media `jG6nsee3D` na całą szerokość, 640, Biography `voa1lqFli` 560 (kolumny 1:1). W poziomie kadr trzyma dół zdjęcia (pozycja Y 80 % / 100 %), żeby nie ucinać świnek i nóg rzeźby.
+- Materials: podpis pod zdjęciem; Media: podpis nad zdjęciem. Nagłówek po lewej, tekst od połowy strony (równo z Biography).
+- Odstępy: każda sekcja 64 góra i dół (razem 128), bez min. wysokości w vh i bez spacerów `aUHSydwBp`, `b2ZsfIz42`. Padding boczny 24 bez zmian (Piotr pytał o 16, nie zdecydował).
+- Efekty na tablecie: zdjęty Scroll Transform (paralaksa) ze wszystkich 11 warstw, także z grafik i kreski intro (`ILvxsWMIU`, `gLHIqee8O`), bo jechały razem ze zdjęciem The Artist. Powód: przesunięcia wymuszały duże odstępy i obciążają iPada. Zostają: sticky z ciemniejącymi słowami, animacje wejścia, rysowanie grafik.
+- The Artist: sticky top 96, `text column` padding 0, tekst stoi przez ok. 550 px przewijania (było ok. 300). Znaczniki: `cK7eZQPAt` top -76 / bottom 400, `SI7muCe8j` wysokość 420. Tekst i zdjęcie jadą naturalnie w tym samym tempie, więc `trigger text artist` z ED Official nie jest tu potrzebny.
+- Sprawdzone na zrzutach 810, 1180 (chwilowo poszerzony breakpoint), 1200 i 390. **Nie sprawdzone w Preview ani na iPadzie** (komputer Piotra był niedostępny).
+
 ## 2027-01-02 - About, The Artist na tablecie: tekst jedzie w tempie zdjęcia, a potem się zatrzymuje (ED Official) - ✅ (Piotr 1.01, 23:49 UTC: „Teraz ten tekst na tablecie nie działa na sticky”), NIEOPUBLIKOWANE
 - Zastępuje wpis niżej (wersja bez sticky odrzucona). Tylko Tablet; komputer i telefon bez zmian.
 - `text sticky` `vdb4HR0K3`: znów **Sticky, top 146**, bez Scroll Transform. Ruch w tempie zdjęcia ma teraz `lead words` `GdtsBTEi_`: Scroll Transform y 0 → -50, sprężyna 0,2 s, cel: nowa warstwa `trigger text artist` `mlgmMWRUL` (w `WWy9s1khW`, top -2146, wysokość 2000, widoczna tylko na tablecie). Po dojechaniu do góry ruch się kończy i tekst stoi ok. 100 px od góry ekranu.
