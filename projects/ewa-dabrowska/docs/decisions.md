@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - About: porządki w warstwach po audycie (ED nowy roboczy) - ✅ (Piotr 2.01, 02:28 UTC: „Zrób wszystko”), NIEOPUBLIKOWANE
+- Telefon: ukryte znaczniki słów `cK7eZQPAt` i `SI7muCe8j`, zdjęte 7 pustych Scroll Transform (0 → 0). Tablet i telefon: ukryty `sMqtbCHMC`. **Paralaksa grafiki lub tekstu w Statement na tych szerokościach = najpierw włączyć ten trigger.**
+- Komputer: spacer `b2ZsfIz42` (10vh) usunięty, `qyoTWdcz_` padding górny 160 → 240; `wLhthsokt` padding dolny 74 → 76.
+- Komponent Ewa and Trees `s6HLGVkdg`: usunięte 6 kresek ukrytych w obu wariantach. Nazwy: `HZQY2OrNg` heading, `Pv86eqnpY` Ewa and trees. Rysunki intro i kreska mają aria-hidden.
+- Sprawdzone: zrzuty 1200 / 810 / 390 i Preview 1200x800, 974x668, 390x668. Powrót: historia wersji Framera sprzed 2.01, 02:28 UTC. Lista ID: `zasady-klika-struktura.md`, audyt About z 2.01. ED Official bez zmian.
+
 ## 2027-01-02 - About: zdjęcia przesuwają się wewnątrz ramek na tablecie i telefonie (ED nowy roboczy) - ✅ (Piotr 2.01, 02:23 UTC: „Dodaj paralaksę wewnątrz zdjęć. na pewno tablet i mobile, a na desktop jeszcze nie wiem”), NIEOPUBLIKOWANE
 - Komputer bez zmian (wygląd i ruch); decyzja Piotra otwarta. Warstwy są gotowe, wystarczy dać na Desktop top/bottom i Scroll Transform.
 - W każdej ramce `photo` jest nowa warstwa `image` (absolute, 4 x 0), na nią przeszedł obraz i alt-text: The Artist `JHXGhrYON`, Materials `TNeSy90Qr`, Media `uzz_32oVc`, Biography `fxl4TTFxW`.
