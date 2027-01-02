@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - About na telefonie: mniejsze odstępy, kwadratowe zdjęcia Materials i Media (ED nowy roboczy) - 🟡 decyzja koordynatora, nie Piotra; czeka na jego ocenę (2.01, 01:09 UTC: „A mobile?”), NIEOPUBLIKOWANE
+- Tylko Phone `ZJEvfrc_8`. Między sekcjami 120 (było 160, wokół Statement 220): paddingi `TmhBGgVWt` 100/120 (było 100/160), `JixaDj5Ya` 120/120 (220/220), `XsiNztoof` 0/120 (0/160), `uIxZap3sx` 120/80 (160/80).
+- Od tekstu do jego zdjęcia 32: gap `gIyXaiMER` (było 120), `qIskABzWz`, `Bkr6o7sjy`, `bajpZtFLy` (było 80).
+- Zdjęcia Materials `HgzxSUhIL` i Media `jAZaYrdzh` + `jG6nsee3D` proporcje 1:1 (było 1,33 i 1,5), czyli 358 px zamiast 269 i 239. Strona krótsza o 343 px. Powrót: wartości w nawiasach.
+- Tablet i komputer bez zmian (zrzuty). Nie sprawdzone w Preview.
+
 ## 2027-01-02 - About, układ na tablet: zdjęcia najwyżej na 75 % ekranu (ED nowy roboczy) - 🟡 decyzja koordynatora, nie Piotra; Piotr ogląda (2.01, 00:59 UTC: „Pokaż”), NIEOPUBLIKOWANE
 - Tylko Tablet: max height 75vh na `sVOemVdl1`, `HgzxSUhIL`, `jAZaYrdzh`, `voa1lqFli`. Powód: iPad w poziomie ma w Safari ok. 750 px wysokości i zdjęcia 640-720 px z tekstem się nie mieściły. W pionie bez zmian.
 - Ekran niższy niż 960 px: The Artist niższy, więc sticky krótszy (przy 750 px ok. 400 px przewijania). Powrót: zdjąć max height z 4 warstw.
