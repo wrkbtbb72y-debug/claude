@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - Home: cytat Whitmana z efektem ze wzoru ZAMĘT - 🟡 próba w ED nowy roboczy, czeka na ocenę Piotra; ED Official bez zmian, NIEOPUBLIKOWANE
+- **Wyjątek od „bez kodu”:** Piotr wybrał na karcie ten sam komponent co we wzorze („Ten sam komponent”). To gotowy komponent z kodem ScrollRevealText (AliThemes, moduł `Ivn82YaFOfYI3tIkuGsA`). Wyjątek dotyczy tylko tego cytatu.
+- **Warstwa** `quote scroll reveal` `cXWwF_8w3` w `sticky` `JQKnxVS5y`, wszystkie breakpointy. Preset „Soft Words”: słowa po kolei z rozmycia 3 px, y 12 px i krycia 30 %, postęp związany ze scrollem (góra cytatu od 80 % do 20 % wysokości ekranu), cofa się przy scrollu w górę. Kolor: Text Grey -> biały.
+- Krój ustawia się w komponencie, nie przez preset: Instrument Serif Italic 36 / 32 / 28, interlinia 1,3.
+- **Łamanie wierszy** robi szerokość warstwy (452 / 303 / 265 px), bo komponent ignoruje entery. Na tablecie i telefonie „is” stoi teraz w pierwszym wierszu („…grass is / no less than the / journey-work of the stars.”). Zmiana tekstu lub wielkości = dobrać szerokość na nowo.
+- **Pułapka:** znacznik musi być „div”. Przy „p” i nagłówkach przeglądarka dodaje marginesy (36 px) i podpis odjeżdża.
+- Podpis `czX7LCdF9` wysuwa się spod ramki `mask` `Q3IL6JCVn` po ostatnim słowie: cel `trigger quote author` `bmSTQ8FeT` (w `Gao9VgtXv`, top 0, wysokość 1500), próg 0,2 = te same 20 % co koniec słów.
+- Sprawdzone w Preview 1280, 820 i 390 px. Prawdziwe urządzenia niesprawdzone.
+- **Powrót:** usunąć `cXWwF_8w3`, włączyć `quote italic` `u6fcDEWKb` (komputer) i `quote text` `pcE_i_oS5` (tablet, telefon); podpis miał Appear „When in view”, próg 1, raz, opacity 0, y 40, 1,6 s, delay 0,75 s.
+
 ## 2027-01-02 - Domena strony: ewadabrowska.art - ✅ wybór Piotra
 - Powód: samo imię i nazwisko, końcówka odróżnia Ewę od dr Ewy Dąbrowskiej (dieta), do której instytutu należy ewadabrowska.pl. Jeszcze niekupiona i niepodłączona. Szczegóły: `docs/domena.md`.
 
