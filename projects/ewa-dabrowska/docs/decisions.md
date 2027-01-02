@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - Stopka: treść pojawia się łagodnie, po kolei (ED nowy roboczy) - ✅ do oceny Piotra (2.01, 02:58 UTC: „by ta tranzycja do stopki po kliknieciu w contact byla bardziej delikatna i szlachetna”; „tak”, „na roboczym”), NIEOPUBLIKOWANE
+- Komponent Site Footer `pMQ_N0CpX`, więc działa na wszystkich stronach. Bez kodu. ED Official bez zmian. Kolor tła i dotychczasowy ruch całej sekcji (`gS_fWUptH`) bez zmian.
+- Efekt Appear, **When in view**, raz, krzywa 0.22, 1, 0.36, 1, 1,1 s (film 1,2 s), opacity 0 → 1 i y → 0. Kolejność (delay): „Get in touch” `UBb9ke2Vq` 0,15 (y 16) i kreska `aZ6wAeG85` 0,35 (bez ruchu), mail `S4CdU5ouP` 0,27 (y 28), film `XUe4EUJqm` 0,3 (y 24), EN / PL `MWlsDAsAf` 0,39, social `ClJtLo0SQ` `GknhDepHT` `wnSVYrODk`, Back to Top `oP3a8pSfS` i telefon EN / PL 0,4, dolny pas `VM43bNFx3` `GpQFdLTgh` `M_JGV8jm7` `Tpg_xGJgs` 0,5 (wszystkie y 14).
+- Napisy mają maski (Overflow: Clip): `HecVRzf0F`, `DhEy3YqT9`, `jonQ0wNsp`, `g2VO9jl7Q`, `hDF0qft0k`, `EszmYDHnf` (`XGNj1HoFz` i `fhG53darH` miały już wcześniej). Back to Top i ikony social bez maski.
+- **Inaczej niż w intro Work / About:** napisy są też lekko przezroczyste na starcie, a ruch jest mniejszy od wysokości maski. Przy pełnym schowaniu „When in view” nie działa, a „Section in view” z celem w tym samym komponencie lub w samej stopce nie uruchamiało się w Preview (treść nie pojawiała się wcale).
+- **Tempo przewijania po Contact:** ustawia je komponent Lenis (pole Intensity, teraz 10 = ok. 1 s, ale 90 % drogi mija w 0,33 s, stąd wrażenie gwałtowności). Da się zwolnić bez kodu: 18 = ok. 1,8 s (90 % w 0,6 s), 24 = ok. 2,4 s. Skutek uboczny: zwykłe przewijanie kółkiem też dłużej płynie. 🟡 Nie zmienione, zaproponowane Piotrowi. Zmierzone na /about, 1200x800.
+- Sprawdzone w Preview na About: 1280x800 (klik Contact i przewijanie kółkiem), 810x1180, 974x668, 390x668 (klawisz End). Contact w Preview przewija. Niesprawdzone: Home, Work i strona pracy, prawdziwe urządzenia.
+- Zauważone: okno 820x668 (wąskie i niskie) - zdjęcie w stopce nachodzi na mail. Na tablecie pionowo (810x1180) jest dobrze. Nie sprawdzano, od kiedy tak jest.
+- Powrót: zdjąć Appear z wymienionych warstw, Overflow sześciu ramek na Visible.
+
 ## 2027-01-02 - Home: cytat Whitmana gaśnie, gdy wyjeżdża w górę (ED Official, komputer) - ✅ do oceny Piotra (2.01, 03:01 UTC: „a gdyby ten cały tekst podczas wyjeżdżania na koniec do góry jeszcze przygaszał się do opacity 0%?”), NIEOPUBLIKOWANE
 - Tylko Desktop. `sticky` `JQKnxVS5y` (cytat z podpisem): Scroll Transform, krycie 1 → 0, sprężyna 0,2 s, cel: nowy `trigger quote fade` `bxntRScPJ` (w `quote` `Gao9VgtXv`, absolute, bottom 40, wysokość 120, na tablecie i telefonie ukryty).
 - Gaśnięcie zaczyna się dokładnie, gdy cytat rusza z miejsca, i trwa 120 px przewijania. Przy scrollu w górę cytat wraca, zapalanie słów działa jak wcześniej.

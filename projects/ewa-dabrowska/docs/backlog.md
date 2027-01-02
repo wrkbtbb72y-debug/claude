@@ -293,6 +293,11 @@ Sekcja `sB2PiVwIF` miała 27 warstw, da się zejść do ok. 22 bez zmiany dział
 
 **Zostawić:** „map position” i „map size” (kadr i środek mapy na telefonie), „title layer (phone)” z gradientem, ramki tile 1-4 i spacer 100vh (cele zmiany map i zniknięcia pinezki), ramki „dymek (bez obrotu)” (pinezka się obraca), 12 wariantów mapy.
 
+## ED nowy roboczy: łagodna stopka (2027-01-02, decisions.md)
+- [x] Treść stopki pojawia się po kolei, gdy stopka wjeżdża na ekran.
+- [ ] Piotr ocenia; potem ewentualnie przenieść do ED Official (tylko na jego prośbę).
+- [ ] Do decyzji: wolniejsze przewijanie po Contact (Lenis, Intensity 10 → 18).
+
 ## ED Official, Work: stopka najeżdża na nieruchomą sekcję Locations (2026-12-27) - próba na kopii
 - [x] **Próba 1 (nakrycie, 2026-12-27) odrzucona przez Piotra 28.12; strona i szablon do usunięcia razem z próbą 2:** https://heavy-professionals-102233.framer.app/work-proba-stopka
   - Strona `F20MaSfns` „Work (PRÓBA - stopka nakrywa mapę)”, szablon `N8_0UP9CT` „Navi-Footer (PRÓBA - stopka nakrywa mapę)”, stopka `zmrXrcore`, spacer `AV9P22qo1`. Obecny /work i wspólny szablon nieruszone.
