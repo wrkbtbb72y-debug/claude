@@ -1,5 +1,5 @@
 # Faktura pogniecionego papieru (biały PNG z przezroczystością).
-# Uruchom: python3 faktura-papieru.py 3 [pierwsza|drobna] (wynik: /tmp/papier/papier-<wersja>.png; wymaga numpy, scipy, Pillow)
+# Uruchom: python3 faktura-papieru.py 3 [pierwsza|drobna] [wysokość, domyślnie 1500] (wynik: /tmp/papier/papier-<wersja>-<wysokość>.png; wymaga numpy, scipy, Pillow)
 import numpy as np
 from scipy.spatial import Delaunay
 from scipy.interpolate import LinearNDInterpolator
@@ -9,7 +9,8 @@ import sys
 WER=sys.argv[2] if len(sys.argv)>2 else "pierwsza"
 SKALE={"pierwsza":((360,1,.9),(170,.55,.8),(80,.28,.45)),  # skala z 2.01.2027
  "drobna":((150,1,.8),(78,.55,.8),(40,.28,.45))}           # drobniejsze, gęstsze zagięcia (Piotr 2.01.2027)
-W,H=2440,1540
+WYS=int(sys.argv[3]) if len(sys.argv)>3 else 1500
+W,H=2440,WYS+40
 r=np.random.default_rng(int(__import__("sys").argv[1]))
 Y,X=np.mgrid[0:H,0:W].astype(np.float32)
 def smooth(s):
@@ -34,8 +35,8 @@ for cell,amp,w in SKALE[WER]:
 shade=(shade-shade.mean())/shade.std()
 fib=gaussian_filter(r.standard_normal((H,W)),.7);fib/=fib.std()
 a=.030+.017*shade+.035*crease+.0095*fib
-a=(4*np.clip(a,0,.13))[20:-20,20:-20];W,H=2400,1500
+a=(4*np.clip(a,0,.13))[20:-20,20:-20];W,H=2400,WYS
 A=np.floor(a*255+r.uniform(0,1,(H,W))).astype(np.uint8)
 L=np.full_like(A,255)
-Image.merge("LA",(Image.fromarray(L),Image.fromarray(A))).save(f"/tmp/papier/papier-{WER}.png",optimize=True)
+Image.merge("LA",(Image.fromarray(L),Image.fromarray(A))).save(f"/tmp/papier/papier-{WER}-{WYS}.png",optimize=True)
 print(A.mean()/255,A.max()/255)
