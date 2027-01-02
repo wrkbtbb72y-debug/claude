@@ -82,13 +82,13 @@ Piotr chce przejrzeć tę stronę pod kątem zasad kursu, po dopracowaniu wyglą
 - **Do poprawy, bez zmiany wyglądu:** max width 1680 siedzi na sekcjach `fNRC4CKvW` i `sO7OTbyM1` zamiast na wrapperach (`QA6Kweq5F`, `PptwEq4DA`); etykieta „About” `QsYIyes8a` jest H2 nad H1 (→ P); nazwa „Section 2” (→ „bio”); ukryta pusta sekcja `Nhg7RsXEU` do usunięcia; grafika `yW_kYintS` bez nazwy; brak własnego title i description; „Footer” w szablonie bez tagu `footer`.
 - **Niesprawdzone:** szerokości od 1920 do 390 px, animacje w Preview, alt-text / ukrycie grafik liniowych.
 
-### About `/about` w ED nowy roboczy - audyt warstw (2027-01-02, tylko odczyt, nic nie zmienione)
+### About `/about` w ED nowy roboczy - audyt warstw (2027-01-02), porządki zrobione tego samego dnia
 
-Prośba Piotra z 2.01, 02:23 UTC. Stan po dodaniu warstw „image” w zdjęciach (paralaksa na tablecie i telefonie, osobny wątek). Preview i ED Official niesprawdzone.
+Prośba Piotra z 2.01, 02:23 UTC. Stan po dodaniu warstw „image” w zdjęciach (paralaksa na tablecie i telefonie, osobny wątek). ED Official niesprawdzone.
 
 - **Zgodne z kursem:** `main` bez paddingu, gap 0, Fit; 7 sekcji z tagiem `section` i jednym wrapperem (max 1600); paddingi boczne 40 / 24 / 16; jeden H1 (w komponencie Heading Lines Load), potem same H2; wszystkie teksty w stylach; alt-text na 4 zdjęciach; `header` / `nav` / `footer` w komponentach szablonu; title i description. Nie ma starych sekcji ani luźnych warstw.
 
-**Propozycja (czeka na decyzję Piotra):**
+**✅ Zrobione (Piotr 2.01, 02:28 UTC: „Zrób wszystko”), NIEOPUBLIKOWANE:**
 
 | Nr | Gdzie | Co | Warstwy |
 |---|---|---|---|
