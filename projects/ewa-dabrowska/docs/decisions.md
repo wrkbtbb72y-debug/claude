@@ -5,6 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - Domena strony: ewadabrowska.art - ✅ wybór Piotra
+- Powód: samo imię i nazwisko, końcówka odróżnia Ewę od dr Ewy Dąbrowskiej (dieta), do której instytutu należy ewadabrowska.pl. Jeszcze niekupiona i niepodłączona. Szczegóły: `docs/domena.md`.
+
 ## 2027-01-02 - Home: cytat Whitmana kursywą - ✅ ED Official, prośba Piotra, NIEOPUBLIKOWANE
 - Nowy preset „Serif L Italic” `t9TDF07k7`: kopia Serif L `XPPeAIioJ` z kursywą (36 / 32 / 28, interlinia 130 %). Serif L bez zmian.
 - Użyty w białych wariantach Lead Word (`JV7R0GJZe`, `krxNhwzaM`, tylko Home) i w `quote text` `pcE_i_oS5` (tablet, telefon). Podpis „Walt Whitman” zostaje prosty, słowa na About bez zmian.
