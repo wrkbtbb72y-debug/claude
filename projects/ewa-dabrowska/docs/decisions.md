@@ -14,10 +14,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Kontrast szarego „PL” (Text Grey): teraz 2,8; w wersjach 1 / 2 / 3: 3,9 / 4,3 / 4,1. Pozostałe napisy są czarne, kontrast 13,5 i więcej.
 - Nie zmieniać samego Line: używa go też `top line` `yS4IZjX5X` na Work.
 
-## 2027-01-02 - Faktura pogniecionego papieru na tle intro (ED nowy roboczy) - 🟡 PNG gotowy, NIENAŁOŻONY, czeka na wybór strony (Piotr 2.01, 02:34 UTC: „bardzo subtelne, biała z opacity”)
-- Plik: /mnt/project-files/ewa-dabrowska/faktura-papieru/faktura-papieru.png (2400 x 1500, biel, alfa 0-13 %), planowane krycie warstwy 70 %. Skrypt: `tools/faktura-papieru.py 3`.
-- Tła intro: Home `m7co9cwAL` bez własnego wypełnienia, pod spodem `main` Night #1B1B1B; Work `S26bLNKJM` i About `rfnYh_OGL` na białym Paper. Biała faktura jest widoczna tylko na Home; na białych stronach trzeba by ciemnej wersji albo ciemniejszego tła.
-- Podglądy Home w tym samym folderze to fotomontaż na zrzucie, nie Framer.
+## 2027-01-02 - Home: faktura pogniecionego papieru na tle intro (ED nowy roboczy) - 🟡 nałożona, czeka na ocenę Piotra (prośba Piotra 2.01, 02:34 UTC: „bardzo subtelne, biała z opacity”; wybór strony Home: decyzja koordynatora), NIEOPUBLIKOWANE
+- Nowa warstwa `paper texture` `wYpOL0CN_` jako pierwsze dziecko `hero section` `m7co9cwAL`: absolute, na całą sekcję, z 0, krycie 18 %, pointer events none, aria-hidden (ozdoba, pusty alt). Mocniej / słabiej = suwak Opacity tej warstwy. Powrót: usunąć warstwę.
+- Plik: /mnt/project-files/ewa-dabrowska/faktura-papieru/faktura-papieru.png (2400 x 1500, biel, alfa do 52 %), skrypt `tools/faktura-papieru.py 3`. Pierwsza wersja miała bardzo niską alfę (do 13 %) i krycie 70 %: kompresja Framera robiła plamy, dlatego teraz plik jest mocniejszy, a krycie niższe.
+- Work `S26bLNKJM` i About `rfnYh_OGL` mają białe tło (Paper), więc biała faktura byłaby tam niewidoczna; trzeba by ciemnej wersji.
+- Sprawdzone: zrzuty 1200 / 810 / 390 i Preview 1200x1000, 974x668 (ze scrollem do sekcji 2), 390x668. ED Official bez zmian.
 
 ## 2027-01-02 - About w ED Official takie samo jak w ED nowy roboczy - ✅ (Piotr 2.01, 02:28 UTC: „chce zeby na official ta strona byla taka sama, potem opublikuj official”), OPUBLIKOWANE 2.01, 02:37 UTC
 - **Publikacja całego ED Official** (wersja `f59280014`, poprzednia `06386b74d`): strona About, głowa Ewy (spojrzenie w stronę Kłosa) i Kłos (start po 2,4 s). Wpisy „NIEOPUBLIKOWANE” o ED Official z 2.01 niżej są już na żywo. Górna połowa About sprawdzona na żywej stronie na tablecie (1024x768). ED nowy roboczy nieopublikowany.

@@ -29,7 +29,7 @@ for cell,amp,w in((360,1,.9),(170,.55,.8),(80,.28,.45)):
 shade=(shade-shade.mean())/shade.std()
 fib=gaussian_filter(r.standard_normal((H,W)),.7);fib/=fib.std()
 a=.030+.017*shade+.035*crease+.0095*fib
-a=np.clip(a,0,.13)[20:-20,20:-20];W,H=2400,1500
+a=(4*np.clip(a,0,.13))[20:-20,20:-20];W,H=2400,1500
 A=np.floor(a*255+r.uniform(0,1,(H,W))).astype(np.uint8)
 L=np.full_like(A,255)
 Image.merge("LA",(Image.fromarray(L),Image.fromarray(A))).save("/tmp/papier/papier.png",optimize=True)
