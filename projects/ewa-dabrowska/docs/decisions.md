@@ -23,11 +23,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Kontrast szarego „PL” (Text Grey): teraz 2,8; w wersjach 1 / 2 / 3: 3,9 / 4,3 / 4,1. Pozostałe napisy są czarne, kontrast 13,5 i więcej.
 - Nie zmieniać samego Line: używa go też `top line` `yS4IZjX5X` na Work.
 
-## 2027-01-02 - Home: faktura pogniecionego papieru na tle intro (ED nowy roboczy) - 🟡 nałożona, czeka na ocenę Piotra (prośba Piotra 2.01, 02:34 UTC: „bardzo subtelne, biała z opacity”; wybór strony Home: decyzja koordynatora), NIEOPUBLIKOWANE
-- Nowa warstwa `paper texture` `wYpOL0CN_` jako pierwsze dziecko `hero section` `m7co9cwAL`: absolute, na całą sekcję, z 0, krycie 18 %, pointer events none, aria-hidden (ozdoba, pusty alt). Mocniej / słabiej = suwak Opacity tej warstwy. Powrót: usunąć warstwę.
-- Plik: /mnt/project-files/ewa-dabrowska/faktura-papieru/faktura-papieru.png (2400 x 1500, biel, alfa do 52 %), skrypt `tools/faktura-papieru.py 3`. Pierwsza wersja miała bardzo niską alfę (do 13 %) i krycie 70 %: kompresja Framera robiła plamy, dlatego teraz plik jest mocniejszy, a krycie niższe.
+## 2027-01-02 - Home: faktura pogniecionego papieru na tle intro (ED Official i ED nowy roboczy) - 🟡 wersja 2 (łagodniejsza, drobniejsze zagięcia) czeka na ocenę Piotra, NIEOPUBLIKOWANE
+- Prośby Piotra 2.01 (UTC): 02:34 „bardzo subtelne, biała z opacity”; 02:40 „to zrob na official”; 02:42 „za wyrazista i zagiecia sie za duze”; 02:43 „drobniejsze” (zagięcia); 02:45 „troche za duze i za mocne” (zrzut wersji 1 przy kryciu 9 %, więc nowa dostała 7 %).
+- Warstwa `paper texture` jako pierwsze dziecko `hero section` `m7co9cwAL`: `xrLcTcO07` w ED Official, `wYpOL0CN_` w ED nowy roboczy. Absolute, na całą sekcję, z 0, krycie 7 % (wersja 1: 18 %, potem 9 %), pointer events none, aria-hidden (ozdoba, pusty alt). Mocniej / słabiej = suwak Opacity tej warstwy. Powrót: usunąć warstwę.
+- Plik: /mnt/project-files/ewa-dabrowska/faktura-papieru/faktura-papieru-drobna.png (2400 x 1500, biel, alfa do 52 %), skrypt `tools/faktura-papieru.py 3 drobna`. Wersja 1 (duże zagięcia): `faktura-papieru.png`, `... 3 pierwsza`. Alfa w pliku jest mocna, a krycie warstwy niskie, bo przy słabej alfie kompresja Framera robiła plamy.
 - Work `S26bLNKJM` i About `rfnYh_OGL` mają białe tło (Paper), więc biała faktura byłaby tam niewidoczna; trzeba by ciemnej wersji.
-- Sprawdzone: zrzuty 1200 / 810 / 390 i Preview 1200x1000, 974x668 (ze scrollem do sekcji 2), 390x668. ED Official bez zmian.
+- Sprawdzone: zrzuty 1200 / 810 / 390 w obu projektach; Preview ED Official 974x668 i 390x668 przy kryciu 10 % (potem zmienione tylko krycie). Nie na prawdziwych urządzeniach.
 
 ## 2027-01-02 - About w ED Official takie samo jak w ED nowy roboczy - ✅ (Piotr 2.01, 02:28 UTC: „chce zeby na official ta strona byla taka sama, potem opublikuj official”), OPUBLIKOWANE 2.01, 02:37 UTC
 - **Publikacja całego ED Official** (wersja `f59280014`, poprzednia `06386b74d`): strona About, głowa Ewy (spojrzenie w stronę Kłosa) i Kłos (start po 2,4 s). Wpisy „NIEOPUBLIKOWANE” o ED Official z 2.01 niżej są już na żywo. Górna połowa About sprawdzona na żywej stronie na tablecie (1024x768). ED nowy roboczy nieopublikowany.
