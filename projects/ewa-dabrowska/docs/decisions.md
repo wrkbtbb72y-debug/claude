@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - Home: cytat Whitmana stoi dłużej na komputerze (ED Official) - ✅ (Piotr 2.01: „za szybko się pojawia i za szybko znika”, wybór z karty 02:55 UTC „Dłuższy postój, wolniejsze słowa”), NIEOPUBLIKOWANE
+- Tylko Desktop: gap w `quote` `Gao9VgtXv` 227 → **540** (+2 wiersze listy Practice, po ok. 156 px). Sekcja ma tę samą wysokość. Tablet i telefon bez zmian (cytat bez sticky, widać go przez ok. 1000 / 700 px przewijania).
+- Cytat zatrzymuje się teraz przy „Drawing & Stop-Motion” (było: przy „Land Art & Happenings”). Cały zapalony stoi ok. 374 px przewijania (było 214), słowa zapalają się na ok. 510 px (było 357), bo `hybEHHZvm` rozciąga się razem z kolumną.
+- Nowa reguła: padding wiersza listy +/- X = gap +/- **5X** (cytat stoi teraz przy 3. wierszu: dwa całe wiersze po 2X i górny padding trzeciego X).
+- Odrzucone: o jeden wiersz dłużej (gap ok. 384), wcześniejszy start słów. Większy padding nad cytatem nie wydłuża postoju.
+- ED nowy roboczy bez zmian. Powrót: gap 227.
+
 ## 2027-01-02 - Home: podpis „Walt Whitman” wysuwa się spod ramki (ED Official) - ✅ (Piotr 2.01, 02:40 UTC: „Niech też się pojawia tak jak inne napisy, które się pojawiają jakby spod swojej ramki”), NIEOPUBLIKOWANE
 - Wszystkie breakpointy. Podpis `quote author` `ok0OHL77X` jest w nowej ramce `mask` `WXYkTMcAU` (Overflow: Clip, Fill / Fit). Ruch jak w napisie „Selected Works” na Work (`pgBCekDg0`): y 20 → 0, opacity cały czas 1, 0,95 s, krzywa 0.22, 1, 0.36, 1. Było: y 40, 1,6 s, z pojawianiem się od zera i bez maski.
 - Komputer: start bez zmian, po ostatnim słowie (`WYgaFm7VB`, delay 0,35 s). Przy scrollu w górę podpis chowa się w dół pod ramkę (0,35 s).
