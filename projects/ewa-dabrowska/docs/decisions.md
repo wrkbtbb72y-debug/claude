@@ -5,6 +5,16 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - About: zdjęcia przesuwają się wewnątrz ramek na tablecie i telefonie (ED nowy roboczy) - ✅ (Piotr 2.01, 02:23 UTC: „Dodaj paralaksę wewnątrz zdjęć. na pewno tablet i mobile, a na desktop jeszcze nie wiem”), NIEOPUBLIKOWANE
+- Komputer bez zmian (wygląd i ruch); decyzja Piotra otwarta. Warstwy są gotowe, wystarczy dać na Desktop top/bottom i Scroll Transform.
+- W każdej ramce `photo` jest nowa warstwa `image` (absolute, 4 x 0), na nią przeszedł obraz i alt-text: The Artist `JHXGhrYON`, Materials `TNeSy90Qr`, Media `uzz_32oVc`, Biography `fxl4TTFxW`.
+- The Artist, Materials, Biography: `image` wystaje góra i dół o 40 px (tablet) / 24 px (telefon), Scroll Transform y -40 -> 40 / -24 -> 24, sprężyna 0,2 s. **Ruch nie może być większy niż wystający zapas, inaczej widać białą krawędź.**
+- Media (Rain Dance) ma ruch odwrotny: top -64 / -40, bottom 0, y 64 -> 0 / 40 -> 0. Powód: przy zwykłym ruchu ucinało stopy rzeźby i osoby w środku ekranu.
+- Zakresy triggerów: `x_5cU2oA4`, `q2Qy7YBSi` top/bottom -560 (tablet) / -360 (telefon); `QesFbl6rB` top -560, bottom 340 / top -360, bottom 100; `fWjlf7qBE` bottom 0, wysokość 1600 / 1300.
+- Z 4 ramek `photo` na telefonie zdjęty martwy Scroll Transform 0 -> 0.
+- Sprawdzone: zrzuty 810, 390, 1200; Preview 820x1106, 390x760, 1180x760 (Media i Biography). Nie na prawdziwym iPadzie ani telefonie.
+- Paddingi sekcji na tablecie są teraz 80 (The Artist dół 80), nie 64 jak we wpisie niżej. Zmiana nie z tego wątku, zostawione tak, jak było.
+
 ## 2027-01-02 - About: układy komputera, tabletu i telefonu zostają różne (ED nowy roboczy) - ✅ (Piotr 2.01, 02:22 UTC: „zostawmy jak jest”), NIEOPUBLIKOWANE
 - Odrzucone obie propozycje wspólnego charakteru: komputer jak tablet (zdjęcia Materials i Media na całą szerokość, bez paralaksy) oraz tablet w zygzak jak komputer (zdjęcia ok. 70 % szerokości). Nie wracać do nich bez prośby Piotra.
 - Obowiązuje stan z dzisiejszych wpisów niżej: tablet i telefon ze zdjęciami na przemian z tekstem, komputer z paralaksą i dwoma mniejszymi odstępami. Podgląd odrzuconej wersji: pliki projektu `ewa-dabrowska/about-tablet/about-komputer-propozycja.jpg`.

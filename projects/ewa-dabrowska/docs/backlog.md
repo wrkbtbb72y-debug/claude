@@ -8,6 +8,7 @@
 ## Na 2 stycznia 2027 (odłożone przez Piotra 1.01 wieczorem)
 
 - [ ] **About w ED nowy roboczy (komputer, tablet, telefon) przyjęte przez Piotra 2.01:** zostaje przewinięcie w Preview (tablet 820x1180 i 1180x820, długość sticky, ciemnienie słów). Przeniesienie do ED Official tylko na jego słowo (usunąć tam wtedy `trigger text artist` `mlgmMWRUL`). Szczegóły: decisions.md, 2027-01-02.
+- [ ] About w ED nowy roboczy: paralaksa wewnątrz zdjęć jest na tablecie i telefonie (2.01, decisions.md). Piotr decyduje, czy dać ją też na komputerze.
 - [x] ❌ 2.01 Piotr „zostawmy jak jest”: About, bez zbliżania komputera do tabletu i telefonu ani odwrotnie (decisions.md, 2027-01-02).
 - [x] ✅ 2.01 Piotr „Ok”: About, komputer, dwa mniejsze odstępy w ED nowy roboczy (decisions.md, 2027-01-02). Do przewinięcia w Preview.
 - [ ] **Home, hero na tablecie (ED Official): „Explore Works” wchodzi na grzywę stwora** (ok. 30 px na iPadzie w pionie). Nic nie zmieniać bez wyboru Piotra. Opcje: sam napis ok. 76 px w prawo, pod literę „S” (polecane); stwór ok. 36 px w lewo; cały tekst ok. 36 px w prawo. Symulacje: folder projektu `ewa-dabrowska/hero-tablet/`.
