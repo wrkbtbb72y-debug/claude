@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - Stopka: jaśniejsze tło, trzy odcienie do wyboru (ED nowy roboczy) - 🟡 czeka na wybór Piotra
+- Piotr (2.01, 02:36 UTC) pyta o delikatniejsze, subtelniejsze tło stopki; zgodził się na pokazanie odcieni. We Framerze nic nie zmieniono, ED Official też nie.
+- Obrazek: /mnt/project-files/ewa-dabrowska/stopka-tlo/stopka-odcienie.png (symulacja na zrzucie komputera 1200). Teraz Line #C4C4C4; 1. jasna szarość #E4E4E4 (rekomendacja Claude); 2. Light Grey #F0F0F0; 3. ciepły papier #EDE9E1.
+- **Uwaga do #F0F0F0:** sekcja Locations na Work ma ten sam kolor i styka się ze stopką, więc zlałyby się w jedno.
+- Kontrast szarego „PL” (Text Grey): teraz 2,8; w wersjach 1 / 2 / 3: 3,9 / 4,3 / 4,1. Pozostałe napisy są czarne, kontrast 13,5 i więcej.
+- Wdrożenie: nowy styl koloru (wersja 1 lub 3) i podpięcie w komponencie Site Footer `pMQ_N0CpX`, warstwy `background` `nuQ7aoqvB` i `section` `gS_fWUptH`. Nie zmieniać samego Line: używa go też `top line` `yS4IZjX5X` na Work.
+
 ## 2027-01-02 - Faktura pogniecionego papieru na tle intro (ED nowy roboczy) - 🟡 PNG gotowy, NIENAŁOŻONY, czeka na wybór strony (Piotr 2.01, 02:34 UTC: „bardzo subtelne, biała z opacity”)
 - Plik: /mnt/project-files/ewa-dabrowska/faktura-papieru/faktura-papieru.png (2400 x 1500, biel, alfa 0-13 %), planowane krycie warstwy 70 %. Skrypt: `tools/faktura-papieru.py 3`.
 - Tła intro: Home `m7co9cwAL` bez własnego wypełnienia, pod spodem `main` Night #1B1B1B; Work `S26bLNKJM` i About `rfnYh_OGL` na białym Paper. Biała faktura jest widoczna tylko na Home; na białych stronach trzeba by ciemnej wersji albo ciemniejszego tła.
