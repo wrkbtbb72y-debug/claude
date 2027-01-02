@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - About: układy komputera, tabletu i telefonu zostają różne (ED nowy roboczy) - ✅ (Piotr 2.01, 02:22 UTC: „zostawmy jak jest”), NIEOPUBLIKOWANE
+- Odrzucone obie propozycje wspólnego charakteru: komputer jak tablet (zdjęcia Materials i Media na całą szerokość, bez paralaksy) oraz tablet w zygzak jak komputer (zdjęcia ok. 70 % szerokości). Nie wracać do nich bez prośby Piotra.
+- Obowiązuje stan z dzisiejszych wpisów niżej: tablet i telefon ze zdjęciami na przemian z tekstem, komputer z paralaksą i dwoma mniejszymi odstępami. Podgląd odrzuconej wersji: pliki projektu `ewa-dabrowska/about-tablet/about-komputer-propozycja.jpg`.
+
 ## 2027-01-02 - About na komputerze: dwa mniejsze odstępy (ED nowy roboczy) - ✅ (Piotr 2.01, 01:52 UTC: „Ok”), NIEOPUBLIKOWANE
 - Usunięty spacer `aUHSydwBp` (10vh) pod The Artist (na tablecie i telefonie był już ukryty, nic na niego nie wskazywało). Statement `JixaDj5Ya`: min. wysokość 100vh → 80vh, tylko Desktop.
 - Przy 1440x800 odstępy między sekcjami wychodzą ok. 275-325 px (wyliczone). Zdjęcia i efekty na scroll bez zmian. Tablet i telefon bez zmian.
