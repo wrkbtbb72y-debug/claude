@@ -35,7 +35,7 @@ export const V={
  // 30.12, 02:34, prośba Piotra: rozszerzenie 19 % (było 27 %), start 1,5 s po wejściu grafik.
  // 30.12, 21:54, prośba Piotra: każdy ruch o 15 % mocniejszy: rozszerzenie 19 -> 21,85 %, czubek 2,9 / 2,4 -> 3,335 / 2,76; tempo bez zmian
  // 1.01.2027, prośba Piotra: wiatr i oddech o kolejne 10 %: rozszerzenie -> 24 %, czubek -> 3,67 / 3,04; tempo bez zmian
- // We Framerze start odlicza komponent „Kłos (wdech z wiatrem)” (wariant Start -> Ruch po 3,2 s), więc plik do Framera nie ma begin.
+ // We Framerze start odlicza komponent „Kłos (wdech z wiatrem)” (wariant Start -> Ruch po 2,4 s, od 2.01.2027), więc plik do Framera nie ma begin.
  // Na stronie podglądu nie ma komponentu, dlatego strona.mjs podaje start 1,5.
  razem:(start=0)=>{const b=bulge(.2404,51,26),r=shape(id),w=A=>shape((x,y)=>bend(A)(...b(x,y))),a=w(3.67),c=w(3.04);return draw([r,a,a,r,r,c,c,r,r],12.8,[0,.2,.22,.45,.5,.7,.72,.95,1],true).replaceAll('<animate ',start?`<animate begin="${start}s" `:'<animate ')},
  // to samo rozszerzenie, ale wędruje od podstawy do czubka
