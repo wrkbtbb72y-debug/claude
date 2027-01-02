@@ -5,6 +5,13 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - About w ED Official takie samo jak w ED nowy roboczy - ✅ (Piotr 2.01, 02:28 UTC: „chce zeby na official ta strona byla taka sama, potem opublikuj official”), czeka na publikację w tym samym wątku
+- Przeniesione z ED nowy roboczy: układ tabletu i telefonu, odstępy na komputerze, ruch zdjęć w ramkach (tablet, telefon), porządki po audycie. Wartości: wpisy z 2.01 niżej.
+- Porównanie obu stron warstwa po warstwie na 3 szerokościach: bez różnic poza 3 kreskami rysunku (0,01 px) i kodem głowy Ewy, który jest nowszy w Official.
+- Usunięte w Official: `mlgmMWRUL` trigger text artist, spacery `aUHSydwBp` i `b2ZsfIz42`, 6 kresek ukrytych w obu wariantach `s6HLGVkdg`.
+- **ID warstw `image` w ED Official są inne niż w roboczym:** The Artist `tHDIXMsZd`, Materials `E1zSXDdav`, Media `hm4hBYbLq`, Biography `Vpl6wdbnC`.
+- Sprawdzone: zrzuty 1200 / 810 / 390 i Preview 1200x800, 820x1106, 390x760. Nie na prawdziwym iPadzie ani telefonie. Powrót: historia wersji Framera sprzed 2.01, 02:33 UTC.
+
 ## 2027-01-02 - About, głowa Ewy: co jakiś czas spojrzenie w prawo, w stronę Kłosa (ED Official) - ✅ (Piotr 02:30 UTC: „jak nie rusza się myszka to niech Ewa spojrzy w prawo w stronę Kłosa a potem wróci”; 02:31: „a na tablet i mobile niech też zrobi ten ruch”), NIEOPUBLIKOWANE
 - `Intro/EwaGlowaKursor.tsx`: po 4 s bez ruchu myszy Ewa obraca głowę w prawo (yaw 0,75, lekko w górę), trzyma ok. 1,6 s i wraca tam, gdzie patrzyła (za kursorem); powtarza co 10 s, dopóki mysz stoi. Na dotyku (tablet, telefon) to samo od wczytania strony: pierwszy raz po 4 s, potem co 10 s. „Ogranicz ruch” i canvas bez zmian (nieruchomo). Stałe: `GLANCE`, `IDLE`, `EVERY`, `LOOK`.
 - Podgląd klatek: /mnt/project-files/ewa-dabrowska/glowa-kursor/ewa-spojrzenie-na-klos.png (za kursorem, w stronę Kłosa, powrót).

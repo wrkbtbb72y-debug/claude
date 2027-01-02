@@ -1176,7 +1176,7 @@ Strona `udbQn9qUn`, szablon Navi-Footer `eXZyJj6ik`. Breakpointy: Desktop `LH5uL
 | Biography | `qyoTWdcz_` | `bajpZtFLy` | portret `voa1lqFli`, tekst `f87HaNPbV` |
 | Recognition | `uIxZap3sx` | `JIaeTRUsX` | `Q0YCtspmO` = lista `H3m5PKXNj` + wolne miejsce `a37zWiUcc` z Rain Dance `aI39HhP0x` (SVG `g4uNx46Q0`); kreska `UNtEZFZsG`, kropka `Kp2DUWdNh` |
 
-Od 2.01.2027 w ED nowy roboczy obraz każdego zdjęcia siedzi w warstwie `image` w ramce `photo`: `JHXGhrYON` (Artist), `TNeSy90Qr` (Materials), `uzz_32oVc` (Media), `fxl4TTFxW` (Biography).
+Od 2.01.2027 w ED nowy roboczy obraz każdego zdjęcia siedzi w warstwie `image` w ramce `photo`: `JHXGhrYON` (Artist), `TNeSy90Qr` (Materials), `uzz_32oVc` (Media), `fxl4TTFxW` (Biography). W ED Official tak samo, ID: `tHDIXMsZd`, `E1zSXDdav`, `hm4hBYbLq`, `Vpl6wdbnC` (ta sama kolejność). Spacerów `aUHSydwBp`, `b2ZsfIz42` i triggera `mlgmMWRUL` już nie ma w żadnym z projektów.
 
 Kotwica contact `ysBip4qVg` jest na końcu main (triggery intro `eht9duDrU` usunięte 30.12, nic ich nie używało).
 
