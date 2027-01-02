@@ -5,6 +5,11 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - About na komputerze: dwa mniejsze odstępy (ED nowy roboczy) - ✅ (Piotr 2.01, 01:52 UTC: „Ok”), NIEOPUBLIKOWANE
+- Usunięty spacer `aUHSydwBp` (10vh) pod The Artist (na tablecie i telefonie był już ukryty, nic na niego nie wskazywało). Statement `JixaDj5Ya`: min. wysokość 100vh → 80vh, tylko Desktop.
+- Przy 1440x800 odstępy między sekcjami wychodzą ok. 275-325 px (wyliczone). Zdjęcia i efekty na scroll bez zmian. Tablet i telefon bez zmian.
+- Powrót: nowy pusty stack 1fr x 10vh na końcu `TmhBGgVWt`, `JixaDj5Ya` 100vh. W ED Official stan jest dalej stary.
+
 ## 2027-01-02 - About na telefonie: mniejsze odstępy, kwadratowe zdjęcia Materials i Media (ED nowy roboczy) - ✅ (decyzja koordynatora, Piotr 2.01, 01:15 UTC: „Ok a desktop jak?”), NIEOPUBLIKOWANE
 - Tylko Phone `ZJEvfrc_8`. Między sekcjami 120 (było 160, wokół Statement 220): paddingi `TmhBGgVWt` 100/120 (było 100/160), `JixaDj5Ya` 120/120 (220/220), `XsiNztoof` 0/120 (0/160), `uIxZap3sx` 120/80 (160/80).
 - Od tekstu do jego zdjęcia 32: gap `gIyXaiMER` (było 120), `qIskABzWz`, `Bkr6o7sjy`, `bajpZtFLy` (było 80).
