@@ -10,7 +10,8 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 - Tła intro: Home `m7co9cwAL` bez własnego wypełnienia, pod spodem `main` Night #1B1B1B; Work `S26bLNKJM` i About `rfnYh_OGL` na białym Paper. Biała faktura jest widoczna tylko na Home; na białych stronach trzeba by ciemnej wersji albo ciemniejszego tła.
 - Podglądy Home w tym samym folderze to fotomontaż na zrzucie, nie Framer.
 
-## 2027-01-02 - About w ED Official takie samo jak w ED nowy roboczy - ✅ (Piotr 2.01, 02:28 UTC: „chce zeby na official ta strona byla taka sama, potem opublikuj official”), czeka na publikację w tym samym wątku
+## 2027-01-02 - About w ED Official takie samo jak w ED nowy roboczy - ✅ (Piotr 2.01, 02:28 UTC: „chce zeby na official ta strona byla taka sama, potem opublikuj official”), OPUBLIKOWANE 2.01, 02:37 UTC
+- **Publikacja całego ED Official** (wersja `f59280014`, poprzednia `06386b74d`): strona About, głowa Ewy (spojrzenie w stronę Kłosa) i Kłos (start po 2,4 s). Wpisy „NIEOPUBLIKOWANE” o ED Official z 2.01 niżej są już na żywo. Górna połowa About sprawdzona na żywej stronie na tablecie (1024x768). ED nowy roboczy nieopublikowany.
 - Przeniesione z ED nowy roboczy: układ tabletu i telefonu, odstępy na komputerze, ruch zdjęć w ramkach (tablet, telefon), porządki po audycie. Wartości: wpisy z 2.01 niżej.
 - Porównanie obu stron warstwa po warstwie na 3 szerokościach: bez różnic poza 3 kreskami rysunku (0,01 px) i kodem głowy Ewy, który jest nowszy w Official.
 - Usunięte w Official: `mlgmMWRUL` trigger text artist, spacery `aUHSydwBp` i `b2ZsfIz42`, 6 kresek ukrytych w obu wariantach `s6HLGVkdg`.
