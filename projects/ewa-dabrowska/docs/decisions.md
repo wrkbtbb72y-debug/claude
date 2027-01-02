@@ -5,8 +5,9 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2027-01-02 - Stopka: jaśniejsze tło #E4E4E4 (ED nowy roboczy) - ✅ na próbę (Piotr 2.01, 02:38 UTC: „Spróbujmy jasną szarość.”), NIEOPUBLIKOWANE
-- **Zrobione:** nowy styl koloru **Footer Grey** `SIAOT2N4H` (228,228,228) podpięty w komponencie Site Footer `pMQ_N0CpX` (`nuQ7aoqvB`, `gS_fWUptH`), wszystkie 4 warianty obejrzane na zrzutach, bez Preview (sam kolor, ruch bez zmian). Powrót: podpiąć z powrotem Line `grRLMTkH4`. ED Official bez zmian (tam dalej Line), przeniesienie dopiero na prośbę Piotra.
+## 2027-01-02 - Stopka: jaśniejsze tło #DCDCDC (ED nowy roboczy) - ✅ na próbę (Piotr 2.01, 02:38 UTC: „Spróbujmy jasną szarość.”), NIEOPUBLIKOWANE
+- **Zrobione:** nowy styl koloru **Footer Grey** `SIAOT2N4H` podpięty w komponencie Site Footer `pMQ_N0CpX` (`nuQ7aoqvB`, `gS_fWUptH`), wszystkie 4 warianty obejrzane na zrzutach, bez Preview (sam kolor, ruch bez zmian). Powrót: podpiąć z powrotem Line `grRLMTkH4`. ED Official bez zmian (tam dalej Line), przeniesienie dopiero na prośbę Piotra.
+- **Odcień:** najpierw #E4E4E4, potem Piotr (2.01, 02:41 UTC): „delikatnie odrobine ciemniejsza” → #DCDCDC (220,220,220). Kolejne poprawki: tylko wartość stylu Footer Grey.
 - Zauważone przy okazji, było już wcześniej: na zrzutach komputera i tabletu (810) ramka przycisku kopiowania maila ma uciętą prawą krawędź. Do sprawdzenia.
 - Piotr (2.01, 02:36 UTC) pyta o delikatniejsze, subtelniejsze tło stopki; zgodził się na pokazanie odcieni.
 - Obrazek: /mnt/project-files/ewa-dabrowska/stopka-tlo/stopka-odcienie.png (symulacja na zrzucie komputera 1200). Teraz Line #C4C4C4; 1. jasna szarość #E4E4E4 (rekomendacja Claude); 2. Light Grey #F0F0F0; 3. ciepły papier #EDE9E1.
