@@ -5,12 +5,15 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
-## 2027-01-02 - Work, Locations: pomiar czasów animacji i propozycja nowych - 🟡 czeka na decyzję Piotra, we Framerze NIC nie zmienione
+## 2027-01-02 - Work, Locations: pomiar czasów animacji i nowe czasy - 🟡 wprowadzone w ED nowy roboczy, czeka na ocenę Piotra; ED Official bez zmian, NIEOPUBLIKOWANE
 - Zmierzone klatka po klatce na opublikowanej stronie (1440 i 390 px), te same czasy co w ED Official (map frame `R9mXNEqJ8`).
 - **Problem:** pinezka siedzi w warstwie ryciny, więc jej widoczność = krycie ryciny × krycie pinezki. Rycina: 1 s po 0,2 s; pinezka i dymek: 0,6 s po 0,2 s. W połowie obrotu pinezki rycina ma na komputerze ok. 6 % krycia (telefon ok. 24 %), więc obrotu prawie nie widać na rycinach 2-4 (widać tylko na Herd). Stara pinezka znika od razu, a nowa jest czytelna dopiero po ok. 1 s.
 - **Propozycja, komputer i tablet:** rycina 0,8 s bez opóźnienia; pinezka 0,5 s po 0,5 s; dymek 0,35 s po 0,65 s (koniec po 1,0 s zamiast 1,2 s).
 - **Propozycja, Phone:** rycina 0,6 s bez opóźnienia; pinezka 0,45 s po 0,35 s; dymek 0,3 s po 0,5 s (koniec po 0,8 s zamiast 0,9 s).
-- Bez zmian: znikanie ostatniej pinezki 0,4 s, wjazd mapy 0,8 s, hover linków 0,25 s. Krzywe bez zmian. Nowe czasy policzone, nie obejrzane w Preview.
+- Bez zmian: znikanie ostatniej pinezki 0,4 s, wjazd mapy 0,8 s, hover linków 0,25 s. Krzywe bez zmian.
+- **Wprowadzone w ED nowy roboczy** (komponent `Map` `R9mXNEqJ8`, wszystkie 12 wariantów; na prośbę koordynatora, Piotr jeszcze nie ocenił). Ukryte pinezki i dymki dalej znikają natychmiast, więc stara pinezka nie kręci się wstecz.
+- Sprawdzone w Preview, Desktop, Tablet i Mobile small: najpierw zmienia się rycina, potem na gotowej rycinie obraca się pinezka, na końcu dymek. Kolejność widać na zrzutach, czasów w Preview nie mierzono. Mobile large (te same warianty co komputer), pierwsze pojawienie się pinezki Herd i prawdziwe urządzenia niesprawdzone.
+- Powrót: komputer i tablet: rycina 1 s / 0,2 s, pinezka i dymek 0,6 s / 0,2 s; Phone: rycina 0,8 s / 0,1 s, pinezka i dymek 0,6 s / 0,2 s (czas / opóźnienie).
 
 ## 2027-01-02 - Home, druga sekcja krótsza na tablecie (ED Official) - ✅ (Piotr 2.01, 00:12: „jutro”), NIEOPUBLIKOWANE
 - Tylko Tablet: `scroll track` `KWZ3Trn6Y` 330 → **280vh**, `trigger photos pinned` `Gzw5d78js` 230 → **180vh**, `trigger photos exit` `v2ApLIm7d` centerAnchorY 115,15 → **117,86 %**. Komputer i telefon bez zmian (odczyt).
