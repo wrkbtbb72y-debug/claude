@@ -5,6 +5,12 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - Home: cytat Whitmana gaśnie, gdy wyjeżdża w górę (ED Official, komputer) - ✅ do oceny Piotra (2.01, 03:01 UTC: „a gdyby ten cały tekst podczas wyjeżdżania na koniec do góry jeszcze przygaszał się do opacity 0%?”), NIEOPUBLIKOWANE
+- Tylko Desktop. `sticky` `JQKnxVS5y` (cytat z podpisem): Scroll Transform, krycie 1 → 0, sprężyna 0,2 s, cel: nowy `trigger quote fade` `bxntRScPJ` (w `quote` `Gao9VgtXv`, absolute, bottom 40, wysokość 120, na tablecie i telefonie ukryty).
+- Gaśnięcie zaczyna się dokładnie, gdy cytat rusza z miejsca, i trwa 120 px przewijania. Przy scrollu w górę cytat wraca, zapalanie słów działa jak wcześniej.
+- Trigger jest przypięty do dołu kolumny, więc zmiana gap w `quote` nie wymaga poprawki. Zmiana sticky top (84) lub wysokości sticky (76) = bottom triggera policzyć od nowa: 84 + 76 minus wysokość triggera.
+- Tablet i telefon bez zmian (bez sticky). Powrót: zdjąć Scroll Transform ze `sticky` i usunąć trigger.
+
 ## 2027-01-02 - Home: cytat Whitmana stoi dłużej na komputerze (ED Official) - ✅ (Piotr 2.01: „za szybko się pojawia i za szybko znika”, wybór z karty 02:55 UTC „Dłuższy postój, wolniejsze słowa”), NIEOPUBLIKOWANE
 - Tylko Desktop: gap w `quote` `Gao9VgtXv` 227 → **540** (+2 wiersze listy Practice, po ok. 156 px). Sekcja ma tę samą wysokość. Tablet i telefon bez zmian (cytat bez sticky, widać go przez ok. 1000 / 700 px przewijania).
 - Cytat zatrzymuje się teraz przy „Drawing & Stop-Motion” (było: przy „Land Art & Happenings”). Cały zapalony stoi ok. 374 px przewijania (było 214), słowa zapalają się na ok. 510 px (było 357), bo `hybEHHZvm` rozciąga się razem z kolumną.
