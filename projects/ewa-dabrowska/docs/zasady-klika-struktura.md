@@ -81,3 +81,29 @@ Piotr chce przejrzeć tę stronę pod kątem zasad kursu, po dopracowaniu wyglą
 - **Zgodne:** tag `main` (bez paddingu, gap 0, Fit), tagi `section`, paddingi 40 / 24 / 16, jeden H1, wszystkie teksty na Desktop w stylach, alt-text zdjęcia Ewy, 3 breakpointy. Przeskoku H2 → H4 już nie ma.
 - **Do poprawy, bez zmiany wyglądu:** max width 1680 siedzi na sekcjach `fNRC4CKvW` i `sO7OTbyM1` zamiast na wrapperach (`QA6Kweq5F`, `PptwEq4DA`); etykieta „About” `QsYIyes8a` jest H2 nad H1 (→ P); nazwa „Section 2” (→ „bio”); ukryta pusta sekcja `Nhg7RsXEU` do usunięcia; grafika `yW_kYintS` bez nazwy; brak własnego title i description; „Footer” w szablonie bez tagu `footer`.
 - **Niesprawdzone:** szerokości od 1920 do 390 px, animacje w Preview, alt-text / ukrycie grafik liniowych.
+
+### About `/about` w ED nowy roboczy - audyt warstw (2027-01-02, tylko odczyt, nic nie zmienione)
+
+Prośba Piotra z 2.01, 02:23 UTC. Stan po dodaniu warstw „image” w zdjęciach (paralaksa na tablecie i telefonie, osobny wątek). Preview i ED Official niesprawdzone.
+
+- **Zgodne z kursem:** `main` bez paddingu, gap 0, Fit; 7 sekcji z tagiem `section` i jednym wrapperem (max 1600); paddingi boczne 40 / 24 / 16; jeden H1 (w komponencie Heading Lines Load), potem same H2; wszystkie teksty w stylach; alt-text na 4 zdjęciach; `header` / `nav` / `footer` w komponentach szablonu; title i description. Nie ma starych sekcji ani luźnych warstw.
+
+**Propozycja (czeka na decyzję Piotra):**
+
+| Nr | Gdzie | Co | Warstwy |
+|---|---|---|---|
+| 1 | Telefon | wyłączyć 16 znaczników słów; na telefonie tekst to zwykły `lead` `BeQc1mzZ9`, a `lead words` `GdtsBTEi_` jest ukryte | `cK7eZQPAt` (grupa + 14 w środku), `SI7muCe8j` |
+| 2 | Telefon | zdjąć 7 efektów Scroll Transform ustawionych 0 → 0 | `ILvxsWMIU`, `gLHIqee8O`, `DP4MrfdiC`, `XsMoQjgNR`, `UfzJxGwv7`, `HVFnPLUhp`, `f87HaNPbV` |
+| 3 | Tablet, telefon | wyłączyć `trigger parallax statement` (na tablecie nic go nie używa, na telefonie tylko efekty z punktu 2) | `sMqtbCHMC` |
+| 4 | Komputer | usunąć spacer 10vh w Biography (na tablecie i telefonie już ukryty), padding górny sekcji 160 → 240 | `b2ZsfIz42`, `qyoTWdcz_` |
+| 5 | Komponent Ewa and Trees | usunąć 6 kresek ukrytych w obu wariantach | `punkP3HsP`, `wpkBG_2pc`, `cwme36h6r`, `kLl_kXVo1`, `MJ1hP58mm`, `aN5fgOshk` |
+| 6 | Wszędzie | nazwy: `statement` z H1 `HZQY2OrNg` → `heading`, `Ewa and birch` `Pv86eqnpY` → `Ewa and trees`; padding dolny `wLhthsokt` na komputerze 74 → 76 (wielokrotność 4) | |
+| 7 | Wszędzie | aria-hidden na rysunkach intro, tak jak już mają śpiewacy i Rain Dance | `ILvxsWMIU`, `gLHIqee8O` |
+
+**Zostawić, choć wygląda na zbędne:**
+- `lead` i `lead words`: ten sam tekst dwa razy, ale każdy działa na innym breakpoincie.
+- Pozostałe 4 `trigger parallax …`: od 2.01 sterują też ruchem wewnątrz zdjęć na tablecie i telefonie.
+- `gradient bar`: chowa grafiki intro pod paskiem nawigacji.
+- `photo wrapper` w Materials i Media: można by je połączyć z `photo`, ale dopiero po decyzji o paralaksie na komputerze.
+- Ramki `year` / `awards` z jednym tekstem w Recognition (5 sztuk): ten sam układ każdego wiersza ułatwia dopisanie nagrody.
+- Intro 84 / 80 / 82vh (kurs: min. 85) i paddingi na wrapperze intro: decyzje Piotra z 1.01.
