@@ -6,7 +6,7 @@ import { addPropertyControls, ControlType, RenderTarget } from "framer"
 // „About - grafika (Ewa i drzewa)”. Układ współrzędnych = warstwa „Ewa” (156,5 x 316), ścieżki skopiowane 30.12.2026.
 // Ruch wg 9 rysunków Piotra (30.12): rysy mocno przesuwają się w stronę obrotu, owal twarzy mniej, włosy najmniej;
 // nos: kształty zmierzone z jego rysunków, płynnie przechodzą jeden w drugi; w górę linia pod brodą, w dół opadające powieki.
-// Bez myszy (telefon, tablet): tylko mruganie. „Ogranicz ruch” i canvas: nieruchomo, oczy otwarte.
+// Bez myszy (telefon, tablet): mruganie i co jakiś czas spojrzenie w stronę Kłosa. „Ogranicz ruch” i canvas: nieruchomo, oczy otwarte.
 // Szkic: repo projects/ewa-dabrowska/tools/ewa-machanie/glowa-kursor.html (+ glowa.js).
 
 const PATHS: [string, string, number][] = [["oval","M 96.8 21.4 C 96.9 23.1 97.6 28.7 97.1 31.6 C 96.6 34.6 95.5 37 94.1 39.1 C 92.6 41.2 90.4 43.1 88.5 44.1 C 86.6 45.1 84.6 45.2 82.7 45.2 C 80.8 45.2 78.8 45.1 76.9 44.1 C 75 43.1 72.8 41.2 71.3 39.1 C 69.9 37 68.8 34.6 68.3 31.6 C 67.8 28.7 68.5 23.1 68.6 21.4",1.53],["hair","M 71.1 16.9 C 72.1 16.3 75.2 14.1 77.2 13.3 C 79.1 12.6 80.8 12.5 82.7 12.5 C 84.6 12.5 86.3 12.6 88.2 13.3 C 90.2 14.1 93.3 16.3 94.3 16.9",1.41],["shell","M 68.22 26 C 67.8 24.4 67.1 21.2 67.2 18.6 C 67.3 15.8 68 13.1 69.4 10.8 C 70.8 8.6 73.3 6.6 75.5 5.3 C 77.7 4 80.2 3.2 82.7 3.1 C 85.2 3 88.2 3.6 90.5 4.7 C 92.7 5.9 94.7 7.6 96 9.7 C 97.3 11.9 98 14.5 98.2 17.5 C 98.4 20.3 97.6 24.4 97.18 26",1.53],["hair","M 81 3.6 C 80.8 4.4 80 6.7 79.4 8.1 C 78.7 9.5 78.3 10.8 77.2 11.9 C 76 13.1 73.5 13.3 72.2 14.7 C 70.9 16.1 69.9 19.3 69.4 20.3",1.41],["hair","M 81 3.6 C 81.7 4.5 83.3 7.3 84.9 8.6 C 86.5 9.9 88.7 10.2 90.5 11.4 C 92.2 12.6 94.3 14.1 95.4 15.8 C 96.6 17.6 96.8 20.9 97.1 21.9",1.41],["hair","M 76.1 7 C 75.5 7.7 73.8 9.7 72.7 11.4 C 71.7 13.1 70.4 16 70 16.9",1.41],["hair","M 87.1 5.9 C 88 6.4 91.2 7.9 92.7 9.2 C 94.1 10.5 95.4 12.9 96 13.6",1.41],["ear","M 68.15 28.3 C 67.8 28.3 67 28.3 66.6 29.1 C 66.3 30 66.4 32.4 66.9 33.6 C 67.4 34.7 69 35.4 69.4 35.8",1.41],["ear","M 97.3 28.3 C 97.6 28.3 98.4 28.2 98.8 29.1 C 99.1 30 99 32.4 98.5 33.6 C 98 34.7 96.4 35.4 96 35.8",1.41],["bunfill","M 66.9 33.6 C 65.4 35.4 62 36.8 61.2 39 C 60.6 41.4 60.6 43.8 61.2 45.6 C 61.9 47.2 64.6 47.9 66.2 48.2 C 66.8 47 67.3 45.2 67.4 43.4 C 67.5 41.4 67.8 39 68.4 37.2 C 68.7 36.3 69.1 35.9 69.4 35.8 C 69 35.4 67.4 34.7 66.9 33.6 Z",0],["bun","M 66.9 33.6 C 65.4 35.4 62 36.8 61.2 39 C 60.6 41.4 60.6 43.8 61.2 45.6 C 61.9 47.2 64.6 47.9 66.2 48.2",1.41],["bun","M 66.2 48.2 C 66.8 47 67.3 45.2 67.4 43.4 C 67.5 41.4 67.8 39 68.4 37.2 C 68.7 36.3 69.1 35.9 69.4 35.8",1.41],["ring","M 68.8 37.4 C 68.8 38 68.4 38.5 67.7 38.5 C 67.1 38.5 66.6 38 66.6 37.4 C 66.6 36.8 67.1 36.3 67.7 36.3 C 68.4 36.3 68.8 36.8 68.8 37.4 Z",1.41],["ring","M 98.8 37.4 C 98.8 38 98.3 38.5 97.7 38.5 C 97 38.5 96.6 38 96.6 37.4 C 96.6 36.8 97 36.3 97.7 36.3 C 98.3 36.3 98.8 36.8 98.8 37.4 Z",1.41],["brow","M 73.6 23 C 74.1 22.8 75.6 21.7 76.6 21.6 C 77.7 21.6 79.4 22.3 79.9 22.5",1.41],["brow","M 85.5 22.5 C 86 22.3 87.7 21.6 88.8 21.6 C 89.8 21.7 91.3 22.8 91.8 23",1.41],["nose","M 82.7 27.5 C 82.6 28.2 82.4 30.8 82.1 31.9 C 81.9 33 81 33.6 81 34.1 C 81.1 34.6 82.1 34.9 82.7 34.9 C 83.3 35 84.1 34.5 84.4 34.4",1.41],["mouth","M 77.2 37.2 C 77.8 37.8 79.3 38.8 80.2 39.1 C 81 39.4 81.9 39.5 82.7 39.5 C 83.5 39.5 84.4 39.4 85.2 39.1 C 86.1 38.8 87.6 37.8 88.2 37.2",1.41],["neck","M 77.65 44.55 C 77.55 45.6 77.2 49.3 77.2 50.2",1.53],["neck","M 87.75 44.55 C 87.85 45.6 88.2 49.3 88.2 50.2",1.53]]
@@ -15,6 +15,9 @@ const W_HEAD = 7, W_LAG = 4.5, W_EYES = 16, REACH_X = 260, REACH_Y = 300
 const C = [82.7, 28], RR = [16, 19], PIVOT = [82.7, 46]
 const YAW_PX = 2.4, PITCH_PX = 1.3, SHIFT = [0.5, 0.35], ROLL = 2.5
 const F = [5.2, 3.4], OVAL = [1.8, 1.2], MOUTH_T = 0.95, GAZE = [0.9, 0.7], DOWN_LIDS = 0.8
+// Spojrzenie w stronę Kłosa (Piotr 02.01.2027): gdy kursor stoi (albo na dotyku, bez myszy), Ewa co jakiś czas
+// obraca głowę w prawo, w stronę Kłosa, i wraca. Pierwszy raz po IDLE s bez ruchu myszy, potem co EVERY s, spojrzenie trwa LOOK s.
+const GLANCE: [number, number] = [0.75, -0.08], IDLE = 4, EVERY = 10, LOOK = 1.6
 const CHIN = "M 80.2 43.2 C 81 42.4 84.4 42.4 85.2 43.2"
 
 type S = { yaw: number; pitch: number }
@@ -132,14 +135,14 @@ export default function EwaGlowaKursor(props: Props) {
         if (typeof window === "undefined" || RenderTarget.current() === RenderTarget.canvas) return
         if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return
         const canFollow = follow && window.matchMedia("(hover: hover) and (pointer: fine)").matches
-        if (!canFollow && !blink) return
+        if (!follow && !blink) return
         const sp = (w: number) => ({ x: 0, v: 0, w })
         const step = (s: { x: number; v: number; w: number }, t: number, dt: number) => { const a = s.w * s.w * (t - s.x) - 2 * s.w * s.v; s.v += a * dt; s.x += s.v * dt }
         const hy = sp(W_HEAD), hp = sp(W_HEAD), ly = sp(W_LAG), lp = sp(W_LAG), ey = sp(W_EYES), ep = sp(W_EYES)
         const ptr = { x: 0, y: 0, active: false }
         const t0 = performance.now()
-        let raf = 0, last = 0, lastKey = ""
-        const onMove = (e: MouseEvent) => { ptr.x = e.clientX; ptr.y = e.clientY; ptr.active = true }
+        let raf = 0, last = 0, lastKey = "", lastMove = t0
+        const onMove = (e: MouseEvent) => { ptr.x = e.clientX; ptr.y = e.clientY; ptr.active = true; lastMove = performance.now() }
         const onLeave = () => { ptr.active = false }
         const onOut = (e: MouseEvent) => { if (!e.relatedTarget) onLeave() }
         const tick = (now: number) => {
@@ -151,6 +154,10 @@ export default function EwaGlowaKursor(props: Props) {
                 const dx = (ptr.x - (r.left + C[0] * sx)) / (sx || 1), dy = (ptr.y - (r.top + C[1] * sy)) / (sy || 1)
                 // odległość liczona w px strony (rysunek ma ok. 1 px na jednostkę)
                 ty = dx / Math.hypot(dx, REACH_X); tp = dy / Math.hypot(dy, REACH_Y)
+            }
+            if (follow) {
+                const idle = (now - lastMove) / 1000 - IDLE
+                if (idle >= 0 && idle % EVERY < LOOK) { ty = GLANCE[0]; tp = GLANCE[1] }
             }
             step(hy, ty, dt); step(hp, tp, dt); step(ly, ty, dt); step(lp, tp, dt); step(ey, ty, dt); step(ep, tp, dt)
             const b = blink ? closed((now - t0) / 1000) : 0

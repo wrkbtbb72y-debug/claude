@@ -5,6 +5,10 @@ Status: ✅ przyjęte · 🟡 propozycja (czeka na akceptację) · ❌ odrzucone
 
 ---
 
+## 2027-01-02 - About, głowa Ewy: co jakiś czas spojrzenie w prawo, w stronę Kłosa (ED Official) - ✅ (Piotr 02:30 UTC: „jak nie rusza się myszka to niech Ewa spojrzy w prawo w stronę Kłosa a potem wróci”; 02:31: „a na tablet i mobile niech też zrobi ten ruch”), NIEOPUBLIKOWANE
+- `Intro/EwaGlowaKursor.tsx`: po 4 s bez ruchu myszy Ewa obraca głowę w prawo (yaw 0,75, lekko w górę), trzyma ok. 1,6 s i wraca tam, gdzie patrzyła (za kursorem); powtarza co 10 s, dopóki mysz stoi. Na dotyku (tablet, telefon) to samo od wczytania strony: pierwszy raz po 4 s, potem co 10 s. „Ogranicz ruch” i canvas bez zmian (nieruchomo). Stałe: `GLANCE`, `IDLE`, `EVERY`, `LOOK`.
+- Podgląd klatek: /mnt/project-files/ewa-dabrowska/glowa-kursor/ewa-spojrzenie-na-klos.png (za kursorem, w stronę Kłosa, powrót).
+
 ## 2027-01-02 - About: porządki w warstwach po audycie (ED nowy roboczy) - ✅ (Piotr 2.01, 02:28 UTC: „Zrób wszystko”), NIEOPUBLIKOWANE
 - Telefon: ukryte znaczniki słów `cK7eZQPAt` i `SI7muCe8j`, zdjęte 7 pustych Scroll Transform (0 → 0). Tablet i telefon: ukryty `sMqtbCHMC`. **Paralaksa grafiki lub tekstu w Statement na tych szerokościach = najpierw włączyć ten trigger.**
 - Komputer: spacer `b2ZsfIz42` (10vh) usunięty, `qyoTWdcz_` padding górny 160 → 240; `wLhthsokt` padding dolny 74 → 76.
